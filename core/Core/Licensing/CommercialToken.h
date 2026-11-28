@@ -96,7 +96,7 @@ enum class FeatureTier : quint8 {
 };
 
 /**
- * @brief Capability token produced by LemonSqueezy or Trial after successful
+ * @brief Capability token produced by Polar or Trial after successful
  *        validation.
  */
 class CommercialToken {

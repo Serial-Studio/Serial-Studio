@@ -182,3 +182,18 @@ shows it with Activate and Get Pro buttons, claiming the `trial/notified-<versio
 time. The constructor call judged the previous version's stored dates, so an upgrade with an expired
 trial was told "expired" just before the per-version renewal, and the real expiry 14 days later
 found the latch already burnt. No entitlement decision changed.
+
+## Spec 0128 refresh (2026-11-23): the trial wall is back
+
+Spec 0092's user-visible model is reversed; its plumbing stays. What changed for a consumer:
+
+| Consumer | 0092 state | Now |
+|----------|------------|-----|
+| `app/qml/main.qml` `continueBoot()` | Always the main window | Commercial, non-runtime, non-activated launch shows `Dialogs/Welcome.qml` first |
+| `IO::EntitlementGate::pendingRefusal()` | Free buses connect in every licensing state | Commercial build with no entitlement returns `ConnectRefusal::NoLicense` for any connect nothing else refused |
+| `TrialGate` constructor | Launch pass picked up a due expiry notice | No launch pass; `onExpiryNoticeDue` shows only for an entitlement seen active in this session |
+| Toolbar `io.toggleConnection` / `license.activate` | Connect always visible | Connect hidden and Activate shown while `!app.proVersion` and not connected |
+| Console welcome text | `messages/unlicensed/` for unentitled states | Deleted; every non-paid state reads `messages/trial/` |
+
+A live session is left alone when the entitlement ends (0094 R8 unchanged); the next connect is
+refused. The GPL build is unchanged on every row.

@@ -4,7 +4,7 @@ Licensing API Integration Tests
 Tests for the licensing.* and licensing.trial.* API commands, covering:
 - Read-only status queries (smoke tests that verify the app is alive)
 - Static-init crash regression: the app must survive rapid repeated connects
-  that stress the LemonSqueezy/Trial singleton initialization path (the bug
+  that stress the Polar/Trial singleton initialization path (the bug
   that caused SIGABRT via __cxa_guard_acquire on macOS and a hang on Windows
   when showMessageBox was called from inside the constructor).
 - Input validation: missing / malformed params must return errors, not crash.
@@ -143,11 +143,8 @@ def test_licensing_status_consistent(api_client):
     license_key = status.get("license", "")
     can_activate = status.get("canActivate", False)
 
-    # canActivate requires exactly 36-char license key (UUID)
-    if len(license_key) == 36:
-        assert can_activate is True
-    else:
-        assert can_activate is False
+    # canActivate requires a key of at least 36 chars (a UUID, or a prefixed Polar key)
+    assert can_activate is (36 <= len(license_key) <= 128)
 
 
 @pytest.mark.integration
@@ -205,6 +202,17 @@ def test_set_license_valid_uuid_format(api_client):
     api_client.command("licensing.setLicense", {"licenseKey": ""})
 
 
+@pytest.mark.integration
+def test_set_license_prefixed_polar_format(api_client):
+    """A Polar key carries a prefix before its UUID and is still accepted (spec 0129)."""
+    dummy_key = "SSPRO-00000000-0000-0000-0000-000000000000"
+    api_client.command("licensing.setLicense", {"licenseKey": dummy_key})
+    status = api_client.command("licensing.getStatus")
+    assert status.get("canActivate") is True
+
+    api_client.command("licensing.setLicense", {"licenseKey": ""})
+
+
 # ---------------------------------------------------------------------------
 # Idempotency / graceful error states
 # ---------------------------------------------------------------------------
@@ -255,7 +263,7 @@ def test_trial_enable_when_not_available(api_client):
 # ---------------------------------------------------------------------------
 # Regression: static-init crash (SIGABRT/__cxa_guard_acquire deadlock)
 #
-# The bug: LemonSqueezy::readValidationResponse() called showMessageBox()
+# The bug: Polar::readValidationResponse() called showMessageBox()
 # (→ QDialog::exec()) while still inside the static singleton constructor,
 # with the __cxa_guard held. Any re-entrant access to the same singleton
 # from the nested event loop → abort().

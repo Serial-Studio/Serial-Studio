@@ -5,7 +5,7 @@ You have a Siemens S7-1200 on `192.168.0.1` and want the tank level stored at `D
 ## Quick start
 
 1. S7-1200 and S7-1500 only: enable PUT/GET and clear **Optimized block access** ([Controller-side prerequisites](#controller-side-prerequisites)). Skip this on S7-300 and S7-400.
-2. In the Setup panel, choose **Siemens S7** as the bus type (Pro). The first time you pick a Pro feature, Serial Studio offers a free trial with a Yes/No prompt (it needs an internet connection).
+2. In the Setup panel, choose **Siemens S7** as the bus type (Pro).
 3. Enter **Host** `192.168.0.1`, **Rack** `0` (the CPU's position in the rack) and **Slot** `1` (use slot `2` on an S7-300 or S7-400).
 4. Click **Configure Variables…**, add a row with the name `Level` and the address `DB5.DBD20:REAL`, and close the dialog.
 5. In the Setup panel, click **Create Project from Variables** and save the project when asked, then click **Connect**.
@@ -124,4 +124,4 @@ S7comm driver (Pro): the Socket API (the API Server is off by default; port 7777
 
 ## Availability
 
-The S7comm driver requires Serial Studio Pro. The first time you use a Pro feature, Serial Studio offers a free trial with a Yes/No prompt (it needs an internet connection to register); after the trial ends it offers activation or purchase. See [Pro vs Free](Pro-vs-Free.md).
+The S7comm driver is a Serial Studio Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).

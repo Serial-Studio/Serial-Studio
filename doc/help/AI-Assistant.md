@@ -8,7 +8,7 @@ The Assistant answers with a card that shows the command it wants to run (`proje
 
 The Assistant is a chat panel built into Serial Studio. It sets up sources, plots and widgets, and writes the small scripts that split each incoming line into values, by calling the same commands the API exposes. It is bring-your-own-key: you need an API key from a provider (paid or free tier, billed by the provider), or a model server on your own machine.
 
-> **Pro feature.** The Assistant ships in the official (commercial) build. GPL builds do not include it, and operator deployments (`--runtime`) hide it. On a machine with no license, the first use of a Pro feature shows a Yes/No prompt that offers the 14-day trial (it needs an internet connection to register); once the trial has expired, the prompt offers activation or purchase instead. See [Pro vs Free Features](Pro-vs-Free.md).
+> **Pro feature.** The Assistant ships in the official (commercial) build. GPL builds do not include it, and operator deployments (`--runtime`) hide it. It works with a license or during the 14-day trial that starts at first launch. See [Pro vs Free Features](Pro-vs-Free.md).
 
 ## First run
 

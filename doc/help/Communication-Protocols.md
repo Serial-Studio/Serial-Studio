@@ -76,7 +76,7 @@ A BLE module such as an HM-10, nRF52 or ESP32 BLE that advertises sensor data ap
 
 ## Pro protocols
 
-These drivers are Pro features and exist only in the official binary. The first time you use one, Serial Studio asks whether to start a 14-day trial (a Yes/No prompt; registering the trial needs an internet connection). After the trial expires, the prompt offers activation or purchase instead. See [Pro vs Free Features](Pro-vs-Free.md).
+These drivers are Pro features and exist only in the official binary. They work with a license or during the 14-day trial that starts at first launch. See [Pro vs Free Features](Pro-vs-Free.md).
 
 ### MQTT
 

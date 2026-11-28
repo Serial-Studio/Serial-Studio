@@ -41,7 +41,7 @@ The reply is trimmed here to its first fields. The `id` is any string you choose
 
 ### Free and Pro Commands
 
-The API Server is in every edition. Commands for the free drivers and features (UART, Network, Bluetooth LE, CSV export and playback, Console, Dashboard, Project, I/O Manager) work in all of them. Commands for the Pro drivers (Modbus, CAN Bus, MQTT, MDF4 export and playback, Audio, USB, HID, Process I/O) belong to [Serial Studio Pro](Pro-vs-Free.md). In a GPL build they are not registered and answer `UNKNOWN_COMMAND`. A few commands in the free sections, such as `project.source.add`, answer `COMMERCIAL_REQUIRED` in a GPL build. In the official binary, the first Pro feature you use offers the 14-day trial with a Yes/No prompt. It needs an internet connection.
+The API Server is in every edition. Commands for the free drivers and features (UART, Network, Bluetooth LE, CSV export and playback, Console, Dashboard, Project, I/O Manager) work in all of them. Commands for the Pro drivers (Modbus, CAN Bus, MQTT, MDF4 export and playback, Audio, USB, HID, Process I/O) belong to [Serial Studio Pro](Pro-vs-Free.md). In a GPL build they are not registered and answer `UNKNOWN_COMMAND`. A few commands in the free sections, such as `project.source.add`, answer `COMMERCIAL_REQUIRED` in a GPL build. In the official binary, every feature needs an active license or the 14-day trial that starts at first launch; without either, `io.connect` is refused with a message that names the license.
 
 In the catalog, a green circle marks a command available in every build and a blue circle marks a Pro-only one.
 
@@ -7094,7 +7094,7 @@ Lines with a `frames`, `data` or `event` key are push messages, not responses. S
 
 ### Pro Commands Not Available
 
-Commands for Modbus, CAN Bus, MQTT, MDF4, Audio, USB, HID and Process I/O are not registered in a GPL build, which answers `UNKNOWN_COMMAND`. In the official binary, Pro features need an active license or the 14-day trial, which Serial Studio offers with a Yes/No prompt the first time you use a Pro feature (internet required). See [Pro vs Free](Pro-vs-Free.md).
+Commands for Modbus, CAN Bus, MQTT, MDF4, Audio, USB, HID and Process I/O are not registered in a GPL build, which answers `UNKNOWN_COMMAND`. In the official binary, Pro features need an active license or the 14-day trial, which starts at first launch (internet required). See [Pro vs Free](Pro-vs-Free.md).
 
 ### Execution Error
 

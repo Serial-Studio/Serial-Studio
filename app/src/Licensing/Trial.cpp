@@ -31,10 +31,10 @@
 #include <QUrlQuery>
 
 #include "Core/Licensing/CommercialToken.h"
-#include "LemonSqueezy.h"
 #include "MachineID.h"
 #include "Misc/Utilities.h"
 #include "MonotonicClock.h"
+#include "Polar.h"
 
 static Licensing::Trial* s_trial = nullptr;
 
@@ -76,22 +76,20 @@ Licensing::Trial::Trial()
   , m_daysRemaining(0)
   , m_trialExpiry(QDateTime::currentDateTimeUtc())
 {
-  static auto& lemonSqueezy = Licensing::LemonSqueezy::instance();
+  static auto& lemonSqueezy = Licensing::Polar::instance();
   static auto& machineId    = Licensing::MachineID::instance();
 
   connect(this,
           &Licensing::Trial::enabledChanged,
           &lemonSqueezy,
-          &Licensing::LemonSqueezy::notifyEntitlementMaybeChanged);
+          &Licensing::Polar::notifyEntitlementMaybeChanged);
   connect(&lemonSqueezy,
-          &Licensing::LemonSqueezy::licenseDataChanged,
+          &Licensing::Polar::licenseDataChanged,
           this,
           &Licensing::Trial::availableChanged);
-  connect(&lemonSqueezy,
-          &Licensing::LemonSqueezy::licenseDataChanged,
-          this,
-          &Licensing::Trial::enabledChanged);
-  connect(&lemonSqueezy, &Licensing::LemonSqueezy::licenseDataChanged, this, [this] {
+  connect(
+    &lemonSqueezy, &Licensing::Polar::licenseDataChanged, this, &Licensing::Trial::enabledChanged);
+  connect(&lemonSqueezy, &Licensing::Polar::licenseDataChanged, this, [this] {
     m_lastEffectiveEnabled = trialEnabled();
   });
 
@@ -123,7 +121,7 @@ Licensing::Trial& Licensing::Trial::instance()
  * @brief Re-installs the trial token after another licensing path cleared the shared token slot,
  *        so a failed validation or an offline deactivation cannot silently strip Pro features
  *        from a machine still in trial. Reads the constructed-instance pointer, not instance():
- *        LemonSqueezy's constructor can reach a clear, which would recurse the Meyers guard.
+ *        Polar's constructor can reach a clear, which would recurse the Meyers guard.
  */
 void Licensing::Trial::reassertTokenIfEntitled()
 {
@@ -174,7 +172,7 @@ bool Licensing::Trial::trialExpired() const
  */
 bool Licensing::Trial::trialAvailable() const
 {
-  static auto& lemonSqueezy = LemonSqueezy::instance();
+  static auto& lemonSqueezy = Polar::instance();
   return !lemonSqueezy.isActivated();
 }
 

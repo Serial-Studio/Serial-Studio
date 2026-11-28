@@ -4,7 +4,7 @@ A vibration sensor behind a microphone preamp, or a current shunt wired to a lin
 
 A board that prints text with `Serial.println` is not an audio device; connect it with the [UART driver](Drivers-UART.md). The Audio driver is for signals that arrive through a sound input.
 
-Audio is a Serial Studio Pro feature, and the free edition does not list it. The first time you use a Pro feature, Serial Studio offers a trial through a Yes/No prompt; registering the trial needs an internet connection. See [Pro vs Free](Pro-vs-Free.md).
+Audio is a Serial Studio Pro feature, and a GPL build does not list it. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Quick example: a live waveform and spectrum
 

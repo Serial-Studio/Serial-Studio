@@ -2,10 +2,10 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
 #
-# Spec 0092 (lazy trial & graceful degradation), the automatable halves of AC3/AC5/AC6:
-# free features must work end-to-end in EVERY licensing state (the pre-0092 build refused
-# connectDevice outright with an expired trial), a Pro-featured project must load degraded
-# rather than blocked, and the reported entitlement must agree with how Pro content resolved.
+# Spec 0128 (restore the trial wall), the automatable half of AC4, plus the spec 0092 checks that
+# survive it: an official build with no license and no running trial refuses every connect and
+# says why, an entitled build and a GPL build connect as before, a Pro-featured project loads
+# degraded rather than blocked, and the reported entitlement agrees with how Pro content resolved.
 # The tests read the app's real licensing state over the API and branch their asserts, so the
 # suite passes on licensed, trial, and expired instances while pinning each state's contract.
 
@@ -13,24 +13,44 @@ import time
 
 import pytest
 
+from utils.api_client import APIError
+
+
+def _entitled(api_client):
+    """True on a GPL build, an activated license or a running trial."""
+    if not api_client.command_exists("licensing.getStatus"):
+        return True
+
+    if api_client.command("licensing.getStatus").get("isActivated", False):
+        return True
+
+    return api_client.command("licensing.getTrialStatus").get("trialEnabled", False)
+
 
 @pytest.mark.integration
 @pytest.mark.network
-def test_free_session_works_in_any_licensing_state(
-    api_client, device_simulator, clean_state
-):
-    """A network (free bus) session connects and receives frames regardless of licensing."""
+def test_connect_follows_the_licensing_state(api_client, device_simulator, clean_state):
+    """A free-bus session connects when entitled and is refused, with the reason, when not."""
     api_client.set_operation_mode("quickplot")
     time.sleep(0.2)
 
     api_client.configure_network(host="127.0.0.1", port=9000, socket_type="tcp")
     time.sleep(0.2)
 
+    if not _entitled(api_client):
+        with pytest.raises(APIError) as refused:
+            api_client.connect_device()
+
+        assert (
+            "license" in str(refused.value).lower()
+        ), "an unlicensed official build must name the license as the reason (spec 0128 R5)"
+        assert not api_client.is_connected()
+        return
+
     api_client.connect_device()
-    assert device_simulator.wait_for_connection(timeout=5.0), (
-        "free-bus connect must succeed in every licensing state (spec 0092 R6); "
-        "a refusal here is the pre-0092 expired-trial lockout"
-    )
+    assert device_simulator.wait_for_connection(
+        timeout=5.0
+    ), "an entitled or GPL build must connect on a free bus"
 
     frames = [f"{i * 1.5},{i * 2.5}\n".encode() for i in range(10)]
     device_simulator.send_frames(frames, interval_seconds=0.1)

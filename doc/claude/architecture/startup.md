@@ -48,7 +48,7 @@ the pinned order; treat those files as pre-root code.
 `instantiateCoreModules()`): the Core service set first (`Translator`, `TimerEvents`,
 `WorkspaceManager`, `IconRegistry`, each reaching only Qt, bound as `Core::services()` by
 `bootstrapCoreServices()`, which `main.cpp` already ran right after `QApplication`), then
-[`MachineID`, `LemonSqueezy`, `OfflineLicense`, `Trial`, commercial], `CommonFonts`,
+[`MachineID`, `Polar`, `OfflineLicense`, `Trial`, commercial], `CommonFonts`,
 `NotificationCenter`, `Misc::ProblemCenter`, `Misc::ConnectionDiagnostics`, `ThemeManager`,
 `ExtensionManager`, `ControlScript`, **`ProjectModel` before `AppState`**, `FrameBuilder`,
 `IO::PipelineHost`, `FrameParser` (the Pipeline module set binds here, spec 0077),
@@ -69,16 +69,22 @@ Two entries in that list carry their own reason to sit where they do:
   `OfflineLicense` and `Trial` are therefore also ahead of `restoreLastProject()`: their ctors install
   the `CommercialToken`, and anything that bakes `SerialStudio::activated()` into derived state at load
   time (auto workspaces, driver lists, dashboard layout) reads a fallback value if the token
-  arrives late. Late or async activation still needs a `LemonSqueezy::activatedChanged` hook — the
+  arrives late. Late or async activation still needs a `Polar::activatedChanged` hook — the
   pinning fixes the startup path only (2026-07-09: Plot3D degraded to MultiPlot on
   offline-activated machines). `activatedChanged` fires only on real token-validity transitions
-  (`LemonSqueezy::notifyEntitlementMaybeChanged()`, 2026-08-04) — redundant emissions used to loop
+  (`Polar::notifyEntitlementMaybeChanged()`, 2026-08-04) — redundant emissions used to loop
   live-device rebuilds. Consumer inventory:
   [../specs/0042-license-token-hardening/consumers.md](../specs/0042-license-token-hardening/consumers.md).
-  Since spec 0092 there is no first-run wall: the boot path always reaches the main window, the
-  trial starts from a gate site's refusal via `Core::License::requestProFeature` (handler:
-  `Licensing::TrialGate`, a `ModuleManager`-owned member wired in `wireTrialGate()` AFTER
-  `restoreLastProject()` so a boot restore never prompts), and `Trial` runs a 60 s date-rollover
+  Spec 0128 restored the launch wall that spec 0092 removed: in a commercial, non-runtime,
+  non-activated launch `main.qml` `continueBoot()` shows `Dialogs/Welcome.qml` instead of the main
+  window (first run: Start Trial / Activate / quit; trial running: days remaining, silenced by
+  `App/hideWelcomeDialog` until the last day; expired: every launch). The dialog picks its page
+  only after `Trial.busy` settles, so a version bump never flashes "expired" before the
+  per-version renewal. Without an entitlement the official build refuses every connect
+  (`ConnectRefusal::NoLicense`, see [io.md](io.md)). A refused Pro gesture still raises
+  `Core::License::requestProFeature` (handler: `Licensing::TrialGate`, a `ModuleManager`-owned
+  member wired in `wireTrialGate()` AFTER `restoreLastProject()` so a boot restore never prompts;
+  it shows nothing at launch), and `Trial` runs a 60 s date-rollover
   check so mid-session expiry re-publishes license state like any other transition. A GPL GUI
   root installs its own handler and the remote-dispatch probe at the same point
   (`Misc::ProFeatureNotice::install()`, in `app/src/Misc/ProFeatureNotice.cpp`): a notice with a
@@ -92,7 +98,7 @@ Two entries in that list carry their own reason to sit where they do:
   (`kPersistIntervalMs`, 60000; in between, the cached floor still catches a rewind, so the
   guarantee is unchanged while a property read costs no `QSettings` access at all);
   `Trial::daysRemaining()` is cached against the current date and invalidated on every expiry
-  move; and `LemonSqueezy::requestFinished(ok, reason)` is emitted exactly once per
+  move; and `Polar::requestFinished(ok, reason)` is emitted exactly once per
   activate/deactivate on every path, including the pre-flight refusals, so `--activate` /
   `--deactivate` can wait on a verdict instead of a timeout. A **refused** deactivation no longer
   clears the local cache: only `deactivated == true` does.

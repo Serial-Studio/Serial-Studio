@@ -79,4 +79,4 @@ For commercial licensing or legal questions, email alex@serial-studio.com.
 - [Pro vs Free Features](Pro-vs-Free.md): detailed feature comparison.
 - [Earn a Pro License](Earn-Pro-License.md): contribute for free access.
 - [Support Serial Studio](Support-Serial-Studio.md): other ways to help.
-- [Buy Serial Studio Pro](https://store.serial-studio.com/): purchase a Pro license.
+- [Buy Serial Studio Pro](https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR): purchase a Pro license.

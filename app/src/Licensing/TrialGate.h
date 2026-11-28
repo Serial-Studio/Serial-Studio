@@ -29,7 +29,7 @@
 
 namespace Licensing {
 class Trial;
-class LemonSqueezy;
+class Polar;
 
 /**
  * @brief The owner of the lazy-trial prompt policy (spec 0092), installed by the composition
@@ -44,7 +44,7 @@ signals:
   void activationRequested();
 
 public:
-  explicit TrialGate(Trial& trial, LemonSqueezy& lemonSqueezy, QObject* parent = nullptr);
+  explicit TrialGate(Trial& trial, Polar& lemonSqueezy, QObject* parent = nullptr);
   ~TrialGate() override;
   TrialGate(TrialGate&&)                 = delete;
   TrialGate(const TrialGate&)            = delete;
@@ -71,9 +71,10 @@ private:
 private:
   bool m_prompting;
   bool m_registrationPending;
+  bool m_sawActiveEntitlement;
 
   Trial& m_trial;
-  LemonSqueezy& m_lemonSqueezy;
+  Polar& m_lemonSqueezy;
   Core::License::ProFeatureRetry m_pendingRetry;
 };
 }  // namespace Licensing

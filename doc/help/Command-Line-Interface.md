@@ -21,8 +21,8 @@ run you need only the [Devices](#devices) options and `-p` or `-q`.
 
 Sections marked **(Pro)** or **(commercial builds)** exist only in commercial builds; a build
 compiled from source rejects those options as unknown. Every other section works in every build.
-Pro features need a license or the 14-day trial, which is offered the first time you use one and
-never starts on its own. See [Pro vs Free](Pro-vs-Free.md).
+The official build needs a license or the 14-day trial, which starts from the welcome dialog at
+first launch; without either it does not connect to a device. See [Pro vs Free](Pro-vs-Free.md).
 
 ## General
 

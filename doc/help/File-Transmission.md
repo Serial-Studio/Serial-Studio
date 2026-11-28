@@ -21,7 +21,7 @@ void loop() {
 
 Connect to the board, open **File Transmission**, choose **Plain Text**, select a `.txt` file and click **Begin Transmission**. Each line of the file comes back in the console.
 
-> **Pro feature.** File Transmission needs the commercial build with a Pro license; GPL builds compiled from source do not include it. Without a license, opening it offers the Pro trial (a Yes/No prompt; registering needs an internet connection). See [Pro vs Free](Pro-vs-Free.md).
+> **Pro feature.** File Transmission needs the commercial build with a Pro license or the running 14-day trial; GPL builds compiled from source do not include it. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Send a file
 

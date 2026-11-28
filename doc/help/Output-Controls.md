@@ -33,7 +33,7 @@ A Button passes `1` to `transmit()`, so a click sends `LED 1` followed by a carr
 2. Open the Project Editor (wrench icon in the main toolbar) and click **Button** in its toolbar. An **Output Panel** group is created for it if the project has none.
 3. Select the new control, click **Edit Code** and paste the function above.
 
-Output controls are a Pro feature. The first send without a license or trial shows the trial offer, a Yes/No prompt (registering a trial needs an internet connection); see [Pro vs Free](Pro-vs-Free.md). If you decline, or the trial has expired, nothing is sent and the control shows no error. For a fixed command on a free license, use [Actions](Actions.md).
+Output controls are a Pro feature. They work with a license or during the 14-day trial that starts at first launch; see [Pro vs Free](Pro-vs-Free.md). Once the trial has expired, nothing is sent and the control shows no error. For a fixed command in a GPL build, use [Actions](Actions.md).
 
 ## How Output Controls Work
 
@@ -714,7 +714,7 @@ The `examples/Acknowledged Commands` example pairs an Arduino sketch with a Blin
 2. Verify the transmit function returns a properly terminated string (most devices expect `\r\n`).
 3. In multi-source projects, confirm the control is in an Output Panel group assigned to the correct device.
 4. Confirm the sketch reads the port and that its baud rate matches the connection; a line the sketch never reads looks like a dead control.
-5. Output controls are a Pro feature. The first send without a license or trial shows the trial offer; if you decline or the trial has expired, nothing is sent and the control shows no error. See [Pro vs Free](Pro-vs-Free.md).
+5. Output controls are a Pro feature. Without a license or the running trial, nothing is sent and the control shows no error. See [Pro vs Free](Pro-vs-Free.md).
 
 ### Slider Sends Too Many Commands
 

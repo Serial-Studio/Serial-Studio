@@ -2,7 +2,7 @@
 
 Your PLC, power meter or simulator answers on port 502 and you want its registers on a dashboard. Serial Studio polls the device as a Modbus master over **Modbus TCP** (Ethernet) or **Modbus RTU** (serial) and turns each reply into a binary frame for the frame parser. A [register-map importer](Auto-Generating-Projects.md) builds the whole project from a vendor CSV/XML/JSON file. Modbus is how PLCs and meters expose numbered registers; if your board just prints text lines, use [Drivers: UART](Drivers-UART.md) instead.
 
-Modbus is a Serial Studio Pro feature. Without a license, the first use of a Pro feature offers a trial through a Yes/No prompt (it needs an internet connection). See [Pro vs Free](Pro-vs-Free.md).
+Modbus is a Serial Studio Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Quick start
 

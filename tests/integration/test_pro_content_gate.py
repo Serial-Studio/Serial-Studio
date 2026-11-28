@@ -207,6 +207,11 @@ def test_pro_content_loaded_into_a_live_session(
     api_client, device_simulator, clean_state
 ):
     """A live session without an entitlement ends when its project gains a transform."""
+    if api_client.command_exists("licensing.getStatus") and not _entitled(api_client):
+        pytest.skip(
+            "an official build with no license cannot open a session to begin with (spec 0128)"
+        )
+
     _new_project_with_dataset(api_client, "Spec 0094 Live Session")
     api_client.set_operation_mode("project")
     time.sleep(0.3)

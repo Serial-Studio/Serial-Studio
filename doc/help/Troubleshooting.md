@@ -310,13 +310,13 @@ CAN Bus is a Pro feature. Check the bitrate against the bus, termination resisto
 
 ### A Pro feature shows a trial or activation prompt
 
-This applies to Serial Studio Pro in the official binary. The first time you use a Pro feature, Serial Studio asks **Start your free 14-day Serial Studio Pro trial?** with **Yes** and **No**. Registering the trial needs an internet connection. Answer **No** and the feature stays unavailable until you use it again and say Yes.
+This applies to Serial Studio Pro in the official binary. The 14-day trial starts from the welcome dialog at first launch: click **Start Trial**. Registering the trial needs an internet connection.
 
-**Trial ended:** the prompt offers **Activate License** or **Get Serial Studio Pro** instead. The trial is not offered a second time on the same machine; the free features keep working.
+**Trial ended:** every launch shows the expired dialog, the toolbar shows **Activate** in place of **Connect**, and a Pro feature offers **Activate License** or **Get Serial Studio Pro**. The trial is not offered a second time for the same release on the same machine, and no device connects until a license is active.
 
 **Transforms and Variables:** a project containing a dataset transform or a Variables table needs Pro to connect, and the prompt lists how many. Right-click the dataset and choose **Remove Transform**, or delete the table, to run the project for free.
 
-**Check status:** click **About** in the toolbar, then **Manage License**, to open the Licensing dialog. While a trial runs, the Console welcome text shows the days remaining. After it ends, it shows `Pro trial expired. Free features remain fully functional.`
+**Check status:** click **About** in the toolbar, then **Manage License**, to open the Licensing dialog. While a trial runs, the Console welcome text shows the days remaining. After it ends, it shows `Pro trial expired. Activate a license to connect to a device.`
 
 **Activate a key:** paste it in the Licensing dialog and click **Activate**. Activation needs an internet connection.
 

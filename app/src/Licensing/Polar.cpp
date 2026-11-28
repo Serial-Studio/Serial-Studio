@@ -20,7 +20,7 @@
  * SPDX-License-Identifier: LicenseRef-SerialStudio-Commercial
  */
 
-#include "Licensing/LemonSqueezy.h"
+#include "Licensing/Polar.h"
 
 #include <QCoreApplication>
 #include <QDesktopServices>
@@ -31,6 +31,7 @@
 #include "Licensing/MachineID.h"
 #include "Licensing/MonotonicClock.h"
 #include "Licensing/OfflineLicense.h"
+#include "Licensing/PolarLicense.h"
 #include "Licensing/Trial.h"
 #include "Misc/Utilities.h"
 
@@ -41,14 +42,37 @@
 static constexpr quint64 STORE_ID = 170454;
 static constexpr quint64 PRDCT_ID = 496241;
 
+/**
+ * @brief Whether a license document names the official store: the Serial Studio organization for a
+ *        Polar document, the store and product ids for a Lemon Squeezy one.
+ */
+static bool fromOfficialStore(const QJsonObject& json)
+{
+  if (Licensing::PolarApi::isPolar(json))
+    return Licensing::PolarApi::belongsToStore(json);
+
+  const auto meta = json.value("meta").toObject();
+  return meta.value("store_id").toInteger() == STORE_ID
+      && meta.value("product_id").toInteger() == PRDCT_ID;
+}
+
+/**
+ * @brief This device's fingerprint: the label of its seat on either provider.
+ */
+static QString machineFingerprint()
+{
+  static auto& machineId = Licensing::MachineID::instance();
+  return machineId.machineId();
+}
+
 //--------------------------------------------------------------------------------------------------
 // Constructor & singleton access functions
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Constructor for the LemonSqueezy licensing handler.
+ * @brief Constructor for the Polar licensing handler.
  */
-Licensing::LemonSqueezy::LemonSqueezy()
+Licensing::Polar::Polar()
   : m_busy(false)
   , m_seatLimit(-1)
   , m_seatUsage(-1)
@@ -69,11 +93,11 @@ Licensing::LemonSqueezy::LemonSqueezy()
 }
 
 /**
- * @brief Provides access to the LemonSqueezy singleton instance.
+ * @brief Provides access to the Polar singleton instance.
  */
-Licensing::LemonSqueezy& Licensing::LemonSqueezy::instance()
+Licensing::Polar& Licensing::Polar::instance()
 {
-  static LemonSqueezy instance;
+  static Polar instance;
   return instance;
 }
 
@@ -84,7 +108,7 @@ Licensing::LemonSqueezy& Licensing::LemonSqueezy::instance()
 /**
  * @brief Returns whether a licensing operation is currently running.
  */
-bool Licensing::LemonSqueezy::busy() const
+bool Licensing::Polar::busy() const
 {
   return m_busy;
 }
@@ -92,7 +116,7 @@ bool Licensing::LemonSqueezy::busy() const
 /**
  * @brief Returns the total number of allowed device activations.
  */
-int Licensing::LemonSqueezy::seatLimit() const
+int Licensing::Polar::seatLimit() const
 {
   return m_seatLimit;
 }
@@ -100,7 +124,7 @@ int Licensing::LemonSqueezy::seatLimit() const
 /**
  * @brief Returns the number of devices currently activated.
  */
-int Licensing::LemonSqueezy::seatUsage() const
+int Licensing::Polar::seatUsage() const
 {
   return m_seatUsage;
 }
@@ -109,16 +133,16 @@ int Licensing::LemonSqueezy::seatUsage() const
  * @brief Returns true when Pro is active via an online license or an imported
  * offline certificate; the single "is Pro activated" check used app-wide.
  */
-bool Licensing::LemonSqueezy::isActivated() const
+bool Licensing::Polar::isActivated() const
 {
   static auto& offlineLicense = OfflineLicense::instance();
   return m_activated || offlineLicense.isActivated();
 }
 
 /**
- * @brief Returns true only for an online (LemonSqueezy) activation, ignoring offline.
+ * @brief Returns true only for an online (Polar) activation, ignoring offline.
  */
-bool Licensing::LemonSqueezy::isOnlineActivated() const noexcept
+bool Licensing::Polar::isOnlineActivated() const noexcept
 {
   return m_activated;
 }
@@ -126,15 +150,15 @@ bool Licensing::LemonSqueezy::isOnlineActivated() const noexcept
 /**
  * @brief Checks if the stored license key is valid in format.
  */
-bool Licensing::LemonSqueezy::canActivate() const
+bool Licensing::Polar::canActivate() const
 {
-  return m_license.length() == 36;
+  return m_license.length() >= 36 && m_license.length() <= 128;
 }
 
 /**
  * @brief Returns the application name.
  */
-const QString& Licensing::LemonSqueezy::appName() const
+const QString& Licensing::Polar::appName() const
 {
   return m_appName;
 }
@@ -142,7 +166,7 @@ const QString& Licensing::LemonSqueezy::appName() const
 /**
  * @brief Returns the license key currently stored.
  */
-const QString& Licensing::LemonSqueezy::license() const
+const QString& Licensing::Polar::license() const
 {
   return m_license;
 }
@@ -150,7 +174,7 @@ const QString& Licensing::LemonSqueezy::license() const
 /**
  * @brief Returns the current instance ID from Lemon Squeezy.
  */
-const QString& Licensing::LemonSqueezy::instanceId() const
+const QString& Licensing::Polar::instanceId() const
 {
   return m_instanceId;
 }
@@ -158,7 +182,7 @@ const QString& Licensing::LemonSqueezy::instanceId() const
 /**
  * @brief Returns the variant name of the purchased license.
  */
-const QString& Licensing::LemonSqueezy::variantName() const
+const QString& Licensing::Polar::variantName() const
 {
   return m_variantName;
 }
@@ -166,7 +190,7 @@ const QString& Licensing::LemonSqueezy::variantName() const
 /**
  * @brief Returns the machine-specific instance name.
  */
-const QString& Licensing::LemonSqueezy::instanceName() const
+const QString& Licensing::Polar::instanceName() const
 {
   return m_instanceName;
 }
@@ -174,7 +198,7 @@ const QString& Licensing::LemonSqueezy::instanceName() const
 /**
  * @brief Returns the customer name as registered during purchase.
  */
-const QString& Licensing::LemonSqueezy::customerName() const
+const QString& Licensing::Polar::customerName() const
 {
   return m_customerName;
 }
@@ -182,7 +206,7 @@ const QString& Licensing::LemonSqueezy::customerName() const
 /**
  * @brief Returns the customer's email address tied to the license.
  */
-const QString& Licensing::LemonSqueezy::customerEmail() const
+const QString& Licensing::Polar::customerEmail() const
 {
   return m_customerEmail;
 }
@@ -190,7 +214,7 @@ const QString& Licensing::LemonSqueezy::customerEmail() const
 /**
  * @brief Returns the full licensing metadata received from the server.
  */
-const QJsonObject& Licensing::LemonSqueezy::licensingData() const
+const QJsonObject& Licensing::Polar::licensingData() const
 {
   return m_licensingData;
 }
@@ -200,19 +224,21 @@ const QJsonObject& Licensing::LemonSqueezy::licensingData() const
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Opens the Lemon Squeezy product link for Serial Studio Pro.
+ * @brief Opens the Polar checkout for Serial Studio Pro.
  */
-void Licensing::LemonSqueezy::buy()
+void Licensing::Polar::buy()
 {
-  auto url = QStringLiteral(
-    "https://store.serial-studio.com/checkout/buy/e33e6d04-639f-46b7-bd68-b46d341c5b16");
+  auto url =
+    QStringLiteral("https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR");
   QDesktopServices::openUrl(QUrl(url));
 }
 
 /**
- * @brief Activates the license key using the Lemon Squeezy API.
+ * @brief Activates the license key: Polar first, Lemon Squeezy only when Polar does not hold the
+ *        key (spec 0129). A refusal from Polar is final and an outage is reported as one, so a key
+ *        revoked on Polar cannot be activated through the old provider.
  */
-void Licensing::LemonSqueezy::activate()
+void Licensing::Polar::activate()
 {
   if (!canActivate()) {
     Q_EMIT requestFinished(false, tr("The license key format is not valid."));
@@ -228,34 +254,47 @@ void Licensing::LemonSqueezy::activate()
   m_requestPending = true;
   Q_EMIT busyChanged();
 
+  const auto body = PolarApi::activateBody(license(), machineFingerprint());
+  post(PolarApi::endpoint(QStringLiteral("activate")),
+       body,
+       [this](const int status, const auto& data) {
+         switch (PolarApi::classify(status, data)) {
+           case PolarApi::Verdict::Valid:
+             readActivationResponse(PolarApi::activationDocument(data));
+             break;
+           case PolarApi::Verdict::Rejected:
+             readActivationResponse(PolarApi::errorDocument(PolarApi::detail(data)));
+             break;
+           case PolarApi::Verdict::Unknown:
+             activateOnLegacyStore();
+             break;
+           case PolarApi::Verdict::Unavailable:
+             readActivationResponse(QByteArray());
+             break;
+         }
+       });
+}
+
+/**
+ * @brief Activates a key Polar does not hold against the Lemon Squeezy API.
+ */
+void Licensing::Polar::activateOnLegacyStore()
+{
   QJsonObject payload;
   payload.insert("license_key", license());
-  static auto& machineId = MachineID::instance();
-  payload.insert("instance_name", machineId.machineId());
+  payload.insert("instance_name", machineFingerprint());
 
-  auto url         = QUrl("https://api.lemonsqueezy.com/v1/licenses/activate");
-  auto payloadData = QJsonDocument(payload).toJson(QJsonDocument::Compact);
-
-  QNetworkRequest req(url);
-  req.setTransferTimeout(15 * 1000);
-  req.setHeader(QNetworkRequest::ContentTypeHeader, "application/vnd.api+json");
-  req.setRawHeader("Accept", "application/vnd.api+json");
-
-  auto* reply = m_manager.post(req, payloadData);
-  connect(reply, &QNetworkReply::finished, this, [this, reply]() {
-    if (reply->error() != QNetworkReply::NoError)
-      qWarning() << "[LemonSqueezy] Activation network error:" << reply->errorString();
-
-    readActivationResponse(reply->error() == QNetworkReply::NoError ? reply->readAll()
-                                                                    : QByteArray());
-    reply->deleteLater();
+  const auto url  = QUrl("https://api.lemonsqueezy.com/v1/licenses/activate");
+  const auto body = QJsonDocument(payload).toJson(QJsonDocument::Compact);
+  post(url, body, [this](const int status, const QByteArray& data) {
+    readActivationResponse(status >= 200 && status < 300 ? data : QByteArray());
   });
 }
 
 /**
- * @brief Validates the current license key and instance ID.
+ * @brief Validates the current license key and this device's activation, Polar first.
  */
-void Licensing::LemonSqueezy::validate()
+void Licensing::Polar::validate()
 {
   if (!canActivate())
     return;
@@ -265,33 +304,94 @@ void Licensing::LemonSqueezy::validate()
 
   m_busy = true;
   Q_EMIT busyChanged();
+  validateOnPolar(!instanceId().isEmpty());
+}
 
+/**
+ * @brief Asks Polar about the key. Unknown with an activation is asked again without one, which
+ *        tells a key Polar does not hold (Lemon Squeezy answers) from a device Polar does not
+ *        hold; that device, and one whose stored activation carries another machine's label, takes
+ *        its own seat instead of being trusted.
+ */
+void Licensing::Polar::validateOnPolar(const bool withActivation)
+{
+  const auto body = PolarApi::validateBody(license(), withActivation ? instanceId() : QString());
+  post(PolarApi::endpoint(QStringLiteral("validate")),
+       body,
+       [this, withActivation](const int status, const QByteArray& data) {
+         const auto verdict = PolarApi::classify(status, data);
+         const bool ownSeat = PolarApi::activationLabel(data) == machineFingerprint();
+
+         if (verdict == PolarApi::Verdict::Unavailable)
+           finishValidation(QByteArray());
+         else if (verdict == PolarApi::Verdict::Rejected)
+           finishValidation(PolarApi::errorDocument(PolarApi::detail(data)));
+         else if (verdict == PolarApi::Verdict::Unknown && withActivation)
+           validateOnPolar(false);
+         else if (verdict == PolarApi::Verdict::Unknown)
+           validateOnLegacyStore();
+         else if (ownSeat || instanceId().isEmpty())
+           finishValidation(PolarApi::validationDocument(data));
+         else
+           activateDeviceOnPolar();
+       });
+}
+
+/**
+ * @brief Takes a Polar seat for a device that holds a valid key but no Polar activation of its
+ *        own: one activated on Lemon Squeezy after the key moved. A full key is a refusal the
+ *        customer resolves in the portal; an outage leaves the cached license to its grace period.
+ */
+void Licensing::Polar::activateDeviceOnPolar()
+{
+  const auto body = PolarApi::activateBody(license(), machineFingerprint());
+  post(PolarApi::endpoint(QStringLiteral("activate")),
+       body,
+       [this](const int status, const auto& data) {
+         const auto verdict = PolarApi::classify(status, data);
+         if (verdict == PolarApi::Verdict::Rejected) {
+           finishValidation(PolarApi::errorDocument(PolarApi::detail(data)));
+           return;
+         }
+
+         if (verdict != PolarApi::Verdict::Valid) {
+           finishValidation(QByteArray());
+           return;
+         }
+
+         m_instanceId = PolarApi::activationId(data);
+         finishValidation(PolarApi::activationDocument(data));
+       });
+}
+
+/**
+ * @brief Validates a key Polar does not hold against the Lemon Squeezy API.
+ */
+void Licensing::Polar::validateOnLegacyStore()
+{
   QJsonObject payload;
   payload.insert("license_key", license());
   payload.insert("instance_id", instanceId());
 
-  auto url         = QUrl("https://api.lemonsqueezy.com/v1/licenses/validate");
-  auto payloadData = QJsonDocument(payload).toJson(QJsonDocument::Compact);
-
-  QNetworkRequest req(url);
-  req.setTransferTimeout(15 * 1000);
-  req.setHeader(QNetworkRequest::ContentTypeHeader, "application/vnd.api+json");
-  req.setRawHeader("Accept", "application/vnd.api+json");
-
-  auto* reply = m_manager.post(req, payloadData);
-  connect(reply, &QNetworkReply::finished, this, [this, reply]() {
-    if (reply->error() != QNetworkReply::NoError)
-      qWarning() << "[LemonSqueezy] Validation network error:" << reply->errorString();
-
-    readValidationResponse(
-      reply->error() == QNetworkReply::NoError ? reply->readAll() : QByteArray(), false);
-    reply->deleteLater();
-
-    const bool silent   = m_revalidatingCache;
-    m_revalidatingCache = false;
-    if (!silent || m_activated)
-      writeSettings();
+  const auto url  = QUrl("https://api.lemonsqueezy.com/v1/licenses/validate");
+  const auto body = QJsonDocument(payload).toJson(QJsonDocument::Compact);
+  post(url, body, [this](const int status, const QByteArray& data) {
+    finishValidation(status >= 200 && status < 300 ? data : QByteArray());
   });
+}
+
+/**
+ * @brief Applies a validation verdict from either provider and stores it; a silent startup
+ *        re-check writes only a confirmed activation, so a failure cannot touch the stored blob.
+ */
+void Licensing::Polar::finishValidation(const QByteArray& data)
+{
+  readValidationResponse(data, false);
+
+  const bool silent   = m_revalidatingCache;
+  m_revalidatingCache = false;
+  if (!silent || m_activated)
+    writeSettings();
 }
 
 /**
@@ -300,7 +400,7 @@ void Licensing::LemonSqueezy::validate()
  *        so a failure can neither box the user nor touch the stored blob. Only a confirmed
  *        activation writes anything back.
  */
-void Licensing::LemonSqueezy::revalidateCachedLicense()
+void Licensing::Polar::revalidateCachedLicense()
 {
   if (!canActivate() || isOnlineActivated())
     return;
@@ -316,16 +416,17 @@ void Licensing::LemonSqueezy::revalidateCachedLicense()
  *        a cached restore and a silent startup re-check must never clear stored state, or a
  *        transient rejection permanently destroys a valid license (spec 0042).
  */
-bool Licensing::LemonSqueezy::liveVerdict(const bool cachedResponse) const
+bool Licensing::Polar::liveVerdict(const bool cachedResponse) const
 {
   return !cachedResponse && !m_revalidatingCache;
 }
 
 /**
  * @brief Deactivates the license on this machine; an offline certificate routes
- * to OfflineLicense::deactivate() so the UI, CLI, and API share one entry point.
+ * to OfflineLicense::deactivate() so the UI, CLI, and API share one entry point. The seat is
+ * released on the provider that holds it: on Polar a 204 frees it and a 404 says it is not held.
  */
-void Licensing::LemonSqueezy::deactivate()
+void Licensing::Polar::deactivate()
 {
   static auto& offlineLicense = OfflineLicense::instance();
   if (offlineLicense.isActivated()) {
@@ -351,37 +452,75 @@ void Licensing::LemonSqueezy::deactivate()
   m_requestPending = true;
   Q_EMIT busyChanged();
 
+  if (!PolarApi::isPolar(m_licensingData)) {
+    deactivateOnLegacyStore();
+    return;
+  }
+
+  const auto body = PolarApi::deactivateBody(license(), instanceId());
+  post(
+    PolarApi::endpoint(QStringLiteral("deactivate")), body, [this](const int status, const auto&) {
+      const bool released = (status == 204 || status == 404);
+      readDeactivationResponse(released ? PolarApi::deactivationDocument() : QByteArray());
+      writeSettings();
+    });
+}
+
+/**
+ * @brief Releases a seat held on Lemon Squeezy.
+ */
+void Licensing::Polar::deactivateOnLegacyStore()
+{
   QJsonObject payload;
   payload.insert("license_key", license());
   payload.insert("instance_id", instanceId());
 
-  auto url         = QUrl("https://api.lemonsqueezy.com/v1/licenses/deactivate");
-  auto payloadData = QJsonDocument(payload).toJson(QJsonDocument::Compact);
-
-  QNetworkRequest req(url);
-  req.setTransferTimeout(15 * 1000);
-  req.setHeader(QNetworkRequest::ContentTypeHeader, "application/vnd.api+json");
-  req.setRawHeader("Accept", "application/vnd.api+json");
-
-  auto* reply = m_manager.post(req, payloadData);
-  connect(reply, &QNetworkReply::finished, this, [this, reply]() {
-    if (reply->error() != QNetworkReply::NoError)
-      qWarning() << "[LemonSqueezy] Deactivation network error:" << reply->errorString();
-
-    readDeactivationResponse(reply->error() == QNetworkReply::NoError ? reply->readAll()
-                                                                      : QByteArray());
-    reply->deleteLater();
-
+  const auto url  = QUrl("https://api.lemonsqueezy.com/v1/licenses/deactivate");
+  const auto body = QJsonDocument(payload).toJson(QJsonDocument::Compact);
+  post(url, body, [this](const int status, const QByteArray& data) {
+    readDeactivationResponse(status >= 200 && status < 300 ? data : QByteArray());
     writeSettings();
   });
 }
 
 /**
- * @brief Opens the Lemon Squeezy customer portal in the default browser.
+ * @brief Posts a JSON body and hands the HTTP status and reply body to @p done; a transport
+ *        failure arrives as status 0. Each provider gets the media type it documents, and Polar
+ *        the API version this client was written against. Only a transport or server failure is
+ *        logged: a 4xx is an answer, and Polar's 404 for a key it does not hold is routine.
  */
-void Licensing::LemonSqueezy::openCustomerPortal()
+void Licensing::Polar::post(const QUrl& url, const QByteArray& body, ReplyHandler done)
 {
-  auto url = QStringLiteral("https://store.serial-studio.com/billing");
+  const bool polar = (url.host() == QStringLiteral("api.polar.sh"));
+  const auto mime =
+    polar ? QByteArrayLiteral("application/json") : QByteArrayLiteral("application/vnd.api+json");
+
+  QNetworkRequest req(url);
+  req.setTransferTimeout(15 * 1000);
+  req.setHeader(QNetworkRequest::ContentTypeHeader, mime);
+  req.setRawHeader("Accept", mime);
+  if (polar)
+    req.setRawHeader("Polar-Version", "2026-10");
+
+  auto* reply = m_manager.post(req, body);
+  connect(reply, &QNetworkReply::finished, this, [reply, done = std::move(done)]() {
+    const int status = reply->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
+    const auto data  = reply->readAll();
+    if (status == 0 || status >= 500)
+      qWarning() << "[Licensing] Request to" << reply->url().host()
+                 << "failed:" << reply->errorString();
+
+    reply->deleteLater();
+    done(status, data);
+  });
+}
+
+/**
+ * @brief Opens the Polar customer portal in the default browser.
+ */
+void Licensing::Polar::openCustomerPortal()
+{
+  auto url = QStringLiteral("https://polar.sh/serial-studio/portal/");
   QDesktopServices::openUrl(QUrl(url));
 }
 
@@ -391,7 +530,7 @@ void Licensing::LemonSqueezy::openCustomerPortal()
  *        ConnectionManager::rebuildDevices() tear down and reopen live devices on this signal,
  *        so a redundant emission put connected hardware into an unstoppable reconnect loop.
  */
-void Licensing::LemonSqueezy::notifyEntitlementMaybeChanged()
+void Licensing::Polar::notifyEntitlementMaybeChanged()
 {
   const bool entitled = CommercialToken::current().isValid();
   if (m_lastNotifiedEntitled == entitled)
@@ -407,7 +546,7 @@ void Licensing::LemonSqueezy::notifyEntitlementMaybeChanged()
  *        entitlement did not actually change -- a rejected key therefore never flipped it and the
  *        command hung until its own timeout (K1).
  */
-void Licensing::LemonSqueezy::finishRequest(const bool ok, const QString& reason)
+void Licensing::Polar::finishRequest(const bool ok, const QString& reason)
 {
   if (!m_requestPending)
     return;
@@ -424,7 +563,7 @@ void Licensing::LemonSqueezy::finishRequest(const bool ok, const QString& reason
 /**
  * @brief Updates the license key stored locally.
  */
-void Licensing::LemonSqueezy::setLicense(const QString& license)
+void Licensing::Polar::setLicense(const QString& license)
 {
   const auto simplified = license.simplified();
   if (m_license == simplified)
@@ -443,7 +582,7 @@ void Licensing::LemonSqueezy::setLicense(const QString& license)
  * grace period is recomputed from the last check, with monotonicNow() flooring
  * the clock so rewinding the system time cannot extend it.
  */
-void Licensing::LemonSqueezy::readSettings()
+void Licensing::Polar::readSettings()
 {
   m_settings.beginGroup("licensing");
   auto license = m_settings.value("license", "").toString();
@@ -473,7 +612,7 @@ void Licensing::LemonSqueezy::readSettings()
 /**
  * @brief Encrypts and writes the current license key and metadata to QSettings.
  */
-void Licensing::LemonSqueezy::writeSettings()
+void Licensing::Polar::writeSettings()
 {
   auto json = QJsonDocument(m_licensingData).toJson(QJsonDocument::Compact);
 
@@ -499,7 +638,7 @@ void Licensing::LemonSqueezy::writeSettings()
 /**
  * @brief Returns now floored at the highest wall-clock ever observed (anti clock-rewind).
  */
-QDateTime Licensing::LemonSqueezy::monotonicNow()
+QDateTime Licensing::Polar::monotonicNow()
 {
   return MonotonicClock::now();
 }
@@ -510,7 +649,7 @@ QDateTime Licensing::LemonSqueezy::monotonicNow()
  * restore cannot erase a license a later live verdict could still confirm. The
  * token slot is shared with Trial, which re-claims it before the emissions below.
  */
-void Licensing::LemonSqueezy::clearLicenseCache(const bool clearLicense, const bool persist)
+void Licensing::Polar::clearLicenseCache(const bool clearLicense, const bool persist)
 {
   m_busy           = false;
   m_seatLimit      = -1;
@@ -542,7 +681,7 @@ void Licensing::LemonSqueezy::clearLicenseCache(const bool clearLicense, const b
 }
 
 //--------------------------------------------------------------------------------------------------
-// LemonSqueezy response parsing
+// Polar response parsing
 //--------------------------------------------------------------------------------------------------
 
 /**
@@ -550,7 +689,7 @@ void Licensing::LemonSqueezy::clearLicenseCache(const bool clearLicense, const b
  *        cache restore clears in-memory state only; the on-disk blob survives for a later
  *        live verdict.
  */
-void Licensing::LemonSqueezy::handleEmptyValidationResponse(const bool cachedResponse)
+void Licensing::Polar::handleEmptyValidationResponse(const bool cachedResponse)
 {
   qWarning() << "Activation server unreachable. License validation failed.";
 
@@ -571,8 +710,7 @@ void Licensing::LemonSqueezy::handleEmptyValidationResponse(const bool cachedRes
 /**
  * @brief Runs the validation rule chain on a parsed JSON object; returns false on any failure.
  */
-bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
-                                                   const bool cachedResponse)
+bool Licensing::Polar::checkValidationRules(const QJsonObject& json, const bool cachedResponse)
 {
   const auto error      = json.value("error");
   const auto meta       = json.value("meta").toObject();
@@ -583,13 +721,11 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
   const auto instanceId    = instance.value("id").toString();
   const auto instanceName  = instance.value("name").toString();
   const auto licenseStatus = licenseKey.value("status").toString();
-  const auto storeId       = meta.value("store_id").toInteger();
-  const auto productId     = meta.value("product_id").toInteger();
 
   const bool live = liveVerdict(cachedResponse);
 
   if (!error.isNull() && !error.toString().simplified().isEmpty()) {
-    qWarning() << "[LemonSqueezy] Validation error:" << error.toString();
+    qWarning() << "[Licensing] Validation error:" << error.toString();
     if (live)
       Misc::Utilities::postMessageBox(
         tr("There was an issue validating your license."), error.toString(), QMessageBox::Critical);
@@ -602,13 +738,12 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
   bool ok  = true;
   ok      &= json.contains("meta");
   ok      &= json.contains("instance");
-  ok      &= meta.contains("store_id");
-  ok      &= meta.contains("product_id");
+  ok      &= PolarApi::isPolar(json) || (meta.contains("store_id") && meta.contains("product_id"));
   if (!ok)
     return false;
 
-  if (storeId != STORE_ID || productId != PRDCT_ID) {
-    qWarning() << "[LemonSqueezy] Store ID or Product ID mismatch";
+  if (!fromOfficialStore(json)) {
+    qWarning() << "[Licensing] Store ID or Product ID mismatch";
     if (live)
       Misc::Utilities::postMessageBox(
         tr("The license key you provided does not belong to Serial Studio."),
@@ -623,7 +758,7 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
 
   static auto& machineId = MachineID::instance();
   if (instanceName != machineId.machineId()) {
-    qWarning() << "[LemonSqueezy] Machine ID mismatch";
+    qWarning() << "[Licensing] Machine ID mismatch";
     if (live)
       Misc::Utilities::postMessageBox(tr("This license key was activated on a different device."),
                                       tr("Deactivate it there first or contact support for help."),
@@ -635,7 +770,7 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
   }
 
   if (licenseStatus != "active") {
-    qWarning() << "[LemonSqueezy] License status is not active:" << licenseStatus;
+    qWarning() << "[Licensing] License status is not active:" << licenseStatus;
     if (live)
       Misc::Utilities::postMessageBox(
         tr("This license is not currently active."),
@@ -648,7 +783,7 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
   }
 
   if (instanceId.isEmpty()) {
-    qWarning() << "[LemonSqueezy] Activation response missing instance ID";
+    qWarning() << "[Licensing] Activation response missing instance ID";
     if (live)
       Misc::Utilities::postMessageBox(tr("Something went wrong on the server."),
                                       tr("No activation ID was returned."),
@@ -660,7 +795,7 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
   }
 
   if (!valid) {
-    qWarning() << "[LemonSqueezy] Validation failed";
+    qWarning() << "[Licensing] Validation failed";
     if (live)
       Misc::Utilities::postMessageBox(tr("Could not validate your license at this time."),
                                       tr("Try again later."),
@@ -679,7 +814,7 @@ bool Licensing::LemonSqueezy::checkValidationRules(const QJsonObject& json,
  *        "Edition - Term" pattern, or that already embed the product name, fall back to plain
  *        APP_NAME instead of garbling the window title (entitlement never depends on this).
  */
-void Licensing::LemonSqueezy::updateAppNameFromVariant(const QString& variantName)
+void Licensing::Polar::updateAppNameFromVariant(const QString& variantName)
 {
   m_appName = APP_NAME;
 
@@ -701,8 +836,7 @@ void Licensing::LemonSqueezy::updateAppNameFromVariant(const QString& variantNam
  *        string once turned a valid legacy key into an invalid token, so names only label
  *        the token and an empty one falls back instead of failing the seal.
  */
-void Licensing::LemonSqueezy::applyValidatedLicense(const QJsonObject& json,
-                                                    const bool cachedResponse)
+void Licensing::Polar::applyValidatedLicense(const QJsonObject& json, const bool cachedResponse)
 {
   const auto meta       = json.value("meta").toObject();
   const auto instance   = json.value("instance").toObject();
@@ -757,8 +891,7 @@ void Licensing::LemonSqueezy::applyValidatedLicense(const QJsonObject& json,
 /**
  * @brief Processes the response from the license validation request.
  */
-void Licensing::LemonSqueezy::readValidationResponse(const QByteArray& data,
-                                                     const bool cachedResponse)
+void Licensing::Polar::readValidationResponse(const QByteArray& data, const bool cachedResponse)
 {
   if (data.isEmpty()) {
     handleEmptyValidationResponse(cachedResponse);
@@ -768,7 +901,7 @@ void Licensing::LemonSqueezy::readValidationResponse(const QByteArray& data,
   QJsonParseError parseError;
   const auto doc = QJsonDocument::fromJson(data, &parseError);
   if (parseError.error != QJsonParseError::NoError) {
-    qWarning() << "[LemonSqueezy] JSON parse error" << parseError.errorString();
+    qWarning() << "[Licensing] JSON parse error" << parseError.errorString();
     clearLicenseCache(false, liveVerdict(cachedResponse));
     finishRequest(false, tr("The server response could not be read."));
     return;
@@ -789,10 +922,9 @@ void Licensing::LemonSqueezy::readValidationResponse(const QByteArray& data,
 /**
  * @brief Runs the validation rule chain on a parsed activation response.
  */
-bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
+bool Licensing::Polar::checkActivationRules(const QJsonObject& json)
 {
   const auto error      = json.value("error");
-  const auto meta       = json.value("meta").toObject();
   const auto instance   = json.value("instance").toObject();
   const auto licenseKey = json.value("license_key").toObject();
   const auto activated  = json.value("activated").toBool(false);
@@ -800,11 +932,9 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
   const auto instanceId    = instance.value("id").toString();
   const auto instanceName  = instance.value("name").toString();
   const auto licenseStatus = licenseKey.value("status").toString();
-  const auto storeId       = meta.value("store_id").toInteger();
-  const auto productId     = meta.value("product_id").toInteger();
 
   if (!error.isNull()) {
-    qWarning() << "[LemonSqueezy] Activation error:" << error.toString();
+    qWarning() << "[Licensing] Activation error:" << error.toString();
     Misc::Utilities::postMessageBox(
       tr("There was an issue activating your license."), error.toString(), QMessageBox::Critical);
     clearLicenseCache(true);
@@ -812,8 +942,8 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
     return false;
   }
 
-  if (storeId != STORE_ID || productId != PRDCT_ID) {
-    qWarning() << "[LemonSqueezy] Store ID or Product ID mismatch";
+  if (!fromOfficialStore(json)) {
+    qWarning() << "[Licensing] Store ID or Product ID mismatch";
     Misc::Utilities::postMessageBox(
       tr("The license key you provided does not belong to Serial Studio."),
       tr("Double-check that you purchased your license from the official Serial Studio store."),
@@ -825,7 +955,7 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
 
   static auto& machineId = MachineID::instance();
   if (instanceName != machineId.machineId()) {
-    qWarning() << "[LemonSqueezy] Machine ID mismatch";
+    qWarning() << "[Licensing] Machine ID mismatch";
     Misc::Utilities::postMessageBox(tr("This license key was activated on a different device."),
                                     tr("Deactivate it there first or contact support for help."),
                                     QMessageBox::Critical);
@@ -835,7 +965,7 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
   }
 
   if (licenseStatus != "active") {
-    qWarning() << "[LemonSqueezy] License status is not active:" << licenseStatus;
+    qWarning() << "[Licensing] License status is not active:" << licenseStatus;
 
     Misc::Utilities::postMessageBox(
       tr("This license is not currently active."),
@@ -848,7 +978,7 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
   }
 
   if (instanceId.isEmpty()) {
-    qWarning() << "[LemonSqueezy] Activation response missing instance ID";
+    qWarning() << "[Licensing] Activation response missing instance ID";
     Misc::Utilities::postMessageBox(tr("Something went wrong on the server."),
                                     tr("No activation ID was returned."),
                                     QMessageBox::Critical);
@@ -858,7 +988,7 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
   }
 
   if (!activated) {
-    qWarning() << "[LemonSqueezy] Activation failed";
+    qWarning() << "[Licensing] Activation failed";
     Misc::Utilities::postMessageBox(tr("Could not activate your license at this time."),
                                     tr("Try again later."),
                                     QMessageBox::Warning);
@@ -873,10 +1003,10 @@ bool Licensing::LemonSqueezy::checkActivationRules(const QJsonObject& json)
 /**
  * @brief Processes the response from the license activation request.
  */
-void Licensing::LemonSqueezy::readActivationResponse(const QByteArray& data)
+void Licensing::Polar::readActivationResponse(const QByteArray& data)
 {
   if (data.isEmpty()) {
-    qWarning() << "[LemonSqueezy] Empty activation response";
+    qWarning() << "[Licensing] Empty activation response";
     clearLicenseCache();
     finishRequest(false, tr("The activation server could not be reached."));
     return;
@@ -885,7 +1015,7 @@ void Licensing::LemonSqueezy::readActivationResponse(const QByteArray& data)
   QJsonParseError parseError;
   const auto doc = QJsonDocument::fromJson(data, &parseError);
   if (parseError.error != QJsonParseError::NoError) {
-    qWarning() << "[LemonSqueezy] JSON parse error" << parseError.errorString();
+    qWarning() << "[Licensing] JSON parse error" << parseError.errorString();
     clearLicenseCache();
     finishRequest(false, tr("The server response could not be read."));
     return;
@@ -912,10 +1042,10 @@ void Licensing::LemonSqueezy::readActivationResponse(const QByteArray& data)
  *        seat was released while the server still counted it, and the next launch re-activated
  *        from the surviving blob (K1).
  */
-void Licensing::LemonSqueezy::readDeactivationResponse(const QByteArray& data)
+void Licensing::Polar::readDeactivationResponse(const QByteArray& data)
 {
   if (data.isEmpty()) {
-    qWarning() << "[LemonSqueezy] Empty deactivation response";
+    qWarning() << "[Licensing] Empty deactivation response";
     finishRequest(false, tr("The activation server could not be reached."));
     return;
   }
@@ -923,29 +1053,25 @@ void Licensing::LemonSqueezy::readDeactivationResponse(const QByteArray& data)
   QJsonParseError parseError;
   auto doc = QJsonDocument::fromJson(data, &parseError);
   if (parseError.error != QJsonParseError::NoError) {
-    qWarning() << "[LemonSqueezy] JSON parse error" << parseError.errorString();
+    qWarning() << "[Licensing] JSON parse error" << parseError.errorString();
     finishRequest(false, tr("The server response could not be read."));
     return;
   }
 
   auto json        = doc.object();
   auto error       = json.value("error");
-  auto meta        = json.value("meta").toObject();
   auto deactivated = json.value("deactivated").toBool(false);
 
-  auto storeId   = meta.value("store_id").toInteger();
-  auto productId = meta.value("product_id").toInteger();
-
   if (!error.isNull()) {
-    qWarning() << "[LemonSqueezy] Deactivation error:" << error.toString();
+    qWarning() << "[Licensing] Deactivation error:" << error.toString();
     Misc::Utilities::postMessageBox(
       tr("There was an issue deactivating your license."), error.toString(), QMessageBox::Critical);
     finishRequest(false, error.toString());
     return;
   }
 
-  if (storeId != STORE_ID || productId != PRDCT_ID) {
-    qWarning() << "[LemonSqueezy] Store ID or Product ID mismatch";
+  if (!fromOfficialStore(json)) {
+    qWarning() << "[Licensing] Store ID or Product ID mismatch";
     Misc::Utilities::postMessageBox(
       tr("The license key you provided does not belong to Serial Studio."),
       tr("Double-check that you purchased your license from the official Serial Studio store."),
@@ -955,7 +1081,7 @@ void Licensing::LemonSqueezy::readDeactivationResponse(const QByteArray& data)
   }
 
   if (!deactivated) {
-    qWarning() << "[LemonSqueezy] Deactivation failed";
+    qWarning() << "[Licensing] Deactivation failed";
     Misc::Utilities::postMessageBox(tr("Could not deactivate your license at this time."),
                                     tr("Try again later. Your seat is still in use."),
                                     QMessageBox::Warning);

@@ -302,7 +302,7 @@ app/src/           Composition root only (spec 0076): everything else moved to c
 │                    plus the message bus
 ├── Misc/            ModuleManager (composition root) + CLI/ (CLI entry point, argument
 │                    parsing) — the rest of Misc/ lives in core/Ui/Misc/
-├── Licensing/       LemonSqueezy, Trial, MachineID (CommercialToken lives in core/Core/Licensing/)
+├── Licensing/       Polar (Polar first, via PolarLicense), Trial, MachineID (CommercialToken lives in core/Core/Licensing/)
 ├── SelfTest/        In-process --selftest suites (SS_INAPP_TESTS); run before the
 │                    composition root — never touch a singleton
 ├── Benchmark/       --benchmark-hotpath driver

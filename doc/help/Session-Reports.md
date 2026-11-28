@@ -6,7 +6,7 @@ Official builds with the embedded browser engine export a PDF. Builds without it
 
 Each comma-separated value your device prints becomes a dataset in Serial Studio, and the report calls it a parameter. A session with temperature and humidity gives a cover page, a table with one row per value, and one chart page each.
 
-Session Reports are a Pro feature, like the Historian. Without a license, the first use offers the Pro trial with a Yes/No prompt (it needs an internet connection); see [Pro vs Free Features](Pro-vs-Free.md). The export stays unavailable until a license or trial is active.
+Session Reports are a Pro feature, like the Historian. They work with a license or during the 14-day trial; see [Pro vs Free Features](Pro-vs-Free.md). The export stays unavailable until a license or trial is active.
 
 ## Generating a report
 

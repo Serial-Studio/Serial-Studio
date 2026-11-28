@@ -147,5 +147,5 @@ def test_activate_offline_valid_cert_unlocks_pro(api_client):
     assert after.get("offlineDaysRemaining", 0) > 0
     assert after.get("featureTierValue", 0) >= 3  # Pro (3) or Enterprise (4)
 
-    # Offline activation must not have gone through the online LemonSqueezy path.
+    # Offline activation must not have gone through the online Polar path.
     assert after.get("isActivated") == before.get("isActivated")

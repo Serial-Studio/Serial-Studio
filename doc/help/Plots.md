@@ -78,7 +78,7 @@ Lanes are not available on a Multi-Plot with a logarithmic Y axis or a single ch
 
 A scrolling sine wave slides past too fast to read, like carriage numbers on a passing train. **Sweep / Trigger mode** works the way a benchtop oscilloscope does: every sweep starts at the same point on the waveform, so the trace holds still and you can read it.
 
-Sweep / Trigger is Pro and works only on plots with a Time X axis; otherwise, or without a license, the Sweep and Trigger Settings buttons are hidden. The first Pro-feature use shows a Yes/No prompt offering a trial, which needs an internet connection to register. See [Pro vs Free](Pro-vs-Free.md).
+Sweep / Trigger is Pro and works only on plots with a Time X axis; otherwise, or without a license, the Sweep and Trigger Settings buttons are hidden. It works with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 Turn it on with the **Sweep** button, then open **Trigger Settings**. For a first stable trace, set **Level** to the middle of your signal (0 for a sine that swings from -1 to 1), **Slope** to Rising, **Mode** to Auto, and **Timebase** to two or three cycles of the signal.
 

@@ -22,6 +22,7 @@
 
 #pragma once
 
+#include <functional>
 #include <QDateTime>
 #include <QJsonObject>
 #include <QNetworkAccessManager>
@@ -33,10 +34,10 @@
 
 namespace Licensing {
 /**
- * @brief Handles software activation, validation, and deactivation using the
- *        Lemon Squeezy API.
+ * @brief Handles software activation, validation, and deactivation. Polar is asked first and Lemon
+ *        Squeezy answers only for a key Polar does not hold yet (spec 0129).
  */
-class LemonSqueezy : public QObject {
+class Polar : public QObject {
   // clang-format off
   Q_OBJECT
   Q_PROPERTY(bool busy
@@ -89,14 +90,14 @@ signals:
   void requestFinished(bool ok, const QString& reason);
 
 private:
-  explicit LemonSqueezy();
-  LemonSqueezy(LemonSqueezy&&)                 = delete;
-  LemonSqueezy(const LemonSqueezy&)            = delete;
-  LemonSqueezy& operator=(LemonSqueezy&&)      = delete;
-  LemonSqueezy& operator=(const LemonSqueezy&) = delete;
+  explicit Polar();
+  Polar(Polar&&)                 = delete;
+  Polar(const Polar&)            = delete;
+  Polar& operator=(Polar&&)      = delete;
+  Polar& operator=(const Polar&) = delete;
 
 public:
-  [[nodiscard]] static LemonSqueezy& instance();
+  [[nodiscard]] static Polar& instance();
 
   [[nodiscard]] bool busy() const;
   [[nodiscard]] int seatLimit() const;
@@ -129,6 +130,15 @@ private slots:
   void clearLicenseCache(const bool clearLicense = false, const bool persist = true);
 
 private:
+  using ReplyHandler = std::function<void(int, const QByteArray&)>;
+
+  void post(const QUrl& url, const QByteArray& body, ReplyHandler done);
+  void validateOnPolar(bool withActivation);
+  void activateDeviceOnPolar();
+  void activateOnLegacyStore();
+  void validateOnLegacyStore();
+  void deactivateOnLegacyStore();
+  void finishValidation(const QByteArray& data);
   void finishRequest(bool ok, const QString& reason = QString());
   void readActivationResponse(const QByteArray& data);
   void readDeactivationResponse(const QByteArray& data);

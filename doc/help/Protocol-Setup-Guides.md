@@ -6,7 +6,7 @@ The **Setup Panel** is the **Device Setup** panel on the right edge of the windo
 
 UART, Network and Bluetooth LE are free; the rest need Pro. OPC UA, EtherNet/IP, S7 and IEC 104 have their own pages: [OPC UA](Drivers-OPC-UA.md), [EtherNet/IP](Drivers-EtherNet-IP.md), [S7](Drivers-S7.md), [IEC 104](Drivers-IEC-104.md). For protocol selection, see [Communication Protocols](Communication-Protocols.md); for the driver model, see [Devices](Devices.md).
 
-Sections marked Pro need a Pro license. The first time you use a Pro feature, Serial Studio offers a trial with a Yes/No prompt (internet connection required); see [Pro vs Free](Pro-vs-Free.md).
+Sections marked Pro need a Pro license or the 14-day trial that starts at first launch; see [Pro vs Free](Pro-vs-Free.md).
 
 ## Serial/UART Setup
 

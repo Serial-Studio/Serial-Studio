@@ -10,7 +10,7 @@ Pick the file, check the preview, click **Create Project**, and Serial Studio wr
 | `.csv` / `.xml` / `.json` (Modbus register map) | Setup Panel > Modbus > **Import Register Map…** | Pro |
 | `.proto` (Protocol Buffers) | Project Editor toolbar > **Protobuf** | All builds |
 
-The first time you use a Pro importer, Serial Studio asks whether to start the free trial (Yes/No). Registering the trial needs an internet connection. Protobuf import is free. Pro widgets in a generated project still need a license or the trial.
+The Pro importers work with a license or during the 14-day trial that starts at first launch. Protobuf import is free. Pro widgets in a generated project still need a license or the trial.
 
 ## What you get
 

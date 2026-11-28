@@ -31,11 +31,11 @@
 
 #include "Core/AppInfo.h"
 #include "Core/Licensing/CommercialToken.h"
-#include "Licensing/LemonSqueezy.h"
 #include "Licensing/MachineID.h"
 #include "Licensing/MonotonicClock.h"
 #include "Licensing/OfflineCertificate.h"
 #include "Licensing/OfflinePublicKey.h"
+#include "Licensing/Polar.h"
 #include "Licensing/Trial.h"
 #include "Misc/Utilities.h"
 
@@ -82,22 +82,17 @@ static void installOfflineToken(const Licensing::CertificateFields& fields, int 
 Licensing::OfflineLicense::OfflineLicense() : m_activated(false)
 {
   static auto& machineId    = MachineID::instance();
-  static auto& lemonSqueezy = LemonSqueezy::instance();
+  static auto& lemonSqueezy = Polar::instance();
 
   m_simpleCrypt.setKey(machineId.machineSpecificKey());
   m_simpleCrypt.setIntegrityProtectionMode(SimpleCrypt::ProtectionHash);
 
-  connect(&lemonSqueezy,
-          &LemonSqueezy::activatedChanged,
-          this,
-          &OfflineLicense::onOnlineActivationChanged);
-
-  connect(this,
-          &OfflineLicense::activatedChanged,
-          &lemonSqueezy,
-          &LemonSqueezy::notifyEntitlementMaybeChanged);
   connect(
-    this, &OfflineLicense::activatedChanged, &lemonSqueezy, &LemonSqueezy::licenseDataChanged);
+    &lemonSqueezy, &Polar::activatedChanged, this, &OfflineLicense::onOnlineActivationChanged);
+
+  connect(
+    this, &OfflineLicense::activatedChanged, &lemonSqueezy, &Polar::notifyEntitlementMaybeChanged);
+  connect(this, &OfflineLicense::activatedChanged, &lemonSqueezy, &Polar::licenseDataChanged);
 
   readSettings();
 }
@@ -201,7 +196,7 @@ void Licensing::OfflineLicense::deactivate()
   if (answer != QMessageBox::Yes)
     return;
 
-  static auto& lemonSqueezy = LemonSqueezy::instance();
+  static auto& lemonSqueezy = Polar::instance();
   if (!lemonSqueezy.isOnlineActivated())
     CommercialToken::clearCurrent();
 
@@ -353,7 +348,7 @@ void Licensing::OfflineLicense::resetActivationState()
  * @brief Verifies a certificate and, on success, installs the token and persists it. The signal
  *        only fires when the effective state actually changed: a re-verification of an
  *        already-active certificate (onOnlineActivationChanged) would otherwise re-emit into
- *        LemonSqueezy::activatedChanged while the outer emission is still fanning out.
+ *        Polar::activatedChanged while the outer emission is still fanning out.
  */
 bool Licensing::OfflineLicense::applyCertificate(const QByteArray& framedCert, bool persist)
 {
@@ -379,7 +374,7 @@ bool Licensing::OfflineLicense::applyCertificate(const QByteArray& framedCert, b
   m_variantName = fields.variant;
   m_expiresAt   = QDateTime::fromSecsSinceEpoch(fields.expiresAt);
 
-  static auto& lemonSqueezy = LemonSqueezy::instance();
+  static auto& lemonSqueezy = Polar::instance();
   if (!lemonSqueezy.isOnlineActivated()) {
     const int days = qMax(0, static_cast<int>((fields.expiresAt - nowSecs) / 86400));
     installOfflineToken(fields, days);

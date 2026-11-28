@@ -26,9 +26,9 @@
 
 #include "API/CommandRegistry.h"
 #include "Core/Licensing/CommercialToken.h"
-#include "LemonSqueezy.h"
 #include "Misc/ProFeatureNotice.h"
 #include "Misc/Utilities.h"
+#include "Polar.h"
 #include "Trial.h"
 
 //--------------------------------------------------------------------------------------------------
@@ -38,18 +38,19 @@
 /**
  * @brief Installs this object as the process-wide Pro-intent handler and watches the entitlement
  *        funnel. Constructed by the composition root after the boot restore, GUI builds only: a
- *        headless root never constructs one, so gate refusals stay silent there. The server may
- *        have answered by then, so the first pass also picks up an expiry notice already due.
+ *        headless root never constructs one, so gate refusals stay silent there. Launch-time
+ *        licensing state belongs to the welcome dialog (spec 0128), so nothing is shown from here.
  */
-Licensing::TrialGate::TrialGate(Trial& trial, LemonSqueezy& lemonSqueezy, QObject* parent)
+Licensing::TrialGate::TrialGate(Trial& trial, Polar& lemonSqueezy, QObject* parent)
   : QObject(parent)
   , m_prompting(false)
   , m_registrationPending(false)
+  , m_sawActiveEntitlement(Core::License::activated())
   , m_trial(trial)
   , m_lemonSqueezy(lemonSqueezy)
 {
   connect(&m_lemonSqueezy,
-          &Licensing::LemonSqueezy::activatedChanged,
+          &Licensing::Polar::activatedChanged,
           this,
           &Licensing::TrialGate::onEntitlementChanged);
   connect(&m_trial,
@@ -66,8 +67,6 @@ Licensing::TrialGate::TrialGate(Trial& trial, LemonSqueezy& lemonSqueezy, QObjec
     [this](const QString& featureId, Core::License::ProFeatureRetry retry) {
       handleIntent(featureId, std::move(retry));
     });
-
-  QTimer::singleShot(0, this, &Licensing::TrialGate::onExpiryNoticeDue);
 }
 
 /**
@@ -170,13 +169,12 @@ void Licensing::TrialGate::offerTrial(const QString& featureId,
  */
 void Licensing::TrialGate::offerActivation(const QString& featureId)
 {
-  askActivationChoice(
-    tr("This feature requires Serial Studio Pro"),
-    tr("Your trial has ended. All free features remain fully functional; activate a "
-       "license or purchase one to use Pro features again.")
-      + Misc::ProFeatureNotice::contentDetail(featureId),
-    tr("Serial Studio Pro"),
-    QMessageBox::Yes);
+  askActivationChoice(tr("This feature requires Serial Studio Pro"),
+                      tr("Your trial has ended. Activate a license or purchase one to keep using "
+                         "Serial Studio Pro.")
+                        + Misc::ProFeatureNotice::contentDetail(featureId),
+                      tr("Serial Studio Pro"),
+                      QMessageBox::Yes);
 
   if (!m_registrationPending)
     m_pendingRetry = {};
@@ -217,19 +215,20 @@ void Licensing::TrialGate::askActivationChoice(const QString& text,
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Tells the user the trial ended, with the way to buy on the same box, once per app
- *        version. Queued so the modal loop never runs under a reply handler or the rollover timer
- *        (K13). While another prompt is up the notice stays unclaimed for a later pass. QObject::tr
- *        keeps these strings in the context their translations already live in.
+ * @brief Tells the user a trial that was running in this session ended, with the way to buy on
+ *        the same box, once per app version; a trial already over at launch is the welcome
+ *        dialog's to announce (spec 0128). Queued so the modal loop never runs under a reply
+ *        handler or the rollover timer (K13); while another prompt is up it stays unclaimed.
  */
 void Licensing::TrialGate::onExpiryNoticeDue()
 {
-  if (m_prompting || !m_trial.claimExpiryNotice())
+  if (m_prompting || !m_sawActiveEntitlement || !m_trial.claimExpiryNotice())
     return;
 
   askActivationChoice(QObject::tr("Your Serial Studio Pro trial has expired"),
-                      QObject::tr("Pro features are locked until a license is activated. All free "
-                                  "features remain fully functional, with no time limit."),
+                      QObject::tr("New device connections and Pro features are locked until a "
+                                  "license is activated. A session that is already connected "
+                                  "keeps running."),
                       QObject::tr("Trial Expired"),
                       QMessageBox::No);
 }
@@ -244,7 +243,8 @@ void Licensing::TrialGate::onEntitlementChanged()
   if (!Licensing::CommercialToken::current().isValid())
     return;
 
-  m_registrationPending = false;
+  m_sawActiveEntitlement = true;
+  m_registrationPending  = false;
   if (!m_pendingRetry)
     return;
 

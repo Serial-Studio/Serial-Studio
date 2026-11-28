@@ -4,7 +4,7 @@ You have a CAN adapter plugged into a car, a motor controller or a pair of board
 
 This driver needs a CAN adapter (or a CAN-capable board with a transceiver) and a live bus. An Arduino or ESP32 that only calls `Serial.println` is a UART device, not a CAN one: use the [UART driver](Drivers-UART.md) for that.
 
-The CAN Bus driver is a Pro feature. On the free edition, the first Pro feature you use shows a Yes/No prompt offering a trial (needs an internet connection); see [Pro vs Free](Pro-vs-Free.md).
+The CAN Bus driver is a Pro feature. The official build runs it with a license or during the 14-day trial that starts at first launch; see [Pro vs Free](Pro-vs-Free.md).
 
 ## Quick start
 

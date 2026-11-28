@@ -8,10 +8,10 @@ An Arduino or ESP32 on a USB cable shows up as a serial port and uses the free *
 
 Serial Studio comes in two forms:
 
-- **Official binary.** The installer from [serial-studio.com](https://serial-studio.com) and GitHub releases. It runs without a license, and the free features work with no time limit. Without a license it is for personal, educational, and open-source use; commercial use needs a Pro license. Pro features are built in and unlock with a license or the 14-day trial (see [Pricing](#pricing)).
+- **Official binary.** The installer from [serial-studio.com](https://serial-studio.com) and GitHub releases. It starts with a 14-day trial of every feature and needs a Pro license after that (see [Pricing](#pricing)). The trial is for evaluation; commercial use needs a Pro license.
 - **GPL build.** Compiled from source under the GPLv3. It contains the free feature set only and has no restriction on commercial use.
 
-The **Free** column in the tables below applies to both: the official binary without a license, and a GPL build.
+The **Free** column in the tables below is what a GPL build contains. The official binary has everything in both columns, during the trial and with a license.
 
 ## Quick summary
 
@@ -286,11 +286,12 @@ Larger deployments or a purchase order: contact alex@serial-studio.com for a quo
 ### Free trial
 
 - The trial exists only in the official binary, not in a GPL build.
-- The official binary offers the 14-day trial the first time a Pro feature is used, with a Yes/No question. Adding a dataset transform or connecting an MQTT source are examples. Nothing starts at installation or at launch.
-- All Pro features are unlocked during the trial. No credit card is required.
+- The official binary shows a welcome dialog at first launch with **Start Trial**, **Activate** and **Upgrade Now**. Closing it without choosing quits Serial Studio.
+- All features are unlocked during the trial. No credit card is required.
+- While the trial runs, each launch shows the days remaining; a switch on that dialog silences it until the last day.
 - Starting the trial needs an internet connection, to register it on the machine.
 - One trial per version, per hardware; reinstalling does not reset it. A new Serial Studio release allows a new trial.
-- After expiry, Pro features lock and the free features keep working. A message reports the expiry once per release; after that the console welcome text carries the line `Pro trial expired. Free features remain fully functional.`, and using a Pro feature shows a prompt with **Activate License** and **Get Serial Studio Pro** buttons.
+- After expiry, every launch shows the expired dialog with **Upgrade Now**, **Activate** and **Open in Limited Mode**. In limited mode the toolbar shows **Activate** in place of **Connect**, no device connects, and the console welcome text carries the line `Pro trial expired. Activate a license to connect to a device.` Playback of recorded files and the Project Editor stay available.
 - Opening any Historian `.db` file, or replaying a session from one, needs a license or an active trial. After expiry the files stay standard SQLite and remain readable with any SQLite tool.
 
 ## Upgrading from Free to Pro
@@ -329,11 +330,11 @@ See [Earn a Pro License by Contributing](Earn-Pro-License.md)
 
 ### Can I use the free version commercially if I compile from source?
 
-Yes. A build compiled from source with GPL modules only is GPLv3 software, and the GPLv3 permits commercial use. It excludes the Pro features. Those exist only in the official binary, which offers the 14-day trial; a GPL build cannot start it.
+Yes. A build compiled from source with GPL modules only is GPLv3 software, and the GPLv3 permits commercial use. It excludes the Pro features. Those exist only in the official binary, which starts with the 14-day trial; a GPL build cannot start it.
 
 ### What happens if my trial expires?
 
-Pro features lock and the free features keep working with no time limit; the details are under [Free trial](#free-trial). To continue with Pro, buy a license. To stay on the free features, do nothing. A new Serial Studio release allows a new 14-day trial.
+The official binary opens in limited mode and stops connecting to devices; the details are under [Free trial](#free-trial). To continue, buy a license. To stay on the free features, compile the GPL build from source. A new Serial Studio release allows a new 14-day trial.
 
 ### Can I transfer my Pro license to another computer?
 
@@ -349,7 +350,7 @@ Yes. All software updates are free for Pro license holders.
 
 ### Can I try Pro before buying?
 
-Yes. Download the official binary and use any Pro feature: Serial Studio asks whether to start the 14-day trial. Starting it needs an internet connection. No account and no credit card are required.
+Yes. Download the official binary and click **Start Trial** in the welcome dialog. Starting it needs an internet connection. No account and no credit card are required.
 
 ### What if I need more licenses for my team?
 
@@ -365,7 +366,7 @@ Yes, after the first online activation. See [Offline use](#offline-use) for the 
 
 ### What payment methods are accepted?
 
-Credit card, PayPal, and other methods. Payments go through Lemon Squeezy.
+Credit and debit cards, Apple Pay, Google Pay and other methods. Payments go through Polar.
 
 ### Can I get a refund?
 

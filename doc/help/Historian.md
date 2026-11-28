@@ -4,7 +4,7 @@ You ran a test bench for a week and now want to look at Tuesday's run again. The
 
 You can browse, tag, annotate, export to CSV and replay any session through the dashboard. After a run, open **Historian**, pick the session and press **Replay**.
 
-The Historian is a Pro feature. The first Pro feature you use makes Serial Studio offer the trial with a Yes/No prompt (it needs an internet connection); the trial never starts on its own. After a license or trial ends, Serial Studio stops opening the database. The file stays a standard SQLite database that any SQLite tool can read.
+The Historian is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. After a license or trial ends, Serial Studio stops opening the database. The file stays a standard SQLite database that any SQLite tool can read.
 
 ## Turning recording on
 

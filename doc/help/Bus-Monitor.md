@@ -11,7 +11,7 @@ The bus monitor is a panel in the console. It has two modes:
 | **Messages** | Every send and every received burst of bytes, with its time, direction and length |
 | **Modbus RTU** | Every Modbus RTU frame on the line, labelled master or slave, with request and response paired and faults diagnosed |
 
-The bus monitor is a Serial Studio Pro feature. Its **Bus Monitor** button appears in the console toolbar when a license or the trial is active; without a license, the first use of a Pro feature offers a trial through a Yes/No prompt (it needs an internet connection). See [Pro vs Free](Pro-vs-Free.md).
+The bus monitor is a Serial Studio Pro feature. Its **Bus Monitor** button appears in the console toolbar when a license or the trial is active. See [Pro vs Free](Pro-vs-Free.md).
 
 It needs no project and works in Console Only, Quick Plot and Project File mode, on any connection the console shows. It only reads: nothing it does transmits. With several devices connected it follows the device selected in the console.
 

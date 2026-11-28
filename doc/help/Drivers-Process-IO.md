@@ -2,7 +2,7 @@
 
 You have a Python script, a command-line tool or another program that prints your readings, and no built-in driver fits it. Process I/O runs that program and reads what it prints, as if the bytes had arrived from a serial port. If your Arduino or ESP32 sits on a USB serial port, use the [UART driver](Drivers-UART.md) instead.
 
-Process I/O is a Pro feature. Without an active license or trial the driver is unavailable. The first time you use a Pro feature, Serial Studio asks Yes or No whether to start a trial; registering the trial needs an internet connection. See [Pro vs Free](Pro-vs-Free.md).
+Process I/O is a Pro feature. Without an active license or trial the driver is unavailable. The 14-day trial starts at first launch of the official build. See [Pro vs Free](Pro-vs-Free.md).
 
 In the Setup pane, choose the Process I/O driver, then set **Mode**:
 

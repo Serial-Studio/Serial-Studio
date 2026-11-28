@@ -17,7 +17,7 @@ MDF4 export (Pro) is the **MDF4 Recording** switch under **Data Export** in the 
 3. Let data flow, then disconnect.
 4. Open the MDF4 folder described in [File location](#file-location) and find the `.mf4` file.
 
-The switch is greyed out in Console Only mode. Without a Pro license no file is created: the first time you switch it on, Serial Studio offers the 14-day trial (a Yes/No prompt; registering the trial needs an internet connection), and after the trial expires the prompt offers activation or purchase instead. See [Pro vs Free Features](Pro-vs-Free.md). The setting is remembered between runs.
+The switch is greyed out in Console Only mode. Without a Pro license or the running 14-day trial no file is created: after the trial expires, switching it on offers activation or purchase. See [Pro vs Free Features](Pro-vs-Free.md). The setting is remembered between runs.
 
 ### File location
 

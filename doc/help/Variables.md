@@ -16,7 +16,7 @@ end
 
 You create the table and the variable in the Project Editor ([steps below](#defining-tables-in-the-project-editor)), then paste the function into a dataset's transform. Variables are what transforms share: project-wide constants (calibration factors, thresholds) and values that flow between transforms, within a frame or across frames (running filters, integrators, latched state).
 
-**Edition.** Creating, duplicating or importing a table, and adding a variable, need a Pro license or an active trial. So does connecting with a project that defines a table. The first time you use a Pro feature without a license, Serial Studio asks whether to start the Pro trial (it needs an internet connection to register); declining leaves the feature locked, and once a trial has ended the prompt offers activation or purchase instead. Deleting the table is free and lets the project connect again. See [Pro vs Free](Pro-vs-Free.md#dataset-transforms-variables-and-custom-workspaces).
+**Edition.** Creating, duplicating or importing a table, and adding a variable, need a Pro license or an active trial. So does connecting with a project that defines a table. Once a trial has ended, these gestures offer activation or purchase instead. Deleting the table is free and lets the project connect again. See [Pro vs Free](Pro-vs-Free.md#dataset-transforms-variables-and-custom-workspaces).
 
 ## Defining tables in the Project Editor
 

@@ -1676,6 +1676,20 @@ ss_add_unit_test(tst_license_state
 )
 
 #
+# Contract of the Polar reply translation (spec 0129): which replies cost a license, which send the
+# question to Lemon Squeezy, and the document the rule chain is handed. Commercial source, so the
+# suite exists only in a Pro configure.
+#
+if(BUILD_COMMERCIAL)
+  ss_add_unit_test(tst_polar_license
+    SOURCES tst_polar_license.cpp
+            ${SS_APP_SRC}/Licensing/PolarLicense.cpp
+    LIBS    Qt6::Core
+  )
+  target_include_directories(tst_polar_license PRIVATE ${SS_APP_SRC})
+endif()
+
+#
 # Contract of the Pro-content rule the connect gate reads (spec 0094): which project content
 # needs an entitlement to run, and which does not.
 #

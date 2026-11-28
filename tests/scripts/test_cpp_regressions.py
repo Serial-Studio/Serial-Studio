@@ -645,7 +645,7 @@ def test_license_storage_uses_simplecrypt_qsettings_not_keystore():
     decision is reversed.
     """
     trial = _read("app/src/Licensing/Trial.cpp")
-    lemon = _read("app/src/Licensing/LemonSqueezy.cpp")
+    lemon = _read("app/src/Licensing/Polar.cpp")
 
     # The reverted keystore class is gone for good.
     assert not (
@@ -654,7 +654,7 @@ def test_license_storage_uses_simplecrypt_qsettings_not_keystore():
     assert not (ROOT / "app/src/Licensing/SecretStorage.h").exists()
 
     # Neither licensing path may reach for the OS keystore.
-    for name, text in (("Trial.cpp", trial), ("LemonSqueezy.cpp", lemon)):
+    for name, text in (("Trial.cpp", trial), ("Polar.cpp", lemon)):
         assert "SecretStore" not in text, f"{name} must not use the OS keystore"
         assert "SecretStorage" not in text, f"{name} must not use SecretStorage"
 
@@ -2000,7 +2000,7 @@ def test_cli_license_commands_wait_on_the_request_verdict():
     retire when: test_cli_licensing.py gains a stub endpoint that refuses a deactivation
     and asserts the license survives.
     """
-    lemon = _read("app/src/Licensing/LemonSqueezy.cpp")
+    lemon = _read("app/src/Licensing/Polar.cpp")
     deactivation = lemon.split("readDeactivationResponse(const QByteArray& data)", 1)[1]
     deactivation = deactivation.split("\n}", 1)[0]
     refusal = deactivation.split("if (!deactivated)", 1)[1].split("return;", 1)[0]
@@ -2038,7 +2038,7 @@ def test_reply_handlers_do_not_open_modal_dialogs():
     outside the licensing handlers.
     """
     for path in (
-        "app/src/Licensing/LemonSqueezy.cpp",
+        "app/src/Licensing/Polar.cpp",
         "app/src/Licensing/Trial.cpp",
     ):
         text = _read(path)

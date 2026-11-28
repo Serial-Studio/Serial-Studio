@@ -23,7 +23,7 @@ To make the button, create an action with these fields in the Project Editor:
 
 The **Reset Device** button sits in a strip above the dashboard widgets and becomes clickable once you connect. Clicking it sends the four bytes `52 53 54 0A` (the letters R, S, T, then a newline) and saves you typing `RST` and Enter on every reset. The steps are under [Creating an action](#creating-an-action).
 
-Actions are available in the free edition. They belong to a project file, so open or create a project first (see [Project Editor](Project-Editor.md)). For continuous controls such as sliders and knobs, or for custom JavaScript transmit functions, see [Output Controls](Output-Controls.md): a Pro feature, and the first use offers a free trial (internet needed to register).
+Actions are available in the free edition. They belong to a project file, so open or create a project first (see [Project Editor](Project-Editor.md)). For continuous controls such as sliders and knobs, or for custom JavaScript transmit functions, see [Output Controls](Output-Controls.md): a Pro feature, available with a license or during the 14-day trial.
 
 ## Creating an action
 
@@ -143,6 +143,6 @@ Send a binary packet as soon as the device connects. The bytes come from your de
 
 ## See also
 
-- [Output Controls](Output-Controls.md): interactive dashboard controls (button, slider, toggle, text field, knob) with custom JavaScript transmit functions; a Pro feature, and the first use offers a free trial.
+- [Output Controls](Output-Controls.md): interactive dashboard controls (button, slider, toggle, text field, knob) with custom JavaScript transmit functions; a Pro feature, available with a license or during the 14-day trial.
 - [Control Loop (setup / loop)](Control-Loop.md): automates a connected device with `setup()`/`loop()` scripts; the automated counterpart to a manual Action.
 - [Project Editor](Project-Editor.md): full guide to creating and configuring projects.

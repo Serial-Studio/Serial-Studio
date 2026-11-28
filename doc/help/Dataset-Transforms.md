@@ -12,7 +12,7 @@ You paste it into the **Transform** dialog of a dataset in the Project Editor (s
 
 A dataset transform can be written in **Lua**, **JavaScript**, or **Expression**, a single arithmetic formula such as `v * 0.01 + 273.15` with no function around it. If you are unsure, pick Expression for scaling and clamping and Lua for anything with memory (filters, counters). Lua and JavaScript transforms use a `transform(value)` function; Expression transforms are covered in [Expression transforms](#expression-transforms).
 
-Dataset transforms of all three languages are a **Pro feature**. Opening the transform editor needs a license or an active trial, and so does connecting with a project that contains a transform. The first time you use one without either, Serial Studio asks in a Yes/No box whether to start the free 14-day trial. Nothing starts automatically, and registering the trial needs an internet connection. See [Pro vs Free](Pro-vs-Free.md).
+Dataset transforms of all three languages are a **Pro feature**. Opening the transform editor needs a license or an active trial, and so does connecting with a project that contains a transform. The 14-day trial starts at first launch of the official build. See [Pro vs Free](Pro-vs-Free.md).
 
 To run a project without a license, right-click the dataset in the Project Editor and choose **Remove Transform**. Removing is always free and can be undone.
 

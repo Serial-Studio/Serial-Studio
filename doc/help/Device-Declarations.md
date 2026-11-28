@@ -33,7 +33,7 @@ In Serial Studio:
 
 A GPS Map widget appears. `graph(false)` leaves out the per-channel plots, so only the map shows.
 
-Declarations are free and work in Quick Plot mode. Project File mode offers them without applying them (see [Adopting a Declaration](#adopting-a-declaration)). Declared controls need Pro, because the Output Panel they generate is a [Pro feature](Output-Controls.md). Serial Studio offers the 14-day Pro trial in a Yes/No prompt the first time you use a Pro feature; registering it needs an internet connection. See [Pro vs Free](Pro-vs-Free.md).
+Declarations are free and work in Quick Plot mode. Project File mode offers them without applying them (see [Adopting a Declaration](#adopting-a-declaration)). Declared controls need Pro, because the Output Panel they generate is a [Pro feature](Output-Controls.md). The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 The library is MIT licensed, so it can be embedded in closed firmware, and lives in the `firmware/` directory of the Serial Studio repository. Releases up to 4.2.1 do not understand declarations: they rebuild the dashboard on any text line. Use a later release. A device that declares nothing is a plain Quick Plot stream, exactly as before.
 

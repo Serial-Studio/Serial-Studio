@@ -6,17 +6,13 @@ Serial Studio is maintained by one person, with no company or venture capital be
 
 ### Buy a Pro license
 
-An Arduino or ESP32 printing values over USB with `Serial.println` works in the free features: connection, plots, dashboard, CSV export. The official Serial Studio download runs without a license, and those features have no time limit for personal, educational, and open-source use.
+An Arduino or ESP32 printing values over USB with `Serial.println` works in the free features: connection, plots, dashboard, CSV export. The official Serial Studio download runs them during its 14-day trial and with a license; the GPL build compiled from source keeps them free with no time limit.
 
 Commercial use of the official download needs a Pro license. A build compiled from source under the GPLv3 has no such restriction, but contains only the free features. Pro features are built into the official download and include other protocols such as MQTT, Modbus and CAN Bus, MDF4 export, and the 3D Plot widget (the full list is in [Pro vs Free](Pro-vs-Free.md)).
 
-To try Pro first, use any Pro feature. Serial Studio asks "Start your free 14-day Serial Studio Pro trial?" (Yes or No) and needs an internet connection to register it. After the trial ends, the same prompt offers activation or purchase.
+To try Pro first, start the 14-day trial from the welcome dialog the official download shows at first launch. The trial unlocks every feature and needs an internet connection to register it. After the trial ends, the same dialog offers activation or purchase.
 
-Buy a license in the store at <https://store.serial-studio.com/>. To activate a key in the official download, open the **About** dialog, click **Manage License**, paste the key into **License Key** and click **Activate**. On a machine with no internet, click **Activate Offline…** instead; see [Offline Activation](Offline-Activation.md). **Manage License** is hidden in a GPL source build and in runtime mode. If you use Serial Studio at work, your purchasing or IT department can handle the order.
-
-### Become an affiliate
-
-If you write or make videos about embedded tools, you can earn a commission on each Serial Studio sale you refer. Sales run through Lemon Squeezy, which tracks affiliate referrals. Commission rates and the application steps are in [Become an Affiliate](Become-an-Affiliate.md). Apply at <https://store.serial-studio.com/affiliates>.
+Buy a license in the store at <https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR>. To activate a key in the official download, open the **About** dialog, click **Manage License**, paste the key into **License Key** and click **Activate**. On a machine with no internet, click **Activate Offline…** instead; see [Offline Activation](Offline-Activation.md). **Manage License** is hidden in a GPL source build and in runtime mode. If you use Serial Studio at work, your purchasing or IT department can handle the order.
 
 ### Donate
 

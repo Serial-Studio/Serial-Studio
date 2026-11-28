@@ -4,11 +4,11 @@ If your board prints with `Serial.println` over a USB cable, you do not need thi
 
 Raw USB is for the rest: a logic analyzer, an oscilloscope or a data-acquisition board whose datasheet says "uses bulk endpoint 0x81" and that never shows up as a COM port. Serial Studio opens such a device through **libusb** and reads the endpoint you pick.
 
-Raw USB is a Pro feature (see [Pro vs Free](Pro-vs-Free.md)). The first time you use a Pro feature, Serial Studio offers the Pro trial with a Yes/No prompt; registering the trial needs an internet connection.
+Raw USB is a Pro feature (see [Pro vs Free](Pro-vs-Free.md)). The official build runs Pro features with a license or during the 14-day trial that starts at first launch.
 
 ## Raw USB setup (Pro)
 
-Raw USB needs Pro. On first use Serial Studio offers the Pro trial (Yes/No, needs internet); answering No leaves the feature locked, and after the trial ends it offers activation or purchase instead.
+Raw USB needs a Pro license or the running 14-day trial; once the trial has ended, selecting it offers activation or purchase.
 
 In the **Setup Panel**, select **USB Device** from the Connection dropdown. The default path takes four steps:
 

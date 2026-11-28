@@ -28,7 +28,7 @@ function transform(value) {
 
 Each call adds a row to the Notification Log on the dashboard and, if you opt in, raises an OS desktop notification. Open the log from **Start menu > Tools > Notifications** on the dashboard (see [The Notification Log widget](#the-notification-log-widget)).
 
-Notifications are a Pro feature. The first time you use a Pro feature, Serial Studio offers a 14-day trial with a Yes/No prompt (it needs an internet connection); after the trial expires, the prompt offers activation or purchase instead. See [Pro vs Free Features](Pro-vs-Free.md). Without an active Pro license, a JavaScript transform throws an error and a Lua one silently does nothing; details in [Rules and limits](#rules-and-limits).
+Notifications are a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free Features](Pro-vs-Free.md). Without an active Pro license, a JavaScript transform throws an error and a Lua one silently does nothing; details in [Rules and limits](#rules-and-limits).
 
 ## Overview
 

@@ -2,7 +2,7 @@
 
 Your board shows up as a gamepad, a custom HID device or a USB sensor, not as a COM port? Use this driver. A board that prints with `Serial.println` shows up as a COM port (or `/dev/ttyACM0`): use the [UART driver](Drivers-UART.md) instead.
 
-HID is a Pro feature. The first time you use a Pro feature, Serial Studio offers the 14-day trial in a Yes/No prompt (it needs an internet connection). After the trial ends, the prompt offers activation or purchase instead. See [Pro vs Free](Pro-vs-Free.md).
+HID is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Connect a HID device
 

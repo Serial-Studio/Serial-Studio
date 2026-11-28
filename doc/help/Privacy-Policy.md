@@ -5,7 +5,7 @@ Last updated: June 28, 2026
 This policy describes how the Serial Studio desktop application handles your
 data. It covers the application you install and run on your own computer. The
 Serial Studio website and online store (`serial-studio.com`,
-`store.serial-studio.com`) are operated separately and handle account and
+`buy.polar.sh`) are operated separately and handle account and
 purchase data under their own terms.
 
 ## Summary
@@ -56,14 +56,18 @@ Some features rely on third-party services. When you use them, data goes
 directly from your machine to that service, governed by that service's own
 privacy policy.
 
-### License activation (Lemon Squeezy)
+### License activation (Polar and Lemon Squeezy)
 
-Pro license activation, validation, and deactivation contact the Lemon Squeezy
-licensing API (`https://api.lemonsqueezy.com/v1/licenses/...`). The application
-sends your license key and a machine fingerprint. Lemon Squeezy is the payment
-processor and reseller for Serial Studio Pro; it holds the purchase
-information you provided at checkout (such as name, email, and payment
-details) under its own privacy policy at <https://www.lemonsqueezy.com/privacy>.
+Pro license activation, validation, and deactivation contact the Polar licensing
+API (`https://api.polar.sh/v1/customer-portal/license-keys/...`). The application
+sends your license key and a machine fingerprint. If Polar does not hold the
+key, because it was bought through Lemon Squeezy and has not been moved yet, the
+application sends the same two values to the Lemon Squeezy licensing API
+(`https://api.lemonsqueezy.com/v1/licenses/...`). Polar and Lemon Squeezy are
+the payment processors and resellers for Serial Studio Pro; each holds the
+purchase information you provided at its checkout (such as name, email, and
+payment details) under its own privacy policy, at
+<https://polar.sh/legal/privacy-policy> and <https://www.lemonsqueezy.com/privacy>.
 Once activated, your license metadata is cached locally in obfuscated form so
 the application can work offline for up to 30 days between checks.
 
@@ -147,9 +151,10 @@ contain sensitive data.
 - **Local data** is retained until you delete it. Removing project files,
   clearing the Historian database, deleting chat history, or removing a stored
   API key deletes that data from your machine.
-- **Purchase and license data** held by Lemon Squeezy is subject to its
-  retention practices and your rights under applicable law. Contact Lemon
-  Squeezy, or email us, to access or delete that data.
+- **Purchase and license data** held by Polar or Lemon Squeezy is subject to
+  that provider's retention practices and your rights under applicable law.
+  Contact the provider you bought from, or email us, to access or delete that
+  data.
 - **Trial records** held by Serial Studio consist of the machine fingerprint
   and trial timing described above. Email us to request deletion.
 

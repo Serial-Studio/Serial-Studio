@@ -120,4 +120,4 @@ The Socket API exposes the driver under `io.iec104.*`. Each command, with its pa
 
 ## Availability
 
-IEC 60870-5-104 is a Pro feature. The first time you use a Pro feature, Serial Studio offers a free trial with a Yes/No prompt; an internet connection is needed to register it. After the trial expires, the prompt offers activation or purchase instead, and a Pro license unlocks the driver. See [Pro vs Free](Pro-vs-Free.md). Builds compiled from source without the commercial modules do not include this driver, so the bus is unavailable.
+IEC 60870-5-104 is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md). Builds compiled from source without the commercial modules do not include this driver, so the bus is unavailable.

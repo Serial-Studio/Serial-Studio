@@ -46,7 +46,7 @@ Two plots appear, one per value. `Serial.println` ends each line with a newline,
 The core is open source, with two flavors:
 
 1. **GPL version (open source).** Built from source under GPL-3.0. Includes core features, but leaves out Pro modules like MQTT, Modbus, CAN Bus, 3D plotting, and the Waterfall widget. The GPL build never contains Pro modules; the official binary contains them but locks them without a license or trial. Pro features are proprietary even though their source is visible in the repo.
-2. **Official binary (proprietary).** Runs the free features without a license and with no time limit. Pro features unlock with a license, or with a 14-day trial that Serial Studio offers the first time you use one. A Yes/No prompt asks, and registering the trial needs an internet connection. Individual, team, and test-stand plans are available as monthly, yearly, or lifetime licenses; check current pricing at [serial-studio.com/pricing](https://serial-studio.com/pricing).
+2. **Official binary (proprietary).** Starts with a 14-day trial of every feature (registering it needs an internet connection) and needs a license after that. Individual, team, and test-stand plans are available as monthly, yearly, or lifetime licenses; check current pricing at [serial-studio.com/pricing](https://serial-studio.com/pricing).
 
 If you downloaded the installer from GitHub releases or serial-studio.com, you have the official binary. Pro features are proprietary, not open source. See the [License Agreement](License-Agreement.md) and [Free vs Pro](#free-vs-pro) for details.
 
@@ -482,7 +482,7 @@ Current packages bundle their own glibc and run on any distribution from the Deb
 
 ### What features are in Free vs Pro?
 
-Free means the unlicensed official binary and the GPL build; Pro means the official binary with a license or trial. Serial/UART, TCP/UDP, BLE, the standard widgets, Quick Plot, Project File mode, frame parsers and CSV export and playback are free. MQTT, Modbus, CAN Bus, OPC UA, S7, EtherNet/IP, IEC 104, audio, raw USB, HID, Process I/O, 3D, Waterfall, Image View, Canvas, output widgets, multi-device projects, dataset transforms, MDF4, the Historian and the AI Assistant are Pro. [Pro vs Free](Pro-vs-Free.md) holds the complete table and is the authoritative list.
+Free means the feature set of the GPL build; Pro means the official binary with a license or trial. Serial/UART, TCP/UDP, BLE, the standard widgets, Quick Plot, Project File mode, frame parsers and CSV export and playback are free. MQTT, Modbus, CAN Bus, OPC UA, S7, EtherNet/IP, IEC 104, audio, raw USB, HID, Process I/O, 3D, Waterfall, Image View, Canvas, output widgets, multi-device projects, dataset transforms, MDF4, the Historian and the AI Assistant are Pro. [Pro vs Free](Pro-vs-Free.md) holds the complete table and is the authoritative list.
 
 ### How much does Pro cost?
 
@@ -500,12 +500,12 @@ alex@serial-studio.com for a quote.
 
 ### Can I try Pro features before buying?
 
-Yes. The official binary runs the free features without a license. The first time you use a Pro feature, Serial Studio asks whether to start a 14-day trial with all Pro features enabled. Starting it needs an internet connection; it needs no account and no payment.
+Yes. The first time you open the official binary, a welcome dialog offers a 14-day trial with all Pro features enabled. Starting it needs an internet connection; it needs no account and no payment.
 
 After 14 days:
 
-- The next Pro feature opens a prompt that offers activation or purchase. Enter a license key to keep using Pro features.
-- Or keep using the free features, with no time limit (MQTT, 3D, and the other Pro features lock).
+- The welcome dialog offers **Upgrade Now** and **Activate** at every launch. Enter a license key to keep using Serial Studio Pro.
+- Without a license, the official binary opens in limited mode and does not connect to a device. The GPL build compiled from source keeps the free features with no time limit.
 
 ### I'm a student or educator. Is there a discount?
 

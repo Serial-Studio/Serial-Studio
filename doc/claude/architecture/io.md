@@ -89,13 +89,15 @@ The spec-0034 `IO::ConnectionFlows` layer and the hook family it drove (`support
 today is spec 0050's bare `HAL_Driver::openFinished(bool, reason)` verdict signal — a
 namesake of a removed 0034 hook, but a different, much smaller thing (see below).
 
-- **A connect the licensing state does not cover is refused first of all (specs 0092, 0094).**
-  `IO::EntitlementGate::refuseConnect()` runs at the top of `connectDevice()`, before
+- **A connect the licensing state does not cover is refused first of all (specs 0092, 0094,
+  0128).** `IO::EntitlementGate::refuseConnect()` runs at the top of `connectDevice()`, before
   `beginRequest()`, and names one of three reasons from `DeviceTableQuery::connectRefusal()`: a
   gated bus, a multi-source project, or Pro content (a dataset with non-blank transform code or
   a user table, counted by `SerialStudio::proContentSummary` over the project snapshot). It
   raises the Pro intent with the connect as its retry. The content reason applies in GPL builds
-  too; the other two are commercial-only. Never move the check into the frame pipeline: a
+  too; the other two are commercial-only. A commercial build with no entitlement adds a fourth,
+  `NoLicense` (`DeviceTableQuery::withoutLicense()`), so a connect nothing else refused is
+  refused too: free buses stopped connecting without a license or a running trial in 4.2.3. Never move the check into the frame pipeline: a
   project that runs without its transforms shows uncalibrated values. The gate also watches a
   running session: `observeContent()` (after every snapshot and mode change) ends an unentitled
   session whose content grows past what its connect admitted, and `refuseRecovery()` holds a
@@ -528,7 +530,7 @@ namesake of a removed 0034 hook, but a different, much smaller thing (see below)
   state on the callback thread; `~CANBus()` disarms the notifier via
   `clearHotplugNotifier()` so a late callback never touches a freed driver.
 - **`rebuildDevices()` reacts to real transitions only.** It is wired to
-  `LemonSqueezy::activatedChanged`, which since 2026-08-04 fires only when
+  `Polar::activatedChanged`, which since 2026-08-04 fires only when
   `CommercialToken` validity actually flipped (`notifyEntitlementMaybeChanged()`), and to the
   project structure/operation-mode signals. It coalesces reentrant triggers into one queued
   follow-up, and the connect/disconnect fan-outs iterate id snapshots because a close can spin

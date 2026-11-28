@@ -19,7 +19,7 @@ The sink writes the datasets of your project, so build the project first (see [P
 
 InfluxDB export is a Pro feature (see [Pro vs Free Features](Pro-vs-Free.md)). Without a license or an active trial, **Enabled** stays off, even if the project file was saved with it on.
 
-The first time you try to switch on **Enabled** (or any Pro feature), Serial Studio asks Yes or No whether to start the 14-day trial. The trial never starts on its own, and registering it needs an internet connection. After the trial ends, the prompt offers activation or purchase instead. An active trial unlocks the sink like a purchased license. A license that activates after the project has loaded switches the sink on without a reload.
+The sink works with a license or during the 14-day trial that starts at first launch; after the trial ends, switching on **Enabled** offers activation or purchase. An active trial unlocks the sink like a purchased license. A license that activates after the project has loaded switches the sink on without a reload.
 
 ## Where to configure it
 

@@ -24,6 +24,7 @@
 
 #include "Core/DataModel/Frame.h"
 #include "Core/DataModel/FrameSupport.h"
+#include "IO/ConnectionManager/DeviceTableQuery.h"
 
 /**
  * @brief Contract of the Pro-content rules the gate reads (spec 0094): only non-blank transform
@@ -45,6 +46,7 @@ private slots:
   void newCodeAuthors();
   void languageOrParamsChangeAuthors();
   void formatsAndLabelsAreFree();
+  void officialBuildNeedsALicenseToConnect();
 };
 
 /**
@@ -226,6 +228,22 @@ void TstProContent::formatsAndLabelsAreFree()
   relabelled.labels.push_back({2, QStringLiteral("Error")});
   relabelled.format = 1;
   QVERIFY(!SerialStudio::authorsTransform(labelled, relabelled));
+}
+
+/**
+ * @brief An official build with no entitlement refuses a connect nothing else refused (spec 0128)
+ *        and keeps a more specific reason when there is one; a GPL build adds no refusal.
+ */
+void TstProContent::officialBuildNeedsALicenseToConnect()
+{
+  using Refusal = IO::DeviceTableQuery::ConnectRefusal;
+
+  QCOMPARE(IO::DeviceTableQuery::withoutLicense(Refusal::None, true), Refusal::NoLicense);
+  QCOMPARE(IO::DeviceTableQuery::withoutLicense(Refusal::ProBus, true), Refusal::ProBus);
+  QCOMPARE(IO::DeviceTableQuery::withoutLicense(Refusal::MultiSource, true), Refusal::MultiSource);
+  QCOMPARE(IO::DeviceTableQuery::withoutLicense(Refusal::ProContent, true), Refusal::ProContent);
+  QCOMPARE(IO::DeviceTableQuery::withoutLicense(Refusal::None, false), Refusal::None);
+  QCOMPARE(IO::DeviceTableQuery::withoutLicense(Refusal::ProContent, false), Refusal::ProContent);
 }
 
 QTEST_GUILESS_MAIN(TstProContent)

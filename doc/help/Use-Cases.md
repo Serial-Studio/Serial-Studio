@@ -19,7 +19,7 @@ The setups below start from that same line and show what changes when the link, 
 
 ## Editions
 
-UART, TCP/UDP, Bluetooth LE, the three operation modes, the Project Editor, frame parsers and CSV export are free. MQTT, Modbus, CAN Bus, OPC UA, Audio, Raw USB, HID, Process I/O, multi-device projects, output controls, MDF4, dataset transforms, computed datasets, Variables and the 3D Plot, Waterfall, Image View and Canvas widgets need Pro; WebSocket, HTTP and the API Server are free. The complete list is in [Pro vs Free](Pro-vs-Free.md). The official binary offers a 14-day trial the first time you use a Pro feature, through a Yes/No prompt; registering the trial needs an internet connection. After it expires, the same prompt offers activation or purchase.
+UART, TCP/UDP, Bluetooth LE, the three operation modes, the Project Editor, frame parsers and CSV export are free. MQTT, Modbus, CAN Bus, OPC UA, Audio, Raw USB, HID, Process I/O, multi-device projects, output controls, MDF4, dataset transforms, computed datasets, Variables and the 3D Plot, Waterfall, Image View and Canvas widgets need Pro; WebSocket, HTTP and the API Server are free. The complete list is in [Pro vs Free](Pro-vs-Free.md). The official binary starts with a 14-day trial of everything on both lists; after it expires, it needs a license to connect to a device, and the free list describes the GPL build.
 
 ## Over serial (UART)
 

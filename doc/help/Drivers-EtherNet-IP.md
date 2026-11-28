@@ -4,7 +4,7 @@ A CompactLogix runs a conveyor, and its program has a tag called `MotorSpeed`. G
 
 The driver is for Rockwell/Allen-Bradley and Omron controllers on a network, not for boards that print over USB serial; for those use the [UART driver](Drivers-UART.md). It is read-only: it cannot change the machine, so connecting to a running line is safe.
 
-The EtherNet/IP driver is a Pro feature. The first time you use a Pro feature without a licence, Serial Studio offers the free [trial](Pro-vs-Free.md) in a Yes/No prompt (registering the trial needs an internet connection); after it ends the prompt offers activation or purchase. GPL builds, and builds configured with `SS_ENABLE_EIP=OFF`, contain no EtherNet/IP client.
+The EtherNet/IP driver is a Pro feature. The official build runs it with a license or during the 14-day [trial](Pro-vs-Free.md) that starts at first launch. GPL builds, and builds configured with `SS_ENABLE_EIP=OFF`, contain no EtherNet/IP client.
 
 ## Quick start
 

@@ -2,7 +2,7 @@
 
 Your ESP32 publishes a reading to an MQTT broker and you want it on a dashboard. Add a source with **Bus Type** set to **MQTT Subscriber**, enter the broker address and a topic filter, and Serial Studio treats each message like a line arriving on a serial port.
 
-MQTT Subscriber is a Pro feature. Serial Studio offers the 14-day trial with a Yes/No prompt the first time you use a Pro feature; registering the trial needs an internet connection. See [Pro vs Free Features](Pro-vs-Free.md). Without an active license or trial, Connect fails with the dialog "MQTT Feature Requires a Commercial License" and the source does not open. If the license lapses while connected, received messages are dropped and logged.
+MQTT Subscriber is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free Features](Pro-vs-Free.md). Without an active license or trial, Connect fails with the dialog "MQTT Feature Requires a Commercial License" and the source does not open. If the license lapses while connected, received messages are dropped and logged.
 
 New to MQTT? [MQTT Topics & Semantics](MQTT-Topics.md) explains brokers, topics and wildcards in five minutes.
 

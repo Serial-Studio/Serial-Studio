@@ -4,14 +4,14 @@ A PLC on the bench at 192.168.1.10 publishes `Plant.Line1.Filler.Level_pct`, and
 
 The driver connects to an OPC UA server, so you need one: a PLC, a gateway such as KEPServerEX or Ignition, or the [bundled simulator](#try-it-with-the-simulator). You do not write a parser or script: Serial Studio generates the project for you.
 
-OPC UA is a Pro feature. A Free install is offered the 14-day Pro trial the first time you use a Pro feature (a Yes/No prompt; registering the trial needs an internet connection, and after the trial ends the prompt offers activation or purchase instead). See [Pro vs Free](Pro-vs-Free.md).
+OPC UA is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Try it with the simulator
 
 The `OPC UA PLC Simulator` is a Python 3 server that models a bottling line. Its script, `opcua_plc_simulator.py`, lives in the Serial Studio GitHub repository under `examples/OPC UA PLC Simulator/`. Download that folder, or clone the repository. The **Examples** toolbar button fetches example projects, not this script.
 
 1. Install the server library and start the simulator: `pip install asyncua`, then `python "examples/OPC UA PLC Simulator/opcua_plc_simulator.py"`.
-2. In the **Device Setup** panel, set the **Connection** selector to **OPC UA**. On a Free install this shows the Pro trial prompt (Yes/No). Keep the endpoint `opc.tcp://127.0.0.1:4840` and press **Discover**.
+2. In the **Device Setup** panel, set the **Connection** selector to **OPC UA**. Keep the endpoint `opc.tcp://127.0.0.1:4840` and press **Discover**.
 3. Press **Browse Tags...**. In the dialog that opens, tick the `Plant` folder and press **OK**. Back in the panel, press **Generate Project**.
 4. Press **Connect** in the toolbar. The generated dashboard has one group per folder the ticked tags live in. `FaultySensor` is a tag the simulator makes fail on purpose: it holds its last good value while the simulator reports the fault.
 

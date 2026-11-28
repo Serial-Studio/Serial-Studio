@@ -2,7 +2,7 @@
 
 A water-level sensor prints one number, and no built-in widget draws a tank. The Canvas widget is a blank rectangle on the dashboard that a few lines of JavaScript fill in from your live values: a tank, a custom dial, a radar. If a built-in widget already shows your data, use that instead. The built-in templates need no coding; a custom drawing needs a little JavaScript.
 
-Canvas is a Pro widget (see [Pro vs Free](Pro-vs-Free.md)); the first use offers the free 14-day trial with a Yes/No prompt, and registering it needs an internet connection. In the free edition, a Canvas group falls back to a data grid. (Formerly the Painter widget; the project-file key stays `"painter"`.)
+Canvas is a Pro widget (see [Pro vs Free](Pro-vs-Free.md)), available with a license or during the 14-day trial that starts at first launch. Without either, a Canvas group falls back to a data grid. (Formerly the Painter widget; the project-file key stays `"painter"`.)
 
 A whole script, drawing one bar that follows the first value. `paint` runs on every screen refresh; `ctx` is the drawing surface, and `w` and `h` are the widget size in pixels.
 

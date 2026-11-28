@@ -248,7 +248,7 @@ Full contract, including the ctor-edge proof and the licensing consumer inventor
   `activatedChanged`.** The licensing block is the FIRST thing `instantiateCoreModules()` builds
   after Translator (spec 0042). `activatedChanged` fires only on real token-validity transitions.
   Anything baking `SerialStudio::activated()` into derived state at load time still needs a
-  `LemonSqueezy::activatedChanged` hook, or late/async activation ships fallback widgets
+  `Polar::activatedChanged` hook, or late/async activation ships fallback widgets
   (2026-07-09: Plot3D degraded to MultiPlot).
 
 ## Subsystem Contracts — Read Before Touching

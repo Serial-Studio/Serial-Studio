@@ -3,7 +3,7 @@
 The test rig sits behind a firewall that has never met a browser, so Serial
 Studio cannot check your Pro license online. You export a small file from that
 machine, trade it for a license file on any computer with a browser, and import
-the result. Nothing else touches the network. The Pro trial prompt cannot help
+the result. Nothing else touches the network. The 14-day trial cannot help
 here, because registering a trial needs the internet.
 
 Offline activation works only with lifetime and Test Stand licenses. Monthly and

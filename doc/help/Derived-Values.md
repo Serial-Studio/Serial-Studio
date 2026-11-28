@@ -18,7 +18,7 @@ v * 0.01 + 273.15
 
 If the value comes from one dataset, use a transform. If it comes from several, use a computed dataset. If it must be remembered between frames or shared, use Variables. If it depends on time, or the device has to be asked first, use the Control Loop. 
 
-A project that contains a transform or a Variables table needs a license or an active trial to connect. The first use of a Pro feature shows a Yes/No prompt that offers the trial (it needs an internet connection to register); answer No to keep working in the free edition. See [Pro vs Free](Pro-vs-Free.md).
+A project that contains a transform or a Variables table needs a license or an active trial to connect. The 14-day trial starts at first launch of the official build. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Value transform
 

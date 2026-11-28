@@ -6,7 +6,7 @@ Quick Plot is free and needs no project. Hover any button to see its tooltip. On
 
 Buttons marked **(Pro)** need a Serial Studio Pro license or an active trial.
 
-- **Official binary, no license:** Pro buttons stay visible, and using one offers the 14-day trial (or the activation prompt once the trial has expired).
+- **Official binary, trial expired:** **Activate** replaces **Connect**, Pro buttons stay visible, and using one shows the activation prompt.
 - **GPL build:** Pro buttons are hidden.
 
 ## The main window at a glance

@@ -48,7 +48,7 @@ File actions sit on the left; the rest of the toolbar is "add" buttons grouped b
 - **Dataset / Plot / FFT Plot / Gauge / Bar / Compass.** Add a dataset to the selected group, pre-configured for that widget. There is no Meter button; add a Dataset and set its **Widget** to Meter.
 - **Group / Image / Web View / Canvas / Table / Bar Panel / LED Panel / Multi-Plot / 3D Plot / Accelerometer / Gyroscope / GPS Map.** Add a group with the matching group widget (Image, Canvas, and 3D Plot are Pro). The **Table** button creates a group with the Data Grid group widget, and **Image** creates an Image View.
 
-The first time you use an item marked Pro, Serial Studio asks whether to start the free trial (Yes/No); registering the trial needs an internet connection. See [Pro vs Free](Pro-vs-Free.md).
+Items marked Pro work with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 Every button, with its icon, is listed in the [Toolbar & Button Reference](Toolbar-Reference.md#project-editor-toolbar).
 

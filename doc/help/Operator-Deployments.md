@@ -155,7 +155,7 @@ In Serial Studio Pro, a session opened from a `.ssdeploy` package is **sealed**:
 
 ## Licensing
 
-Generating a shortcut or exporting a package needs a Pro license. Without one, the first use of a Pro feature offers a trial through a Yes/No prompt; the trial never starts on its own, and accepting it needs an internet connection. Once the trial has expired, the prompt offers activation or purchase instead. If you decline the trial or it has expired, **Save** fails with "A Pro license is required to generate shortcuts."
+Generating a shortcut or exporting a package needs a Pro license or the running 14-day trial. Once the trial has expired, **Save** fails with "A Pro license is required to generate shortcuts."
 
 Opening a deployment is a separate matter: any official (Pro) build launches it, and the license matters only at connect time. A package without Pro content connects without a license. A package that uses Pro features asks for a license (or an accepted trial) when it connects. A GPL build cannot open either kind. Compare [Pro vs Free Features](Pro-vs-Free.md#operator-deployment-generation).
 

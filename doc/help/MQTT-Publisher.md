@@ -2,7 +2,7 @@
 
 Your ESP32 prints `21.4,43` over USB, and a Node-RED flow on another machine needs those numbers. The MQTT Publisher sends your device's data to an MQTT broker, a small server that relays messages to anything subscribed to a topic, so the second machine never talks to the device. It is the outbound side of Serial Studio's MQTT support; the [MQTT subscriber driver](Drivers-MQTT.md) is the inbound side. New to MQTT? [MQTT Topics & Semantics](MQTT-Topics.md) explains topics, QoS and retained messages in one page.
 
-MQTT Publisher is a Pro feature. The first time you use a Pro feature without a license, Serial Studio offers a trial with a Yes/No prompt (registering the trial needs an internet connection). Without a license or an active trial, nothing is published and **Test Connection** reports that a commercial license is required. After a trial expires, the prompt offers activation or purchase. See [Pro vs Free Features](Pro-vs-Free.md).
+MQTT Publisher is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. Without a license or an active trial, nothing is published and **Test Connection** reports that a commercial license is required. After a trial expires, the prompt offers activation or purchase. See [Pro vs Free Features](Pro-vs-Free.md).
 
 ## Publish your first frame
 
