@@ -662,7 +662,7 @@ PROTOCOL_NAMES = {
     "QCodeEditor",
     "mdflib",
     "QSimpleUpdater",
-    "LemonSqueezy",
+    "Polar",
     "SocketCAN",
     "PEAK-System",
     "Vector",

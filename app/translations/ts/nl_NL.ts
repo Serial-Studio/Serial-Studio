@@ -1322,22 +1322,22 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Zet de actieve Snelle Plotsessie om in een project dat u kunt bewerken</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="236"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="238"/>
         <source>A remote dashboard is attached. Detach it to connect a device.</source>
         <translation>Een extern dashboard is gekoppeld. Ontkoppel het om een apparaat aan te sluiten.</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="239"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="241"/>
         <source>A file is being played back. Close it to connect a device.</source>
         <translation>Een bestand wordt afgespeeld. Sluit het om een apparaat aan te sluiten.</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="242"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="244"/>
         <source>Select a device in Device Setup and complete its settings to connect.</source>
         <translation>Selecteer een apparaat in Apparaatinstellingen en voltooi de instellingen ervan om verbinding te maken.</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="244"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="246"/>
         <source>Connect or disconnect from the configured device</source>
         <translation>Verbind of verbreek verbinding met het geconfigureerde apparaat</translation>
     </message>
@@ -5012,6 +5012,166 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <source>Console</source>
         <translation>Console</translation>
     </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="161"/>
+        <source>CRC check failed</source>
+        <translation>CRC-controle mislukt</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="162"/>
+        <source>Incomplete frame</source>
+        <translation>Onvolledige frame</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="164"/>
+        <source>Slave %1 did not respond</source>
+        <translation>Slave %1 reageerde niet</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="165"/>
+        <source>Response does not match the request</source>
+        <translation>Respons komt niet overeen met het verzoek</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="166"/>
+        <source>Write response differs from the request</source>
+        <translation>Schrijfrespons verschilt van het verzoek</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="167"/>
+        <source>Byte count does not match the quantity</source>
+        <translation>Byteaantal komt niet overeen met de hoeveelheid</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="168"/>
+        <source>Undefined exception code</source>
+        <translation>Ongedefinieerde exceptioncode</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="169"/>
+        <source>Request parameters are out of range</source>
+        <translation>Verzoekparameters buiten bereik</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="170"/>
+        <source>Late response</source>
+        <translation>Vertraagde respons</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="171"/>
+        <source>Response without a request</source>
+        <translation>Respons zonder verzoek</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="172"/>
+        <source>Slave reported an exception</source>
+        <translation>Slave meldde een uitzondering</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="173"/>
+        <source>Unknown or custom function code</source>
+        <translation>Onbekende of aangepaste functiecode</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="174"/>
+        <source>Broadcast write, no response expected</source>
+        <translation>Broadcast-schrijven, geen respons verwacht</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="195"/>
+        <source>%1 (exception)</source>
+        <translation>%1 (uitzondering)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="199"/>
+        <source>Read Coils</source>
+        <translation>Coils Lezen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="201"/>
+        <source>Read Discrete Inputs</source>
+        <translation>Discrete Inputs Lezen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="203"/>
+        <source>Read Holding Registers</source>
+        <translation>Holding Registers Lezen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="205"/>
+        <source>Read Input Registers</source>
+        <translation>Input Registers Lezen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="207"/>
+        <source>Write Single Coil</source>
+        <translation>Enkele Coil Schrijven</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="209"/>
+        <source>Write Single Register</source>
+        <translation>Enkel Register Schrijven</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="211"/>
+        <source>Read Exception Status</source>
+        <translation>Uitzonderingsstatus Lezen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="213"/>
+        <source>Diagnostics</source>
+        <translation>Diagnostiek</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="215"/>
+        <source>Get Comm Event Counter</source>
+        <translation>Communicatie-evententeller Ophalen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="217"/>
+        <source>Write Multiple Coils</source>
+        <translation>Meerdere Spoelen Schrijven</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="219"/>
+        <source>Write Multiple Registers</source>
+        <translation>Meerdere Registers Schrijven</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="221"/>
+        <source>Report Server ID</source>
+        <translation>Server-ID Rapporteren</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="223"/>
+        <source>Mask Write Register</source>
+        <translation>Register Maskeren Schrijven</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="225"/>
+        <source>Read/Write Multiple Registers</source>
+        <translation>Meerdere Registers Lezen/schrijven</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="227"/>
+        <source>Function %1</source>
+        <translation>Functie %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="445"/>
+        <source>Unparsed data (%1 bytes)</source>
+        <translation>Niet-geparseerde gegevens (%1 bytes)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="452"/>
+        <source>Exception code 0x%1</source>
+        <translation>Uitzonderingscode 0x%1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="453"/>
+        <source>Exception code 0x%1 (%2)</source>
+        <translation>Uitzonderingscode 0x%1 (%2)</translation>
+    </message>
 </context>
 <context>
     <name>Console::AnnotationDecoder</name>
@@ -5095,59 +5255,151 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
 </context>
 <context>
+    <name>Console::AutoReply</name>
+    <message>
+        <location filename="../../../core/Ui/Console/AutoReply.cpp" line="454"/>
+        <source>Auto reply stopped: more than %1 replies in one second.</source>
+        <translation>Automatisch antwoord gestopt: meer dan %1 antwoorden in één seconde.</translation>
+    </message>
+</context>
+<context>
+    <name>Console::BusMonitor</name>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="135"/>
+        <source>Time</source>
+        <translation>Tijd</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="137"/>
+        <source>Role</source>
+        <translation>Rol</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="137"/>
+        <source>Direction</source>
+        <translation>Richting</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="139"/>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="190"/>
+        <source>Slave</source>
+        <translation>Slave</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="141"/>
+        <source>Function</source>
+        <translation>Functie</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="143"/>
+        <source>Length</source>
+        <translation>Lengte</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="145"/>
+        <source>Data Summary</source>
+        <translation>Gegevensoverzicht</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="147"/>
+        <source>CRC</source>
+        <translation>CRC</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="149"/>
+        <source>Diagnosis</source>
+        <translation>Diagnose</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="151"/>
+        <source>Raw Frame</source>
+        <translation>Raw Frame</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="188"/>
+        <source>Master</source>
+        <translation>Master</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="192"/>
+        <source>TX</source>
+        <translation>TX</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="194"/>
+        <source>RX</source>
+        <translation>RX</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="196"/>
+        <source>Unknown</source>
+        <translation>Onbekend</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="213"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="213"/>
+        <source>Failed</source>
+        <translation>Mislukt</translation>
+    </message>
+</context>
+<context>
     <name>Console::Handler</name>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="353"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="388"/>
         <source>ASCII</source>
         <translation>ASCII</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="354"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="389"/>
         <source>HEX</source>
         <translation>HEX</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="364"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="399"/>
         <source>No Line Ending</source>
         <translation>Geen Regeleindiging</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="365"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="400"/>
         <source>New Line</source>
         <translation>Nieuwe Regel</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="366"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="401"/>
         <source>Carriage Return</source>
         <translation>Carriage Return</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="367"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="402"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="377"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="412"/>
         <source>Text</source>
         <translation>Tekst</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="378"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="413"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="1295"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="1393"/>
         <source>[Connection Sequence]</source>
         <translation>[Verbindingsreeks]</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="409"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="444"/>
         <source>No Checksum</source>
         <translation>Geen Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="1219"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="1317"/>
         <source>Device %1</source>
         <translation>Apparaat %1</translation>
     </message>
@@ -5387,6 +5639,351 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
 </context>
 <context>
+    <name>ConsoleAutoReply</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Starts with</source>
+        <translation>Begint met</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Ends with</source>
+        <translation>Eindigt met</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Equals</source>
+        <translation>Gelijk Aan</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Contains</source>
+        <translation>Bevat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Pattern</source>
+        <translation>Patroon</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Regular expression</source>
+        <translation>Reguliere expressie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="120"/>
+        <source>When a received message matches a rule, its reply is sent to the same device. Text rules look at one line at a time. Hexadecimal rules look at the bytes received until the line goes quiet.</source>
+        <translation>Wanneer een ontvangen bericht overeenkomt met een regel, wordt het antwoord naar hetzelfde apparaat verzonden. Tekstregels kijken naar één regel tegelijk. Hexadecimale regels kijken naar de ontvangen bytes totdat de regel stil wordt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="129"/>
+        <source>%1 sent</source>
+        <translation>%1 verzonden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="141"/>
+        <source>Stop Replying</source>
+        <translation>Stop met Antwoorden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="141"/>
+        <source>Start Replying</source>
+        <translation>Start met Antwoorden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="146"/>
+        <source>Stop answering received messages</source>
+        <translation>Stop met het beantwoorden van ontvangen berichten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="147"/>
+        <source>Answer received messages with the enabled rules. Stops when the device disconnects.</source>
+        <translation>Beantwoord ontvangen berichten met de ingeschakelde regels. Stopt wanneer het apparaat wordt verbroken.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="172"/>
+        <source>When a message</source>
+        <translation>Wanneer een bericht</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="178"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="197"/>
+        <source>Hex</source>
+        <translation>Hex</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="186"/>
+        <source>This text or bytes</source>
+        <translation>Deze tekst of bytes</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="192"/>
+        <source>Send this reply</source>
+        <translation>Stuur dit antwoord</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="204"/>
+        <source>Line ending</source>
+        <translation>Regeleindiging</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="210"/>
+        <source>Checksum</source>
+        <translation>Checksum</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="352"/>
+        <source>Move up.</source>
+        <translation>Omhoog verplaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="371"/>
+        <source>Move down.</source>
+        <translation>Omlaag verplaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="390"/>
+        <source>Remove this rule.</source>
+        <translation>Verwijder deze regel.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="407"/>
+        <source>No rules yet. Add one, edit what it looks for and what it answers, then tick it.</source>
+        <translation>Nog geen regels. Voeg er een toe, bewerk waar deze naar zoekt en wat deze antwoordt, en vink deze vervolgens aan.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="422"/>
+        <source>Add Rule</source>
+        <translation>Regel Toevoegen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="428"/>
+        <source>Add a rule. New rules start unticked.</source>
+        <translation>Voeg een regel toe. Nieuwe regels zijn standaard uitgeschakeld.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
+        <source>Quiet time:</source>
+        <translation>Stille tijd:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
+        <source>Milliseconds without data that end a message for hexadecimal rules.</source>
+        <translation>Milliseconden zonder gegevens die een bericht voor hexadecimale regels beëindigen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="453"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleBusMonitor</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="65"/>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="65"/>
+        <source>%1 s</source>
+        <translation>%1 s</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="110"/>
+        <source>Messages</source>
+        <translation>Berichten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="110"/>
+        <source>Modbus RTU</source>
+        <translation>Modbus RTU</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="123"/>
+        <source>Resume</source>
+        <translation>Hervatten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="123"/>
+        <source>Pause</source>
+        <translation>Pauzeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="132"/>
+        <source>Clear</source>
+        <translation>Wissen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
+        <source>Response timeout:</source>
+        <translation>Antwoordtijdslimiet:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
+        <source>Quiet time:</source>
+        <translation>Stille tijd:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="185"/>
+        <source>Issues only</source>
+        <translation>Alleen problemen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="218"/>
+        <source>%1 messages, %2 errors, %3 warnings, every %4</source>
+        <translation>%1 berichten, %2 fouten, %3 waarschuwingen, elke %4</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="236"/>
+        <source>Table</source>
+        <translation>Tabel</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="242"/>
+        <source>Timeline</source>
+        <translation>Tijdlijn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="400"/>
+        <source>Waiting for Modbus RTU traffic on the connected line</source>
+        <translation>Wachten op Modbus RTU-verkeer op de verbonden lijn</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="401"/>
+        <source>Waiting for messages on the connected device</source>
+        <translation>Wachten op berichten op het verbonden apparaat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="425"/>
+        <source>Window: %1</source>
+        <translation>Venster: %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="433"/>
+        <source>Zoom In</source>
+        <translation>Inzoomen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="440"/>
+        <source>Zoom Out</source>
+        <translation>Uitzoomen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="511"/>
+        <source>Master (TX)</source>
+        <translation>Master (TX)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="511"/>
+        <source>TX</source>
+        <translation>TX</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="519"/>
+        <source>Slave (RX)</source>
+        <translation>Slave (RX)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="519"/>
+        <source>RX</source>
+        <translation>RX</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="550"/>
+        <source>Scroll to zoom. Hover a bar for its contents.</source>
+        <translation>Schuiven om in te zoomen. Beweeg over een balk voor de inhoud ervan.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="568"/>
+        <source>%1  %2  %3 bytes</source>
+        <translation>%1  %2  %3 bytes</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleHighlightRules</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="83"/>
+        <source>Choose Color</source>
+        <translation>Kleur Kiezen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
+        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>Elke regel kleurt een woord overal waar het in de console verschijnt. Alleen de weergave verandert: gekopieerde tekst en het consolelogboek blijven zoals ontvangen. Waar twee regels elkaar overlappen, wint degene hoger in de lijst.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
+        <source>Word</source>
+        <translation>Woord</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="157"/>
+        <source>Match case</source>
+        <translation>Hoofdlettergevoelig</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="164"/>
+        <source>Text</source>
+        <translation>Tekst</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="171"/>
+        <source>Fill</source>
+        <translation>Opvulling</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="178"/>
+        <source>Preview</source>
+        <translation>Voorbeeld</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="265"/>
+        <source>Click to choose the text color.</source>
+        <translation>Klik om de tekstkleur te kiezen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="279"/>
+        <source>Click to choose the fill color.</source>
+        <translation>Klik om de opvulkleur te kiezen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="312"/>
+        <source>Move up.</source>
+        <translation>Omhoog verplaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="331"/>
+        <source>Move down.</source>
+        <translation>Omlaag verplaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="350"/>
+        <source>Remove this rule.</source>
+        <translation>Deze regel verwijderen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
+        <source>No rules yet. Add one and type the word to colour.</source>
+        <translation>Nog geen regels. Voeg er een toe en typ het woord om in te kleuren.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="378"/>
+        <source>Add Rule</source>
+        <translation>Regel Toevoegen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="384"/>
+        <source>Add a rule, then change its word and colors.</source>
+        <translation>Voeg een regel toe en wijzig vervolgens het woord en de kleuren.</translation>
+    </message>
+</context>
+<context>
     <name>ConsoleSendLibrary</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="116"/>
@@ -5410,7 +6007,7 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="153"/>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="236"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="323"/>
         <source>Save as project action</source>
         <translation>Opslaan als projectactie</translation>
     </message>
@@ -5420,42 +6017,92 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Vastgezet</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="183"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="179"/>
+        <source>Sending the ticked pins in order…</source>
+        <translation>De aangevinkte pinnen in volgorde verzenden…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="180"/>
+        <source>Tick pins and set a delay in ms to send them as a list.</source>
+        <translation>Vink pinnen aan en stel een vertraging in ms in om ze als een lijst te verzenden.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="184"/>
+        <source>Run List</source>
+        <translation>Lijst Uitvoeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="187"/>
+        <source>Send every ticked pin once, in order</source>
+        <translation>Verzend elke aangevinkte pin eenmaal, in volgorde</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="192"/>
+        <source>Loop</source>
+        <translation>Lus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="195"/>
+        <source>Send the ticked pins in order and start over until stopped</source>
+        <translation>Verzend de aangevinkte pinnen in volgorde en begin opnieuw totdat gestopt</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="200"/>
+        <source>Stop</source>
+        <translation>Stop</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="204"/>
+        <source>Stop sending the list</source>
+        <translation>Stop met het verzenden van de lijst</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="234"/>
+        <source>Include this pin when the list is sent</source>
+        <translation>Deze pin opnemen wanneer de lijst wordt verzonden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="251"/>
         <source>Fill the send field and restore this pin's send settings</source>
         <translation>Vul het verzendveld in en herstel de verzendingsinstellingen van deze pin</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="196"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="264"/>
         <source>Pin name</source>
         <translation>Pinnaam</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="214"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="288"/>
+        <source>Milliseconds to wait before this pin is sent in a list</source>
+        <translation>Milliseconden wachten voordat deze pin in een lijst wordt verzonden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="301"/>
         <source>Move up</source>
         <translation>Omhoog verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="220"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="307"/>
         <source>Move down</source>
         <translation>Omlaag verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="228"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="315"/>
         <source>Rename pin</source>
         <translation>Pin hernoemen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="241"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="328"/>
         <source>Delete pin</source>
         <translation>Pin Verwijderen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="249"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="336"/>
         <source>Project Actions</source>
         <translation>Projectacties</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="263"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="350"/>
         <source>Trigger this project action</source>
         <translation>Deze projectactie Activeren</translation>
     </message>
@@ -6669,92 +7316,92 @@ v
 <context>
     <name>DataModel::FrameParserModel</name>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Plain text (UTF-8)</source>
         <translation>Platte tekst (UTF-8)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Hexadecimal</source>
         <translation>Hexadecimaal</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Base64</source>
         <translation>Base64</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Binary (raw bytes)</source>
         <translation>Binair (ruwe bytes)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="277"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="287"/>
         <source>End delimiter only</source>
         <translation>Alleen eindscheidingsteken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="278"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="288"/>
         <source>Start + end delimiters</source>
         <translation>Start- + eindscheidingstekens</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
         <source>Start delimiter only</source>
         <translation>Alleen startscheidingsteken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="280"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
         <source>No delimiters (whole chunk)</source>
         <translation>Geen scheidingstekens (hele chunk)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
         <source>Fixed length</source>
         <translation>Vaste lengte</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="292"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="302"/>
         <source>No Checksum</source>
         <translation>Geen Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="323"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="333"/>
         <source>Select Frame Parser Template</source>
         <translation>Selecteer Frame-parsersjabloon</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="324"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="334"/>
         <source>Choose a template to load:</source>
         <translation>Kies een sjabloon om te laden:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="509"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="650"/>
         <source>Invalid hexadecimal input.</source>
         <translation>Ongeldige hexadecimale invoer.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="547"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="688"/>
         <source>No template selected.</source>
         <translation>Geen sjabloon geselecteerd.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="578"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="719"/>
         <source>Dataset %1</source>
         <translation>Dataset %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="614"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="755"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>%1 frame(s) geëxtraheerd | %2 byte(s) verwerkt | %3 byte(s) gebufferd | %4 verwijderd</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="685"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="826"/>
         <source>Invalid JSON: %1</source>
         <translation>Ongeldige JSON: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="781"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="922"/>
         <source>Parameters</source>
         <translation>Parameters</translation>
     </message>
@@ -11371,6 +12018,124 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
     </message>
 </context>
 <context>
+    <name>FieldLayoutEditor</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="62"/>
+        <source>Unsigned</source>
+        <translation>Unsigned</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="62"/>
+        <source>Signed</source>
+        <translation>Getekend</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="63"/>
+        <source>Float 32</source>
+        <translation>Float 32</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="63"/>
+        <source>Float 64</source>
+        <translation>Float 64</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="64"/>
+        <source>Little endian</source>
+        <translation>Little endian</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="64"/>
+        <source>Big endian</source>
+        <translation>Big endian</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="184"/>
+        <source>Each row becomes one channel. Describe where the value sits in the frame and how its bits are read.</source>
+        <translation>Elke rij wordt één kanaal. Beschrijf waar de waarde in de frame zich bevindt en hoe de bits worden gelezen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="198"/>
+        <source>#</source>
+        <translation>#</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="204"/>
+        <source>Byte</source>
+        <translation>Byte</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="210"/>
+        <source>Bit</source>
+        <translation>Bit</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="216"/>
+        <source>Bits</source>
+        <translation>Bits</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="222"/>
+        <source>Type</source>
+        <translation>Type</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="228"/>
+        <source>Byte order</source>
+        <translation>Byteorder</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="234"/>
+        <source>Scale</source>
+        <translation>Schaal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="240"/>
+        <source>Offset</source>
+        <translation>Offset</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="247"/>
+        <source>Sample value</source>
+        <translation>Voorbeeldwaarde</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="403"/>
+        <source>Move up.</source>
+        <translation>Omhoog verplaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="425"/>
+        <source>Move down.</source>
+        <translation>Omlaag verplaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="448"/>
+        <source>Remove this field.</source>
+        <translation>Verwijder dit veld.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="471"/>
+        <source>Add Field</source>
+        <translation>Veld Toevoegen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="477"/>
+        <source>Add a field after the last one.</source>
+        <translation>Voeg een veld toe na de laatste.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
+        <source>Sample frame:</source>
+        <translation>Voorbeeldframe:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
+        <source>Paste a frame as hexadecimal bytes, for example A5 FF 85</source>
+        <translation>Plak een frame als hexadecimale bytes, bijvoorbeeld A5 FF 85</translation>
+    </message>
+</context>
+<context>
     <name>FileDropArea</name>
     <message>
         <location filename="../../qml/Widgets/FileDropArea.qml" line="135"/>
@@ -12363,82 +13128,82 @@ Voeg hierboven controller-tags toe om ze te pollen.</translation>
 <context>
     <name>IO::ConnectionManager</name>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>UART/COM</source>
         <translation>UART/COM</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>Network</source>
         <translation>Netwerk</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>Bluetooth LE</source>
         <translation>Bluetooth LE</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>Audio</source>
         <translation>Audio</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>CAN Bus</source>
         <translation>CAN-bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>USB Device</source>
         <translation>USB-apparaat</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>HID Device</source>
         <translation>HID-apparaat</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>Process</source>
         <translation>Proces</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>MQTT Subscriber</source>
         <translation>MQTT-abonnee</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="252"/>
         <source>EtherNet/IP</source>
         <translation>Ethernet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="252"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="879"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="880"/>
         <source>The device did not open</source>
         <translation>Het apparaat is niet geopend</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="658"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="659"/>
         <source>connection attempt failed</source>
         <translation>verbindingspoging mislukt</translation>
     </message>
@@ -15175,228 +15940,228 @@ Check that your user is in the 'plugdev' group or that a udev rule grants access
 <context>
     <name>IO::Drivers::UART</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="90"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="91"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="465"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="504"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="92"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="93"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="467"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="506"/>
         <source>None</source>
         <translation>Geen</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="423"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="806"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="425"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="808"/>
         <source>Select Port</source>
         <translation>Selecteer Poort</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="466"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="468"/>
         <source>Even</source>
         <translation>Even</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="467"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="469"/>
         <source>Odd</source>
         <translation>Oneven</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="468"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="470"/>
         <source>Space</source>
         <translation>Spatie</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="469"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="471"/>
         <source>Mark</source>
         <translation>Markering</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="505"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="507"/>
         <source>RTS/CTS</source>
         <translation>RTS/CTS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="506"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="508"/>
         <source>XON/XOFF</source>
         <translation>XON/XOFF</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="668"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="670"/>
         <source>"%1" is not a valid path</source>
         <translation>"%1" is geen geldig pad</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="669"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="671"/>
         <source>Please type another path to register a custom serial device</source>
         <translation>Voer een ander pad in om een aangepast serieel apparaat te registreren</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="925"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="927"/>
         <source>The specified device could not be found. Check the connection and try again.</source>
         <translation>Het opgegeven apparaat kon niet worden gevonden. Controleer de verbinding en probeer opnieuw.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="932"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="934"/>
         <source>An unknown error occurred. Check the device and try again.</source>
         <translation>Er is een onbekende fout opgetreden. Controleer het apparaat en probeer opnieuw.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="934"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="936"/>
         <source>The device is not open. Open the device before attempting this operation.</source>
         <translation>Het apparaat is niet geopend. Open het apparaat voordat u deze bewerking uitvoert.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="328"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="330"/>
         <source>Failed to connect to serial port "%1"</source>
         <translation>Kan geen verbinding maken met seriële poort "%1"</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="304"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="587"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="306"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="589"/>
         <source>Failed to set baud rate</source>
         <translation>Instellen baudrate mislukt</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="305"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="307"/>
         <source>Baud rate %1 rejected for port "%2": %3</source>
         <translation>Baudrate %1 geweigerd voor poort "%2": %3</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="588"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="590"/>
         <source>Baud rate %1 rejected: %2</source>
         <translation>Baudrate %1 geweigerd: %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="677"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="679"/>
         <source>Serial device not registered</source>
         <translation>Serieel apparaat niet geregistreerd</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="678"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="680"/>
         <source>"%1" is not a valid path; type another path to register a custom serial device.</source>
         <translation>"%1" is geen geldig pad; voer een ander pad in om een aangepast serieel apparaat te registreren.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="881"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="883"/>
         <source>Critical error on serial port "%1"</source>
         <translation>Kritieke fout op seriële poort "%1"</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="870"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="872"/>
         <source>Unknown error</source>
         <translation>Onbekende fout</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="924"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="926"/>
         <source>No error occurred.</source>
         <translation>Geen fout opgetreden.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="926"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="928"/>
         <source>Permission denied. Ensure the application has the necessary access rights to the device.</source>
         <translation>Toegang geweigerd. Zorg ervoor dat de applicatie de benodigde toegangsrechten tot het apparaat heeft.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="927"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="929"/>
         <source>Failed to open the device. It may already be in use or unavailable.</source>
         <translation>Openen van het apparaat mislukt. Het kan al in gebruik of niet beschikbaar zijn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="928"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="930"/>
         <source>An error occurred while writing data to the device.</source>
         <translation>Er is een fout opgetreden bij het schrijven van gegevens naar het apparaat.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="929"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="931"/>
         <source>An error occurred while reading data from the device.</source>
         <translation>Er is een fout opgetreden bij het lezen van gegevens van het apparaat.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="930"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="932"/>
         <source>A critical resource error occurred. The device may have been disconnected or is no longer accessible.</source>
         <translation>Er is een kritieke resourcefout opgetreden. Het apparaat kan losgekoppeld zijn of is niet langer toegankelijk.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="931"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="933"/>
         <source>The requested operation is not supported on this device.</source>
         <translation>De gevraagde bewerking wordt niet ondersteund op dit apparaat.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="933"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="935"/>
         <source>The operation timed out. The device may not be responding.</source>
         <translation>De bewerking is verlopen. Het apparaat reageert mogelijk niet.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1021"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1040"/>
         <source>BREAK release failed</source>
         <translation>BREAK-vrijgave mislukt</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1022"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1041"/>
         <source>The serial port refused to release the BREAK condition; disconnecting.</source>
         <translation>De seriële poort weigerde de BREAK-voorwaarde vrij te geven; verbreking van verbinding.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1128"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1147"/>
         <source>Hold RTS failed</source>
         <translation>RTS vasthouden mislukt</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1129"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1148"/>
         <source>The serial port refused to set RTS: %1</source>
         <translation>De seriële poort weigerde RTS in te stellen: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1160"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1179"/>
         <source>Completed, the device is ready</source>
         <translation>Voltooid, het apparaat is gereed</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1170"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1184"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1189"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1203"/>
         <source>Connection Sequence failed</source>
         <translation>Verbindingsreeks mislukt</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1277"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1296"/>
         <source>Serial Port</source>
         <translation>Seriële Poort</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1285"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1304"/>
         <source>Baud Rate</source>
         <translation>Baudrate</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1293"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1312"/>
         <source>Parity</source>
         <translation>Pariteit</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1301"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1320"/>
         <source>Data Bits</source>
         <translation>Databits</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1309"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1328"/>
         <source>Stop Bits</source>
         <translation>Stopbits</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1317"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1336"/>
         <source>Flow Control</source>
         <translation>Stroomregeling</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1325"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1344"/>
         <source>DTR</source>
         <translation>DTR</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1332"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1351"/>
         <source>Hold RTS</source>
         <translation>RTS Vasthouden</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1340"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1359"/>
         <source>Auto-Reconnect</source>
         <translation>Automatisch Opnieuw Verbinden</translation>
     </message>
@@ -16594,8 +17359,8 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="342"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="391"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
@@ -16606,14 +17371,14 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
         <source>Select All</source>
         <translation>Alles Selecteren</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="435"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
         <source>Product</source>
         <translation>Product</translation>
     </message>
@@ -16638,362 +17403,372 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
         <translation>Apparaatgebruik</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="306"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <source>Unlimited devices</source>
+        <translation>Onbeperkte apparaten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <source>Up to %1 devices</source>
+        <translation>Tot %1 apparaten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
         <source>%1 devices in use (Unlimited plan)</source>
         <translation>%1 apparaten in gebruik (Onbeperkt abonnement)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="307"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
         <source>%1 of %2 devices used</source>
         <translation>%1 van %2 apparaten gebruikt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="317"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="452"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
         <source>Device ID</source>
         <translation>Apparaat-ID</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="364"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
         <source>License Key</source>
         <translation>Licentiesleutel</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="442"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
         <source>Serial Studio %1 (Offline)</source>
         <translation>Serial Studio %1 (Offline)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="469"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
         <source>Expires</source>
         <translation>Verloopt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="476"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
         <source>%1 (%2 days left)</source>
         <translation>%1 (nog %2 dagen)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="489"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
         <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
         <translation>Je offline licentie verloopt binnenkort. Vraag een nieuw certificaat aan om geactiveerd te blijven.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="506"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
         <source>Customer Portal</source>
         <translation>Klantportaal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="517"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
         <source>Buy License</source>
         <translation>Licentie Kopen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="524"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
         <source>Activate</source>
         <translation>Activeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="535"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
         <source>Activate Offline…</source>
         <translation>Offline Activeren…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="544"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
         <source>Deactivate</source>
         <translation>Deactiveren</translation>
     </message>
 </context>
 <context>
-    <name>Licensing::LemonSqueezy</name>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="595"/>
-        <source>There was an issue validating your license.</source>
-        <translation>Er is een probleem opgetreden bij het valideren van uw licentie.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="614"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="818"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="950"/>
-        <source>The license key you provided does not belong to Serial Studio.</source>
-        <translation>De licentiesleutel die u heeft opgegeven behoort niet tot Serial Studio.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="615"/>
-        <source>Please double-check that you purchased your license from the official Serial Studio store.</source>
-        <translation>Controleer of u uw licentie heeft gekocht in de officiële Serial Studio-winkel.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="628"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="829"/>
-        <source>This license key was activated on a different device.</source>
-        <translation>Deze licentiesleutel is geactiveerd op een ander apparaat.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="629"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="830"/>
-        <source>Deactivate it there first or contact support for help.</source>
-        <translation>Deactiveer deze eerst daar of neem contact op met ondersteuning voor hulp.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="641"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="841"/>
-        <source>This license is not currently active.</source>
-        <translation>Deze licentie is momenteel niet actief.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="642"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="842"/>
-        <source>It may have expired or been deactivated (status: %1).</source>
-        <translation>Deze kan zijn verlopen of gedeactiveerd (status: %1).</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="653"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="852"/>
-        <source>Something went wrong on the server.</source>
-        <translation>Er is iets misgegaan op de server.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="654"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="853"/>
-        <source>No activation ID was returned.</source>
-        <translation>Geen activerings-ID geretourneerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="665"/>
-        <source>Could not validate your license at this time.</source>
-        <translation>Kon uw licentie op dit moment niet valideren.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="666"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="863"/>
-        <source>Try again later.</source>
-        <translation>Probeer later opnieuw.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="819"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="951"/>
-        <source>Double-check that you purchased your license from the official Serial Studio store.</source>
-        <translation>Controleer of u uw licentie hebt gekocht in de officiële Serial Studio-winkel.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="695"/>
-        <source>%1 %2</source>
-        <translation>%1 %2</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="693"/>
-        <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="218"/>
-        <source>The license key format is not valid.</source>
-        <translation>Het formaat van de licentiesleutel is niet geldig.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="223"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="346"/>
-        <source>Another licensing request is already running.</source>
-        <translation>Er wordt al een andere licentieaanvraag uitgevoerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="335"/>
-        <source>The offline certificate was kept on this device.</source>
-        <translation>Het offline certificaat is bewaard op dit apparaat.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="341"/>
-        <source>No online license is active on this device.</source>
-        <translation>Er is geen online licentie actief op dit apparaat.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="568"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="881"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="919"/>
-        <source>The activation server could not be reached.</source>
-        <translation>De activeringsserver kon niet worden bereikt.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="620"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="822"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="953"/>
-        <source>This license key does not belong to Serial Studio.</source>
-        <translation>Deze licentiesleutel behoort niet tot Serial Studio.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="633"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="833"/>
-        <source>This license key is activated on a different device.</source>
-        <translation>Deze licentiesleutel is geactiveerd op een ander apparaat.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="646"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="846"/>
-        <source>The license is not active (status: %1).</source>
-        <translation>De licentie is niet actief (status: %1).</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="658"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="856"/>
-        <source>The server returned no activation ID.</source>
-        <translation>De server heeft geen activerings-ID geretourneerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="670"/>
-        <source>The server could not validate this license.</source>
-        <translation>De server kon deze licentie niet valideren.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="751"/>
-        <source>Your license has been successfully activated.</source>
-        <translation>Uw licentie is succesvol geactiveerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="752"/>
-        <source>Thank you for supporting Serial Studio!
-You now have access to all premium features.</source>
-        <translation>Bedankt voor het ondersteunen van Serial Studio!
-U hebt nu toegang tot alle premium-functies.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="773"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="890"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="927"/>
-        <source>The server response could not be read.</source>
-        <translation>De serverrespons kon niet worden gelezen.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="779"/>
-        <source>The server returned an empty response.</source>
-        <translation>De server heeft een lege respons geretourneerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="809"/>
-        <source>There was an issue activating your license.</source>
-        <translation>Er is een probleem opgetreden bij het activeren van uw licentie.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="862"/>
-        <source>Could not activate your license at this time.</source>
-        <translation>Uw licentie kon op dit moment niet worden geactiveerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="866"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="896"/>
-        <source>The server refused to activate this license.</source>
-        <translation>De server heeft geweigerd deze licentie te activeren.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="942"/>
-        <source>There was an issue deactivating your license.</source>
-        <translation>Er is een probleem opgetreden bij het deactiveren van uw licentie.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="959"/>
-        <source>Could not deactivate your license at this time.</source>
-        <translation>Uw licentie kon op dit moment niet worden gedeactiveerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="960"/>
-        <source>Try again later. Your seat is still in use.</source>
-        <translation>Probeer het later opnieuw. Uw seat is nog in gebruik.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="962"/>
-        <source>The server did not release this device's seat.</source>
-        <translation>De server heeft de seat van dit apparaat niet vrijgegeven.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="969"/>
-        <source>Your license has been deactivated.</source>
-        <translation>Uw licentie is gedeactiveerd.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="970"/>
-        <source>Access to Pro features has been removed.
-Thank you again for supporting Serial Studio!</source>
-        <translation>Toegang tot Pro-functies is verwijderd.
-Nogmaals bedankt voor uw steun aan Serial Studio!</translation>
-    </message>
-</context>
-<context>
     <name>Licensing::OfflineLicense</name>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="188"/>
         <source>Remove the offline license from this device?</source>
         <translation>Offline licentie van dit apparaat verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="194"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="189"/>
         <source>This does not free your license seat, because deactivations cannot be verified on offline devices. You can reactivate this device with the same license file as long as its machine ID does not change.</source>
         <translation>Dit maakt uw licentieplaats niet vrij, omdat deactivaties niet kunnen worden geverifieerd op offline apparaten. U kunt dit apparaat opnieuw activeren met hetzelfde licentiebestand zolang de machine-ID niet verandert.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="198"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
         <source>Offline Activation</source>
         <translation>Offline Activatie</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="220"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="215"/>
         <source>Could not open the certificate file.</source>
         <translation>Kan het certificaatbestand niet openen.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="227"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="222"/>
         <source>The certificate file is too large to be valid.</source>
         <translation>Het certificaatbestand is te groot om geldig te zijn.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="254"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="249"/>
         <source>Could not write the device file.</source>
         <translation>Kan het apparaatbestand niet schrijven.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="292"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="287"/>
         <source>The stored certificate could not be decrypted on this machine.</source>
         <translation>Het opgeslagen certificaat kon niet worden ontsleuteld op deze machine.</translation>
     </message>
 </context>
 <context>
+    <name>Licensing::Polar</name>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="244"/>
+        <source>The license key format is not valid.</source>
+        <translation>De licentiesletelindeling is niet geldig.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="249"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="447"/>
+        <source>Another licensing request is already running.</source>
+        <translation>Er wordt al een ander licentieaanvraagproces uitgevoerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="436"/>
+        <source>The offline certificate was kept on this device.</source>
+        <translation>Het offlinecertificaat is op dit apparaat behouden.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="442"/>
+        <source>No online license is active on this device.</source>
+        <translation>Er is geen onlinelicentie actief op dit apparaat.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="707"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1011"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1049"/>
+        <source>The activation server could not be reached.</source>
+        <translation>De activeringsserver kon niet worden bereikt.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="731"/>
+        <source>There was an issue validating your license.</source>
+        <translation>Er was een probleem bij het valideren van uw licentie.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="749"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="948"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1076"/>
+        <source>The license key you provided does not belong to Serial Studio.</source>
+        <translation>De licentiesleutel die u hebt opgegeven, behoort niet tot Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="750"/>
+        <source>Please double-check that you purchased your license from the official Serial Studio store.</source>
+        <translation>Controleer alstublieft dubbel of u uw licentie in de officiële Serial Studio-winkel hebt gekocht.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="755"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="952"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1079"/>
+        <source>This license key does not belong to Serial Studio.</source>
+        <translation>Deze licentiesleutel behoort niet tot Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="763"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="959"/>
+        <source>This license key was activated on a different device.</source>
+        <translation>Deze licentiesleutel is op een ander apparaat geactiveerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="764"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="960"/>
+        <source>Deactivate it there first or contact support for help.</source>
+        <translation>Deactiveer het daar eerst of neem contact op met ondersteuning voor hulp.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="768"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="963"/>
+        <source>This license key is activated on a different device.</source>
+        <translation>Deze licentiesleutel is geactiveerd op een ander apparaat.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="776"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="971"/>
+        <source>This license is not currently active.</source>
+        <translation>Deze licentie is momenteel niet actief.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="777"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="972"/>
+        <source>It may have expired or been deactivated (status: %1).</source>
+        <translation>Deze is mogelijk verlopen of gedeactiveerd (status: %1).</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="781"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="976"/>
+        <source>The license is not active (status: %1).</source>
+        <translation>De licentie is niet actief (status: %1).</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="788"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="982"/>
+        <source>Something went wrong on the server.</source>
+        <translation>Er is iets misgegaan op de server.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="789"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="983"/>
+        <source>No activation ID was returned.</source>
+        <translation>Er is geen activerings-ID geretourneerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="793"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="986"/>
+        <source>The server returned no activation ID.</source>
+        <translation>De server heeft geen activerings-ID geretourneerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="800"/>
+        <source>Could not validate your license at this time.</source>
+        <translation>Uw licentie kon op dit moment niet worden gevalideerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="801"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="993"/>
+        <source>Try again later.</source>
+        <translation>Probeer het later opnieuw.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="805"/>
+        <source>The server could not validate this license.</source>
+        <translation>De server kon deze licentie niet valideren.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="828"/>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="830"/>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="885"/>
+        <source>Your license has been successfully activated.</source>
+        <translation>Uw licentie is succesvol geactiveerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="886"/>
+        <source>Thank you for supporting Serial Studio!
+You now have access to all premium features.</source>
+        <translation>Dank u voor uw steun aan Serial Studio!
+U hebt nu toegang tot alle premiumfuncties.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="906"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1020"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1057"/>
+        <source>The server response could not be read.</source>
+        <translation>Het serverantwoord kon niet worden gelezen.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="912"/>
+        <source>The server returned an empty response.</source>
+        <translation>De server heeft een leeg antwoord geretourneerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="939"/>
+        <source>There was an issue activating your license.</source>
+        <translation>Er was een probleem bij het activeren van uw licentie.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="949"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1077"/>
+        <source>Double-check that you purchased your license from the official Serial Studio store.</source>
+        <translation>Controleer of u uw licentie in de officiële Serial Studio-winkel hebt gekocht.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="992"/>
+        <source>Could not activate your license at this time.</source>
+        <translation>Uw licentie kon op dit moment niet worden geactiveerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="996"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1026"/>
+        <source>The server refused to activate this license.</source>
+        <translation>De server weigerde deze licentie te activeren.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1068"/>
+        <source>There was an issue deactivating your license.</source>
+        <translation>Er was een probleem bij het deactiveren van uw licentie.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1085"/>
+        <source>Could not deactivate your license at this time.</source>
+        <translation>Uw licentie kon op dit moment niet worden gedeactiveerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1086"/>
+        <source>Try again later. Your seat is still in use.</source>
+        <translation>Probeer het later opnieuw. Uw seat is nog steeds in gebruik.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1088"/>
+        <source>The server did not release this device's seat.</source>
+        <translation>De server gaf de seat van dit apparaat niet vrij.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1095"/>
+        <source>Your license has been deactivated.</source>
+        <translation>Uw licentie is gedeactiveerd.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1096"/>
+        <source>Access to Pro features has been removed.
+Thank you again for supporting Serial Studio!</source>
+        <translation>Toegang tot Pro-functies is verwijderd.
+Bedankt dat u Serial Studio ondersteunt!</translation>
+    </message>
+</context>
+<context>
     <name>Licensing::TrialGate</name>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="136"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="135"/>
         <source>Start your free 14-day Serial Studio Pro trial?</source>
         <translation>Serial Studio Pro Trial van 14 Dagen Gratis Starten?</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="137"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="136"/>
         <source>This feature is part of Serial Studio Pro. The trial unlocks every Pro feature for 14 days, with no account and no payment. An internet connection is required to register the trial on this machine.</source>
         <translation>Deze Functie Maakt Deel uit van Serial Studio Pro. De Trial Ontgrendelt Alle Pro-Functies Gedurende 14 Dagen, Zonder Account en Zonder Betaling. Een Internetverbinding is Vereist om de Trial op Deze Machine te Registreren.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="142"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="141"/>
         <source>Serial Studio Pro Trial</source>
         <translation>Serial Studio Pro Trial</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="195"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="173"/>
+        <source>Your trial has ended. Activate a license or purchase one to keep using Serial Studio Pro.</source>
+        <translation>Uw proefperiode is afgelopen. Activeer een licentie of koop er een om Serial Studio Pro te blijven gebruiken.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="193"/>
         <source>Activate License</source>
         <translation>Licentie Activeren</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="196"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="194"/>
         <source>Get Serial Studio Pro</source>
         <translation>Serial Studio Pro Aanschaffen</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="174"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="172"/>
         <source>This feature requires Serial Studio Pro</source>
         <translation>Deze Functie Vereist Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="175"/>
-        <source>Your trial has ended. All free features remain fully functional; activate a license or purchase one to use Pro features again.</source>
-        <translation>Uw Trial is Verlopen. Alle Gratis Functies Blijven Volledig Functioneel; Activeer een Licentie of Koop er een om Pro-Functies Opnieuw te Gebruiken.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="178"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="176"/>
         <source>Serial Studio Pro</source>
         <translation>Serial Studio Pro</translation>
     </message>
@@ -19236,52 +20011,57 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>MultiPlot</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="352"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="381"/>
         <source>Interpolation: %1</source>
         <translation>Interpolatie: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="381"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
         <source>Show X Axis Label</source>
         <translation>Toon X-aslabel</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="392"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
         <source>Show Y Axis Label</source>
         <translation>Toon Y-aslabel</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="403"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
         <source>Show Crosshair</source>
         <translation>Toon Kruisdraad</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="474"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
+        <source>Lanes: one band per channel, each with its own Y range</source>
+        <translation>Banden: één band per kanaal, elk met zijn eigen Y-bereik</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="474"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="419"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
         <source>Sweep / Trigger Mode</source>
         <translation>Sweep- / Triggermodus</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="431"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
         <source>Trigger Settings</source>
         <translation>Triggerinstellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="455"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
         <source>Reset View</source>
         <translation>Weergave Resetten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="461"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
         <source>Axis Range Settings</source>
         <translation>Asbereik Instellingen</translation>
     </message>
@@ -19808,9 +20588,15 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Kommagescheiden veldnamen of JSON-paden zoals temp, hum of imu.ax, acc[0]. Laat leeg voor positiewaarden.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp" line="379"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="303"/>
         <source>Fields</source>
         <translation>Velden</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp" line="380"/>
+        <source>One entry per channel: byte offset, bit offset, bit length, type, byte order, scale and offset.</source>
+        <translation>Één vermelding per kanaal: byte-offset, bit-offset, bitlengte, type, byte-volgorde, schaal en offset.</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="304"/>
@@ -19821,6 +20607,16 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="313"/>
         <source>Byte order of every multi-byte field.</source>
         <translation>Byterangschikking van elk multibyte-veld.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp" line="191"/>
+        <source>Remove end marker</source>
+        <translation>Eindmarkering verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp" line="192"/>
+        <source>Drops a trailing 00 00 80 7F before decoding. Turn off only when the last value of a frame can be positive infinity.</source>
+        <translation>Verwijdert een trailing 00 00 80 7F voordat wordt gedecodeerd. Alleen uitschakelen wanneer de laatste waarde van een frame positief oneindig kan zijn.</translation>
     </message>
 </context>
 <context>
@@ -20856,6 +21652,14 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX: %2</translation>
+    </message>
+</context>
+<context>
+    <name>PlotLaneLabels</name>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotLaneLabels.qml" line="103"/>
+        <source>%1  %2 to %3</source>
+        <translation>%1  %2 tot %3</translation>
     </message>
 </context>
 <context>
@@ -22816,7 +23620,7 @@ Opnieuw laden?</translation>
 <context>
     <name>QObject</name>
     <message numerus="yes">
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="77"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="72"/>
         <source>Pro trial: %n day(s) remaining.</source>
         <translation>
             <numerusform>Pro-proefperiode: %n dag(en) resterend.</numerusform>
@@ -22824,74 +23628,74 @@ Opnieuw laden?</translation>
         </translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="80"/>
-        <source>Pro trial expired. Free features remain fully functional.</source>
-        <translation>Pro-proefperiode verlopen. Gratis functies blijven volledig functioneel.</translation>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="75"/>
+        <source>Pro trial expired. Activate a license to connect to a device.</source>
+        <translation>Pro-proefperiode verlopen. Activeer een licentie om verbinding met een apparaat tot stand te brengen.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="93"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="88"/>
         <source>Failed to load welcome text :(</source>
         <translation>Kan welkomsttekst niet laden :(</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="167"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
         <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
         <translation>Tip: selecteer een apparaat in Apparaatinstelling en druk op Verbinden. %1 opent opdrachten.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="180"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
         <source>No data received yet. Check that the device is sending, and that the port and baud rate match it. Problem Center lists connection checks.</source>
         <translation>Nog geen gegevens ontvangen. Controleer of het apparaat verzendt en of de poort en baudsnelheid ervan overeenkomen. Het Probleemcentrum geeft verbindingscontroles weer.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="185"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="180"/>
         <source>Data is arriving, but no complete frame was detected. Check the line ending or frame delimiters and the Operation Mode. Problem Center shows what the link reports. In Quick Plot, a line such as 23.5,60 or temp:23.5, hum:60 is enough.</source>
         <translation>Gegevens arriveren, maar er is geen volledig frame gedetecteerd. Controleer het regeleindeteken of frameafbakeningen en de bedrijfsmodus. Het Probleemcentrum toont wat de verbinding rapporteert. In Snelle Plotmodus is een regel zoals 23.5,60 of temp:23.5, hum:60 voldoende.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="230"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="228"/>
         <source>Your Serial Studio Pro trial has expired</source>
         <translation>Uw Serial Studio Pro-proefperiode is verlopen</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="231"/>
-        <source>Pro features are locked until a license is activated. All free features remain fully functional, with no time limit.</source>
-        <translation>Pro-functies zijn vergrendeld totdat een licentie is geactiveerd. Alle gratis functies blijven volledig functioneel, zonder tijdslimiet.</translation>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="229"/>
+        <source>New device connections and Pro features are locked until a license is activated. A session that is already connected keeps running.</source>
+        <translation>Nieuwe apparaatverbindingen en Pro-functies zijn vergrendeld totdat een licentie is geactiveerd. Een sessie die al verbonden is, blijft actief.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="233"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="232"/>
         <source>Trial Expired</source>
         <translation>Proefperiode Verlopen</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="382"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="380"/>
         <source>Network error</source>
         <translation>Netwerkfout</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="385"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="403"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="424"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="383"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
         <source>Trial Activation Error</source>
         <translation>Fout Bij Activeren van Proefperiode</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="400"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="398"/>
         <source>Invalid server response</source>
         <translation>Ongeldig serverantwoord</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="399"/>
         <source>The server returned malformed data: %1</source>
         <translation>De server heeft misvormde gegevens geretourneerd: %1</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="421"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="419"/>
         <source>Unexpected server response</source>
         <translation>Onverwacht serverantwoord</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="420"/>
         <source>The server response is missing required fields.</source>
         <translation>Het serverantwoord mist vereiste velden.</translation>
     </message>
@@ -27136,209 +27940,239 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>Terminal</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="195"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>Kopiëren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="203"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
         <source>Select all</source>
         <translation>Alles Selecteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="209"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="265"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="294"/>
         <source>Clear</source>
         <translation>Wissen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="274"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="303"/>
         <source>Find</source>
         <translation>Zoeken</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="292"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="321"/>
         <source>Collapse</source>
         <translation>Inklappen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="383"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="449"/>
         <source>Settings</source>
         <translation>Instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="384"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="450"/>
         <source>Console settings</source>
         <translation>Console-instellingen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="592"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
         <source>Find in console</source>
         <translation>Zoeken in console</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="629"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="695"/>
         <source>%1 of %2</source>
         <translation>%1 van %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="630"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="696"/>
         <source>No results</source>
         <translation>Geen resultaten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="644"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
         <source>Match case</source>
         <translation>Hoofdlettergevoelig</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="724"/>
         <source>Previous match</source>
         <translation>Vorige overeenkomst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="668"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="734"/>
         <source>Next match</source>
         <translation>Volgende overeenkomst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Close search</source>
         <translation>Zoekopdracht sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="719"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="811"/>
         <source>Send a file to the connected device</source>
         <translation>Bestand naar aangesloten apparaat verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="276"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>Console-uitvoer doorzoeken</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="258"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
         <source>Utilities</source>
         <translation>Hulpprogramma's</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="294"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
         <source>Collapse repeated lines into a single entry</source>
         <translation>Herhaalde regels samenvoegen tot één item</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="302"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="331"/>
         <source>Annotations</source>
         <translation>Annotaties</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="306"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="334"/>
         <source>Label the incoming bytes with a decoder and inspect them</source>
         <translation>Label de binnenkomende bytes met een decoder en inspecteer ze</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="345"/>
+        <source>Auto Reply</source>
+        <translation>Automatisch Antwoord</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="350"/>
+        <source>Answer matching messages from a table of rules</source>
+        <translation>Beantwoord overeenkomende berichten uit een tabel met regels</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="356"/>
+        <source>Colors</source>
+        <translation>Kleuren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="359"/>
+        <source>Color words such as ERROR in the console</source>
+        <translation>Kleur woorden zoals ERROR in de console</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="366"/>
+        <source>Bus Monitor</source>
+        <translation>Busmonitor</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
+        <source>List the messages on the line with their timing, and check Modbus RTU traffic for faults</source>
+        <translation>Geef de berichten op de regel weer met hun timing en controleer Modbus RTU-verkeer op fouten</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="328"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="394"/>
         <source>Resume console updates</source>
         <translation>Console-updates hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="329"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="395"/>
         <source>Freeze the console display (data keeps logging)</source>
         <translation>Console-weergave bevriezen (data blijft loggen)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="347"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="413"/>
         <source>Format</source>
         <translation>Formatteren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="354"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="420"/>
         <source>Text</source>
         <translation>Tekst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="355"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="421"/>
         <source>Plain text display mode</source>
         <translation>Weergavemodus voor platte tekst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="364"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="894"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="430"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="986"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="365"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="431"/>
         <source>Hex display mode</source>
         <translation>Hex-weergavemodus</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="463"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="529"/>
         <source>Scrollback Lines</source>
         <translation>Scrollback-regels</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="494"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="560"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>Cyclisch Verzendinterval (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="759"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="851"/>
         <source>Command library (history, pins and actions)</source>
         <translation>Opdrachtbibliotheek (geschiedenis, pinnen en acties)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="785"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="877"/>
         <source>Send Data to Device</source>
         <translation>Gegevens naar Apparaat Verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="955"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1047"/>
         <source>Stop cyclic send</source>
         <translation>Cyclisch verzenden stoppen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="956"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1048"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>Herhaal de huidige opdracht elke %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="975"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1067"/>
         <source>Send data to the device</source>
         <translation>Gegevens naar het apparaat verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="414"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="480"/>
         <source>Show Timestamp</source>
         <translation>Tijdstempel Tonen</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="422"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="488"/>
         <source>Echo</source>
         <translation>Echo</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="439"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="505"/>
         <source>Emulate VT-100</source>
         <translation>VT-100 Emuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="452"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="518"/>
         <source>ANSI Colors</source>
         <translation>Ansi-kleuren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="267"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="296"/>
         <source>Clear console output</source>
         <translation>Console-uitvoer wissen</translation>
     </message>
@@ -27504,27 +28338,37 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
     <name>Toolbar</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="264"/>
+        <source>Activate</source>
+        <translation>Activeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="268"/>
+        <source>Manage license and activate Serial Studio Pro</source>
+        <translation>Licentie beheren en Serial Studio Pro activeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="280"/>
         <source>Remote Dashboard</source>
         <translation>Dashboard op Afstand</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="268"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="284"/>
         <source>Manage the remote dashboard connection</source>
         <translation>Beheer de verbinding met het dashboard op afstand</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="323"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="339"/>
         <source>Disconnect</source>
         <translation>Verbinding Verbreken</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
         <source>Connect</source>
         <translation>Verbinden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
         <source>Connecting…</source>
         <translation>Verbinden…</translation>
     </message>
@@ -27782,87 +28626,112 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>UART</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="108"/>
         <source>COM Port</source>
         <translation>Com-poort</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="108"/>
         <source>Serial Port</source>
         <translation>Seriële Poort</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="134"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
         <source>Baud Rate</source>
         <translation>Baudrate</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
         <source>Data Bits</source>
         <translation>Databits</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
         <source>Parity</source>
         <translation>Pariteit</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
         <source>Stop Bits</source>
         <translation>Stopbits</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="305"/>
         <source>Flow Control</source>
         <translation>Stroomregeling</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="314"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="335"/>
         <source>Auto Reconnect</source>
         <translation>Automatisch Opnieuw Verbinden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="332"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="353"/>
         <source>Send DTR Signal</source>
         <translation>Dtr-signaal Verzenden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="341"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="362"/>
         <source>Raises the DTR line when the port opens. Many boards (for example Arduino) reset when DTR changes; turn it off to connect without a reset.</source>
         <translation>Verhoogt de DTR-lijn wanneer de poort wordt geopend. Veel borden (bijvoorbeeld Arduino) worden opnieuw ingesteld wanneer DTR verandert; schakel dit uit om verbinding te maken zonder opnieuw in te stellen.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="355"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="376"/>
         <source>Hold RTS</source>
         <translation>RTS Vasthouden</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="358"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="379"/>
         <source>Not applicable under RTS/CTS flow control: the port driver owns RTS.</source>
         <translation>Niet van toepassing onder RTS/CTS-stroomregeling: het poortprogramma bezit RTS.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="396"/>
         <source>Asserts RTS when the port opens and holds it for the whole connection. Some adapters stay silent until RTS is high.</source>
         <translation>Stelt RTS in wanneer de poort opent en houdt het vast voor de hele verbinding. Sommige adapters blijven stil totdat RTS hoog is.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="402"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="408"/>
+        <source>Line Status</source>
+        <translation>Lijnstatus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="417"/>
+        <source>Clear To Send</source>
+        <translation>Clear To Send</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="418"/>
+        <source>Data Set Ready</source>
+        <translation>Data Set Ready</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="419"/>
+        <source>Data Carrier Detect</source>
+        <translation>Data Carrier Detect</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="420"/>
+        <source>Ring Indicator</source>
+        <translation>Ring Indicator</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="474"/>
         <source>Connection Sequence…</source>
         <translation>Verbindingsvolgorde…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="415"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="487"/>
         <source>No steps: connects as soon as the port opens</source>
         <translation>Geen stappen: maakt verbinding zodra de poort opent</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="489"/>
         <source>1 step</source>
         <translation>1 stap</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="418"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="490"/>
         <source>%1 steps</source>
         <translation>%1 stappen</translation>
     </message>
@@ -28617,6 +29486,119 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
     </message>
 </context>
 <context>
+    <name>Welcome</name>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="191"/>
+        <source>Welcome to %1!</source>
+        <translation>Welkom bij %1!</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="202"/>
+        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
+        <translation>Serial Studio is een krachtig real-time visualisatietool, gebouwd voor ingenieurs, studenten en makers.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="213"/>
+        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
+        <translation>U kunt een volledig functionele 14-daagse proefperiode starten, deze activeren met uw licentiesleutel, of de GPLv3-broncode zelf downloaden en compileren.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="410"/>
+        <source>Buying Pro supports the author directly and helps fund future development.</source>
+        <translation>Het kopen van Pro ondersteunt de auteur rechtstreeks en helpt toekomstige ontwikkeling financieren.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="418"/>
+        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
+        <translation>Het zelf compileren van de GPLv3-versie helpt de gemeenschap groeien en stimuleert technische bijdragen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="253"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="463"/>
+        <source>Please wait…</source>
+        <translation>Even geduld…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="289"/>
+        <source>%1 days remaining in your trial.</source>
+        <translation>%1 dagen resterend in uw proefperiode.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="299"/>
+        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
+        <translation>U gebruikt momenteel de volledig uitgeruste proefversie van %1 Pro. Deze is geldig voor 14 dagen persoonlijk, niet-commercieel gebruik.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="310"/>
+        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
+        <translation>Upgrade naar een betaald abonnement om Serial Studio Pro te blijven gebruiken.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="318"/>
+        <source>Or, compile the GPLv3 source code to use it for free.</source>
+        <translation>Of compileer de GPLv3-broncode om het gratis te gebruiken.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="326"/>
+        <source>To see available subscription plans, click "Upgrade Now" below.</source>
+        <translation>Klik hieronder op "Nu Upgraden" om beschikbare abonnementsplannen te zien.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="349"/>
+        <source>Don't nag me about the trial.
+I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
+        <translation>Waarschuw me niet meer over de proefperiode.
+Ik begrijp dat ik wanneer deze afloopt een licentie moet kopen of de GPLv3-versie moet compileren.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="380"/>
+        <source>Your %1 trial has expired.</source>
+        <translation>Uw %1-proefperiode is verlopen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="390"/>
+        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
+        <translation>Uw proefperiode is afgelopen. Upgrade naar een betaald abonnement om %1 met alle Pro-functies te blijven gebruiken.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="401"/>
+        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
+        <translation>Als u dat prefereert, kunt u ook de open-source versie compileren onder de GPLv3-licentie.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="429"/>
+        <source>Thank you for trying %1!</source>
+        <translation>Dank u wel dat u %1 uitprobeert!</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="508"/>
+        <source>Upgrade Now</source>
+        <translation>Nu Upgraden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="518"/>
+        <source>Activate</source>
+        <translation>Activeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Open in Limited Mode</source>
+        <translation>Openen in Beperkte Modus</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Continue</source>
+        <translation>Doorgaan</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Start Trial</source>
+        <translation>Proefperiode Starten</translation>
+    </message>
+</context>
+<context>
     <name>WidgetDelegate</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Dashboard/WidgetDelegate.qml" line="172"/>
@@ -28777,12 +29759,12 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>Widgets::MultiPlot</name>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="110"/>
         <source>Time (s)</source>
         <translation>Tijd (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="110"/>
         <source>Samples</source>
         <translation>Samples</translation>
     </message>

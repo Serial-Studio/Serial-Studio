@@ -4,7 +4,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 
 ← الدعم: alex@serial-studio.com ← جدولة مكالمة:
 https://calendly.com/serial-studio ← بوابة العملاء:
-https://store.serial-studio.com/billing ← معرفة المزيد:
+https://polar.sh/serial-studio/portal/ ← معرفة المزيد:
 https://serial-studio.com/
 
 ميزات النسخة الاحترافية:

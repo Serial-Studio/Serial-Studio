@@ -2,7 +2,7 @@
 
 [![GitHub downloads](https://img.shields.io/github/downloads/Serial-Studio/Serial-Studio/total.svg?logo=github)](https://github.com/Serial-Studio/Serial-Studio/releases/)
 [![Donate](https://img.shields.io/badge/Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE)
-[![Buy Pro](https://img.shields.io/badge/Buy%20Pro-Lemon%20Squeezy-blue?logo=lemonsqueezy)](https://store.serial-studio.com/checkout/buy/e33e6d04-639f-46b7-bd68-b46d341c5b16)
+[![Buy Pro](https://img.shields.io/badge/Buy%20Pro-Polar-blue)](https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/4b6f3ce14a684704980fea31d8c1632e)](https://app.codacy.com/gh/Serial-Studio/Serial-Studio/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
 **Serial Studio** turns the numbers your hardware prints into a live dashboard.
@@ -54,8 +54,8 @@ The Device Setup panel offers three modes, all free ([Operation Modes](./doc/hel
 
 ### Free or Pro?
 
-- The official binary runs without a license. Free features have no time limit. The first time you use a Pro feature, Serial Studio offers a 14-day Pro trial (no account or payment; registering it needs an internet connection). When the trial ends, Pro features lock and the free features keep working.
-- A GPL build compiled from source has the free features only.
+- The official binary starts with a 14-day trial of every feature (no account or payment; registering it needs an internet connection). When the trial ends, it needs a Pro license to connect to a device.
+- A GPL build compiled from source has the free features only, with no time limit.
 - Commercial use of the official binary requires a Pro license.
 
 The full feature matrix is in [Pro vs Free](./doc/help/Pro-vs-Free.md); the [editions table](#picking-the-right-version) compares the three ways to run Serial Studio.
@@ -105,7 +105,7 @@ The Homebrew cask is community-maintained and not tested by the project.
 
 ### Linux
 
-The recommended way to install on Linux is via the official [AppImage](https://appimage.org/). Download it from the [latest release](https://github.com/Serial-Studio/Serial-Studio/releases/latest), then make it executable and run it. Replace `<version>` with the version you downloaded; the ARM64 file ends in `Linux-arm64.AppImage`. The name says Pro because the one official binary contains the Pro features; it runs without a license (see [Free or Pro?](#free-or-pro)).
+The recommended way to install on Linux is via the official [AppImage](https://appimage.org/). Download it from the [latest release](https://github.com/Serial-Studio/Serial-Studio/releases/latest), then make it executable and run it. Replace `<version>` with the version you downloaded; the ARM64 file ends in `Linux-arm64.AppImage`. The name says Pro because the one official binary contains the Pro features; it starts with a 14-day trial (see [Free or Pro?](#free-or-pro)).
 
 ```bash
 chmod +x Serial-Studio-Pro-<version>-Linux-x64.AppImage
@@ -187,7 +187,6 @@ If Serial Studio is useful to you, here are a few ways to support it:
 
 - [Donate via PayPal](https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE): keeps the project active.
 - [Buy a commercial license](https://serial-studio.com): unlocks Pro features and priority support.
-- [Become an affiliate](https://store.serial-studio.com/affiliates): earn a commission by referring new customers.
 
 ## Licensing
 
@@ -203,17 +202,17 @@ Source files are individually marked with SPDX headers, either `GPL-3.0-or-later
 
 The table compares the three ways to run Serial Studio.
 
-| Feature / use case     | GPL build *(compiled from source)*   | Official binary *(no license)*        | Official binary *(Pro license)*             |
+| Feature / use case     | GPL build *(compiled from source)*   | Official binary *(14-day trial)*      | Official binary *(Pro license)*             |
 |------------------------|--------------------------------------|---------------------------------------|---------------------------------------------|
-| **Free features**      | ✅ Included                          | ✅ Included, no time limit            | ✅ Included                                  |
-| **Pro features**       | ❌ Not included                      | 14-day trial, then locked             | ✅ Included                                  |
+| **Free features**      | ✅ Included                          | ✅ During the trial                   | ✅ Included                                  |
+| **Pro features**       | ❌ Not included                      | ✅ During the trial                    | ✅ Included                                  |
 | **Commercial use**     | ✅ Permitted under GPLv3             | ❌ Requires a Pro license             | ✅ Fully licensed                            |
 | **Official support**   | ❌ Community only                    | ❌ Community only                     | ✅ Priority support                          |
 | **Usage restrictions** | Must comply with GPL and Qt terms    | Bound by the EULA, no redistribution  | Bound by commercial license terms           |
 | **Precompiled binary** | ❌ Must build from source            | ✅ Provided                           | ✅ Provided                                  |
 | **Qt licensing**       | Requires GPL-compatible Qt           | Qt licensing covered by vendor        | Qt licensing covered by vendor              |
 | **Activation system**  | ❌ Not applicable                    | None; the trial registers the machine | ✅ Requires a valid license key              |
-| **Best for**           | OSS devs, students, contributors     | Hobbyists, personal evaluation        | Businesses, teams, commercial products      |
+| **Best for**           | OSS devs, students, contributors     | Evaluation before buying              | Businesses, teams, commercial products      |
 
 The GPL build carries the full GPLv3 grant: use for any purpose, commercial use included, with no restrictions beyond the GPL's own terms. It excludes the Pro modules. Pro features and official binaries are proprietary: the official binaries are governed by the [EULA](EULA.md), and using Pro features beyond the 14-day trial requires a commercial license. A file's SPDX header states its license; files marked commercial-only carry no GPL rights.
 

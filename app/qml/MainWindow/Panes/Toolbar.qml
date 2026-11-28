@@ -231,7 +231,7 @@ Rectangle {
   }
 
   //
-  // Right-pinned section (Connect, always visible)
+  // Right-pinned section (Connect, or Activate while an official build has no license)
   //
   RowLayout {
     id: connectSection
@@ -252,6 +252,22 @@ Rectangle {
       right: parent.right
       verticalCenter: parent.verticalCenter
       verticalCenterOffset: root.titlebarHeight / 2
+    }
+
+    //
+    // License activation, shown in place of Connect while an official build has no license
+    // or running trial (spec 0128)
+    //
+    Widgets.ToolbarButton {
+      readonly property var entry: _tbModel.binding("license.activate")
+
+      text: qsTr("Activate")
+      onClicked: entry.run()
+      objectName: "license.activate"
+      Layout.alignment: Qt.AlignVCenter
+      ToolTip.text: qsTr("Manage license and activate Serial Studio Pro")
+      visible: Cpp_CommercialBuild && !app.proVersion && !Cpp_IO_Manager.isConnected
+      icon.source: Cpp_Misc_IconRegistry.iconByIdOn("strip", "commands/activate", 32)
     }
 
     //

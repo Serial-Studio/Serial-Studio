@@ -1322,22 +1322,22 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>הפוך את הפעלת מצב התרשים המהיר לפרויקט שתוכל לערוך</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="236"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="238"/>
         <source>A remote dashboard is attached. Detach it to connect a device.</source>
         <translation>לוח מחוונים מרחוק מחובר. נתק אותו כדי להתחבר להתקן.</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="239"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="241"/>
         <source>A file is being played back. Close it to connect a device.</source>
         <translation>קובץ מתחזר כעת. סגור אותו כדי להתחבר להתקן.</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="242"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="244"/>
         <source>Select a device in Device Setup and complete its settings to connect.</source>
         <translation>בחר התקן בהגדרת התקן והשלם את הגדרותיו כדי להתחבר.</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="244"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="246"/>
         <source>Connect or disconnect from the configured device</source>
         <translation>התחבר או התנתק מההתקן המוגדר</translation>
     </message>
@@ -5012,6 +5012,166 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <source>Console</source>
         <translation>קונסול</translation>
     </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="161"/>
+        <source>CRC check failed</source>
+        <translation>בדיקת CRC נכשלה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="162"/>
+        <source>Incomplete frame</source>
+        <translation>מסגרת לא שלמה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="164"/>
+        <source>Slave %1 did not respond</source>
+        <translation>Slave %1 לא הגיב</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="165"/>
+        <source>Response does not match the request</source>
+        <translation>התגובה אינה תואמת את הבקשה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="166"/>
+        <source>Write response differs from the request</source>
+        <translation>תגובת הכתיבה שונה מהבקשה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="167"/>
+        <source>Byte count does not match the quantity</source>
+        <translation>ספירת הבתים אינה תואמת את הכמות</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="168"/>
+        <source>Undefined exception code</source>
+        <translation>קוד חריגה לא מוגדר</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="169"/>
+        <source>Request parameters are out of range</source>
+        <translation>פרמטרי הבקשה חורגים מהטווח</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="170"/>
+        <source>Late response</source>
+        <translation>תגובה מאוחרת</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="171"/>
+        <source>Response without a request</source>
+        <translation>תגובה ללא בקשה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="172"/>
+        <source>Slave reported an exception</source>
+        <translation>העבד דיווח על חריגה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="173"/>
+        <source>Unknown or custom function code</source>
+        <translation>קוד פונקציה לא ידוע או מותאם אישית</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="174"/>
+        <source>Broadcast write, no response expected</source>
+        <translation>כתיבה בשידור, לא צפויה תגובה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="195"/>
+        <source>%1 (exception)</source>
+        <translation>%1 (חריגה)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="199"/>
+        <source>Read Coils</source>
+        <translation>קריאת סלילים</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="201"/>
+        <source>Read Discrete Inputs</source>
+        <translation>קריאת כניסות בדידות (0x02)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="203"/>
+        <source>Read Holding Registers</source>
+        <translation>קריאת רגיסטרי החזקה (0x03)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="205"/>
+        <source>Read Input Registers</source>
+        <translation>קריאת רגיסטרי קלט (0x04)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="207"/>
+        <source>Write Single Coil</source>
+        <translation>כתיבת סליל יחיד</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="209"/>
+        <source>Write Single Register</source>
+        <translation>כתיבת רגיסטר יחיד</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="211"/>
+        <source>Read Exception Status</source>
+        <translation>קריאת מצב חריגה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="213"/>
+        <source>Diagnostics</source>
+        <translation>אבחונים</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="215"/>
+        <source>Get Comm Event Counter</source>
+        <translation>קבלת מונה אירועי תקשורת</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="217"/>
+        <source>Write Multiple Coils</source>
+        <translation>כתיבת Coils מרובים</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="219"/>
+        <source>Write Multiple Registers</source>
+        <translation>כתיבת Registers מרובים</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="221"/>
+        <source>Report Server ID</source>
+        <translation>דיווח מזהה שרת</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="223"/>
+        <source>Mask Write Register</source>
+        <translation>Mask Write Register</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="225"/>
+        <source>Read/Write Multiple Registers</source>
+        <translation>קריאה/כתיבה של Registers מרובים</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="227"/>
+        <source>Function %1</source>
+        <translation>פונקציה %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="445"/>
+        <source>Unparsed data (%1 bytes)</source>
+        <translation>נתונים שלא נותחו (%1 בתים)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="452"/>
+        <source>Exception code 0x%1</source>
+        <translation>קוד חריגה 0x%1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="453"/>
+        <source>Exception code 0x%1 (%2)</source>
+        <translation>קוד חריגה 0x%1 (%2)</translation>
+    </message>
 </context>
 <context>
     <name>Console::AnnotationDecoder</name>
@@ -5095,59 +5255,151 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
 </context>
 <context>
+    <name>Console::AutoReply</name>
+    <message>
+        <location filename="../../../core/Ui/Console/AutoReply.cpp" line="454"/>
+        <source>Auto reply stopped: more than %1 replies in one second.</source>
+        <translation>התשובה האוטומטית הופסקה: יותר מ-%1 תשובות בשנייה אחת.</translation>
+    </message>
+</context>
+<context>
+    <name>Console::BusMonitor</name>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="135"/>
+        <source>Time</source>
+        <translation>זמן</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="137"/>
+        <source>Role</source>
+        <translation>תפקיד</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="137"/>
+        <source>Direction</source>
+        <translation>כיוון</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="139"/>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="190"/>
+        <source>Slave</source>
+        <translation>Slave</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="141"/>
+        <source>Function</source>
+        <translation>פונקציה</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="143"/>
+        <source>Length</source>
+        <translation>אורך</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="145"/>
+        <source>Data Summary</source>
+        <translation>סיכום נתונים</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="147"/>
+        <source>CRC</source>
+        <translation>CRC</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="149"/>
+        <source>Diagnosis</source>
+        <translation>אבחון</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="151"/>
+        <source>Raw Frame</source>
+        <translation>מסגרת גולמית</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="188"/>
+        <source>Master</source>
+        <translation>ראשי</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="192"/>
+        <source>TX</source>
+        <translation>TX</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="194"/>
+        <source>RX</source>
+        <translation>RX</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="196"/>
+        <source>Unknown</source>
+        <translation>לא ידוע</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="213"/>
+        <source>OK</source>
+        <translation>אישור</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="213"/>
+        <source>Failed</source>
+        <translation>נכשל</translation>
+    </message>
+</context>
+<context>
     <name>Console::Handler</name>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="353"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="388"/>
         <source>ASCII</source>
         <translation>ASCII</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="354"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="389"/>
         <source>HEX</source>
         <translation>HEX</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="364"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="399"/>
         <source>No Line Ending</source>
         <translation>ללא סיום שורה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="365"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="400"/>
         <source>New Line</source>
         <translation>שורה חדשה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="366"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="401"/>
         <source>Carriage Return</source>
         <translation>החזרת עגלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="367"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="402"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="377"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="412"/>
         <source>Text</source>
         <translation>טקסט</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="378"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="413"/>
         <source>Hex</source>
         <translation>הקס</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="1295"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="1393"/>
         <source>[Connection Sequence]</source>
         <translation>[רצף חיבור]</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="409"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="444"/>
         <source>No Checksum</source>
         <translation>ללא סיכום ביקורת</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="1219"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="1317"/>
         <source>Device %1</source>
         <translation>התקן %1</translation>
     </message>
@@ -5387,6 +5639,351 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
 </context>
 <context>
+    <name>ConsoleAutoReply</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Starts with</source>
+        <translation>מתחיל עם</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Ends with</source>
+        <translation>מסתיים עם</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Equals</source>
+        <translation>שווה ל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Contains</source>
+        <translation>מכיל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Pattern</source>
+        <translation>דפוס</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Regular expression</source>
+        <translation>ביטוי רגולרי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="120"/>
+        <source>When a received message matches a rule, its reply is sent to the same device. Text rules look at one line at a time. Hexadecimal rules look at the bytes received until the line goes quiet.</source>
+        <translation>כאשר הודעה שהתקבלה תואמת כלל, התשובה שלה נשלחת לאותו התקן. כללי טקסט בודקים שורה אחת בכל פעם. כללי הקסדצימלי בודקים את הבתים שהתקבלו עד שהשורה שוקטת.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="129"/>
+        <source>%1 sent</source>
+        <translation>%1 נשלח</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="141"/>
+        <source>Stop Replying</source>
+        <translation>הפסק תשובה אוטומטית</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="141"/>
+        <source>Start Replying</source>
+        <translation>התחל תשובה אוטומטית</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="146"/>
+        <source>Stop answering received messages</source>
+        <translation>הפסק תשובה להודעות שהתקבלו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="147"/>
+        <source>Answer received messages with the enabled rules. Stops when the device disconnects.</source>
+        <translation>תשובה להודעות שהתקבלו באמצעות הכללים המופעלים. מפסיק כאשר ההתקן מתנתק.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="172"/>
+        <source>When a message</source>
+        <translation>כאשר הודעה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="178"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="197"/>
+        <source>Hex</source>
+        <translation>הקס</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="186"/>
+        <source>This text or bytes</source>
+        <translation>טקסט או בתים זה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="192"/>
+        <source>Send this reply</source>
+        <translation>שלח תשובה זו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="204"/>
+        <source>Line ending</source>
+        <translation>סיום שורה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="210"/>
+        <source>Checksum</source>
+        <translation>Checksum</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="352"/>
+        <source>Move up.</source>
+        <translation>העבר למעלה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="371"/>
+        <source>Move down.</source>
+        <translation>העבר למטה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="390"/>
+        <source>Remove this rule.</source>
+        <translation>הסר כלל זה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="407"/>
+        <source>No rules yet. Add one, edit what it looks for and what it answers, then tick it.</source>
+        <translation>עדיין אין כללים. הוסף כלל אחד, ערוך את מה שהוא מחפש ומה הוא עונה, ואז סמן אותו.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="422"/>
+        <source>Add Rule</source>
+        <translation>הוסף כלל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="428"/>
+        <source>Add a rule. New rules start unticked.</source>
+        <translation>הוסף כלל. כללים חדשים מתחילים ללא סימון.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
+        <source>Quiet time:</source>
+        <translation>זמן שקט:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
+        <source>Milliseconds without data that end a message for hexadecimal rules.</source>
+        <translation>אלפיות שנייה ללא נתונים המסיימות הודעה לכללי הקסדצימלי.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="453"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleBusMonitor</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="65"/>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="65"/>
+        <source>%1 s</source>
+        <translation>%1 שניות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="110"/>
+        <source>Messages</source>
+        <translation>הודעות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="110"/>
+        <source>Modbus RTU</source>
+        <translation>Modbus RTU</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="123"/>
+        <source>Resume</source>
+        <translation>המשך</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="123"/>
+        <source>Pause</source>
+        <translation>השהה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="132"/>
+        <source>Clear</source>
+        <translation>נקה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
+        <source>Response timeout:</source>
+        <translation>תפוגת תגובה:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
+        <source>Quiet time:</source>
+        <translation>זמן שקט:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="185"/>
+        <source>Issues only</source>
+        <translation>רק בעיות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="218"/>
+        <source>%1 messages, %2 errors, %3 warnings, every %4</source>
+        <translation>%1 הודעות, %2 שגיאות, %3 אזהרות, כל %4</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="236"/>
+        <source>Table</source>
+        <translation>טבלה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="242"/>
+        <source>Timeline</source>
+        <translation>ציר הזמן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="400"/>
+        <source>Waiting for Modbus RTU traffic on the connected line</source>
+        <translation>מחכה לתעבורת Modbus RTU בקו המחובר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="401"/>
+        <source>Waiting for messages on the connected device</source>
+        <translation>מחכה להודעות בהתקן המחובר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="425"/>
+        <source>Window: %1</source>
+        <translation>חלון: %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="433"/>
+        <source>Zoom In</source>
+        <translation>התקרב</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="440"/>
+        <source>Zoom Out</source>
+        <translation>התרחק</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="511"/>
+        <source>Master (TX)</source>
+        <translation>Master (TX)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="511"/>
+        <source>TX</source>
+        <translation>TX</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="519"/>
+        <source>Slave (RX)</source>
+        <translation>Slave (RX)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="519"/>
+        <source>RX</source>
+        <translation>RX</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="550"/>
+        <source>Scroll to zoom. Hover a bar for its contents.</source>
+        <translation>גלול לזום. העבר עכבר על עמודה כדי לראות את התוכן שלה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="568"/>
+        <source>%1  %2  %3 bytes</source>
+        <translation>%1  %2  %3 בתים</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleHighlightRules</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="83"/>
+        <source>Choose Color</source>
+        <translation>בחר צבע</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
+        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>כל כלל צובע מילה בכל מקום שהיא מופיעה בקונסול. רק התצוגה משתנה: הטקסט המועתק וקובץ היומן של הקונסול נשארים כפי שהתקבלו. כאשר שני כללים חופפים, זה שגבוה יותר ברשימה מנצח.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
+        <source>Word</source>
+        <translation>מילה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="157"/>
+        <source>Match case</source>
+        <translation>התאמת אותיות גדולות/קטנות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="164"/>
+        <source>Text</source>
+        <translation>טקסט</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="171"/>
+        <source>Fill</source>
+        <translation>מילוי</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="178"/>
+        <source>Preview</source>
+        <translation>תצוגה מקדימה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="265"/>
+        <source>Click to choose the text color.</source>
+        <translation>לחץ כדי לבחור את צבע הטקסט.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="279"/>
+        <source>Click to choose the fill color.</source>
+        <translation>לחץ כדי לבחור את צבע המילוי.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="312"/>
+        <source>Move up.</source>
+        <translation>העבר למעלה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="331"/>
+        <source>Move down.</source>
+        <translation>העבר למטה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="350"/>
+        <source>Remove this rule.</source>
+        <translation>הסר כלל זה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
+        <source>No rules yet. Add one and type the word to colour.</source>
+        <translation>אין כללים עדיין. הוסף אחד והקלד את המילה לצביעה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="378"/>
+        <source>Add Rule</source>
+        <translation>הוסף כלל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="384"/>
+        <source>Add a rule, then change its word and colors.</source>
+        <translation>הוסף כלל, ואז שנה את המילה והצבעים שלו</translation>
+    </message>
+</context>
+<context>
     <name>ConsoleSendLibrary</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="116"/>
@@ -5410,7 +6007,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="153"/>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="236"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="323"/>
         <source>Save as project action</source>
         <translation>שמור כפעולת פרויקט</translation>
     </message>
@@ -5420,42 +6017,92 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>מוקבע</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="183"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="179"/>
+        <source>Sending the ticked pins in order…</source>
+        <translation>שליחת הסיכות המסומנות לפי הסדר…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="180"/>
+        <source>Tick pins and set a delay in ms to send them as a list.</source>
+        <translation>סמן סיכות והגדר עיכוב במילישניות כדי לשלוח אותן כרשימה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="184"/>
+        <source>Run List</source>
+        <translation>הפעל רשימה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="187"/>
+        <source>Send every ticked pin once, in order</source>
+        <translation>שלח כל סיכה מסומנת פעם אחת, לפי הסדר</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="192"/>
+        <source>Loop</source>
+        <translation>לולאת בקרה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="195"/>
+        <source>Send the ticked pins in order and start over until stopped</source>
+        <translation>שלח את הסיכות המסומנות לפי הסדר והתחל מחדש עד להפסקה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="200"/>
+        <source>Stop</source>
+        <translation>עצור</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="204"/>
+        <source>Stop sending the list</source>
+        <translation>הפסק את שליחת הרשימה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="234"/>
+        <source>Include this pin when the list is sent</source>
+        <translation>כלול סיכה זו כאשר הרשימה נשלחת</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="251"/>
         <source>Fill the send field and restore this pin's send settings</source>
         <translation>מלא את שדה השליחה והחזר את הגדרות השליחה של הגדרה זו</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="196"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="264"/>
         <source>Pin name</source>
         <translation>שם הגדרה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="214"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="288"/>
+        <source>Milliseconds to wait before this pin is sent in a list</source>
+        <translation>מילישניות להמתנה לפני שליחת סיכה זו ברשימה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="301"/>
         <source>Move up</source>
         <translation>העבר למעלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="220"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="307"/>
         <source>Move down</source>
         <translation>העבר למטה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="228"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="315"/>
         <source>Rename pin</source>
         <translation>שנה שם הגדרה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="241"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="328"/>
         <source>Delete pin</source>
         <translation>מחק סיכה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="249"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="336"/>
         <source>Project Actions</source>
         <translation>פעולות פרויקט</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="263"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="350"/>
         <source>Trigger this project action</source>
         <translation>הפעל פעולת פרויקט זו</translation>
     </message>
@@ -6669,92 +7316,92 @@ v
 <context>
     <name>DataModel::FrameParserModel</name>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Plain text (UTF-8)</source>
         <translation>טקסט רגיל (UTF-8)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Hexadecimal</source>
         <translation>הקסדצימלי</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Base64</source>
         <translation>Base64</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Binary (raw bytes)</source>
         <translation>בינארי (בתים גולמיים)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="277"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="287"/>
         <source>End delimiter only</source>
         <translation>תוחם סיום בלבד</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="278"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="288"/>
         <source>Start + end delimiters</source>
         <translation>תוחם התחלה + סיום</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
         <source>Start delimiter only</source>
         <translation>תוחם התחלה בלבד</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="280"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
         <source>No delimiters (whole chunk)</source>
         <translation>ללא תוחמים (נתח שלם)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
         <source>Fixed length</source>
         <translation>אורך קבוע</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="292"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="302"/>
         <source>No Checksum</source>
         <translation>ללא סיכום ביקורת</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="323"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="333"/>
         <source>Select Frame Parser Template</source>
         <translation>בחר תבנית מפענח מסגרות</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="324"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="334"/>
         <source>Choose a template to load:</source>
         <translation>בחר תבנית לטעינה:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="509"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="650"/>
         <source>Invalid hexadecimal input.</source>
         <translation>קלט הקסדצימלי לא תקין.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="547"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="688"/>
         <source>No template selected.</source>
         <translation>לא נבחרה תבנית.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="578"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="719"/>
         <source>Dataset %1</source>
         <translation>מערך נתונים %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="614"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="755"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>%1 מסגרות חולצו | %2 בתים נצרכו | %3 בתים במאגר | %4 נדחו</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="685"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="826"/>
         <source>Invalid JSON: %1</source>
         <translation>JSON לא תקין: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="781"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="922"/>
         <source>Parameters</source>
         <translation>פרמטרים</translation>
     </message>
@@ -11371,6 +12018,124 @@ Add controller tags above to poll them.</source>
     </message>
 </context>
 <context>
+    <name>FieldLayoutEditor</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="62"/>
+        <source>Unsigned</source>
+        <translation>ללא סימן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="62"/>
+        <source>Signed</source>
+        <translation>עם סימן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="63"/>
+        <source>Float 32</source>
+        <translation>נקודה צפה 32 סיביות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="63"/>
+        <source>Float 64</source>
+        <translation>נקודה צפה 64 סיביות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="64"/>
+        <source>Little endian</source>
+        <translation>קטן-אנדיאן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="64"/>
+        <source>Big endian</source>
+        <translation>גדול-אנדיאן</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="184"/>
+        <source>Each row becomes one channel. Describe where the value sits in the frame and how its bits are read.</source>
+        <translation>כל שורה הופכת לערוץ אחד. תאר היכן הערך נמצא בתוך ה-Frame וכיצד הסיביות שלו נקראות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="198"/>
+        <source>#</source>
+        <translation>#</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="204"/>
+        <source>Byte</source>
+        <translation>בית</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="210"/>
+        <source>Bit</source>
+        <translation>סיבית</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="216"/>
+        <source>Bits</source>
+        <translation>סיביות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="222"/>
+        <source>Type</source>
+        <translation>סוג</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="228"/>
+        <source>Byte order</source>
+        <translation>סדר הבתים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="234"/>
+        <source>Scale</source>
+        <translation>קנה מידה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="240"/>
+        <source>Offset</source>
+        <translation>היסט</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="247"/>
+        <source>Sample value</source>
+        <translation>ערך לדוגמה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="403"/>
+        <source>Move up.</source>
+        <translation>העבר למעלה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="425"/>
+        <source>Move down.</source>
+        <translation>העבר למטה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="448"/>
+        <source>Remove this field.</source>
+        <translation>הסר שדה זה.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="471"/>
+        <source>Add Field</source>
+        <translation>הוסף שדה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="477"/>
+        <source>Add a field after the last one.</source>
+        <translation>הוסף שדה אחרי האחרון.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
+        <source>Sample frame:</source>
+        <translation>Frame לדוגמה:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
+        <source>Paste a frame as hexadecimal bytes, for example A5 FF 85</source>
+        <translation>הדבק frame כבתים הקסדצימליים, לדוגמה A5 FF 85</translation>
+    </message>
+</context>
+<context>
     <name>FileDropArea</name>
     <message>
         <location filename="../../qml/Widgets/FileDropArea.qml" line="135"/>
@@ -12363,82 +13128,82 @@ Add controller tags above to poll them.</source>
 <context>
     <name>IO::ConnectionManager</name>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>UART/COM</source>
         <translation>UART/COM</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>Network</source>
         <translation>רשת</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>Bluetooth LE</source>
         <translation>Bluetooth LE</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>Audio</source>
         <translation>אודיו</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>CAN Bus</source>
         <translation>אפיק CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>USB Device</source>
         <translation>התקן USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>HID Device</source>
         <translation>התקן HID</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>Process</source>
         <translation>תהליך</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>MQTT Subscriber</source>
         <translation>מנוי MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="252"/>
         <source>EtherNet/IP</source>
         <translation>EtherNet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="252"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="879"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="880"/>
         <source>The device did not open</source>
         <translation>ההתקן לא נפתח</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="658"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="659"/>
         <source>connection attempt failed</source>
         <translation>ניסיון החיבור נכשל</translation>
     </message>
@@ -15175,228 +15940,228 @@ Check that your user is in the 'plugdev' group or that a udev rule grants access
 <context>
     <name>IO::Drivers::UART</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="90"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="91"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="465"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="504"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="92"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="93"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="467"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="506"/>
         <source>None</source>
         <translation>ללא</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="304"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="587"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="306"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="589"/>
         <source>Failed to set baud rate</source>
         <translation>כשל בהגדרת קצב שידור</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="305"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="307"/>
         <source>Baud rate %1 rejected for port "%2": %3</source>
         <translation>קצב שידור %1 נדחה עבור יציאה "%2": %3</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="328"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="330"/>
         <source>Failed to connect to serial port "%1"</source>
         <translation>כשל בהתחברות ליציאה טורית "%1"</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="423"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="806"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="425"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="808"/>
         <source>Select Port</source>
         <translation>בחר פורט</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="466"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="468"/>
         <source>Even</source>
         <translation>זוגי</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="467"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="469"/>
         <source>Odd</source>
         <translation>אי-זוגי</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="468"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="470"/>
         <source>Space</source>
         <translation>רווח</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="469"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="471"/>
         <source>Mark</source>
         <translation>סימון</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="505"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="507"/>
         <source>RTS/CTS</source>
         <translation>RTS/CTS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="506"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="508"/>
         <source>XON/XOFF</source>
         <translation>XON/XOFF</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="588"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="590"/>
         <source>Baud rate %1 rejected: %2</source>
         <translation>קצב באוד %1 נדחה: %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="668"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="670"/>
         <source>"%1" is not a valid path</source>
         <translation>"%1" אינו נתיב חוקי</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="669"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="671"/>
         <source>Please type another path to register a custom serial device</source>
         <translation>נא להזין נתיב אחר לרישום התקן טורי מותאם אישית</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="677"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="679"/>
         <source>Serial device not registered</source>
         <translation>התקן טורי לא רשום</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="678"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="680"/>
         <source>"%1" is not a valid path; type another path to register a custom serial device.</source>
         <translation>"%1" אינו נתיב תקין; הזן נתיב אחר לרישום התקן טורי מותאם אישית.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="881"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="883"/>
         <source>Critical error on serial port "%1"</source>
         <translation>שגיאה קריטית ביציאה הטורית "%1"</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="870"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="872"/>
         <source>Unknown error</source>
         <translation>שגיאה לא ידועה</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="924"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="926"/>
         <source>No error occurred.</source>
         <translation>לא אירעה שגיאה.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="925"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="927"/>
         <source>The specified device could not be found. Check the connection and try again.</source>
         <translation>ההתקן המצוין לא נמצא. יש לבדוק את החיבור ולנסות שוב.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="926"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="928"/>
         <source>Permission denied. Ensure the application has the necessary access rights to the device.</source>
         <translation>הגישה נדחתה. יש לוודא שליישום יש הרשאות גישה נדרשות להתקן.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="927"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="929"/>
         <source>Failed to open the device. It may already be in use or unavailable.</source>
         <translation>פתיחת ההתקן נכשלה. ייתכן שהוא כבר בשימוש או שאינו זמין.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="928"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="930"/>
         <source>An error occurred while writing data to the device.</source>
         <translation>אירעה שגיאה בעת כתיבת נתונים להתקן.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="929"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="931"/>
         <source>An error occurred while reading data from the device.</source>
         <translation>אירעה שגיאה בעת קריאת נתונים מההתקן.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="930"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="932"/>
         <source>A critical resource error occurred. The device may have been disconnected or is no longer accessible.</source>
         <translation>אירעה שגיאת משאב קריטית. ייתכן שההתקן נותק או שאינו זמין עוד.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="931"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="933"/>
         <source>The requested operation is not supported on this device.</source>
         <translation>הפעולה המבוקשת אינה נתמכת בהתקן זה.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="932"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="934"/>
         <source>An unknown error occurred. Check the device and try again.</source>
         <translation>אירעה שגיאה לא ידועה. בדוק את ההתקן ונסה שוב.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="933"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="935"/>
         <source>The operation timed out. The device may not be responding.</source>
         <translation>תם הזמן המוקצב לפעולה. ייתכן שההתקן אינו מגיב.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="934"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="936"/>
         <source>The device is not open. Open the device before attempting this operation.</source>
         <translation>ההתקן אינו פתוח. פתח את ההתקן לפני ביצוע פעולה זו.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1021"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1040"/>
         <source>BREAK release failed</source>
         <translation>שחרור BREAK נכשל</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1022"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1041"/>
         <source>The serial port refused to release the BREAK condition; disconnecting.</source>
         <translation>יציאת הסידרה סירבה לשחרר את תנאי BREAK; מתנתקים.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1128"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1147"/>
         <source>Hold RTS failed</source>
         <translation>החזקת RTS נכשלה</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1129"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1148"/>
         <source>The serial port refused to set RTS: %1</source>
         <translation>יציאת הסידרה סירבה להגדיר RTS: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1160"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1179"/>
         <source>Completed, the device is ready</source>
         <translation>הושלם, ההתקן מוכן</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1170"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1184"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1189"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1203"/>
         <source>Connection Sequence failed</source>
         <translation>רצף החיבור נכשל</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1277"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1296"/>
         <source>Serial Port</source>
         <translation>יציאה טורית</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1285"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1304"/>
         <source>Baud Rate</source>
         <translation>קצב שידור</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1293"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1312"/>
         <source>Parity</source>
         <translation>זוגיות</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1301"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1320"/>
         <source>Data Bits</source>
         <translation>סיביות נתונים</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1309"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1328"/>
         <source>Stop Bits</source>
         <translation>סיביות עצירה</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1317"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1336"/>
         <source>Flow Control</source>
         <translation>בקרת זרימה</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1325"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1344"/>
         <source>DTR</source>
         <translation>DTR</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1332"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1351"/>
         <source>Hold RTS</source>
         <translation>החזקת RTS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1340"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1359"/>
         <source>Auto-Reconnect</source>
         <translation>התחברות מחדש אוטומטית</translation>
     </message>
@@ -16594,8 +17359,8 @@ Another driver or application may already have it open. On Linux, try unloading 
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="342"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="391"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
@@ -16606,14 +17371,14 @@ Another driver or application may already have it open. On Linux, try unloading 
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
         <source>Select All</source>
         <translation>בחר הכול</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="435"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
         <source>Product</source>
         <translation>מוצר</translation>
     </message>
@@ -16638,362 +17403,372 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>שימוש במכשירים</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="306"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <source>Unlimited devices</source>
+        <translation>התקנים ללא הגבלה</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <source>Up to %1 devices</source>
+        <translation>עד %1 התקנים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
         <source>%1 devices in use (Unlimited plan)</source>
         <translation>%1 מכשירים בשימוש (תוכנית ללא הגבלה)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="307"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
         <source>%1 of %2 devices used</source>
         <translation>%1 מתוך %2 מכשירים בשימוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="317"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="452"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
         <source>Device ID</source>
         <translation>מזהה מכשיר</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="364"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
         <source>License Key</source>
         <translation>מפתח רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="442"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
         <source>Serial Studio %1 (Offline)</source>
         <translation>Serial Studio %1 (לא מקוון)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="469"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
         <source>Expires</source>
         <translation>תוקף</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="476"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
         <source>%1 (%2 days left)</source>
         <translation>%1 (נותרו %2 ימים)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="489"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
         <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
         <translation>הרישיון הלא־מקוון שלך יפוג בקרוב. יש לבקש אישור חדש כדי להישאר מופעל.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="506"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
         <source>Customer Portal</source>
         <translation>פורטל לקוחות</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="517"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
         <source>Buy License</source>
         <translation>רכישת רישיון</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="524"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
         <source>Activate</source>
         <translation>הפעלה</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="535"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
         <source>Activate Offline…</source>
         <translation>הפעלה לא־מקוונת…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="544"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
         <source>Deactivate</source>
         <translation>ביטול הפעלה</translation>
     </message>
 </context>
 <context>
-    <name>Licensing::LemonSqueezy</name>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="595"/>
-        <source>There was an issue validating your license.</source>
-        <translation>אירעה בעיה באימות הרישיון שלך.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="614"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="818"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="950"/>
-        <source>The license key you provided does not belong to Serial Studio.</source>
-        <translation>מפתח הרישיון שסיפקת אינו שייך ל-Serial Studio.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="615"/>
-        <source>Please double-check that you purchased your license from the official Serial Studio store.</source>
-        <translation>יש לוודא שרכשת את הרישיון מהחנות הרשמית של Serial Studio.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="620"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="822"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="953"/>
-        <source>This license key does not belong to Serial Studio.</source>
-        <translation>מפתח רישיון זה אינו שייך ל-Serial Studio.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="628"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="829"/>
-        <source>This license key was activated on a different device.</source>
-        <translation>מפתח רישיון זה הופעל במכשיר אחר.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="629"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="830"/>
-        <source>Deactivate it there first or contact support for help.</source>
-        <translation>יש לבטל את ההפעלה שם תחילה או לפנות לתמיכה לקבלת עזרה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="633"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="833"/>
-        <source>This license key is activated on a different device.</source>
-        <translation>מפתח רישיון זה הופעל במכשיר אחר.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="641"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="841"/>
-        <source>This license is not currently active.</source>
-        <translation>רישיון זה אינו פעיל כרגע.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="642"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="842"/>
-        <source>It may have expired or been deactivated (status: %1).</source>
-        <translation>ייתכן שפג תוקפו או שבוטלה הפעלתו (סטטוס: %1).</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="646"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="846"/>
-        <source>The license is not active (status: %1).</source>
-        <translation>הרישיון אינו פעיל (סטטוס: %1).</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="653"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="852"/>
-        <source>Something went wrong on the server.</source>
-        <translation>משהו השתבש בשרת.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="654"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="853"/>
-        <source>No activation ID was returned.</source>
-        <translation>לא הוחזר מזהה הפעלה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="658"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="856"/>
-        <source>The server returned no activation ID.</source>
-        <translation>השרת לא החזיר מזהה הפעלה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="665"/>
-        <source>Could not validate your license at this time.</source>
-        <translation>לא ניתן לאמת את הרישיון כעת.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="666"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="863"/>
-        <source>Try again later.</source>
-        <translation>יש לנסות שוב מאוחר יותר.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="670"/>
-        <source>The server could not validate this license.</source>
-        <translation>השרת לא הצליח לאמת את הרישיון.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="695"/>
-        <source>%1 %2</source>
-        <translation>%1 %2</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="693"/>
-        <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="218"/>
-        <source>The license key format is not valid.</source>
-        <translation>פורמט מפתח הרישיון אינו תקין.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="223"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="346"/>
-        <source>Another licensing request is already running.</source>
-        <translation>בקשת רישוי אחרת כבר פועלת.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="335"/>
-        <source>The offline certificate was kept on this device.</source>
-        <translation>אישור הרישוי הלא-מקוון נשמר במכשיר זה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="341"/>
-        <source>No online license is active on this device.</source>
-        <translation>אין רישיון מקוון פעיל במכשיר זה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="568"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="881"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="919"/>
-        <source>The activation server could not be reached.</source>
-        <translation>לא ניתן להגיע לשרת ההפעלה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="751"/>
-        <source>Your license has been successfully activated.</source>
-        <translation>הרישיון הופעל בהצלחה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="752"/>
-        <source>Thank you for supporting Serial Studio!
-You now have access to all premium features.</source>
-        <translation>תודה על התמיכה ב-Serial Studio!
-כעת יש לך גישה לכל התכונות המתקדמות.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="773"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="890"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="927"/>
-        <source>The server response could not be read.</source>
-        <translation>לא ניתן לקרוא את תגובת השרת.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="779"/>
-        <source>The server returned an empty response.</source>
-        <translation>השרת החזיר תגובה ריקה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="809"/>
-        <source>There was an issue activating your license.</source>
-        <translation>הייתה בעיה בהפעלת הרישיון.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="819"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="951"/>
-        <source>Double-check that you purchased your license from the official Serial Studio store.</source>
-        <translation>יש לוודא שהרישיון נרכש מהחנות הרשמית של Serial Studio.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="862"/>
-        <source>Could not activate your license at this time.</source>
-        <translation>לא ניתן להפעיל את הרישיון שלך כעת.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="866"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="896"/>
-        <source>The server refused to activate this license.</source>
-        <translation>השרת סירב להפעיל רישיון זה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="942"/>
-        <source>There was an issue deactivating your license.</source>
-        <translation>הייתה בעיה בביטול הרישיון שלך.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="959"/>
-        <source>Could not deactivate your license at this time.</source>
-        <translation>לא ניתן לבטל את הרישיון שלך כעת.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="960"/>
-        <source>Try again later. Your seat is still in use.</source>
-        <translation>יש לנסות שוב מאוחר יותר. המושב שלך עדיין בשימוש.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="962"/>
-        <source>The server did not release this device's seat.</source>
-        <translation>השרת לא שחרר את המושב של מכשיר זה.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="969"/>
-        <source>Your license has been deactivated.</source>
-        <translation>הרישיון שלך בוטל.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="970"/>
-        <source>Access to Pro features has been removed.
-Thank you again for supporting Serial Studio!</source>
-        <translation>הגישה לתכונות Pro הוסרה.
-תודה שוב על תמיכתך ב־Serial Studio!</translation>
-    </message>
-</context>
-<context>
     <name>Licensing::OfflineLicense</name>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="188"/>
         <source>Remove the offline license from this device?</source>
         <translation>להסיר את הרישיון הלא־מקוון מהתקן זה?</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="194"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="189"/>
         <source>This does not free your license seat, because deactivations cannot be verified on offline devices. You can reactivate this device with the same license file as long as its machine ID does not change.</source>
         <translation>פעולה זו אינה משחררת את מושב הרישיון שלך, מכיוון שלא ניתן לאמת ביטולי הפעלה במכשירים לא־מקוונים. ניתן להפעיל מחדש מכשיר זה עם אותו קובץ רישיון כל עוד מזהה המכשיר שלו אינו משתנה.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="198"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
         <source>Offline Activation</source>
         <translation>הפעלה לא מקוונת</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="220"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="215"/>
         <source>Could not open the certificate file.</source>
         <translation>לא ניתן לפתוח את קובץ האישור.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="227"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="222"/>
         <source>The certificate file is too large to be valid.</source>
         <translation>קובץ האישור גדול מדי כדי להיות תקף.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="254"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="249"/>
         <source>Could not write the device file.</source>
         <translation>לא ניתן לכתוב את קובץ ההתקן.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="292"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="287"/>
         <source>The stored certificate could not be decrypted on this machine.</source>
         <translation>לא ניתן לפענח את האישור המאוחסן במכשיר זה.</translation>
     </message>
 </context>
 <context>
+    <name>Licensing::Polar</name>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="244"/>
+        <source>The license key format is not valid.</source>
+        <translation>פורמט מפתח הרישיון אינו תקף.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="249"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="447"/>
+        <source>Another licensing request is already running.</source>
+        <translation>בקשת רישוי נוספת כבר בתהליך.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="436"/>
+        <source>The offline certificate was kept on this device.</source>
+        <translation>אישור הלא־מקוון נשמר בהצלחה בהתקן זה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="442"/>
+        <source>No online license is active on this device.</source>
+        <translation>אין רישיון מקוון פעיל בהתקן זה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="707"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1011"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1049"/>
+        <source>The activation server could not be reached.</source>
+        <translation>לא ניתן להגיע לשרת ההפעלה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="731"/>
+        <source>There was an issue validating your license.</source>
+        <translation>אירעה בעיה בעת אימות הרישיון.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="749"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="948"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1076"/>
+        <source>The license key you provided does not belong to Serial Studio.</source>
+        <translation>מפתח הרישיון שסיפקת אינו שייך ל-Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="750"/>
+        <source>Please double-check that you purchased your license from the official Serial Studio store.</source>
+        <translation>אנא בדוק שוב כי רכשת את הרישיון מחנות Serial Studio הרשמית.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="755"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="952"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1079"/>
+        <source>This license key does not belong to Serial Studio.</source>
+        <translation>מפתח רישיון זה אינו שייך ל-Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="763"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="959"/>
+        <source>This license key was activated on a different device.</source>
+        <translation>מפתח רישיון זה הופעל בהתקן אחר.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="764"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="960"/>
+        <source>Deactivate it there first or contact support for help.</source>
+        <translation>בטל את הפעלתו שם תחילה או צור קשר עם התמיכה לקבלת עזרה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="768"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="963"/>
+        <source>This license key is activated on a different device.</source>
+        <translation>מפתח רישיון זה מופעל בהתקן אחר.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="776"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="971"/>
+        <source>This license is not currently active.</source>
+        <translation>הרישיון אינו פעיל כרגע.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="777"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="972"/>
+        <source>It may have expired or been deactivated (status: %1).</source>
+        <translation>ייתכן שפג או בוטל (סטטוס: %1).</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="781"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="976"/>
+        <source>The license is not active (status: %1).</source>
+        <translation>הרישיון אינו פעיל (סטטוס: %1).</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="788"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="982"/>
+        <source>Something went wrong on the server.</source>
+        <translation>משהו השתבש בשרת.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="789"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="983"/>
+        <source>No activation ID was returned.</source>
+        <translation>לא הוחזר מזהה הפעלה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="793"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="986"/>
+        <source>The server returned no activation ID.</source>
+        <translation>השרת לא החזיר מזהה הפעלה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="800"/>
+        <source>Could not validate your license at this time.</source>
+        <translation>לא ניתן היה לאמת את הרישיון שלך כרגע.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="801"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="993"/>
+        <source>Try again later.</source>
+        <translation>נסה שוב מאוחר יותר.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="805"/>
+        <source>The server could not validate this license.</source>
+        <translation>השרת לא יכול היה לאמת רישיון זה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="828"/>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="830"/>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="885"/>
+        <source>Your license has been successfully activated.</source>
+        <translation>הרישיון שלך הופעל בהצלחה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="886"/>
+        <source>Thank you for supporting Serial Studio!
+You now have access to all premium features.</source>
+        <translation>תודה על תמיכתך ב-Serial Studio!
+כעת יש לך גישה לכל התכונות הפרימיום.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="906"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1020"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1057"/>
+        <source>The server response could not be read.</source>
+        <translation>לא ניתן לקרוא את תגובת השרת.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="912"/>
+        <source>The server returned an empty response.</source>
+        <translation>השרת החזיר תגובה ריקה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="939"/>
+        <source>There was an issue activating your license.</source>
+        <translation>חלה בעיה בהפעלת הרישיון שלך.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="949"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1077"/>
+        <source>Double-check that you purchased your license from the official Serial Studio store.</source>
+        <translation>בדוק שוב שרכשת את הרישיון מחנות Serial Studio הרשמי.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="992"/>
+        <source>Could not activate your license at this time.</source>
+        <translation>לא ניתן היה להפעיל את הרישיון שלך כרגע.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="996"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1026"/>
+        <source>The server refused to activate this license.</source>
+        <translation>השרת סירב להפעיל רישיון זה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1068"/>
+        <source>There was an issue deactivating your license.</source>
+        <translation>חלה בעיה בביטול הפעלת הרישיון שלך.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1085"/>
+        <source>Could not deactivate your license at this time.</source>
+        <translation>לא היה ניתן להשבית את הרישיון שלך כרגע.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1086"/>
+        <source>Try again later. Your seat is still in use.</source>
+        <translation>נסה שוב מאוחר יותר. המושב שלך עדיין בשימוש.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1088"/>
+        <source>The server did not release this device's seat.</source>
+        <translation>השרת לא שחרר את המושב של התקן זה.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1095"/>
+        <source>Your license has been deactivated.</source>
+        <translation>הרישיון שלך הושבת.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1096"/>
+        <source>Access to Pro features has been removed.
+Thank you again for supporting Serial Studio!</source>
+        <translation>הגישה לתכונות Pro הוסרה.
+תודה שוב על תמיכתך ב-Serial Studio!</translation>
+    </message>
+</context>
+<context>
     <name>Licensing::TrialGate</name>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="136"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="135"/>
         <source>Start your free 14-day Serial Studio Pro trial?</source>
         <translation>להתחיל ניסיון חינמי של 14 ימים של Serial Studio Pro?</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="137"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="136"/>
         <source>This feature is part of Serial Studio Pro. The trial unlocks every Pro feature for 14 days, with no account and no payment. An internet connection is required to register the trial on this machine.</source>
         <translation>תכונה זו היא חלק מ-Serial Studio Pro. הניסיון פותח כל תכונת Pro למשך 14 ימים, ללא חשבון וללא תשלום. נדרשת חיבור לאינטרנט כדי להירשם לניסיון במכונה זו.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="142"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="141"/>
         <source>Serial Studio Pro Trial</source>
         <translation>ניסיון Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="195"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="173"/>
+        <source>Your trial has ended. Activate a license or purchase one to keep using Serial Studio Pro.</source>
+        <translation>תקופת הניסיון שלך הסתיימה. הפעל רישיון או קנה אחד כדי להמשיך להשתמש ב-Serial Studio Pro.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="193"/>
         <source>Activate License</source>
         <translation>הפעל רישיון</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="196"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="194"/>
         <source>Get Serial Studio Pro</source>
         <translation>רכוש את Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="174"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="172"/>
         <source>This feature requires Serial Studio Pro</source>
         <translation>תכונה זו דורשת Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="175"/>
-        <source>Your trial has ended. All free features remain fully functional; activate a license or purchase one to use Pro features again.</source>
-        <translation>התקופת הניסיון שלך הסתיימה. כל התכונות החינמיות נותרות פעילות במלואן; הפעל רישיון או רכוש אחד כדי להשתמש שוב בתכונות Pro.</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="178"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="176"/>
         <source>Serial Studio Pro</source>
         <translation>Serial Studio Pro</translation>
     </message>
@@ -19236,52 +20011,57 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>MultiPlot</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="352"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="381"/>
         <source>Interpolation: %1</source>
         <translation>אינטרפולציה: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="381"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
         <source>Show X Axis Label</source>
         <translation>הצג תווית ציר X</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="392"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
         <source>Show Y Axis Label</source>
         <translation>הצג תווית ציר Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="403"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
         <source>Show Crosshair</source>
         <translation>הצג כוונת</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="474"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
+        <source>Lanes: one band per channel, each with its own Y range</source>
+        <translation>נתיבים: פס אחד לכל ערוץ, כל אחד עם טווח Y משלו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
         <source>Pause</source>
         <translation>השהה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="474"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
         <source>Resume</source>
         <translation>המשך</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="419"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
         <source>Sweep / Trigger Mode</source>
         <translation>מצב סריקה / טריגר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="431"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
         <source>Trigger Settings</source>
         <translation>הגדרות טריגר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="455"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
         <source>Reset View</source>
         <translation>אפס תצוגה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="461"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
         <source>Axis Range Settings</source>
         <translation>הגדרות טווח צירים</translation>
     </message>
@@ -19808,9 +20588,15 @@ Add groups above to poll multiple register types.</source>
         <translation>שמות שדות מופרדים בפסיקים או נתיבי JSON כגון temp, hum או imu.ax, acc[0]. השאר ריק לערכים מיקומיים</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp" line="379"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="303"/>
         <source>Fields</source>
         <translation>שדות</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp" line="380"/>
+        <source>One entry per channel: byte offset, bit offset, bit length, type, byte order, scale and offset.</source>
+        <translation>ערך אחד לכל ערוץ: היסט בתים, היסט סיביות, אורך סיביות, סוג, סדר בתים, קנה מידה והיסט.</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="304"/>
@@ -19821,6 +20607,16 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="313"/>
         <source>Byte order of every multi-byte field.</source>
         <translation>סדר הבתים של כל שדה רב-בתי.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp" line="191"/>
+        <source>Remove end marker</source>
+        <translation>הסר סמן סיום</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp" line="192"/>
+        <source>Drops a trailing 00 00 80 7F before decoding. Turn off only when the last value of a frame can be positive infinity.</source>
+        <translation>מוריד סיום 00 00 80 7F לפני פענוח. כבה רק כאשר הערך האחרון של Frame יכול להיות אינסוף חיובי.</translation>
     </message>
 </context>
 <context>
@@ -20856,6 +21652,14 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX: %2</translation>
+    </message>
+</context>
+<context>
+    <name>PlotLaneLabels</name>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotLaneLabels.qml" line="103"/>
+        <source>%1  %2 to %3</source>
+        <translation>%1  %2 עד %3</translation>
     </message>
 </context>
 <context>
@@ -22816,7 +23620,7 @@ Reload it?</source>
 <context>
     <name>QObject</name>
     <message numerus="yes">
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="77"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="72"/>
         <source>Pro trial: %n day(s) remaining.</source>
         <translation>
             <numerusform>ניסיון Pro: %n יום(ים) נותרים.</numerusform>
@@ -22824,27 +23628,27 @@ Reload it?</source>
         </translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="80"/>
-        <source>Pro trial expired. Free features remain fully functional.</source>
-        <translation>ניסיון Pro פג תוקף. התכונות החינמיות נותרות פעילות במלואן.</translation>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="75"/>
+        <source>Pro trial expired. Activate a license to connect to a device.</source>
+        <translation>תקופת ניסיון של Pro פגה. הפעל רישיון כדי להתחבר להתקן.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="93"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="88"/>
         <source>Failed to load welcome text :(</source>
         <translation>טעינת טקסט הפתיחה נכשלה :(</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="167"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
         <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
         <translation>טיפ: בחר התקן בהגדרת התקן, ואז לחץ על התחבר. %1 פותח פקודות.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="180"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
         <source>No data received yet. Check that the device is sending, and that the port and baud rate match it. Problem Center lists connection checks.</source>
         <translation>לא התקבלו נתונים עדיין. בדוק שההתקן שולח, וש-Port וקצב ה-Baud תואמים אותו. מרכז הבעיות מפרט בדיקות חיבור.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="185"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="180"/>
         <source>Data is arriving, but no complete frame was detected. Check the line ending or frame delimiters and the Operation Mode. Problem Center shows what the link reports. In Quick Plot, a line such as 23.5,60 or temp:23.5, hum:60 is enough.</source>
         <translation>נתונים מגיעים, אך לא זוהתה Frame שלמה. בדוק את סיום השורה או תוחמי Frame וגם את מצב ההפעלה. מרכז הבעיות מציג מה הקישור דיווח. במצב תרשים מהיר, שורה כגון 23.5,60 או temp:23.5, hum:60 מספיקה.</translation>
     </message>
@@ -22948,49 +23752,49 @@ Reload it?</source>
         <translation>לא הוגדר מפתח API של Gemini. פתח ניהול מפתחות כדי להוסיף אחד.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="230"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="228"/>
         <source>Your Serial Studio Pro trial has expired</source>
         <translation>תקופת הניסיון של Serial Studio Pro שלך פגה</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="231"/>
-        <source>Pro features are locked until a license is activated. All free features remain fully functional, with no time limit.</source>
-        <translation>תכונות Pro נעולות עד להפעלת רישיון. כל התכונות החינמיות נותרות פעילות ללא הגבלת זמן.</translation>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="229"/>
+        <source>New device connections and Pro features are locked until a license is activated. A session that is already connected keeps running.</source>
+        <translation>חיבורי התקנים חדשים ותכונות Pro נעולים עד שיופעל רישיון. הפעלה שכבר מחוברת ממשיכה לפעול.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="233"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="232"/>
         <source>Trial Expired</source>
         <translation>ניסיון פג תוקף</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="382"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="380"/>
         <source>Network error</source>
         <translation>שגיאת רשת</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="385"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="403"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="424"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="383"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
         <source>Trial Activation Error</source>
         <translation>שגיאת הפעלת תקופת ניסיון</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="400"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="398"/>
         <source>Invalid server response</source>
         <translation>תגובת שרת לא חוקית</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="399"/>
         <source>The server returned malformed data: %1</source>
         <translation>השרת החזיר נתונים פגומים: %1</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="421"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="419"/>
         <source>Unexpected server response</source>
         <translation>תגובת שרת לא צפויה</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="420"/>
         <source>The server response is missing required fields.</source>
         <translation>תגובת השרת חסרה שדות נדרשים.</translation>
     </message>
@@ -27136,209 +27940,239 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Terminal</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="195"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>העתק</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="203"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
         <source>Select all</source>
         <translation>בחר הכל</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="209"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="265"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="294"/>
         <source>Clear</source>
         <translation>נקה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="274"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="303"/>
         <source>Find</source>
         <translation>חיפוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="292"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="321"/>
         <source>Collapse</source>
         <translation>כווץ</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="383"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="449"/>
         <source>Settings</source>
         <translation>הגדרות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="384"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="450"/>
         <source>Console settings</source>
         <translation>הגדרות קונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="592"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
         <source>Find in console</source>
         <translation>חיפוש בקונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="629"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="695"/>
         <source>%1 of %2</source>
         <translation>%1 מתוך %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="630"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="696"/>
         <source>No results</source>
         <translation>אין תוצאות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="644"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
         <source>Match case</source>
         <translation>התאמת אותיות גדולות/קטנות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="724"/>
         <source>Previous match</source>
         <translation>התאמה קודמת</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="668"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="734"/>
         <source>Next match</source>
         <translation>התאמה הבאה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Close search</source>
         <translation>סגירת חיפוש</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="719"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="811"/>
         <source>Send a file to the connected device</source>
         <translation>שליחת קובץ להתקן המחובר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="276"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>חיפוש בפלט הקונסול</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="258"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
         <source>Utilities</source>
         <translation>כלי עזר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="294"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
         <source>Collapse repeated lines into a single entry</source>
         <translation>כיווץ שורות חוזרות לערך בודד</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="302"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="331"/>
         <source>Annotations</source>
         <translation>הערות</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="306"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="334"/>
         <source>Label the incoming bytes with a decoder and inspect them</source>
         <translation>סמן את הבתים הנכנסים עם מפענח ובדוק אותם</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="345"/>
+        <source>Auto Reply</source>
+        <translation>תשובה אוטומטית</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="350"/>
+        <source>Answer matching messages from a table of rules</source>
+        <translation>תשובה להודעות תואמות מטבלת כללים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="356"/>
+        <source>Colors</source>
+        <translation>צבעים</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="359"/>
+        <source>Color words such as ERROR in the console</source>
+        <translation>צבע מילים כמו ERROR בקונסול</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="366"/>
+        <source>Bus Monitor</source>
+        <translation>צג אפיק</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
+        <source>List the messages on the line with their timing, and check Modbus RTU traffic for faults</source>
+        <translation>רשום את ההודעות בשורה עם התזמון שלהן, ובדוק תנועת Modbus RTU לתקלות</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
         <source>Resume</source>
         <translation>המשך</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
         <source>Pause</source>
         <translation>השהה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="328"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="394"/>
         <source>Resume console updates</source>
         <translation>המשך עדכוני מסוף</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="329"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="395"/>
         <source>Freeze the console display (data keeps logging)</source>
         <translation>הקפא תצוגת מסוף (נתונים ממשיכים להירשם)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="347"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="413"/>
         <source>Format</source>
         <translation>עיצוב</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="354"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="420"/>
         <source>Text</source>
         <translation>טקסט</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="355"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="421"/>
         <source>Plain text display mode</source>
         <translation>מצב תצוגת טקסט רגיל</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="364"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="894"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="430"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="986"/>
         <source>Hex</source>
         <translation>הקס</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="365"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="431"/>
         <source>Hex display mode</source>
         <translation>מצב תצוגה הקסדצימלי</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="463"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="529"/>
         <source>Scrollback Lines</source>
         <translation>שורות גלילה אחורה</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="494"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="560"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>מרווח שליחה מחזורי (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="759"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="851"/>
         <source>Command library (history, pins and actions)</source>
         <translation>ספריית פקודות (היסטוריה, סיכות ופעולות)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="785"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="877"/>
         <source>Send Data to Device</source>
         <translation>שלח נתונים למכשיר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="955"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1047"/>
         <source>Stop cyclic send</source>
         <translation>עצור שליחה מחזורית</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="956"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1048"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>חזור על הפקודה הנוכחית כל %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="975"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1067"/>
         <source>Send data to the device</source>
         <translation>שלח נתונים למכשיר</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="414"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="480"/>
         <source>Show Timestamp</source>
         <translation>הצג חותמת זמן</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="422"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="488"/>
         <source>Echo</source>
         <translation>הד</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="439"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="505"/>
         <source>Emulate VT-100</source>
         <translation>אמולציה של VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="452"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="518"/>
         <source>ANSI Colors</source>
         <translation>צבעי ANSI</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="267"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="296"/>
         <source>Clear console output</source>
         <translation>נקה פלט קונסול</translation>
     </message>
@@ -27504,27 +28338,37 @@ Add absolute addresses above to poll the controller.</source>
     <name>Toolbar</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="264"/>
+        <source>Activate</source>
+        <translation>הפעל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="268"/>
+        <source>Manage license and activate Serial Studio Pro</source>
+        <translation>ניהול רישיון והפעלת Serial Studio Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="280"/>
         <source>Remote Dashboard</source>
         <translation>לוח בקרה מרוחק</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="268"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="284"/>
         <source>Manage the remote dashboard connection</source>
         <translation>נהל את החיבור ללוח בקרה מרוחק</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="323"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="339"/>
         <source>Disconnect</source>
         <translation>התנתק</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
         <source>Connect</source>
         <translation>התחבר</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
         <source>Connecting…</source>
         <translation>מתחבר…</translation>
     </message>
@@ -27782,87 +28626,112 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UART</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="108"/>
         <source>COM Port</source>
         <translation>פורט COM</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="108"/>
         <source>Serial Port</source>
         <translation>יציאה טורית</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="134"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
         <source>Baud Rate</source>
         <translation>קצב באוד</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
         <source>Data Bits</source>
         <translation>סיביות נתונים</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
         <source>Parity</source>
         <translation>זוגיות</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
         <source>Stop Bits</source>
         <translation>סיביות עצירה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="305"/>
         <source>Flow Control</source>
         <translation>בקרת זרימה</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="314"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="335"/>
         <source>Auto Reconnect</source>
         <translation>התחברות אוטומטית מחדש</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="332"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="353"/>
         <source>Send DTR Signal</source>
         <translation>שלח אות DTR</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="341"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="362"/>
         <source>Raises the DTR line when the port opens. Many boards (for example Arduino) reset when DTR changes; turn it off to connect without a reset.</source>
         <translation>מעלה את קו DTR כאשר הפתח נפתח. לוחות רבים (לדוגמה Arduino) מתאפסים כאשר DTR משתנה; כבה זאת כדי להתחבר ללא איפוס.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="355"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="376"/>
         <source>Hold RTS</source>
         <translation>החזק RTS</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="358"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="379"/>
         <source>Not applicable under RTS/CTS flow control: the port driver owns RTS.</source>
         <translation>לא ישים תחת בקרת זרימה RTS/CTS: דרייבר הפורט הוא בעלים של RTS.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="396"/>
         <source>Asserts RTS when the port opens and holds it for the whole connection. Some adapters stay silent until RTS is high.</source>
         <translation>מפעיל RTS כאשר הפתח נפתח ושומר עליו לכל משך החיבור. חלק מהמתאמים נשארים שקטים עד ש-RTS גבוה.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="402"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="408"/>
+        <source>Line Status</source>
+        <translation>מצב הקו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="417"/>
+        <source>Clear To Send</source>
+        <translation>Clear To Send</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="418"/>
+        <source>Data Set Ready</source>
+        <translation>Data Set Ready</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="419"/>
+        <source>Data Carrier Detect</source>
+        <translation>Data Carrier Detect</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="420"/>
+        <source>Ring Indicator</source>
+        <translation>Ring Indicator</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="474"/>
         <source>Connection Sequence…</source>
         <translation>רצף חיבור…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="415"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="487"/>
         <source>No steps: connects as soon as the port opens</source>
         <translation>ללא שלבים: מתחבר ברגע שהפתח נפתח</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="489"/>
         <source>1 step</source>
         <translation>שלב אחד</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="418"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="490"/>
         <source>%1 steps</source>
         <translation>%1 שלבים</translation>
     </message>
@@ -28617,6 +29486,119 @@ Add absolute addresses above to poll the controller.</source>
     </message>
 </context>
 <context>
+    <name>Welcome</name>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="191"/>
+        <source>Welcome to %1!</source>
+        <translation>ברוכים הבאים ל-%1!</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="202"/>
+        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
+        <translation>Serial Studio היא כלי ויזואליזציה בזמן אמת חזק, שנבנתה לאנשי הנדסה, סטודנטים ויוצרים.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="213"/>
+        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
+        <translation>ניתן להתחיל בניסיון בן 14 ימים בפונקציונליות מלאה, להפעיל אותו עם מפתח הרישיון שלך, או להוריד ולהדר את קוד המקור GPLv3 בעצמך.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="410"/>
+        <source>Buying Pro supports the author directly and helps fund future development.</source>
+        <translation>רכישת Pro תומכת בכותב ישירות ועוזרת למימון פיתוח עתידי.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="418"/>
+        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
+        <translation>בניית גרסת GPLv3 בעצמך עוזרת לגדל את הקהילה ומעודדת תרומות טכניות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="253"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="463"/>
+        <source>Please wait…</source>
+        <translation>נא להמתין…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="289"/>
+        <source>%1 days remaining in your trial.</source>
+        <translation>%1 ימים נותרים בניסיון שלך.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="299"/>
+        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
+        <translation>אתה משתמש כעת בגרסת הניסיון המלאה של %1 Pro. היא תקפה למשך 14 ימים של שימוש אישי ללא מטרות מסחריות.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="310"/>
+        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
+        <translation>שדרג לתוכנית בתשלום כדי להמשיך להשתמש ב-Serial Studio Pro.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="318"/>
+        <source>Or, compile the GPLv3 source code to use it for free.</source>
+        <translation>או, הידור את קוד המקור של GPLv3 כדי להשתמש בו בחינם.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="326"/>
+        <source>To see available subscription plans, click "Upgrade Now" below.</source>
+        <translation>כדי לראות את תוכניות המנוי הזמינות, לחץ על "שדרג עכשיו" להלן.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="349"/>
+        <source>Don't nag me about the trial.
+I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
+        <translation>אל תנדנד אותי לגבי הניסיון.
+אני מבין שכאשר הוא ינתהה, אצטרך לקנות רישיון או לבנות את גרסת GPLv3.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="380"/>
+        <source>Your %1 trial has expired.</source>
+        <translation>ניסיון ה-%1 שלך פג תוקף.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="390"/>
+        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
+        <translation>תקופת הניסיון שלך הסתיימה. כדי להמשיך להשתמש ב-%1 עם כל תכונות Pro, אנא שדרג לתוכנית בתשלום.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="401"/>
+        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
+        <translation>אם אתה מעדיף, אתה יכול גם להידור את הגרסה בקוד פתוח תחת רישיון GPLv3.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="429"/>
+        <source>Thank you for trying %1!</source>
+        <translation>תודה על שנסיון את %1!</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="508"/>
+        <source>Upgrade Now</source>
+        <translation>שדרג עכשיו</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="518"/>
+        <source>Activate</source>
+        <translation>הפעל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Open in Limited Mode</source>
+        <translation>פתח במצב מוגבל</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Continue</source>
+        <translation>המשך</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Start Trial</source>
+        <translation>התחל ניסיון</translation>
+    </message>
+</context>
+<context>
     <name>WidgetDelegate</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Dashboard/WidgetDelegate.qml" line="172"/>
@@ -28777,12 +29759,12 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Widgets::MultiPlot</name>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="110"/>
         <source>Time (s)</source>
         <translation>זמן (שניות)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="110"/>
         <source>Samples</source>
         <translation>דגימות</translation>
     </message>

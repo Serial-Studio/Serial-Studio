@@ -7,7 +7,7 @@ onder dezelfde voorwaarden.
 
 Vind je dit project leuk? Overweeg de ontwikkeling te ondersteunen met Serial
 Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Pro functies:
 → MQTT- en 3D-visualisatie

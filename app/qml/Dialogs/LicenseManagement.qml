@@ -57,8 +57,8 @@ Widgets.SmartDialog {
       //
       // Page index
       //
-      readonly property int pageIdx: Cpp_Licensing_LemonSqueezy.busy ? 0 :
-          ((Cpp_Licensing_LemonSqueezy.isActivated || Cpp_Licensing_OfflineLicense.activated) ? 2 : 1)
+      readonly property int pageIdx: Cpp_Licensing_Polar.busy ? 0 :
+          ((Cpp_Licensing_Polar.isActivated || Cpp_Licensing_OfflineLicense.activated) ? 2 : 1)
 
       //
       // Busy page
@@ -79,7 +79,7 @@ Widgets.SmartDialog {
 
           BusyIndicator {
             Layout.alignment: Qt.AlignHCenter
-            running: Cpp_Licensing_LemonSqueezy.busy
+            running: Cpp_Licensing_Polar.busy
           }
 
           Label {
@@ -151,11 +151,11 @@ Widgets.SmartDialog {
                 echoMode: TextInput.Password
                 placeholderText: qsTr("Paste your license key here…")
                 onTextEdited: {
-                  if (Cpp_Licensing_LemonSqueezy.license !== text)
-                    Cpp_Licensing_LemonSqueezy.license = text
+                  if (Cpp_Licensing_Polar.license !== text)
+                    Cpp_Licensing_Polar.license = text
                 }
 
-                property string storedKey: Cpp_Licensing_LemonSqueezy.license
+                property string storedKey: Cpp_Licensing_Polar.license
 
                 Component.onCompleted: text = storedKey
                 onStoredKeyChanged: {
@@ -219,7 +219,7 @@ Widgets.SmartDialog {
         radius: 2
         border.width: 1
         Layout.fillWidth: true
-        visible: column.pageIdx === 2 && Cpp_Licensing_LemonSqueezy.isActivated
+        visible: column.pageIdx === 2 && Cpp_Licensing_Polar.isActivated
                  && !Cpp_Licensing_OfflineLicense.activated
         implicitHeight: licenseDetailsLayout.implicitHeight + 32
         color: Cpp_ThemeManager.colors["groupbox_background"]
@@ -248,27 +248,27 @@ Widgets.SmartDialog {
           Label {
             Layout.fillWidth: true
             wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-            text: qsTr("Serial Studio %1").arg(Cpp_Licensing_LemonSqueezy.variantName)
+            text: qsTr("Serial Studio %1").arg(Cpp_Licensing_Polar.variantName)
           }
 
           Image {
             sourceSize.width: 18
             sourceSize.height: 18
+            visible: Cpp_Licensing_Polar.customerName.length > 0
             source: Cpp_Misc_IconRegistry.icon("licensing", "user", 16)
-            visible: Cpp_Licensing_LemonSqueezy.customerName.length > 0
           }
 
           Label {
             text: qsTr("Licensee") + ":"
             font: Cpp_Misc_CommonFonts.boldUiFont
-            visible: Cpp_Licensing_LemonSqueezy.customerName.length > 0
+            visible: Cpp_Licensing_Polar.customerName.length > 0
           }
 
           Label {
             Layout.fillWidth: true
+            text: Cpp_Licensing_Polar.customerName
             wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-            text: Cpp_Licensing_LemonSqueezy.customerName
-            visible: Cpp_Licensing_LemonSqueezy.customerName.length > 0
+            visible: Cpp_Licensing_Polar.customerName.length > 0
           }
 
           Image {
@@ -284,8 +284,8 @@ Widgets.SmartDialog {
 
           Label {
             Layout.fillWidth: true
+            text: Cpp_Licensing_Polar.customerEmail
             wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-            text: Cpp_Licensing_LemonSqueezy.customerEmail
           }
 
           Image {
@@ -302,9 +302,15 @@ Widgets.SmartDialog {
           Label {
             Layout.fillWidth: true
             wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-            text: Cpp_Licensing_LemonSqueezy.seatLimit < 0
-                  ? qsTr("%1 devices in use (Unlimited plan)").arg(Cpp_Licensing_LemonSqueezy.seatUsage)
-                  : qsTr("%1 of %2 devices used").arg(Cpp_Licensing_LemonSqueezy.seatUsage).arg(Cpp_Licensing_LemonSqueezy.seatLimit)
+            text: {
+              const used  = Cpp_Licensing_Polar.seatUsage
+              const limit = Cpp_Licensing_Polar.seatLimit
+              if (used < 0)
+                return limit < 0 ? qsTr("Unlimited devices") : qsTr("Up to %1 devices").arg(limit)
+
+              return limit < 0 ? qsTr("%1 devices in use (Unlimited plan)").arg(used)
+                               : qsTr("%1 of %2 devices used").arg(used).arg(limit)
+            }
           }
 
           Image {
@@ -324,7 +330,7 @@ Widgets.SmartDialog {
             readOnly: true
             Layout.fillWidth: true
             onTextChanged: cursorPosition = 0
-            text: Cpp_Licensing_LemonSqueezy.instanceName
+            text: Cpp_Licensing_Polar.instanceName
 
             MouseArea {
               anchors.fill: parent
@@ -356,14 +362,14 @@ Widgets.SmartDialog {
           Image {
             sourceSize.width: 18
             sourceSize.height: 18
-            visible: Cpp_Licensing_LemonSqueezy.isOnlineActivated
+            visible: Cpp_Licensing_Polar.isOnlineActivated
             source: Cpp_Misc_IconRegistry.icon("licensing", "key", 16)
           }
 
           Label {
             text: qsTr("License Key") + ":"
             font: Cpp_Misc_CommonFonts.boldUiFont
-            visible: Cpp_Licensing_LemonSqueezy.isOnlineActivated
+            visible: Cpp_Licensing_Polar.isOnlineActivated
           }
 
           Widgets.LineField {
@@ -372,8 +378,8 @@ Widgets.SmartDialog {
             readOnly: true
             Layout.fillWidth: true
             onTextChanged: cursorPosition = 0
-            text: Cpp_Licensing_LemonSqueezy.license
-            visible: Cpp_Licensing_LemonSqueezy.isOnlineActivated
+            text: Cpp_Licensing_Polar.license
+            visible: Cpp_Licensing_Polar.isOnlineActivated
 
             MouseArea {
               anchors.fill: parent
@@ -505,7 +511,7 @@ Widgets.SmartDialog {
           horizontalPadding: 8
           text: qsTr("Customer Portal")
           icon.source: "qrc:/icons/buttons/lemonsqueezy.svg"
-          onClicked: Cpp_Licensing_LemonSqueezy.openCustomerPortal()
+          onClicked: Cpp_Licensing_Polar.openCustomerPortal()
         }
 
         Item {
@@ -515,7 +521,7 @@ Widgets.SmartDialog {
         Widgets.IconButton {
           horizontalPadding: 8
           text: qsTr("Buy License")
-          onClicked: Cpp_Licensing_LemonSqueezy.buy()
+          onClicked: Cpp_Licensing_Polar.buy()
           icon.source: "qrc:/icons/buttons/buy.svg"
         }
 
@@ -524,9 +530,9 @@ Widgets.SmartDialog {
           text: qsTr("Activate")
           opacity: enabled ? 1 : 0.5
           icon.source: "qrc:/icons/buttons/activate.svg"
-          onClicked: Cpp_Licensing_LemonSqueezy.activate()
-          enabled: Cpp_Licensing_LemonSqueezy.canActivate && !Cpp_Licensing_LemonSqueezy.busy
-          visible: !Cpp_Licensing_LemonSqueezy.isActivated && !Cpp_Licensing_OfflineLicense.activated
+          onClicked: Cpp_Licensing_Polar.activate()
+          enabled: Cpp_Licensing_Polar.canActivate && !Cpp_Licensing_Polar.busy
+          visible: !Cpp_Licensing_Polar.isActivated && !Cpp_Licensing_OfflineLicense.activated
         }
 
 
@@ -534,18 +540,18 @@ Widgets.SmartDialog {
           horizontalPadding: 8
           text: qsTr("Activate Offline…")
           onClicked: _offlineWizard.show()
-          enabled: !Cpp_Licensing_LemonSqueezy.busy
+          enabled: !Cpp_Licensing_Polar.busy
           icon.source: "qrc:/icons/buttons/activate.svg"
-          visible: !Cpp_Licensing_LemonSqueezy.isActivated && !Cpp_Licensing_OfflineLicense.activated
+          visible: !Cpp_Licensing_Polar.isActivated && !Cpp_Licensing_OfflineLicense.activated
         }
 
         Widgets.IconButton {
           horizontalPadding: 8
           text: qsTr("Deactivate")
           opacity: enabled ? 1 : 0.5
-          enabled: !Cpp_Licensing_LemonSqueezy.busy
-          visible: Cpp_Licensing_LemonSqueezy.isActivated
-          onClicked: Cpp_Licensing_LemonSqueezy.deactivate()
+          enabled: !Cpp_Licensing_Polar.busy
+          visible: Cpp_Licensing_Polar.isActivated
+          onClicked: Cpp_Licensing_Polar.deactivate()
           icon.source: "qrc:/icons/buttons/deactivate.svg"
         }
       }

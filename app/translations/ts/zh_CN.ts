@@ -1322,22 +1322,22 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>将运行中的快速绘图会话转换为可编辑的项目</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="236"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="238"/>
         <source>A remote dashboard is attached. Detach it to connect a device.</source>
         <translation>已连接远程仪表板。断开连接后才能连接设备。</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="239"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="241"/>
         <source>A file is being played back. Close it to connect a device.</source>
         <translation>正在回放文件。关闭文件后才能连接设备。</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="242"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="244"/>
         <source>Select a device in Device Setup and complete its settings to connect.</source>
         <translation>在设备设置中选择设备并完成其配置以连接。</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/AppCommandBindings.qml" line="244"/>
+        <location filename="../../qml/Commands/AppCommandBindings.qml" line="246"/>
         <source>Connect or disconnect from the configured device</source>
         <translation>连接或断开已配置的设备</translation>
     </message>
@@ -5012,6 +5012,166 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <source>Console</source>
         <translation>控制台</translation>
     </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="161"/>
+        <source>CRC check failed</source>
+        <translation>CRC 检查失败</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="162"/>
+        <source>Incomplete frame</source>
+        <translation>帧不完整</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="164"/>
+        <source>Slave %1 did not respond</source>
+        <translation>从机 %1 未响应</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="165"/>
+        <source>Response does not match the request</source>
+        <translation>响应与请求不匹配</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="166"/>
+        <source>Write response differs from the request</source>
+        <translation>写入响应与请求不一致</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="167"/>
+        <source>Byte count does not match the quantity</source>
+        <translation>字节计数与数量不匹配</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="168"/>
+        <source>Undefined exception code</source>
+        <translation>未定义的异常代码</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="169"/>
+        <source>Request parameters are out of range</source>
+        <translation>请求参数超出范围</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="170"/>
+        <source>Late response</source>
+        <translation>响应延迟</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="171"/>
+        <source>Response without a request</source>
+        <translation>无请求的响应</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="172"/>
+        <source>Slave reported an exception</source>
+        <translation>从站报告异常</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="173"/>
+        <source>Unknown or custom function code</source>
+        <translation>未知或自定义功能码</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="174"/>
+        <source>Broadcast write, no response expected</source>
+        <translation>广播写入，无响应预期</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="195"/>
+        <source>%1 (exception)</source>
+        <translation>%1 (异常)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="199"/>
+        <source>Read Coils</source>
+        <translation>读线圈</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="201"/>
+        <source>Read Discrete Inputs</source>
+        <translation>读离散输入</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="203"/>
+        <source>Read Holding Registers</source>
+        <translation>读保持寄存器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="205"/>
+        <source>Read Input Registers</source>
+        <translation>读输入寄存器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="207"/>
+        <source>Write Single Coil</source>
+        <translation>写单个线圈</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="209"/>
+        <source>Write Single Register</source>
+        <translation>写单个寄存器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="211"/>
+        <source>Read Exception Status</source>
+        <translation>读异常状态</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="213"/>
+        <source>Diagnostics</source>
+        <translation>诊断</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="215"/>
+        <source>Get Comm Event Counter</source>
+        <translation>获取通信事件计数器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="217"/>
+        <source>Write Multiple Coils</source>
+        <translation>写入多个线圈</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="219"/>
+        <source>Write Multiple Registers</source>
+        <translation>写入多个寄存器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="221"/>
+        <source>Report Server ID</source>
+        <translation>报告服务器 ID</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="223"/>
+        <source>Mask Write Register</source>
+        <translation>掩码写入寄存器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="225"/>
+        <source>Read/Write Multiple Registers</source>
+        <translation>读/写多个寄存器</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="227"/>
+        <source>Function %1</source>
+        <translation>功能 %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="445"/>
+        <source>Unparsed data (%1 bytes)</source>
+        <translation>未解析数据（%1 字节）</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="452"/>
+        <source>Exception code 0x%1</source>
+        <translation>异常代码 0x%1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/ModbusRtuAnalyzer.cpp" line="453"/>
+        <source>Exception code 0x%1 (%2)</source>
+        <translation>异常代码 0x%1 (%2)</translation>
+    </message>
 </context>
 <context>
     <name>Console::AnnotationDecoder</name>
@@ -5095,59 +5255,151 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
 </context>
 <context>
+    <name>Console::AutoReply</name>
+    <message>
+        <location filename="../../../core/Ui/Console/AutoReply.cpp" line="454"/>
+        <source>Auto reply stopped: more than %1 replies in one second.</source>
+        <translation>自动回复已停止：一秒内超过 %1 条回复。</translation>
+    </message>
+</context>
+<context>
+    <name>Console::BusMonitor</name>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="135"/>
+        <source>Time</source>
+        <translation>时间</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="137"/>
+        <source>Role</source>
+        <translation>角色</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="137"/>
+        <source>Direction</source>
+        <translation>方向</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="139"/>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="190"/>
+        <source>Slave</source>
+        <translation>从站</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="141"/>
+        <source>Function</source>
+        <translation>功能</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="143"/>
+        <source>Length</source>
+        <translation>长度</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="145"/>
+        <source>Data Summary</source>
+        <translation>数据摘要</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="147"/>
+        <source>CRC</source>
+        <translation>CRC</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="149"/>
+        <source>Diagnosis</source>
+        <translation>诊断</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="151"/>
+        <source>Raw Frame</source>
+        <translation>原始帧</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="188"/>
+        <source>Master</source>
+        <translation>主视图</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="192"/>
+        <source>TX</source>
+        <translation>发送</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="194"/>
+        <source>RX</source>
+        <translation>接收</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="196"/>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="213"/>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/Console/BusMonitor.cpp" line="213"/>
+        <source>Failed</source>
+        <translation>失败</translation>
+    </message>
+</context>
+<context>
     <name>Console::Handler</name>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="353"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="388"/>
         <source>ASCII</source>
         <translation>ASCII</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="354"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="389"/>
         <source>HEX</source>
         <translation>HEX</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="364"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="399"/>
         <source>No Line Ending</source>
         <translation>无行结束符</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="365"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="400"/>
         <source>New Line</source>
         <translation>换行</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="366"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="401"/>
         <source>Carriage Return</source>
         <translation>回车</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="367"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="402"/>
         <source>CR + NL</source>
         <translation>CR + NL</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="377"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="412"/>
         <source>Text</source>
         <translation>文本</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="378"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="413"/>
         <source>Hex</source>
         <translation>十六进制</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="1295"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="1393"/>
         <source>[Connection Sequence]</source>
         <translation>[连接序列]</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="409"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="444"/>
         <source>No Checksum</source>
         <translation>无校验和</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/Handler.cpp" line="1219"/>
+        <location filename="../../../core/Ui/Console/Handler.cpp" line="1317"/>
         <source>Device %1</source>
         <translation>设备 %1</translation>
     </message>
@@ -5387,6 +5639,351 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
 </context>
 <context>
+    <name>ConsoleAutoReply</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Starts with</source>
+        <translation>开头为</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Ends with</source>
+        <translation>结尾为</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="42"/>
+        <source>Equals</source>
+        <translation>等于</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Contains</source>
+        <translation>包含</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Pattern</source>
+        <translation>模式</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="43"/>
+        <source>Regular expression</source>
+        <translation>正则表达式</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="120"/>
+        <source>When a received message matches a rule, its reply is sent to the same device. Text rules look at one line at a time. Hexadecimal rules look at the bytes received until the line goes quiet.</source>
+        <translation>当接收到的消息与规则匹配时，其回复将发送到同一设备。文本规则一次查看一行。十六进制规则查看接收到的字节，直到该行变为静默。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="129"/>
+        <source>%1 sent</source>
+        <translation>%1 已发送</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="141"/>
+        <source>Stop Replying</source>
+        <translation>停止自动回复</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="141"/>
+        <source>Start Replying</source>
+        <translation>开始自动回复</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="146"/>
+        <source>Stop answering received messages</source>
+        <translation>停止应答接收到的消息</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="147"/>
+        <source>Answer received messages with the enabled rules. Stops when the device disconnects.</source>
+        <translation>使用已启用的规则应答接收到的消息。设备断开连接时停止。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="172"/>
+        <source>When a message</source>
+        <translation>当收到消息时</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="178"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="197"/>
+        <source>Hex</source>
+        <translation>十六进制</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="186"/>
+        <source>This text or bytes</source>
+        <translation>此文本或字节</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="192"/>
+        <source>Send this reply</source>
+        <translation>发送此回复</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="204"/>
+        <source>Line ending</source>
+        <translation>行结束符</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="210"/>
+        <source>Checksum</source>
+        <translation>校验和</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="352"/>
+        <source>Move up.</source>
+        <translation>上移。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="371"/>
+        <source>Move down.</source>
+        <translation>下移。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="390"/>
+        <source>Remove this rule.</source>
+        <translation>移除此规则。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="407"/>
+        <source>No rules yet. Add one, edit what it looks for and what it answers, then tick it.</source>
+        <translation>还没有规则。添加一条规则，编辑其查找内容和应答内容，然后勾选它。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="422"/>
+        <source>Add Rule</source>
+        <translation>添加规则</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="428"/>
+        <source>Add a rule. New rules start unticked.</source>
+        <translation>添加规则。新规则默认未勾选。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="433"/>
+        <source>Quiet time:</source>
+        <translation>静默时间：</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="449"/>
+        <source>Milliseconds without data that end a message for hexadecimal rules.</source>
+        <translation>十六进制规则中无数据的毫秒数，用于结束消息。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleAutoReply.qml" line="453"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleBusMonitor</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="65"/>
+        <source>%1 ms</source>
+        <translation>%1 ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="65"/>
+        <source>%1 s</source>
+        <translation>%1 秒</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="110"/>
+        <source>Messages</source>
+        <translation>消息</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="110"/>
+        <source>Modbus RTU</source>
+        <translation>Modbus RTU</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="123"/>
+        <source>Resume</source>
+        <translation>恢复</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="123"/>
+        <source>Pause</source>
+        <translation>暂停</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="132"/>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="140"/>
+        <source>Response timeout:</source>
+        <translation>响应超时：</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="160"/>
+        <source>Quiet time:</source>
+        <translation>静默时间：</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="178"/>
+        <source>ms</source>
+        <translation>ms</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="185"/>
+        <source>Issues only</source>
+        <translation>仅问题</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="218"/>
+        <source>%1 messages, %2 errors, %3 warnings, every %4</source>
+        <translation>%1 条消息，%2 个错误，%3 个警告，每 %4</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="236"/>
+        <source>Table</source>
+        <translation>表格</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="242"/>
+        <source>Timeline</source>
+        <translation>时间线</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="400"/>
+        <source>Waiting for Modbus RTU traffic on the connected line</source>
+        <translation>等待连接线路上的 Modbus RTU 流量</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="401"/>
+        <source>Waiting for messages on the connected device</source>
+        <translation>等待连接设备上的消息</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="425"/>
+        <source>Window: %1</source>
+        <translation>窗口：%1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="433"/>
+        <source>Zoom In</source>
+        <translation>放大</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="440"/>
+        <source>Zoom Out</source>
+        <translation>缩小</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="511"/>
+        <source>Master (TX)</source>
+        <translation>主站 (TX)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="511"/>
+        <source>TX</source>
+        <translation>TX</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="519"/>
+        <source>Slave (RX)</source>
+        <translation>从站 (RX)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="519"/>
+        <source>RX</source>
+        <translation>RX</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="550"/>
+        <source>Scroll to zoom. Hover a bar for its contents.</source>
+        <translation>滚动以缩放。将鼠标悬停在柱形图上可查看其内容。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleBusMonitor.qml" line="568"/>
+        <source>%1  %2  %3 bytes</source>
+        <translation>%1  %2  %3 字节</translation>
+    </message>
+</context>
+<context>
+    <name>ConsoleHighlightRules</name>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="83"/>
+        <source>Choose Color</source>
+        <translation>选择颜色</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="135"/>
+        <source>Each rule colours a word wherever it appears in the console. Only the display changes: copied text and the console log stay as received. Where two rules overlap, the one higher in the list wins.</source>
+        <translation>每条规则会对控制台中出现的单词进行着色。仅显示效果改变：复制的文本和控制台日志保持原样。当两条规则重叠时，列表中较高的规则优先。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="151"/>
+        <source>Word</source>
+        <translation>单词</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="157"/>
+        <source>Match case</source>
+        <translation>区分大小写</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="164"/>
+        <source>Text</source>
+        <translation>文本</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="171"/>
+        <source>Fill</source>
+        <translation>填充</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="178"/>
+        <source>Preview</source>
+        <translation>预览</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="265"/>
+        <source>Click to choose the text color.</source>
+        <translation>单击以选择文本颜色。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="279"/>
+        <source>Click to choose the fill color.</source>
+        <translation>单击以选择填充颜色。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="312"/>
+        <source>Move up.</source>
+        <translation>上移。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="331"/>
+        <source>Move down.</source>
+        <translation>下移。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="350"/>
+        <source>Remove this rule.</source>
+        <translation>删除此规则。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="367"/>
+        <source>No rules yet. Add one and type the word to colour.</source>
+        <translation>暂无规则。添加一条规则并输入要着色的单词。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="378"/>
+        <source>Add Rule</source>
+        <translation>添加规则</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleHighlightRules.qml" line="384"/>
+        <source>Add a rule, then change its word and colors.</source>
+        <translation>添加规则，然后更改其字词和颜色</translation>
+    </message>
+</context>
+<context>
     <name>ConsoleSendLibrary</name>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="116"/>
@@ -5410,7 +6007,7 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="153"/>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="236"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="323"/>
         <source>Save as project action</source>
         <translation>保存为项目操作</translation>
     </message>
@@ -5420,42 +6017,92 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>已固定</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="183"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="179"/>
+        <source>Sending the ticked pins in order…</source>
+        <translation>正在按顺序发送已勾选的引脚…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="180"/>
+        <source>Tick pins and set a delay in ms to send them as a list.</source>
+        <translation>勾选引脚并设置延迟（毫秒），以将其作为列表发送</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="184"/>
+        <source>Run List</source>
+        <translation>运行列表</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="187"/>
+        <source>Send every ticked pin once, in order</source>
+        <translation>按顺序发送每个已勾选的引脚一次</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="192"/>
+        <source>Loop</source>
+        <translation>循环</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="195"/>
+        <source>Send the ticked pins in order and start over until stopped</source>
+        <translation>按顺序发送已勾选的引脚，然后重新开始直到停止</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="200"/>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="204"/>
+        <source>Stop sending the list</source>
+        <translation>停止发送列表</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="234"/>
+        <source>Include this pin when the list is sent</source>
+        <translation>发送列表时包含此引脚</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="251"/>
         <source>Fill the send field and restore this pin's send settings</source>
         <translation>填充发送字段并恢复此固定项的发送设置</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="196"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="264"/>
         <source>Pin name</source>
         <translation>固定项名称</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="214"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="288"/>
+        <source>Milliseconds to wait before this pin is sent in a list</source>
+        <translation>发送此引脚前等待的毫秒数</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="301"/>
         <source>Move up</source>
         <translation>上移</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="220"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="307"/>
         <source>Move down</source>
         <translation>下移</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="228"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="315"/>
         <source>Rename pin</source>
         <translation>重命名固定项</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="241"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="328"/>
         <source>Delete pin</source>
         <translation>删除引脚</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="249"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="336"/>
         <source>Project Actions</source>
         <translation>项目操作</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="263"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="350"/>
         <source>Trigger this project action</source>
         <translation>触发此项目操作</translation>
     </message>
@@ -6669,92 +7316,92 @@ v
 <context>
     <name>DataModel::FrameParserModel</name>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Plain text (UTF-8)</source>
         <translation>纯文本 (UTF-8)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Hexadecimal</source>
         <translation>十六进制</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Base64</source>
         <translation>Base64</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="269"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
         <source>Binary (raw bytes)</source>
         <translation>二进制（原始字节）</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="277"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="287"/>
         <source>End delimiter only</source>
         <translation>仅结束定界符</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="278"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="288"/>
         <source>Start + end delimiters</source>
         <translation>起始 + 结束定界符</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
         <source>Start delimiter only</source>
         <translation>仅起始定界符</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="280"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
         <source>No delimiters (whole chunk)</source>
         <translation>无分隔符（整块）</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
         <source>Fixed length</source>
         <translation>固定长度</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="292"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="302"/>
         <source>No Checksum</source>
         <translation>无校验和</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="323"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="333"/>
         <source>Select Frame Parser Template</source>
         <translation>选择帧解析器模板</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="324"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="334"/>
         <source>Choose a template to load:</source>
         <translation>选择要加载的模板:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="509"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="650"/>
         <source>Invalid hexadecimal input.</source>
         <translation>十六进制输入无效。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="547"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="688"/>
         <source>No template selected.</source>
         <translation>未选择模板。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="578"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="719"/>
         <source>Dataset %1</source>
         <translation>数据集 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="614"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="755"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>已提取 %1 帧 | 已消耗 %2 字节 | 已缓冲 %3 字节 | 已丢弃 %4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="685"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="826"/>
         <source>Invalid JSON: %1</source>
         <translation>JSON 无效: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="781"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="922"/>
         <source>Parameters</source>
         <translation>参数</translation>
     </message>
@@ -11371,6 +12018,124 @@ Add controller tags above to poll them.</source>
     </message>
 </context>
 <context>
+    <name>FieldLayoutEditor</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="62"/>
+        <source>Unsigned</source>
+        <translation>无符号</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="62"/>
+        <source>Signed</source>
+        <translation>有符号</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="63"/>
+        <source>Float 32</source>
+        <translation>浮点 32 位</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="63"/>
+        <source>Float 64</source>
+        <translation>浮点 64 位</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="64"/>
+        <source>Little endian</source>
+        <translation>小端序</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="64"/>
+        <source>Big endian</source>
+        <translation>大端序</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="184"/>
+        <source>Each row becomes one channel. Describe where the value sits in the frame and how its bits are read.</source>
+        <translation>每一行成为一个通道。描述该值在帧中的位置及其位的读取方式。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="198"/>
+        <source>#</source>
+        <translation>#</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="204"/>
+        <source>Byte</source>
+        <translation>字节</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="210"/>
+        <source>Bit</source>
+        <translation>位</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="216"/>
+        <source>Bits</source>
+        <translation>位数</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="222"/>
+        <source>Type</source>
+        <translation>类型</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="228"/>
+        <source>Byte order</source>
+        <translation>字节序</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="234"/>
+        <source>Scale</source>
+        <translation>缩放比例</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="240"/>
+        <source>Offset</source>
+        <translation>偏移量</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="247"/>
+        <source>Sample value</source>
+        <translation>示例值</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="403"/>
+        <source>Move up.</source>
+        <translation>上移。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="425"/>
+        <source>Move down.</source>
+        <translation>下移。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="448"/>
+        <source>Remove this field.</source>
+        <translation>移除此字段。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="471"/>
+        <source>Add Field</source>
+        <translation>添加字段</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="477"/>
+        <source>Add a field after the last one.</source>
+        <translation>在最后一个字段之后添加字段。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="482"/>
+        <source>Sample frame:</source>
+        <translation>示例帧：</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FieldLayoutEditor.qml" line="494"/>
+        <source>Paste a frame as hexadecimal bytes, for example A5 FF 85</source>
+        <translation>粘贴十六进制字节形式的帧，例如 A5 FF 85</translation>
+    </message>
+</context>
+<context>
     <name>FileDropArea</name>
     <message>
         <location filename="../../qml/Widgets/FileDropArea.qml" line="135"/>
@@ -12362,82 +13127,82 @@ Add controller tags above to poll them.</source>
 <context>
     <name>IO::ConnectionManager</name>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>UART/COM</source>
         <translation>UART/COM</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>Network</source>
         <translation>网络</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="247"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="248"/>
         <source>Bluetooth LE</source>
         <translation>Bluetooth LE</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>Audio</source>
         <translation>音频</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>CAN Bus</source>
         <translation>CAN 总线</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>USB Device</source>
         <translation>USB 设备</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="249"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
         <source>HID Device</source>
         <translation>HID 设备</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>Process</source>
         <translation>进程</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>MQTT Subscriber</source>
         <translation>MQTT 订阅者</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="250"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="252"/>
         <source>EtherNet/IP</source>
         <translation>EtherNet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="251"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="252"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="879"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="880"/>
         <source>The device did not open</source>
         <translation>设备未打开</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="658"/>
+        <location filename="../../../core/Devices/IO/ConnectionManager.cpp" line="659"/>
         <source>connection attempt failed</source>
         <translation>连接尝试失败</translation>
     </message>
@@ -15174,228 +15939,228 @@ Check that your user is in the 'plugdev' group or that a udev rule grants access
 <context>
     <name>IO::Drivers::UART</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="90"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="91"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="465"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="504"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="92"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="93"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="467"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="506"/>
         <source>None</source>
         <translation>无</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="423"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="806"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="425"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="808"/>
         <source>Select Port</source>
         <translation>选择端口</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="466"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="468"/>
         <source>Even</source>
         <translation>偶校验</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="467"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="469"/>
         <source>Odd</source>
         <translation>奇校验</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="468"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="470"/>
         <source>Space</source>
         <translation>Space</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="469"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="471"/>
         <source>Mark</source>
         <translation>Mark</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="505"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="507"/>
         <source>RTS/CTS</source>
         <translation>RTS/CTS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="506"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="508"/>
         <source>XON/XOFF</source>
         <translation>XON/XOFF</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="668"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="670"/>
         <source>"%1" is not a valid path</source>
         <translation>"%1" 不是有效路径</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="669"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="671"/>
         <source>Please type another path to register a custom serial device</source>
         <translation>请输入其他路径以注册自定义串行设备</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="925"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="927"/>
         <source>The specified device could not be found. Check the connection and try again.</source>
         <translation>找不到指定的设备。请检查连接并重试。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="932"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="934"/>
         <source>An unknown error occurred. Check the device and try again.</source>
         <translation>发生未知错误。请检查设备并重试。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="934"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="936"/>
         <source>The device is not open. Open the device before attempting this operation.</source>
         <translation>设备未打开。请在执行此操作前打开设备。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="328"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="330"/>
         <source>Failed to connect to serial port "%1"</source>
         <translation>连接到串行端口 "%1" 失败</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="304"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="587"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="306"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="589"/>
         <source>Failed to set baud rate</source>
         <translation>设置波特率失败</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="305"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="307"/>
         <source>Baud rate %1 rejected for port "%2": %3</source>
         <translation>端口"%2"拒绝波特率 %1:%3</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="588"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="590"/>
         <source>Baud rate %1 rejected: %2</source>
         <translation>波特率 %1 被拒绝：%2</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="677"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="679"/>
         <source>Serial device not registered</source>
         <translation>串行设备未注册</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="678"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="680"/>
         <source>"%1" is not a valid path; type another path to register a custom serial device.</source>
         <translation>"%1" 不是有效路径；请输入其他路径以注册自定义串行设备。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="881"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="883"/>
         <source>Critical error on serial port "%1"</source>
         <translation>串口"%1"发生严重错误</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="870"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="872"/>
         <source>Unknown error</source>
         <translation>未知错误</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="924"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="926"/>
         <source>No error occurred.</source>
         <translation>未发生错误。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="926"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="928"/>
         <source>Permission denied. Ensure the application has the necessary access rights to the device.</source>
         <translation>权限被拒绝。请确保应用程序具有访问设备的必要权限。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="927"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="929"/>
         <source>Failed to open the device. It may already be in use or unavailable.</source>
         <translation>打开设备失败。设备可能已被占用或不可用。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="928"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="930"/>
         <source>An error occurred while writing data to the device.</source>
         <translation>向设备写入数据时发生错误。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="929"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="931"/>
         <source>An error occurred while reading data from the device.</source>
         <translation>从设备读取数据时发生错误。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="930"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="932"/>
         <source>A critical resource error occurred. The device may have been disconnected or is no longer accessible.</source>
         <translation>发生严重资源错误。设备可能已断开连接或不再可访问。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="931"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="933"/>
         <source>The requested operation is not supported on this device.</source>
         <translation>此设备不支持所请求的操作。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="933"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="935"/>
         <source>The operation timed out. The device may not be responding.</source>
         <translation>操作超时。设备可能未响应。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1021"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1040"/>
         <source>BREAK release failed</source>
         <translation>BREAK 释放失败</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1022"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1041"/>
         <source>The serial port refused to release the BREAK condition; disconnecting.</source>
         <translation>串口拒绝释放 BREAK 条件；正在断开连接。</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1128"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1147"/>
         <source>Hold RTS failed</source>
         <translation>设置 RTS 失败</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1129"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1148"/>
         <source>The serial port refused to set RTS: %1</source>
         <translation>串口拒绝设置 RTS：%1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1160"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1179"/>
         <source>Completed, the device is ready</source>
         <translation>已完成，设备就绪</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1170"/>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1184"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1189"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1203"/>
         <source>Connection Sequence failed</source>
         <translation>连接序列失败</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1277"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1296"/>
         <source>Serial Port</source>
         <translation>串口</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1285"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1304"/>
         <source>Baud Rate</source>
         <translation>波特率</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1293"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1312"/>
         <source>Parity</source>
         <translation>校验位</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1301"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1320"/>
         <source>Data Bits</source>
         <translation>数据位</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1309"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1328"/>
         <source>Stop Bits</source>
         <translation>停止位</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1317"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1336"/>
         <source>Flow Control</source>
         <translation>流控制</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1325"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1344"/>
         <source>DTR</source>
         <translation>DTR</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1332"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1351"/>
         <source>Hold RTS</source>
         <translation>保持 RTS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1340"/>
+        <location filename="../../../core/Devices/IO/Drivers/UART.cpp" line="1359"/>
         <source>Auto-Reconnect</source>
         <translation>自动重连</translation>
     </message>
@@ -16593,8 +17358,8 @@ Another driver or application may already have it open. On Linux, try unloading 
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="179"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="342"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="391"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
         <source>Copy</source>
         <translation>复制</translation>
     </message>
@@ -16605,14 +17370,14 @@ Another driver or application may already have it open. On Linux, try unloading 
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="191"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="348"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="397"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="354"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="403"/>
         <source>Select All</source>
         <translation>全选</translation>
     </message>
     <message>
         <location filename="../../qml/Dialogs/LicenseManagement.qml" line="244"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="435"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="441"/>
         <source>Product</source>
         <translation>产品</translation>
     </message>
@@ -16637,362 +17402,372 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>设备使用情况</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="306"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <source>Unlimited devices</source>
+        <translation>无限设备</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="309"/>
+        <source>Up to %1 devices</source>
+        <translation>最多 %1 个设备</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="311"/>
         <source>%1 devices in use (Unlimited plan)</source>
         <translation>已使用 %1 台设备（无限制计划）</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="307"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="312"/>
         <source>%1 of %2 devices used</source>
         <translation>已使用 %1 / %2 台设备</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="317"/>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="452"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="323"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="458"/>
         <source>Device ID</source>
         <translation>设备 ID</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="364"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="370"/>
         <source>License Key</source>
         <translation>许可证密钥</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="442"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="448"/>
         <source>Serial Studio %1 (Offline)</source>
         <translation>Serial Studio %1(离线)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="469"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="475"/>
         <source>Expires</source>
         <translation>到期时间</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="476"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="482"/>
         <source>%1 (%2 days left)</source>
         <translation>%1(剩余 %2 天)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="489"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="495"/>
         <source>Your offline license expires soon. Request a new certificate to stay activated.</source>
         <translation>您的离线许可证即将过期。请申请新证书以保持激活状态。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="506"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="512"/>
         <source>Customer Portal</source>
         <translation>客户门户</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="517"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="523"/>
         <source>Buy License</source>
         <translation>购买许可证</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="524"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="530"/>
         <source>Activate</source>
         <translation>激活</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="535"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="541"/>
         <source>Activate Offline…</source>
         <translation>离线激活…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="544"/>
+        <location filename="../../qml/Dialogs/LicenseManagement.qml" line="550"/>
         <source>Deactivate</source>
         <translation>停用</translation>
     </message>
 </context>
 <context>
-    <name>Licensing::LemonSqueezy</name>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="595"/>
-        <source>There was an issue validating your license.</source>
-        <translation>验证许可证时出现问题。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="614"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="818"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="950"/>
-        <source>The license key you provided does not belong to Serial Studio.</source>
-        <translation>您提供的许可证密钥不属于 Serial Studio。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="615"/>
-        <source>Please double-check that you purchased your license from the official Serial Studio store.</source>
-        <translation>请仔细检查您是否从 Serial Studio 官方商店购买了许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="628"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="829"/>
-        <source>This license key was activated on a different device.</source>
-        <translation>此许可证密钥已在其他设备上激活。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="629"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="830"/>
-        <source>Deactivate it there first or contact support for help.</source>
-        <translation>请先在该设备上停用或联系支持寻求帮助。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="641"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="841"/>
-        <source>This license is not currently active.</source>
-        <translation>此许可证当前未激活。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="642"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="842"/>
-        <source>It may have expired or been deactivated (status: %1).</source>
-        <translation>可能已过期或已停用(状态：%1)。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="653"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="852"/>
-        <source>Something went wrong on the server.</source>
-        <translation>服务器发生错误。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="654"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="853"/>
-        <source>No activation ID was returned.</source>
-        <translation>未返回激活 ID。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="665"/>
-        <source>Could not validate your license at this time.</source>
-        <translation>目前无法验证许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="666"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="863"/>
-        <source>Try again later.</source>
-        <translation>请稍后重试。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="819"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="951"/>
-        <source>Double-check that you purchased your license from the official Serial Studio store.</source>
-        <translation>请仔细检查您是否从 Serial Studio 官方商店购买了许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="695"/>
-        <source>%1 %2</source>
-        <translation>%1 %2</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="693"/>
-        <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="218"/>
-        <source>The license key format is not valid.</source>
-        <translation>许可证密钥格式无效。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="223"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="346"/>
-        <source>Another licensing request is already running.</source>
-        <translation>另一个许可请求正在运行。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="335"/>
-        <source>The offline certificate was kept on this device.</source>
-        <translation>离线证书已保留在此设备上。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="341"/>
-        <source>No online license is active on this device.</source>
-        <translation>此设备上没有激活的在线许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="568"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="881"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="919"/>
-        <source>The activation server could not be reached.</source>
-        <translation>无法访问激活服务器。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="620"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="822"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="953"/>
-        <source>This license key does not belong to Serial Studio.</source>
-        <translation>此许可证密钥不属于 Serial Studio。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="633"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="833"/>
-        <source>This license key is activated on a different device.</source>
-        <translation>此许可证密钥已在其他设备上激活。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="646"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="846"/>
-        <source>The license is not active (status: %1).</source>
-        <translation>许可证未激活（状态：%1）。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="658"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="856"/>
-        <source>The server returned no activation ID.</source>
-        <translation>服务器未返回激活 ID。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="670"/>
-        <source>The server could not validate this license.</source>
-        <translation>服务器无法验证此许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="751"/>
-        <source>Your license has been successfully activated.</source>
-        <translation>许可证已成功激活。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="752"/>
-        <source>Thank you for supporting Serial Studio!
-You now have access to all premium features.</source>
-        <translation>感谢您支持 Serial Studio！
-现在可以使用所有高级功能。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="773"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="890"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="927"/>
-        <source>The server response could not be read.</source>
-        <translation>无法读取服务器响应。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="779"/>
-        <source>The server returned an empty response.</source>
-        <translation>服务器返回了空响应。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="809"/>
-        <source>There was an issue activating your license.</source>
-        <translation>激活许可证时出现问题。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="862"/>
-        <source>Could not activate your license at this time.</source>
-        <translation>目前无法激活许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="866"/>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="896"/>
-        <source>The server refused to activate this license.</source>
-        <translation>服务器拒绝激活此许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="942"/>
-        <source>There was an issue deactivating your license.</source>
-        <translation>停用许可证时出现问题。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="959"/>
-        <source>Could not deactivate your license at this time.</source>
-        <translation>当前无法停用您的许可证。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="960"/>
-        <source>Try again later. Your seat is still in use.</source>
-        <translation>请稍后重试。您的席位仍在使用中。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="962"/>
-        <source>The server did not release this device's seat.</source>
-        <translation>服务器未释放此设备的席位。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="969"/>
-        <source>Your license has been deactivated.</source>
-        <translation>您的许可证已停用。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/LemonSqueezy.cpp" line="970"/>
-        <source>Access to Pro features has been removed.
-Thank you again for supporting Serial Studio!</source>
-        <translation>Pro 功能访问权限已移除。
-再次感谢您对 Serial Studio 的支持！</translation>
-    </message>
-</context>
-<context>
     <name>Licensing::OfflineLicense</name>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="188"/>
         <source>Remove the offline license from this device?</source>
         <translation>从此设备移除离线许可证？</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="194"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="189"/>
         <source>This does not free your license seat, because deactivations cannot be verified on offline devices. You can reactivate this device with the same license file as long as its machine ID does not change.</source>
         <translation>这不会释放您的许可证席位，因为离线设备无法验证停用操作。只要设备的机器 ID 不变，您可以使用相同的许可证文件重新激活此设备。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="198"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
         <source>Offline Activation</source>
         <translation>离线激活</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="220"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="215"/>
         <source>Could not open the certificate file.</source>
         <translation>无法打开证书文件。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="227"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="222"/>
         <source>The certificate file is too large to be valid.</source>
         <translation>证书文件过大,无效。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="254"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="249"/>
         <source>Could not write the device file.</source>
         <translation>无法写入设备文件。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="292"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="287"/>
         <source>The stored certificate could not be decrypted on this machine.</source>
         <translation>存储的证书无法在此计算机上解密。</translation>
     </message>
 </context>
 <context>
+    <name>Licensing::Polar</name>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="244"/>
+        <source>The license key format is not valid.</source>
+        <translation>许可证密钥格式无效。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="249"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="447"/>
+        <source>Another licensing request is already running.</source>
+        <translation>另一个许可证请求已在运行中</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="436"/>
+        <source>The offline certificate was kept on this device.</source>
+        <translation>离线证书已保留在此设备上</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="442"/>
+        <source>No online license is active on this device.</source>
+        <translation>此设备上没有活跃的在线许可证</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="707"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1011"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1049"/>
+        <source>The activation server could not be reached.</source>
+        <translation>无法连接到激活服务器</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="731"/>
+        <source>There was an issue validating your license.</source>
+        <translation>验证许可证时出现问题</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="749"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="948"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1076"/>
+        <source>The license key you provided does not belong to Serial Studio.</source>
+        <translation>您提供的许可证密钥不属于 Serial Studio</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="750"/>
+        <source>Please double-check that you purchased your license from the official Serial Studio store.</source>
+        <translation>请确认您从 Serial Studio 官方商店购买了许可证</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="755"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="952"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1079"/>
+        <source>This license key does not belong to Serial Studio.</source>
+        <translation>此许可证密钥不属于 Serial Studio</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="763"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="959"/>
+        <source>This license key was activated on a different device.</source>
+        <translation>此许可证密钥已在其他设备上激活</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="764"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="960"/>
+        <source>Deactivate it there first or contact support for help.</source>
+        <translation>请先在该设备上停用它，或联系支持团队寻求帮助</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="768"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="963"/>
+        <source>This license key is activated on a different device.</source>
+        <translation>此许可证密钥在另一台设备上已激活。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="776"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="971"/>
+        <source>This license is not currently active.</source>
+        <translation>此许可证当前未激活。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="777"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="972"/>
+        <source>It may have expired or been deactivated (status: %1).</source>
+        <translation>许可证可能已过期或被停用（状态：%1）。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="781"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="976"/>
+        <source>The license is not active (status: %1).</source>
+        <translation>许可证未激活（状态：%1）。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="788"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="982"/>
+        <source>Something went wrong on the server.</source>
+        <translation>服务器出现问题。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="789"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="983"/>
+        <source>No activation ID was returned.</source>
+        <translation>未返回激活 ID。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="793"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="986"/>
+        <source>The server returned no activation ID.</source>
+        <translation>服务器未返回激活 ID。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="800"/>
+        <source>Could not validate your license at this time.</source>
+        <translation>此时无法验证许可证。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="801"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="993"/>
+        <source>Try again later.</source>
+        <translation>稍后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="805"/>
+        <source>The server could not validate this license.</source>
+        <translation>服务器无法验证此许可证。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="828"/>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="830"/>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="885"/>
+        <source>Your license has been successfully activated.</source>
+        <translation>您的许可证已成功激活。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="886"/>
+        <source>Thank you for supporting Serial Studio!
+You now have access to all premium features.</source>
+        <translation>感谢您支持 Serial Studio！
+您现在可以访问所有高级功能。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="906"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1020"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1057"/>
+        <source>The server response could not be read.</source>
+        <translation>无法读取服务器响应。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="912"/>
+        <source>The server returned an empty response.</source>
+        <translation>服务器返回空响应。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="939"/>
+        <source>There was an issue activating your license.</source>
+        <translation>激活许可证时出现问题。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="949"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1077"/>
+        <source>Double-check that you purchased your license from the official Serial Studio store.</source>
+        <translation>请确认您从官方 Serial Studio 商店购买了许可证。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="992"/>
+        <source>Could not activate your license at this time.</source>
+        <translation>目前无法激活您的许可证。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="996"/>
+        <location filename="../../src/Licensing/Polar.cpp" line="1026"/>
+        <source>The server refused to activate this license.</source>
+        <translation>服务器拒绝激活此许可证。</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1068"/>
+        <source>There was an issue deactivating your license.</source>
+        <translation>停用许可证时出现问题</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1085"/>
+        <source>Could not deactivate your license at this time.</source>
+        <translation>目前无法停用您的许可证</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1086"/>
+        <source>Try again later. Your seat is still in use.</source>
+        <translation>请稍后重试。您的座位仍在使用中</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1088"/>
+        <source>The server did not release this device's seat.</source>
+        <translation>服务器未释放此设备的座位</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1095"/>
+        <source>Your license has been deactivated.</source>
+        <translation>您的许可证已停用</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/Polar.cpp" line="1096"/>
+        <source>Access to Pro features has been removed.
+Thank you again for supporting Serial Studio!</source>
+        <translation>Pro 功能访问权限已移除。
+感谢您继续支持 Serial Studio！</translation>
+    </message>
+</context>
+<context>
     <name>Licensing::TrialGate</name>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="136"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="135"/>
         <source>Start your free 14-day Serial Studio Pro trial?</source>
         <translation>开始您的免费 14 天 Serial Studio Pro 试用？</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="137"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="136"/>
         <source>This feature is part of Serial Studio Pro. The trial unlocks every Pro feature for 14 days, with no account and no payment. An internet connection is required to register the trial on this machine.</source>
         <translation>此功能是 Serial Studio Pro 的一部分。试用版可在 14 天内解锁所有 Pro 功能，无需账户和付款。需要互联网连接才能在此计算机上注册试用版。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="142"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="141"/>
         <source>Serial Studio Pro Trial</source>
         <translation>Serial Studio Pro 试用版</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="195"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="173"/>
+        <source>Your trial has ended. Activate a license or purchase one to keep using Serial Studio Pro.</source>
+        <translation>您的试用版已结束。激活许可证或购买许可证以继续使用 Serial Studio Pro</translation>
+    </message>
+    <message>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="193"/>
         <source>Activate License</source>
         <translation>激活许可证</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="196"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="194"/>
         <source>Get Serial Studio Pro</source>
         <translation>获取 Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="174"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="172"/>
         <source>This feature requires Serial Studio Pro</source>
         <translation>此功能需要 Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="175"/>
-        <source>Your trial has ended. All free features remain fully functional; activate a license or purchase one to use Pro features again.</source>
-        <translation>您的试用已结束。所有免费功能保持完全可用；激活或购买许可证以再次使用 Pro 功能。</translation>
-    </message>
-    <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="178"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="176"/>
         <source>Serial Studio Pro</source>
         <translation>Serial Studio Pro</translation>
     </message>
@@ -19235,52 +20010,57 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>MultiPlot</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="352"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="381"/>
         <source>Interpolation: %1</source>
         <translation>插值:%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="381"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="410"/>
         <source>Show X Axis Label</source>
         <translation>显示 X 轴标签</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="392"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="421"/>
         <source>Show Y Axis Label</source>
         <translation>显示 Y 轴标签</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="403"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="432"/>
         <source>Show Crosshair</source>
         <translation>显示十字准线</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="474"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="442"/>
+        <source>Lanes: one band per channel, each with its own Y range</source>
+        <translation>通道：每个通道一个频带，各自具有独立的 Y 范围</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
         <source>Pause</source>
         <translation>暂停</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="474"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="515"/>
         <source>Resume</source>
         <translation>恢复</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="419"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="460"/>
         <source>Sweep / Trigger Mode</source>
         <translation>扫描 / 触发模式</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="431"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="471"/>
         <source>Trigger Settings</source>
         <translation>触发设置</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="455"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="496"/>
         <source>Reset View</source>
         <translation>重置视图</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="461"/>
+        <location filename="../../qml/Widgets/Dashboard/MultiPlot.qml" line="502"/>
         <source>Axis Range Settings</source>
         <translation>坐标轴范围设置</translation>
     </message>
@@ -19807,9 +20587,15 @@ Add groups above to poll multiple register types.</source>
         <translation>逗号分隔的字段名或JSON路径，如temp、hum或imu.ax、acc[0]。留空表示位置值</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp" line="379"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="303"/>
         <source>Fields</source>
         <translation>字段</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp" line="380"/>
+        <source>One entry per channel: byte offset, bit offset, bit length, type, byte order, scale and offset.</source>
+        <translation>每个通道一项：字节偏移、位偏移、位长度、类型、字节序、缩放和偏移</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="304"/>
@@ -19820,6 +20606,16 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="313"/>
         <source>Byte order of every multi-byte field.</source>
         <translation>每个多字节字段的字节序。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp" line="191"/>
+        <source>Remove end marker</source>
+        <translation>移除结束标记</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp" line="192"/>
+        <source>Drops a trailing 00 00 80 7F before decoding. Turn off only when the last value of a frame can be positive infinity.</source>
+        <translation>在解码前丢弃末尾的 00 00 80 7F。仅当帧的最后一个值可以是正无穷大时才关闭此选项。</translation>
     </message>
 </context>
 <context>
@@ -20855,6 +21651,14 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX: %2</translation>
+    </message>
+</context>
+<context>
+    <name>PlotLaneLabels</name>
+    <message>
+        <location filename="../../qml/Widgets/PlotWidget/PlotLaneLabels.qml" line="103"/>
+        <source>%1  %2 to %3</source>
+        <translation>%1  %2 至 %3</translation>
     </message>
 </context>
 <context>
@@ -22815,81 +23619,81 @@ Reload it?</source>
 <context>
     <name>QObject</name>
     <message numerus="yes">
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="77"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="72"/>
         <source>Pro trial: %n day(s) remaining.</source>
         <translation>
             <numerusform>Pro 试用版：剩余 %n 天。</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="80"/>
-        <source>Pro trial expired. Free features remain fully functional.</source>
-        <translation>Pro 试用版已过期。免费功能保持完全可用。</translation>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="75"/>
+        <source>Pro trial expired. Activate a license to connect to a device.</source>
+        <translation>Pro 试用已过期。激活许可证以连接到设备。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="93"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="88"/>
         <source>Failed to load welcome text :(</source>
         <translation>加载欢迎文本失败 :(</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="167"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="162"/>
         <source>Tip: pick a device in Device Setup, then press Connect. %1 opens commands.</source>
         <translation>提示：在设备设置中选择一个设备，然后按连接。%1 打开命令。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="180"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="175"/>
         <source>No data received yet. Check that the device is sending, and that the port and baud rate match it. Problem Center lists connection checks.</source>
         <translation>尚未接收到数据。检查设备是否正在发送，以及端口和波特率是否匹配。问题中心列出连接检查。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="185"/>
+        <location filename="../../../core/Ui/Console/WelcomeText.cpp" line="180"/>
         <source>Data is arriving, but no complete frame was detected. Check the line ending or frame delimiters and the Operation Mode. Problem Center shows what the link reports. In Quick Plot, a line such as 23.5,60 or temp:23.5, hum:60 is enough.</source>
         <translation>数据正在到达，但未检测到完整帧。检查行结束符或帧分隔符以及操作模式。问题中心显示链接报告的内容。在快速绘图模式中，一行如23.5,60或temp:23.5, hum:60就足够了。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="230"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="228"/>
         <source>Your Serial Studio Pro trial has expired</source>
         <translation>Serial Studio Pro 试用版已过期</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="231"/>
-        <source>Pro features are locked until a license is activated. All free features remain fully functional, with no time limit.</source>
-        <translation>Pro 功能已锁定，需激活许可证。所有免费功能保持完全可用，无时间限制。</translation>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="229"/>
+        <source>New device connections and Pro features are locked until a license is activated. A session that is already connected keeps running.</source>
+        <translation>在激活许可证之前，新设备连接和 Pro 功能被锁定。已连接的会话继续运行。</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/TrialGate.cpp" line="233"/>
+        <location filename="../../src/Licensing/TrialGate.cpp" line="232"/>
         <source>Trial Expired</source>
         <translation>试用版已过期</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="382"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="380"/>
         <source>Network error</source>
         <translation>网络错误</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="385"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="403"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="424"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="383"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
         <source>Trial Activation Error</source>
         <translation>试用激活错误</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="400"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="398"/>
         <source>Invalid server response</source>
         <translation>无效的服务器响应</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="399"/>
         <source>The server returned malformed data: %1</source>
         <translation>服务器返回格式错误的数据：%1</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="421"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="419"/>
         <source>Unexpected server response</source>
         <translation>意外的服务器响应</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="420"/>
         <source>The server response is missing required fields.</source>
         <translation>服务器响应缺少必需字段。</translation>
     </message>
@@ -27132,209 +27936,239 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Terminal</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="195"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="224"/>
         <source>Copy</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="203"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="232"/>
         <source>Select all</source>
         <translation>全选</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="209"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="265"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="238"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="294"/>
         <source>Clear</source>
         <translation>清除</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="274"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="303"/>
         <source>Find</source>
         <translation>查找</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="292"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="321"/>
         <source>Collapse</source>
         <translation>折叠</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="383"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="449"/>
         <source>Settings</source>
         <translation>设置</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="384"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="450"/>
         <source>Console settings</source>
         <translation>控制台设置</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="592"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
         <source>Find in console</source>
         <translation>在控制台中查找</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="629"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="695"/>
         <source>%1 of %2</source>
         <translation>%1 / %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="630"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="696"/>
         <source>No results</source>
         <translation>无结果</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="644"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
         <source>Match case</source>
         <translation>区分大小写</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="724"/>
         <source>Previous match</source>
         <translation>上一个匹配项</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="668"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="734"/>
         <source>Next match</source>
         <translation>下一个匹配项</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="677"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
         <source>Close search</source>
         <translation>关闭搜索</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="719"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="811"/>
         <source>Send a file to the connected device</source>
         <translation>向已连接设备发送文件</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="276"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="305"/>
         <source>Search console output</source>
         <translation>搜索控制台输出</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="258"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="287"/>
         <source>Utilities</source>
         <translation>实用工具</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="294"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
         <source>Collapse repeated lines into a single entry</source>
         <translation>将重复行折叠为单个条目</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="302"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="331"/>
         <source>Annotations</source>
         <translation>注释</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="306"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="334"/>
         <source>Label the incoming bytes with a decoder and inspect them</source>
         <translation>使用解码器标记传入字节并检查它们</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="345"/>
+        <source>Auto Reply</source>
+        <translation>自动回复</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="350"/>
+        <source>Answer matching messages from a table of rules</source>
+        <translation>根据规则表匹配来自消息的答复</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="356"/>
+        <source>Colors</source>
+        <translation>颜色</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="359"/>
+        <source>Color words such as ERROR in the console</source>
+        <translation>在控制台中为 ERROR 等词着色</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="366"/>
+        <source>Bus Monitor</source>
+        <translation>总线监视器</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
+        <source>List the messages on the line with their timing, and check Modbus RTU traffic for faults</source>
+        <translation>列出线路上的消息及其时序，并检查 Modbus RTU 流量是否有故障</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
         <source>Resume</source>
         <translation>恢复</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
         <source>Pause</source>
         <translation>暂停</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="328"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="394"/>
         <source>Resume console updates</source>
         <translation>恢复控制台更新</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="329"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="395"/>
         <source>Freeze the console display (data keeps logging)</source>
         <translation>冻结控制台显示(数据继续记录)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="347"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="413"/>
         <source>Format</source>
         <translation>格式化</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="354"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="420"/>
         <source>Text</source>
         <translation>文本</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="355"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="421"/>
         <source>Plain text display mode</source>
         <translation>纯文本显示模式</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="364"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="894"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="430"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="986"/>
         <source>Hex</source>
         <translation>十六进制</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="365"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="431"/>
         <source>Hex display mode</source>
         <translation>Hex 显示模式</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="463"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="529"/>
         <source>Scrollback Lines</source>
         <translation>回滚行数</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="494"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="560"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>循环发送间隔 (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="759"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="851"/>
         <source>Command library (history, pins and actions)</source>
         <translation>命令库（历史记录、引脚和操作）</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="785"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="877"/>
         <source>Send Data to Device</source>
         <translation>发送数据到设备</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="955"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1047"/>
         <source>Stop cyclic send</source>
         <translation>停止循环发送</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="956"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1048"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>每 %1 ms 重复当前命令</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="975"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1067"/>
         <source>Send data to the device</source>
         <translation>发送数据到设备</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="414"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="480"/>
         <source>Show Timestamp</source>
         <translation>显示时间戳</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="422"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="488"/>
         <source>Echo</source>
         <translation>回显</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="439"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="505"/>
         <source>Emulate VT-100</source>
         <translation>模拟 VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="452"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="518"/>
         <source>ANSI Colors</source>
         <translation>ANSI 颜色</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="267"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="296"/>
         <source>Clear console output</source>
         <translation>清空控制台输出</translation>
     </message>
@@ -27500,27 +28334,37 @@ Add absolute addresses above to poll the controller.</source>
     <name>Toolbar</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="264"/>
+        <source>Activate</source>
+        <translation>激活</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="268"/>
+        <source>Manage license and activate Serial Studio Pro</source>
+        <translation>管理许可证并激活 Serial Studio Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="280"/>
         <source>Remote Dashboard</source>
         <translation>远程仪表板</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="268"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="284"/>
         <source>Manage the remote dashboard connection</source>
         <translation>管理远程仪表板连接</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="323"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="339"/>
         <source>Disconnect</source>
         <translation>断开连接</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
         <source>Connect</source>
         <translation>连接</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="312"/>
+        <location filename="../../qml/MainWindow/Panes/Toolbar.qml" line="328"/>
         <source>Connecting…</source>
         <translation>正在连接…</translation>
     </message>
@@ -27778,87 +28622,112 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UART</name>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="108"/>
         <source>COM Port</source>
         <translation>COM 端口</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="87"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="108"/>
         <source>Serial Port</source>
         <translation>串口</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="134"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="155"/>
         <source>Baud Rate</source>
         <translation>波特率</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="221"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="242"/>
         <source>Data Bits</source>
         <translation>数据位</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="241"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="262"/>
         <source>Parity</source>
         <translation>校验位</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="263"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
         <source>Stop Bits</source>
         <translation>停止位</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="284"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="305"/>
         <source>Flow Control</source>
         <translation>流控制</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="314"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="335"/>
         <source>Auto Reconnect</source>
         <translation>自动重连</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="332"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="353"/>
         <source>Send DTR Signal</source>
         <translation>发送 DTR 信号</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="341"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="362"/>
         <source>Raises the DTR line when the port opens. Many boards (for example Arduino) reset when DTR changes; turn it off to connect without a reset.</source>
         <translation>端口打开时拉高 DTR 线。许多开发板（例如 Arduino）在 DTR 改变时会重置；关闭此选项可在不重置的情况下连接。</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="355"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="376"/>
         <source>Hold RTS</source>
         <translation>保持 RTS</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="358"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="379"/>
         <source>Not applicable under RTS/CTS flow control: the port driver owns RTS.</source>
         <translation>在 RTS/CTS 流控下不适用:端口驱动程序拥有 RTS。</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="375"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="396"/>
         <source>Asserts RTS when the port opens and holds it for the whole connection. Some adapters stay silent until RTS is high.</source>
         <translation>端口打开时断言 RTS 并在整个连接期间保持。某些适配器在 RTS 为高电平前保持沉默。</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="402"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="408"/>
+        <source>Line Status</source>
+        <translation>线路状态</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="417"/>
+        <source>Clear To Send</source>
+        <translation>清除发送</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="418"/>
+        <source>Data Set Ready</source>
+        <translation>数据设置就绪</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="419"/>
+        <source>Data Carrier Detect</source>
+        <translation>数据载波检测</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="420"/>
+        <source>Ring Indicator</source>
+        <translation>振铃指示</translation>
+    </message>
+    <message>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="474"/>
         <source>Connection Sequence…</source>
         <translation>连接序列…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="415"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="487"/>
         <source>No steps: connects as soon as the port opens</source>
         <translation>无步骤:端口打开时立即连接</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="417"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="489"/>
         <source>1 step</source>
         <translation>1 步</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="418"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/UART.qml" line="490"/>
         <source>%1 steps</source>
         <translation>%1 步</translation>
     </message>
@@ -28613,6 +29482,119 @@ Add absolute addresses above to poll the controller.</source>
     </message>
 </context>
 <context>
+    <name>Welcome</name>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="191"/>
+        <source>Welcome to %1!</source>
+        <translation>欢迎使用 %1！</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="202"/>
+        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
+        <translation>Serial Studio 是一款功能强大的实时可视化工具，专为工程师、学生和制造者设计。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="213"/>
+        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
+        <translation>可以启动功能完整的 14 天试用版、使用许可证密钥激活、或自行下载并编译 GPLv3 源代码。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="223"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="410"/>
+        <source>Buying Pro supports the author directly and helps fund future development.</source>
+        <translation>购买 Pro 版本直接支持作者，并帮助资助未来的开发。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="231"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="418"/>
+        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
+        <translation>自己构建 GPLv3 版本有助于社区发展并鼓励技术贡献。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="253"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="463"/>
+        <source>Please wait…</source>
+        <translation>请稍候…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="289"/>
+        <source>%1 days remaining in your trial.</source>
+        <translation>试用版还剩 %1 天。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="299"/>
+        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
+        <translation>您当前使用的是 %1 Pro 的全功能试用版。有效期为 14 天个人非商业使用。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="310"/>
+        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
+        <translation>升级到付费计划以继续使用 Serial Studio Pro。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="318"/>
+        <source>Or, compile the GPLv3 source code to use it for free.</source>
+        <translation>或者，编译 GPLv3 源代码免费使用。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="326"/>
+        <source>To see available subscription plans, click "Upgrade Now" below.</source>
+        <translation>要查看可用的订阅计划，请点击下方的"立即升级"。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="349"/>
+        <source>Don't nag me about the trial.
+I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
+        <translation>不要再提醒我关于试用版。
+我理解当试用版结束时，我需要购买许可证或构建 GPLv3 版本。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="380"/>
+        <source>Your %1 trial has expired.</source>
+        <translation>您的 %1 试用版已过期。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="390"/>
+        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
+        <translation>试用期已结束。要继续使用 %1 的所有 Pro 功能，请升级到付费计划。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="401"/>
+        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
+        <translation>如果您愿意，也可以编译 GPLv3 许可证下的开源版本。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="429"/>
+        <source>Thank you for trying %1!</source>
+        <translation>感谢您试用 %1！</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="508"/>
+        <source>Upgrade Now</source>
+        <translation>立即升级</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="518"/>
+        <source>Activate</source>
+        <translation>激活</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Open in Limited Mode</source>
+        <translation>以限制模式打开</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <source>Start Trial</source>
+        <translation>开始试用</translation>
+    </message>
+</context>
+<context>
     <name>WidgetDelegate</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Dashboard/WidgetDelegate.qml" line="172"/>
@@ -28773,12 +29755,12 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Widgets::MultiPlot</name>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="110"/>
         <source>Time (s)</source>
         <translation>时间 (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Widgets/MultiPlot.cpp" line="110"/>
         <source>Samples</source>
         <translation>采样</translation>
     </message>

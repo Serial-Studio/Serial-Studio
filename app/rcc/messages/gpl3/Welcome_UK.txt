@@ -6,7 +6,7 @@ GPLv3. Ви можете використовувати, змінювати та
 → Вихідний код: https://github.com/serial-studio/serial-studio
 
 Подобається цей проєкт? Підтримайте розробку за допомогою Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Функції Pro:
 → Візуалізація MQTT та 3D

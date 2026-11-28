@@ -3509,7 +3509,7 @@ def _session_context_bypass_findings(
 #
 # `SessionContext::current()` is a function-local static. A context whose
 # constructor built the session modules would re-enter that Meyers guard from
-# every module constructor that reaches a singleton (FrameBuilder -> LemonSqueezy,
+# every module constructor that reaches a singleton (FrameBuilder -> Polar,
 # FrameParser -> FrameBuilder, AppState -> ProjectModel) and abort at startup
 # with `__cxa_guard_acquire detected recursive initialization` -- the same crash
 # that shipped from ProjectModel's ctor closure on 2026-07-07. Ownership is

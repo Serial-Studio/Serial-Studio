@@ -6,7 +6,7 @@ za stejných podmínek.
 → Zdroj:   https://github.com/serial-studio/serial-studio
 
 Líbí se vám tento projekt? Zvažte podporu vývoje s Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Funkce Pro:
 → Vizualizace MQTT a 3D

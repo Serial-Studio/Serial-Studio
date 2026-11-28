@@ -2500,7 +2500,7 @@ def find_lua_include_linkage_violations(
 # Trial parity: an active trial installs a valid CommercialToken, so every Pro
 # feature gate must count trial users as entitled -- SerialStudio::activated()
 # in C++, or the paid probe paired with Cpp_Licensing_Trial state in QML.
-# Gating a feature on a paid-only probe (LemonSqueezy isActivated, offline
+# Gating a feature on a paid-only probe (Polar isActivated, offline
 # activation, FeatureTier comparisons) silently strips it from trial users, who
 # then report the feature as broken instead of evaluating it. A paid probe with
 # a Trial probe within _TRIAL_PARITY_WINDOW lines counts as a deliberate
@@ -2525,6 +2525,7 @@ _TRIAL_PARITY_ALLOWED = (
     "app/qml/main.qml",
     "app/qml/Dialogs/LicenseManagement.qml",
     "app/qml/Dialogs/About.qml",
+    "app/qml/Dialogs/Welcome.qml",
 )
 
 _TRIAL_PARITY_DOC_RE = re.compile(
@@ -3411,7 +3412,7 @@ the kinds below are short labels.
   (spec 0039 M2). `SessionContext::current()` is a function-local static, so a
   context that constructed its modules would re-enter that Meyers guard from
   every module constructor that reaches a singleton (`FrameBuilder` →
-  `LemonSqueezy`, `FrameParser` → `FrameBuilder`, `AppState` → `ProjectModel`)
+  `Polar`, `FrameParser` → `FrameBuilder`, `AppState` → `ProjectModel`)
   and abort at startup with `__cxa_guard_acquire detected recursive
   initialization` — the crash that shipped from `ProjectModel`'s ctor closure on
   2026-07-07. Ownership is installed by `adopt*()` from the composition root,

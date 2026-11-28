@@ -67,8 +67,8 @@
 #  include "Console/Export.h"
 #  include "CSV/Export.h"
 #  include "Licensing/GuardSelfTest.h"
-#  include "Licensing/LemonSqueezy.h"
 #  include "Licensing/OfflineSelfTest.h"
+#  include "Licensing/Polar.h"
 #  include "Licensing/Trial.h"
 #  include "MDF4/Export.h"
 #  include "Misc/DeploymentSession.h"
@@ -924,7 +924,7 @@ bool CLI::applyProjectAndAutoConnect(QApplication& app)
 
   QTimer::singleShot(0, &app, []() {
 #ifdef BUILD_COMMERCIAL
-    static auto& lemonSqueezy = Licensing::LemonSqueezy::instance();
+    static auto& lemonSqueezy = Licensing::Polar::instance();
     if (!lemonSqueezy.isActivated()) {
       static auto& trial = Licensing::Trial::instance();
       if (!trial.trialEnabled())
@@ -1333,7 +1333,7 @@ void CLI::applyExportToggles()
  */
 int CLI::activateLicense(QApplication& app, const QString& licenseKey)
 {
-  static auto& ls = Licensing::LemonSqueezy::instance();
+  static auto& ls = Licensing::Polar::instance();
 
   ls.setLicense(licenseKey);
   if (!ls.canActivate()) {
@@ -1348,7 +1348,7 @@ int CLI::activateLicense(QApplication& app, const QString& licenseKey)
   timeout.setInterval(30'000);
 
   QObject::connect(
-    &ls, &Licensing::LemonSqueezy::requestFinished, &app, [&](bool ok, const QString& reason) {
+    &ls, &Licensing::Polar::requestFinished, &app, [&](bool ok, const QString& reason) {
       result = (ok && ls.isActivated()) ? EXIT_SUCCESS : EXIT_FAILURE;
       if (result == EXIT_SUCCESS)
         qInfo() << "License activated successfully.";
@@ -1364,7 +1364,7 @@ int CLI::activateLicense(QApplication& app, const QString& licenseKey)
     app.quit();
   });
 
-  QTimer::singleShot(0, &ls, &Licensing::LemonSqueezy::activate);
+  QTimer::singleShot(0, &ls, &Licensing::Polar::activate);
   timeout.start();
 
   app.exec();
@@ -1378,7 +1378,7 @@ int CLI::activateLicense(QApplication& app, const QString& licenseKey)
  */
 int CLI::deactivateLicense(QApplication& app)
 {
-  static auto& ls = Licensing::LemonSqueezy::instance();
+  static auto& ls = Licensing::Polar::instance();
 
   if (!ls.isActivated()) {
     qInfo() << "License is not active on this machine; nothing to deactivate.";
@@ -1392,7 +1392,7 @@ int CLI::deactivateLicense(QApplication& app)
   timeout.setInterval(30'000);
 
   QObject::connect(
-    &ls, &Licensing::LemonSqueezy::requestFinished, &app, [&](bool ok, const QString& reason) {
+    &ls, &Licensing::Polar::requestFinished, &app, [&](bool ok, const QString& reason) {
       result = (ok && !ls.isActivated()) ? EXIT_SUCCESS : EXIT_FAILURE;
       if (result == EXIT_SUCCESS)
         qInfo() << "License deactivated successfully.";
@@ -1408,7 +1408,7 @@ int CLI::deactivateLicense(QApplication& app)
     app.quit();
   });
 
-  QTimer::singleShot(0, &ls, &Licensing::LemonSqueezy::deactivate);
+  QTimer::singleShot(0, &ls, &Licensing::Polar::deactivate);
   timeout.start();
 
   app.exec();

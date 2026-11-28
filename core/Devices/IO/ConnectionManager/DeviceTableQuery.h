@@ -60,7 +60,18 @@ public:
     ProBus,
     MultiSource,
     ProContent,
+    NoLicense,
   };
+
+  /**
+   * @brief What a missing entitlement adds to a connect verdict (spec 0128): an official build
+   *        refuses a connect nothing else refused, a GPL build adds nothing.
+   */
+  [[nodiscard]] static constexpr ConnectRefusal withoutLicense(const ConnectRefusal refusal,
+                                                               const bool officialBuild) noexcept
+  {
+    return (officialBuild && refusal == ConnectRefusal::None) ? ConnectRefusal::NoLicense : refusal;
+  }
 
   /**
    * @brief One source's link as a client reads it: connected, connecting, failed (its last open

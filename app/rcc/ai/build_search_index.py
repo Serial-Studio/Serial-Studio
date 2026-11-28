@@ -42,7 +42,6 @@ HELP = ROOT / "doc" / "help"
 
 # Manual pages no telemetry or how-to question needs.
 HELP_SKIP = {
-    "Become-an-Affiliate",
     "Comparison",
     "Earn-Pro-License",
     "License-Agreement",

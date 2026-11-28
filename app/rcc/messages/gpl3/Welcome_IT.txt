@@ -7,7 +7,7 @@ rimangano open source sotto gli stessi termini.
 
 Ti piace questo progetto? Considera di supportare lo sviluppo con Serial
 Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Funzionalità Pro:
 → Visualizzazione MQTT e 3D

@@ -7,7 +7,7 @@ dérivées restent open source sous les mêmes termes.
 
 Vous aimez ce projet ? Envisagez de soutenir le développement avec Serial
 Studio Pro :
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Fonctionnalités Pro :
 → Visualisation MQTT et 3D

@@ -977,7 +977,7 @@ Item {
       id: _freezeButton
 
       readonly property bool freezeAllowed: Cpp_CommercialBuild
-                                            && (Cpp_Licensing_LemonSqueezy.isActivated
+                                            && (Cpp_Licensing_Polar.isActivated
                                                 || Cpp_Licensing_Trial.trialEnabled)
 
       opacity: freezeAllowed ? 1 : 0.5

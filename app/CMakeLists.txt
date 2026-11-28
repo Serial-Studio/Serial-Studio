@@ -500,7 +500,8 @@ if(BUILD_COMMERCIAL)
     src/Licensing/Trial.h
     src/Licensing/TrialGate.h
     src/Licensing/MachineID.h
-    src/Licensing/LemonSqueezy.h
+    src/Licensing/Polar.h
+    src/Licensing/PolarLicense.h
     src/Licensing/MonotonicClock.h
     src/Licensing/OfflinePublicKey.h
     src/Licensing/OfflineCertificate.h
@@ -517,7 +518,8 @@ if(BUILD_COMMERCIAL)
     src/Licensing/Trial.cpp
     src/Licensing/TrialGate.cpp
     src/Licensing/MachineID.cpp
-    src/Licensing/LemonSqueezy.cpp
+    src/Licensing/Polar.cpp
+    src/Licensing/PolarLicense.cpp
     src/Licensing/MonotonicClock.cpp
     src/Licensing/OfflineCertificate.cpp
     src/Licensing/OfflineLicense.cpp
@@ -535,6 +537,7 @@ if(BUILD_COMMERCIAL)
     qml/Dialogs/OfflineActivation.qml
     qml/Dialogs/ShortcutGenerator.qml
     qml/Dialogs/SqlitePlayer.qml
+    qml/Dialogs/Welcome.qml
     qml/DatabaseExplorer/DatabaseCommandBindings.qml
     qml/DatabaseExplorer/DatabaseExplorer.qml
     qml/DatabaseExplorer/SessionList.qml

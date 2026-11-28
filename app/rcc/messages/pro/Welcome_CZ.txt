@@ -4,7 +4,7 @@ licence je aktivní a schválená pro komerční a proprietární použití.
 
 → Podpora: alex@serial-studio.com
 → Naplánovat hovor: https://calendly.com/serial-studio
-→ Zákaznický portál: https://store.serial-studio.com/billing
+→ Zákaznický portál: https://polar.sh/serial-studio/portal/
 → Více informací: https://serial-studio.com/
 
 Funkce Pro verze:

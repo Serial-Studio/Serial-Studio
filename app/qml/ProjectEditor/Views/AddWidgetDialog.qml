@@ -101,7 +101,7 @@ Window {
   //
   Connections {
     enabled: Cpp_CommercialBuild
-    target: Cpp_CommercialBuild ? Cpp_Licensing_LemonSqueezy : null
+    target: Cpp_CommercialBuild ? Cpp_Licensing_Polar : null
     function onActivatedChanged() { if (root.visible) Qt.callLater(root.refresh) }
   }
 

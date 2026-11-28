@@ -35,4 +35,4 @@ You'll find getting-started guides, protocol setup instructions, widget referenc
 - **Source code:** <https://github.com/Serial-Studio/Serial-Studio>
 - **Community:** <https://github.com/Serial-Studio/Serial-Studio/discussions>
 - **Issues:** <https://github.com/Serial-Studio/Serial-Studio/issues>
-- **Pro license:** <https://store.serial-studio.com>
+- **Pro license:** <https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR>

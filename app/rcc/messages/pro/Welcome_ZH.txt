@@ -4,7 +4,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 
 → 支持: alex@serial-studio.com
 → 安排通话: https://calendly.com/serial-studio
-→ 客户门户: https://store.serial-studio.com/billing
+→ 客户门户: https://polar.sh/serial-studio/portal/
 → 了解更多: https://serial-studio.com/
 
 专业功能：

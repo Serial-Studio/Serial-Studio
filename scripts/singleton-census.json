@@ -29,7 +29,7 @@
     "CSV::Export": 15,
     "MDF4::Export": 15,
     "UI::WidgetExtensions": 15,
-    "Licensing::LemonSqueezy": 14,
+    "Licensing::Polar": 14,
     "DataModel::FrameParser": 14,
     "Misc::ExtensionManager": 14,
     "Misc::ProblemCenter": 14,
@@ -61,7 +61,7 @@
     "Licensing::MachineID": 5,
     "IO::FileTransmission": 5,
     "ProjectModel": 5,
-    "LemonSqueezy": 4,
+    "Polar": 4,
     "UI::TaskbarSettings": 4,
     "Misc::GraphicsBackend": 4,
     "Misc::IconRegistry": 4,
@@ -162,7 +162,7 @@
         "loose": 0
       }
     },
-    "app/src/Licensing/LemonSqueezy.cpp": {
+    "app/src/Licensing/Polar.cpp": {
       "total": 8,
       "buckets": {
         "root": 0,

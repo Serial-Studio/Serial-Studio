@@ -140,9 +140,9 @@ Rectangle {
 
           onClicked: {
             if (Cpp_CommercialBuild)
-              Cpp_Licensing_LemonSqueezy.buy()
+              Cpp_Licensing_Polar.buy()
             else
-              Qt.openUrlExternally("https://store.serial-studio.com")
+              Qt.openUrlExternally("https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR")
           }
         }
 

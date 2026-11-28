@@ -3,7 +3,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 ומאושר לשימוש מסחרי וקנייני.
 
 ← תמיכה: alex@serial-studio.com ← קבע שיחה: https://calendly.com/serial-studio
-← פורטל לקוחות: https://store.serial-studio.com/billing ← למידע נוסף:
+← פורטל לקוחות: https://polar.sh/serial-studio/portal/ ← למידע נוסף:
 https://serial-studio.com/
 
 תכונות פרו:

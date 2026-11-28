@@ -166,7 +166,7 @@ Widgets.SmartDialog {
         Layout.fillWidth: true
         Layout.maximumWidth: _logo.implicitWidth
         wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        visible: Cpp_CommercialBuild && Cpp_Licensing_LemonSqueezy.isActivated
+        visible: Cpp_CommercialBuild && Cpp_Licensing_Polar.isActivated
         text: qsTr("This configuration is licensed for commercial and proprietary use. " +
                    "It may be used in closed-source and commercial applications, " +
                    "subject to the terms of the commercial license.")
@@ -180,7 +180,7 @@ Widgets.SmartDialog {
         Layout.fillWidth: true
         Layout.maximumWidth: _logo.implicitWidth
         wrapMode: Label.WrapAtWordBoundaryOrAnywhere
-        visible: Cpp_CommercialBuild && !Cpp_Licensing_LemonSqueezy.isActivated
+        visible: Cpp_CommercialBuild && !Cpp_Licensing_Polar.isActivated
         text: qsTr("This configuration is for personal and evaluation purposes only. " +
                    "Commercial use is prohibited unless a valid commercial " +
                    "license is activated.")

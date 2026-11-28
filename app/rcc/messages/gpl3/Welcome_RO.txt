@@ -7,7 +7,7 @@ open source sub aceleași condiții.
 
 Vă place acest proiect? Luați în considerare susținerea dezvoltării cu Serial
 Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Funcții Pro:
 → Vizualizare MQTT și 3D

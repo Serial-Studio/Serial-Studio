@@ -185,7 +185,7 @@ QtObject {
 
   readonly property QtObject cmdEditorAddPainter: QtObject {
     readonly property bool hasPro: Cpp_CommercialBuild
-        && (Cpp_Licensing_LemonSqueezy.isActivated || Cpp_Licensing_Trial.trialEnabled)
+        && (Cpp_Licensing_Polar.isActivated || Cpp_Licensing_Trial.trialEnabled)
     readonly property string tooltip: hasPro
         ? qsTr("Add a custom JavaScript-rendered canvas widget")
         : qsTr("Canvas widgets require a Pro license, adding one will fall back to a data grid")

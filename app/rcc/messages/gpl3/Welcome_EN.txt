@@ -6,7 +6,7 @@ under the same terms.
 → Source:  https://github.com/serial-studio/serial-studio
 
 Like this project? Consider supporting development with Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Pro features:
 → MQTT and 3D visualization

@@ -159,7 +159,7 @@ Widgets.SmartDialog {
           Component.onCompleted: Qt.callLater(forceActiveFocus)
           onClicked: {
             root.close()
-            Qt.openUrlExternally("https://store.serial-studio.com/checkout/buy/e33e6d04-639f-46b7-bd68-b46d341c5b16")
+            Qt.openUrlExternally("https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR")
           }
         }
       }

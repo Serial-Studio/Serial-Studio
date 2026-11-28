@@ -6,7 +6,7 @@ giữ mã nguồn mở theo các điều khoản tương tự.
 → Source:  https://github.com/serial-studio/serial-studio
 
 Thích dự án này? Hãy cân nhắc hỗ trợ phát triển với Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Tính năng Pro:
 → Hình ảnh hóa MQTT và 3D

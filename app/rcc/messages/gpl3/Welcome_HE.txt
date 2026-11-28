@@ -5,7 +5,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 https://github.com/serial-studio/serial-studio
 
 אהבת את הפרויקט? שקול לתמוך בפיתוח עם Serial Studio Pro:
-← https://store.serial-studio.com/
+← https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 תכונות Pro:
 ← MQTT והדמיה תלת-ממדית ← מנהלי התקנים לאודיו, CAN Bus, Modbus, USB, HID

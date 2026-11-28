@@ -6,7 +6,7 @@ değiştirebilir ve yeniden dağıtabilirsiniz.
 → Kaynak:  https://github.com/serial-studio/serial-studio
 
 Bu projeyi beğendiniz mi? Serial Studio Pro ile geliştirmeyi desteklemeyi
-düşünün: → https://store.serial-studio.com/
+düşünün: → https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Pro özellikler:
 → MQTT ve 3D görselleştirme

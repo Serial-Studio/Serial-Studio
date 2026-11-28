@@ -7,7 +7,7 @@ abgeleitete Werke unter denselben Bedingungen quelloffen bleiben.
 
 Gefällt Ihnen dieses Projekt? Erwägen Sie die Unterstützung der Entwicklung
 mit Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Pro-Funktionen:
 → MQTT- und 3D-Visualisierung

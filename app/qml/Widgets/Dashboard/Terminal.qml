@@ -129,7 +129,7 @@ Item {
   //
   readonly property bool busMonitorAllowed: Cpp_CommercialBuild
                                             && Cpp_Console_Handler.busMonitor !== null
-                                            && (Cpp_Licensing_LemonSqueezy.isActivated
+                                            && (Cpp_Licensing_Polar.isActivated
                                                 || Cpp_Licensing_Trial.trialEnabled)
 
   onBusMonitorAllowedChanged: {

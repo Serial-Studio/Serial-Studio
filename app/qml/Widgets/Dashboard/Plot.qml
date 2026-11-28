@@ -88,7 +88,7 @@ Item {
   // Sweep/trigger mode is a time-axis-only Pro feature
   //
   readonly property bool sweepAllowed: root.model && root.model.timeAxis && Cpp_CommercialBuild
-                                       && (Cpp_Licensing_LemonSqueezy.isActivated
+                                       && (Cpp_Licensing_Polar.isActivated
                                            || Cpp_Licensing_Trial.trialEnabled)
 
   //

@@ -6,7 +6,7 @@ pozostaną otwarte na tych samych warunkach.
 → Źródło:   https://github.com/serial-studio/serial-studio
 
 Podoba Ci się ten projekt? Rozważ wsparcie rozwoju z Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Funkcje Pro:
 → Wizualizacja MQTT i 3D

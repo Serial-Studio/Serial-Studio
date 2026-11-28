@@ -5,7 +5,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 
 → Поддержка: alex@serial-studio.com
 → Запланировать звонок: https://calendly.com/serial-studio
-→ Портал клиента: https://store.serial-studio.com/billing
+→ Портал клиента: https://polar.sh/serial-studio/portal/
 → Узнать больше: https://serial-studio.com/
 
 Профессиональные функции:

@@ -106,8 +106,8 @@ bool IO::EntitlementGate::exceedsAdmitted(const int transforms, const int tables
 /**
  * @brief Names what the current licensing state refuses about the pending connect: a gated bus or
  *        a multi-source project (spec 0092), or a project whose transforms or user tables need an
- *        entitlement to run (spec 0094). A GPL build has no gated bus to refuse, so only the
- *        content reason survives there.
+ *        entitlement to run (spec 0094). A GPL build keeps only the content reason; an official
+ *        build with no license or running trial refuses every other connect too (spec 0128).
  */
 IO::DeviceTableQuery::ConnectRefusal IO::EntitlementGate::pendingRefusal() const
 {
@@ -118,9 +118,11 @@ IO::DeviceTableQuery::ConnectRefusal IO::EntitlementGate::pendingRefusal() const
 #ifndef BUILD_COMMERCIAL
   if (refusal != Refusal::ProContent)
     return Refusal::None;
-#endif
 
   return refusal;
+#else
+  return DeviceTableQuery::withoutLicense(refusal, true);
+#endif
 }
 
 /**
@@ -139,6 +141,9 @@ QString IO::EntitlementGate::refusalReason(const Refusal refusal)
     case Refusal::ProContent:
       return Core::License::requiresProMessage(
         QStringLiteral("projects that use dataset transforms or Variables"));
+    case Refusal::NoLicense:
+      return QStringLiteral("A Serial Studio Pro license or a running trial is required to "
+                            "connect to a device.");
   }
 
   return QString();

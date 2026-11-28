@@ -4,7 +4,7 @@ Serial Studio Pro를 사용해 주시고 오픈 소스 개발을 지원해 주�
 
 → 지원: alex@serial-studio.com
 → 통화 일정 잡기: https://calendly.com/serial-studio
-→ 고객 포털: https://store.serial-studio.com/billing
+→ 고객 포털: https://polar.sh/serial-studio/portal/
 → 자세히 알아보기: https://serial-studio.com/
 
 Pro 기능:

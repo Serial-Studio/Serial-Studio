@@ -6,7 +6,7 @@ permanezcan de código abierto bajo los mismos términos.
 → Código fuente:  https://github.com/serial-studio/serial-studio
 
 ¿Te gusta este proyecto? Considera apoyar el desarrollo con Serial Studio Pro:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 Características Pro:
 → Visualización MQTT y 3D

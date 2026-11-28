@@ -5,7 +5,7 @@ propriétaire.
 
 → Support : alex@serial-studio.com
 → Planifier un appel : https://calendly.com/serial-studio
-→ Portail client : https://store.serial-studio.com/billing
+→ Portail client : https://polar.sh/serial-studio/portal/
 → En savoir plus : https://serial-studio.com/
 
 Fonctionnalités Pro :

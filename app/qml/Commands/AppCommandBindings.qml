@@ -228,6 +228,8 @@ QtObject {
   //
   readonly property QtObject cmdIoToggleConnection: QtObject {
     readonly property bool checked: Cpp_IO_Manager.isConnected
+    readonly property bool visible: !Cpp_CommercialBuild || app.proVersion
+                                    || Cpp_IO_Manager.isConnected
     readonly property bool enabled: (Cpp_IO_Manager.isConnected || Cpp_IO_Manager.configurationOk)
         && !Cpp_CSV_Player.isOpen && !Cpp_MDF4_Player.isOpen && !app.sessionPlayerOpen
         && !Cpp_API_Mirror.attached

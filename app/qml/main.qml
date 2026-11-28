@@ -45,10 +45,15 @@ Item {
   property bool commandPaletteOpen: false
 
   //
+  // The trial user asked not to see the days-remaining dialog at every launch (spec 0128)
+  //
+  property bool dontNag: false
+
+  //
   // True when a commercial build holds an active license or trial
   //
   readonly property bool proVersion: Cpp_CommercialBuild
-                                     ? (Cpp_Licensing_LemonSqueezy.isActivated
+                                     ? (Cpp_Licensing_Polar.isActivated
                                         || Cpp_Licensing_Trial.trialEnabled)
                                      : false
 
@@ -87,6 +92,14 @@ Item {
                                     && !Cpp_CSV_Player.isOpen
                                     && !Cpp_MDF4_Player.isOpen
                                     && !sessionPlayerOpen
+
+  //
+  // Cross-launch app flags: shared store, NOT per-deployment
+  //
+  Settings {
+    category: "App"
+    property alias hideWelcomeDialog: app.dontNag
+  }
 
   //
   // Trigger an interactive update check from the toolbar
@@ -155,9 +168,17 @@ Item {
   }
 
   //
-  // Boot continuation: skipped only when the crash-recovery dialog is up
+  // Boot continuation: skipped only when the crash-recovery dialog is up. An official build with
+  // no license meets the welcome dialog before the main window (spec 0128)
   //
   function continueBoot() {
+    if (Cpp_CommercialBuild
+        && !app.runtimeMode
+        && !Cpp_Licensing_Polar.isActivated) {
+      app.showWelcomeDialog()
+      return
+    }
+
     app.showMainWindow()
   }
 
@@ -506,6 +527,15 @@ Item {
   }
 
   //
+  // Launch-time trial dialog (commercial only, non-runtime)
+  //
+  DialogLoader {
+    id: welcomeDialog
+
+    source: "qrc:/serial-studio.com/gui/qml/Dialogs/Welcome.qml"
+  }
+
+  //
   // AI assistant (Pro, author-only): lazy DialogLoader, hosts a SmartWindow
   //
   DialogLoader {
@@ -620,6 +650,23 @@ Item {
       extensionConsentDialog.pendingIds.push(id)
 
     extensionConsentDialog.activate()
+  }
+
+  //
+  // Launch-time trial dialog: skipped while a trial runs and the user silenced the reminder,
+  // except on the last day
+  //
+  function showWelcomeDialog() {
+    if (!Cpp_CommercialBuild)
+      return
+
+    if (!Cpp_Licensing_Trial.trialExpired
+        && Cpp_Licensing_Trial.trialEnabled
+        && app.dontNag
+        && Cpp_Licensing_Trial.daysRemaining > 1)
+      app.showMainWindow()
+    else
+      welcomeDialog.activate()
   }
 
   //

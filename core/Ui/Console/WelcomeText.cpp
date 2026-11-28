@@ -45,20 +45,15 @@ static constexpr int kGuideColumns = 80;
 
 /**
  * @brief Resolves the resource path of the welcome text variant this build and licence get:
- *        paid tiers read pro, an active trial reads trial, and every unentitled state
- *        (first run, declined, expired) reads unlicensed (spec 0092).
+ *        paid tiers read pro, and a trial or any unentitled state reads trial (spec 0128).
  */
 [[nodiscard]] static QString welcomeTextPath(const QString& lang)
 {
 #ifdef BUILD_COMMERCIAL
-  if (Core::License::activated()) {
-    if (Core::License::tier() > kTrialTier)
-      return ":/messages/pro/Welcome_" + lang + ".txt";
+  if (Core::License::activated() && Core::License::tier() > kTrialTier)
+    return ":/messages/pro/Welcome_" + lang + ".txt";
 
-    return ":/messages/trial/Welcome_" + lang + ".txt";
-  }
-
-  return ":/messages/unlicensed/Welcome_" + lang + ".txt";
+  return ":/messages/trial/Welcome_" + lang + ".txt";
 #else
   return ":/messages/gpl3/Welcome_" + lang + ".txt";
 #endif
@@ -77,7 +72,7 @@ static constexpr int kGuideColumns = 80;
     return QObject::tr("Pro trial: %n day(s) remaining.", "", trial_days) + "\n";
 
   if (Core::License::trialExpired() && !Core::License::activated())
-    return QObject::tr("Pro trial expired. Free features remain fully functional.") + "\n";
+    return QObject::tr("Pro trial expired. Activate a license to connect to a device.") + "\n";
 #endif
 
   return QString();

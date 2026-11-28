@@ -24,8 +24,8 @@
 
 #include "API/CommandRegistry.h"
 #include "Core/Licensing/CommercialToken.h"
-#include "Licensing/LemonSqueezy.h"
 #include "Licensing/OfflineLicense.h"
+#include "Licensing/Polar.h"
 #include "Licensing/Trial.h"
 
 //--------------------------------------------------------------------------------------------------
@@ -169,7 +169,7 @@ API::CommandResponse API::Handlers::LicensingHandler::setLicense(const QString& 
       id, ErrorCode::MissingParam, QStringLiteral("Missing required parameter: licenseKey"));
   }
 
-  static auto& lemonSqueezy = Licensing::LemonSqueezy::instance();
+  static auto& lemonSqueezy = Licensing::Polar::instance();
   lemonSqueezy.setLicense(params.value(QStringLiteral("licenseKey")).toString());
 
   return CommandResponse::makeSuccess(id, {});
@@ -194,16 +194,18 @@ API::CommandResponse API::Handlers::LicensingHandler::activateOffline(const QStr
 }
 
 /**
- * @brief Activate the stored license key against the LemonSqueezy server.
+ * @brief Activate the stored license key against the Polar server.
  */
 API::CommandResponse API::Handlers::LicensingHandler::activate(const QString& id,
                                                                const QJsonObject&)
 {
-  static auto& ls = Licensing::LemonSqueezy::instance();
+  static auto& ls = Licensing::Polar::instance();
 
   if (!ls.canActivate()) {
     return CommandResponse::makeError(
-      id, ErrorCode::InvalidParam, QStringLiteral("No valid license key set (must be 36 chars)"));
+      id,
+      ErrorCode::InvalidParam,
+      QStringLiteral("No valid license key set (at least 36 characters)"));
   }
 
   if (ls.busy()) {
@@ -221,7 +223,7 @@ API::CommandResponse API::Handlers::LicensingHandler::activate(const QString& id
 API::CommandResponse API::Handlers::LicensingHandler::deactivate(const QString& id,
                                                                  const QJsonObject&)
 {
-  static auto& ls = Licensing::LemonSqueezy::instance();
+  static auto& ls = Licensing::Polar::instance();
 
   if (!ls.isActivated()) {
     return CommandResponse::makeError(
@@ -238,12 +240,12 @@ API::CommandResponse API::Handlers::LicensingHandler::deactivate(const QString& 
 }
 
 /**
- * @brief Re-validate the active license against the LemonSqueezy server.
+ * @brief Re-validate the active license against the Polar server.
  */
 API::CommandResponse API::Handlers::LicensingHandler::validate(const QString& id,
                                                                const QJsonObject&)
 {
-  static auto& ls = Licensing::LemonSqueezy::instance();
+  static auto& ls = Licensing::Polar::instance();
 
   if (ls.busy()) {
     return CommandResponse::makeError(
@@ -260,7 +262,7 @@ API::CommandResponse API::Handlers::LicensingHandler::validate(const QString& id
 API::CommandResponse API::Handlers::LicensingHandler::getStatus(const QString& id,
                                                                 const QJsonObject&)
 {
-  static const auto& ls = Licensing::LemonSqueezy::instance();
+  static const auto& ls = Licensing::Polar::instance();
   static const auto& ol = Licensing::OfflineLicense::instance();
   const auto& tk        = Licensing::CommercialToken::current();
 

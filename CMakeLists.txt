@@ -262,18 +262,18 @@ add_definitions(-DPROJECT_DESCRIPTION_SUMMARY="${PROJECT_DESCRIPTION_SUMMARY}")
 # Commercial builds (BUILD_COMMERCIAL=ON):
 #   - Adds BUILD_COMMERCIAL preprocessor definition to enable Pro features
 #   - Requires valid SERIAL_STUDIO_LICENSE_KEY and SERIAL_STUDIO_INSTANCE_ID
-#   - Validates license against Lemon Squeezy API at configure time
+#   - Validates license against Polar, then Lemon Squeezy, at configure time
 #   - Build fails if license is invalid, expired, or not activated
 #
 # License validation process:
 #   1. Check for required credentials (license key + instance ID)
 #   2. Verify curl is available in PATH
-#   3. POST validation request to Lemon Squeezy API
-#   4. Parse JSON response to verify "valid":true
+#   3. POST validation request to Polar; a granted key from our organization passes
+#   4. Otherwise POST to Lemon Squeezy and verify "valid":true
 #   5. Fail build if validation fails or returns invalid
 #
-# API endpoint: https://api.lemonsqueezy.com/v1/licenses/validate
-# Documentation: https://docs.lemonsqueezy.com/api/license-keys
+# API endpoints: https://api.polar.sh/v1/customer-portal/license-keys/validate
+#                https://api.lemonsqueezy.com/v1/licenses/validate
 #
 #---------------------------------------------------------------------------------------------------
 
@@ -291,7 +291,7 @@ endif()
 if(BUILD_COMMERCIAL)
     add_compile_definitions(BUILD_COMMERCIAL)
     add_definitions(-DARCGIS_API_KEY="${ARCGIS_API_KEY}")
-    message(STATUS "BUILD_COMMERCIAL=ON, validating license with Lemon Squeezy")
+    message(STATUS "BUILD_COMMERCIAL=ON, validating license")
 
     if(NOT SERIAL_STUDIO_LICENSE_KEY OR NOT SERIAL_STUDIO_INSTANCE_ID)
         message(FATAL_ERROR
@@ -305,33 +305,67 @@ if(BUILD_COMMERCIAL)
     endif()
 
     # Credentials go through a payload file, never the curl command line, so they
-    # are not visible in process listings or CI command echoes.
-    set(LS_PAYLOAD_FILE "${CMAKE_BINARY_DIR}/ls-validate-payload.json")
-    file(WRITE "${LS_PAYLOAD_FILE}"
-        "{\"license_key\": \"${SERIAL_STUDIO_LICENSE_KEY}\", \"instance_id\": \"${SERIAL_STUDIO_INSTANCE_ID}\"}")
+    # are not visible in process listings or CI command echoes. Polar is asked first;
+    # Lemon Squeezy answers only for a key Polar does not hold yet (spec 0129). A key
+    # Polar holds reports "status":"granted" and a migrated activation keeps its id.
+    set(POLAR_ORGANIZATION_ID "87bbbd8e-30c7-4367-ad23-22a16d3266ae")
+    set(POLAR_PAYLOAD_FILE "${CMAKE_BINARY_DIR}/polar-validate-payload.json")
+    file(WRITE "${POLAR_PAYLOAD_FILE}"
+        "{\"key\": \"${SERIAL_STUDIO_LICENSE_KEY}\", \"organization_id\": \"${POLAR_ORGANIZATION_ID}\", \"activation_id\": \"${SERIAL_STUDIO_INSTANCE_ID}\"}")
 
     execute_process(
-        COMMAND ${CURL_EXECUTABLE} -s -X POST https://api.lemonsqueezy.com/v1/licenses/validate
-        -H "Accept: application/vnd.api+json"
-        -H "Content-Type: application/vnd.api+json"
-        --data "@${LS_PAYLOAD_FILE}"
-        OUTPUT_VARIABLE LS_RESPONSE
-        ERROR_VARIABLE LS_ERROR
-        RESULT_VARIABLE LS_RESULT
+        COMMAND ${CURL_EXECUTABLE} -s -m 30 -X POST
+        https://api.polar.sh/v1/customer-portal/license-keys/validate
+        -H "Content-Type: application/json"
+        -H "Polar-Version: 2026-10"
+        --data "@${POLAR_PAYLOAD_FILE}"
+        OUTPUT_VARIABLE POLAR_RESPONSE
+        ERROR_QUIET
     )
 
-    file(REMOVE "${LS_PAYLOAD_FILE}")
+    file(REMOVE "${POLAR_PAYLOAD_FILE}")
 
-    if(NOT LS_RESULT EQUAL 0)
-        message(FATAL_ERROR "License validation failed: ${LS_ERROR}")
+    string(FIND "${POLAR_RESPONSE}" "\"status\":\"granted\"" POLAR_GRANTED_POS)
+    string(FIND "${POLAR_RESPONSE}" "\"organization_id\":\"${POLAR_ORGANIZATION_ID}\"" POLAR_ORG_POS)
+    string(FIND "${POLAR_RESPONSE}" "no longer active" POLAR_REVOKED_POS)
+    string(FIND "${POLAR_RESPONSE}" "has expired" POLAR_EXPIRED_POS)
+
+    if(NOT POLAR_REVOKED_POS EQUAL -1 OR NOT POLAR_EXPIRED_POS EQUAL -1)
+        message(FATAL_ERROR "Commercial build denied: Polar reports the license as revoked or expired.")
     endif()
 
-    string(FIND "${LS_RESPONSE}" "\"valid\":true" VALID_POS)
-    if(VALID_POS EQUAL -1)
-        string(REPLACE "${SERIAL_STUDIO_LICENSE_KEY}" "<redacted>" LS_RESPONSE "${LS_RESPONSE}")
-        message(FATAL_ERROR
-            "Commercial build denied: License not valid or not active.\n"
-            "Response: ${LS_RESPONSE}")
+    if(NOT POLAR_GRANTED_POS EQUAL -1 AND NOT POLAR_ORG_POS EQUAL -1)
+        message(STATUS "License validated with Polar")
+    else()
+        set(LS_PAYLOAD_FILE "${CMAKE_BINARY_DIR}/ls-validate-payload.json")
+        file(WRITE "${LS_PAYLOAD_FILE}"
+            "{\"license_key\": \"${SERIAL_STUDIO_LICENSE_KEY}\", \"instance_id\": \"${SERIAL_STUDIO_INSTANCE_ID}\"}")
+
+        execute_process(
+            COMMAND ${CURL_EXECUTABLE} -s -X POST https://api.lemonsqueezy.com/v1/licenses/validate
+            -H "Accept: application/vnd.api+json"
+            -H "Content-Type: application/vnd.api+json"
+            --data "@${LS_PAYLOAD_FILE}"
+            OUTPUT_VARIABLE LS_RESPONSE
+            ERROR_VARIABLE LS_ERROR
+            RESULT_VARIABLE LS_RESULT
+        )
+
+        file(REMOVE "${LS_PAYLOAD_FILE}")
+
+        if(NOT LS_RESULT EQUAL 0)
+            message(FATAL_ERROR "License validation failed: ${LS_ERROR}")
+        endif()
+
+        string(FIND "${LS_RESPONSE}" "\"valid\":true" VALID_POS)
+        if(VALID_POS EQUAL -1)
+            string(REPLACE "${SERIAL_STUDIO_LICENSE_KEY}" "<redacted>" LS_RESPONSE "${LS_RESPONSE}")
+            message(FATAL_ERROR
+                "Commercial build denied: License not valid or not active.\n"
+                "Response: ${LS_RESPONSE}")
+        endif()
+
+        message(STATUS "License validated with Lemon Squeezy")
     endif()
 
     if(NOT DEFINED COMMERCIAL_BUILD_SALT)

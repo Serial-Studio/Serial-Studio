@@ -6,7 +6,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 → स्रोत:  https://github.com/serial-studio/serial-studio
 
 क्या आपको यह प्रोजेक्ट पसंद है? Serial Studio Pro के साथ विकास का समर्थन करें:
-→ https://store.serial-studio.com/
+→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
 
 प्रो विशेषताएं:
 → MQTT और 3D विज़ुअलाइज़ेशन

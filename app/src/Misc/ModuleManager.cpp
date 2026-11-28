@@ -163,9 +163,9 @@
 #  include "DataModel/Importers/DBCImporter.h"
 #  include "DataModel/Importers/ModbusMapImporter.h"
 #  include "InfluxDB/Export.h"
-#  include "Licensing/LemonSqueezy.h"
 #  include "Licensing/MachineID.h"
 #  include "Licensing/OfflineLicense.h"
+#  include "Licensing/Polar.h"
 #  include "Licensing/Trial.h"
 #  include "Licensing/TrialGate.h"
 #  include "Misc/ShortcutGenerator.h"
@@ -768,11 +768,11 @@ void Misc::ModuleManager::initializeQmlInterface()
     registerImageProvidersAndLoadQml();
 
 #ifdef BUILD_COMMERCIAL
-  auto& lemonSqueezy = Licensing::LemonSqueezy::instance();
+  auto& lemonSqueezy = Licensing::Polar::instance();
   if (lemonSqueezy.isOnlineActivated())
-    QMetaObject::invokeMethod(&lemonSqueezy, &Licensing::LemonSqueezy::validate);
+    QMetaObject::invokeMethod(&lemonSqueezy, &Licensing::Polar::validate);
   else
-    QMetaObject::invokeMethod(&lemonSqueezy, &Licensing::LemonSqueezy::revalidateCachedLicense);
+    QMetaObject::invokeMethod(&lemonSqueezy, &Licensing::Polar::revalidateCachedLicense);
 #endif
 }
 
@@ -886,12 +886,12 @@ void Misc::ModuleManager::instantiateCoreModules()
   Misc::Translator::instance().attachMessageBus(messageBus);
 #ifdef BUILD_COMMERCIAL
   Core::Crypto::setMachineKey(Licensing::MachineID::instance().machineSpecificKey());
-  auto& lemonSqueezy = Licensing::LemonSqueezy::instance();
+  auto& lemonSqueezy = Licensing::Polar::instance();
   (void)Licensing::OfflineLicense::instance();
   auto& trial = Licensing::Trial::instance();
   publishLicenseState(messageBus, trial);
   QObject::connect(&lemonSqueezy,
-                   &Licensing::LemonSqueezy::activatedChanged,
+                   &Licensing::Polar::activatedChanged,
                    &lemonSqueezy,
                    [&messageBus, &trial] { publishLicenseState(messageBus, trial); });
   QObject::connect(&trial, &Licensing::Trial::enabledChanged, &trial, [&messageBus, &trial] {
@@ -1186,7 +1186,7 @@ void Misc::ModuleManager::wireTrialGate()
     return;
 
   auto& trial = Licensing::Trial::instance();
-  m_trialGate = new Licensing::TrialGate(trial, Licensing::LemonSqueezy::instance(), this);
+  m_trialGate = new Licensing::TrialGate(trial, Licensing::Polar::instance(), this);
   Core::License::setRemoteDispatchProbe(
     [] { return API::RemoteDispatchScope::active() != nullptr; });
 
@@ -1402,7 +1402,7 @@ void Misc::ModuleManager::registerCommercialContextProperties(QQmlContext* ctx)
   registry.add("Cpp_JSON_ModbusMapImporter", &DataModel::ModbusMapImporter::instance());
   registry.add("Cpp_Licensing_Trial", &Licensing::Trial::instance());
   registry.add("Cpp_Licensing_TrialGate", m_trialGate);
-  registry.add("Cpp_Licensing_LemonSqueezy", &Licensing::LemonSqueezy::instance());
+  registry.add("Cpp_Licensing_Polar", &Licensing::Polar::instance());
   registry.add("Cpp_Licensing_OfflineLicense", &Licensing::OfflineLicense::instance());
   registry.add("Cpp_Sessions_Export", &Sessions::Export::instance());
   registry.add("Cpp_InfluxDB_Export", &InfluxDB::Export::instance());
