@@ -44,7 +44,7 @@ signals:
   void activationRequested();
 
 public:
-  explicit TrialGate(Trial& trial, Polar& lemonSqueezy, QObject* parent = nullptr);
+  explicit TrialGate(Trial& trial, Polar& polar, QObject* parent = nullptr);
   ~TrialGate() override;
   TrialGate(TrialGate&&)                 = delete;
   TrialGate(const TrialGate&)            = delete;
@@ -74,7 +74,7 @@ private:
   bool m_sawActiveEntitlement;
 
   Trial& m_trial;
-  Polar& m_lemonSqueezy;
+  Polar& m_polar;
   Core::License::ProFeatureRetry m_pendingRetry;
 };
 }  // namespace Licensing

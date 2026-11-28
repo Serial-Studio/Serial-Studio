@@ -81,18 +81,16 @@ static void installOfflineToken(const Licensing::CertificateFields& fields, int 
  */
 Licensing::OfflineLicense::OfflineLicense() : m_activated(false)
 {
-  static auto& machineId    = MachineID::instance();
-  static auto& lemonSqueezy = Polar::instance();
+  static auto& machineId = MachineID::instance();
+  static auto& polar     = Polar::instance();
 
   m_simpleCrypt.setKey(machineId.machineSpecificKey());
   m_simpleCrypt.setIntegrityProtectionMode(SimpleCrypt::ProtectionHash);
 
-  connect(
-    &lemonSqueezy, &Polar::activatedChanged, this, &OfflineLicense::onOnlineActivationChanged);
+  connect(&polar, &Polar::activatedChanged, this, &OfflineLicense::onOnlineActivationChanged);
 
-  connect(
-    this, &OfflineLicense::activatedChanged, &lemonSqueezy, &Polar::notifyEntitlementMaybeChanged);
-  connect(this, &OfflineLicense::activatedChanged, &lemonSqueezy, &Polar::licenseDataChanged);
+  connect(this, &OfflineLicense::activatedChanged, &polar, &Polar::notifyEntitlementMaybeChanged);
+  connect(this, &OfflineLicense::activatedChanged, &polar, &Polar::licenseDataChanged);
 
   readSettings();
 }
@@ -196,8 +194,8 @@ void Licensing::OfflineLicense::deactivate()
   if (answer != QMessageBox::Yes)
     return;
 
-  static auto& lemonSqueezy = Polar::instance();
-  if (!lemonSqueezy.isOnlineActivated())
+  static auto& polar = Polar::instance();
+  if (!polar.isOnlineActivated())
     CommercialToken::clearCurrent();
 
   clearOfflineLicense();
@@ -374,8 +372,8 @@ bool Licensing::OfflineLicense::applyCertificate(const QByteArray& framedCert, b
   m_variantName = fields.variant;
   m_expiresAt   = QDateTime::fromSecsSinceEpoch(fields.expiresAt);
 
-  static auto& lemonSqueezy = Polar::instance();
-  if (!lemonSqueezy.isOnlineActivated()) {
+  static auto& polar = Polar::instance();
+  if (!polar.isOnlineActivated()) {
     const int days = qMax(0, static_cast<int>((fields.expiresAt - nowSecs) / 86400));
     installOfflineToken(fields, days);
   }

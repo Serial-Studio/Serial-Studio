@@ -76,20 +76,16 @@ Licensing::Trial::Trial()
   , m_daysRemaining(0)
   , m_trialExpiry(QDateTime::currentDateTimeUtc())
 {
-  static auto& lemonSqueezy = Licensing::Polar::instance();
-  static auto& machineId    = Licensing::MachineID::instance();
+  static auto& polar     = Licensing::Polar::instance();
+  static auto& machineId = Licensing::MachineID::instance();
 
   connect(this,
           &Licensing::Trial::enabledChanged,
-          &lemonSqueezy,
+          &polar,
           &Licensing::Polar::notifyEntitlementMaybeChanged);
-  connect(&lemonSqueezy,
-          &Licensing::Polar::licenseDataChanged,
-          this,
-          &Licensing::Trial::availableChanged);
-  connect(
-    &lemonSqueezy, &Licensing::Polar::licenseDataChanged, this, &Licensing::Trial::enabledChanged);
-  connect(&lemonSqueezy, &Licensing::Polar::licenseDataChanged, this, [this] {
+  connect(&polar, &Licensing::Polar::licenseDataChanged, this, &Licensing::Trial::availableChanged);
+  connect(&polar, &Licensing::Polar::licenseDataChanged, this, &Licensing::Trial::enabledChanged);
+  connect(&polar, &Licensing::Polar::licenseDataChanged, this, [this] {
     m_lastEffectiveEnabled = trialEnabled();
   });
 
@@ -172,8 +168,8 @@ bool Licensing::Trial::trialExpired() const
  */
 bool Licensing::Trial::trialAvailable() const
 {
-  static auto& lemonSqueezy = Polar::instance();
-  return !lemonSqueezy.isActivated();
+  static auto& polar = Polar::instance();
+  return !polar.isActivated();
 }
 
 /**

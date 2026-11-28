@@ -172,7 +172,7 @@ const QString& Licensing::Polar::license() const
 }
 
 /**
- * @brief Returns the current instance ID from Lemon Squeezy.
+ * @brief Returns the id of this device's activation on the provider that holds the key.
  */
 const QString& Licensing::Polar::instanceId() const
 {

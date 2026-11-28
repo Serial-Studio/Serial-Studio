@@ -41,15 +41,15 @@
  *        headless root never constructs one, so gate refusals stay silent there. Launch-time
  *        licensing state belongs to the welcome dialog (spec 0128), so nothing is shown from here.
  */
-Licensing::TrialGate::TrialGate(Trial& trial, Polar& lemonSqueezy, QObject* parent)
+Licensing::TrialGate::TrialGate(Trial& trial, Polar& polar, QObject* parent)
   : QObject(parent)
   , m_prompting(false)
   , m_registrationPending(false)
   , m_sawActiveEntitlement(Core::License::activated())
   , m_trial(trial)
-  , m_lemonSqueezy(lemonSqueezy)
+  , m_polar(polar)
 {
-  connect(&m_lemonSqueezy,
+  connect(&m_polar,
           &Licensing::Polar::activatedChanged,
           this,
           &Licensing::TrialGate::onEntitlementChanged);
@@ -207,7 +207,7 @@ void Licensing::TrialGate::askActivationChoice(const QString& text,
   if (answer == QMessageBox::Yes)
     Q_EMIT activationRequested();
   else if (answer == QMessageBox::No)
-    m_lemonSqueezy.buy();
+    m_polar.buy();
 }
 
 //--------------------------------------------------------------------------------------------------
