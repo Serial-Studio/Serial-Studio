@@ -116,9 +116,9 @@ endif()
 #   - Only required when BUILD_COMMERCIAL=ON
 #
 # SERIAL_STUDIO_LICENSE_KEY:
-#   - License key for Serial Studio Pro (from Lemon Squeezy)
+#   - License key for Serial Studio Pro (from Polar, or Lemon Squeezy until it moves)
 #   - Required for commercial builds
-#   - Validated against Lemon Squeezy API at configure time
+#   - Validated against Polar, then Lemon Squeezy, at configure time
 #
 # SERIAL_STUDIO_INSTANCE_ID:
 #   - Unique instance identifier for license activation

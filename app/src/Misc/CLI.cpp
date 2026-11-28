@@ -924,8 +924,8 @@ bool CLI::applyProjectAndAutoConnect(QApplication& app)
 
   QTimer::singleShot(0, &app, []() {
 #ifdef BUILD_COMMERCIAL
-    static auto& lemonSqueezy = Licensing::Polar::instance();
-    if (!lemonSqueezy.isActivated()) {
+    static auto& polar = Licensing::Polar::instance();
+    if (!polar.isActivated()) {
       static auto& trial = Licensing::Trial::instance();
       if (!trial.trialEnabled())
         return;
@@ -1326,7 +1326,7 @@ void CLI::applyExportToggles()
 //---------------------------------------------------------------------------------------------------
 
 /**
- * @brief Activates a license key against the Lemon Squeezy API and exits. The wait is on
+ * @brief Activates a license key against the licensing service and exits. The wait is on
  *        requestFinished, not activatedChanged: that signal fires only on a real entitlement
  *        flip, so a rejected key left the command hanging until its own timeout (K1). Quit is
  *        deferred a loop pass because the verdict arrives inside the reply's handler.

@@ -510,7 +510,7 @@ Widgets.SmartDialog {
         Widgets.IconButton {
           horizontalPadding: 8
           text: qsTr("Customer Portal")
-          icon.source: "qrc:/icons/buttons/lemonsqueezy.svg"
+          icon.source: "qrc:/icons/buttons/polar.svg"
           onClicked: Cpp_Licensing_Polar.openCustomerPortal()
         }
 

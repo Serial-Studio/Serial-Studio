@@ -169,8 +169,8 @@ API::CommandResponse API::Handlers::LicensingHandler::setLicense(const QString& 
       id, ErrorCode::MissingParam, QStringLiteral("Missing required parameter: licenseKey"));
   }
 
-  static auto& lemonSqueezy = Licensing::Polar::instance();
-  lemonSqueezy.setLicense(params.value(QStringLiteral("licenseKey")).toString());
+  static auto& polar = Licensing::Polar::instance();
+  polar.setLicense(params.value(QStringLiteral("licenseKey")).toString());
 
   return CommandResponse::makeSuccess(id, {});
 }

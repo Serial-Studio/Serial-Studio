@@ -768,11 +768,11 @@ void Misc::ModuleManager::initializeQmlInterface()
     registerImageProvidersAndLoadQml();
 
 #ifdef BUILD_COMMERCIAL
-  auto& lemonSqueezy = Licensing::Polar::instance();
-  if (lemonSqueezy.isOnlineActivated())
-    QMetaObject::invokeMethod(&lemonSqueezy, &Licensing::Polar::validate);
+  auto& polar = Licensing::Polar::instance();
+  if (polar.isOnlineActivated())
+    QMetaObject::invokeMethod(&polar, &Licensing::Polar::validate);
   else
-    QMetaObject::invokeMethod(&lemonSqueezy, &Licensing::Polar::revalidateCachedLicense);
+    QMetaObject::invokeMethod(&polar, &Licensing::Polar::revalidateCachedLicense);
 #endif
 }
 
@@ -886,14 +886,13 @@ void Misc::ModuleManager::instantiateCoreModules()
   Misc::Translator::instance().attachMessageBus(messageBus);
 #ifdef BUILD_COMMERCIAL
   Core::Crypto::setMachineKey(Licensing::MachineID::instance().machineSpecificKey());
-  auto& lemonSqueezy = Licensing::Polar::instance();
+  auto& polar = Licensing::Polar::instance();
   (void)Licensing::OfflineLicense::instance();
   auto& trial = Licensing::Trial::instance();
   publishLicenseState(messageBus, trial);
-  QObject::connect(&lemonSqueezy,
-                   &Licensing::Polar::activatedChanged,
-                   &lemonSqueezy,
-                   [&messageBus, &trial] { publishLicenseState(messageBus, trial); });
+  QObject::connect(&polar, &Licensing::Polar::activatedChanged, &polar, [&messageBus, &trial] {
+    publishLicenseState(messageBus, trial);
+  });
   QObject::connect(&trial, &Licensing::Trial::enabledChanged, &trial, [&messageBus, &trial] {
     publishLicenseState(messageBus, trial);
   });

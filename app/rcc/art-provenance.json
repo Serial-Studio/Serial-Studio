@@ -9945,6 +9945,11 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "icons/buttons/polar.svg": {
+   "sha256": "c6781f3458c7be5d443988115bc8a5f605bc45a426129f9ea3eb7ce93fd477d4",
+   "source": "first-party",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "icons/buttons/print.svg": {
    "sha256": "edc594fd560f487654512f627f189edd5bfd8f06f08f9631e55cf0a536b935c9",
    "source": "tabler",
@@ -11046,6 +11051,7 @@
   "icons/buttons/pdf",
   "icons/buttons/play",
   "icons/buttons/plus",
+  "icons/buttons/polar",
   "icons/buttons/print",
   "icons/buttons/problems",
   "icons/buttons/refresh",
