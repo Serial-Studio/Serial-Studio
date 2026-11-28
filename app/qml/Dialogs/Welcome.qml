@@ -77,9 +77,9 @@ Window {
   // Activation while the dialog is up opens the main window
   //
   Connections {
-    target: Cpp_Licensing_LemonSqueezy
+    target: Cpp_Licensing_Polar
     function onActivatedChanged() {
-      if (Cpp_Licensing_LemonSqueezy.isActivated && root.visible) {
+      if (Cpp_Licensing_Polar.isActivated && root.visible) {
         app.showMainWindow()
         root.close()
       }
@@ -509,7 +509,7 @@ Window {
             objectName: "welcome.upgrade"
             Layout.alignment: Qt.AlignVCenter
             icon.source: "qrc:/icons/buttons/buy.svg"
-            onClicked: Cpp_Licensing_LemonSqueezy.buy()
+            onClicked: Cpp_Licensing_Polar.buy()
             highlighted: Cpp_Licensing_Trial.trialExpired
           }
 
