@@ -57,6 +57,12 @@
 		<color type="primary" scheme_preference="dark">#244263</color>
 	</branding>
 	<releases>
+    <release version="4.2.3" date="2026-11-29">
+      <url>https://github.com/Serial-Studio/Serial-Studio/releases/tag/v4.2.3</url>
+		  <description>
+			  <p>Feature update: a bus monitor that diagnoses Modbus RTU traffic, console command lists with auto-replies and color rules, plot lanes, field-layout and VOFA+ JustFloat decoders, a kiosk display for operator stations, a trial welcome dialog and a new license store. Security fix: Markdown from example and extension READMEs is sanitized before it is shown.</p>
+		  </description>
+		</release>
     <release version="4.2.2" date="2026-11-16">
       <url>https://github.com/Serial-Studio/Serial-Studio/releases/tag/v4.2.2</url>
 		  <description>
