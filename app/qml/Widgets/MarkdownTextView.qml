@@ -59,7 +59,8 @@ Rectangle {
                                      : root.placeholderText
 
       onLinkActivated: function(link) {
-        Qt.openUrlExternally(link)
+        if (/^(https?:\/\/|mailto:)/i.test(link))
+          Qt.openUrlExternally(link)
       }
     }
   }

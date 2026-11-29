@@ -40,6 +40,19 @@ Item {
   signal copyRequested(string text)
   signal navigationRejected(string url)
 
+  //
+  // Hands a link to the OS only when it is a web or mail address. The page renders
+  // remote READMEs, so no other scheme (file:, custom handlers) may leave the viewer.
+  //
+  function openExternal(url) {
+    var link = String(url)
+    if (!/^(https?:\/\/|mailto:)/i.test(link))
+      return false
+
+    Qt.openUrlExternally(link)
+    return true
+  }
+
   function pushTheme() {
     if (!ready)
       return
@@ -96,6 +109,7 @@ Item {
     anchors.fill: parent
     backgroundColor: "transparent"
     url: "qrc:/markdown-viewer.html"
+    settings.localContentCanAccessFileUrls: false
     settings.localContentCanAccessRemoteUrls: true
 
     opacity: root.ready ? 1 : 0
@@ -131,7 +145,7 @@ Item {
 
       if (url.startsWith("ext:")) {
         request.reject()
-        Qt.openUrlExternally(url.substring(4))
+        root.openExternal(url.substring(4))
         return
       }
 
@@ -152,7 +166,6 @@ Item {
       }
 
       request.reject()
-      Qt.openUrlExternally(url)
     }
   }
 }

@@ -337,7 +337,7 @@ Widgets.SmartDialog {
               contentLoader.item.navigationRejected.connect(function(link) {
                 var decoded = decodeURIComponent(link)
                 if (!Cpp_HelpCenter.navigateToPage(decoded))
-                  Qt.openUrlExternally(decoded)
+                  contentLoader.item.openExternal(decoded)
               })
             }
           }

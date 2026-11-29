@@ -577,7 +577,7 @@ Widgets.SmartDialog {
                 if (Cpp_HasWebEngine && readmeLoader.item) {
                   readmeLoader.item.copyRequested.connect(exCopyToast.show)
                   readmeLoader.item.navigationRejected.connect(function(link) {
-                    Qt.openUrlExternally(link)
+                    readmeLoader.item.openExternal(link)
                   })
                 }
               }

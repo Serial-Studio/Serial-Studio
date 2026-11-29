@@ -1,8 +1,9 @@
-// Serial Studio chat viewer HTML sanitizer.
+// Serial Studio HTML sanitizer for the chat and Markdown viewers.
 //
-// Tight allow-list sanitizer for the AI chat transcript. Provider responses
-// flow through Showdown -> this function -> innerHTML, so anything not in the
-// allow-list must be stripped before the assignment.
+// Tight allow-list sanitizer for the AI chat transcript and for the Markdown
+// viewer (help pages, example and extension READMEs). Both flow through
+// Showdown -> this function -> innerHTML, so anything not in the allow-list
+// must be stripped before the assignment.
 //
 // Threat model: a poisoned model, a prompt-injected response, or a
 // malicious system prompt loaded from a third-party project file emits HTML
@@ -20,6 +21,9 @@
 // - <a target> is forced to _blank and rel is forced to noopener noreferrer
 //   (defense in depth even though Showdown's openLinksInNewWindow is false).
 // - data: URLs are rejected except for known-safe image types (none enabled).
+// - The Markdown viewer passes options that widen the list for documents:
+//   extra tags and attributes, disabled task-list checkboxes and table cell
+//   alignment. Options can never re-enable a tag in NEVER_ALLOWED_TAGS.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
 (function (global) {
@@ -44,6 +48,20 @@
     textarea: 1, select: 1, option: 1, noscript: 1, svg: 1, math: 1,
     template: 1, details: 1, summary: 1, dialog: 1, applet: 1
   };
+
+  // Tags no caller option can allow: they run script, load documents or
+  // restyle the page.
+  var NEVER_ALLOWED_TAGS = {
+    script: 1, style: 1, iframe: 1, frame: 1, frameset: 1, object: 1,
+    embed: 1, link: 1, meta: 1, base: 1, form: 1, svg: 1, math: 1,
+    template: 1, applet: 1, noscript: 1
+  };
+
+  // Options of the sanitize() call in progress. The walk is synchronous, so
+  // one module-level slot is enough.
+  var NO_OPTIONS = { extraTags: {}, extraAttrs: {}, checkboxes: false,
+                     tableAlign: false };
+  var active = NO_OPTIONS;
 
   // Per-tag attribute allow-list. Anything not listed is dropped. Class and
   // data-* are global but enumerated below for clarity.
@@ -84,12 +102,42 @@
     }
     var globalAttrs = ALLOWED_ATTRS["*"];
     if (globalAttrs && globalAttrs[attrName]) return true;
+    if (active.extraAttrs[attrName]) return true;
     var perTag = ALLOWED_ATTRS[tagName];
     return !!(perTag && perTag[attrName]);
   }
 
+  function tagAllowed(tagName) {
+    if (NEVER_ALLOWED_TAGS[tagName]) return false;
+    return !!(ALLOWED_TAGS[tagName] || active.extraTags[tagName]);
+  }
+
+  // A task-list checkbox keeps only its checked state and is always disabled.
+  function isTaskCheckbox(el) {
+    return active.checkboxes &&
+           (el.getAttribute("type") || "").toLowerCase() === "checkbox";
+  }
+
+  function sanitizeCheckbox(el) {
+    var checked = el.hasAttribute("checked");
+    while (el.attributes.length > 0) el.removeAttribute(el.attributes[0].name);
+    el.setAttribute("type", "checkbox");
+    el.setAttribute("disabled", "");
+    if (checked) el.setAttribute("checked", "");
+  }
+
+  // Showdown aligns table cells with a style attribute, which is dropped.
+  // Carry the alignment over to the align attribute first.
+  function carryTableAlign(el, tagName) {
+    if (!active.tableAlign || (tagName !== "td" && tagName !== "th")) return;
+    var match = /^\s*text-align\s*:\s*(left|right|center)\s*;?\s*$/i
+                  .exec(el.getAttribute("style") || "");
+    if (match) el.setAttribute("align", match[1].toLowerCase());
+  }
+
   function sanitizeAttributes(el) {
     var tagName = el.tagName.toLowerCase();
+    carryTableAlign(el, tagName);
     // Snapshot the attribute list because we mutate while iterating.
     var attrs = [];
     for (var i = 0; i < el.attributes.length; i++) {
@@ -126,12 +174,16 @@
       var child = children[k];
       if (child.nodeType === Node.ELEMENT_NODE) {
         var tagName = child.tagName.toLowerCase();
-        if (DROP_SUBTREE_TAGS[tagName]) {
+        if (tagName === "input" && isTaskCheckbox(child)) {
+          sanitizeCheckbox(child);
+          continue;
+        }
+        if (DROP_SUBTREE_TAGS[tagName] && !tagAllowed(tagName)) {
           // Remove element and subtree entirely.
           node.removeChild(child);
           continue;
         }
-        if (!ALLOWED_TAGS[tagName]) {
+        if (!tagAllowed(tagName)) {
           // Replace disallowed element with its text content so the surrounding
           // structure stays readable but the disallowed markup is gone.
           var text = document.createTextNode(child.textContent || "");
@@ -148,8 +200,22 @@
     }
   }
 
-  function sanitize(html) {
+  function sanitize(html, options) {
     if (typeof html !== "string" || html === "") return "";
+    active = {
+      extraTags:  (options && options.extraTags)  || {},
+      extraAttrs: (options && options.extraAttrs) || {},
+      checkboxes: !!(options && options.checkboxes),
+      tableAlign: !!(options && options.tableAlign)
+    };
+    try {
+      return sanitizeString(html);
+    } finally {
+      active = NO_OPTIONS;
+    }
+  }
+
+  function sanitizeString(html) {
     var parser = new DOMParser();
     var doc;
     try {

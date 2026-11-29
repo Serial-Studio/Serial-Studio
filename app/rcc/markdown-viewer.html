@@ -4,6 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <!-- The page never needs to fetch, frame or post anything: a README is
+       remote text, and this keeps script that slips past the sanitizer from
+       reading local files or sending data out -->
+  <meta http-equiv="Content-Security-Policy"
+        content="connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+
+  <!-- Allow-list HTML sanitizer applied to rendered Markdown before innerHTML -->
+  <script src="qrc:/vendor/sanitize.js"></script>
+
   <!-- Showdown.js for Markdown → HTML -->
   <script src="qrc:/vendor/showdown.min.js"></script>
 
@@ -341,7 +350,7 @@
       theme: 'default',
       fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif',
       flowchart: { useMaxWidth: true, htmlLabels: true },
-      securityLevel: 'loose'
+      securityLevel: 'strict'
     });
 
     var converter = new showdown.Converter({
@@ -362,7 +371,21 @@
     });
 
     // ----------------------------------------------------------------
-    // Render markdown into #content
+    // What the sanitizer keeps beyond the chat allow-list: the block
+    // elements READMEs use, task-list checkboxes and table alignment
+    // ----------------------------------------------------------------
+    var sanitizeOptions = {
+      extraTags:  { details: 1, summary: 1, dl: 1, dt: 1, dd: 1,
+                    figure: 1, figcaption: 1, mark: 1, center: 1 },
+      extraAttrs: { align: 1, open: 1 },
+      checkboxes: true,
+      tableAlign: true
+    };
+
+    // ----------------------------------------------------------------
+    // Render markdown into #content. Showdown passes raw HTML through
+    // and example and extension READMEs are remote text, so the result
+    // goes through the allow-list sanitizer before it reaches innerHTML
     // ----------------------------------------------------------------
     function renderMarkdown(md) {
       var el = document.getElementById('content');
@@ -370,7 +393,8 @@
       // Strip markdown images — they are shown separately in the UI
       md = md.replace(/!\[[^\]]*\]\([^)]*\)\s*\n?/g, '');
 
-      el.innerHTML = converter.makeHtml(md);
+      el.innerHTML = SerialStudioSanitize.sanitize(converter.makeHtml(md),
+                                                   sanitizeOptions);
 
       // Render ```mermaid fenced blocks as diagrams
       var mermaidBlocks = el.querySelectorAll('pre code.mermaid, pre code.language-mermaid');
@@ -449,7 +473,7 @@
         theme: colors.isDark ? 'dark' : 'default',
         fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif',
         flowchart: { useMaxWidth: true, htmlLabels: true },
-        securityLevel: 'loose'
+        securityLevel: 'strict'
       });
 
       // Code blocks need no re-highlight: hljs class names are theme-independent,
