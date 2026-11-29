@@ -74,15 +74,14 @@ Window {
   }
 
   //
-  // Activation while the dialog is up opens the main window
+  // Activation while the dialog is up opens the main window. Follows the license itself and not
+  // activatedChanged, which stays silent when a key is activated during a running trial
   //
-  Connections {
-    target: Cpp_Licensing_Polar
-    function onActivatedChanged() {
-      if (Cpp_Licensing_Polar.isActivated && root.visible) {
-        app.showMainWindow()
-        root.close()
-      }
+  readonly property bool licensed: Cpp_Licensing_Polar.isActivated
+  onLicensedChanged: {
+    if (root.licensed && root.visible) {
+      app.showMainWindow()
+      root.close()
     }
   }
 
@@ -298,7 +297,7 @@ Window {
               Layout.maximumWidth: parent.width
               text: qsTr("You're currently using the fully-featured trial " +
                          "of %1 Pro. It's valid for 14 days of personal, " +
-                         "non-commercial use.").arg(Cpp_AppName)
+                         "non-commercial use.").arg("Serial Studio")
             }
 
 
