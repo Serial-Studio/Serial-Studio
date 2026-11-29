@@ -2,7 +2,7 @@
 
 [![GitHub downloads](https://img.shields.io/github/downloads/Serial-Studio/Serial-Studio/total.svg?logo=github)](https://github.com/Serial-Studio/Serial-Studio/releases/)
 [![Donate](https://img.shields.io/badge/Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate?hosted_button_id=XN68J47QJKYDE)
-[![Buy Pro](https://img.shields.io/badge/Buy%20Pro-Polar-blue)](https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR)
+[![Buy Pro](https://img.shields.io/badge/Buy%20Pro-Polar-blue)](https://serial-studio.com/buy)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/4b6f3ce14a684704980fea31d8c1632e)](https://app.codacy.com/gh/Serial-Studio/Serial-Studio/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
 **Serial Studio** turns the numbers your hardware prints into a live dashboard.

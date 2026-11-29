@@ -5,7 +5,6 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 скомпілюйте вихідний код GPLv3.
 
 → Підтримка: alex@serial-studio.com
-→ Запланувати дзвінок: https://calendly.com/serial-studio
 → Дізнатися більше: https://serial-studio.com/
 
 Доступні функції Pro:

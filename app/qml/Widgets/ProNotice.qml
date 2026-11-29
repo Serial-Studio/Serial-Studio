@@ -142,7 +142,7 @@ Rectangle {
             if (Cpp_CommercialBuild)
               Cpp_Licensing_Polar.buy()
             else
-              Qt.openUrlExternally("https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR")
+              Qt.openUrlExternally("https://serial-studio.com/buy")
           }
         }
 

@@ -5,7 +5,6 @@ Pentru a continua după perioada de încercare, faceți upgrade la un plan plăt
 sau compilați singur codul sursă GPLv3.
 
 → Suport: alex@serial-studio.com
-→ Programați un apel: https://calendly.com/serial-studio
 → Aflați mai multe: https://serial-studio.com/
 
 Funcționalități Pro disponibile:

@@ -3,8 +3,7 @@ Thank you for using Serial Studio Pro and supporting open source development!
 Your license is active and approved for commercial and proprietary use.
 
 → Support: alex@serial-studio.com
-→ Schedule a call: https://calendly.com/serial-studio
-→ Customer portal: https://polar.sh/serial-studio/portal/
+→ Customer portal: https://serial-studio.com/portal
 → Learn more: https://serial-studio.com/
 
 Pro features:

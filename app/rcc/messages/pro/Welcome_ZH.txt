@@ -3,8 +3,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 您的许可证已激活并批准用于商业和专有用途。
 
 → 支持: alex@serial-studio.com
-→ 安排通话: https://calendly.com/serial-studio
-→ 客户门户: https://polar.sh/serial-studio/portal/
+→ 客户门户: https://serial-studio.com/portal
 → 了解更多: https://serial-studio.com/
 
 专业功能：

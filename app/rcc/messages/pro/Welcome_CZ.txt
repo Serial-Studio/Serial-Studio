@@ -3,8 +3,7 @@ Děkujeme, že používáte Serial Studio Pro a podporujete vývoj open source! 
 licence je aktivní a schválená pro komerční a proprietární použití.
 
 → Podpora: alex@serial-studio.com
-→ Naplánovat hovor: https://calendly.com/serial-studio
-→ Zákaznický portál: https://polar.sh/serial-studio/portal/
+→ Zákaznický portál: https://serial-studio.com/portal
 → Více informací: https://serial-studio.com/
 
 Funkce Pro verze:

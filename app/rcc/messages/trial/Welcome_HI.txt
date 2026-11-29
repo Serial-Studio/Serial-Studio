@@ -5,7 +5,6 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 GPLv3 स्रोत कोड संकलित करें।
 
 → समर्थन: alex@serial-studio.com
-→ कॉल शेड्यूल करें: https://calendly.com/serial-studio
 → अधिक जानें: https://serial-studio.com/
 
 उपलब्ध प्रो विशेषताएँ:

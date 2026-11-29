@@ -5,7 +5,6 @@ För att fortsätta efter din provperiod, uppgradera till en betald plan eller
 kompilera GPLv3-källkoden själv.
 
 → Support: alex@serial-studio.com
-→ Boka ett samtal: https://calendly.com/serial-studio
 → Läs mer: https://serial-studio.com/
 
 Pro-funktioner tillgängliga:

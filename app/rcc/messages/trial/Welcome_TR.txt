@@ -5,7 +5,6 @@ Deneme sürenizden sonra devam etmek için ücretli bir plana geçin veya GPLv3
 kaynak kodunu kendiniz derleyin.
 
 → Destek: alex@serial-studio.com
-→ Görüşme planlayın: https://calendly.com/serial-studio
 → Daha fazla bilgi edinin: https://serial-studio.com/
 
 Mevcut Pro özellikleri:

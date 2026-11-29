@@ -4,8 +4,7 @@ Serial Studio Proをご利用いただき、オープンソース開発をサポ
 専有利用が承認されています。
 
 → サポート: alex@serial-studio.com
-→ 通話のスケジュール: https://calendly.com/serial-studio
-→ カスタマーポータル: https://polar.sh/serial-studio/portal/
+→ カスタマーポータル: https://serial-studio.com/portal
 → 詳細はこちら: https://serial-studio.com/
 
 Proの機能:

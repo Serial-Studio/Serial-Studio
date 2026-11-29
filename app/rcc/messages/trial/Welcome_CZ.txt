@@ -5,7 +5,6 @@ zkušební doby, upgradujte na placený plán nebo si sami zkompilujte zdrojový
 kód GPLv3.
 
 → Podpora: alex@serial-studio.com
-→ Naplánovat hovor: https://calendly.com/serial-studio
 → Více informací: https://serial-studio.com/
 
 Dostupné funkce Pro:

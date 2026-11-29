@@ -5,7 +5,6 @@ continuar após o teste, faça upgrade para um plano pago ou compile o código
 fonte GPLv3 você mesmo.
 
 → Suporte: alex@serial-studio.com
-→ Agende uma chamada: https://calendly.com/serial-studio
 → Saiba mais: https://serial-studio.com/
 
 Recursos Pro disponíveis:

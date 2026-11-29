@@ -4,7 +4,6 @@ Serial Studio Pro의 평가판을 사용하고 있습니다. 이 버전은 평�
 플랜으로 업그레이드하거나 GPLv3 소스 코드를 직접 컴파일하십시오.
 
 → 지원: alex@serial-studio.com
-→ 통화 일정 잡기: https://calendly.com/serial-studio
 → 자세히 알아보기: https://serial-studio.com/
 
 사용 가능한 Pro 기능:

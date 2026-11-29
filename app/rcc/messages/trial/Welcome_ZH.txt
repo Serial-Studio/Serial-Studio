@@ -4,7 +4,6 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 请升级到付费计划或自行编译 GPLv3 源代码。
 
 → 支持: alex@serial-studio.com
-→ 安排通话: https://calendly.com/serial-studio
 → 了解更多: https://serial-studio.com/
 
 可用的专业功能：

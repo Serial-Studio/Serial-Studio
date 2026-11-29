@@ -5,7 +5,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 https://github.com/serial-studio/serial-studio
 
 هل أعجبك هذا المشروع؟ فكر في دعم التطوير مع Serial Studio Pro:
-← https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
+← https://serial-studio.com/buy
 
 ميزات النسخة الاحترافية:
 ← التصور باستخدام MQTT و3D ← برامج تشغيل الصوت، CAN Bus، Modbus، USB، HID،

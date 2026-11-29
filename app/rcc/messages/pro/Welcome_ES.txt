@@ -3,8 +3,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 Su licencia está activa y aprobada para uso comercial y propietario.
 
 → Soporte: alex@serial-studio.com
-→ Programar una llamada: https://calendly.com/serial-studio
-→ Portal del cliente: https://polar.sh/serial-studio/portal/
+→ Portal del cliente: https://serial-studio.com/portal
 → Más información: https://serial-studio.com/
 
 Características Pro:

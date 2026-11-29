@@ -159,7 +159,7 @@ Widgets.SmartDialog {
           Component.onCompleted: Qt.callLater(forceActiveFocus)
           onClicked: {
             root.close()
-            Qt.openUrlExternally("https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR")
+            Qt.openUrlExternally("https://serial-studio.com/buy")
           }
         }
       }

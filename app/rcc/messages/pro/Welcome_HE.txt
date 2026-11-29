@@ -2,8 +2,8 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 תודה על השימוש ב-Serial Studio Pro ותמיכתך בפיתוח קוד פתוח! הרישיון שלך פעיל
 ומאושר לשימוש מסחרי וקנייני.
 
-← תמיכה: alex@serial-studio.com ← קבע שיחה: https://calendly.com/serial-studio
-← פורטל לקוחות: https://polar.sh/serial-studio/portal/ ← למידע נוסף:
+← תמיכה: alex@serial-studio.com
+← פורטל לקוחות: https://serial-studio.com/portal ← למידע נוסף:
 https://serial-studio.com/
 
 תכונות פרו:

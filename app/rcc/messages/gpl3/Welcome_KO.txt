@@ -6,7 +6,7 @@ Copyright (c) 2020–2026 Alex Spataru <https://github.com/alex-spataru>
 → Source:  https://github.com/serial-studio/serial-studio
 
 이 프로젝트가 마음에 드시나요? Serial Studio Pro로 개발을 지원해 주세요:
-→ https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR
+→ https://serial-studio.com/buy
 
 Pro 기능:
 → MQTT 및 3D 시각화
