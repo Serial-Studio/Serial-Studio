@@ -12,7 +12,7 @@ Commercial use of the official download needs a Pro license. A build compiled fr
 
 To try Pro first, start the 14-day trial from the welcome dialog the official download shows at first launch. The trial unlocks every feature and needs an internet connection to register it. After the trial ends, the same dialog offers activation or purchase.
 
-Buy a license in the store at <https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR>. To activate a key in the official download, open the **About** dialog, click **Manage License**, paste the key into **License Key** and click **Activate**. On a machine with no internet, click **Activate Offline…** instead; see [Offline Activation](Offline-Activation.md). **Manage License** is hidden in a GPL source build and in runtime mode. If you use Serial Studio at work, your purchasing or IT department can handle the order.
+Buy a license in the store at <https://serial-studio.com/buy>. To activate a key in the official download, open the **About** dialog, click **Manage License**, paste the key into **License Key** and click **Activate**. On a machine with no internet, click **Activate Offline…** instead; see [Offline Activation](Offline-Activation.md). **Manage License** is hidden in a GPL source build and in runtime mode. If you use Serial Studio at work, your purchasing or IT department can handle the order.
 
 ### Donate
 

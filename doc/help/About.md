@@ -14,7 +14,7 @@ The first attempt at a generic answer was a personal project called **SigLAB**. 
 
 On October 18, 2020 the SigLAB codebase was imported into a new repository under [github.com/Serial-Studio](https://github.com/Serial-Studio). The literal first commit message in this repo is *"Initial commit from SigLAB codebase"*, and the project took on its current name.
 
-The launch blog post, [*Introducing Serial Studio*](https://www.aspatru.com/blog/introducing-serial-studio) (December 29, 2020), opens with the line that still describes the project:
+The launch blog post, *Introducing Serial Studio* (December 29, 2020), opens with the line that still describes the project:
 
 > *Did you ever have the need to display data from a microcontroller on a dashboard, and spent more time developing (and fixing) your dashboard software, than working on your MCU project?*
 

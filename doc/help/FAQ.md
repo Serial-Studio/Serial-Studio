@@ -67,7 +67,7 @@ See [Pro vs Free](Pro-vs-Free.md) for a detailed comparison.
 
 ### Can I use Serial Studio for commercial projects?
 
-**Official binaries:** yes, with a Pro license. Without one, the free features are for personal, educational, and open-source use, and the 14-day trial covers evaluation only. Commercial use covers business use, revenue-generating projects, client-facing systems, and grant- or privately-funded research.
+**Official binaries:** yes, with a Pro license. The 14-day trial covers evaluation only, and once it ends the official binary needs a license to connect to a device. Commercial use covers business use, revenue-generating projects, client-facing systems, and grant- or privately-funded research.
 
 **GPL build:** yes. A build compiled from source with GPL modules only is GPLv3 software, and the GPLv3 permits commercial use. It doesn't include Pro features like MQTT, Modbus, CAN Bus, or 3D visualization; businesses that need those, the official binaries, or email support buy a Pro license or evaluate with the 14-day trial.
 

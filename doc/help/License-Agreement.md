@@ -38,10 +38,9 @@ Full text: `LICENSES/LicenseRef-SerialStudio-Commercial.txt`
 ## What you can do
 
 - Use the GPL version for any purpose, commercial use included, under GPLv3 terms.
-- Use the free features of the official binaries for personal, educational, and open-source work, with no license and no time limit.
+- Evaluate the official binaries, with every feature unlocked, during the 14-day trial. After the trial they need a license to connect to a device.
 - Modify and redistribute the source code under GPLv3.
 - Use the Pro version commercially with a valid Commercial License.
-- Evaluate Pro features during the 14-day trial.
 - Contribute code under the terms of the CLA.
 
 ## What you cannot do
@@ -79,4 +78,4 @@ For commercial licensing or legal questions, email alex@serial-studio.com.
 - [Pro vs Free Features](Pro-vs-Free.md): detailed feature comparison.
 - [Earn a Pro License](Earn-Pro-License.md): contribute for free access.
 - [Support Serial Studio](Support-Serial-Studio.md): other ways to help.
-- [Buy Serial Studio Pro](https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR): purchase a Pro license.
+- [Buy Serial Studio Pro](https://serial-studio.com/buy): purchase a Pro license.

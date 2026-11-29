@@ -115,11 +115,11 @@ In a DBC-imported project the auto-generated parser is a Lua frame parser built 
 
 ### Multi-frame reassembly
 
-Advanced: skip this unless your messages exceed 8 bytes. A diagnostic reply is longer than 8 bytes and arrives in pieces. A classic CAN frame carries at most 8 data bytes, 64 with CAN FD, so the protocols that move longer messages split them across frames. J1939-21 announces a transfer with a TP.CM packet (PGN `0xEC00`) and streams the body as TP.DT packets (PGN `0xEB00`). ISO-TP (ISO 15765-2, the transport under UDS and OBD-II) sends a FirstFrame followed by ConsecutiveFrames. Decoding either one in a frame parser means carrying session state between frames.
+Advanced: skip this unless your messages exceed 8 bytes. A diagnostic reply is longer than 8 bytes and arrives in pieces. A classic CAN frame carries at most 8 data bytes, 64 with CAN FD, so the protocols that move longer messages split them across frames. J1939-21 announces a transfer with a `TP.CM` packet (PGN `0xEC00`) and streams the body as `TP.DT` packets (PGN `0xEB00`). ISO-TP (ISO 15765-2, the transport under UDS and OBD-II) sends a FirstFrame followed by ConsecutiveFrames. Decoding either one in a frame parser means carrying session state between frames.
 
 Tick **Multi-Frame Reassembly** in the Setup panel (Pro, CAN Bus driver) and the driver does it instead. It is off by default, because reading the J1939 transport parameter groups on a bus that does not speak J1939 would turn ordinary traffic into synthesized long frames. It claims only two kinds of traffic:
 
-- **J1939**: extended (29-bit) frames whose parameter group is TP.CM or TP.DT.
+- **J1939**: extended (29-bit) frames whose parameter group is `TP.CM` or `TP.DT`.
 - **ISO-TP**: the ISO 15765-4 diagnostic identifiers (11-bit `0x7E0` to `0x7EF`, 29-bit
   `0x18DAxxyy` and `0x18DBxxyy`), and only when the payload's first nibble is a multi-frame PCI. A
   SingleFrame reaches the parser unchanged.
@@ -169,7 +169,7 @@ For step-by-step setup, see the [Protocol Setup Guides, CAN Bus section](Protoco
 | Interface will not come up (Linux) | `ip link set` requires root or `CAP_NET_ADMIN`. Opening an already configured SocketCAN interface needs no privileges. | Bring the interface up once with `sudo`, then connect as a normal user. For `slcan` and other serial adapters, the user must be able to open the serial device (the `dialout` group on Debian-family distributions). |
 | DBC import produces wrong values | Wrong byte order on a signal. DBC supports both little-endian (Intel) and big-endian (Motorola) inside the same message; a manually edited DBC with the wrong order gives values that look scaled or shifted by a constant. | Correct the byte order in the DBC and import again. |
 | Multiplexed (MUX) signals do not decode | Extended multiplexing (`SG_MUL_VAL_`, `SwitchAndSignal` intermediates, value ranges) is not supported; those signals are skipped and the post-import dialog reports how many. Simple multiplexing works: the importer gates each muxed signal on the `MultiplexorSwitch` value and titles datasets `Foo (mux 3)`. | Switch the source to a Lua or JavaScript frame parser and decode them by hand. |
-| A long message arrives as fragments | Diagnostic responses and J1939 transfers longer than one frame reach the parser as separate TP.DT or ConsecutiveFrame payloads. | Tick **Multi-Frame Reassembly**. The joined message then arrives as one frame carrying the `0xFF` DLC marker, and a parser written for raw frames must branch on that byte. |
+| A long message arrives as fragments | Diagnostic responses and J1939 transfers longer than one frame reach the parser as separate `TP.DT` or ConsecutiveFrame payloads. | Tick **Multi-Frame Reassembly**. The joined message then arrives as one frame carrying the `0xFF` DLC marker, and a parser written for raw frames must branch on that byte. |
 | CAN FD frames are dropped | The bus, the adapter and Serial Studio must all be in CAN FD mode, and a classic-only node raises an error on an FD frame. | Turn **Flexible Data-Rate** on only when every node is FD-capable; otherwise leave it off and set the adapter to classic mode. |
 | PCAN/Vector/SysTec driver not found (Windows) | The vendor driver and runtime are separate installs; Qt's CAN plugin is only a wrapper. | Install the vendor driver. The CANable, slcan and Seeed/Waveshare backends are the exception: Serial Studio talks to those adapters directly. |
 

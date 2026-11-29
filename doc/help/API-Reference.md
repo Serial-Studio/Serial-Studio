@@ -1,3 +1,5 @@
+# API Reference
+
 Your Arduino prints values with `Serial.println` and Serial Studio plots them. The API Server lets another program, such as a Python script, configure Serial Studio, connect to the device, start a CSV log and read the same values.
 
 The [Complete Command Reference](#complete-command-reference) is a lookup table, not a tutorial.

@@ -35,7 +35,7 @@ Code contributions are mostly C++, Qt and QML; translations and documentation ne
 1. Fork the repository on GitHub.
 2. Read [CONTRIBUTING.md](https://github.com/Serial-Studio/Serial-Studio/blob/master/CONTRIBUTING.md), which covers the contribution rules and code style.
 3. Pick an open issue or propose a new feature.
-4. Submit your pull request. Contributions are accepted under the [Contributor License Agreement](License-Agreement.md#contributor-license-agreement-cla), described in CONTRIBUTING.md.
+4. Submit your pull request. Contributions are accepted under the [Contributor License Agreement](License-Agreement.md#contributor-license-agreement-cla), described in [CONTRIBUTING.md](https://github.com/Serial-Studio/Serial-Studio/blob/master/CONTRIBUTING.md).
 5. Once it's merged, request your license as described in [How to submit](#how-to-submit).
 
 ## See also
@@ -43,4 +43,4 @@ Code contributions are mostly C++, Qt and QML; translations and documentation ne
 - [Pro vs Free](Pro-vs-Free.md): what Pro unlocks.
 - [License Agreement](License-Agreement.md): dual-license details.
 - [Support Serial Studio](Support-Serial-Studio.md): other ways to help.
-- [Buy Serial Studio Pro](https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR): purchase a Pro license.
+- [Buy Serial Studio Pro](https://serial-studio.com/buy): purchase a Pro license.

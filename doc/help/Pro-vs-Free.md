@@ -1,6 +1,6 @@
 # Pro vs Free
 
-An Arduino or ESP32 printing values with `Serial.println` over USB works fully in the free version: connection, plots, dashboard, CSV export. Pro starts at the other protocols (MQTT, Modbus, CAN, OPC UA and more), a handful of widgets and authoring features, and commercial use of the official binary.
+An Arduino or ESP32 printing values with `Serial.println` over USB works fully in the GPL build you compile yourself, and in the official binary during the 14-day trial or with a license: connection, plots, dashboard, CSV export. Pro adds the other protocols (MQTT, Modbus, CAN, OPC UA and more), a handful of widgets and authoring features, and the official binary after its trial.
 
 An Arduino or ESP32 on a USB cable shows up as a serial port and uses the free **Serial/UART** driver. Raw USB and HID are for devices that do not present a serial port. Pick the bus type in the **Setup Panel**.
 
@@ -107,7 +107,7 @@ For the three operation modes, see [Operation Modes](Operation-Modes.md); all th
 | | DBC File Import (CAN) | ❌ | ✅ |
 | | Project Templates | ✅ | ✅ |
 | **Licensing** | | | |
-| | Commercial Use | Official binary: needs Pro. GPL build: yes (GPLv3). Personal, educational and open-source use are free; see [Editions](#editions) | ✅ |
+| | Commercial Use | GPL build: yes (GPLv3). The official binary needs Pro after its 14-day trial; see [Editions](#editions) | ✅ |
 | | Read the source | GPL modules (open source) | Pro modules are visible but proprietary |
 | **Support** | | | |
 | | Community Support (GitHub) | ✅ | ✅ |
@@ -269,7 +269,7 @@ See [Operator Deployments](Operator-Deployments.md)
 
 ### License Terms
 
-The GPL build is GPLv3 software with community support only. The official binary without a license is for personal, educational, and open-source use. A Pro license adds the Pro features in the official binary, commercial use, proprietary terms with no copyleft obligations, and email support. The legal text is in the [License Agreement](License-Agreement.md).
+The GPL build is GPLv3 software with community support only. The official binary includes a 14-day trial of every feature and needs a Pro license to connect to a device once the trial ends. A Pro license adds the Pro features in the official binary, commercial use, proprietary terms with no copyleft obligations, and email support. The legal text is in the [License Agreement](License-Agreement.md).
 
 ## Pricing
 
@@ -318,7 +318,7 @@ A machine that can never reach the internet can be activated with a signed licen
 
 ## Academic use
 
-There is no academic discount, because the free version covers coursework. Students, educators, and researchers can use the official binary without a license for educational and non-commercial research use, or build the GPL version from source. A university or research institution buys Pro when it needs the Pro features, commercial use of the official binary, or email support.
+There is no academic discount, because the GPL build covers coursework. Students, educators, and researchers can build the GPL version from source and use it without a license or a time limit, or use the official binary during its 14-day trial. A university or research institution buys Pro when it needs the Pro features, the official binary beyond the trial, or email support.
 
 ## Earning a license through contributions
 
