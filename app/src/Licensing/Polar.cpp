@@ -224,12 +224,12 @@ const QJsonObject& Licensing::Polar::licensingData() const
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Opens the Polar checkout for Serial Studio Pro.
+ * @brief Opens the Serial Studio Pro checkout through the website's stable /buy address, so a
+ *        store change never strands a released build on a dead link.
  */
 void Licensing::Polar::buy()
 {
-  auto url =
-    QStringLiteral("https://buy.polar.sh/polar_cl_dGRTSq01JI6xPgabcf6RPPyB3KBgxMntQ2tYi3y4bLR");
+  auto url = QStringLiteral("https://serial-studio.com/buy");
   QDesktopServices::openUrl(QUrl(url));
 }
 
@@ -516,11 +516,11 @@ void Licensing::Polar::post(const QUrl& url, const QByteArray& body, ReplyHandle
 }
 
 /**
- * @brief Opens the Polar customer portal in the default browser.
+ * @brief Opens the customer portal through the website's stable /portal address.
  */
 void Licensing::Polar::openCustomerPortal()
 {
-  auto url = QStringLiteral("https://polar.sh/serial-studio/portal/");
+  auto url = QStringLiteral("https://serial-studio.com/portal");
   QDesktopServices::openUrl(QUrl(url));
 }
 
