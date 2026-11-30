@@ -45,6 +45,11 @@ static constexpr quint8 kLongFrameDlcMarker = 0xFF;
 // Bus frames published in one chunk before the batch is flushed for latency
 static constexpr qsizetype kMaxBatchedFrames = 256;
 
+// Key of the CSS Electronics CANsub plugin (qt-cansub); it reads listen-only from UserKey + 1
+static constexpr auto kCansubPluginKey = "CANsub";
+static constexpr auto kCansubListenOnlyKey =
+  static_cast<QCanBusDevice::ConfigurationKey>(QCanBusDevice::UserKey + 1);
+
 //--------------------------------------------------------------------------------------------------
 // Synthetic (libusb/serial) CAN backend plugin helpers
 //--------------------------------------------------------------------------------------------------
@@ -388,7 +393,8 @@ bool IO::Drivers::CANBus::open(const QIODevice::OpenMode mode)
     m_device->setConfigurationParameter(QCanBusDevice::LoopbackKey, true);
 
   if (m_listenOnly)
-    m_device->setConfigurationParameter(IO::Drivers::kListenOnlyConfigKey, true);
+    m_device->setConfigurationParameter(
+      plugin == kCansubPluginKey ? kCansubListenOnlyKey : IO::Drivers::kListenOnlyConfigKey, true);
 
   wireCanBusSignals();
 
@@ -667,6 +673,9 @@ QString IO::Drivers::CANBus::pluginDisplayName(const QString& plugin) const
 
   if (plugin == "vectorcan")
     return "Vector CAN";
+
+  if (plugin == kCansubPluginKey)
+    return "CSS Electronics CANsub";
 
   return plugin;
 }
@@ -1052,6 +1061,10 @@ QString IO::Drivers::CANBus::noInterfacesHint(const QString& plugin) const
 
   if (IO::Drivers::CanBackends::find(plugin))
     return tr("Connect a %1 adapter, then refresh").arg(driverName);
+
+  if (plugin == kCansubPluginKey)
+    return tr(
+      "Connect a CANsub via USB or Ethernet, then refresh. Plugin: <a href='https://github.com/CSS-Electronics/qt-cansub/releases'>qt-cansub releases</a>");
 
 #if defined(Q_OS_LINUX)
   if (plugin == "socketcan")

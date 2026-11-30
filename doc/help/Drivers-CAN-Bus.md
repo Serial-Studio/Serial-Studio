@@ -23,6 +23,7 @@ No DBC file? Skip step 4 and write a parser by hand, see [Frame parsing](#frame-
 | Serial (slcan) adapters | `slcan` |
 | Seeed / Waveshare USB-CAN Analyzer | `seeed_usbcan` |
 | PEAK PCAN | `peakcan` |
+| CSS Electronics CANsub (USB or Ethernet) | `CANsub` |
 | No hardware, just testing | `virtualcan` |
 
 Qt's own plugins also provide `vectorcan`, `systeccan` and `tinycan`. The three Serial Studio backends (`canable_gsusb`, `slcan`, `seeed_usbcan`) talk to the adapter directly and need no vendor SDK; the PCAN, Vector, SysTec and Tiny-CAN plugins need the vendor's driver installed.

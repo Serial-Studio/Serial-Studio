@@ -168,7 +168,7 @@ CAN Bus (Pro) receives and transmits CAN frames through CAN interface plugins. C
 
 | Parameter       | Options                                                                  |
 |-----------------|--------------------------------------------------------------------------|
-| Plugin          | SocketCAN, PEAK PCAN, Vector CAN, Systec, others                         |
+| Plugin          | SocketCAN, PEAK PCAN, Vector CAN, Systec, CSS Electronics CANsub, others |
 | Interface       | can0, can1, PCAN_USBBUS1, and so on (plugin-dependent)                   |
 | Bitrate         | 10K to 1M (common: 125K, 250K, 500K, 1M)                                 |
 | CAN FD          | On / Off. Enables flexible data-rate frames (up to 64 bytes)             |
@@ -176,7 +176,7 @@ CAN Bus (Pro) receives and transmits CAN frames through CAN interface plugins. C
 **Platform support:**
 
 - **Linux:** SocketCAN is built into the kernel. Bring the interface up with `ip link set can0 type can bitrate 500000 && ip link set can0 up`.
-- **Windows:** Needs a CAN adapter with a Qt CAN Bus plugin (PEAK, Vector, Systec), or one of the adapters below.
+- **Windows:** Needs a CAN adapter with a Qt CAN Bus plugin (PEAK, Vector, Systec, CSS Electronics CANsub), or one of the adapters below.
 - **macOS and Windows:** CANable (gs_usb), slcan serial and Seeed/Waveshare USB-CAN adapters work through Serial Studio's own backends, with no vendor SDK.
 
 **Frame format.** Identifiers up to 0x7FF are standard 11-bit; larger ones are sent as 29-bit extended frames. On receive, the frame's own extended flag decides, not the ID value. The driver delivers each frame as a byte array, zero-padded to a minimum of 11 bytes (standard) or 13 (extended):
