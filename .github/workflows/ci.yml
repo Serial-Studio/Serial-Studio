@@ -34,6 +34,9 @@ on:
     paths-ignore:   
     - '**.md'         
 
+permissions:
+  contents: read
+
 #---------------------------------------------------------------------------------------------------
 # Workflow environment
 #---------------------------------------------------------------------------------------------------
@@ -120,6 +123,7 @@ jobs:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       with:
+        persist-credentials: false
         submodules: 'recursive'
 
     #
@@ -577,6 +581,7 @@ jobs:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       with:
+        persist-credentials: false
         submodules: 'recursive'
 
     #
@@ -899,6 +904,7 @@ jobs:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       with:
+        persist-credentials: false
         submodules: 'recursive'
 
     #
@@ -1188,6 +1194,7 @@ jobs:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       with:
+        persist-credentials: false
         submodules: 'recursive'
 
     #
@@ -1327,6 +1334,8 @@ jobs:
     #
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     #
     # create-dmg is an npm package
@@ -1564,6 +1573,7 @@ jobs:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       with:
+        persist-credentials: false
         submodules: 'recursive'
 
     #
@@ -2104,6 +2114,8 @@ jobs:
       #
       - name: '🧰 Checkout'
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
 
       #
       # merge-multiple flattens every build job's artifact into one ./artifacts directory
@@ -2176,6 +2188,8 @@ jobs:
     #
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     #
     # 3.11 with pip caching: every gate in this job is a Python script
@@ -2378,6 +2392,8 @@ jobs:
     steps:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     - name: '⚙️ Install dependencies'
       uses: ./.github/actions/linux-toolchain-deps
@@ -2523,6 +2539,8 @@ jobs:
     steps:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     - name: '⚙️ Install dependencies'
       uses: ./.github/actions/linux-toolchain-deps
@@ -2630,6 +2648,8 @@ jobs:
     steps:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     - name: '⚙️ Install dependencies'
       uses: ./.github/actions/linux-toolchain-deps
@@ -2696,6 +2716,8 @@ jobs:
     steps:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     - name: '⚙️ Install dependencies'
       uses: ./.github/actions/linux-toolchain-deps
@@ -2750,7 +2772,8 @@ jobs:
 # another run's binary. It runs alongside 'upload' and reports on the published build without
 # gating it.
 #
-# secrets: inherit forwards SERIAL_STUDIO_LICENSE_KEY, which the activation step needs.
+# Only SERIAL_STUDIO_LICENSE_KEY is forwarded: the activation step needs it, and secrets: inherit
+# would hand every repository secret (GPG, Qt account, deploy keys) to the suite.
 #
 
   test-linux:
@@ -2759,7 +2782,8 @@ jobs:
     permissions:
       contents: read
     uses: ./.github/workflows/test-suite.yml
-    secrets: inherit
+    secrets:
+      SERIAL_STUDIO_LICENSE_KEY: ${{ secrets.SERIAL_STUDIO_LICENSE_KEY }}
     with:
       label: Linux
       os: linux
@@ -2776,7 +2800,8 @@ jobs:
     permissions:
       contents: read
     uses: ./.github/workflows/test-suite.yml
-    secrets: inherit
+    secrets:
+      SERIAL_STUDIO_LICENSE_KEY: ${{ secrets.SERIAL_STUDIO_LICENSE_KEY }}
     with:
       label: Linux-arm64
       os: linux
@@ -2793,7 +2818,8 @@ jobs:
     permissions:
       contents: read
     uses: ./.github/workflows/test-suite.yml
-    secrets: inherit
+    secrets:
+      SERIAL_STUDIO_LICENSE_KEY: ${{ secrets.SERIAL_STUDIO_LICENSE_KEY }}
     with:
       label: macOS
       os: macos
@@ -2810,7 +2836,8 @@ jobs:
     permissions:
       contents: read
     uses: ./.github/workflows/test-suite.yml
-    secrets: inherit
+    secrets:
+      SERIAL_STUDIO_LICENSE_KEY: ${{ secrets.SERIAL_STUDIO_LICENSE_KEY }}
     with:
       label: Windows
       os: windows
@@ -2838,6 +2865,8 @@ jobs:
     steps:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     - name: '🐍 Set up Python'
       uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
@@ -2928,10 +2957,11 @@ jobs:
       id-token: write
     env:
       ARDUINO_MIRROR_REPO: ${{ vars.ARDUINO_MIRROR_REPO }}
-      ARDUINO_MIRROR_TOKEN: ${{ secrets.ARDUINO_MIRROR_TOKEN }}
     steps:
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     - name: '🐍 Set up Python'
       uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
@@ -2940,6 +2970,8 @@ jobs:
 
     - name: '🔎 Find what is not published yet'
       id: state
+      env:
+        ARDUINO_MIRROR_TOKEN: ${{ secrets.ARDUINO_MIRROR_TOKEN }}
       run: |
         version="$(sed -n 's/^version=//p' firmware/arduino/library.properties)"
         echo "version=${version}" >> "$GITHUB_OUTPUT"
@@ -2976,6 +3008,7 @@ jobs:
     - name: '🚀 Push the Arduino mirror'
       if: steps.state.outputs.mirror == 'publish'
       env:
+        ARDUINO_MIRROR_TOKEN: ${{ secrets.ARDUINO_MIRROR_TOKEN }}
         LIBRARY_VERSION: ${{ steps.state.outputs.version }}
       run: |
         auth="$(printf 'x-access-token:%s' "${ARDUINO_MIRROR_TOKEN}" | base64 | tr -d '\n')"

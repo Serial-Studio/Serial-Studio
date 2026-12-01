@@ -91,6 +91,13 @@ on:
         required: true
         type: string
 
+    secrets:
+      SERIAL_STUDIO_LICENSE_KEY:
+        required: false
+
+permissions:
+  contents: read
+
 #---------------------------------------------------------------------------------------------------
 # Integration tests
 #---------------------------------------------------------------------------------------------------
@@ -115,6 +122,8 @@ jobs:
     #
     - name: '🧰 Checkout'
       uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
 
     #
     # Derives the artifact name the download step below resolves against, and that the
