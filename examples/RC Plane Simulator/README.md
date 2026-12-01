@@ -16,7 +16,7 @@ This example validates and demos Serial Studio widgets using a realistic RC plan
 
 | Widget type    | Data                                     |
 |----------------|------------------------------------------|
-| Gyroscope      | Pitch, Roll, Yaw rates (°/s)             |
+| Gyroscope      | Pitch, Roll, Yaw attitude angles (°)     |
 | Accelerometer  | X, Y, Z body-frame acceleration (m/s²)   |
 | GPS Map        | Latitude, Longitude, Altitude            |
 | Compass        | Heading (0 to 360°)                      |
@@ -60,7 +60,7 @@ python3 rc_plane_simulator.py --port 8000  # Custom UDP port
 CSV over UDP to `127.0.0.1`, sent at 20 Hz by default, with `$` start delimiter and `;` end delimiter:
 
 ```
-$gx,gy,gz,ax,ay,az,lat,lon,alt,heading,airspeed,throttle,battery,rssi,motor_temp;\n
+$pitch,roll,yaw,ax,ay,az,lat,lon,alt,heading,airspeed,throttle,battery,rssi,motor_temp;\n
 ```
 
 ## Requirements

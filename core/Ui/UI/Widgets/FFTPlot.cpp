@@ -84,7 +84,7 @@ Widgets::FFTPlot::FFTPlot(const int index, QQuickItem* parent)
     m_minX              = 0;
     m_maxY              = 0;
     m_minY              = -100;
-    m_maxX              = m_samplingRate / 2;
+    m_maxX              = m_samplingRate * 0.5;
     m_logX              = dataset.fftLogX;
     m_ballistics        = dataset.fftBallistics;
     m_releaseMs         = qBound(50, dataset.fftBallisticsRelease, 5000);

@@ -41,6 +41,7 @@ private slots:
   void slcanDecodesAnExtendedFrame();
   void slcanRejectsANonHexIdentifier();
   void slcanRejectsATruncatedPayload();
+  void slcanRejectsANonHexPayload();
   void slcanMapsKnownBitratesOnly();
 
   void seeedDecodesAStandardFrame();
@@ -101,6 +102,19 @@ void TstSerialCanBackend::slcanRejectsATruncatedPayload()
 {
   QCanBusFrame frame;
   QVERIFY(!IO::Drivers::SlcanBackend::parseToken(QByteArrayLiteral("t1234AABB"), frame));
+}
+
+/**
+ * @brief A payload digit that is not hex is refused. QByteArray::fromHex() skips such digits, so
+ *        "Z1" would otherwise decode to the single byte 0x01 and satisfy a DLC of one.
+ */
+void TstSerialCanBackend::slcanRejectsANonHexPayload()
+{
+  QCanBusFrame frame;
+  QVERIFY(!IO::Drivers::SlcanBackend::parseToken(QByteArrayLiteral("t1231Z1"), frame));
+  QVERIFY(!IO::Drivers::SlcanBackend::parseToken(QByteArrayLiteral("t1232DEZZ"), frame));
+  QVERIFY(IO::Drivers::SlcanBackend::parseToken(QByteArrayLiteral("t1232dead"), frame));
+  QCOMPARE(frame.payload(), QByteArray::fromHex("dead"));
 }
 
 /**

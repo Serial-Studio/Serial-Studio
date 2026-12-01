@@ -88,7 +88,7 @@ the app.
 
 The Python test suite lives in `tests/` (see [tests/README.md](tests/README.md)).
 Integration tests drive a running instance over the TCP API and need
-**Settings > Miscellaneous > Enable API Server** turned on. The JS parser unit tests in
+**Preferences > General > API & Plugins > Enable API Server** turned on. The JS parser unit tests in
 `tests/scripts/` only need Node.js.
 
 ```bash

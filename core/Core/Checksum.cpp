@@ -42,7 +42,7 @@ static constexpr uint8_t xor8(const char* data, const int length) noexcept
 }
 
 /**
- * @brief Computes an 8-bit CRC (CRC-8) using polynomial 0x31.
+ * @brief Computes CRC-8/NRSC-5: poly 0x31, init 0xFF, no reflection, check 0xF7.
  */
 static constexpr uint8_t crc8(const char* data, const int length) noexcept
 {
@@ -71,7 +71,8 @@ static constexpr uint8_t mod256(const char* data, const int length) noexcept
 }
 
 /**
- * @brief Computes a 16-bit CRC using a custom bitwise algorithm.
+ * @brief Computes CRC-16/IBM-3740 (CCITT-FALSE): poly 0x1021, init 0xFFFF, no reflection, check
+ *        0x29B1. The byte-wise shift/XOR form is equivalent to the bit-serial 0x1021 loop.
  */
 static constexpr uint16_t crc16(const char* data, const int length) noexcept
 {

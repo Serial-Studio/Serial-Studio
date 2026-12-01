@@ -9,6 +9,8 @@ Copyright (C) 2020-2026 Alex Spataru
 SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
 """
 
+import os
+import random
 import sys
 import time
 from pathlib import Path
@@ -19,6 +21,23 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from utils import SerialStudioClient
 from utils.api_client import APIError
+
+
+def pytest_configure(config):
+    """Pin one base seed per run before xdist spawns workers, so they all inherit it."""
+    if not os.environ.get("SS_TEST_SEED"):
+        os.environ["SS_TEST_SEED"] = str(random.SystemRandom().randrange(2**32))
+
+
+def pytest_report_header(config):
+    """Print the base seed so a failing randomized run can be replayed."""
+    return f"random seed: SS_TEST_SEED={os.environ.get('SS_TEST_SEED')}"
+
+
+@pytest.fixture(autouse=True)
+def _seed_random(request):
+    """Seed `random` from the run seed and node id, independent of order and worker."""
+    random.seed(f"{os.environ['SS_TEST_SEED']}:{request.node.nodeid}")
 
 
 @pytest.fixture(scope="session")

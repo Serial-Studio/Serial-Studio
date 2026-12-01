@@ -7,7 +7,7 @@ data. Designed to exercise Serial Studio widgets including gyroscope,
 GPS, compass, gauges, and bar widgets.
 
 Sends CSV frames via UDP to localhost:9000 in the format:
-  $gx,gy,gz,ax,ay,az,lat,lon,alt,hdg,aspd,thr,batt,rssi,temp;\n
+  $pitch,roll,yaw,ax,ay,az,lat,lon,alt,hdg,aspd,thr,batt,rssi,temp;\n
 
 Usage:
   python3 rc_plane_simulator.py              # Run full flight (loops)
@@ -484,7 +484,7 @@ class RCPlaneSimulator:
         pitch_rad = math.radians(self.pitch)
         roll_rad = math.radians(self.roll)
 
-        ax = -G * math.sin(pitch_rad) + fwd_accel
+        ax = G * math.sin(pitch_rad) + fwd_accel
         ay = G * math.cos(pitch_rad) * math.sin(roll_rad)
         az = G * math.cos(pitch_rad) * math.cos(roll_rad) * load_factor
 
@@ -522,6 +522,9 @@ class RCPlaneSimulator:
             "gx": round(gx, 3),
             "gy": round(gy, 3),
             "gz": round(gz, 3),
+            "pitch": round(wrap_angle(self.pitch), 2),
+            "roll": round(wrap_angle(self.roll), 2),
+            "yaw": round(wrap_heading(self.heading), 2),
             "lat": round(lat, 7),
             "lon": round(lon, 7),
             "alt": round(max(GROUND_ALT, self.alt), 2),
@@ -546,9 +549,9 @@ class RCPlaneSimulator:
 def format_frame(s):
     """Format sensor dict as a Serial Studio CSV frame."""
     fields = [
-        f'{s["gx"]:.3f}',
-        f'{s["gy"]:.3f}',
-        f'{s["gz"]:.3f}',
+        f'{s["pitch"]:.2f}',
+        f'{s["roll"]:.2f}',
+        f'{s["yaw"]:.2f}',
         f'{s["ax"]:.3f}',
         f'{s["ay"]:.3f}',
         f'{s["az"]:.3f}',

@@ -15,7 +15,7 @@ Hobbyists, educators, and professional engineers can all use it to go from raw d
 - An FFT spectrum and waterfall display for audio and vibration analysis
 - A ground station style interface for student and research projects
 
-See the [use case catalog](doc/help/Use-Cases.md) for detailed setups in 18 fields, and the
+See the [use case catalog](doc/help/Use-Cases.md) for detailed setups grouped by connection type, and the
 [comparison guide](doc/help/Comparison.md) for how Serial Studio differs from the Arduino
 Serial Plotter, Processing, MATLAB, LabVIEW, and Grafana.
 

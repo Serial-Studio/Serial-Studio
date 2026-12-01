@@ -108,7 +108,7 @@ The pressure example at the top is the simplest case. Three more:
 
 ### Example 1: noisy temperature sensor
 
-An RTD sensor fluctuates ±0.5°C around the true value. Smooth it with EMA:
+An RTD sensor fluctuates ±0.5 °C around the true value. Smooth it with EMA:
 
 ```lua
 local alpha = 0.15

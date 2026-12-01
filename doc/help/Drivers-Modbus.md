@@ -34,6 +34,8 @@ Serial Studio acts as the master (Modbus client). Each connection has a slave ad
 
 Writes from [Output Controls](Output-Controls.md) target holding registers on the connection's own slave. A write payload is a big-endian start address followed by one 16-bit value per register, so it covers anything from a single register up to the 123 a Write Multiple Registers request can carry. The `modbusWriteRegister` and `modbusWriteRegisters` helpers (see the [SDK](SerialStudio-SDK.md)) build it for you.
 
+> **Writes reach the device at once.** A holding register often holds a setpoint, a mode or a run command, and the device acts on the new value without asking. Check every address and scale against the vendor documentation before you connect output controls to running equipment. The driver has no coil write: `modbusWriteCoil` and the toggles generated for coil rows write a holding register at the same address (see [Output Controls](Output-Controls.md)).
+
 ### Configuration model
 
 Setup is a hierarchy, all under **Connection: Modbus** in the **Setup** panel:

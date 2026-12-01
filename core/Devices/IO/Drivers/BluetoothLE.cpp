@@ -730,9 +730,15 @@ void IO::Drivers::BluetoothLE::setCharacteristicIndex(const int index)
   if (m_selectedCharacteristic >= 0 && m_selectedCharacteristic < m_characteristics.count()) {
     const auto& c = m_characteristics.at(m_selectedCharacteristic);
 
+    const auto props         = c.properties();
+    const bool indicate_only = props.testFlag(QLowEnergyCharacteristic::Indicate)
+                            && !props.testFlag(QLowEnergyCharacteristic::Notify);
+
     const auto& cccd = c.clientCharacteristicConfiguration();
     if (cccd.isValid())
-      m_service->writeDescriptor(cccd, QLowEnergyCharacteristic::CCCDEnableNotification);
+      m_service->writeDescriptor(cccd,
+                                 indicate_only ? QLowEnergyCharacteristic::CCCDEnableIndication
+                                               : QLowEnergyCharacteristic::CCCDEnableNotification);
 
     if (!c.value().isEmpty())
       publishReceivedData(c.value());

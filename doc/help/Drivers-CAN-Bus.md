@@ -66,7 +66,7 @@ Select **CAN Bus** in the Setup panel's Connection dropdown and these fields app
 | **Flexible Data-Rate** | Whether to use the CAN FD frame format. Greyed out, with the tooltip "The selected adapter does not support CAN FD", when the interface cannot do FD. | off |
 | **Data Bitrate** | The CAN FD data-phase rate. Shown only while **Flexible Data-Rate** is on. Presets are 1, 2, 4, 5 and 8 Mbps. | 2000000 bit/s |
 | **Loopback** | Echo transmitted frames back to the application (self-reception). | off |
-| **Listen-Only** | Silent monitoring: receive frames without acknowledging or transmitting. | off |
+| **Listen-Only** | Silent monitoring: receive frames without acknowledging or transmitting. Applied by the `canable_gsusb` backend only; see [Listen-Only support](#listen-only-support). | off |
 | **Multi-Frame Reassembly** | Joins J1939 transport-protocol and ISO-TP multi-frame messages into one long frame before parsing. See [Multi-frame reassembly](#multi-frame-reassembly). | off |
 | **DBC Database** | **Import DBC File…** generates a project from a signal database (see [Auto-Generating Projects](Auto-Generating-Projects.md)). | none |
 
@@ -85,6 +85,12 @@ For CAN FD, the `dbitrate` here matches the **Data Bitrate** default:
 sudo ip link set can0 type can bitrate 500000 dbitrate 2000000 fd on
 sudo ip link set up can0
 ```
+
+### Listen-Only support
+
+Only the `canable_gsusb` backend puts the adapter in listen-only mode. The `slcan`, `seeed_usbcan` and Qt plugin backends (`socketcan`, `peakcan`, `vectorcan`, `systeccan`, `tinycan`) open the adapter in normal mode whatever the checkbox says, so it acknowledges every frame on the bus. On Linux SocketCAN, set listen-only on the interface itself: `sudo ip link set can0 type can bitrate 500000 listen-only on`. The checkbox does not block transmission either: output controls, actions and scripts still send frames.
+
+> **Connecting to a bus that runs equipment.** An adapter in normal mode is a node on the bus. At the wrong bitrate it flags the traffic as errors and transmits error frames, which can push the other nodes into error-passive or bus-off and stop the machine. Confirm the bitrate first, use a backend that applies Listen-Only when you only want to watch, and treat every output control, action and script that sends frames as a command to that equipment.
 
 ### Frame parsing
 

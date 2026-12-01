@@ -71,11 +71,11 @@ void loop() {
   Serial.print(",");
   Serial.print(a.acceleration.z);  // Z-axis acceleration (m/s^2)
   Serial.print(",");
-  Serial.print(g.gyro.x);  // X-axis gyroscope (deg/s)
+  Serial.print(g.gyro.x * RAD_TO_DEG);  // X-axis gyroscope (deg/s)
   Serial.print(",");
-  Serial.print(g.gyro.y);  // Y-axis gyroscope (deg/s)
+  Serial.print(g.gyro.y * RAD_TO_DEG);  // Y-axis gyroscope (deg/s)
   Serial.print(",");
-  Serial.print(g.gyro.z);  // Z-axis gyroscope (deg/s)
+  Serial.print(g.gyro.z * RAD_TO_DEG);  // Z-axis gyroscope (deg/s)
   Serial.print(",");
   Serial.print(temp.temperature);  // Temperature (°C)
   Serial.print(";");               // End of data packet

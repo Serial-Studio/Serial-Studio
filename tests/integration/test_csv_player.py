@@ -21,6 +21,8 @@ import time
 
 import pytest
 
+from utils.api_client import APIError
+
 
 @pytest.mark.integration
 @pytest.mark.csv
@@ -76,7 +78,7 @@ def test_csv_player_set_paused_without_file(api_client, clean_state, paused):
     try:
         result = api_client.command("csvPlayer.setPaused", {"paused": paused})
         assert "isPlaying" in result
-    except Exception:
+    except APIError:
         # An error response is also acceptable when nothing is loaded.
         pass
 
@@ -92,7 +94,7 @@ def test_csv_player_step_without_file(api_client, clean_state, delta):
     try:
         result = api_client.command("csvPlayer.step", {"delta": delta})
         assert "framePosition" in result
-    except Exception:
+    except APIError:
         pass
 
 
@@ -131,7 +133,7 @@ def test_csv_player_open_nonexistent_file(api_client, clean_state):
             "csvPlayer.open", {"filePath": "/nonexistent/path/data.csv"}
         )
         assert result.get("isOpen") is False
-    except Exception:
+    except APIError:
         pass
 
 

@@ -134,10 +134,17 @@ static bool loadNumericAggregates(QSqlDatabase& db,
                        "       SUM(sum_value) / NULLIF(SUM(finite_count), 0), 0 "
                        "FROM blocks WHERE session_id = ? AND is_numeric = 1 GROUP BY unique_id")
       : QStringLiteral(
-          "SELECT unique_id, COUNT(*), MIN(final_numeric_value), MAX(final_numeric_value), "
-          "       AVG(final_numeric_value), AVG(final_numeric_value*final_numeric_value) "
-          "FROM readings WHERE session_id = ? AND is_numeric = 1 GROUP BY unique_id"));
+          "SELECT r.unique_id, COUNT(*), MIN(r.final_numeric_value), MAX(r.final_numeric_value), "
+          "       AVG(r.final_numeric_value), "
+          "       AVG((r.final_numeric_value - m.mu) * (r.final_numeric_value - m.mu)) "
+          "FROM readings r JOIN (SELECT unique_id, AVG(final_numeric_value) AS mu FROM readings "
+          "                      WHERE session_id = ? AND is_numeric = 1 GROUP BY unique_id) m "
+          "ON m.unique_id = r.unique_id "
+          "WHERE r.session_id = ? AND r.is_numeric = 1 GROUP BY r.unique_id"));
   aggQ.bindValue(0, sessionId);
+  if (!usesBlocks)
+    aggQ.bindValue(1, sessionId);
+
   if (!aggQ.exec())
     return false;
 
@@ -155,8 +162,8 @@ static bool loadNumericAggregates(QSqlDatabase& db,
     // code-verify off
     // The per-block summary carries no sum of squares, so a block-backed session reports no
     // standard deviation rather than a wrong one; adding it means another summary column.
-    const double meanSq = usesBlocks ? 0.0 : SerialStudio::toDouble(aggQ.value(5));
-    const double var    = usesBlocks ? 0.0 : std::max(0.0, meanSq - it->mean * it->mean);
+    const double varRaw = usesBlocks ? 0.0 : SerialStudio::toDouble(aggQ.value(5));
+    const double var    = std::max(0.0, varRaw);
     // code-verify on
     it->stddev          = std::sqrt(var);
   }

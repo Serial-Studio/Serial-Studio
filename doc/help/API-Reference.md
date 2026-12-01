@@ -521,7 +521,7 @@ A client that issues commands on a long-lived socket while a device is streaming
 
 ## Complete Command Reference
 
-The API provides **440+ commands** across the modules listed below; enumerate the live surface
+The API provides **460+ commands** across the modules listed below; enumerate the live surface
 with `api.getCommands`, which is the source of truth for the build you are running.
 
 Every command in this reference carries the badge of the build that registers it: 🟢 in every
@@ -5513,7 +5513,7 @@ Enable or disable loopback mode, which echoes transmitted frames back to the app
 - `enabled` (bool): true to enable loopback
 
 #### 🔵 `io.canbus.setListenOnly`
-Enable or disable listen-only mode, which receives without acknowledging or transmitting.
+Enable or disable listen-only mode, which receives without acknowledging or transmitting. Only the `canable_gsusb` backend applies it; see [Listen-Only support](Drivers-CAN-Bus.md#listen-only-support).
 
 **Parameters:**
 - `enabled` (bool): true to enable listen-only

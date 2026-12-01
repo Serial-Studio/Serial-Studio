@@ -25,6 +25,7 @@
 #include <QFileInfo>
 #include <QHash>
 #include <QStringList>
+#include <QUrl>
 
 #include "Core/Runtime.h"
 
@@ -137,10 +138,24 @@ static QString normalizedPath(const QString& path, bool allowNonexistent)
 }
 
 /**
+ * @brief The local path a handler will open for @p path: a file URL becomes its local file, which
+ *        is what the drivers' own setters do (OpcUaCertificateStore::localPath), and anything
+ *        else is returned as given. Judging the URL text instead resolved it against the working
+ *        directory, so file:///anywhere passed whenever the app ran from inside a root.
+ */
+static QString localFilePath(const QString& path)
+{
+  if (!path.startsWith(QLatin1String("file:")))
+    return path;
+
+  return QUrl(path).toLocalFile();
+}
+
+/**
  * @brief Validate a file path against the API allowlist, if configured. A sealed session refuses
  *        every Qt resource path first, so no allowlist widening can read a package's files back
  *        out (spec 0096), and every path inside the folder its resources were written to (spec
- *        0123), which sits under the default temp root.
+ *        0123), which sits under the default temp root. A file URL is judged by its local path.
  */
 bool API::isPathAllowed(const QString& filePath, const bool allowNonexistent)
 {
@@ -160,7 +175,11 @@ bool API::isPathAllowed(const QString& filePath, const bool allowNonexistent)
   else
     roots = {QDir::homePath(), QDir::tempPath()};
 
-  const QString targetPath = normalizedPath(filePath, allowNonexistent);
+  const QString localPath = localFilePath(filePath);
+  if (localPath.isEmpty())
+    return false;
+
+  const QString targetPath = normalizedPath(localPath, allowNonexistent);
   if (targetPath.isEmpty())
     return false;
 

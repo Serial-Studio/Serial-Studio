@@ -65,6 +65,28 @@ def test_outside_paths_are_refused(security_client, command, param):
 
 
 @pytest.mark.security
+@pytest.mark.parametrize("command,param", GUARDED)
+def test_outside_file_urls_are_refused(security_client, command, param):
+    """A file URL is judged by the local path it names, not as a relative path.
+
+    The URL text used to resolve against the app's working directory, so
+    file:///anywhere passed the policy whenever the app ran from inside a root,
+    and io.opcua.exportCertificate then wrote to the URL's local file.
+    """
+    if not security_client.command_exists(command):
+        pytest.skip(f"{command} is not registered in this build")
+
+    with pytest.raises(APIError) as excinfo:
+        security_client.command(command, {param: Path(OUTSIDE).as_uri()})
+
+    assert excinfo.value.code == "PATH_NOT_ALLOWED", (
+        f"{command}.{param} answered {excinfo.value.code} "
+        f"({excinfo.value}) for a file URL outside the allowlist"
+    )
+    assert not os.path.exists(OUTSIDE), f"{OUTSIDE} was created"
+
+
+@pytest.mark.security
 def test_openDatabase_creates_nothing_outside_the_allowlist(security_client):
     """The refusal happens before the file is created, siblings included."""
     if not security_client.command_exists("sessions.openDatabase"):

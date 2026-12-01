@@ -85,7 +85,7 @@ class SerialStudioClient:
             raise RuntimeError("Not connected")
 
         timeout = timeout or self.timeout
-        end_time = time.time() + timeout
+        end_time = time.monotonic() + timeout
 
         while True:
             newline_pos = self._buffer.find(b"\n")
@@ -97,7 +97,7 @@ class SerialStudioClient:
                     return json.loads(line.decode("utf-8"))
                 continue
 
-            remaining = end_time - time.time()
+            remaining = end_time - time.monotonic()
             if remaining <= 0:
                 raise TimeoutError("Timeout waiting for response")
 
@@ -147,10 +147,10 @@ class SerialStudioClient:
 
         self._send_message(message)
 
-        deadline = time.time() + (timeout or self.timeout)
+        deadline = time.monotonic() + (timeout or self.timeout)
 
         while True:
-            remaining = deadline - time.time()
+            remaining = deadline - time.monotonic()
             if remaining <= 0:
                 raise TimeoutError("Timeout waiting for response")
 
@@ -211,10 +211,10 @@ class SerialStudioClient:
 
         self._send_message(message)
 
-        deadline = time.time() + (timeout or self.timeout)
+        deadline = time.monotonic() + (timeout or self.timeout)
 
         while True:
-            remaining = deadline - time.time()
+            remaining = deadline - time.monotonic()
             if remaining <= 0:
                 raise TimeoutError("Timeout waiting for response")
 
@@ -415,8 +415,8 @@ class SerialStudioClient:
         Returns:
             True if connected within timeout, False otherwise
         """
-        end_time = time.time() + timeout
-        while time.time() < end_time:
+        end_time = time.monotonic() + timeout
+        while time.monotonic() < end_time:
             if self.is_connected():
                 return True
             time.sleep(0.1)

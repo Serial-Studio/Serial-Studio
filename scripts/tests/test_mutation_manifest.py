@@ -10,12 +10,14 @@ Run: pytest scripts/tests/test_mutation_manifest.py
 """
 
 import importlib.util
+import os
 import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
-HOOK = (REPO / ".claude" / "hooks" / "claim-check.py").read_text(encoding="utf-8")
+HOOK_DIR = Path(os.environ.get("SS_HOOKS_UNDER_TEST") or REPO / ".claude" / "hooks")
+HOOK = (HOOK_DIR / "claim-check.py").read_text(encoding="utf-8")
 TESTS = (HERE / "test_hooks.py").read_text(encoding="utf-8")
 
 

@@ -17,7 +17,7 @@
 # Project
 #---------------------------------------------------------------------------
 PROJECT_NAME           = "Serial Studio"
-PROJECT_NUMBER         = "v4.0.1"
+PROJECT_NUMBER         = "v4.2.3"
 PROJECT_BRIEF          = "Build a live dashboard for any device"
 PROJECT_LOGO           = doc/doxygen/logo-simple.svg
 OUTPUT_DIRECTORY       = build/doxygen
@@ -44,6 +44,7 @@ WARN_IF_UNDOCUMENTED   = NO
 # Input
 #---------------------------------------------------------------------------
 INPUT                  = app/src \
+                         core \
                          README.md
 USE_MDFILE_AS_MAINPAGE = README.md
 RECURSIVE              = YES

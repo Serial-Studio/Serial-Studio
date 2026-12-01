@@ -272,7 +272,7 @@ The last four columns describe how the device is wired rather than what a regist
 
 - **`slave`**: the unit the register lives on. Registers from different units become separate polled blocks, each read from its own unit, and the generated parser tells the replies apart by the unit byte they carry. Leave it empty for a single-device bus. (`unit` alone still means the units column.)
 - **`bit`**: a bit index inside a holding or input register (0 = least significant). The row becomes a light in the block's LED Panel group, following that bit; the rest of the word stays untouched.
-- **`rw`**: `w`, `rw`, `write`, `yes` or `true` marks the register writable. A writable row also produces an output control in a generated Controls panel that writes the register (a toggle for coils and bit rows, a slider for numeric registers) and reads its state back from the block's table. A single write covers at most 123 registers.
+- **`rw`**: `w`, `rw`, `write`, `yes` or `true` marks the register writable. A writable row also produces an output control in a generated Controls panel that writes the register (a toggle for coils and bit rows, a slider for numeric registers) and reads its state back from the block's table. A single write covers at most 123 registers. Every control writes holding registers (function code 6 or 16): a coil row's toggle writes `0xFF00` or `0x0000` to the holding register with the coil's address, not the coil. Mark a coil row `rw` only when the device maps that holding register to the coil.
 - **`order`**: the word/byte order of a 32-bit or 64-bit value: `abcd` (big-endian, the default), `cdab` (word swap), `badc` (byte swap) or `dcba` (little-endian). `big`/`little`/`swap` are accepted as aliases.
 
 **Register type values:** `holding` (or `0x03`, `3`, `hr`), `input` (or `0x04`, `4`, `ir`), `coil` (or `0x01`, `1`), `discrete` (or `0x02`, `2`, `di`).
@@ -417,7 +417,7 @@ The Modbus frame parser matches each reply to a register block by its function c
 2. Select the **CAN Driver** (backend). The Qt plugins are `socketcan` (Linux), `peakcan`, `vectorcan`, `systeccan`, `tinycan`, and `virtualcan`; Serial Studio adds its own `canable_gsusb` (CANable USB), `slcan` (Serial CAN), and `seeed_usbcan` (Seeed / Waveshare) backends.
 3. Select the **Interface** from the dropdown (e.g., `can0`, `PCAN_USBBUS1`).
 4. Set the **Bitrate** to match the CAN network exactly. Default: 500000. Common values: 125000, 250000, 500000, 1000000 bps.
-5. Optionally enable **Flexible Data-Rate** if the network uses CAN FD frames. **Listen-Only** (passive monitoring) and **Loopback** (self-test) are off by default.
+5. Optionally enable **Flexible Data-Rate** if the network uses CAN FD frames. **Listen-Only** (passive monitoring; applied by the `canable_gsusb` backend only, see [Listen-Only support](Drivers-CAN-Bus.md#listen-only-support)) and **Loopback** (self-test) are off by default.
 6. Click **Connect**.
 
 To skip writing a project by hand, click **Import DBC File…** under **DBC Database**: the importer generates a complete project from a CAN signal database (see [Auto-Generating Projects](Auto-Generating-Projects.md)). Without a DBC, frames reach the [frame parser](Frame-Parser.md) as binary records (ID, DLC, payload); decode them with the **Binary (Direct)** decoder and your own parse function.

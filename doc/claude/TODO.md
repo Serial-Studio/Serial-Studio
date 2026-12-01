@@ -28,6 +28,9 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 
 ## Code follow-ups
 
+- [ ] Standards audit of 2026-12-01: 68 open items, by severity, each with a ready prompt, in
+  [TODO-standards-audit.md](TODO-standards-audit.md). Its first section verifies the audit's
+  uncommitted edits (seven C++ files never compiled) before anything else lands.
 - [ ] Spec 0127 (bench tools), maintainer-only: reconfigure so the eight new suites build
   (`tst_justfloat`, `tst_field_layout`, `tst_multiplot_lanes`, `tst_console_send_sequence`,
   `tst_console_auto_reply`, `tst_terminal_highlight`, and in a Pro build

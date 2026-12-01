@@ -90,7 +90,7 @@ fi
 if [ "$OS_NAME" = "Darwin" ]; then
   if [ ! -f "$DMG_PATH" ]; then
     echo "Downloading Qt installer for macOS..."
-    curl -L "$QT_INSTALLER_URL" -o "$DMG_PATH"
+    curl -fL "$QT_INSTALLER_URL" -o "$DMG_PATH"
   fi
 
   echo "Mounting DMG..."
@@ -120,7 +120,7 @@ fi
 
 if [ ! -f "$INSTALLER_PATH" ]; then
   echo "Downloading Qt installer for Linux..."
-  curl -L "$QT_INSTALLER_URL" -o "$INSTALLER_PATH"
+  curl -fL "$QT_INSTALLER_URL" -o "$INSTALLER_PATH"
   chmod +x "$INSTALLER_PATH"
 fi
 

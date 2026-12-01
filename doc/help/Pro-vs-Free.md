@@ -65,6 +65,7 @@ For the three operation modes, see [Operation Modes](Operation-Modes.md); all th
 | **Visualization Widgets** | | | |
 | | Plot (time-series), including a custom X axis (XY) | ✅ | ✅ |
 | | Multiple Plots | ✅ | ✅ |
+| | Sweep / Trigger mode on time-axis plots ([Plots](Plots.md#sweep--trigger-mode-pro)) | ❌ | ✅ |
 | | FFT Plot | ✅ | ✅ |
 | | Bar, Gauge, Compass, Meter, Bar Panel | ✅ | ✅ |
 | | Accelerometer (3D), Gyroscope (3D) | ✅ | ✅ |
@@ -160,7 +161,7 @@ See [Audio Driver](Drivers-Audio.md) | [Protocol Setup Guide](Protocol-Setup-Gui
 
 ### 3D Plot Widget
 
-The 3D Plot (Pro) draws X, Y, Z coordinates as a real-time scatter or line plot. It renders on the CPU, so it needs no GPU or OpenGL and runs on low-end hardware, including Raspberry Pi.
+The 3D Plot (Pro) draws X, Y, Z coordinates as a real-time scatter or line plot. It draws through the Qt Quick scene graph, so the GPU renders it with the Rendering Backend chosen in Preferences.
 
 See [Widget Reference - 3D Plot](Widget-Reference.md#3d-plot-pro)
 

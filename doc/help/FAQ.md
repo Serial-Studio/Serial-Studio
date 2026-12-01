@@ -54,8 +54,8 @@ If you downloaded the installer from GitHub releases or serial-studio.com, you h
 
 - **Windows:** Windows 10/11 (x64).
 - **macOS:** macOS 14+ (universal binary: Intel and Apple Silicon).
-- **Linux:** x64 via AppImage or Flatpak.
-- **Raspberry Pi:** ARM64 (Ubuntu 24.04+ or equivalent).
+- **Linux:** x64 and ARM64 via AppImage, DEB, RPM, or Flatpak (x64). The packages bundle their own glibc and run on Debian 10, RHEL 8 / Rocky Linux 8, or newer; see [Linux Installation](Linux-Installation.md#supported-distributions).
+- **Raspberry Pi:** ARM64, on any 64-bit distribution that meets the Linux minimum above.
 
 ### How is Serial Studio different from the Arduino Serial Plotter?
 
@@ -689,7 +689,7 @@ Yes. Serial Studio accepts command-line options. Run it with `--help` to list th
 
 ### Does Serial Studio have an API for external tools?
 
-Yes. The API Server is off by default. Turn on **Enable API Server** in Preferences (General tab), or start with `--api-server`, and a JSON-RPC API with 440+ commands listens on TCP port 7777. The gRPC server (port 8888) and an MCP (Model Context Protocol) wrapper run on the same command surface, and only while the API Server is on. Scripts and AI agents can read live values, edit projects, manage sessions, and control exports. See [API Reference](API-Reference.md) and [gRPC Server](gRPC-Server.md).
+Yes. The API Server is off by default. Turn on **Enable API Server** in Preferences (General tab), or start with `--api-server`, and a JSON-RPC API with 460+ commands listens on TCP port 7777. The gRPC server (port 8888) and an MCP (Model Context Protocol) wrapper run on the same command surface, and only while the API Server is on. Scripts and AI agents can read live values, edit projects, manage sessions, and control exports. See [API Reference](API-Reference.md) and [gRPC Server](gRPC-Server.md).
 
 ### Does Serial Studio include an AI assistant?
 
@@ -699,7 +699,7 @@ Yes (Pro). The in-app AI Assistant is a bring-your-own-key chat panel that works
 
 Yes, if you have:
 
-- A 64-bit OS (Ubuntu 24.04+ or equivalent).
+- A 64-bit OS (Raspberry Pi OS 64-bit, Debian, Ubuntu, and so on; see [Linux Installation](Linux-Installation.md#supported-distributions)).
 - The ARM64 AppImage (from GitHub releases).
 
 Performance depends on the Pi model and the connected display. Raspberry Pi 4 or 5 with 4 GB+ of RAM is a good starting point.

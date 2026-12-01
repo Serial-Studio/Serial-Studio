@@ -51,6 +51,7 @@
 #endif
 
 #define MAX_BUFFER_SIZE 128
+#define MAX_FUNCTIONS   16
 #define TWO_PI          6.28318530718
 
 #define DEFAULT_UDP_PORT         9000
@@ -204,8 +205,8 @@ void parse_arguments(
 
     else if (strcmp(argv[i], "-n") == 0 && i + 1 < argc) {
       *num_functions = atoi(argv[++i]);
-      if (*num_functions < 1) {
-        fprintf(stderr, "Number of functions must be at least 1\n");
+      if (*num_functions < 1 || *num_functions > MAX_FUNCTIONS) {
+        fprintf(stderr, "Number of functions must be between 1 and %d\n", MAX_FUNCTIONS);
         exit(1);
       }
     }
@@ -260,7 +261,9 @@ int main(int argc, char* argv[])
     while (1) {
       printf("Enter details for waveform %d:\n", i + 1);
       printf("- Wave type (sine, triangle, saw, square): ");
-      scanf("%s", wave_types[i]);
+      if (scanf("%15s", wave_types[i]) != 1)
+        return 1;
+
       if (validate_wave_type(wave_types[i]))
         break;
 
@@ -271,9 +274,13 @@ int main(int argc, char* argv[])
     }
 
     printf("- Frequency (Hz): ");
-    scanf("%f", &frequencies[i]);
+    if (scanf("%f", &frequencies[i]) != 1)
+      return 1;
+
     printf("- Phase (radians): ");
-    scanf("%f", &phases[i]);
+    if (scanf("%f", &phases[i]) != 1)
+      return 1;
+
     validate_frequency(frequencies[i], send_interval_ms);
     printf("\n");
   }
@@ -348,6 +355,7 @@ int main(int argc, char* argv[])
       perror("Send failed");
       close(sockfd);
 #endif
+      return 1;
     }
 
     // Optionally print the generated data

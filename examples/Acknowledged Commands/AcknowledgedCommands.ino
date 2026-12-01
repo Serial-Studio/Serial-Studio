@@ -26,7 +26,8 @@ long setpoint            = 0;
 long replyToken          = 0;
 int replyCode            = 0;
 const char* replyMsg     = "";
-unsigned long blinkUntil = 0;
+unsigned long blinkStart = 0;
+bool blinking            = false;
 String line;
 
 void reply(long token, int code, const char* message)
@@ -39,7 +40,8 @@ void reply(long token, int code, const char* message)
 void handle(const String& command)
 {
   if (command.startsWith("BLINK ")) {
-    blinkUntil = millis() + kBlinkMs;
+    blinkStart = millis();
+    blinking   = true;
     reply(command.substring(6).toInt(), 0, "OK");
     return;
   }
@@ -78,7 +80,10 @@ void loop()
       line += c;
   }
 
-  digitalWrite(LED_BUILTIN, millis() < blinkUntil ? HIGH : LOW);
+  if (blinking && millis() - blinkStart >= kBlinkMs)
+    blinking = false;
+
+  digitalWrite(LED_BUILTIN, blinking ? HIGH : LOW);
 
   if (millis() - lastFrame < kIntervalMs)
     return;

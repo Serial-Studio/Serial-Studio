@@ -315,13 +315,8 @@ class TestPrototypePollution:
             pass
 
         # Verify server still works normally
-        try:
-            result = security_client.command("api.getCommands")
-            assert isinstance(
-                result, dict
-            ), "API response corrupted after proto pollution"
-        except Exception:
-            pass
+        result = security_client.command("api.getCommands")
+        assert isinstance(result, dict), "API response corrupted after proto pollution"
 
     def test_prototype_pollution_in_raw_json(self, check_server_alive):
         """

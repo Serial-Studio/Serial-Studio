@@ -126,15 +126,15 @@ fail validation silently.
 |-----------|-------|------------|------|-----------------|------------|------------------------|
 | XOR-8 | 8-bit | - | 0x00 | - | single byte | `0x31` |
 | MOD-256 | 8-bit | - (modular sum) | 0x00 | - | single byte | `0xDD` |
-| CRC-8 | 8-bit | 0x31 | 0xFF | no / no | single byte | `0xF7` |
-| CRC-16 (CRC-16/CCITT-FALSE) | 16-bit | 0x1021 | 0xFFFF | no / no | big-endian | `0x29B1` |
+| CRC-8 (CRC-8/NRSC-5) | 8-bit | 0x31 | 0xFF | no / no | single byte | `0xF7` |
+| CRC-16 (CRC-16/IBM-3740, alias CCITT-FALSE) | 16-bit | 0x1021 | 0xFFFF | no / no | big-endian | `0x29B1` |
 | CRC-16-MODBUS | 16-bit | 0x8005 (reflected 0xA001) | 0xFFFF | yes / yes | **little-endian** | `0x4B37` |
 | CRC-16-CCITT (CRC-16/XMODEM) | 16-bit | 0x1021 | 0x0000 | no / no | big-endian | `0x31C3` |
 | Fletcher-16 | 16-bit | - (modular sum) | 0 | - | big-endian | `0x1EDE` |
-| CRC-32 | 32-bit | 0x04C11DB7 (reflected 0xEDB88320) | 0xFFFFFFFF | yes / yes | big-endian | `0xCBF43926` |
+| CRC-32 (CRC-32/ISO-HDLC) | 32-bit | 0x04C11DB7 (reflected 0xEDB88320) | 0xFFFFFFFF | yes / yes | big-endian | `0xCBF43926` |
 | Adler-32 | 32-bit | - (modular sum) | 1 | - | big-endian | `0x091E01DE` |
 
-The check column is the checksum of the ASCII string `123456789`; use it to confirm a device speaks the same profile. **CRC-16** and **CRC-16-CCITT** share the `0x1021` polynomial but not the initial value, so they produce different bytes for the same input. **CRC-16-MODBUS** is the one exception to big-endian packing: Serial Studio writes it least-significant-byte first.
+The check column is the checksum of the ASCII string `123456789`; use it to confirm a device speaks the same profile. **CRC-16** and **CRC-16-CCITT** share the `0x1021` polynomial but not the initial value, so they produce different bytes for the same input. **CRC-16-MODBUS** is the one exception to big-endian packing: Serial Studio writes it least-significant-byte first. CRC-32 is the only CRC here with a final XOR (XorOut 0xFFFFFFFF); every other CRC row has XorOut 0. The bare names **CRC-8** and **CRC-16** do not mean CRC-8/SMBUS (poly 0x07, check `0xF4`) or CRC-16/ARC (poly 0x8005 reflected, check `0xBB3D`), which other tools often call by those names; match the check value, not the name.
 
 #### Parser language
 

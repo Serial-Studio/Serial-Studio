@@ -128,7 +128,7 @@ An ARM64 AppImage is available for Raspberry Pi and similar boards. It needs a 6
 
 - [Help center](https://serial-studio.com/help): FAQs, use cases, comparisons, troubleshooting. The Markdown source is in [doc/help](./doc/help).
 - [Getting started](./doc/help/Getting-Started.md): first connection, the three operation modes, and common problems.
-- [Use cases](./doc/help/Use-Cases.md): worked scenarios across ten fields, from rocketry and drones to industrial automation, with the hardware and data rates involved.
+- [Use cases](./doc/help/Use-Cases.md): worked scenarios grouped by connection type, from rocketry and drones to industrial automation, with the hardware and data rates involved.
 - [Comparison](./doc/help/Comparison.md): how it differs from the Arduino IDE Serial Plotter, Processing, MATLAB, LabVIEW, and Grafana.
 - [Pro vs Free](./doc/help/Pro-vs-Free.md): the full feature matrix for both editions.
 - Automation: the [API reference](./doc/help/API-Reference.md) (with an [API client example](./examples/API%20Test)), the [gRPC server](./doc/help/gRPC-Server.md), and an [MCP client](./examples/MCP%20Client).
@@ -138,7 +138,7 @@ An ARM64 AppImage is available for Raspberry Pi and similar boards. It needs a 6
 
 ### Requirements
 
-- **Qt 6.11.2**, the version CI builds. Older Qt versions are not tested. Required modules: QtCore, QtGui, QtWidgets, QtQml, QtQuick, QtQuickControls2, QtGraphs, QtSvg, QtSql, QtSerialPort, QtBluetooth, QtCore5Compat, and Qt LinguistTools at build time.
+- **Qt 6.11.2**, the version CI builds. Older Qt versions are not tested. Required modules: QtCore, QtGui, QtWidgets, QtQml, QtQuick, QtQuickControls2, QtGraphs, QtSvg, QtSql, QtNetwork, QtWebSockets, QtSerialPort, QtBluetooth, QtCore5Compat, QtDBus on Linux, and Qt LinguistTools at build time. The default configure also needs QtWebEngine (`WITH_WEBENGINE=ON`); pass `-DWITH_WEBENGINE=OFF` to build without it.
 - **A C++20 compiler:** GCC, Clang, or MSVC.
 - **CMake 3.20 or later.**
 - Platform toolchain (see [Platform specifics](#platform-specifics)).

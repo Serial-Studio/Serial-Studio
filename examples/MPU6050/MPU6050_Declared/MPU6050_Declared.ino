@@ -67,9 +67,9 @@ void loop() {
   studio.channel(F("Accelerometer Z"), a.acceleration.z).units(F("m/s\xc2\xb2")).widget(F("z"));
 
   studio.group(F("Gyroscope"), F("gyro"));
-  studio.channel(F("Gyro X"), g.gyro.x).units(F("deg/s")).widget(F("x"));
-  studio.channel(F("Gyro Y"), g.gyro.y).units(F("deg/s")).widget(F("y"));
-  studio.channel(F("Gyro Z"), g.gyro.z).units(F("deg/s")).widget(F("z"));
+  studio.channel(F("Gyro X"), g.gyro.x * RAD_TO_DEG).units(F("deg/s")).widget(F("x"));
+  studio.channel(F("Gyro Y"), g.gyro.y * RAD_TO_DEG).units(F("deg/s")).widget(F("y"));
+  studio.channel(F("Gyro Z"), g.gyro.z * RAD_TO_DEG).units(F("deg/s")).widget(F("z"));
 
   studio.group(F("Temperature"));
   studio.channel(F("Temperature"), temp.temperature)

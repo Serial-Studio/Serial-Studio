@@ -127,6 +127,8 @@ bool IO::Drivers::SlcanBackend::parseToken(const QByteArray& token, QCanBusFrame
       return false;
 
     payload = QByteArray::fromHex(hex);
+    if (payload.toHex().compare(hex, Qt::CaseInsensitive) != 0)
+      return false;
   }
 
   out = QCanBusFrame(id, payload);

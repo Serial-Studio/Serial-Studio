@@ -116,7 +116,7 @@ For a single number from your Arduino, start with [Plot](#plot); add a [Gauge](#
 - Interpolation support.
 - Best for: 3D position tracking, spatial data, point clouds.
 - Recommended: 3 datasets tagged x/y/z; any axis without a tagged dataset renders at 0.
-- Renders through Serial Studio's custom QPainter-based 3D pipeline. No GPU or OpenGL driver required. Runs on low-end hardware including Raspberry Pi.
+- Draws through the Qt Quick scene graph, so the GPU renders it with the **Rendering Backend** chosen in [Preferences](Preferences.md). On **Software (Fallback)** the anaglyph mode blends both eyes instead of separating the color channels.
 - Pro, with a license or during the 14-day trial; see [Pro vs Free](Pro-vs-Free.md).
 
 ### Image View (Pro)
@@ -175,7 +175,7 @@ Bar, Gauge, Compass and Meter each have two pages; see their sections.
 - Configurable FFT window size: 8 to 262144 samples (powers of 2). Default 256.
 - Selectable window function applied before the transform to reduce spectral leakage (15 options, from Rectangular to Flat Top). Default Blackman-Harris. The same window is used by the Waterfall widget.
 - Configurable sampling rate determines the frequency axis (default 100 Hz).
-- Configurable frequency range via `fftMin` and `fftMax`.
+- Optional input range via `fftMin` and `fftMax`: samples are mapped from [`fftMin`, `fftMax`] onto [-1, 1] before the transform. When the two are equal (default 0 and 0) the dataset's `plotMin` / `plotMax` are used instead; when those are also equal, samples enter the transform unscaled. Swapped values are put in order. These keys do not set the frequency axis, which always runs from 0 Hz to half of `fftSamplingRate`.
 - [Frequency markers](#frequency-markers) name frequencies or ranges on the plot and show their live level.
 - Best for: vibration frequency analysis, audio spectrum, signal quality.
 - Configuration fields: `fftSamples` (window size), `fftWindow` (window function), `fftSamplingRate` (Hz), `fftMin`, `fftMax`.
@@ -386,8 +386,8 @@ Every dataset in a project file supports these visualization-related fields:
 | `fftSamples`       | int    | 256     | FFT window size (power of 2, 8 to 262144). The Waterfall clamps it to 65536. |
 | `fftWindow`        | int    | 5       | FFT window function, applied to both the FFT plot and the waterfall: 0 = Rectangular, 1 = Bartlett, 2 = Hann, 3 = Hamming, 4 = Blackman, 5 = Blackman-Harris, 6 = Nuttall, 7 = Blackman-Nuttall, 8 = Flat Top, 9 = Welch, 10 = Bartlett-Hann, 11 = Bohman, 12 = Cosine, 13 = Lanczos, 14 = Parzen. |
 | `fftSamplingRate`  | int    | 100     | FFT sampling rate in Hz. |
-| `fftMin`           | double | 0       | FFT frequency axis minimum. |
-| `fftMax`           | double | 0       | FFT frequency axis maximum. |
+| `fftMin`           | double | 0       | Lowest expected signal value; with `fftMax`, maps the input onto [-1, 1] before the FFT. Equal values fall back to `plotMin` / `plotMax`. Not a frequency. |
+| `fftMax`           | double | 0       | Highest expected signal value; see `fftMin`. Not a frequency. |
 | `fftMarkers`       | array  | none    | [Frequency markers](#frequency-markers) drawn on the FFT Plot and Waterfall. Written only when not empty. |
 | `labels`           | array  | none    | Value-to-text table, entries `{"value": <integer>, "text": <string>}`. Editor button "Labels"; see the [Project Editor](Project-Editor.md). |
 | `labelsDefault`    | string | ""      | Text shown for a value no `labels` entry lists; empty shows the number. Editor row "Any other". |

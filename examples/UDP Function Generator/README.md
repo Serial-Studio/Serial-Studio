@@ -66,7 +66,7 @@ gcc -o udp_function_generator.exe udp_function_generator.c -lws2_32 -lm
 
 - `-p <port>`: UDP port (default `9000`).
 - `-i <interval>`: transmission interval in milliseconds (default `1.0` ms).
-- `-n <num_functions>`: number of waveforms to generate (default `1`).
+- `-n <num_functions>`: number of waveforms to generate, from `1` to `16` (default `1`).
 - `-v`: enable verbose output (prints generated data to the console).
 
 **Example:**
