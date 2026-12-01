@@ -53,11 +53,25 @@ static void put_hex(ss_t* ss, char c)
   put_c(ss, digits[c & 15]);
 }
 
+static size_t capped_len(const char* s)
+{
+  size_t n = 0;
+  while (n < SS_MAX_STRING_BYTES && s[n])
+    ++n;
+
+  if (n == SS_MAX_STRING_BYTES)
+    while (n > 0 && ((unsigned char)s[n] & 0xC0) == 0x80)
+      --n;
+
+  return n;
+}
+
 static void put_str(ss_t* ss, const char* s)
 {
   size_t i;
+  size_t n = capped_len(s);
   put_c(ss, '"');
-  for (i = 0; i < SS_MAX_STRING_BYTES && s[i]; ++i)
+  for (i = 0; i < n; ++i)
   {
     char c = s[i];
     if (c == '"' || c == '\\')
@@ -77,7 +91,8 @@ static void put_str(ss_t* ss, const char* s)
 static void put_raw(ss_t* ss, const char* s)
 {
   size_t i;
-  for (i = 0; i < SS_MAX_STRING_BYTES && s[i]; ++i)
+  size_t n = capped_len(s);
+  for (i = 0; i < n; ++i)
     put_c(ss, s[i]);
 }
 

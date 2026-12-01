@@ -30,7 +30,11 @@
 #endif
 
 #ifndef SS_INPUT_BYTES
-#define SS_INPUT_BYTES 48
+#define SS_INPUT_BYTES 72
+#endif
+
+#if SS_INPUT_BYTES > 255
+#error SS_INPUT_BYTES must fit the uint8_t line length
 #endif
 
 enum SerialStudioFormat
@@ -565,15 +569,27 @@ private:
   }
 
   template<class P>
+  static uint8_t cappedLength(P p)
+  {
+    uint8_t n = 0;
+    while (n < SS_MAX_STRING_BYTES && at(p, n))
+      ++n;
+
+    if (n == SS_MAX_STRING_BYTES)
+      while (n > 0 && ((uint8_t)at(p, n) & 0xC0) == 0x80)
+        --n;
+
+    return n;
+  }
+
+  template<class P>
   void str(P p)
   {
+    const uint8_t n = cappedLength(p);
     m_port.write((uint8_t)'"');
-    for (uint8_t i = 0; i < SS_MAX_STRING_BYTES; ++i)
+    for (uint8_t i = 0; i < n; ++i)
     {
       char c = at(p, i);
-      if (!c)
-        break;
-
       if (c == '"' || c == '\\')
       {
         m_port.write((uint8_t)'\\');
@@ -591,14 +607,9 @@ private:
   template<class P>
   void raw(P p)
   {
-    for (uint8_t i = 0; i < SS_MAX_STRING_BYTES; ++i)
-    {
-      char c = at(p, i);
-      if (!c)
-        break;
-
-      m_port.write((uint8_t)c);
-    }
+    const uint8_t n = cappedLength(p);
+    for (uint8_t i = 0; i < n; ++i)
+      m_port.write((uint8_t)at(p, i));
   }
 
   void num(double v)

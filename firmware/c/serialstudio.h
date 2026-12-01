@@ -29,7 +29,7 @@ extern "C" {
 #endif
 
 #ifndef SS_INPUT_BYTES
-#define SS_INPUT_BYTES 48
+#define SS_INPUT_BYTES 72
 #endif
 
 #ifndef SS_MAX_FIELDS
@@ -42,6 +42,10 @@ extern "C" {
 
 #ifndef SS_OUTPUT_BYTES
 #define SS_OUTPUT_BYTES 64
+#endif
+
+#if SS_INPUT_BYTES > 255 || SS_OUTPUT_BYTES > 255 || SS_MAX_FIELDS > 255
+#error SS_INPUT_BYTES, SS_OUTPUT_BYTES and SS_MAX_FIELDS must fit their uint8_t counters
 #endif
 
 #define SS_FORMAT_NONE 0

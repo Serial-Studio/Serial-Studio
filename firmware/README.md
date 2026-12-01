@@ -71,6 +71,18 @@ Once a tokened command (`#ss!name=value@token`) has been answered, every text fr
 
 Strings are capped at 64 bytes, groups at 64, datasets at 512 and controls at 64. The Python
 module raises `ValueError` past a cap; the C and Arduino variants stop declaring past it.
+The C and Arduino variants cut an over-long string at a UTF-8 character boundary.
+
+The app also refuses the whole declaration when the line is longer than 16384 bytes or a control
+title is not 1 to 32 characters of letters, digits, space, `_`, `.` and `-`. Python raises
+`ValueError` on the line length; the C and Arduino variants check neither, so a large C or Arduino
+dashboard must stay under both limits itself.
+
+The C and Arduino variants read input lines of up to `SS_INPUT_BYTES - 1` bytes (71 by default)
+and drop a longer line unanswered. `#ss!`, a 32-character control name, the value and the
+`@token` fit in that. To change it, define `SS_INPUT_BYTES` (at most 255) before the Arduino
+include, or for C pass it as a compiler flag so `serialstudio.c` and every file that includes
+`serialstudio.h` see the same `ss_t` layout.
 
 A declaration is data. It carries no code, no file path and no connection setting.
 
