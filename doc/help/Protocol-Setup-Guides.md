@@ -414,7 +414,7 @@ The Modbus frame parser matches each reply to a register block by its function c
 ### Steps
 
 1. In the **Setup Panel**, select **CAN Bus** from the Connection dropdown.
-2. Select the **CAN Driver** (backend). The Qt plugins are `socketcan` (Linux), `peakcan`, `vectorcan`, `systeccan`, `tinycan`, and `virtualcan`; Serial Studio adds its own `canable_gsusb` (CANable USB), `slcan` (Serial CAN), and `seeed_usbcan` (Seeed / Waveshare) backends.
+2. Select the **CAN Driver** (backend). The Qt plugins are `socketcan` (Linux), `peakcan`, `vectorcan`, `systeccan`, `tinycan`, and `virtualcan` (plus `CANsub` with the CSS Electronics plugin); Serial Studio adds its own `canable_gsusb` (CANable USB), `slcan` (Serial CAN), and `seeed_usbcan` (Seeed / Waveshare) backends.
 3. Select the **Interface** from the dropdown (e.g., `can0`, `PCAN_USBBUS1`).
 4. Set the **Bitrate** to match the CAN network exactly. Default: 500000. Common values: 125000, 250000, 500000, 1000000 bps.
 5. Optionally enable **Flexible Data-Rate** if the network uses CAN FD frames. **Listen-Only** (passive monitoring; applied by the `canable_gsusb` backend only, see [Listen-Only support](Drivers-CAN-Bus.md#listen-only-support)) and **Loopback** (self-test) are off by default.

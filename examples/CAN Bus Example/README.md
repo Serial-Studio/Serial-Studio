@@ -155,6 +155,7 @@ Serial Studio supports all Qt CAN backends:
 | **PassThru CAN** | Windows | SAE J2534 Pass-Thru devices |
 | **SysTec CAN** | Windows | SYS TEC USB-CANmodul |
 | **Tiny CAN** | Windows | MHS Tiny-CAN adapters |
+| **CSS Electronics CANsub** | Windows/Linux | CANsub.2 / CANsub.4 via USB or Ethernet ([qt-cansub](https://github.com/CSS-Electronics/qt-cansub) plugin) |
 
 #### macOS with PEAK PCAN-USB
 ```bash
