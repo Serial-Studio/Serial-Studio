@@ -23,6 +23,8 @@ a two-machine setup without editing:
     SS_MIRROR_HOST   capture host        (default 127.0.0.1)
     SS_MIRROR_PORT   capture API port    (default 7777)
     SS_MIRROR_TOKEN  auth token, if any  (default "": loopback pre-auth)
+    SS_MIRROR_FEED   1 = load a test project into the capture and stream frames into it
+                     (CI sets it; it replaces whatever the capture had loaded)
 
 Every leg skips cleanly when its precondition is absent, so `pytest
 --collect-only` and `python -m py_compile` are green with no instance, and a
@@ -36,6 +38,7 @@ from __future__ import annotations
 
 import os
 import sys
+import threading
 import time
 from pathlib import Path
 
@@ -71,6 +74,43 @@ MIRROR_TOKEN = os.environ.get("SS_MIRROR_TOKEN", "")
 # How long to wait for the first live snapshot on a healthy capture.
 SNAPSHOT_TIMEOUT_S = 5.0
 
+# SS_MIRROR_FEED=1 lets the live_feed fixture load this project and stream into it.
+FEED_ENABLED = os.environ.get("SS_MIRROR_FEED") == "1"
+FEED_PORT = 9000
+FEED_PROJECT = {
+    "title": "Mirror Feed",
+    "frameEnd": "\n",
+    "frameDetection": 0,
+    "decoder": 0,
+    "sources": [
+        {
+            "sourceId": 0,
+            "title": "Device A",
+            "busType": 1,
+            "frameStart": "",
+            "frameEnd": "\n",
+            "frameDetection": 1,
+            "checksumAlgorithm": "",
+            "decoderMethod": 0,
+            "frameParserCode": "function parse(frame) {\n  return frame.split(',');\n}\n",
+            "frameParserLanguage": 0,
+            "connectionSettings": {},
+        }
+    ],
+    "groups": [
+        {
+            "title": "Feed",
+            "widget": "",
+            "sourceId": 0,
+            "datasets": [
+                {"title": "A", "value": "%1", "index": 1, "graph": True},
+                {"title": "B", "value": "%1", "index": 2, "graph": True},
+            ],
+        }
+    ],
+    "actions": [],
+}
+
 
 def _new_client(token: str = MIRROR_TOKEN, hz: int = 20) -> MirrorClient:
     return MirrorClient(host=MIRROR_HOST, port=MIRROR_PORT, token=token, hz=hz)
@@ -88,7 +128,68 @@ def _capture_reachable() -> bool:
 
 
 @pytest.fixture(scope="module")
-def require_capture():
+def live_feed():
+    """Load a project into the capture and keep frames flowing, when SS_MIRROR_FEED=1.
+
+    Off by default, because a maintainer's capture already has its own project and device and
+    this would replace both. CI sets it: the instance there is the suite's own, and without a
+    project and data every liveness case skips.
+    """
+    if not FEED_ENABLED:
+        yield
+        return
+
+    from utils import DeviceSimulator, SerialStudioClient
+
+    client = SerialStudioClient(timeout=15.0)
+    client.connect()
+    simulator = DeviceSimulator(host="127.0.0.1", port=FEED_PORT, protocol="tcp")
+    simulator.start()
+    feeding = threading.Event()
+    feeding.set()
+
+    def feed():
+        value = 0
+        while feeding.is_set():
+            value += 1
+            try:
+                simulator.send_frame(f"{value},{value * 2}\n".encode())
+            except Exception:
+                pass
+
+            time.sleep(0.05)
+
+    feeder = threading.Thread(target=feed, daemon=True)
+    try:
+        if client.is_connected():
+            client.disconnect_device()
+
+        client.load_project_from_json(FEED_PROJECT)
+        time.sleep(0.4)
+        client.configure_network(host="127.0.0.1", port=FEED_PORT, socket_type="tcp")
+        client.set_operation_mode("project")
+        time.sleep(0.2)
+        client.connect_device()
+        assert simulator.wait_for_connection(timeout=5.0), "the capture never connected"
+        feeder.start()
+        time.sleep(0.5)
+        yield
+    finally:
+        feeding.clear()
+        if feeder.is_alive():
+            feeder.join(timeout=2.0)
+
+        try:
+            client.disconnect_device()
+        except Exception:
+            pass
+
+        simulator.stop()
+        client.disconnect()
+
+
+@pytest.fixture(scope="module")
+def require_capture(live_feed):
     """Skip the whole module unless a live capture instance is reachable."""
     if not _capture_reachable():
         pytest.skip(

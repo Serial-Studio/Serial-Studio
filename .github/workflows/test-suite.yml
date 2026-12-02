@@ -161,14 +161,18 @@ jobs:
 
     #
     # Extracting the AppImage beats running it (no FUSE needed); the apt payload is the runtime
-    # the tests exercise: audio, fonts and the broker client
+    # the tests exercise: audio, fonts and the broker client. socat makes the pty pairs the
+    # serial tests open, luajit runs the generated Modbus parser, and Xvfb with the xcb
+    # libraries carries the windowed legs below, which need a dashboard session
     #
     - name: '📦 Prepare binary (Linux AppImage)'
       if: inputs.os == 'linux'
       run: |
         sudo apt-get update
         sudo apt-get install -y libegl1 libgl1 libopengl0 libasound2-dev fontconfig \
-          mosquitto mosquitto-clients alsa-utils
+          mosquitto mosquitto-clients alsa-utils socat luajit \
+          xvfb libgl1-mesa-dri libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
+          libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libxkbcommon-x11-0
         chmod +x "$ARTIFACT"
         ./"$ARTIFACT" --appimage-extract >/dev/null
         echo "SS_RUN=$PWD/squashfs-root/AppRun" >> "$GITHUB_ENV"
@@ -207,12 +211,13 @@ jobs:
         for i in $(seq 1 15); do (echo > /dev/tcp/127.0.0.1/1883) >/dev/null 2>&1 && break; sleep 1; done
 
     #
-    # Same broker, installed through Homebrew
+    # Same broker, installed through Homebrew, with the pty and Lua tools the Linux legs get
+    # from apt
     #
     - name: '🦟 Start Mosquitto (macOS)'
       if: inputs.os == 'macos'
       run: |
-        brew install mosquitto
+        brew install mosquitto socat luajit
         printf 'listener 1883 127.0.0.1\nallow_anonymous true\npersistence false\n' > /tmp/mosq.conf
         "$(brew --prefix mosquitto)/sbin/mosquitto" -d -c /tmp/mosq.conf
         for i in $(seq 1 15); do (echo > /dev/tcp/127.0.0.1/1883) >/dev/null 2>&1 && break; sleep 1; done
@@ -336,6 +341,10 @@ jobs:
         # A service this leg started must be reachable: its tests fail instead of skipping
         SS_REQUIRE_BROKER: ${{ inputs.broker && '1' || '' }}
         SS_REQUIRE_OPCUA_SIM: ${{ inputs.opcua_sim && '1' || '' }}
+        # This instance runs with SERIAL_STUDIO_API_AUTO_CONSENT, so the granted-consent cases run
+        SS_TEST_AUTO_CONSENT: '1'
+        # The instance is this run's own, so the mirror tests may load a project and feed it
+        SS_MIRROR_FEED: '1'
       run: |
         pytest tests/ \
           --deselect tests/integration/test_licensing.py::test_rapid_status_queries_no_crash \
@@ -442,6 +451,111 @@ jobs:
           -m audio -q --tb=line --timeout=120 --junit-xml=audio-test-results.xml
 
     #
+    # The legs below each restart the app with a launch the main instance cannot give, through
+    # tests/utils/ci_instance.sh, and run only the files that launch unlocks; in the main run
+    # those tests skip. They stay ahead of the deactivation because the Pro surfaces they touch
+    # are license-gated, and each stops its instance whatever pytest answered.
+    #
+    # The widget catalog is read once at startup, so the packages are written first and the app
+    # started after them; SS_CLEAN_TEST_PACKAGES removes them again in the file's last test
+    #
+    - name: '🧩 Run widget extension tests (seeded catalog)'
+      if: ${{ !cancelled() }}
+      timeout-minutes: 15
+      env:
+        PYTHONIOENCODING: utf-8
+        PYTHONUTF8: '1'
+        SERIAL_STUDIO_API_AUTO_CONSENT: '1'
+        SS_CLEAN_TEST_PACKAGES: '1'
+      run: |
+        python tests/integration/test_widget_extensions.py
+        bash tests/utils/ci_instance.sh start extensions --headless --api-server
+        STATUS=0
+        pytest tests/integration/test_widget_extensions.py \
+          -m "${{ inputs.marker_expr }} and not gui" \
+          --timeout-method=${{ inputs.timeout_method }} \
+          -q --tb=line --timeout=60 --junit-xml=test-results-extensions.xml || STATUS=$?
+        bash tests/utils/ci_instance.sh stop
+        exit $STATUS
+
+    #
+    # No SERIAL_STUDIO_API_AUTO_CONSENT here: with nothing to answer a prompt, every consent
+    # gate refuses, which is what the refusal cases of spec 0098 assert. The same instance
+    # carries --define engine=2 for spec 0126. SS_BINARY stays unset on Windows, where a
+    # windowed executable's output reaching a pipe is not established
+    #
+    - name: '🔐 Run consent refusal and launch define tests (no auto-consent)'
+      if: ${{ !cancelled() }}
+      timeout-minutes: 15
+      env:
+        PYTHONIOENCODING: utf-8
+        PYTHONUTF8: '1'
+        SS_TEST_HEADLESS_NO_CONSENT: '1'
+        SS_EXPECT_DEFINES: '1'
+      run: |
+        if [ "${{ inputs.os }}" != "windows" ]; then
+          export SS_BINARY="$SS_RUN"
+        fi
+
+        bash tests/utils/ci_instance.sh start noconsent --headless --api-server --define engine=2
+        STATUS=0
+        pytest tests/security/test_process_launch_consent.py \
+          tests/security/test_project_load_consent.py \
+          tests/integration/test_launch_defines.py \
+          -m "${{ inputs.marker_expr }} and not gui" \
+          --timeout-method=${{ inputs.timeout_method }} \
+          -q --tb=line --timeout=60 --junit-xml=test-results-noconsent.xml || STATUS=$?
+        bash tests/utils/ci_instance.sh stop
+        exit $STATUS
+
+    #
+    # --headless loads no QML, so no Taskbar registers and ui.window.getStatus answers
+    # sessionActive false: every test that reads a dashboard session skips in the main run.
+    # This instance runs windowed on a private Xvfb display instead. Linux only, since the
+    # other runners have no virtual display to give it
+    #
+    - name: '🪟 Run dashboard session tests (windowed, Linux)'
+      if: ${{ !cancelled() && inputs.os == 'linux' }}
+      timeout-minutes: 20
+      env:
+        SERIAL_STUDIO_API_AUTO_CONSENT: '1'
+        SS_WINDOWED: '1'
+      run: |
+        bash tests/utils/ci_instance.sh start windowed --api-server
+        STATUS=0
+        pytest tests/integration/test_window_layout.py \
+          tests/integration/test_layout_patterns.py \
+          tests/integration/test_aural_alerts.py \
+          tests/integration/test_silent_failure_hardening.py \
+          tests/integration/test_device_declaration.py \
+          -m "${{ inputs.marker_expr }} and not gui" \
+          --timeout-method=${{ inputs.timeout_method }} \
+          -q --tb=line --timeout=60 --junit-xml=test-results-windowed.xml || STATUS=$?
+        bash tests/utils/ci_instance.sh stop
+        exit $STATUS
+
+    #
+    # A deployment package refuses --headless, so the sealed session of spec 0096 needs the
+    # same windowed launch. The package runs in runtime mode, where losing its device quits the
+    # app, so the instance may already be gone when the stop runs
+    #
+    - name: '🔒 Run sealed session tests (deployment package, Linux)'
+      if: ${{ !cancelled() && inputs.os == 'linux' }}
+      timeout-minutes: 15
+      env:
+        SS_WINDOWED: '1'
+      run: |
+        bash tests/utils/ci_instance.sh start sealed \
+          --deployment tests/fixtures/deploy/marker.ssdeploy --api-server
+        STATUS=0
+        pytest tests/integration/test_sealed_session.py \
+          -m "${{ inputs.marker_expr }} and not gui" \
+          --timeout-method=${{ inputs.timeout_method }} \
+          -q --tb=line --timeout=60 --junit-xml=test-results-sealed.xml || STATUS=$?
+        bash tests/utils/ci_instance.sh stop
+        exit $STATUS
+
+    #
     # always(): the seat has to come back even when the suite failed
     #
     - name: '🔑 Deactivate Serial Studio license'
@@ -458,9 +572,23 @@ jobs:
       run: '[ -f ss_pid.txt ] && kill $(cat ss_pid.txt) || true'
 
     #
+    # The licensing exits run the binary itself, with no app up. They come after the
+    # deactivation on purpose: --deactivate and --reset act on the machine's real license
+    # store, so against the activated seat they would end the suite's own license. Not on
+    # Windows, where a windowed executable's output reaching a pipe is not established
+    #
+    - name: '⌨️ Run CLI licensing tests (no license, no app)'
+      if: ${{ !cancelled() && inputs.os != 'windows' }}
+      timeout-minutes: 10
+      run: |
+        SS_BINARY="$SS_RUN" pytest tests/integration/test_cli_licensing.py \
+          --timeout-method=${{ inputs.timeout_method }} \
+          -q --tb=line --timeout=60 --junit-xml=test-results-cli.xml
+
+    #
     # SS_ASSERT reports once per source site through the serialstudio.assert category; surface
     # every site the suite tripped as a workflow annotation (non-blocking) so regressions are
-    # visible without digging into artifacts
+    # visible without digging into artifacts. The glob takes in the logs of the extra legs
     #
     - name: '🔎 Scan app output for soft asserts'
       if: always()
@@ -471,7 +599,7 @@ jobs:
           echo 'no ss_output.log; nothing to scan'
           exit 0
         fi
-        if grep -F 'assertion failed:' ss_output.log > asserts.txt; then
+        if grep -hF 'assertion failed:' ss_output*.log > asserts.txt; then
           COUNT=$(wc -l < asserts.txt | tr -d ' ')
           echo "::warning title=SS_ASSERT (${{ inputs.label }})::$COUNT soft-assert site(s) tripped; full app output in pytest-results-${{ inputs.label }} artifact"
           while IFS= read -r line; do
@@ -541,8 +669,10 @@ jobs:
         name: pytest-results-${{ inputs.label }}
         path: |
           test-results.xml
+          test-results-*.xml
           audio-test-results.xml
           ss_output.log
+          ss_output_*.log
           tests/**/*.log
 
     #

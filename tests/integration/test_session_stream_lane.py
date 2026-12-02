@@ -477,8 +477,9 @@ def test_legacy_database_without_stream_table_opens(
     AC7 — a database written before this schema version still opens.
 
     Builds a minimal pre-0054 file (no stream_blocks, no stream_sha256) and
-    asks the player to open it. The migration is additive, so this must not
-    error and must not rewrite the existing tables.
+    opens it with sessions.openDatabase, which runs on the database worker, so
+    the wait polls sessions.list for this file. The migration is additive, so
+    this must list the one session and must not rewrite the existing tables.
     """
     legacy = tmp_path / "legacy_session.db"
     with sqlite3.connect(str(legacy)) as conn:
@@ -515,19 +516,27 @@ def test_legacy_database_without_stream_table_opens(
     }
     assert "stream_blocks" not in tables_before
 
-    try:
-        api_client.command("sessionPlayer.open", {"filePath": str(legacy)})
-    except APIError as exc:
-        pytest.skip(f"sessionPlayer.open unavailable on this instance: {exc}")
+    api_client.command("sessions.openDatabase", {"filePath": str(legacy)})
 
-    time.sleep(1.0)
+    listing = None
+    deadline = time.monotonic() + 10.0
+    while time.monotonic() < deadline:
+        try:
+            answer = api_client.command("sessions.list")
+        except APIError:
+            answer = {}
+
+        opened = answer.get("filePath")
+        if opened and Path(opened).resolve() == legacy.resolve():
+            listing = answer
+            break
+
+        time.sleep(0.2)
+
+    assert listing is not None, "the legacy database never opened"
+    assert listing.get("count") == 1, listing
 
     rows = _query(legacy, "SELECT COUNT(*) FROM readings")
     assert (
         rows and rows[0][0] == 2
     ), "opening a legacy database must not disturb its rows"
-
-    try:
-        api_client.command("sessionPlayer.close")
-    except APIError:
-        pass

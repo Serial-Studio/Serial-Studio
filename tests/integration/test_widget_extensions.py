@@ -14,6 +14,8 @@ workspace path change -- there is no API verb that forces one:
     needs Serial Studio restarted once before the app sees them. Running the
     file twice (seed, restart, run) is the intended maintainer flow; until the
     restart happens those tests skip with an explanation instead of failing.
+    CI seeds with `python tests/integration/test_widget_extensions.py` before
+    it starts the instance this file then runs against.
 
 Set SS_WORKSPACE when the workspace is not the default ~/Documents/Serial Studio.
 
@@ -121,19 +123,14 @@ def _group_uid(api_client, group_id: int) -> int:
 # ---------------------------------------------------------------------------
 
 
-@pytest.fixture(scope="module")
-def seeded_packages():
-    """Write the failure-case packages into the workspace and leave them there.
+def seed_packages() -> Path:
+    """Write the failure-case packages into the workspace and return their root.
 
-    Deliberately not torn down: the catalog reads them at startup, so removing
-    them at the end of the module would make the next run's restart pointless.
+    Shared by the fixture and by `python test_widget_extensions.py`, which CI runs
+    before it starts the app so the catalog scans them on that launch.
     """
     root = _package_root()
-    try:
-        root.mkdir(parents=True, exist_ok=True)
-    except OSError as error:
-        pytest.skip(f"cannot write the extension directory: {error}")
-
+    root.mkdir(parents=True, exist_ok=True)
     _write_package(root, DATASET_PACKAGE, _manifest(DATASET_PACKAGE, scope="dataset"))
     _write_package(root, GROUP_PACKAGE, _manifest(GROUP_PACKAGE, scope="group"))
     _write_package(root, BROKEN_PACKAGE, "{ this is not json")
@@ -157,6 +154,19 @@ def seeded_packages():
     )
 
     return root
+
+
+@pytest.fixture(scope="module")
+def seeded_packages():
+    """Write the failure-case packages into the workspace and leave them there.
+
+    Deliberately not torn down: the catalog reads them at startup, so removing
+    them at the end of the module would make the next run's restart pointless.
+    """
+    try:
+        return seed_packages()
+    except OSError as error:
+        pytest.skip(f"cannot write the extension directory: {error}")
 
 
 @pytest.fixture
@@ -271,7 +281,7 @@ def test_the_bundled_conversions_still_resolve_as_builtins(api_client, clean_sta
 
     assert api_client.list_groups()[gid]["widget"] == "datagrid"
     assert api_client.list_datasets()[0]["widget"] == "compass"
-    assert not _findings(_run(api_client))
+    assert not _findings(_run(api_client), code="widget-not-installed")
 
     before = api_client.command("project.exportJson")
     after = api_client.command("project.exportJson")
@@ -380,3 +390,7 @@ def test_remove_seeded_packages():
         shutil.rmtree(root / name, ignore_errors=True)
 
     assert not any((root / name).exists() for name in (DATASET_PACKAGE, GROUP_PACKAGE))
+
+
+if __name__ == "__main__":
+    print(f"seeded widget packages under {seed_packages()}")

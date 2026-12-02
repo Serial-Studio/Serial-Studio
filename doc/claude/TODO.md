@@ -90,6 +90,16 @@ CI answers every build, `ctest` and `--benchmark-hotpath` question, and runs the
 without the GUI tests; a pytest or sanitizer failure reddens the run without holding the release.
 This section holds only what CI cannot do.
 
+- [ ] The launch legs added to `test-suite.yml` on 2026-12-02 (widget extensions, no auto-consent,
+  windowed and sealed on Xvfb, CLI licensing; table in `tests/README.md`) were written without a
+  run. Read the first CI run of each: the windowed and sealed legs depend on the AppImage starting
+  under Xvfb, and `socat` ptys opening in `test_uart_sequence.py` and `test_driver_drops.py`.
+- [ ] Still skipped in CI, each needing a decision: `test_dual_serial.py` (hard-skipped under `CI`),
+  the `test_mqtt_scripting.py` broker-delivery skips (the broker is up, so they hide a timeout),
+  the CAN plugin list being empty in the Linux AppImage, `test_reconnect_request` (no API setter
+  for Ask Devices for Their Dashboard), the audio capture cases (`snd-aloop` enumerates but does
+  not stream) and the `test_new_driver_api.py` dialog case.
+
 Decisions:
 
 - [ ] Spec 0098 T30: accept the proposed replacement for the hostile publisher fixture
@@ -108,8 +118,6 @@ With a current build:
   `tests/integration/test_message_box.py`).
 - [ ] Regenerate the `.ts` files with the translation tool now passing `-no-obsolete` (spec 0120
   R16), which drops about 2,050 dead strings per language.
-- [ ] `tests/integration/test_uart_sequence.py` with `socat` installed: CI has none, so four of
-  its five tests have never run.
 - [ ] Spec 0104 T5: run the released 4.2.1 macOS DMG under `arch -x86_64` with `--headless
   --selftest-suite qml` and record the result. Due the first week of November.
 

@@ -75,11 +75,17 @@ def write_v1_repo(root: Path, files: dict[str, bytes], version: str):
 
 
 def add_repo(api_client, path: Path):
-    """Point the app at a local repository and wait for the catalog refresh."""
+    """Point the app at a local repository and wait for the catalog refresh.
+
+    The refresh also fetches the other configured repositories, so on a slow network the
+    local entry can land well after a fixed pause; poll for it instead.
+    """
     api_client.command("extensions.addRepository", {"url": str(path / "manifest.json")})
     time.sleep(0.5)
     api_client.command("extensions.refresh")
-    time.sleep(1.0)
+    deadline = time.monotonic() + 10.0
+    while time.monotonic() < deadline and index_of_extension(api_client) < 0:
+        time.sleep(0.5)
 
 
 def drop_repo(api_client, path: Path):

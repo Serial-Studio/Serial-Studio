@@ -442,6 +442,24 @@ pytest tests/ --cov=app/src --cov-report=html
 pytest tests/integration/test_frame_parsing.py::test_checksum_validation -v -s
 ```
 
+## Launch legs in CI
+
+Some tests need a launch the main headless instance cannot give them, and skip against it.
+`.github/workflows/test-suite.yml` restarts the app once per launch through
+`tests/utils/ci_instance.sh` and runs only the files that launch unlocks:
+
+| Leg | Launch | Files |
+|-----|--------|-------|
+| Widget extensions | `--headless --api-server`, started after `python tests/integration/test_widget_extensions.py` wrote the packages | `test_widget_extensions.py` with `SS_CLEAN_TEST_PACKAGES=1` |
+| No auto-consent | `--headless --api-server --define engine=2`, without `SERIAL_STUDIO_API_AUTO_CONSENT` | `test_process_launch_consent.py`, `test_project_load_consent.py` (`SS_TEST_HEADLESS_NO_CONSENT=1`), `test_launch_defines.py` (`SS_EXPECT_DEFINES=1`) |
+| Windowed (Linux) | `--api-server` on an Xvfb display, because `--headless` loads no QML and so has no dashboard session | `test_window_layout.py`, `test_layout_patterns.py`, `test_aural_alerts.py`, `test_silent_failure_hardening.py`, `test_device_declaration.py` |
+| Sealed (Linux) | `--deployment tests/fixtures/deploy/marker.ssdeploy --api-server` on Xvfb; a package refuses `--headless` | `test_sealed_session.py` |
+| CLI licensing (Linux, macOS) | no app; runs after the license is deactivated, since `--deactivate` and `--reset` act on the real license store | `test_cli_licensing.py` (`SS_BINARY`) |
+
+The main run sets `SS_TEST_AUTO_CONSENT=1` and `SS_MIRROR_FEED=1`. The second lets
+`test_remote_mirror.py` load its own project and stream into it, so never set it against a
+capture whose project you want to keep.
+
 ## xfail policy
 
 An `xfail` is a defect somebody owns, so `@pytest.mark.xfail` needs a `reason=` naming its

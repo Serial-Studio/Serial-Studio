@@ -17,6 +17,7 @@ SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
 """
 
 import time
+from pathlib import Path
 
 import pytest
 
@@ -81,6 +82,38 @@ def _session_ids(api_client):
     return [entry.get("session_id") for entry in listing if isinstance(entry, dict)]
 
 
+def _open_live_database(api_client, live_id):
+    """Open the recording database in the explorer and return its session ids.
+
+    sessions.list answers only for a database the explorer has open, which a
+    freshly started app never has. The open runs on the database worker, so
+    the wait polls until the live session is listed.
+    """
+    path = api_client.command(
+        "sessions.getDbPath", {"projectTitle": _project()["title"]}
+    ).get("path")
+    if not path:
+        return None
+
+    api_client.command("sessions.openDatabase", {"filePath": path})
+    wanted = Path(path).resolve()
+    deadline = time.monotonic() + 10.0
+    while time.monotonic() < deadline:
+        try:
+            listing = api_client.command("sessions.list")
+        except APIError:
+            listing = {}
+
+        opened = listing.get("filePath")
+        ids = _session_ids(api_client) if opened else None
+        if ids and Path(opened).resolve() == wanted and live_id in ids:
+            return ids
+
+        time.sleep(0.2)
+
+    return _session_ids(api_client)
+
+
 @pytest.mark.integration
 @pytest.mark.project
 @pytest.mark.pro
@@ -128,10 +161,11 @@ class TestHistorianLiveGuard:
         if live_id is None or live_id < 0:
             pytest.skip("the live session id is not exposed by this build")
 
-        before = _session_ids(api_client)
+        before = _open_live_database(api_client, live_id)
         if before is None:
             pytest.skip(
-                "the explorer has no database open; sessions.list is unavailable"
+                "the explorer could not open the recording database; sessions.list "
+                "is unavailable"
             )
 
         assert live_id in before, "the live session is not listed"
