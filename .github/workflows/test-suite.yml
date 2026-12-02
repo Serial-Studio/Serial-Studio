@@ -283,6 +283,17 @@ jobs:
       run: '"$SS_RUN" --selftest-offline-license'
 
     #
+    # Spec 0130: the bundled CANsub plugin has to load from the packaged artifact on every leg.
+    # The suite creates a device through the plugin, which is what makes Qt load the library; a
+    # plugin that is merely present still shows up in the plugin list. Pre-root, so no license
+    #
+    - name: '🧩 Bundled CAN plugin self-test'
+      env:
+        QT_QPA_PLATFORM: offscreen
+        QT_FORCE_STDERR_LOGGING: '1'
+      run: '"$SS_RUN" --headless --selftest-suite plugins'
+
+    #
     # Pro surfaces are license-gated; without activation most of the suite would skip
     #
     - name: '🔑 Activate Serial Studio license'

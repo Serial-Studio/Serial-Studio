@@ -51,6 +51,18 @@ else
   echo "Warning: Qt canbus plugins not found at $QT_PLUGINS_PATH/canbus"
 fi
 
+# Spec 0130: the CANsub plugin is built with the app, not shipped by Qt, so nothing above finds it.
+# The build leaves it beside the executable; a Pro AppDir without it must not be packaged.
+if [ "${UNIXNAME}" = "serial-studio-pro" ]; then
+  if [ ! -f canbus/libCANsub-Qt6.so ]; then
+    echo "::error::CANsub plugin missing from the build tree (canbus/libCANsub-Qt6.so)"
+    exit 1
+  fi
+  cp canbus/libCANsub-Qt6.so AppDir/usr/plugins/canbus/
+  mkdir -p AppDir/usr/share/licenses/CANsub
+  cp ../../lib/qt-cansub/THIRD_PARTY_NOTICES.md ../../lib/qt-cansub/LICENSE AppDir/usr/share/licenses/CANsub/
+fi
+
 mkdir -p AppDir/usr/plugins/opcua
 if [ -d "$QT_PLUGINS_PATH/opcua" ]; then
   cp -r "$QT_PLUGINS_PATH/opcua/"* AppDir/usr/plugins/opcua/ || echo "Warning: Could not copy opcua plugins"

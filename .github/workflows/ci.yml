@@ -519,6 +519,7 @@ jobs:
       run: |
         chmod +x "${{env.EXECUTABLE}}-${{env.VERSION}}-Linux-x64.AppImage"
         ./"${{env.EXECUTABLE}}-${{env.VERSION}}-Linux-x64.AppImage" --headless --selftest-suite qml
+        ./"${{env.EXECUTABLE}}-${{env.VERSION}}-Linux-x64.AppImage" --headless --selftest-suite plugins
 
     #
     # Release artifact: the Linux AppImage users download — the glibc-bundled build (spec
@@ -842,6 +843,7 @@ jobs:
       run: |
         chmod +x "${{env.EXECUTABLE}}-${{env.VERSION}}-Linux-arm64.AppImage"
         ./"${{env.EXECUTABLE}}-${{env.VERSION}}-Linux-arm64.AppImage" --headless --selftest-suite qml
+        ./"${{env.EXECUTABLE}}-${{env.VERSION}}-Linux-arm64.AppImage" --headless --selftest-suite plugins
 
     #
     # Release artifact: the Linux AppImage users download — the glibc-bundled build (spec
@@ -1310,6 +1312,18 @@ jobs:
         if-no-files-found: error
         retention-days: 1
 
+    #
+    # Spec 0130: the CANsub plugin is built per architecture too, and sits outside Frameworks, so
+    # it travels as its own artifact for the merge job to lipo into the arm64 copy
+    #
+    - name: '📤 Upload artifact: x86_64 CANsub plugin'
+      uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+      with:
+        name: macos-intel-canbus-plugins
+        path: ${{github.workspace}}/x86_64-stage/${{env.EXECUTABLE}}.app/Contents/PlugIns/canbus/libCANsub-Qt6.so
+        if-no-files-found: error
+        retention-days: 1
+
     - name: '📤 Upload artifact: symbols (macOS x86_64)'
       uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
       with:
@@ -1373,6 +1387,15 @@ jobs:
         path: ./intel-frameworks
 
     #
+    # The x86_64 CANsub plugin the plugin merge below lipos into the arm64 copy (spec 0130)
+    #
+    - name: '📥 Download x86_64 CANsub plugin'
+      uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+      with:
+        name: macos-intel-canbus-plugins
+        path: ./intel-canbus-plugins
+
+    #
     # Unpacks the bundle the lipo step edits in place
     #
     - name: '🗜 Unpack deployed .app'
@@ -1429,6 +1452,25 @@ jobs:
           lipo -info "$LIB" | grep -q "arm64"
           lipo -info "$LIB" | grep -q "x86_64"
         done
+
+    #
+    # Spec 0130: the CANsub plugin is the one bundled plugin Serial Studio builds itself, so it is
+    # single-architecture until merged here. An arm64-only copy passes the build, the signature
+    # and the notarisation, and simply never appears in the CAN driver list on an Intel Mac
+    #
+    - name: '🔗 Lipo the CANsub plugin'
+      run: |
+        PLUGIN="${{env.APPLICATION}}.app/Contents/PlugIns/canbus/libCANsub-Qt6.so"
+        SLICE="intel-canbus-plugins/libCANsub-Qt6.so"
+        if [ ! -f "$PLUGIN" ] || [ ! -f "$SLICE" ]; then
+          echo "::error::CANsub plugin slice missing (bundle: $PLUGIN, x86_64: $SLICE)"
+          exit 1
+        fi
+        lipo -create "$PLUGIN" "$SLICE" -output "$PLUGIN.universal"
+        mv "$PLUGIN.universal" "$PLUGIN"
+        lipo -info "$PLUGIN"
+        lipo -info "$PLUGIN" | grep -q "arm64"
+        lipo -info "$PLUGIN" | grep -q "x86_64"
 
     #
     # Each slice of a fat Mach-O keeps its own load commands and rpaths, and lipo merges them
@@ -1538,9 +1580,11 @@ jobs:
         lipo -archs "$EXE"
         echo "::group::native ($(uname -m))"
         "$EXE" --headless --selftest-suite qml
+        "$EXE" --headless --selftest-suite plugins
         echo "::endgroup::"
         echo "::group::x86_64 under Rosetta 2 ($(arch -x86_64 /usr/bin/uname -m))"
         arch -x86_64 "$EXE" --headless --selftest-suite qml
+        arch -x86_64 "$EXE" --headless --selftest-suite plugins
         echo "::endgroup::"
 
     #
@@ -1901,6 +1945,27 @@ jobs:
         else
           echo "Warning: offscreen platform plugin not found at $QT_PLUGINS_PATH/platforms"
         fi
+
+    #
+    # Spec 0130: the CANsub plugin has to load from the tree users unpack, not only exist in it.
+    # The plugin list reads metadata alone; the suite creates a device, which is what makes Qt
+    # load the DLL and resolve its imports. The MSI is cut from this same install tree
+    #
+    - name: '🧪 Prove the bundled CANsub plugin loads'
+      timeout-minutes: 5
+      env:
+        QT_QPA_PLATFORM: offscreen
+        QT_FORCE_STDERR_LOGGING: '1'
+      run: |
+        $dir = Get-Content build\dirname.txt
+        $exe = "$PWD\build\$dir\bin\${{env.EXECUTABLE}}.exe"
+        if (-not (Test-Path "$PWD\build\$dir\plugins\canbus\CANsub-Qt6.dll")) { throw 'CANsub-Qt6.dll is not in the package tree' }
+        $p = Start-Process -FilePath $exe -ArgumentList '--headless --selftest-suite plugins' `
+          -WorkingDirectory $PWD -PassThru -NoNewWindow `
+          -RedirectStandardOutput plugins.out -RedirectStandardError plugins.err
+        if (-not $p.WaitForExit(240000)) { $p.Kill(); throw 'plugin self-test timed out' }
+        Get-Content plugins.out, plugins.err
+        if ($p.ExitCode -ne 0) { throw "plugin self-test failed with $($p.ExitCode)" }
 
     #
     # Portable entry point: a .bat next to the extracted tree, so users do not have to dig into
