@@ -49,6 +49,9 @@ SOURCE_SUFFIXES = {
 }
 CXX_SUFFIXES = {".c", ".cpp", ".cc", ".cxx", ".c++", ".h", ".hpp", ".hh", ".hxx"}
 FORMAT_SKIP = {"miniaudio.h", "fast_float.h"}
+# Vendored trees keep their upstream style and are not linted: a patched upstream file must
+# still diff cleanly against the next release (lib/VERSIONS.json).
+VENDORED_PREFIX = "lib/"
 
 
 def repo_root() -> Path:
@@ -170,7 +173,9 @@ def main() -> None:
         sources = [
             f
             for f in payload
-            if Path(f).suffix.lower() in SOURCE_SUFFIXES and (root / f).is_file()
+            if Path(f).suffix.lower() in SOURCE_SUFFIXES
+            and not f.startswith(VENDORED_PREFIX)
+            and (root / f).is_file()
         ]
         if not sources:
             sys.exit(0)

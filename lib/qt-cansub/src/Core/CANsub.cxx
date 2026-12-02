@@ -51,6 +51,20 @@ static constexpr int keyValue(CANsub::ConfigurationKeyType key)
     return static_cast<int>(key);
 }
 
+/* Serial Studio patch (lib/VERSIONS.json): QCanBusDevice::ConfigurationKey has no fixed underlying type and UserKey is
+ * 30, so its valid range is [0, 31]. Casting a larger value to it is not a constant expression, and clang rejects the
+ * user keys from 2 upwards as case labels. Inside the two functions that switch on a key, the user keys expand to
+ * plain ints instead, which this overload passes through. */
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+static constexpr int keyValue(int key)
+{
+    return key;
+}
+#endif
+
+#pragma push_macro("CANsubConfigurationKey")
+#undef CANsubConfigurationKey
+#define CANsubConfigurationKey(x) (static_cast<int>(QCanBusDevice::ConfigurationKey::UserKey) + (x))
 /* Name of a configuration key for messages. */
 static QString keyName(CANsub::ConfigurationKeyType key)
 {
@@ -132,6 +146,7 @@ static QString keyName(CANsub::ConfigurationKeyType key)
 
     return QString::number(keyValue(key));
 }
+#pragma pop_macro("CANsubConfigurationKey")
 
 /* A configuration value as an unsigned 32-bit number, or nothing if it is not one. */
 static std::optional<quint32> toUnsigned(QVariant const &value)
@@ -257,6 +272,9 @@ CANsub::~CANsub()
     delete connection;
 }
 
+#pragma push_macro("CANsubConfigurationKey")
+#undef CANsubConfigurationKey
+#define CANsubConfigurationKey(x) (static_cast<int>(QCanBusDevice::ConfigurationKey::UserKey) + (x))
 void CANsub::setConfigurationParameter(ConfigurationKeyType key, QVariant const &value)
 {
     bool valid = false;
@@ -368,6 +386,7 @@ void CANsub::setConfigurationParameter(ConfigurationKeyType key, QVariant const 
         qCInfo(lcCansub).noquote() << keyName(key) << "changed while connected. It takes effect on the next connect.";
     }
 }
+#pragma pop_macro("CANsubConfigurationKey")
 
 bool CANsub::boolParameter(ConfigurationKeyType key, bool fallback) const
 {

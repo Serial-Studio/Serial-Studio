@@ -21,8 +21,10 @@ building is the maintainer's. Every "Verify" below is a static check; the accept
 - **Files:** `lib/qt-cansub/**`, `lib/c-cpp-sdk-cansub/**`
 - **Does:** `git archive` of each tag with `core.autocrlf=false`. Dropped: every `CLAUDE.md`,
   `containers/`, the vcpkg manifests, the SDK's `docs/`, and all dotfiles (this repository's ignore
-  rules drop dotfiles anyway; no directory was left empty). One patch: `-Wl,-dead_strip` on Apple
-  in `lib/qt-cansub/CMakeLists.txt`.
+  rules drop dotfiles anyway; no directory was left empty). Two patches, both recorded in
+  `lib/VERSIONS.json`: `-Wl,-dead_strip` on Apple in `lib/qt-cansub/CMakeLists.txt`, and int case
+  labels for the user keys in `src/Core/CANsub.cxx`, which clang refused as out-of-range enum
+  constants (CI run 46880862088: Windows, both macOS slices and ASan failed there; GCC passed).
 - **Verify:** 500 files; no CRLF; `git status --ignored` shows nothing ignored inside the trees.
 - **Deps:** none
 - [x] done
@@ -96,8 +98,9 @@ building is the maintainer's. Every "Verify" below is a static check; the accept
   function and a one-line string change.
 - [x] `ss-hotpath`: not touched.
 - [x] Relevant checks identified for the maintainer (listed in `spec.md` Tests).
-- [ ] `python scripts/sanitize-commit.py`: **not run.** doc/help changed, but the maintainer's own
-  files were dirty in the tree, and the script rewrites the whole tree.
+- [x] `python scripts/sanitize-commit.py`: run before the first push, exit 0. It regenerated
+  `app/rcc/ai/search_index.json`, and exposed that `code-verify.py` read a `core/` directory inside
+  `lib/` as first-party; `_is_first_party()` now rules out everything under `lib/`.
 - [x] Diff is *what was asked, and only that*.
 - [ ] `spec.md` status set to `done`. Stays `in-progress` until the first build.
 

@@ -106,7 +106,7 @@
       "ref": "ba34dc113024d373cdfdacf4eeb36b93b9b8d4d7",
       "asserted_in": "lib/qt-cansub/CMakeLists.txt (CANSUB_DATEVER) and lib/CMakeLists.txt (target_link_cansub_plugin)",
       "vendored": "source tree at the release tag, minus CLAUDE.md, containers/, the vcpkg manifests and the dotfiles; carries its own copy of qmdnsengine 0.2.1 under thirdparty/",
-      "patches": "One, in lib/qt-cansub/CMakeLists.txt: -Wl,-dead_strip instead of -Wl,--gc-sections when linking on Apple, whose linker rejects the latter. To be sent upstream; drop it when a release carries it.",
+      "patches": "Two, both to be sent upstream and dropped when a release carries them. (1) lib/qt-cansub/CMakeLists.txt: -Wl,-dead_strip instead of -Wl,--gc-sections when linking on Apple, whose linker rejects the latter. (2) lib/qt-cansub/src/Core/CANsub.cxx: inside keyName() and setConfigurationParameter() the user keys expand to plain ints, because clang refuses UserKey + 2 and above cast to QCanBusDevice::ConfigurationKey as a case label (the enum's valid range ends at 31); MSVC and GCC accept it, clang-cl 22 does not (CI run 46880862088).",
       "note": "Built by its own configure through ExternalProject, never add_subdirectory (spec 0130). Bump together with lib/c-cpp-sdk-cansub: upstream pins the two to the same tag."
     },
     {
