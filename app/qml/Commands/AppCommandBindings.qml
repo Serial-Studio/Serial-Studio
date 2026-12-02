@@ -316,24 +316,24 @@ QtObject {
   component DriverCommand: QtObject {
     required property int bus
     required property bool allowed
-    readonly property bool enabled: allowed
+    readonly property bool enabled: allowed && bus >= 0
     readonly property bool checked: Cpp_IO_Manager.busType === bus
-    function run() { Cpp_IO_Manager.busType = bus }
+    function run() { if (bus >= 0) Cpp_IO_Manager.busType = bus }
   }
 
   readonly property QtObject cmdDriverUart: DriverCommand { bus: SerialStudio.UART; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverAudio: DriverCommand { bus: SerialStudio.Audio; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverUsb: DriverCommand { bus: SerialStudio.RawUsb; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverAudio: DriverCommand { bus: SerialStudio.Audio ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverUsb: DriverCommand { bus: SerialStudio.RawUsb ?? -1; allowed: root.driverSelectionEnabled }
   readonly property QtObject cmdDriverNetwork: DriverCommand { bus: SerialStudio.Network; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverModbus: DriverCommand { bus: SerialStudio.ModBus; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverHid: DriverCommand { bus: SerialStudio.HidDevice; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverModbus: DriverCommand { bus: SerialStudio.ModBus ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverHid: DriverCommand { bus: SerialStudio.HidDevice ?? -1; allowed: root.driverSelectionEnabled }
   readonly property QtObject cmdDriverBluetooth: DriverCommand { bus: SerialStudio.BluetoothLE; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverCanbus: DriverCommand { bus: SerialStudio.CanBus; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverProcess: DriverCommand { bus: SerialStudio.Process; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverOpcUa: DriverCommand { bus: SerialStudio.OpcUa; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverS7: DriverCommand { bus: SerialStudio.S7; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverEthernetIp: DriverCommand { bus: SerialStudio.EthernetIp; allowed: root.driverSelectionEnabled }
-  readonly property QtObject cmdDriverIec104: DriverCommand { bus: SerialStudio.Iec104; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverCanbus: DriverCommand { bus: SerialStudio.CanBus ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverProcess: DriverCommand { bus: SerialStudio.Process ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverOpcUa: DriverCommand { bus: SerialStudio.OpcUa ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverS7: DriverCommand { bus: SerialStudio.S7 ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverEthernetIp: DriverCommand { bus: SerialStudio.EthernetIp ?? -1; allowed: root.driverSelectionEnabled }
+  readonly property QtObject cmdDriverIec104: DriverCommand { bus: SerialStudio.Iec104 ?? -1; allowed: root.driverSelectionEnabled }
 
   //
   // Aural alerts (spec 0087): the ISA-18.1 operator actions on the root-owned annunciator.
