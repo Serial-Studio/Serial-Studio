@@ -240,8 +240,8 @@ Console::Handler::Handler(Core::Bus::MessageBus& bus, IO::ConnectionManager& con
 
     m_annotations->commitPending();
 #ifdef BUILD_COMMERCIAL
-    auto* monitor = static_cast<BusMonitor*>(m_busMonitor);
-    monitor->commitPending(monitor->toMs(std::chrono::steady_clock::now()));
+    auto* bus = static_cast<BusMonitor*>(m_busMonitor);
+    bus->commitPending(bus->toMs(std::chrono::steady_clock::now()));
 #endif
   });
 
