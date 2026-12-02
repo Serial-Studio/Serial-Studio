@@ -52,6 +52,8 @@ namespace SelfTest {
 static const char* const kQmlRoot            = ":/serial-studio.com";
 static const char* const kActionIconProvider = "actionicon";
 static const char* const kRequiredProperty   = "Required property";
+static const char* const kConnectionsHandler = "QML Connections: Detected function";
+static const char* const kUndefinedRead      = "TypeError: Cannot read property";
 
 //---------------------------------------------------------------------------------------------------
 // Types
@@ -62,8 +64,9 @@ static const char* const kRequiredProperty   = "Required property";
  *        file first, because a file whose root declares required properties cannot be created
  *        standalone and every warning below it follows from that; the rest sort into the three
  *        buckets the report distinguishes: a name nobody defines (a failure), a name that is an
- *        `id` of an enclosing file (expected when a fragment is created standalone), and
- *        everything else (printed once per distinct location).
+ *        `id` of an enclosing file (expected when a fragment is created standalone, together with
+ *        what that failed read leaves behind in the same file), and everything else (printed once
+ *        per distinct location).
  */
 struct WarningTally {
   QList<QQmlError> staged;
@@ -223,15 +226,50 @@ static void ensureActionIconProvider(QQmlEngine& engine)
 }
 
 /**
- * @brief Files one engine warning into @p tally, collapsing repeats of the same location.
+ * @brief True when any of @p errors is a failed read of an `id` an enclosing file declares.
  */
-static void classifyWarning(const QQmlError& error, const QStringList& ids, WarningTally& tally)
+[[nodiscard]] static bool readsOuterId(const QList<QQmlError>& errors, const QStringList& ids)
+{
+  SS_ASSERT(errors.size() >= 0, return false);
+  SS_ASSERT_LOG(!ids.isEmpty());
+
+  return std::any_of(errors.begin(), errors.end(), [&ids](const QQmlError& error) {
+    const QString name = unresolvedName(error.description());
+    return !name.isEmpty() && ids.contains(name);
+  });
+}
+
+/**
+ * @brief True when @p description is what a failed read of an enclosing file's id leaves behind:
+ *        a Connections whose unresolved target fell back to its parent, or a read through the
+ *        value that never arrived.
+ */
+[[nodiscard]] static bool followsOuterIdRead(const QString& description)
+{
+  SS_ASSERT(!description.isEmpty(), return false);
+  SS_ASSERT_LOG(kConnectionsHandler != nullptr && kUndefinedRead != nullptr);
+
+  return description.contains(QLatin1String(kConnectionsHandler))
+      || description.contains(QLatin1String(kUndefinedRead));
+}
+
+/**
+ * @brief Files one engine warning into @p tally, collapsing repeats of the same location; in a
+ *        @p fragment (a file that failed to read an enclosing file's id) the follow-on warnings
+ *        count with that read instead of printing as findings.
+ */
+static void classifyWarning(const QQmlError& error,
+                            const QStringList& ids,
+                            bool fragment,
+                            WarningTally& tally)
 {
   SS_ASSERT(tally.total >= 0, return);
 
   ++tally.total;
-  const QString name = unresolvedName(error.description());
-  if (!name.isEmpty() && ids.contains(name)) {
+  const QString name   = unresolvedName(error.description());
+  const bool outer_id  = !name.isEmpty() && ids.contains(name);
+  const bool follow_on = fragment && name.isEmpty() && followsOuterIdRead(error.description());
+  if (outer_id || follow_on) {
     ++tally.outer_id_references;
     return;
   }
@@ -278,11 +316,12 @@ static void settleFile(const QList<QQmlError>& errors, const QStringList& ids, W
     return;
   }
 
+  const bool fragment = readsOuterId(tally.staged, ids) || readsOuterId(errors, ids);
   for (const auto& error : tally.staged)
-    classifyWarning(error, ids, tally);
+    classifyWarning(error, ids, fragment, tally);
 
   for (const auto& error : errors)
-    classifyWarning(error, ids, tally);
+    classifyWarning(error, ids, fragment, tally);
 
   tally.staged.clear();
 }
@@ -329,8 +368,8 @@ static void reportTally(const WarningTally& tally, qsizetype files, SuiteResult&
     qWarning().noquote() << "[selftest] qml warning:" << line;
 
   qInfo().noquote() << QStringLiteral("[selftest] qml: %1 files (%2 need required properties), "
-                                      "%3 warnings (%4 distinct, %5 unresolved names, %6 reads "
-                                      "of an enclosing file's id)")
+                                      "%3 warnings (%4 distinct, %5 unresolved names, %6 from "
+                                      "reads of an enclosing file's id)")
                          .arg(files)
                          .arg(tally.required_property_files)
                          .arg(tally.total)
