@@ -978,6 +978,54 @@ cryptography and X.509 certificate handling behind the OPC UA security
 policies. The bundled copy is unmodified upstream source with the test,
 program and documentation trees removed; it lives in `lib/mbedtls`.
 
+## CSS Electronics CANsub plugin
+
+Copyright (c) 2026 CSS Electronics
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Sources: [https://github.com/CSS-Electronics/qt-cansub](https://github.com/CSS-Electronics/qt-cansub)
+and [https://github.com/CSS-Electronics/c-cpp-sdk-cansub](https://github.com/CSS-Electronics/c-cpp-sdk-cansub)
+
+Serial Studio Pro ships the qt-cansub Qt CAN bus plugin, release 2026-11-09, as
+a separate plugin file in the `canbus` plugin folder. It is built from the
+sources in `lib/qt-cansub` and `lib/c-cpp-sdk-cansub` of the Serial Studio
+repository, with one build-file change recorded in `lib/VERSIONS.json`. The GPL
+edition does not contain it. The plugin links the following third-party code
+statically, and the complete notices ship with each package as
+`THIRD_PARTY_NOTICES.md` in the `licenses/CANsub` folder:
+
+- QMdnsEngine 0.2.1, Copyright (c) 2018 Nathan Osman, under the MIT License
+  (the text above).
+- Mbed TLS 4.2.0, Copyright The Mbed TLS Contributors, used under the Apache
+  License, Version 2.0. This copy is separate from the Mbed TLS 3.6.7 described
+  above.
+- A subset of Zephyr 4.5.0, Copyright The Zephyr Project Contributors, under
+  the Apache License, Version 2.0.
+- picohttpparser 1.5, Copyright (c) 2009-2014 Kazuho Oku, Tokuhiro Matsuno,
+  Daisuke Murase, Shigeo Mitsunari, used under the MIT License (the text
+  above).
+
+You may obtain a copy of the Apache License, Version 2.0 at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
 ## libplctag
 
 Copyright (C) libplctag contributors.

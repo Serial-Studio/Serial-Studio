@@ -424,6 +424,15 @@ distinct warning is printed once as a finding. CI runs it in the Linux build job
 Pro-only `Cpp_*` global reached from a `.qml` the GPL build compiles is a `ReferenceError` there
 and nowhere else, which is why the Historian explorer files live in the `BUILD_COMMERCIAL` list.
 
+The pre-root registry holds **`smoke`** and, in a build that bundles the CANsub plugin (spec 0130),
+**`plugins`** (`--headless --selftest-suite plugins`): it finds the `CANsub` CAN bus plugin in
+the `canbus` folder of a Qt library path (the folders `QCanBus` searches), loads it and creates a
+device through it. Reading the metadata proves only that the file is there, so a module with a
+missing dependency or the wrong architecture passes that and fails at the load. No connection is opened and no hardware is needed. The suite is not registered
+in a build without the plugin (GPL, CMake older than 3.30, `SS_ENABLE_CANSUB=OFF`), so naming it
+there fails as an unknown suite. CI runs it on the shipped artifacts in `ci.yml` and on every leg
+of `test-suite.yml`.
+
 Distinct from the licensing self-tests (`--selftest-offline-license`, `--validate-guards`).
 
 ## Running across multiple categories

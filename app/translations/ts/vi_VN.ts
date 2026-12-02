@@ -6689,22 +6689,22 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Giá Trị</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Tạm Dừng</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Tiếp Tục</translation>
     </message>
     <message>
-        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
+        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <source>Awaiting data…</source>
         <translation>Đang chờ dữ liệu…</translation>
     </message>
@@ -8095,8 +8095,8 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
         <translation>Volt, Ampe, v.v.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <source>Automatic</source>
         <translation>Tự Động</translation>
     </message>
@@ -13592,58 +13592,58 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <translation>Lỗi khi cấu hình dịch vụ BLE</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="910"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="916"/>
         <source>Operation error</source>
         <translation>Lỗi thao tác</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="913"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="919"/>
         <source>Characteristic write error</source>
         <translation>Lỗi ghi đặc tính</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="916"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="922"/>
         <source>Descriptor write error</source>
         <translation>Lỗi ghi bộ mô tả</translation>
     </message>
     <message>
         <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="370"/>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="919"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="925"/>
         <source>Unknown error</source>
         <translation>Lỗi không xác định</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="924"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="930"/>
         <source>Characteristic read error</source>
         <translation>Lỗi đọc đặc tính</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="927"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="933"/>
         <source>Descriptor read error</source>
         <translation>Lỗi đọc bộ mô tả</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="935"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="941"/>
         <source>BLE service error during connect</source>
         <translation>Lỗi dịch vụ BLE trong quá trình kết nối</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1187"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1193"/>
         <source>BLE Device</source>
         <translation>Thiết Bị BLE</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1195"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1201"/>
         <source>Service</source>
         <translation>Dịch Vụ</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1202"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1208"/>
         <source>Notify Characteristic</source>
         <translation>Đặc Tính Thông Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1209"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1215"/>
         <source>Characteristic</source>
         <translation>Đặc Tính</translation>
     </message>
@@ -13651,35 +13651,35 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
 <context>
     <name>IO::Drivers::CANBus</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="371"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="376"/>
         <source>CAN Device Creation Failed</source>
         <translation>Tạo Thiết Bị CAN Thất Bại</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="373"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="378"/>
         <source>Unable to create CAN bus device. Check your hardware and drivers.</source>
         <translation>Không thể tạo thiết bị CAN bus. Kiểm tra phần cứng và trình điều khiển.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="403"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
         <source>CAN Connection Failed</source>
         <translation>Kết Nối CAN Thất Bại</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="401"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="407"/>
         <source>Unable to connect to CAN bus device. Check your hardware connection and settings.</source>
         <translation>Không thể kết nối với thiết bị CAN bus. Kiểm tra kết nối phần cứng và cài đặt.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="418"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="423"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="428"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="432"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="429"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="434"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="438"/>
         <source>CAN Bus Not Available</source>
         <translation>Magistrala CAN Không Khả Dụng</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="419"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="425"/>
         <source>No CAN bus plugins found on this system.
 
 On Linux, ensure SocketCAN kernel modules are loaded.</source>
@@ -13688,7 +13688,7 @@ On Linux, ensure SocketCAN kernel modules are loaded.</source>
 Trên Linux, đảm bảo các module kernel SOCKETCAN đã được tải.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="430"/>
         <source>No CAN bus plugins found on this system.
 
 On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
@@ -13697,7 +13697,7 @@ On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
 Trên Windows, cài đặt driver phần cứng CAN (PEAK, VECTOR, v.v.).</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="429"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="435"/>
         <source>No CAN bus plugins found on this system.
 
 CAN bus support on macOS is limited and may require third-party hardware drivers.</source>
@@ -13706,98 +13706,103 @@ CAN bus support on macOS is limited and may require third-party hardware drivers
 Hỗ trợ magistrala CAN trên macOS bị hạn chế và có thể yêu cầu driver phần cứng của bên thứ ba.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="433"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="439"/>
         <source>No CAN bus plugins are available on this platform.</source>
         <translation>Không có plugin magistrala CAN nào khả dụng trên nền tảng này.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="444"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="450"/>
         <source>Invalid CAN Configuration</source>
         <translation>Cấu Hình CAN Không Hợp Lệ</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="445"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="451"/>
         <source>The CAN bus configuration is incomplete. Select a valid plugin and interface.</source>
         <translation>Cấu hình magistrala CAN chưa đầy đủ. Chọn một plugin và giao diện hợp lệ.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="451"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="457"/>
         <source>Invalid Selection</source>
         <translation>Lựa Chọn Không Hợp Lệ</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="452"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="458"/>
         <source>The selected plugin or interface is no longer available. Refresh the lists and try again.</source>
         <translation>Plugin hoặc giao diện đã chọn không còn khả dụng. Làm mới danh sách và thử lại.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="459"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="465"/>
         <source>No Devices Available</source>
         <translation>Không Có Thiết Bị Khả Dụng</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="460"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="466"/>
         <source>The plugin or interface list is empty. Refresh the lists and ensure your CAN hardware is connected.</source>
         <translation>Danh sách plugin hoặc giao diện trống. Làm mới danh sách và đảm bảo phần cứng CAN đã được kết nối.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1007"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1016"/>
         <source>Error code: %1</source>
         <translation>Mã lỗi: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1015"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1024"/>
         <source>CAN Bus Communication Error</source>
         <translation>Lỗi Truyền Thông CAN Bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1054"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1063"/>
         <source>Connect a %1 adapter, then refresh</source>
         <translation>Kết nối bộ chuyển đổi %1, sau đó làm mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1058"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1066"/>
+        <source>Connect a CANsub via USB or Ethernet, then refresh</source>
+        <translation>Kết nối CANsub qua USB hoặc Ethernet, sau đó làm tươi</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1070"/>
         <source>Load SocketCAN kernel modules first</source>
         <translation>Tải các module kernel SOCKETCAN trước</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1061"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1073"/>
         <source>Set up a virtual CAN interface first</source>
         <translation>Thiết lập giao diện CAN ảo trước</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1063"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1083"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1075"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1095"/>
         <source>No interfaces found for %1</source>
         <translation>Không tìm thấy giao diện nào cho %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1067"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1079"/>
         <source>Install &lt;a href='https://www.peak-system.com/Drivers.523.0.html?&amp;L=1'&gt;PEAK CAN drivers&lt;/a&gt;</source>
         <translation>Cài đặt &lt;a href='https://www.PEAK-system.com/Drivers.523.0.html?&amp;L=1'&gt;trình điều khiển PEAK CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1071"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1083"/>
         <source>Install &lt;a href='https://www.vector.com/us/en/products/products-a-z/libraries-drivers/'&gt;Vector CAN drivers&lt;/a&gt;</source>
         <translation>Cài đặt &lt;a href='https://www.VECTOR.com/us/en/products/products-a-z/libraries-drivers/'&gt;trình điều khiển VECTOR CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1075"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1087"/>
         <source>Install &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;SysTec CAN drivers&lt;/a&gt;</source>
         <translation>Cài đặt &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;trình điều khiển CAN SysTec&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1078"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1090"/>
         <source>Install %1 drivers</source>
         <translation>Cài đặt trình điều khiển %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1081"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1093"/>
         <source>Install %1 drivers for macOS</source>
         <translation>Cài đặt trình điều khiển %1 cho macOS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1095"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1107"/>
         <source>
 
 If the interface is down, bring it up first:
@@ -13808,47 +13813,47 @@ sudo ip link set %1 up type can bitrate %2
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1121"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1133"/>
         <source>No CAN driver selected</source>
         <translation>Chưa chọn trình điều khiển CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1231"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1243"/>
         <source>Plugin</source>
         <translation>Plugin</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1239"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1251"/>
         <source>Interface</source>
         <translation>Giao Diện</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1247"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1259"/>
         <source>Bitrate</source>
         <translation>Tốc Độ Bit</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1256"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1268"/>
         <source>CAN FD</source>
         <translation>CAN FD</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1263"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1275"/>
         <source>Data Bitrate</source>
         <translation>Tốc Độ Bit Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1273"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1285"/>
         <source>Loopback</source>
         <translation>Loopback</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1280"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1292"/>
         <source>Listen-Only</source>
         <translation>Chỉ Lắng Nghe</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1287"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1299"/>
         <source>Multi-Frame Reassembly</source>
         <translation>Ghép Nối Lại Đa Khung</translation>
     </message>
@@ -15921,17 +15926,17 @@ Check that your user is in the 'plugdev' group or that a udev rule grants access
 <context>
     <name>IO::Drivers::SlcanBackend</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp" line="172"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp" line="174"/>
         <source>The bitrate %1 bps is not a standard slcan rate.</source>
         <translation>Tốc độ bit %1 bps không phải là tốc độ slcan chuẩn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp" line="244"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp" line="246"/>
         <source>slcan adapter is not open for writing.</source>
         <translation>Bộ chuyển đổi slcan chưa mở để ghi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp" line="282"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp" line="284"/>
         <source>CAN bus error reported by the slcan adapter.</source>
         <translation>Lỗi CAN bus được báo cáo bởi bộ chuyển đổi slcan.</translation>
     </message>
@@ -17481,37 +17486,37 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
 <context>
     <name>Licensing::OfflineLicense</name>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="188"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="186"/>
         <source>Remove the offline license from this device?</source>
         <translation>Xóa giấy phép ngoại tuyến khỏi thiết bị này?</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="189"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="187"/>
         <source>This does not free your license seat, because deactivations cannot be verified on offline devices. You can reactivate this device with the same license file as long as its machine ID does not change.</source>
         <translation>Điều này không giải phóng chỗ sử dụng giấy phép của bạn, vì việc hủy kích hoạt không thể xác minh trên thiết bị ngoại tuyến. Bạn có thể kích hoạt lại thiết bị này bằng cùng tệp giấy phép miễn là ID máy không thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="193"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="191"/>
         <source>Offline Activation</source>
         <translation>Kích Hoạt Ngoại Tuyến</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="215"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="213"/>
         <source>Could not open the certificate file.</source>
         <translation>Không thể mở tệp chứng chỉ.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="222"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="220"/>
         <source>The certificate file is too large to be valid.</source>
         <translation>Tệp chứng chỉ quá lớn để hợp lệ.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="249"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="247"/>
         <source>Could not write the device file.</source>
         <translation>Không thể ghi tệp thiết bị.</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/OfflineLicense.cpp" line="287"/>
+        <location filename="../../src/Licensing/OfflineLicense.cpp" line="285"/>
         <source>The stored certificate could not be decrypted on this machine.</source>
         <translation>Không thể giải mã chứng chỉ đã lưu trên máy này.</translation>
     </message>
@@ -18584,6 +18589,106 @@ Cảm ơn bạn đã hỗ trợ Serial Studio!</translation>
         <source> spaces</source>
         <translation>khoảng trắng</translation>
     </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/browser/mainwindow.cpp" line="49"/>
+        <source>mDNS Browser</source>
+        <translation>Trình Duyệt mDNS</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/browser/mainwindow.cpp" line="52"/>
+        <source>_http._tcp.local.</source>
+        <translation>_http._tcp.local.</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/browser/mainwindow.cpp" line="53"/>
+        <source>Browse</source>
+        <translation>Duyệt</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/browser/mainwindow.cpp" line="64"/>
+        <source>Any</source>
+        <translation>Bất Kỳ</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/browser/mainwindow.cpp" line="130"/>
+        <source>Key</source>
+        <translation>Khóa</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/browser/mainwindow.cpp" line="130"/>
+        <source>Value</source>
+        <translation>Giá Trị</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="44"/>
+        <source>Test Service</source>
+        <translation>Dịch Vụ Kiểm Tra</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="45"/>
+        <source>_test._tcp.local.</source>
+        <translation>_test._tcp.local.</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="48"/>
+        <source>Show queries</source>
+        <translation>Hiển Thị Truy Vấn</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="49"/>
+        <source>Initializing application</source>
+        <translation>Khởi Tạo Ứng Dụng</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="51"/>
+        <source>mDNS Provider</source>
+        <translation>Nhà Cung Cấp mDNS</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="69"/>
+        <source>Service name:</source>
+        <translation>Tên Dịch Vụ</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="71"/>
+        <source>Service type:</source>
+        <translation>Loại Dịch Vụ</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="73"/>
+        <source>Service port:</source>
+        <translation>Cổng Dịch Vụ</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="95"/>
+        <source>Destroying provider</source>
+        <translation>Đang Hủy Nhà Cung Cấp</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="99"/>
+        <source>Creating provider</source>
+        <translation>Đang Tạo Nhà Cung Cấp</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="112"/>
+        <source>Hostname changed to %1</source>
+        <translation>Tên Máy Chủ Đã Thay Đổi Thành %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="123"/>
+        <source>[%1] %2</source>
+        <translation>[%1] %2</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="132"/>
+        <source>Stop</source>
+        <translation>Dừng</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/qt-cansub/thirdparty/qmdnsengine/examples/provider/mainwindow.cpp" line="132"/>
+        <source>Start</source>
+        <translation>Bắt Đầu</translation>
+    </message>
 </context>
 <context>
     <name>MarkdownWebView</name>
@@ -19456,8 +19561,8 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Không thể tạo cấu trúc thư mục bundle .app.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Trình ghi lối tắt Windows không khả dụng trên nền tảng này.</translation>
     </message>
@@ -19488,8 +19593,8 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Lưu tệp .lnk thất bại (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Trình tạo lối tắt macOS không khả dụng trên nền tảng này.</translation>
     </message>
@@ -20196,39 +20301,39 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <source>Bytes per value</source>
         <translation>Số byte trên mỗi giá trị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Số byte được kết hợp thành mỗi giá trị kênh.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Thứ Tự Byte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Thứ tự byte được sử dụng khi kết hợp các giá trị nhiều byte.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <source>Signed values</source>
         <translation>Giá trị có dấu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Diễn giải mỗi giá trị dưới dạng số có dấu bù hai.</translation>
     </message>
@@ -20243,9 +20348,9 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Các mục tag:index phân tách bằng dấu phẩy, ví dụ 1:0,2:1,3:2. Thẻ có thể là số thập phân hoặc số hex có tiền tố 0x.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Xác thực checksum</translation>
     </message>
@@ -20531,8 +20636,8 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Tên tham số phân tách bằng dấu phẩy. Vị trí của mỗi khóa xác định chỉ số kênh của nó.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <source>Fields (in channel order)</source>
         <translation>Trường (theo thứ tự kênh)</translation>
     </message>
@@ -22575,8 +22680,8 @@ Tải lại tệp?</translation>
         <translation>Bạn có muốn xóa widget đầu ra "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Hành động này không thể hoàn tác. Bạn có muốn tiếp tục không?</translation>
     </message>
@@ -22903,17 +23008,17 @@ Tải lại tệp?</translation>
         <translation>Hồ Sơ Không Gian Làm Việc Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Tên:</translation>
     </message>
@@ -23124,15 +23229,15 @@ Tải lại tệp?</translation>
         <translation>Thay Đổi Làn Luồng</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <source>New Workspace</source>
         <translation>Không Gian Làm Việc Mới</translation>
     </message>
@@ -23248,15 +23353,15 @@ Tải lại tệp?</translation>
         <translation>Di Chuyển Bảng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <source>New Variables Table</source>
         <translation>Bảng Biến Mới</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Bảng Biến</translation>
     </message>
@@ -23710,22 +23815,22 @@ Tải lại tệp?</translation>
         <translation>Thời Gian: −%1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1057"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1063"/>
         <source>Invalid Bluetooth adapter!</source>
         <translation>Bộ chuyển đổi Bluetooth không hợp lệ!</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1060"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
         <source>Unsuported platform or operating system</source>
         <translation>Nền tảng hoặc hệ điều hành không được hỗ trợ</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1063"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1069"/>
         <source>Unsupported discovery method</source>
         <translation>Phương thức khám phá không được hỗ trợ</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1066"/>
+        <location filename="../../../core/Devices/IO/Drivers/BluetoothLE.cpp" line="1072"/>
         <source>General I/O error</source>
         <translation>Lỗi I/O chung</translation>
     </message>
@@ -23765,34 +23870,34 @@ Tải lại tệp?</translation>
         <translation>Dùng Thử Đã Hết Hạn</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="380"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="376"/>
         <source>Network error</source>
         <translation>Lỗi mạng</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="383"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="401"/>
-        <location filename="../../src/Licensing/Trial.cpp" line="422"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="379"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="397"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="418"/>
         <source>Trial Activation Error</source>
         <translation>Lỗi Kích Hoạt Dùng Thử</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="398"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="394"/>
         <source>Invalid server response</source>
         <translation>Phản hồi máy chủ không hợp lệ</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="399"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="395"/>
         <source>The server returned malformed data: %1</source>
         <translation>Máy chủ trả về dữ liệu không đúng định dạng: %1</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="419"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="415"/>
         <source>Unexpected server response</source>
         <translation>Phản hồi không mong đợi từ máy chủ</translation>
     </message>
     <message>
-        <location filename="../../src/Licensing/Trial.cpp" line="420"/>
+        <location filename="../../src/Licensing/Trial.cpp" line="416"/>
         <source>The server response is missing required fields.</source>
         <translation>Phản hồi từ máy chủ thiếu các trường bắt buộc.</translation>
     </message>
@@ -23806,8 +23911,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <source>Frame Parser Disabled</source>
         <translation>Bộ Phân Tích Frame Đã Tắt</translation>
     </message>
@@ -23873,8 +23978,8 @@ Serial Studio có thể viết lại các toán tử không được hỗ trợ 
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <source>Missing Parse Function</source>
         <translation>Thiếu Hàm Parse</translation>
     </message>
@@ -23890,8 +23995,8 @@ Vui lòng đảm bảo mã của bạn bao gồm:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <source>Parse Function Runtime Error</source>
         <translation>Lỗi Runtime Hàm Parse</translation>
     </message>
@@ -29484,112 +29589,112 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="191"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="190"/>
         <source>Welcome to %1!</source>
         <translation>Chào Mừng Đến %1!</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="202"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="201"/>
         <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
         <translation>Serial Studio là một công cụ trực quan hóa thời gian thực mạnh mẽ, được xây dựng cho các kỹ sư, sinh viên và những người sáng tạo.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="213"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="212"/>
         <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
         <translation>Bạn có thể bắt đầu bản dùng thử 14 ngày đầy đủ chức năng, kích hoạt nó bằng khóa giấy phép của mình, hoặc tải xuống và biên dịch mã nguồn GPLv3 của riêng bạn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="223"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="410"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="222"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="409"/>
         <source>Buying Pro supports the author directly and helps fund future development.</source>
         <translation>Mua Pro hỗ trợ tác giả trực tiếp và giúp tài trợ cho sự phát triển trong tương lai.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="231"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="418"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="230"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="417"/>
         <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
         <translation>Xây dựng phiên bản GPLv3 của riêng bạn giúp phát triển cộng đồng và khuyến khích các đóng góp kỹ thuật.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="253"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="463"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="252"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="462"/>
         <source>Please wait…</source>
         <translation>Vui lòng đợi…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="289"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="288"/>
         <source>%1 days remaining in your trial.</source>
         <translation>Còn %1 ngày trong dùng thử của bạn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="299"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="298"/>
         <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
         <translation>Hiện bạn đang sử dụng dùng thử đầy đủ tính năng của %1 Pro. Nó có hiệu lực trong 14 ngày sử dụng cá nhân, không thương mại.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="310"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="309"/>
         <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
         <translation>Nâng cấp lên gói trả phí để tiếp tục sử dụng Serial Studio Pro.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="318"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="317"/>
         <source>Or, compile the GPLv3 source code to use it for free.</source>
         <translation>Hoặc biên dịch mã nguồn GPLv3 để sử dụng miễn phí.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="326"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="325"/>
         <source>To see available subscription plans, click "Upgrade Now" below.</source>
         <translation>Để xem các gói đăng ký có sẵn, nhấp vào "Nâng Cấp Ngay" bên dưới.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="349"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="348"/>
         <source>Don't nag me about the trial.
 I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
         <translation>Đừng nhắc tôi về dùng thử.
 Tôi hiểu rằng khi nó kết thúc, tôi sẽ cần mua giấy phép hoặc xây dựng phiên bản GPLv3.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="380"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="379"/>
         <source>Your %1 trial has expired.</source>
         <translation>Dùng thử %1 của bạn đã hết hạn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="390"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="389"/>
         <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
         <translation>Thời gian dùng thử của bạn đã kết thúc. Để tiếp tục sử dụng %1 với tất cả tính năng Pro, vui lòng nâng cấp lên gói trả phí.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="401"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="400"/>
         <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
         <translation>Nếu bạn muốn, bạn cũng có thể biên dịch phiên bản mã nguồn mở theo giấy phép GPLv3.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="429"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="428"/>
         <source>Thank you for trying %1!</source>
         <translation>Cảm ơn bạn đã dùng thử %1!</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="508"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="507"/>
         <source>Upgrade Now</source>
         <translation>Nâng Cấp Ngay</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="518"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="517"/>
         <source>Activate</source>
         <translation>Kích Hoạt</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
         <source>Open in Limited Mode</source>
         <translation>Mở ở Chế Độ Hạn Chế</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
         <source>Continue</source>
         <translation>Tiếp Tục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="536"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
         <source>Start Trial</source>
         <translation>Bắt Đầu Dùng Thử</translation>
     </message>

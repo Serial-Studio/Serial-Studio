@@ -550,6 +550,164 @@ function(target_link_libusb TARGET)
 endfunction()
 
 #---------------------------------------------------------------------------------------------------
+# CSS Electronics CANsub plugin (Pro edition only, spec 0130)
+#---------------------------------------------------------------------------------------------------
+#
+# qt-cansub is the Qt CAN bus plugin (key "CANsub") for the CSS Electronics CANsub interfaces;
+# c-cpp-sdk-cansub is the C library it links statically. Both are vendored at upstream release
+# 2026-11-09 (lib/VERSIONS.json).
+#
+# It is a SEPARATE module built by a SEPARATE configure, and both halves are load-bearing:
+#   - The SDK embeds Mbed TLS 4.2.0, and the application links Mbed TLS 3.6.7 for OPC UA. The two
+#     share 290 public function names, so the plugin can never be linked into the executable.
+#   - The SDK's build defines targets named mbedtls / mbedx509 and force-writes MBEDTLS_CONFIG_FILE
+#     into the cache. Inside this configure that collides with lib/mbedtls, and on a second
+#     configure it would rebuild OPC UA's TLS with the CANsub minimal configuration.
+#
+# ExternalProject gives upstream's own CMakeLists its own cache and target namespace, so a version
+# bump stays a tree swap. The cost is that the application's hardening, LTO and PGO flags do not
+# reach the plugin.
+#
+# The plugin is skipped, with a status line and no error, when:
+#   - CMake is older than 3.30 (upstream's floor; the repository's own stays 3.20)
+#   - the generator is multi-config (upstream accepts only CMAKE_BUILD_TYPE Debug or Release, and
+#     a Release plugin does not load into a Debug Qt on Windows)
+#
+# Defined unconditionally, like target_link_libusb(). It must be called from the directory that
+# owns <TARGET>, after find_package(Qt6): the Qt prefix is read from Qt6_DIR. Where it goes:
+#   Windows : <exe dir>/canbus for build-tree runs, plugins/canbus in the install tree
+#   macOS   : Contents/PlugIns/canbus, placed before macdeployqt runs
+#   Linux   : <exe dir>/canbus; scripts/ci/linux-create-appdir.sh copies it into the AppDir
+# SS_HAVE_CANSUB_PLUGIN tells the self-test (app/src/SelfTest) that a load check is owed.
+#
+#---------------------------------------------------------------------------------------------------
+
+option(SS_ENABLE_CANSUB "Build and bundle the CSS Electronics CANsub CAN bus plugin (Pro)" ON)
+
+function(target_link_cansub_plugin TARGET)
+  if(NOT BUILD_COMMERCIAL OR NOT SS_ENABLE_CANSUB)
+    return()
+  endif()
+
+  if(CMAKE_VERSION VERSION_LESS 3.30)
+    message(STATUS "CANsub plugin skipped: its build needs CMake 3.30+ (this is ${CMAKE_VERSION})")
+    return()
+  endif()
+
+  get_property(_multi_config GLOBAL PROPERTY GENERATOR_IS_MULTI_CONFIG)
+  if(_multi_config)
+    message(STATUS "CANsub plugin skipped: multi-config generators are not supported")
+    return()
+  endif()
+
+  if(NOT Qt6_DIR)
+    message(STATUS "CANsub plugin skipped: Qt6_DIR is not set at the call site")
+    return()
+  endif()
+
+  set(_lib_dir "${CMAKE_CURRENT_FUNCTION_LIST_DIR}")
+  set(_src_dir "${_lib_dir}/qt-cansub")
+  set(_sdk_dir "${_lib_dir}/c-cpp-sdk-cansub")
+  set(_bin_dir "${CMAKE_BINARY_DIR}/lib/qt-cansub-build")
+  get_filename_component(_qt_prefix "${Qt6_DIR}/../../.." ABSOLUTE)
+
+  set(_build_type Release)
+  if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    set(_build_type Debug)
+  endif()
+
+  set(_plugin_name "${CMAKE_SHARED_MODULE_PREFIX}CANsub-Qt6${CMAKE_SHARED_MODULE_SUFFIX}")
+  set(_plugin_file "${_bin_dir}/plugins/canbus/${_plugin_name}")
+
+  set(_args
+    -DUSE_QT6:BOOL=ON
+    -DCMAKE_BUILD_TYPE:STRING=${_build_type}
+    -DCMAKE_PREFIX_PATH:PATH=${_qt_prefix}
+    -DCMAKE_C_COMPILER:FILEPATH=${CMAKE_C_COMPILER}
+    -DCMAKE_CXX_COMPILER:FILEPATH=${CMAKE_CXX_COMPILER}
+    -DFETCHCONTENT_SOURCE_DIR_CANSUB:PATH=${_sdk_dir}
+    -DFETCHCONTENT_FULLY_DISCONNECTED:BOOL=ON
+  )
+
+  if(CMAKE_MAKE_PROGRAM)
+    list(APPEND _args -DCMAKE_MAKE_PROGRAM:FILEPATH=${CMAKE_MAKE_PROGRAM})
+  endif()
+
+  # The host process has Qt loaded before it opens the plugin, so the module needs no path to the
+  # build machine's Qt; an absolute one would ship in the package (the issue #392 class). On macOS
+  # the one rpath it keeps is the bundle's own Frameworks directory.
+  if(UNIX)
+    list(APPEND _args -DCMAKE_SKIP_RPATH:BOOL=ON)
+  endif()
+
+  if(APPLE)
+    string(REPLACE ";" "|" _osx_archs "${CMAKE_OSX_ARCHITECTURES}")
+    list(APPEND _args
+      "-DCMAKE_MODULE_LINKER_FLAGS:STRING=-Wl,-rpath,@loader_path/../../Frameworks"
+    )
+    if(_osx_archs)
+      list(APPEND _args -DCMAKE_OSX_ARCHITECTURES:STRING=${_osx_archs})
+    endif()
+    if(CMAKE_OSX_DEPLOYMENT_TARGET)
+      list(APPEND _args -DCMAKE_OSX_DEPLOYMENT_TARGET:STRING=${CMAKE_OSX_DEPLOYMENT_TARGET})
+    endif()
+    if(CMAKE_OSX_SYSROOT)
+      list(APPEND _args -DCMAKE_OSX_SYSROOT:STRING=${CMAKE_OSX_SYSROOT})
+    endif()
+  endif()
+
+  include(ExternalProject)
+  ExternalProject_Add(ss_cansub_plugin
+    SOURCE_DIR        "${_src_dir}"
+    BINARY_DIR        "${_bin_dir}"
+    PREFIX            "${CMAKE_BINARY_DIR}/lib/qt-cansub-prefix"
+    LIST_SEPARATOR    "|"
+    CMAKE_ARGS        ${_args}
+    BUILD_BYPRODUCTS  "${_plugin_file}"
+    INSTALL_COMMAND   ""
+    EXCLUDE_FROM_ALL  TRUE
+  )
+
+  add_dependencies(${TARGET} ss_cansub_plugin)
+  target_compile_definitions(${TARGET} PRIVATE SS_HAVE_CANSUB_PLUGIN)
+
+  if(APPLE)
+    set(_run_dir "$<TARGET_BUNDLE_CONTENT_DIR:${TARGET}>/PlugIns/canbus")
+  else()
+    set(_run_dir "$<TARGET_FILE_DIR:${TARGET}>/canbus")
+  endif()
+
+  add_custom_command(TARGET ${TARGET} POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E make_directory "${_run_dir}"
+    COMMAND ${CMAKE_COMMAND} -E copy_if_different "${_plugin_file}" "${_run_dir}"
+    VERBATIM)
+
+  # A non-code file inside Contents/PlugIns breaks codesign, so the notices never sit beside the
+  # module on macOS.
+  include(GNUInstallDirs)
+  set(_notices
+    "${_src_dir}/THIRD_PARTY_NOTICES.md"
+    "${_src_dir}/LICENSE"
+  )
+  if(WIN32)
+    install(FILES "${_plugin_file}" DESTINATION plugins/canbus)
+    install(FILES ${_notices} DESTINATION licenses/CANsub)
+  elseif(APPLE)
+    add_custom_command(TARGET ${TARGET} POST_BUILD
+      COMMAND ${CMAKE_COMMAND} -E make_directory
+              "$<TARGET_BUNDLE_CONTENT_DIR:${TARGET}>/Resources/licenses/CANsub"
+      COMMAND ${CMAKE_COMMAND} -E copy_if_different ${_notices}
+              "$<TARGET_BUNDLE_CONTENT_DIR:${TARGET}>/Resources/licenses/CANsub"
+      VERBATIM)
+  else()
+    install(FILES "${_plugin_file}" DESTINATION ${CMAKE_INSTALL_BINDIR}/canbus)
+    install(FILES ${_notices} DESTINATION ${CMAKE_INSTALL_DATADIR}/licenses/CANsub)
+  endif()
+
+  message(STATUS "CANsub plugin configured (qt-cansub 2026-11-09, ${_build_type})")
+endfunction()
+
+#---------------------------------------------------------------------------------------------------
 # hidapi (Pro edition only)
 #---------------------------------------------------------------------------------------------------
 #

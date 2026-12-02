@@ -259,6 +259,39 @@ precedence = "override"
 SPDX-FileCopyrightText = "2006-2026 The Mbed TLS Contributors"
 SPDX-License-Identifier = "Apache-2.0"
 
+# The CANsub Qt plugin and its SDK (spec 0130), with the code each bundles. Later entries win, so
+# the two tree-wide MIT annotations come first and the bundled third-party trees refine them. The
+# SDK's Mbed TLS is taken under the Apache-2.0 arm, as lib/mbedtls is.
+[[annotations]]
+path = ["lib/qt-cansub/**", "lib/c-cpp-sdk-cansub/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CSS Electronics"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["lib/qt-cansub/thirdparty/qmdnsengine/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2018 Nathan Osman"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["lib/c-cpp-sdk-cansub/src/thirdparty/mbedtls-4.2.0/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2006-2026 The Mbed TLS Contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["lib/c-cpp-sdk-cansub/src/thirdparty/zephyr-4.5.0/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "The Zephyr Project Contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["lib/c-cpp-sdk-cansub/src/thirdparty/picohttpparser-1.5/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2009-2014 Kazuho Oku, Tokuhiro Matsuno, Daisuke Murase, Shigeo Mitsunari"
+SPDX-License-Identifier = "MIT"
+
 # libplctag (MPL-2.0) is FETCHED at configure time, never vendored, so the only file this
 # repository carries for it is the Serial-Studio-authored CMakeLists that assembles the build. Its
 # upstream sources land in the build tree and are declared by their own project; nothing here is

@@ -97,6 +97,27 @@
       "ref": null,
       "asserted_in": "lib/QSimpleUpdater/CMakeLists.txt (project VERSION)",
       "vendored": "full source tree, same author as this repository"
+    },
+    {
+      "path": "lib/qt-cansub",
+      "upstream": "CSS-Electronics/qt-cansub",
+      "url": "https://github.com/CSS-Electronics/qt-cansub",
+      "version": "2026-11-09",
+      "ref": "ba34dc113024d373cdfdacf4eeb36b93b9b8d4d7",
+      "asserted_in": "lib/qt-cansub/CMakeLists.txt (CANSUB_DATEVER) and lib/CMakeLists.txt (target_link_cansub_plugin)",
+      "vendored": "source tree at the release tag, minus CLAUDE.md, containers/, the vcpkg manifests and the dotfiles; carries its own copy of qmdnsengine 0.2.1 under thirdparty/",
+      "patches": "One, in lib/qt-cansub/CMakeLists.txt: -Wl,-dead_strip instead of -Wl,--gc-sections when linking on Apple, whose linker rejects the latter. To be sent upstream; drop it when a release carries it.",
+      "note": "Built by its own configure through ExternalProject, never add_subdirectory (spec 0130). Bump together with lib/c-cpp-sdk-cansub: upstream pins the two to the same tag."
+    },
+    {
+      "path": "lib/c-cpp-sdk-cansub",
+      "upstream": "CSS-Electronics/c-cpp-sdk-cansub",
+      "url": "https://github.com/CSS-Electronics/c-cpp-sdk-cansub",
+      "version": "2026-11-09",
+      "ref": "f9ba26fdf1e65d6d7444327e0a1c7432ee89631f",
+      "asserted_in": "lib/c-cpp-sdk-cansub/include/cansub/cansub_ffi.h (CANSUB_VERSION)",
+      "vendored": "source tree at the release tag, minus the CLAUDE.md files, docs/ and the dotfiles; bundles Mbed TLS 4.2.0, a Zephyr 4.5.0 subset and picohttpparser 1.5 under src/thirdparty/",
+      "note": "Its Mbed TLS 4.2.0 is unrelated to lib/mbedtls (3.6.7, OPC UA) and must never share a link or a CMake configure with it."
     }
   ]
 }

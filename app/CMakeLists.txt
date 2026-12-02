@@ -899,6 +899,8 @@ endif()
 #     - gRPC, protobuf: gRPC server (when ENABLE_GRPC=ON)
 #   Vendored (shared, deployed with the executable):
 #     - libusb: Raw USB driver (Pro only), kept replaceable for LGPL-2.1
+#   Vendored (separate Qt plugin, built by its own configure):
+#     - qt-cansub: CSS Electronics CANsub CAN bus plugin (Pro only, spec 0130)
 #   Bundled:
 #     - QCodeEditor: Syntax highlighting for DataModel/JavaScript editor
 #     - QSimpleUpdater: Auto-update framework (checks for new versions)
@@ -998,6 +1000,7 @@ target_link_open62541(${PROJECT_EXECUTABLE})
 target_link_libplctag(${PROJECT_EXECUTABLE})
 target_link_mimalloc(${PROJECT_EXECUTABLE})
 target_link_libusb(${PROJECT_EXECUTABLE})
+target_link_cansub_plugin(${PROJECT_EXECUTABLE})
 
 if(WIN32 AND MSVC)
   add_custom_command(TARGET ${PROJECT_EXECUTABLE} POST_BUILD

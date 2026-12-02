@@ -1787,13 +1787,22 @@ def find_qml_underscore_property_violations(
 # ---------------------------------------------------------------------------
 
 
+_VENDORED_ROOT = Path(__file__).resolve().parent.parent / "lib"
+
+
 def _is_first_party(path: Path) -> bool:
     """True when `path` lives under app/qml, app/src, or the top-level core/
     library tree — the only trees whose sources own the project's structural
     style. Vendored libraries (lib/), embedded examples, and generated
     artifacts keep their upstream layout even when they happen to match a
-    tracked suffix."""
-    parts = path.resolve().parts
+    tracked suffix. A vendored tree can carry its own `core/` directory (the
+    Mbed TLS 4.x copy under lib/c-cpp-sdk-cansub does), so anything under the
+    repository's lib/ is ruled out before the component match."""
+    resolved = path.resolve()
+    if _VENDORED_ROOT in resolved.parents:
+        return False
+
+    parts = resolved.parts
     return (
         ("app", "qml") in zip(parts, parts[1:])
         or ("app", "src") in zip(parts, parts[1:])

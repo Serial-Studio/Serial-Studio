@@ -26,7 +26,7 @@ No DBC file? Skip step 4 and write a parser by hand, see [Frame parsing](#frame-
 | CSS Electronics CANsub (USB or Ethernet) | `CANsub` |
 | No hardware, just testing | `virtualcan` |
 
-Qt's own plugins also provide `vectorcan`, `systeccan` and `tinycan`. The three Serial Studio backends (`canable_gsusb`, `slcan`, `seeed_usbcan`) talk to the adapter directly and need no vendor SDK; the PCAN, Vector, SysTec and Tiny-CAN plugins need the vendor's driver installed.
+Qt's own plugins also provide `vectorcan`, `systeccan` and `tinycan`. The three Serial Studio backends (`canable_gsusb`, `slcan`, `seeed_usbcan`) talk to the adapter directly and need no vendor SDK; the PCAN, Vector, SysTec and Tiny-CAN plugins need the vendor's driver installed. The `CANsub` plugin is included with Serial Studio on Windows, macOS and Linux and needs no driver; the first refresh of its interface list takes about two seconds while it searches the network for devices.
 
 ## CAN basics
 

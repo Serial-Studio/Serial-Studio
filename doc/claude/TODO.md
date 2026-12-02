@@ -96,7 +96,7 @@ This section holds only what CI cannot do.
   under Xvfb, and `socat` ptys opening in `test_uart_sequence.py` and `test_driver_drops.py`.
 - [ ] Still skipped in CI, each needing a decision: `test_dual_serial.py` (hard-skipped under `CI`),
   the `test_mqtt_scripting.py` broker-delivery skips (the broker is up, so they hide a timeout),
-  the CAN plugin list being empty in the Linux AppImage, `test_reconnect_request` (no API setter
+  `test_reconnect_request` (no API setter
   for Ask Devices for Their Dashboard), the audio capture cases (`snd-aloop` enumerates but does
   not stream) and the `test_new_driver_api.py` dialog case.
 

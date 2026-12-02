@@ -611,7 +611,7 @@ def test_canbus_driver_comprehensive(api_client, clean_state):
 
     try:
         plugins_result = api_client.command("io.canbus.listPlugins")
-        plugins = plugins_result.get("plugins", [])
+        plugins = plugins_result.get("pluginList", [])
         assert isinstance(plugins, list)
 
         if len(plugins) == 0:
@@ -624,7 +624,7 @@ def test_canbus_driver_comprehensive(api_client, clean_state):
             assert config["pluginIndex"] == plugin_idx
 
             interfaces_result = api_client.command("io.canbus.listInterfaces")
-            interfaces = interfaces_result.get("interfaces", [])
+            interfaces = interfaces_result.get("interfaceList", [])
             assert isinstance(interfaces, list)
 
             if len(interfaces) == 0:
@@ -640,7 +640,7 @@ def test_canbus_driver_comprehensive(api_client, clean_state):
                 assert config["interfaceIndex"] == 0
 
             bitrates_result = api_client.command("io.canbus.listBitrates")
-            bitrates = bitrates_result.get("bitrates", [])
+            bitrates = bitrates_result.get("bitrateList", [])
             current_bitrate = bitrates_result.get(
                 "currentBitrate", original_config.get("bitrate", 250000)
             )

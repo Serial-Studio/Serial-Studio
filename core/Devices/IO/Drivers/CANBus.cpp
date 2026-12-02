@@ -1063,8 +1063,7 @@ QString IO::Drivers::CANBus::noInterfacesHint(const QString& plugin) const
     return tr("Connect a %1 adapter, then refresh").arg(driverName);
 
   if (plugin == kCansubPluginKey)
-    return tr(
-      "Connect a CANsub via USB or Ethernet, then refresh. Plugin: <a href='https://github.com/CSS-Electronics/qt-cansub/releases'>qt-cansub releases</a>");
+    return tr("Connect a CANsub via USB or Ethernet, then refresh");
 
 #if defined(Q_OS_LINUX)
   if (plugin == "socketcan")

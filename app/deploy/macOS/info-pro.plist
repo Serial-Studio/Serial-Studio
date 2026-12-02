@@ -36,6 +36,8 @@
 	<string>Serial Studio uses Bluetooth Low Energy to communicate with nearby devices.</string>
 	<key>NSHighResolutionCapable</key>
 	<true/>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Serial Studio connects to devices on your local network, such as network sockets, MQTT brokers and CAN interfaces.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Serial Studio needs access to your microphone to record and analyze audio input.</string>
 	<key>NSPrincipalClass</key>

@@ -31,6 +31,16 @@
 
 #include "Core/SSAssert.h"
 
+#ifdef SS_HAVE_CANSUB_PLUGIN
+#  include <memory>
+#  include <QCanBusDevice>
+#  include <QCanBusFactory>
+#  include <QDir>
+#  include <QJsonObject>
+#  include <QLibrary>
+#  include <QPluginLoader>
+#endif
+
 namespace SelfTest {
 
 namespace detail {
@@ -47,16 +57,24 @@ struct SuiteEntry {
 
 static void runSmokeSuite(SuiteResult& result, const SuiteEnvironment& env);
 
+#ifdef SS_HAVE_CANSUB_PLUGIN
+static void runPluginsSuite(SuiteResult& result, const SuiteEnvironment& env);
+#endif
+
 //---------------------------------------------------------------------------------------------------
 // Constants
 //---------------------------------------------------------------------------------------------------
 
 /**
  * @brief The pre-root registry. Suites run in declaration order; each one must be self-contained
- *        and must never touch an application singleton.
+ *        and must never touch an application singleton. "plugins" exists only in a build that
+ *        bundles the CANsub plugin (spec 0130), so asking for it elsewhere fails by name.
  */
 static constexpr detail::SuiteEntry kSuites[] = {
-  {"smoke", &runSmokeSuite},
+  {  "smoke",   &runSmokeSuite},
+#ifdef SS_HAVE_CANSUB_PLUGIN
+  {"plugins", &runPluginsSuite},
+#endif
 };
 
 /**
@@ -104,6 +122,65 @@ static void runSmokeSuite(SuiteResult& result, const SuiteEnvironment& env)
   check(result, compiled.minorVersion() == running.minorVersion(), "Qt minor version matches");
   check(result, !QCoreApplication::applicationName().isEmpty(), "application metadata is set");
 }
+
+#ifdef SS_HAVE_CANSUB_PLUGIN
+/**
+ * @brief Returns the bundled CANsub module from the canbus folder of a Qt library path, the same
+ *        folders QCanBus searches, or an empty string when none holds it.
+ */
+static QString findCansubPlugin()
+{
+  const QStringList roots = QCoreApplication::libraryPaths();
+  SS_ASSERT_LOG(!roots.isEmpty());
+  SS_ASSERT(roots.size() < 64, return {});
+
+  for (const auto& root : roots) {
+    const QDir dir(root + QStringLiteral("/canbus"));
+    const auto names = dir.entryList({QStringLiteral("*CANsub-Qt6*")}, QDir::Files);
+    for (const auto& name : names)
+      if (QLibrary::isLibrary(name))
+        return dir.absoluteFilePath(name);
+  }
+
+  return {};
+}
+
+/**
+ * @brief Plugins suite: the bundled CANsub plugin is found, LOADS and creates a device. Reading
+ *        the metadata proves only that the file is there; a module with an unresolved dependency
+ *        or the wrong architecture fails at the load. No connection is opened.
+ */
+static void runPluginsSuite(SuiteResult& result, const SuiteEnvironment& env)
+{
+  SS_ASSERT_LOG(env.engine == nullptr);
+  SS_ASSERT_LOG(result.failures == 0);
+
+  const QString path = findCansubPlugin();
+  check(result, !path.isEmpty(), "CANsub plugin is in a canbus plugin folder");
+  if (path.isEmpty())
+    return;
+
+  QPluginLoader loader(path);
+  const auto meta = loader.metaData().value(QStringLiteral("MetaData")).toObject();
+  check(result,
+        meta.value(QStringLiteral("Key")).toString() == QStringLiteral("CANsub"),
+        "CANsub plugin metadata carries its key");
+
+  const auto* factory = qobject_cast<QCanBusFactory*>(loader.instance());
+  check(result, factory != nullptr, "CANsub plugin loads");
+  if (factory == nullptr) {
+    qCritical().noquote() << "[selftest]" << result.name << "load error:" << loader.errorString();
+    return;
+  }
+
+  QString error;
+  const std::unique_ptr<QCanBusDevice> device(
+    factory->createDevice(QStringLiteral("00000000-usb.local@1"), &error));
+  check(result, device != nullptr, "CANsub plugin creates a device");
+  if (device == nullptr)
+    qCritical().noquote() << "[selftest]" << result.name << "device error:" << error;
+}
+#endif
 
 //---------------------------------------------------------------------------------------------------
 // Runner

@@ -125,7 +125,7 @@ The CAN Bus driver (Pro; dropdown entry **CAN Bus**) reads and writes CAN frames
 
 | Parameter | Description |
 |-----------|-------------|
-| Plugin    | The CAN backend. Linux uses `socketcan`; Windows uses `peakcan`, `vectorcan`, `systeccan` or `CANsub`; macOS needs third-party drivers. |
+| Plugin    | The CAN backend. Linux uses `socketcan`; Windows uses `peakcan`, `vectorcan` or `systeccan`; the bundled `CANsub` plugin works on Windows, macOS and Linux; other macOS adapters need third-party drivers. |
 | Interface | The interface name, for example `can0` or `PCAN_USBBUS1`. |
 | Bitrate   | Must match the network exactly. Common: 125, 250, 500 kbps, 1 Mbps. |
 | CAN FD    | Enable for Flexible Data-rate frames (up to 64 data bytes per frame). |
