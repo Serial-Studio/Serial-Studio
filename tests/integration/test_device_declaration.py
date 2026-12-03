@@ -271,6 +271,8 @@ class TestDeviceDeclaration:
             api_client.configure_network(host="127.0.0.1", port=PORT, socket_type="tcp")
             time.sleep(0.3)
             api_client.connect_device()
+            assert wait_until(api_client.is_connected), "the app never connected"
+            device.declare_due = True  # a device booting after the link opens
             assert wait_until(
                 lambda: element(api_client, SLIDER) is not None
             ), "the declared slider never appeared"
@@ -486,9 +488,13 @@ class TestDeclaredReply:
             api_client.configure_network(host="127.0.0.1", port=PORT, socket_type="tcp")
             time.sleep(0.3)
             api_client.connect_device()
-            assert wait_until(lambda: element(api_client, SLIDER) is not None)
+            assert wait_until(api_client.is_connected), "the app never connected"
+            device.declare_due = True  # a device booting after the link opens
+            assert wait_until(
+                lambda: element(api_client, SLIDER) is not None
+            ), "the declared slider never appeared"
 
-            key = {"window": MAIN, "target": SLIDER, "keys": "Up"}
+            key ={"window": MAIN, "target": SLIDER, "keys": "Up"}
             drive(api_client, "ui.automation.key", key)
             assert wait_until(
                 lambda: outcome().get("outcome") == "acknowledged", 5.0
