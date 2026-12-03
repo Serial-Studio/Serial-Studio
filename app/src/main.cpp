@@ -183,6 +183,7 @@ static int runConfiguredSession(QApplication& app,
   cli.applyVisualizationOptions();
   cli.applyBusConfiguration();
 
+  Platform::AppPlatform::installTerminationHandler();
   const int status = app.exec();
   teardownTrace("event-loop-exited");
   return status;

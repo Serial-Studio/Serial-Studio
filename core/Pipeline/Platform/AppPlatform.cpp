@@ -46,8 +46,11 @@
 #endif
 
 #if defined(__linux__) || defined(__APPLE__)
+#  include <csignal>
+#  include <fcntl.h>
 #  include <sys/mman.h>
 #  include <sys/resource.h>
+#  include <unistd.h>
 #endif
 // clang-format on
 
@@ -60,6 +63,7 @@
 #include <QCoreApplication>
 #include <QCryptographicHash>
 #include <QSettings>
+#include <QSocketNotifier>
 #include <QWheelEvent>
 
 #include "Core/SSAssert.h"
@@ -620,6 +624,57 @@ void installCrashDumpWriter()
 
   wcsncpy_s(s_dumpPath, MAX_PATH, wide.c_str(), _TRUNCATE);
   SetUnhandledExceptionFilter(writeCrashDump);
+#endif
+}
+
+// code-verify on
+
+// code-verify off  (signal context: write() only, a file-static pipe the handler can reach)
+#if defined(__linux__) || defined(__APPLE__)
+
+static int s_terminationPipe[2] = {-1, -1};
+
+/**
+ * @brief SIGTERM handler: one byte down the pipe and nothing else, since write() is all a signal
+ *        context may safely do. The event loop reads it and quits.
+ */
+static void onTerminationSignal(int)
+{
+  const char byte = 1;
+  const auto sent = ::write(s_terminationPipe[1], &byte, 1);
+  (void)sent;
+}
+
+#endif
+
+/**
+ * @brief Turns SIGTERM into an ordinary quit, so a logout, a service stop or a plain kill runs
+ *        the shutdown path and is not counted as a crash at the next start. One-shot
+ *        (SA_RESETHAND): a second SIGTERM still kills a quit that hangs. Call with the
+ *        application object alive; no-op on Windows, which has no such signal.
+ */
+void installTerminationHandler()
+{
+#if defined(__linux__) || defined(__APPLE__)
+  if (!qApp || s_terminationPipe[0] >= 0 || ::pipe(s_terminationPipe) != 0)
+    return;
+
+  for (const int fd : s_terminationPipe) {
+    ::fcntl(fd, F_SETFD, FD_CLOEXEC);
+    ::fcntl(fd, F_SETFL, O_NONBLOCK);
+  }
+
+  auto* notifier = new QSocketNotifier(s_terminationPipe[0], QSocketNotifier::Read, qApp);
+  QObject::connect(notifier, &QSocketNotifier::activated, qApp, [notifier] {
+    notifier->setEnabled(false);
+    QCoreApplication::quit();
+  });
+
+  struct sigaction action = {};
+  action.sa_handler       = onTerminationSignal;
+  action.sa_flags         = SA_RESTART | SA_RESETHAND;
+  sigemptyset(&action.sa_mask);
+  sigaction(SIGTERM, &action, nullptr);
 #endif
 }
 

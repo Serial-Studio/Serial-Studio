@@ -70,6 +70,7 @@ void inhibitIdleSleep();
 void registerFileAssociation();
 void releaseAdjustedArgv();
 void installCrashDumpWriter();
+void installTerminationHandler();
 char** injectPlatformArg(int& argc, char** argv, const char* platform);
 QString shortcutIdentityHash(const QString& shortcutPath);
 
