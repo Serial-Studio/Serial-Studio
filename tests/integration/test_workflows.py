@@ -232,7 +232,11 @@ def test_long_running_session(api_client, device_simulator, clean_state):
     Test long-running session to detect memory leaks and stability issues.
     """
     api_client.set_operation_mode("json")
+    time.sleep(
+        0.5
+    )  # Leaving Project mode restores the last bus, queued behind this command
     api_client.configure_network(host="127.0.0.1", port=9000, socket_type="tcp")
+    time.sleep(0.3)
 
     api_client.connect_device()
     assert device_simulator.wait_for_connection(timeout=5.0)

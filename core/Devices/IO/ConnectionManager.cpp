@@ -1334,7 +1334,7 @@ void IO::ConnectionManager::stopStreamWorkers()
  * @brief Rebuilds DeviceManagers when the source list changes; reentrant triggers coalesce into
  *        one queued rebuild, none emits sessionClosed. Retired devices die via deleteLater(): an
  *        error box pumps events mid socket notification. Outside ProjectFile mode device 0 is
- *        KEPT, because nothing in this pass rebuilds it (the queued setBusType() does, later).
+ *        KEPT: the queued setBusType() rebuilds it, with the user's bus as saved when it RUNS.
  */
 void IO::ConnectionManager::rebuildDevices()
 {
@@ -1419,13 +1419,13 @@ void IO::ConnectionManager::rebuildDevices()
     QMetaObject::invokeMethod(
       this, &IO::ConnectionManager::syncUiDriverFromSource0, Qt::QueuedConnection);
   } else {
-    auto userBus = m_settings.value("IOManager/userBusType", 0).toInt();
-    if (userBus < 0 || userBus >= availableBuses().count())
-      userBus = 0;
-
-    const auto restored = static_cast<SerialStudio::BusType>(userBus);
     QMetaObject::invokeMethod(
-      this, [this, restored] { setBusType(restored); }, Qt::QueuedConnection);
+      this,
+      [this] {
+        const int bus = qMax(0, m_settings.value("IOManager/userBusType", 0).toInt());
+        setBusType(static_cast<SerialStudio::BusType>(bus < availableBuses().count() ? bus : 0));
+      },
+      Qt::QueuedConnection);
   }
 
   if (wasConnected)

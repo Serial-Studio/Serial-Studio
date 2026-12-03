@@ -173,9 +173,10 @@ class TestFixedLengthFrames:
         """Quick Plot keeps its line splitter whatever the project's detection mode is."""
         api_client.load_project_from_json(_project())
         time.sleep(0.2)
-        api_client.configure_network(host="127.0.0.1", port=9000, socket_type="tcp")
         api_client.set_operation_mode("quickplot")
-        time.sleep(0.2)
+        time.sleep(0.5)  # Leaving Project mode restores the last Quick Plot bus, queued
+        api_client.configure_network(host="127.0.0.1", port=9000, socket_type="tcp")
+        time.sleep(0.3)
         api_client.connect_device()
         assert device_simulator.wait_for_connection(timeout=5.0)
 
