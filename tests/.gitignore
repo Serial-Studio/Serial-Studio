@@ -44,6 +44,7 @@ env/
 
 # Test outputs
 *.csv
+!fixtures/**/*.csv
 *.mdf
 *.mf4
 temp/

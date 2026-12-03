@@ -82,18 +82,25 @@ start_instance() {
     exit 1
   fi
 
+  # The launch tests choose the test interpreter as the program, and the toolcache it lives in
+  # is outside every other root. Resolved, because the app resolves links before it compares
+  PYTHON_DIR="$(python -c 'import os, sys; print(os.path.dirname(os.path.realpath(sys.executable)))')"
   case "${OSTYPE:-}" in
     msys*|cygwin*)
-      export SERIAL_STUDIO_API_ALLOWED_PATHS="$(cygpath -w "$GITHUB_WORKSPACE");$USERPROFILE;$(cygpath -w "$RUNNER_TEMP")"
+      export SERIAL_STUDIO_API_ALLOWED_PATHS="$(cygpath -w "$GITHUB_WORKSPACE");$USERPROFILE;$(cygpath -w "$RUNNER_TEMP");$PYTHON_DIR"
       ;;
     *)
       ulimit -c unlimited || true
-      export SERIAL_STUDIO_API_ALLOWED_PATHS="$GITHUB_WORKSPACE:$HOME:/tmp:$RUNNER_TEMP:${TMPDIR:-/tmp}"
+      export SERIAL_STUDIO_API_ALLOWED_PATHS="$GITHUB_WORKSPACE:$HOME:/tmp:$RUNNER_TEMP:${TMPDIR:-/tmp}:$PYTHON_DIR"
       ;;
   esac
 
   export SS_ASSERT_NONFATAL=1
   if [ "${SS_WINDOWED:-}" = "1" ]; then
+    # Every earlier instance was ended with kill, which the app counts as a crash; at three it
+    # opens the recovery dialog in place of the main window. --reset clears that count and
+    # keeps the license
+    QT_QPA_PLATFORM=offscreen "$SS_RUN" --reset >/dev/null 2>&1 || true
     start_display
   else
     export QT_QPA_PLATFORM=offscreen

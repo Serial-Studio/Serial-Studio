@@ -149,9 +149,7 @@ def seed_packages() -> Path:
         REPLACING_PACKAGE,
         _manifest(REPLACING_PACKAGE, replaces="compass"),
     )
-    _write_package(
-        root, RESERVED_PACKAGE, _manifest(RESERVED_PACKAGE, replaces="plot3d")
-    )
+    _write_package(root, RESERVED_PACKAGE, _manifest(RESERVED_PACKAGE))
 
     return root
 

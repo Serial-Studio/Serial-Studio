@@ -1,0 +1,10 @@
+# Two units on one RS-485 pair (spec 0083 AC4): a PLC on unit 1 and a meter on unit 2.
+address,name,type,dataType,units,min,max,scale,offset,slave,bit,rw,order
+0,PLC Temperature,holding,uint16,degC,0,150,0.1,0,1,,,
+1,PLC Pressure,holding,uint16,PSI,0,5000,1,0,1,,,
+100,PLC Status,holding,uint16,,0,65535,1,0,1,,,
+100,Ready,holding,uint16,,0,1,1,0,1,3,,
+100,Fan,holding,uint16,,0,1,1,0,1,5,rw,
+0,Meter Power,holding,float32,kW,0,500,1,0,2,,,cdab
+2,Meter Energy,holding,uint32,kWh,0,1000000,0.001,0,2,,,
+384,Load Setpoint,holding,uint16,kW,0,500,1,0,1,,rw,
