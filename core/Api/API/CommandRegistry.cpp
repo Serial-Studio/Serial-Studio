@@ -427,6 +427,10 @@ API::CommandResponse API::CommandRegistry::execute(const QString& name,
   if (const auto rejected = rejectDisallowedPaths(m_commands[name].pathParams, id, params))
     return *rejected;
 
+  if (const auto setting = API::disallowedSourceSetting(name, params); !setting.isEmpty())
+    return API::CommandResponse::makeError(
+      id, API::ErrorCode::PathNotAllowed, QStringLiteral("%1 is not allowed").arg(setting));
+
   const bool isDryRun =
     commandHonorsDryRun(name) && params.value(QStringLiteral("dryRun")).toBool(false);
   QString preMutationBackup;

@@ -76,6 +76,40 @@ QVector<API::PathParamPolicy> API::declaredPathParams(const QString& command)
   return pathParamTable().value(command);
 }
 
+/**
+ * @brief The first Process path a generic source setter carries that the allowlist refuses, or
+ *        empty. The keys and their policies are the dedicated io.process setters' own, so both
+ *        ways to choose a program answer to one rule (spec 0075 I7); the setters differ only in
+ *        where the value sits, which the declared-parameter table cannot express.
+ */
+QString API::disallowedSourceSetting(const QString& command, const QJsonObject& params)
+{
+  static const QVector<PathParamPolicy> kSettings = {
+    {QStringLiteral("executable"), false},
+    {QStringLiteral("workingDir"),  true},
+    {  QStringLiteral("pipePath"),  true},
+  };
+
+  QJsonObject settings;
+  if (command == QLatin1String("project.source.setProperties"))
+    settings = params.value(QStringLiteral("settings")).toObject();
+
+  else if (command == QLatin1String("project.source.setProperty")) {
+    const auto value = params.contains(QStringLiteral("propertyValue"))
+                       ? params.value(QStringLiteral("propertyValue"))
+                       : params.value(QStringLiteral("value"));
+    settings.insert(params.value(QStringLiteral("key")).toString(), value);
+  }
+
+  for (const auto& policy : kSettings) {
+    const QString value = settings.value(policy.name).toString();
+    if (!value.isEmpty() && !isPathAllowed(value, policy.allowMissing))
+      return policy.name;
+  }
+
+  return {};
+}
+
 //--------------------------------------------------------------------------------------------------
 // Path validation
 //--------------------------------------------------------------------------------------------------

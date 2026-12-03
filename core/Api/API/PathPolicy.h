@@ -21,6 +21,7 @@
 
 #pragma once
 
+#include <QJsonObject>
 #include <QString>
 #include <QVector>
 
@@ -37,5 +38,6 @@ struct PathParamPolicy {
 
 [[nodiscard]] bool isPathAllowed(const QString& filePath, bool allowNonexistent = false);
 [[nodiscard]] QVector<PathParamPolicy> declaredPathParams(const QString& command);
+[[nodiscard]] QString disallowedSourceSetting(const QString& command, const QJsonObject& params);
 
 }  // namespace API
