@@ -633,6 +633,18 @@ function(target_link_cansub_plugin TARGET)
     list(APPEND _args -DCMAKE_MAKE_PROGRAM:FILEPATH=${CMAKE_MAKE_PROGRAM})
   endif()
 
+  # Vendored code builds silent, like the rest of lib/. Upstream asks for -Wall, which clang-cl
+  # reads as -Weverything. The _INIT form keeps the platform's own default flags (/EHsc).
+  if(MSVC)
+    set(_quiet /w)
+  else()
+    set(_quiet -w)
+  endif()
+  list(APPEND _args
+    -DCMAKE_C_FLAGS_INIT:STRING=${_quiet}
+    -DCMAKE_CXX_FLAGS_INIT:STRING=${_quiet}
+  )
+
   # The host process has Qt loaded before it opens the plugin, so the module needs no path to the
   # build machine's Qt; an absolute one would ship in the package (the issue #392 class). On macOS
   # the one rpath it keeps is the bundle's own Frameworks directory.
