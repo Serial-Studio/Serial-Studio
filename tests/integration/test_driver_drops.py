@@ -236,6 +236,7 @@ def test_serial_pty_removal_reports_disconnected(api_client, clean_state):
             time.sleep(0.1)
 
         api_client.set_operation_mode("quickplot")
+        time.sleep(0.5)  # Let the queued bus restore of the mode switch land first
         api_client.set_bus_type("uart")
         api_client.command("io.uart.setDevice", {"device": left})
         time.sleep(1.5)
@@ -260,3 +261,7 @@ def test_serial_pty_removal_reports_disconnected(api_client, clean_state):
         if proc.poll() is None:
             proc.kill()
             proc.wait(timeout=5)
+
+        # The bus chosen outside Project mode is remembered: left on UART, later tests would
+        # be handed this deleted pty on their next mode switch
+        api_client.set_bus_type("network")

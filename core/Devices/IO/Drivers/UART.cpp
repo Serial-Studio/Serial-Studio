@@ -1285,7 +1285,9 @@ bool IO::Drivers::UART::selectByIdentifier(const QJsonObject& id)
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Returns the UART configuration as a flat list of editable properties.
+ * @brief Returns the UART configuration as a flat list of editable properties. A selected custom
+ *        path rides along as "device", after "portIndex": the custom list is per instance, so the
+ *        index alone names nothing on the live driver and its open failed without a word.
  */
 QList<IO::DriverProperty> IO::Drivers::UART::driverProperties() const
 {
@@ -1298,6 +1300,15 @@ QList<IO::DriverProperty> IO::Drivers::UART::driverProperties() const
   port.value   = m_portIndex;
   port.options = portList();
   props.append(port);
+
+  const auto selected = port.options.value(m_portIndex);
+  if (m_customDevices.contains(selected)) {
+    IO::DriverProperty device;
+    device.key   = QStringLiteral("device");
+    device.type  = IO::DriverProperty::Text;
+    device.value = selected;
+    props.append(device);
+  }
 
   IO::DriverProperty baud;
   baud.key   = QStringLiteral("baudRate");
@@ -1432,13 +1443,16 @@ void IO::Drivers::UART::setDriverProperty(const QString& key, const QVariant& va
 /**
  * @brief Applies a source's saved settings. A non-empty set saved before spec 0103 has no "rts"
  *        or "connectionSequence" key and must behave as it did then, never inherit whatever the
- *        Setup Panel last held: a sequence meant for another device would run on this one.
+ *        Setup Panel last held: a sequence meant for another device would run on this one. Keys
+ *        apply in name order, so "device" is applied again after another list's "portIndex".
  */
 void IO::Drivers::UART::applyConnectionSettings(const QJsonObject& settings)
 {
   HAL_Driver::applyConnectionSettings(settings);
   if (settings.isEmpty())
     return;
+
+  applyDeviceProperty(settings.value(QStringLiteral("device")).toVariant());
 
   if (!settings.contains(QStringLiteral("rts")))
     setRtsEnabled(false);

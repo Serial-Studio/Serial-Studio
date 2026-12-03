@@ -144,6 +144,7 @@ def uart_session(api_client, clean_state, pty_pair):
 
     left, right = pty_pair
     api_client.set_operation_mode("quickplot")
+    time.sleep(0.5)  # Let the queued bus restore of the mode switch land first
     api_client.set_bus_type("uart")
     api_client.command("io.uart.setBaudRate", {"baudRate": 9600})
     api_client.command("io.uart.setDevice", {"device": left})
@@ -162,6 +163,10 @@ def uart_session(api_client, clean_state, pty_pair):
     except Exception:
         pass
     api_client.command("io.uart.setSequence", {"sequence": {"steps": []}})
+
+    # The bus chosen outside Project mode is remembered: left on UART, later tests would be
+    # handed this deleted pty on their next mode switch
+    api_client.set_bus_type("network")
 
 
 def _status(api_client) -> dict:
