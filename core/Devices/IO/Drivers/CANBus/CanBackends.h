@@ -24,6 +24,7 @@
 
 #include <QCanBusDevice>
 #include <QList>
+#include <QSettings>
 #include <QString>
 #include <QStringList>
 
@@ -58,6 +59,9 @@ public:
 
   [[nodiscard]] static const QList<Entry>& all();
   [[nodiscard]] static const Entry* find(const QString& key);
+  [[nodiscard]] static QStringList pluginKeys();
+  [[nodiscard]] static quint8 savedPluginIndex(const QSettings& settings,
+                                               const QStringList& plugins);
 };
 }  // namespace Drivers
 }  // namespace IO

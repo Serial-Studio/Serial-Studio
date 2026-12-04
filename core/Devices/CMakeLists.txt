@@ -115,6 +115,7 @@ if(BUILD_COMMERCIAL)
     IO/Drivers/Audio/PlaybackRing.h
     IO/Drivers/CANBus.h
     IO/Drivers/CANBus/CanBackends.h
+    IO/Drivers/CANBus/CansubDiscovery.h
     IO/Drivers/CANBus/GsUsbCanBackend.h
     IO/Drivers/CANBus/SlcanBackend.h
     IO/Drivers/CANBus/SeeedCanBackend.h
@@ -154,6 +155,7 @@ if(BUILD_COMMERCIAL)
     IO/Drivers/Audio/AudioPcm.cpp
     IO/Drivers/CANBus.cpp
     IO/Drivers/CANBus/CanBackends.cpp
+    IO/Drivers/CANBus/CansubDiscovery.cpp
     IO/Drivers/CANBus/GsUsbCanBackend.cpp
     IO/Drivers/CANBus/SlcanBackend.cpp
     IO/Drivers/CANBus/SeeedCanBackend.cpp

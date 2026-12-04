@@ -46,27 +46,13 @@ static constexpr quint8 kLongFrameDlcMarker = 0xFF;
 static constexpr qsizetype kMaxBatchedFrames = 256;
 
 // Key of the CSS Electronics CANsub plugin (qt-cansub); it reads listen-only from UserKey + 1
-static constexpr auto kCansubPluginKey = "CANsub";
+static constexpr auto kCansubPluginKey = IO::Drivers::CansubDiscovery::kPluginKey;
 static constexpr auto kCansubListenOnlyKey =
   static_cast<QCanBusDevice::ConfigurationKey>(QCanBusDevice::UserKey + 1);
 
 //--------------------------------------------------------------------------------------------------
-// Synthetic (libusb/serial) CAN backend plugin helpers
+// Wire layout helpers
 //--------------------------------------------------------------------------------------------------
-
-/**
- * @brief Returns the Qt CAN plugins plus every supported synthetic backend.
- */
-static QStringList enumerateCanPlugins()
-{
-  static auto* canBus = QCanBus::instance();
-  QStringList list    = canBus->plugins();
-  for (const auto& backend : IO::Drivers::CanBackends::all())
-    if (backend.supported)
-      list.append(backend.key);
-
-  return list;
-}
 
 /**
  * @brief Serializes one bus frame into the driver's wire layout: standard frames as
@@ -135,7 +121,7 @@ IO::Drivers::CANBus::CANBus()
   , m_batchedFrames(0)
   , m_nonDataFrames(0)
 {
-  m_pluginList = enumerateCanPlugins();
+  m_pluginList = CanBackends::pluginKeys();
 
   m_canFD          = m_settings.value("CanBusDriver/canFD", false).toBool();
   m_loopback       = m_settings.value("CanBusDriver/loopback", false).toBool();
@@ -143,7 +129,7 @@ IO::Drivers::CANBus::CANBus()
   m_tpReassembly   = m_settings.value("CanBusDriver/tpReassembly", false).toBool();
   m_bitrate        = m_settings.value("CanBusDriver/bitrate", 500000).toUInt();
   m_dataBitrate    = m_settings.value("CanBusDriver/dataBitrate", kDefaultDataBitrate).toUInt();
-  m_pluginIndex    = m_settings.value("CanBusDriver/pluginIndex", 0).toUInt();
+  m_pluginIndex    = CanBackends::savedPluginIndex(m_settings, m_pluginList);
   m_interfaceIndex = m_settings.value("CanBusDriver/interfaceIndex", 0).toUInt();
 
   if (!m_pluginList.isEmpty() && m_pluginIndex < m_pluginList.count())
@@ -152,6 +138,10 @@ IO::Drivers::CANBus::CANBus()
   m_hotplugDebounce.setInterval(200);
   m_hotplugDebounce.setSingleShot(true);
   connect(&m_hotplugDebounce, &QTimer::timeout, this, &IO::Drivers::CANBus::refreshInterfaces);
+  connect(&m_cansub,
+          &IO::Drivers::CansubDiscovery::finished,
+          this,
+          &IO::Drivers::CANBus::onCansubScanFinished);
 
   connect(this,
           &IO::Drivers::CANBus::pluginIndexChanged,
@@ -776,7 +766,7 @@ void IO::Drivers::CANBus::setPluginIndex(const quint8 index)
 {
   if (index < m_pluginList.count() && m_pluginIndex != index) {
     m_pluginIndex = index;
-    persistSetting(m_settings, "CanBusDriver/pluginIndex", index);
+    persistSetting(m_settings, "CanBusDriver/plugin", m_pluginList.at(index));
     refreshInterfaces();
     Q_EMIT pluginIndexChanged();
   }
@@ -787,6 +777,7 @@ void IO::Drivers::CANBus::setPluginIndex(const quint8 index)
  */
 void IO::Drivers::CANBus::setInterfaceIndex(const quint8 index)
 {
+  m_wantedInterface.clear();
   if (index < m_interfaceList.count() && m_interfaceIndex != index) {
     m_interfaceIndex = index;
     persistSetting(m_settings, "CanBusDriver/interfaceIndex", index);
@@ -1119,10 +1110,17 @@ QString IO::Drivers::CANBus::connectionErrorHint(const QString& plugin,
 /**
  * @brief Refreshes the list of available CAN bus interfaces. Each distinct plugin enumeration
  *        error is logged once to avoid per-refresh spam from plugins whose vendor library
- *        (e.g. vectorcan's vxlapi64) is absent on this machine.
+ *        (e.g. vectorcan's vxlapi64) is absent on this machine. CANsub lists what its last
+ *        background scan found and starts a new one: its enumeration blocks for two seconds.
  */
 void IO::Drivers::CANBus::refreshInterfaces()
 {
+  if (m_pluginIndex < m_pluginList.count() && m_pluginList[m_pluginIndex] == kCansubPluginKey) {
+    m_cansub.start();
+    listCansubInterfaces();
+    return;
+  }
+
   const QString previous_error = m_interfaceError;
 
   m_interfaceList.clear();
@@ -1163,13 +1161,61 @@ void IO::Drivers::CANBus::refreshInterfaces()
     }
   }
 
+  publishInterfaces(plugin, previous_error, true);
+}
+
+/**
+ * @brief Shows the CANsub devices of the last finished scan. Until the first scan lands the list
+ *        is unknown, not empty, so the saved interface index is not clamped against it.
+ */
+void IO::Drivers::CANBus::listCansubInterfaces()
+{
+  const QString previous_error = m_interfaceError;
+  const bool known             = CansubDiscovery::known();
+
+  m_interfaceList      = CansubDiscovery::interfaces();
+  m_interfaceFdCapable = CansubDiscovery::fdCapable();
+  m_interfaceError     = known ? QString() : tr("Searching for CANsub devices…");
+  publishInterfaces(QLatin1String(kCansubPluginKey), previous_error, known);
+}
+
+/**
+ * @brief Publishes a finished CANsub scan when that plugin is still selected, then selects the
+ *        interface a saved identifier asked for before the scan had listed it. That late pick is
+ *        not written to the saved defaults: it may come from a project.
+ */
+void IO::Drivers::CANBus::onCansubScanFinished()
+{
+  const QString wanted = std::exchange(m_wantedInterface, QString());
+  if (m_pluginIndex >= m_pluginList.count() || m_pluginList[m_pluginIndex] != kCansubPluginKey)
+    return;
+
+  listCansubInterfaces();
+
+  const int index = wanted.isEmpty() ? -1 : m_interfaceList.indexOf(wanted);
+  if (index < 0 || index == m_interfaceIndex)
+    return;
+
+  m_interfaceIndex = static_cast<quint8>(index);
+  Q_EMIT interfaceIndexChanged();
+  Q_EMIT interfaceSupportsFDChanged();
+}
+
+/**
+ * @brief Finishes an interface refresh: the no-interfaces hint, the change signals, and the reset
+ *        of a selection that fell off the end of the new list.
+ */
+void IO::Drivers::CANBus::publishInterfaces(const QString& plugin,
+                                            const QString& previous_error,
+                                            const bool clamp_index)
+{
   if (m_interfaceList.isEmpty() && m_interfaceError.isEmpty())
     m_interfaceError = noInterfacesHint(plugin);
 
   if (m_interfaceError != previous_error)
     Q_EMIT interfaceErrorChanged();
 
-  if (m_interfaceIndex >= m_interfaceList.count() && m_interfaceIndex != 0) {
+  if (clamp_index && m_interfaceIndex >= m_interfaceList.count() && m_interfaceIndex != 0) {
     m_interfaceIndex = 0;
     persistSetting(m_settings, "CanBusDriver/interfaceIndex", 0);
     Q_EMIT interfaceIndexChanged();
@@ -1186,7 +1232,7 @@ void IO::Drivers::CANBus::refreshInterfaces()
  */
 void IO::Drivers::CANBus::refreshPlugins()
 {
-  const QStringList currentPlugins = enumerateCanPlugins();
+  const QStringList currentPlugins = CanBackends::pluginKeys();
 
   if (m_pluginList != currentPlugins) {
     m_pluginList = currentPlugins;
@@ -1195,7 +1241,9 @@ void IO::Drivers::CANBus::refreshPlugins()
       m_pluginIndex = m_pluginList.isEmpty()
                       ? 0
                       : qMin(m_pluginIndex, static_cast<quint8>(m_pluginList.count() - 1));
-      persistSetting(m_settings, "CanBusDriver/pluginIndex", m_pluginIndex);
+      if (!m_pluginList.isEmpty())
+        persistSetting(m_settings, "CanBusDriver/plugin", m_pluginList.at(m_pluginIndex));
+
       Q_EMIT pluginIndexChanged();
     }
 
@@ -1408,6 +1456,21 @@ QJsonObject IO::Drivers::CANBus::deviceIdentifier() const
 }
 
 /**
+ * @brief Applies a source's saved settings with the plugin taken by name when the file names one
+ *        this build has: the saved index is a position in a list that differs per platform and
+ *        shifted when CANsub was bundled, so it is only the fallback.
+ */
+void IO::Drivers::CANBus::applyConnectionSettings(const QJsonObject& settings)
+{
+  QJsonObject named = settings;
+  const auto id     = settings.value(QStringLiteral("deviceId")).toObject();
+  if (m_pluginList.contains(id.value(QStringLiteral("plugin")).toString()))
+    named.remove(QStringLiteral("pluginIndex"));
+
+  HAL_Driver::applyConnectionSettings(named);
+}
+
+/**
  * @brief Selects the plugin and interface matching a previously saved identifier.
  */
 bool IO::Drivers::CANBus::selectByIdentifier(const QJsonObject& id)
@@ -1415,22 +1478,18 @@ bool IO::Drivers::CANBus::selectByIdentifier(const QJsonObject& id)
   if (id.isEmpty())
     return false;
 
-  bool matched = false;
+  const int plugin = m_pluginList.indexOf(id.value(QStringLiteral("plugin")).toString());
+  if (plugin >= 0)
+    setPluginIndex(static_cast<quint8>(plugin));
 
-  const auto saved_plugin = id.value(QStringLiteral("plugin")).toString();
-  if (!saved_plugin.isEmpty()) {
-    for (int i = 0; i < m_pluginList.size(); ++i) {
-      if (m_pluginList.at(i) == saved_plugin) {
-        setPluginIndex(static_cast<quint8>(i));
-        matched = true;
-        break;
-      }
-    }
-  }
+  bool matched = plugin >= 0;
 
   const auto saved_iface = id.value(QStringLiteral("interface")).toString();
   if (!saved_iface.isEmpty()) {
     const int index = matchInterface(m_interfaceList, saved_iface);
+    if (index < 0 && m_cansub.pending())
+      m_wantedInterface = saved_iface;
+
     if (index >= 0) {
       setInterfaceIndex(static_cast<quint8>(index));
       matched = true;

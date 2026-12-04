@@ -22,6 +22,9 @@
 
 #include "IO/Drivers/CANBus/CanBackends.h"
 
+#include <QCanBus>
+
+#include "IO/Drivers/CANBus/CansubDiscovery.h"
 #include "IO/Drivers/CANBus/GsUsbCanBackend.h"
 #include "IO/Drivers/CANBus/SeeedCanBackend.h"
 #include "IO/Drivers/CANBus/SlcanBackend.h"
@@ -49,4 +52,37 @@ const IO::Drivers::CanBackends::Entry* IO::Drivers::CanBackends::find(const QStr
       return &entry;
 
   return nullptr;
+}
+
+/**
+ * @brief Returns the Qt CAN plugins plus every supported synthetic backend.
+ */
+QStringList IO::Drivers::CanBackends::pluginKeys()
+{
+  QStringList list = QCanBus::instance()->plugins();
+  for (const Entry& backend : all())
+    if (backend.supported)
+      list.append(backend.key);
+
+  return list;
+}
+
+/**
+ * @brief Resolves the saved plugin by key. An index saved before the CANsub plugin was bundled
+ *        counts against the list without it: that plugin sorts first and shifted every index.
+ */
+quint8 IO::Drivers::CanBackends::savedPluginIndex(const QSettings& settings,
+                                                  const QStringList& plugins)
+{
+  const int named = plugins.indexOf(settings.value("CanBusDriver/plugin").toString());
+  if (named >= 0)
+    return static_cast<quint8>(named);
+
+  QStringList legacy = plugins;
+  legacy.removeAll(QLatin1String(CansubDiscovery::kPluginKey));
+  const int index = settings.value("CanBusDriver/pluginIndex", 0).toInt();
+  if (index < 0 || index >= legacy.count())
+    return 0;
+
+  return static_cast<quint8>(plugins.indexOf(legacy.at(index)));
 }

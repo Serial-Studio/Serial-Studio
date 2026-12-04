@@ -35,6 +35,7 @@
 #include <QVariantMap>
 
 #include "Core/IO/HAL_Driver.h"
+#include "IO/Drivers/CANBus/CansubDiscovery.h"
 #include "Protocols/CAN/CanReassembly.h"
 
 namespace IO {
@@ -131,6 +132,7 @@ public:
   [[nodiscard]] qint64 write(const QByteArray& data) override;
   [[nodiscard]] bool open(const QIODevice::OpenMode mode) override;
   bool selectByIdentifier(const QJsonObject& id) override;
+  void applyConnectionSettings(const QJsonObject& settings) override;
   [[nodiscard]] QString exclusiveResource() const override;
   [[nodiscard]] QJsonObject deviceIdentifier() const override;
   [[nodiscard]] QList<IO::DriverProperty> driverProperties() const override;
@@ -168,6 +170,7 @@ public slots:
 
 private slots:
   void refreshPlugins();
+  void onCansubScanFinished();
   void onFramesReceived();
   void onStateChanged(QCanBusDevice::CanBusDeviceState state);
   void onErrorOccurred(QCanBusDevice::CanBusError error);
@@ -175,6 +178,8 @@ private slots:
 private:
   void doClose();
   void refreshInterfaces();
+  void listCansubInterfaces();
+  void publishInterfaces(const QString& plugin, const QString& previous_error, bool clamp_index);
   [[nodiscard]] bool canSupportAvailable() const;
   [[nodiscard]] QString noInterfacesHint(const QString& plugin) const;
   [[nodiscard]] QString connectionErrorHint(const QString& plugin,
@@ -200,6 +205,7 @@ private:
   QCanBusDevice* m_device;
   QElapsedTimer m_errorBoxTimer;
   QTimer m_hotplugDebounce;
+  CansubDiscovery m_cansub;
 
   bool m_canFD;
   bool m_loopback;
@@ -224,6 +230,7 @@ private:
 
   QSettings m_settings;
   QString m_interfaceError;
+  QString m_wantedInterface;
   QStringList m_pluginList;
   QStringList m_interfaceList;
   QList<bool> m_interfaceFdCapable;
