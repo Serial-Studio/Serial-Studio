@@ -49,7 +49,9 @@ static QByteArray saveAndReload(const DataModel::Frame& frame, DataModel::Frame&
  *        Beyond not crashing, whatever the reader accepts must survive the app's own writer: it
  *        has to load again, and from the first save on, saving and loading must change nothing,
  *        or a project would drift a little on every save. The first save is exempt because the
- *        reader normalizes a foreign file (defaults filled in, empty entries dropped).
+ *        reader normalizes a foreign file (defaults filled in, empty entries dropped). The saves
+ *        are separate statements: as operands of one comparison their order is unspecified, and
+ *        GCC ran the later one first, on a frame not yet loaded.
  */
 extern "C" int LLVMFuzzerTestOneInput(const uint8_t* data, size_t size)
 {
@@ -66,7 +68,9 @@ extern "C" int LLVMFuzzerTestOneInput(const uint8_t* data, size_t size)
   DataModel::Frame third;
   DataModel::Frame fourth;
   (void)saveAndReload(first, second);
-  if (saveAndReload(second, third) != saveAndReload(third, fourth))
+  const QByteArray second_save = saveAndReload(second, third);
+  const QByteArray third_save  = saveAndReload(third, fourth);
+  if (second_save != third_save)
     std::abort();
 
   return 0;

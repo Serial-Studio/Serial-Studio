@@ -992,8 +992,9 @@ void TstFrameReaderModes::fixedLengthWithoutALengthRepairsToNoDelimiters()
 void TstFrameReaderModes::startAndEndWithoutAnEndDelimiterRepairsToStartOnly()
 {
   IO::FrameConfig cfg;
-  cfg.frameDetection = SerialStudio::StartAndEndDelimiter;
-  cfg.startSequences = {QByteArray("$")};
+  cfg.frameDetection  = SerialStudio::StartAndEndDelimiter;
+  cfg.startSequences  = {QByteArray("$")};
+  cfg.finishSequences = {};
 
   const auto repaired = IO::FrameConfigBuilder::repairedDetection(cfg);
   QCOMPARE(repaired, SerialStudio::StartDelimiterOnly);
