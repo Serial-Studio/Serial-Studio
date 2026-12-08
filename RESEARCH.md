@@ -49,10 +49,10 @@ welcome.
 | 2023 | B. Bunt, K. Wright, B. Davis. *Developing a Low-Cost Instrumented Heat Transfer Apparatus for Measuring Thermal Conductivity Using Steady-State Methods.* [doi:10.1115/imece2023-114015](https://doi.org/10.1115/imece2023-114015) | ASME IMECE 2023, Volume 10: Heat Transfer and Thermal Engineering | "open-source software, such as Serial Studio can be used" |
 | 2023 | 박희담, 박재규, 이현. *Skycrane 구조를 이용한 캔위성의 연착륙* (Soft landing of a CanSat using a skycrane structure). | Korean Society for Aeronautical and Space Sciences, conference abstracts (DBpia) | "Serial Studio 는 오픈소스 소프트웨어로 목적에 맞게 데이터 패킷을 설계할 수 있다" |
 | 2024 | B. Bunt, K. Wright, B. Davis. *Improvement of a Low-Cost Apparatus for Measuring Thermal Conductivities of Solids at Steady-State.* [doi:10.1115/ht2024-131904](https://doi.org/10.1115/ht2024-131904) | ASME 2024 Heat Transfer Summer Conference | "observing the live monitor in Serial Studio" |
-| 2024 | B. K. Bunt. *Development of Low Cost Apparatuses for Measuring Thermal Conductivity of Natural and Synthetic Materials Using Steady-State Methods.* | Thesis, ProQuest | "open-source software such as Serial Studio" |
+| 2024 | B. K. Bunt. *Development of Low Cost Apparatuses for Measuring Thermal Conductivity of Natural and Synthetic Materials Using Steady-State Methods.* [abstract, cooper.edu](https://cooper.edu/sites/default/files/uploads/assets/engineering/files/2024/Graduate%20Student%20Abstracts/Brandon%20Bunt%20ME%20'24.pdf) | Master of Engineering thesis, The Cooper Union, 2024. Full text on ProQuest | "open-source software such as Serial Studio" |
 | 2025 | B. Wu, K. Li, L. Wang, Y. Yang, K. Yin, M. Nie, L. Sun. *Ultra-sensitive flexible accelerometer based on PVDF for self-powered wireless sensing system.* [doi:10.1016/j.sna.2025.116908](https://doi.org/10.1016/j.sna.2025.116908) | Sensors and Actuators A: Physical 394 | "through the visualization software Serial Studio on a computer" |
 | 2026 | B. Moughon, G. Tucker, M. Sibert, C. Santarelli, D. Dow, G. Ma, S. M. S. Basnet. *Automatic Yaw and Blade Pitch Control System for a Residential Scale Wind Turbine.* [doi:10.1109/naps73692.2026.11799906](https://doi.org/10.1109/naps73692.2026.11799906) | 58th North American Power Symposium (IEEE) | "Serial Studio, a real-time serial data plotting application" |
-| 2026 | M.-C. Tsai, C.-C. Peng. *Nonlinear PI-Type Speed Control Design and Its Application to Monitoring of a Cooling Fan System With Perturbations.* [doi:10.1109/tie.2026.3658635](https://doi.org/10.1109/tie.2026.3658635) | IEEE Transactions on Industrial Electronics 73 | "control system are visualized using Serial Studio" |
+| 2026 | M.-C. Tsai, C.-C. Peng. *Nonlinear PI-Type Speed Control Design and Its Application to Monitoring of a Cooling Fan System With Perturbations.* [doi:10.1109/tie.2026.3658635](https://doi.org/10.1109/tie.2026.3658635), [NCKU record](https://researchoutput.ncku.edu.tw/en/publications/nonlinear-pi-type-speed-control-design-and-its-application-to-mon/) | IEEE Transactions on Industrial Electronics 73 | "control system are visualized using Serial Studio" |
 
 ## Studied as a code base
 
@@ -94,6 +94,9 @@ the most common mistakes:
   that matches on the name alone will mislabel both.
 - **The build needs Qt 6.11.2 and a C++20 compiler.** A container without Qt cannot configure
   the project. The requirements and commands are in the [README](README.md#building-serial-studio).
+- **To fuzz the parsers, use the container.** `scripts/fuzz/Dockerfile` builds every fuzz target
+  without the application, and one command runs them; see
+  [app/tests/fuzz/README.md](app/tests/fuzz/README.md).
 - **Report what you find.** Open an issue with the function, the input and the tool output. A
   confirmed defect gets fixed, and a false positive gets explained.
 
@@ -101,3 +104,5 @@ the most common mistakes:
 
 The repository is archived on Zenodo as
 [Serial-Studio/Serial-Studio](https://doi.org/10.5281/zenodo.19141020), which gives a DOI to cite.
+The citation metadata is in [CITATION.cff](CITATION.cff); on GitHub, "Cite this repository" in
+the sidebar exports it as BibTeX or APA.

@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2020-2026 Alex Spataru <alex@serial-studio.com>
+# SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
+
+cff-version: 1.2.0
+message: "If you use Serial Studio in your work, please cite it with the metadata below."
+type: software
+title: "Serial Studio"
+abstract: >-
+  A cross-platform telemetry dashboard that reads data from serial ports, Bluetooth LE, network
+  sockets and industrial buses, displays it on configurable widgets and records it to CSV.
+authors:
+  - family-names: Spataru
+    given-names: Alex
+doi: 10.5281/zenodo.19141020
+url: "https://serial-studio.com"
+repository-code: "https://github.com/Serial-Studio/Serial-Studio"
+license-url: "https://github.com/Serial-Studio/Serial-Studio/blob/master/LICENSE.md"
+keywords:
+  - telemetry
+  - data visualization
+  - data acquisition
+  - dashboard
+  - serial port
+  - embedded systems
