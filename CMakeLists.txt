@@ -89,6 +89,7 @@ option(SS_ENABLE_OPCUA         "Build the OPC UA driver against the bundled open
 option(SS_ENABLE_EIP           "Build the EtherNet/IP driver against the libplctag stack"      ON)
 option(SS_BUILD_TESTS          "Build the C++ unit-test tier"          OFF)
 option(SS_INAPP_TESTS          "Expose the in-app --selftest suites"   OFF)
+option(SS_PARSER_ONLY          "Configure only the fuzz targets and what they link (spec 0131)" OFF)
 option(SS_REQUIRE_ICON_ART     "Fail the configure when the licensed icon art is missing" OFF)
 set(SS_ICON_ART_DIR "" CACHE PATH "Checkout of the private licensed icon art (spec 0116)")
 option(SS_UNITY_BUILD          "Monolithic jumbo build of app sources (CI compile-time)" OFF)
@@ -565,6 +566,14 @@ include(${CMAKE_SOURCE_DIR}/cmake/Signing.cmake)
 # Note: lib/ must be built first because app/ depends on its targets
 #
 #---------------------------------------------------------------------------------------------------
+
+#
+# The parser-only configure is the fuzz tier and nothing else, so it is a test configure by
+# definition; forcing the option here keeps the documented command to one switch.
+#
+if(SS_PARSER_ONLY)
+  set(SS_BUILD_TESTS ON CACHE BOOL "Build the C++ unit-test tier" FORCE)
+endif()
 
 if(SS_BUILD_TESTS)
   enable_testing()

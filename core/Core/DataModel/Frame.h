@@ -816,6 +816,13 @@ inline constexpr int kGroupIdStride = 10000;
 inline constexpr int kRuntimeGroupUidBase = 0x40000000;
 
 /**
+ * @brief Largest source id a project file may carry. A group's source id is read from the file and
+ *        multiplied by kSourceIdStride, so an unbounded one overflows the uniqueId; this bound
+ *        keeps every project uniqueId below the runtime-group base.
+ */
+inline constexpr int kMaxSourceId = kRuntimeGroupUidBase / kSourceIdStride - 1;
+
+/**
  * @brief Deterministic uniqueId for a runtime-synthesised group.
  */
 [[nodiscard]] inline constexpr int runtime_group_unique_id(int groupId) noexcept
@@ -1195,7 +1202,7 @@ inline void normalizeDatasetRanges(Dataset& d)
   g.widget         = widget;
   g.groupType      = groupType;
   g.columns        = qBound(1, ss_jsr(obj, Keys::OutputColumns, 2).toInt(), 10);
-  g.sourceId       = ss_jsr(obj, Keys::SourceId, 0).toInt();
+  g.sourceId       = qBound(0, ss_jsr(obj, Keys::SourceId, 0).toInt(), kMaxSourceId);
   g.uniqueId       = ss_jsr(obj, Keys::UniqueId, -1).toInt();
   g.parentFolderId = ss_jsr(obj, Keys::ParentFolderId, -1).toInt();
   g.enabled        = !ss_jsr(obj, Keys::Disabled, false).toBool();

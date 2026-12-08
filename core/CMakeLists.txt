@@ -109,6 +109,15 @@ endfunction()
 add_subdirectory(Core)
 add_subdirectory(Protocols)
 
+#
+# Parser-only configure (spec 0131): the fuzz targets link these two libraries and compile every
+# other source they need themselves, so the five libraries below, and the Qt modules only they
+# use, stay out of the configure.
+#
+if(SS_PARSER_ONLY)
+  return()
+endif()
+
 add_subdirectory(Pipeline)
 add_subdirectory(Devices)
 add_subdirectory(Storage)

@@ -166,6 +166,13 @@ if(BUILD_COMMERCIAL)
   )
 endif()
 
+#
+# Parser-only configure (spec 0131): the fuzz targets link seven modules between them, all shipped
+# by qtbase, qtdeclarative and qt5compat, so a container needs no more of Qt than those three.
+#
+if(SS_PARSER_ONLY)
+  set(QT_MODULES Core Gui Qml Sql Widgets Network Core5Compat)
+endif()
 
 find_package(
   Qt6 REQUIRED
@@ -254,6 +261,16 @@ include_directories(${CMAKE_SOURCE_DIR}/core/Ui)
 
 if(BUILD_COMMERCIAL AND LICENSE_GUARDS_INCLUDE_DIR)
   include_directories(${LICENSE_GUARDS_INCLUDE_DIR})
+endif()
+
+#
+# Parser-only configure: the fuzz targets compile the sources they parse with straight out of
+# core/, so they need the include roots above and nothing below this line. Returning here keeps
+# the application, its QML module, its resources and the packaging rules out of the configure.
+#
+if(SS_PARSER_ONLY)
+  add_subdirectory(tests)
+  return()
 endif()
 
 set(SOURCES

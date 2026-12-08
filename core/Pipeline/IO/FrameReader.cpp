@@ -435,7 +435,9 @@ void IO::FrameReader::noteDroppedFrame()
 }
 
 /**
- * @brief Extracts frames terminated by an end delimiter from the buffer.
+ * @brief Extracts frames terminated by an end delimiter from the buffer. An empty frame waits for
+ *        its trailing checksum like any other: skipping what is buffered so far would leave the
+ *        late checksum bytes to head, and corrupt, the next frame.
  */
 void IO::FrameReader::readEndDelimitedFrames()
 {
@@ -474,6 +476,9 @@ void IO::FrameReader::readEndDelimitedFrames()
     const auto crcPosition = endIndex + delimiter->size();
     const auto frameEndPos = crcPosition + m_checksumLength;
     if (cd->data.isEmpty()) {
+      if (m_circularBuffer.size() < frameEndPos)
+        break;
+
       consumeBytes(frameEndPos);
       continue;
     }

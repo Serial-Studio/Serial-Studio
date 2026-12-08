@@ -178,6 +178,7 @@ private slots:
 
   void backToBackStartDelimitersYieldNoFrame();
   void adjacentStartAndEndDelimitersYieldNoFrame();
+  void endDelimitedEmptyFrameSplitBeforeItsChecksumKeepsTheNextFrame();
 
   void noDelimiterModeCountsDroppedFramesWhenSaturated();
   void nullAndEmptyCapturesAreIgnored();
@@ -206,6 +207,7 @@ private slots:
   void fixedLengthChecksumWiderThanTheFrameIsDiscarded();
   void fixedLengthTimestampComesFromTheChunkHoldingTheLastByte();
   void fixedLengthWithoutALengthRepairsToNoDelimiters();
+  void startAndEndWithoutAnEndDelimiterRepairsToStartOnly();
 };
 
 /**
@@ -497,6 +499,33 @@ void TstFrameReaderModes::adjacentStartAndEndDelimitersYieldNoFrame()
 
   QCOMPARE(drainFrames(reader), QList<QByteArray>({QByteArray("ok")}));
   QCOMPARE(reader.framesExtracted(), quint64(1));
+}
+
+/**
+ * @brief An empty frame still owns the checksum that trails its delimiter (spec 0131 R10). When
+ *        that checksum arrives in a later chunk the reader must wait for it: skipping only what is
+ *        buffered leaves the trailer to head the next frame, which then fails its own checksum.
+ */
+void TstFrameReaderModes::endDelimitedEmptyFrameSplitBeforeItsChecksumKeepsTheNextFrame()
+{
+  const QString algorithm  = QStringLiteral("CRC-16");
+  const QByteArray payload = QByteArray("next");
+  const QByteArray trailer = IO::checksum(algorithm, payload);
+  const QByteArray stream  = QByteArray("\nZZ") + payload + QByteArray("\n") + trailer;
+
+  IO::FrameReader whole;
+  configureProject(whole, SerialStudio::EndDelimiterOnly, {}, {QByteArray("\n")}, algorithm);
+  whole.processData(capture(stream));
+  QCOMPARE(drainFrames(whole), QList<QByteArray>({payload}));
+
+  IO::FrameReader split;
+  configureProject(split, SerialStudio::EndDelimiterOnly, {}, {QByteArray("\n")}, algorithm);
+  split.processData(capture(stream.left(1)));
+  QVERIFY(drainFrames(split).isEmpty());
+
+  split.processData(capture(stream.mid(1)));
+  QCOMPARE(drainFrames(split), QList<QByteArray>({payload}));
+  QCOMPARE(split.checksumErrorCount(), quint64(0));
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -953,6 +982,29 @@ void TstFrameReaderModes::fixedLengthWithoutALengthRepairsToNoDelimiters()
 
   cfg.frameDetection = SerialStudio::NoDelimiters;
   QCOMPARE(IO::FrameConfigBuilder::repairedDetection(cfg), SerialStudio::NoDelimiters);
+}
+
+/**
+ * @brief Start and End framing whose end delimiter is empty used to reach the reader as it was,
+ *        which then extracted nothing. The repair turns it into Start Delimiter Only, and a
+ *        reader configured from the repaired mode frames the stream on the start delimiter.
+ */
+void TstFrameReaderModes::startAndEndWithoutAnEndDelimiterRepairsToStartOnly()
+{
+  IO::FrameConfig cfg;
+  cfg.frameDetection = SerialStudio::StartAndEndDelimiter;
+  cfg.startSequences = {QByteArray("$")};
+
+  const auto repaired = IO::FrameConfigBuilder::repairedDetection(cfg);
+  QCOMPARE(repaired, SerialStudio::StartDelimiterOnly);
+
+  IO::FrameReader reader;
+  configureProject(reader, repaired, cfg.startSequences, {});
+  reader.processData(capture(QByteArray("$ab$cd$")));
+  QCOMPARE(drainFrames(reader), QList<QByteArray>({QByteArray("ab"), QByteArray("cd")}));
+
+  cfg.finishSequences = {QByteArray(";")};
+  QCOMPARE(IO::FrameConfigBuilder::repairedDetection(cfg), SerialStudio::StartAndEndDelimiter);
 }
 
 QTEST_GUILESS_MAIN(TstFrameReaderModes)

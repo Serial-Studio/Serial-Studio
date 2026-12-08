@@ -29,7 +29,9 @@
 
 /**
  * @brief Repairs a frame-detection mode whose settings the source does not carry, so a reader
- *        never waits for a delimiter or a frame length that cannot arrive.
+ *        never waits for a delimiter or a frame length that cannot arrive. Start and End framing
+ *        with no end delimiter falls back to Start Delimiter Only: each start then closes the
+ *        frame before it, which is the nearest reading of what the source declared.
  */
 SerialStudio::FrameDetection IO::FrameConfigBuilder::repairedDetection(const FrameConfig& cfg)
 {
@@ -46,6 +48,9 @@ SerialStudio::FrameDetection IO::FrameConfigBuilder::repairedDetection(const Fra
       && cfg.startSequences.isEmpty()) [[unlikely]]
     detection =
       cfg.finishSequences.isEmpty() ? SerialStudio::NoDelimiters : SerialStudio::EndDelimiterOnly;
+
+  if (detection == SerialStudio::StartAndEndDelimiter && cfg.finishSequences.isEmpty()) [[unlikely]]
+    detection = SerialStudio::StartDelimiterOnly;
 
   if (detection == SerialStudio::EndDelimiterOnly && cfg.finishSequences.isEmpty()) [[unlikely]]
     detection = SerialStudio::NoDelimiters;

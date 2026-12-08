@@ -424,7 +424,8 @@ void DataModel::readDatasetAlarmBands(Dataset& d, const QJsonObject& obj)
 /**
  * @brief Populates @p d.transformParams from @p obj. Only numbers, strings and booleans have a
  *        script-side shape, so a nested object or array is dropped with one warning rather than
- *        reaching a transform as an opaque value.
+ *        reaching a transform as an opaque value. A parameter with an empty name is skipped: the
+ *        file is untrusted input, and no script could address it.
  */
 void DataModel::readDatasetTransformParams(Dataset& d, const QJsonObject& obj)
 {
@@ -435,7 +436,9 @@ void DataModel::readDatasetTransformParams(Dataset& d, const QJsonObject& obj)
   const auto params = obj.value(Keys::TransformParams).toObject();
   for (auto it = params.constBegin(); it != params.constEnd(); ++it) {
     const auto& value = it.value();
-    SS_ASSERT_LOG(!it.key().isEmpty());
+    if (it.key().isEmpty())
+      continue;
+
     if (value.isDouble() || value.isString() || value.isBool())
       d.transformParams.insert(it.key(), value.toVariant());
     else

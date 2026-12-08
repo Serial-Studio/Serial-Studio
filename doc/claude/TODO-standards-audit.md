@@ -289,8 +289,7 @@ committing:
   fuzz_can_reassembly.cpp, modelled on fuzz_s7_pdu.cpp: feed the bytes into the ModbusRtuCodec
   decode entry and the CanReassembly feed entry. Register them with ss_add_fuzz_target in
   app/tests/CMakeLists.txt, linking only the codec TU plus SerialStudio::Core, and check in 2-4
-  seeds under app/tests/fuzz/corpus/<name>/ taken from the existing tst_ unit inputs. FrameReader is
-  a hotpath file: write a spec first, since it needs a harness-only construction path. Verify with
+  seeds under app/tests/fuzz/corpus/<name>/ taken from the existing tst_ unit inputs. Verify with
   `ctest --test-dir <build> -R '^fuzz_' --output-on-failure` on an existing build.
   Standard: OpenSSF Concise Guide / OSS-Fuzz practice: every parser of untrusted bytes gets a fuzz
   target; the repo's own rule R14.3 'one entry point per parser of untrusted bytes'

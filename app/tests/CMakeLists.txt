@@ -233,6 +233,58 @@ function(ss_add_fuzz_target NAME)
   set(SS_UNIT_TEST_TARGETS "${SS_UNIT_TEST_TARGETS}" PARENT_SCOPE)
 endfunction()
 
+#
+# Every Built-In template plus the line grammar the line_values template shares with Quick Plot.
+# One list, so a template added to the registry reaches the parser suite and fuzz_native_parser
+# together instead of leaving one of them to fail at link time.
+#
+set(SS_NATIVE_TEMPLATE_SOURCES
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplate.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplateRegistry.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextTemplates.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryTemplates.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/WireLatchTemplates.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/MultiFrameTemplates.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplateSupport.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryBase64.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryTlv.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryCobs.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinarySlip.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryMavlink.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryNmea2000.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRtcm.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryModbus.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryMessagePack.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextDelimited.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextFixedWidth.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextKeyValue.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextIniConfig.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextAtCommands.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextXmlData.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextYamlData.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/LineFormat.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/JsonLeafScanner.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/MultiFrameBatchedSensor.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/MultiFrameTimeSeries2d.cpp
+)
+
+#
+# A parser-only configure (spec 0131) registers the fuzz targets and none of the suites: the two
+# guarded stretches below are every registration that is not one. Nothing inside them moved.
+#
+if(NOT SS_PARSER_ONLY)
+
 #---------------------------------------------------------------------------------------------------
 # Suites
 #---------------------------------------------------------------------------------------------------
@@ -1721,44 +1773,7 @@ ss_add_unit_test(tst_frame_json_legacy
 ss_add_unit_test(tst_cframe_parser
   SOURCES tst_cframe_parser.cpp
           ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/CFrameParser.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplate.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplateRegistry.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextTemplates.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryTemplates.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryFieldLayout.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryJustFloat.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/WireLatchTemplates.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/MultiFrameTemplates.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplateSupport.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryBase64.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryTlv.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryCobs.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinarySlip.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryMavlink.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryNmea2000.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRtcm.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryModbus.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/BinaryMessagePack.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextDelimited.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextFixedWidth.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextKeyValue.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextIniConfig.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextAtCommands.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextXmlData.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextYamlData.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/LineFormat.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/JsonLeafScanner.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/MultiFrameBatchedSensor.cpp
-          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/MultiFrameTimeSeries2d.cpp
+          ${SS_NATIVE_TEMPLATE_SOURCES}
           ${SS_CORE_SRC}/Pipeline/DataModel/TextCodec.cpp
           ${SS_CORE_SRC}/Ui/Misc/Utilities.cpp
   LIBS    Qt6::Core
@@ -3346,6 +3361,8 @@ if(TARGET tst_sessions_loader_index)
   target_compile_definitions(tst_sessions_loader_index PRIVATE BUILD_COMMERCIAL)
 endif()
 
+endif()
+
 # spec 0075 fuzz targets
 #
 # Untrusted-bytes harnesses (R14.3). ss_add_fuzz_target() lands with WP0: it builds a libFuzzer
@@ -3375,6 +3392,8 @@ if(COMMAND ss_add_fuzz_target)
 else()
   message(STATUS "Unit tests: skipping the spec-0075 fuzz targets, ss_add_fuzz_target lands in WP0")
 endif()
+
+if(NOT SS_PARSER_ONLY)
 
 #---------------------------------------------------------------------------------------------------
 # Connection verdict tier (spec 0075 WP-C)
@@ -3547,6 +3566,8 @@ if(TARGET Qt6::SerialBus)
   )
 endif()
 
+endif()
+
 #---------------------------------------------------------------------------------------------------
 # spec 0075 fuzz targets
 #---------------------------------------------------------------------------------------------------
@@ -3632,6 +3653,50 @@ ss_add_fuzz_target(fuzz_sse_reader
           ${SS_CORE_SRC}/Ui/AI/SseEventReader.cpp
           ${SS_CORE_SRC}/Ui/AI/Logging.cpp
   LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+#
+# The parsers a device or a project file reaches first (spec 0131): frame extraction, the Built-In
+# templates, Quick Plot's line grammar and the project reader. Each reuses the link set of the unit
+# suite that already covers the same code, so none of them needs more than that suite does.
+#
+ss_add_fuzz_target(fuzz_line_format
+  SOURCES fuzz/fuzz_line_format.cpp
+          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/LineFormat.cpp
+          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/JsonLeafScanner.cpp
+  LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+ss_add_fuzz_target(fuzz_frame_json
+  SOURCES fuzz/fuzz_frame_json.cpp
+          ${SS_CORE_SRC}/Pipeline/DataModel/TextCodec.cpp
+  LIBS    Qt6::Core
+          Qt6::Core5Compat
+          Qt6::Gui
+          SerialStudio::Core
+)
+
+ss_add_fuzz_target(fuzz_native_parser
+  SOURCES fuzz/fuzz_native_parser.cpp
+          ${SS_NATIVE_TEMPLATE_SOURCES}
+  LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+ss_add_fuzz_target(fuzz_frame_reader
+  SOURCES fuzz/fuzz_frame_reader.cpp
+          session_context_stub.cpp
+          ${SS_CORE_SRC}/Pipeline/IO/FrameReader.cpp
+          ${SS_CORE_SRC}/Pipeline/DataModel/NotificationCenter.cpp
+          ${SS_CORE_SRC}/Pipeline/Platform/AppPlatform.cpp
+  LIBS    Qt6::Core
+          Qt6::Gui
+          Qt6::Qml
+          Qt6::Widgets
+          luajit
+          ${SS_PLATFORM_LIBS}
           SerialStudio::Core
 )
 
