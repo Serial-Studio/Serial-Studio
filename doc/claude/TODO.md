@@ -90,6 +90,13 @@ CI answers every build, `ctest` and `--benchmark-hotpath` question, and runs the
 without the GUI tests; a pytest or sanitizer failure reddens the run without holding the release.
 This section holds only what CI cannot do.
 
+- [ ] Spec 0132 (CAN burst split), pushed 2026-12-07 without a build. Read the first CI run
+  (`tst_frame_reader_modes`, `fuzz_frame_reader`, `fuzz_frame_json`). On a real adapter (SLCAN,
+  Seeed, gs_usb or SocketCAN) with the CAN Bus example: every signal updates at the simulator's
+  rate, and `--verify` on that recording reports reproduced (AC7). Switch a UART project to CAN
+  in Setup, connect, and check bursts still decode per frame. Run `--dump-api-schema`: the
+  `busType` entry on `project.frameParser.dryRun` was added by hand and must show no diff. Then
+  tick the acceptance criteria and set the spec to `done`.
 - [ ] The launch legs added to `test-suite.yml` on 2026-12-02 (widget extensions, no auto-consent,
   windowed and sealed on Xvfb, CLI licensing; table in `tests/README.md`) were written without a
   run. Read the first CI run of each: the windowed and sealed legs depend on the AppImage starting
@@ -153,3 +160,27 @@ Outside this repository:
   and run `tests/integration/test_sealed_session.py` against it and against the marker package.
   Check a plain launch and a double-clicked `.ssdeploy` on macOS (the startup event pass in
   `main.cpp`). The new dialog strings need translation and the help search index a rebuild.
+
+## Specs still in progress
+
+Specs whose `status:` is not `done` or `shelved` and that have no entry above (census of
+2026-12-07; the count is unticked acceptance criteria in `spec.md`). Each needs its criteria
+checked and ticked, or the spec closed or shelved. The other open specs (0097, 0098, 0099, 0104,
+0107 to 0111, 0114, 0115, 0117, 0119, 0120, 0123, 0125, 0126, 0127 draft, 0132) already have
+their own entries.
+
+- [ ] 0087 aural alerts: 10 of 12 open.
+- [ ] 0094 Pro-content connect gate: 13 of 16 open.
+- [ ] 0095 structural invariant enforcement: 6 of 11 open.
+- [ ] 0096 deployment packages: 9 of 13 open.
+- [ ] 0100 new-user clarity: 12 of 15 open.
+- [ ] 0101 drivable UI and one command surface: 15 of 16 open.
+- [ ] 0116 Tango public icons: 12 of 15 open, and 3 tasks.
+- [ ] 0118 text field styles and sizes: 4 of 7 open.
+- [ ] 0122 AI file attachments: 6 of 8 open.
+- [ ] 0124 measured harvest: 3 of 7 open.
+- [ ] 0128 restore the trial wall: 8 of 8 open.
+- [ ] 0129 Polar license activation: 6 of 8 open.
+- [ ] 0130 bundled CANsub plugin: 9 of 9 open.
+- [ ] 0131 parser fuzz targets: 8 of 8 open; its first CI run failed two suites, fixed in
+  `c36637753`, so read the next run.
