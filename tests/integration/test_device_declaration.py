@@ -494,7 +494,7 @@ class TestDeclaredReply:
                 lambda: element(api_client, SLIDER) is not None
             ), "the declared slider never appeared"
 
-            key ={"window": MAIN, "target": SLIDER, "keys": "Up"}
+            key = {"window": MAIN, "target": SLIDER, "keys": "Up"}
             drive(api_client, "ui.automation.key", key)
             assert wait_until(
                 lambda: outcome().get("outcome") == "acknowledged", 5.0
