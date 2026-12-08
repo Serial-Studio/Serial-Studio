@@ -68,7 +68,7 @@ background text that may never make it in.
 | Respect capacity | CLAUDE.md progressive disclosure (sub-docs + auto-skills); task-scoped invariant naming in `tasks.md` |
 | Break automatic mode | `ss-hotpath` invoked before the first hotpath edit; ctor-closure rule in CLAUDE.md; the spec approval for debatable work |
 | Counterfactual self-check | `ss-implement` Definition of Done self-review; CLAUDE.md "self-review before handoff" |
-| Named lenses | `ss-spec` candidate designs; `qt-cpp-review` six named missions |
+| Named lenses | `ss-spec` candidate designs; `qt-cpp-review` six named missions; `ss-premortem` three artifact lenses, each blind to the others |
 | Externalize to free capacity | spec-driven artifacts (`spec.md`/`tasks.md`); `ss-implement` keeping `tasks.md` a live record and naming each task's binding invariant in its Does line |
 
 These disciplines sharpen practices this repo already had ("state the plan", "read before

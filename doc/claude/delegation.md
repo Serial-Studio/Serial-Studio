@@ -16,5 +16,11 @@ the spec-0069 generator), and every line an agent adds is a line the maintainer 
   acceptance check, and a donor file whose pattern the output matches. Agents never invent a
   generator, never touch a protected surface and never commit; the main session integrates the
   shared files and reviews every diff.
+- **Review briefs are blind.** A reviewing agent gets the code and its mission, never the
+  commit message, the spec, the author or the main session's suspicion: an agent handed a
+  hypothesis returns it confirmed, and one told what the change is for reviews the intent
+  instead of the code. Ask for a prediction it has to trace (the incident report, the revert
+  commit, the failing test) when an opinion would come back hedged; `ss-premortem` is that
+  procedure, with the refuter and the ground-truth check that keep its false positives out.
 - **Reports are budgeted.** Subagents return conclusions, never file dumps. Measured: hard
   output caps cut advice volume ~7x with no detectable quality loss.

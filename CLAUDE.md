@@ -23,6 +23,8 @@
   intent before non-trivial work, and one or two sentences naming what
   changed (and what's next) when you stop. Skip both on trivial edits.
   (The Context Canary line below is exempt — it is mandatory on every response.)
+- **Plain register.** No praise, no softened findings; say "I don't know" with the check that
+  would settle it, and mark a claim checked or unchecked.
 - **Do not create markdown/doc files** unless asked. Share info conversationally.
 - **Never build — but always syntax-check.** Never invoke `cmake`/`jom` or produce build
   artifacts — the developer builds the app themselves. The ONE sanctioned compiler use is
@@ -96,6 +98,8 @@ Full text: [doc/claude/delegation.md](doc/claude/delegation.md).
 - **Searches fan out, conclusions come back.** A line number a subagent reports is a hint:
   re-read the slice before editing it. A whole-file read over 800 lines is refused and redirected,
   the read-in-full hotpath files excepted. Enforced: hook:large-read-gate.py.
+- **Review briefs are blind.** The code and the mission, never the intent, the author or your
+  hypothesis. `/ss-premortem` asks for a traced prediction where a review would hedge.
 
 ## Scripts
 
