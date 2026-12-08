@@ -133,6 +133,7 @@ An ARM64 AppImage is available for Raspberry Pi and similar boards. It needs a 6
 - [Pro vs Free](./doc/help/Pro-vs-Free.md): the full feature matrix for both editions.
 - Automation: the [API reference](./doc/help/API-Reference.md) (with an [API client example](./examples/API%20Test)), the [gRPC server](./doc/help/gRPC-Server.md), and an [MCP client](./examples/MCP%20Client).
 - [AI agent guide](AGENTS.md): for ChatGPT, Claude, and other assistants.
+- [Research](RESEARCH.md): papers and theses that use or reference Serial Studio, and how to cite it.
 
 ## Building Serial Studio
 
