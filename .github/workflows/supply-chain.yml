@@ -24,6 +24,11 @@ on:
     - '.github/workflows/supply-chain.yml'
 
   workflow_dispatch:
+    inputs:
+      fuzz-seconds:
+        description: 'Seconds each fuzz target runs'
+        required: false
+        default: '300'
 
 permissions:
   contents: read
@@ -151,3 +156,67 @@ jobs:
         name: osv-report
         path: .osv-report
         if-no-files-found: ignore
+
+  #-------------------------------------------------------------------------------------------------
+  # Fuzz every parser of untrusted bytes (spec 0131)
+  #-------------------------------------------------------------------------------------------------
+  #
+  # ci.yml only replays the checked-in seeds; this is the run that looks for new inputs. It goes
+  # through scripts/fuzz/Dockerfile, the same command the fuzz README documents for outside
+  # tooling, so that command cannot rot unnoticed. Not on pull requests: a finding is rarely about
+  # the change that happened to be open, and the run costs twenty minutes.
+  #
+
+  fuzz:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    name: '🧬 Fuzz (every target, sanitizers on)'
+    timeout-minutes: 120
+    permissions:
+      contents: read
+      issues: write
+    steps:
+    - name: '🧰 Checkout'
+      uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      with:
+        persist-credentials: false
+
+    - name: '🚧 Build the fuzz container'
+      run: docker build -f scripts/fuzz/Dockerfile -t serial-studio-fuzz .
+
+    - name: '🧬 Fuzz'
+      env:
+        FUZZ_SECONDS: ${{ inputs.fuzz-seconds || '300' }}
+      run: docker run --rm -e FUZZ_SECONDS -v "$PWD/fuzz-out:/out" serial-studio-fuzz
+
+    #
+    # The logs and every crashing input: a finding is reproduced by adding its file to
+    # app/tests/fuzz/corpus/<target>/ and running ctest
+    #
+    - name: '📤 Upload logs and crash inputs'
+      if: always()
+      uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+      with:
+        name: fuzz-out
+        path: fuzz-out
+        if-no-files-found: ignore
+
+    #
+    # One tracking issue, commented on while it stays open: a weekly job nobody reads would
+    # otherwise fail in silence. Scheduled runs only, so a manual experiment opens nothing
+    #
+    - name: '🔔 Open or update the tracking issue'
+      if: failure() && github.event_name == 'schedule'
+      env:
+        GH_TOKEN: ${{ github.token }}
+        ISSUE_TITLE: 'Weekly fuzz run failed'
+      run: |
+        set -euo pipefail
+        body="The scheduled fuzz run failed: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Crash inputs and per-target logs are in its fuzz-out artifact; see app/tests/fuzz/README.md."
+        number="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+          --search "in:title \"${ISSUE_TITLE}\"" --json number --jq '.[0].number // empty')"
+        if [ -n "$number" ]; then
+          gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "$body"
+        else
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$ISSUE_TITLE" --body "$body"
+        fi
