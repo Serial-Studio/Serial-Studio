@@ -22,12 +22,44 @@
 #include "FrameReader.h"
 
 #include <chrono>
+#include <cstring>
 #include <utility>
 
 #include "Core/Checksum.h"
+#include "Core/IO/CanWire.h"
 #include "Core/SSAssert.h"
 #include "DataModel/NotificationCenter.h"
 #include "Platform/AppPlatform.h"
+
+//--------------------------------------------------------------------------------------------------
+// Record batches
+//--------------------------------------------------------------------------------------------------
+
+static constexpr qsizetype kMaxRecordsPerChunk = 32768;
+
+/**
+ * @brief Counts the serialized bus frames in a chunk (spec 0132). Anything that is not a whole
+ *        sequence of them within the split bound counts as one, so a truncated, malformed or
+ *        reassembled chunk reaches the parser whole and never loses bytes.
+ */
+[[nodiscard]] static qsizetype countCanRecords(const QByteArray& chunk) noexcept
+{
+  const char* bytes    = chunk.constData();
+  const qsizetype size = chunk.size();
+
+  qsizetype offset  = 0;
+  qsizetype records = 0;
+  while (offset < size && records < kMaxRecordsPerChunk) {
+    const qsizetype length = IO::CanWire::canRecordLength(bytes + offset, size - offset);
+    if (length <= 0)
+      return 1;
+
+    offset += length;
+    ++records;
+  }
+
+  return offset == size ? records : 1;
+}
 
 //--------------------------------------------------------------------------------------------------
 // Constructor
@@ -50,6 +82,7 @@ IO::FrameReader::FrameReader(QObject* parent)
   , m_finishAnchors{}
   , m_operationMode(SerialStudio::QuickPlot)
   , m_frameDetectionMode(SerialStudio::EndDelimiterOnly)
+  , m_recordFraming(RecordFraming::None)
   , m_circularBuffer(1024 * 1024)
   , m_queue(65536)
   , m_capturedPoolHint(0)
@@ -127,11 +160,17 @@ void IO::FrameReader::processData(const CapturedDataPtr& data)
 
   if (m_operationMode == SerialStudio::ProjectFile
       && m_frameDetectionMode == SerialStudio::NoDelimiters) {
-    framesEnqueued = m_queue.try_enqueue(data);
-    if (!framesEnqueued) [[unlikely]]
-      noteDroppedFrame();
-    else
+    const bool walk    = m_recordFraming == RecordFraming::CanFrames;
+    const auto records = walk ? countCanRecords(data->data) : qsizetype(1);
+    if (records > 1)
+      framesEnqueued = enqueueRecords(data, records);
+    else if (m_queue.try_enqueue(data)) [[likely]] {
+      framesEnqueued = true;
       ++m_framesExtracted;
+    }
+
+    else
+      noteDroppedFrame();
   }
 
   else {
@@ -354,6 +393,15 @@ void IO::FrameReader::setFrameDetectionMode(const SerialStudio::FrameDetection m
   m_frameDetectionMode = mode;
 }
 
+/**
+ * @brief Sets how the No Delimiters lane cuts a chunk into frames (spec 0132). Like every other
+ *        setter it is called before the reader is adopted, never on a live one.
+ */
+void IO::FrameReader::setRecordFraming(const RecordFraming framing)
+{
+  m_recordFraming = framing;
+}
+
 //--------------------------------------------------------------------------------------------------
 // Frame detection
 //--------------------------------------------------------------------------------------------------
@@ -405,6 +453,49 @@ void IO::FrameReader::enqueueCaptured(IO::CapturedDataPtr&& ptr,
     ++m_framesExtracted;
 
   consumeBytes(frameEndPos);
+}
+
+/**
+ * @brief Enqueues one pooled frame per bus frame of a chunk countCanRecords() found to hold
+ *        @p records of them (spec 0132). Stamps derive from the driver's first stamp and step
+ *        when its frame count matches the walk, else advance 1 ns, and never read the clock; a
+ *        full queue counts each lost record as dropped. Returns whether any was enqueued.
+ */
+bool IO::FrameReader::enqueueRecords(const IO::CapturedDataPtr& data, const qsizetype records)
+{
+  SS_ASSERT(data != nullptr, return false);
+  SS_ASSERT(records > 1 && records <= kMaxRecordsPerChunk, return false);
+
+  const bool timed = data->logicalFramesHint == records;
+  const auto step =
+    timed ? std::max(std::chrono::nanoseconds(1), data->frameStep) : std::chrono::nanoseconds(1);
+  const char* bytes = data->data.constData();
+  const auto total  = data->data.size();
+  qsizetype offset  = 0;
+  bool enqueued     = false;
+  for (qsizetype i = 0; i < records; ++i) {
+    const qsizetype length = CanWire::canRecordLength(bytes + offset, total - offset);
+    SS_ASSERT(length > 0, return enqueued);
+
+    CapturedDataPtr ptr;
+    CapturedData* cd = claimCapturedSlot(ptr);
+    cd->data.resize(length);
+    std::memcpy(cd->data.data(), bytes + offset, static_cast<size_t>(length));
+    cd->timestamp          = data->timestamp + step * static_cast<std::chrono::nanoseconds::rep>(i);
+    cd->frameStep          = std::chrono::nanoseconds(1);
+    cd->logicalFramesHint  = 0;
+    offset                += length;
+
+    if (!m_queue.try_enqueue(std::move(ptr))) [[unlikely]] {
+      noteDroppedFrame();
+      continue;
+    }
+
+    enqueued = true;
+    ++m_framesExtracted;
+  }
+
+  return enqueued;
 }
 
 /**

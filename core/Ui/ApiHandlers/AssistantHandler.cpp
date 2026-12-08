@@ -431,6 +431,7 @@ API::CommandResponse API::Handlers::AssistantHandler::scriptApply(const QString&
   setParams.remove(Keys::FrameEnd);
   setParams.remove(Keys::HexadecimalDelimiters);
   setParams.remove(Keys::ChecksumAlgorithm);
+  setParams.remove(Keys::BusType);
   setParams.remove(QStringLiteral("operationMode"));
 
   const auto setResp = forward(setInner, QStringLiteral("inner"), setParams);

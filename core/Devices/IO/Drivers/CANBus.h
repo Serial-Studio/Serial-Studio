@@ -224,6 +224,7 @@ private:
   QByteArray m_frameBatch;
   CapturedData::SteadyTimePoint m_batchFirstStamp;
   CapturedData::SteadyTimePoint m_batchLastStamp;
+  CapturedData::SteadyTimePoint m_batchEndStamp;
 
   IsoTpReassembler m_isoTp;
   J1939TransportReassembler m_j1939;

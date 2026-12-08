@@ -197,7 +197,8 @@
   reuses them, never re-derive the layout). `finalizeSession()` stamps them into the
   session row together with `app_version`, `capture_format`
   (`DatabaseManager::kCaptureFormatVersion`), `repro_class` (JSON: controlScript /
-  transformsPresent / tablesPresent / virtualDatasets), and the link-loss counters sampled
+  transformsPresent / tablesPresent / virtualDatasets / canRecordSplit, the last marking a
+  capture whose reader split CAN batches, so the verifier splits on replay only then: spec 0132), and the link-loss counters sampled
   at 1 Hz on the main thread (`Export::sampleSessionHealth`, delta-accumulated,
   decrease = reader reset). All new `sessions` columns are nullable; NULL means legacy
   capture. The schema `PRAGMA user_version` is `kUserVersion` (4); migration is `migrateSessionsTable` (additive ALTERs,

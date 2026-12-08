@@ -2279,6 +2279,7 @@
     },
     "project.frameParser.dryRun": {
       "fields": {
+        "busType": 18,
         "checksumAlgorithm": 2,
         "code": 3,
         "decoderMethod": 4,
@@ -2297,7 +2298,7 @@
         "operationMode": 12
       },
       "reserved": [],
-      "next": 18
+      "next": 19
     },
     "project.frameParser.getCode": {
       "fields": {

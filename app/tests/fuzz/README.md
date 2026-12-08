@@ -48,7 +48,7 @@ Four targets cover what a device or a project file reaches first (spec 0131):
 
 | Target | Parses | Checks beyond a crash |
 |--------|--------|-----------------------|
-| `fuzz_frame_reader` | A byte stream, under a frame configuration taken from the input | The same stream fed whole and in small chunks yields the same frames |
+| `fuzz_frame_reader` | A byte stream, under a frame configuration taken from the input | The same stream fed whole and in small chunks yields the same frames; under No Delimiters, a CAN-framed reader returns every byte and cuts only whole bus frames |
 | `fuzz_native_parser` | One frame, through the Built-In template the first two bytes select | The allocation-free path stays inside the scratch it was given |
 | `fuzz_line_format` | One Quick Plot line | Fields stay inside the line; a detected format tokenizes to the same count |
 | `fuzz_frame_json` | A project file | A project that reads also reloads, and from the first save on, saving and loading changes nothing |

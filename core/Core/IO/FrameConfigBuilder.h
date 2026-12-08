@@ -36,6 +36,12 @@ namespace IO::FrameConfigBuilder {
  */
 [[nodiscard]] SerialStudio::FrameDetection repairedDetection(const FrameConfig& cfg);
 
+/**
+ * @brief Returns how a No Delimiters reader cuts the chunks of a source on @p busType (a
+ *        SerialStudio::BusType as int): CAN frames for a CAN bus, nothing otherwise (spec 0132).
+ */
+[[nodiscard]] RecordFraming recordFramingFor(int busType);
+
 [[nodiscard]] FrameConfig build(const Core::Bus::ProjectStructureSnapshot& project,
                                 SerialStudio::OperationMode mode,
                                 const FrameConfig& source0Config,

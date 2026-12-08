@@ -144,6 +144,7 @@ private:
 
   bool m_controlScriptSeen;
   bool m_finalsVerifiable;
+  bool m_canRecordSplit;
   QSet<qint64> m_virtualDatasets;
 
   QString m_regenPath;

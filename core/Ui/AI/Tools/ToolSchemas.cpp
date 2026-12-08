@@ -265,6 +265,11 @@ static QJsonObject scriptPropsBag()
                  QStringLiteral("[frame_parser] Treat frameStart / frameEnd as hex bytes."));
   props[Keys::ChecksumAlgorithm] = makeProperty(
     QStringLiteral("string"), QStringLiteral("[frame_parser] Checksum name (or empty for none)."));
+  props[Keys::BusType] =
+    makeProperty(QStringLiteral("integer"),
+                 QStringLiteral("[frame_parser] The source's bus type. 5=CAN Bus: with "
+                                "frameDetection 2 the bytes are cut into one frame per bus "
+                                "frame, as on a live bus. Dry run only, never saved."));
   props[QStringLiteral("operationMode")] = makeProperty(
     QStringLiteral("integer"), QStringLiteral("[frame_parser] 0=ProjectFile, 2=QuickPlot."));
   props[QStringLiteral("sampleFrame")] = makeProperty(

@@ -68,6 +68,7 @@ static void configureAndFeed(IO::FrameReader& reader,
 {
   reader.setOperationMode(spec.operationMode);
   reader.setFrameDetectionMode(spec.frameDetection);
+  reader.setRecordFraming(spec.recordFraming);
   reader.setFixedLength(spec.fixedFrameLength);
   reader.setByteRules(spec.headerMask, spec.headerValue, spec.bodyMask, spec.bodyValue);
   reader.setStartSequences(spec.startSequences);

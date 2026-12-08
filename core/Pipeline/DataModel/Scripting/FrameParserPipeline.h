@@ -29,6 +29,7 @@
 #include <QStringList>
 #include <QVector>
 
+#include "Core/IO/FrameConfig.h"
 #include "Core/SerialStudio.h"
 #include "DataModel/Scripting/ReplayRowCodec.h"
 
@@ -53,6 +54,7 @@ struct PipelineSpec {
   quint8 headerValue                        = 0;
   quint8 bodyMask                           = 0;
   quint8 bodyValue                          = 0;
+  IO::RecordFraming recordFraming           = IO::RecordFraming::None;
 };
 
 /**

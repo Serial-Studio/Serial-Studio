@@ -32,6 +32,7 @@
 
 #include "Core/Checksum.h"
 #include "Core/IconRegistry.h"
+#include "Core/IO/FrameConfigBuilder.h"
 #include "Core/SerialStudio.h"
 #include "Core/Services.h"
 #include "Core/SSAssert.h"
@@ -657,6 +658,7 @@ void DataModel::FrameParserModel::dryRun(const QString& input, bool hex)
   spec.frameDetection    = static_cast<SerialStudio::FrameDetection>(src.frameDetection);
   spec.decoderMethod     = static_cast<SerialStudio::DecoderMethod>(src.decoderMethod);
   spec.checksumAlgorithm = src.checksumAlgorithm;
+  spec.recordFraming     = IO::FrameConfigBuilder::recordFramingFor(src.busType);
 
   const auto fixed      = DataModel::fixed_frame_settings(src);
   spec.fixedFrameLength = fixed.length;

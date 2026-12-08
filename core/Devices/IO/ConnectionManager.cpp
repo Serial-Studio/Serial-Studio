@@ -1021,8 +1021,11 @@ void IO::ConnectionManager::setBusType(SerialStudio::BusType type)
   if (m_busType == type && m_devices.find(0) != m_devices.end()) {
     const auto opMode = m_operationMode;
     if (opMode == SerialStudio::ProjectFile && m_project->sources.size() == 1
-        && m_project->sources[0].busType != static_cast<int>(type))
+        && m_project->sources[0].busType != static_cast<int>(type)) {
       m_uiSync.publishSource0BusType(type);
+      resetFrameReader();
+    }
+
     return;
   }
 
@@ -1101,6 +1104,7 @@ void IO::ConnectionManager::setBusType(SerialStudio::BusType type)
   if (opMode == SerialStudio::ProjectFile && m_project->sources.size() == 1) {
     m_uiSync.publishSource0BusType(type);
     (void)m_uiSync.captureToSource0(type, activeUiDriver(), nullptr, true);
+    resetFrameReader();
   }
 
   m_uiSync.publishActiveUiDriverSettings(type, activeUiDriver());

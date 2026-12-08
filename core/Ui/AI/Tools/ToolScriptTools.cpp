@@ -117,6 +117,7 @@ static QString frameParserDryRunCommand(const QJsonObject& args, QJsonObject& dr
       Keys::FrameEnd,
       Keys::HexadecimalDelimiters,
       Keys::ChecksumAlgorithm,
+      Keys::BusType,
       Keys::KeyView("operationMode"),
     };
     for (const auto& k : keys)

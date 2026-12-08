@@ -27,7 +27,10 @@
 #include <QString>
 #include <QTest>
 
+#include "Core/Bus/Messages.h"
 #include "Core/Checksum.h"
+#include "Core/DataModel/Frame.h"
+#include "Core/IO/CanWire.h"
 #include "Core/IO/FrameConfigBuilder.h"
 #include "IO/FrameReader.h"
 
@@ -80,6 +83,23 @@ static QList<IO::CapturedDataPtr> drainCaptures(IO::FrameReader& reader)
     items.append(item);
 
   return items;
+}
+
+/**
+ * @brief Returns the nanoseconds from @p from to @p to, so a failed comparison prints both values.
+ */
+static qint64 nanosBetween(SteadyTimePoint from, SteadyTimePoint to)
+{
+  return qint64(std::chrono::duration_cast<std::chrono::nanoseconds>(to - from).count());
+}
+
+/**
+ * @brief Serializes one bus frame with the CAN driver's own serializer and a recognisable payload.
+ */
+static QByteArray canRecord(quint32 id, bool extended, int payloadSize)
+{
+  return IO::CanWire::serializeFrame(
+    id, extended, QByteArray(payloadSize, char(0x10 + (id & 0x0F))));
 }
 
 /**
@@ -181,6 +201,12 @@ private slots:
   void endDelimitedEmptyFrameSplitBeforeItsChecksumKeepsTheNextFrame();
 
   void noDelimiterModeCountsDroppedFramesWhenSaturated();
+  void canFramedReaderSplitsABurstIntoOneFramePerRecord();
+  void canFramedReaderKeepsMixedFormatsAndFdLengthsIntact();
+  void canSourceConfigurationReplaysAnArchivedChunkLikeTheLiveRun();
+  void canFramedReaderKeepsAMalformedChunkWhole();
+  void readerWithoutRecordFramingKeepsACanShapedChunkWhole();
+  void canFramedReaderCountsEachDroppedRecordWhenSaturated();
   void nullAndEmptyCapturesAreIgnored();
 
   void leavingProjectFileClearsTheChecksum();
@@ -563,6 +589,183 @@ void TstFrameReaderModes::noDelimiterModeCountsDroppedFramesWhenSaturated()
   QCOMPARE(drainFrames(reader), QList<QByteArray>({QByteArray("tail")}));
   QCOMPARE(reader.framesExtracted(), extracted + 1);
   QCOMPARE(reader.droppedFrameCount(), dropped);
+}
+
+/**
+ * @brief The CAN driver publishes every bus frame of one adapter read as a single chunk, and a
+ *        parser reads one frame per call (spec 0132). A CAN-framed reader must hand each frame
+ *        over on its own, in order, stamped from the driver's first stamp and step.
+ */
+void TstFrameReaderModes::canFramedReaderSplitsABurstIntoOneFramePerRecord()
+{
+  IO::FrameReader reader;
+  configureProject(reader, SerialStudio::NoDelimiters, {}, {});
+  reader.setRecordFraming(IO::RecordFraming::CanFrames);
+
+  constexpr int kRecords = 5;
+  QList<QByteArray> records;
+  QByteArray batch;
+  for (int i = 0; i < kRecords; ++i) {
+    records.append(canRecord(0x100 + quint32(i), false, 8));
+    batch.append(records.last());
+  }
+
+  const auto stamp = SteadyClock::now();
+  const auto step  = std::chrono::microseconds(250);
+  reader.processData(IO::makeCapturedData(batch, stamp, step, kRecords));
+
+  const auto captures = drainCaptures(reader);
+  QCOMPARE(captures.size(), kRecords);
+  QCOMPARE(reader.framesExtracted(), quint64(kRecords));
+  QCOMPARE(reader.droppedFrameCount(), quint64(0));
+  QCOMPARE(reader.bytesReceived(), quint64(batch.size()));
+  for (int i = 0; i < kRecords; ++i) {
+    QCOMPARE(captures.at(i)->data, records.at(i));
+    QCOMPARE(nanosBetween(stamp, captures.at(i)->timestamp), qint64(250000) * i);
+    QCOMPARE(captures.at(i)->logicalFramesHint, qsizetype(0));
+  }
+}
+
+/**
+ * @brief One read can mix standard, extended and CAN FD frames of any payload length. The walk
+ *        reads each frame's own format bit and length byte, so every one comes back intact.
+ */
+void TstFrameReaderModes::canFramedReaderKeepsMixedFormatsAndFdLengthsIntact()
+{
+  IO::FrameReader reader;
+  configureProject(reader, SerialStudio::NoDelimiters, {}, {});
+  reader.setRecordFraming(IO::RecordFraming::CanFrames);
+
+  const QList<QByteArray> records = {canRecord(0x123, false, 3),
+                                     canRecord(0x18FEF100, true, 8),
+                                     canRecord(0x321, false, 12),
+                                     canRecord(0x1ABCDE00, true, 64),
+                                     canRecord(0x7FF, false, 0)};
+  QCOMPARE(records.at(0).size(), 11);
+  QCOMPARE(records.at(1).size(), 13);
+  QCOMPARE(records.at(2).size(), 15);
+  QCOMPARE(records.at(3).size(), 69);
+
+  reader.processData(capture(records.join()));
+  QCOMPARE(drainFrames(reader), records);
+  QCOMPARE(reader.framesExtracted(), quint64(records.size()));
+}
+
+/**
+ * @brief The session verifier replays an archived chunk with no frame count and no timing,
+ *        through a reader built from the stored project. A CAN source must configure that reader
+ *        to split exactly as the live one did, or a recording would never verify.
+ */
+void TstFrameReaderModes::canSourceConfigurationReplaysAnArchivedChunkLikeTheLiveRun()
+{
+#ifdef BUILD_COMMERCIAL
+  DataModel::Source source;
+  source.sourceId       = 0;
+  source.busType        = static_cast<int>(SerialStudio::BusType::CanBus);
+  source.frameDetection = static_cast<int>(SerialStudio::NoDelimiters);
+
+  Core::Bus::ProjectStructureSnapshot project{};
+  project.sources.push_back(source);
+  const auto config =
+    IO::FrameConfigBuilder::build(project, SerialStudio::ProjectFile, IO::FrameConfig{}, 0);
+  QCOMPARE(config.recordFraming, IO::RecordFraming::CanFrames);
+
+  project.sources[0].busType = static_cast<int>(SerialStudio::BusType::UART);
+  const auto uart =
+    IO::FrameConfigBuilder::build(project, SerialStudio::ProjectFile, IO::FrameConfig{}, 0);
+  QCOMPARE(uart.recordFraming, IO::RecordFraming::None);
+
+  IO::FrameReader reader;
+  reader.setOperationMode(config.operationMode);
+  reader.setFrameDetectionMode(config.frameDetection);
+  reader.setRecordFraming(config.recordFraming);
+
+  const QList<QByteArray> records = {
+    canRecord(0x101, false, 8), canRecord(0x102, false, 8), canRecord(0x18DAF110, true, 8)};
+  reader.processData(IO::makeCapturedData(records.join()));
+
+  const auto captures = drainCaptures(reader);
+  QCOMPARE(captures.size(), records.size());
+  for (int i = 0; i < records.size(); ++i) {
+    QCOMPARE(captures.at(i)->data, records.at(i));
+    QCOMPARE(nanosBetween(captures.at(0)->timestamp, captures.at(i)->timestamp), qint64(i));
+  }
+#else
+  QSKIP("The CAN bus type exists in commercial builds only");
+#endif
+}
+
+/**
+ * @brief A chunk that is not a whole sequence of bus frames cannot be cut safely, so it reaches
+ *        the parser as one frame: a truncated frame, a length byte past 64, and a reassembled
+ *        long message, whose 0xFF length marker means "the rest of the chunk".
+ */
+void TstFrameReaderModes::canFramedReaderKeepsAMalformedChunkWhole()
+{
+  IO::FrameReader reader;
+  configureProject(reader, SerialStudio::NoDelimiters, {}, {});
+  reader.setRecordFraming(IO::RecordFraming::CanFrames);
+
+  const QByteArray truncated = canRecord(0x100, false, 8) + canRecord(0x101, false, 8).left(7);
+  reader.processData(capture(truncated));
+  QCOMPARE(drainFrames(reader), QList<QByteArray>({truncated}));
+
+  QByteArray bad_length = canRecord(0x100, false, 8) + canRecord(0x101, false, 8);
+  bad_length[13]        = char(65);
+  reader.processData(capture(bad_length));
+  QCOMPARE(drainFrames(reader), QList<QByteArray>({bad_length}));
+
+  QByteArray reassembled = canRecord(0x18ECFF00, true, 8) + QByteArray(40, char(0x55));
+  reassembled[4]         = char(0xFF);
+  reader.processData(capture(reassembled));
+  QCOMPARE(drainFrames(reader), QList<QByteArray>({reassembled}));
+
+  const QByteArray single = canRecord(0x100, false, 8);
+  reader.processData(capture(single));
+  QCOMPARE(drainFrames(reader), QList<QByteArray>({single}));
+  QCOMPARE(reader.framesExtracted(), quint64(4));
+  QCOMPARE(reader.droppedFrameCount(), quint64(0));
+}
+
+/**
+ * @brief Without record framing a CAN-shaped chunk stays one frame. That is every source that is
+ *        not a CAN bus, and the replay of a session recorded before the split existed.
+ */
+void TstFrameReaderModes::readerWithoutRecordFramingKeepsACanShapedChunkWhole()
+{
+  IO::FrameReader reader;
+  configureProject(reader, SerialStudio::NoDelimiters, {}, {});
+
+  const QByteArray batch = canRecord(0x100, false, 8) + canRecord(0x101, false, 8);
+  reader.processData(
+    IO::makeCapturedData(batch, SteadyClock::now(), std::chrono::nanoseconds(1), 2));
+
+  QCOMPARE(drainFrames(reader), QList<QByteArray>({batch}));
+  QCOMPARE(reader.framesExtracted(), quint64(1));
+}
+
+/**
+ * @brief A split frame takes a queue slot like any other. Past saturation each lost bus frame is
+ *        counted on its own, so extracted plus dropped still equals the frames the bus delivered.
+ */
+void TstFrameReaderModes::canFramedReaderCountsEachDroppedRecordWhenSaturated()
+{
+  IO::FrameReader reader;
+  configureProject(reader, SerialStudio::NoDelimiters, {}, {});
+  reader.setRecordFraming(IO::RecordFraming::CanFrames);
+
+  constexpr int kBatches = 300;
+  constexpr int kRecords = 256;
+  QByteArray batch;
+  for (int i = 0; i < kRecords; ++i)
+    batch.append(canRecord(quint32(i), false, 8));
+
+  for (int i = 0; i < kBatches; ++i)
+    reader.processData(capture(batch));
+
+  QVERIFY(reader.droppedFrameCount() > 0);
+  QCOMPARE(reader.framesExtracted() + reader.droppedFrameCount(), quint64(kBatches) * kRecords);
+  QCOMPARE(quint64(drainFrames(reader).size()), reader.framesExtracted());
 }
 
 /**

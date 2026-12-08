@@ -59,6 +59,22 @@ SerialStudio::FrameDetection IO::FrameConfigBuilder::repairedDetection(const Fra
 }
 
 /**
+ * @brief Maps a source's bus type to its record framing. The one home of that rule: the live
+ *        reader, the session verifier and the parser preview must all cut a chunk the same way.
+ */
+IO::RecordFraming IO::FrameConfigBuilder::recordFramingFor(const int busType)
+{
+#ifdef BUILD_COMMERCIAL
+  if (busType == static_cast<int>(SerialStudio::BusType::CanBus))
+    return RecordFraming::CanFrames;
+#else
+  Q_UNUSED(busType)
+#endif
+
+  return RecordFraming::None;
+}
+
+/**
  * @brief Builds the reader configuration for @p deviceId from the retained project structure and
  *        operation mode (spec 0077): Quick Plot and Console Only sessions use source 0's framing
  *        as published, a project source its own framing settings, and a source the project does
@@ -98,6 +114,8 @@ IO::FrameConfig IO::FrameConfigBuilder::build(const Core::Bus::ProjectStructureS
     cfg.bodyValue        = fixed.bodyValue;
 
     cfg.frameDetection = repairedDetection(cfg);
+
+    cfg.recordFraming = recordFramingFor(src.busType);
     return cfg;
   }
 

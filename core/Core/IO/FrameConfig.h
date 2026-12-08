@@ -36,6 +36,16 @@ namespace IO {
 inline constexpr int kMaxFixedFrameLength = 512 * 1024;
 
 /**
+ * @brief How a No Delimiters reader cuts a chunk into frames (spec 0132). CanFrames walks the
+ *        CAN driver's self-describing records, so a parser sees one bus frame per call however
+ *        many the adapter delivered in one read.
+ */
+enum class RecordFraming : quint8 {
+  None,
+  CanFrames,
+};
+
+/**
  * @brief Plain aggregate carrying all FrameReader configuration parameters.
  */
 struct FrameConfig {
@@ -49,6 +59,7 @@ struct FrameConfig {
   quint8 headerValue                          = 0;
   quint8 bodyMask                             = 0;
   quint8 bodyValue                            = 0;
+  RecordFraming recordFraming                 = RecordFraming::None;
 };
 
 }  // namespace IO

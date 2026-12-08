@@ -32,6 +32,7 @@
 #include <QtLogging>
 
 #include "Core/Checksum.h"
+#include "Core/IO/CanWire.h"
 #include "Core/IO/FrameConfig.h"
 #include "Core/IO/FrameConfigBuilder.h"
 #include "IO/FrameReader.h"
@@ -154,6 +155,7 @@ static void configure(IO::FrameReader& reader, const IO::FrameConfig& cfg)
 {
   reader.setOperationMode(cfg.operationMode);
   reader.setFrameDetectionMode(IO::FrameConfigBuilder::repairedDetection(cfg));
+  reader.setRecordFraming(cfg.recordFraming);
   reader.setStartSequences(cfg.startSequences);
   reader.setFinishSequences(cfg.finishSequences);
   reader.setFixedLength(cfg.fixedFrameLength);
@@ -187,11 +189,34 @@ static QList<QByteArray> extract(const IO::FrameConfig& cfg,
 }
 
 /**
+ * @brief Feeds @p stream as one chunk to a CAN-framed No Delimiters reader (spec 0132). However
+ *        the chunk is cut, the frames must add up to the stream, byte for byte, and a chunk cut
+ *        into several must hold nothing but whole bus frames.
+ */
+static void checkCanFraming(const QByteArray& stream)
+{
+  IO::FrameConfig cfg;
+  cfg.operationMode  = SerialStudio::ProjectFile;
+  cfg.frameDetection = SerialStudio::NoDelimiters;
+  cfg.recordFraming  = IO::RecordFraming::CanFrames;
+
+  const auto frames = extract(cfg, stream, stream.size());
+  if (frames.join() != stream)
+    std::abort();
+
+  for (const auto& frame : frames)
+    if (frames.size() > 1
+        && IO::CanWire::canRecordLength(frame.constData(), frame.size()) != frame.size())
+      std::abort();
+}
+
+/**
  * @brief Drives frame extraction with a device-chosen stream under an input-chosen configuration
  *        (spec 0131 R1, R5, R10). The stream is extracted once whole and once in small chunks by
  *        two fresh readers, and the frames must match: a serial port hands over bytes in
  *        arbitrary pieces, so a frame that survives only one way of cutting the stream is a
- *        frame lost in the field. No Delimiters mode is exempt, since there a chunk IS a frame.
+ *        frame lost in the field. No Delimiters mode is exempt, since there a chunk IS a frame;
+ *        its inputs check the CAN record walk instead.
  */
 extern "C" int LLVMFuzzerTestOneInput(const uint8_t* data, size_t size)
 {
@@ -209,8 +234,10 @@ extern "C" int LLVMFuzzerTestOneInput(const uint8_t* data, size_t size)
   const bool project   = cfg.operationMode == SerialStudio::ProjectFile;
   const auto whole     = extract(cfg, stream, stream.size());
   const auto split     = extract(cfg, stream, chunk);
-  if (project && detection == SerialStudio::NoDelimiters)
+  if (project && detection == SerialStudio::NoDelimiters) {
+    checkCanFraming(stream);
     return 0;
+  }
 
   if (whole != split)
     std::abort();

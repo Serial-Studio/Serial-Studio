@@ -319,7 +319,11 @@ export or report workers.
 
 - `IO::CapturedData` (`HAL_Driver.h`): `data` (`QByteArray`, inline COW — no second
   `shared_ptr` indirection), `timestamp` (steady_clock), `frameStep` (ns cadence),
-  `logicalFramesHint`. `CapturedDataPtr` is the hotpath transport.
+  `logicalFramesHint`. `CapturedDataPtr` is the hotpath transport. The hint is timing only; a
+  chunk is cut into frames by the reader's configuration. For a CAN source
+  (`FrameConfig::recordFraming`, set from the source's bus type) the No Delimiters lane walks the
+  self-describing records of `Core/IO/CanWire.h` and enqueues one frame per bus frame (spec
+  0132); a chunk that is not a whole sequence of them stays one frame.
 - Drivers publish via `HAL_Driver::publishReceivedData(...)`. When cadence is known, fill
   `frameStep`; when backdatable (e.g. audio: `timestamp = now - step * (totalFrames - 1)`),
   do so. Never emit timing-free `QByteArray`.

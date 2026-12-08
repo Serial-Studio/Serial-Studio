@@ -94,6 +94,7 @@ Sessions::Verifier::Verifier(const Options& options, Core::Bus::MessageBus& bus)
   , m_readingsIntegrity(QStringLiteral("missing"))
   , m_controlScriptSeen(false)
   , m_finalsVerifiable(true)
+  , m_canRecordSplit(false)
   , m_firstFrameChunk(-1)
   , m_lastFeedChunks(0)
   , m_lastFeedFrames(0)
@@ -446,6 +447,7 @@ void Sessions::Verifier::classifySession()
   const bool transformsFed = obj.value(QStringLiteral("transformsPresent")).toBool()
                           && obj.value(QStringLiteral("tablesPresent")).toBool();
   m_finalsVerifiable       = !transformsFed;
+  m_canRecordSplit         = obj.value(QStringLiteral("canRecordSplit")).toBool();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -593,7 +595,8 @@ bool Sessions::Verifier::feedArchivedBytes(bool injectTimestamps)
 
 /**
  * @brief Returns the FrameReader for @p deviceId, creating it from the production FrameConfig
- *        on first use.
+ *        on first use. CAN record framing applies only to a session whose capturing build split
+ *        batches (spec 0132): an older one replays whole, as its readings were decoded.
  */
 IO::FrameReader& Sessions::Verifier::readerForDevice(int deviceId)
 {
@@ -611,6 +614,7 @@ IO::FrameReader& Sessions::Verifier::readerForDevice(int deviceId)
   auto reader = std::make_unique<IO::FrameReader>();
   reader->setOperationMode(config.operationMode);
   reader->setFrameDetectionMode(config.frameDetection);
+  reader->setRecordFraming(m_canRecordSplit ? config.recordFraming : IO::RecordFraming::None);
   reader->setFixedLength(config.fixedFrameLength);
   reader->setByteRules(config.headerMask, config.headerValue, config.bodyMask, config.bodyValue);
   reader->setStartSequences(config.startSequences);

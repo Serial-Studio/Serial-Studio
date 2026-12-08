@@ -59,7 +59,8 @@ directly to `setCode` to flip and replace in one call.
    bytes are given.
 4. **Dry-run (pipeline)**: `assistant.script.dryRun{kind:"frame_parser",
    code, language, inputBytesHex, decoderMethod, frameDetection,
-   frameStart, frameEnd, hexadecimalDelimiters, checksumAlgorithm}`.
+   frameStart, frameEnd, hexadecimalDelimiters, checksumAlgorithm,
+   busType}`.
    The bytes are driven through the same FrameReader + decoder switch
    the live FrameBuilder uses, then handed to `parse()`. Returns
    per-frame `rawHex` + `decoderOutput` + `rows`, plus
@@ -161,6 +162,17 @@ and "shows garbage". Knowing the matrix below saves an iteration.
 | 2 | NoDelimiters | The whole captured chunk (the driver's chunk boundary IS the frame boundary). | Fixed-size binary, COBS (parser splits on `0x00`), protobuf over UDP, length-prefixed binary. |
 | 3 | StartDelimiterOnly | Between this start marker and the next one. | Protocols that lead with a sync word but have no terminator. |
 | 4 | FixedLength | Exactly `frameLength` bytes (checksum included). Optional header rule (`frameHeaderMask` / `frameHeaderValue`) picks the first byte, body rule (`frameBodyMask` / `frameBodyValue`) must hold for every other byte; a mask of 0 disables a rule. | Fixed-size binary records with no delimiter, where a bit pattern in the first byte lets the reader re-align after a lost byte. |
+
+**CAN Bus is the one exception to "the chunk is the frame".** The CAN
+driver delivers every bus frame of one adapter read in a single chunk,
+and the reader cuts it back so `parse()` runs once per bus frame:
+`[ID_hi, ID_lo, DLC, payload]` padded to 11 bytes for a standard ID,
+`[0x80|ID28..24, ID23..16, ID15..8, ID7..0, DLC, payload]` padded to 13
+for an extended one, longer for CAN FD payloads. Write the parser for
+ONE frame. To dry-run a capture that holds several, pass `busType: 5`
+with `frameDetection: 2`; without it the dry run hands `parse()` the
+whole capture as one frame and only the first message decodes.
+`busType` affects the dry run only and is never saved to the source.
 
 When `frameDetection` requires a delimiter that's empty or missing,
 or FixedLength has a `frameLength` outside 1 to 524288,

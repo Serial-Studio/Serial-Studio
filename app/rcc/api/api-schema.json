@@ -4866,6 +4866,10 @@
         "description": "Compile and execute frame parser code against raw stream bytes WITHOUT touching the live project. Drives the full pipeline: extraction (delimiters / detection) -> decoder switch -> parse(). Identical code path to the live FrameBuilder and the frame parser test dialog. Required: code, language, inputBytesHex (preferred; binary-safe) or inputBytes (UTF-8 text). Recommended: decoderMethod + frameDetection + frameStart / frameEnd + checksumAlgorithm, otherwise sensible defaults apply (PlainText, EndDelimiterOnly, no delimiters, no checksum). Returns per-frame raw / decoder / rows plus extractedCount / consumedBytes / remainingBytes / droppedFrames. For binary protocols (COBS, Modbus, custom binary) pick decoderMethod=3 (Binary); the text decoders run through QString::fromUtf8 and corrupt non-ASCII bytes.",
         "name": "project.frameParser.dryRun",
         "properties": {
+            "busType": {
+                "description": "Bus type of the source the bytes came from (a source's busType; default 0). 5=CAN Bus: with frameDetection=2 the input is cut into one frame per bus frame, as the live reader does.",
+                "type": "integer"
+            },
             "checksumAlgorithm": {
                 "description": "Checksum name to validate trailing bytes. Empty (default) = none.",
                 "type": "string"

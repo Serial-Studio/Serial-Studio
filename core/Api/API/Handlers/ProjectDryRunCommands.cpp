@@ -40,6 +40,7 @@
 #include "AppState.h"
 #include "Core/DataModel/Frame.h"
 #include "Core/EnumLabels.h"
+#include "Core/IO/FrameConfigBuilder.h"
 #include "Core/SerialStudio.h"
 #include "DataModel/FrameBuilder.h"
 #include "DataModel/PipelineModules.h"
@@ -183,6 +184,11 @@ void API::Handlers::ProjectDryRunCommands::registerFrameParserDryRunCommands()
        {QString(Keys::ChecksumAlgorithm),
         QStringLiteral("string"),
         QStringLiteral("Checksum name to validate trailing bytes. Empty (default) = none.")},
+       {QString(Keys::BusType),
+        QStringLiteral("integer"),
+        QStringLiteral("Bus type of the source the bytes came from (a source's busType; "
+                       "default 0). 5=CAN Bus: with frameDetection=2 the input is cut into one "
+                       "frame per bus frame, as the live reader does.")},
        {QStringLiteral("operationMode"),
         QStringLiteral("integer"),
         QStringLiteral("0=ProjectFile (default; runs decoder + parser), 2=QuickPlot (line "
@@ -479,6 +485,8 @@ API::CommandResponse API::Handlers::ProjectDryRunCommands::frameParserDryRun(
   spec.decoderMethod = static_cast<SerialStudio::DecoderMethod>(
     params.value(Keys::DecoderMethod).toInt(int(SerialStudio::PlainText)));
   spec.checksumAlgorithm = params.value(Keys::ChecksumAlgorithm).toString();
+  spec.recordFraming =
+    IO::FrameConfigBuilder::recordFramingFor(params.value(Keys::BusType).toInt(0));
 
   const QString fixedError = applyFixedFrameParams(params, spec);
   if (!fixedError.isEmpty())

@@ -28,6 +28,7 @@
 #include <stdexcept>
 #include <utility>
 
+#include "Core/IO/CanWire.h"
 #include "Core/Services.h"
 #include "Core/SSAssert.h"
 #include "Core/TimerEvents.h"
@@ -39,8 +40,8 @@
 // Default CAN FD data-phase bitrate (the gs_usb backend applies the same fallback)
 static constexpr quint32 kDefaultDataBitrate = 2000000;
 
-// DLC byte marking a reassembled long frame (a bus frame never exceeds 64)
-static constexpr quint8 kLongFrameDlcMarker = 0xFF;
+// Largest overlap with the previous batch that is nudged forward instead of left as stamped
+static constexpr auto kMaxStampNudge = std::chrono::milliseconds(1);
 
 // Bus frames published in one chunk before the batch is flushed for latency
 static constexpr qsizetype kMaxBatchedFrames = 256;
@@ -49,39 +50,6 @@ static constexpr qsizetype kMaxBatchedFrames = 256;
 static constexpr auto kCansubPluginKey = IO::Drivers::CansubDiscovery::kPluginKey;
 static constexpr auto kCansubListenOnlyKey =
   static_cast<QCanBusDevice::ConfigurationKey>(QCanBusDevice::UserKey + 1);
-
-//--------------------------------------------------------------------------------------------------
-// Wire layout helpers
-//--------------------------------------------------------------------------------------------------
-
-/**
- * @brief Serializes one bus frame into the driver's wire layout: standard frames as
- * [ID_hi, ID_lo, DLC, payload...] padded to 11 bytes, extended as [0x80|ID28..24, ID23..16,
- * ID15..8, ID7..0, DLC, payload...] padded to 13.
- */
-static QByteArray serializeCanFrame(const quint32 can_id,
-                                    const bool extended,
-                                    const QByteArray& payload)
-{
-  QByteArray data;
-  data.reserve(extended ? 13 : 11);
-
-  if (extended) {
-    data.append(static_cast<char>(0x80 | ((can_id >> 24) & 0x1F)));
-    data.append(static_cast<char>((can_id >> 16) & 0xFF));
-  }
-
-  data.append(static_cast<char>((can_id >> 8) & 0xFF));
-  data.append(static_cast<char>(can_id & 0xFF));
-  data.append(static_cast<char>(static_cast<quint8>(payload.size())));
-  data.append(payload);
-
-  const qsizetype min_size = extended ? 13 : 11;
-  while (data.size() < min_size)
-    data.append(static_cast<char>(0));
-
-  return data;
-}
 
 /**
  * @brief Copies one reassembler's counters into a variant map for the pulled diagnostics.
@@ -850,7 +818,7 @@ void IO::Drivers::CANBus::onFramesReceived()
         m_batchFirstStamp = stamp;
 
       m_batchLastStamp = stamp;
-      m_frameBatch.append(serializeCanFrame(can_id, extended, payload));
+      m_frameBatch.append(CanWire::serializeFrame(can_id, extended, payload));
       ++m_batchedFrames;
 
       if (m_batchedFrames >= kMaxBatchedFrames)
@@ -924,17 +892,17 @@ void IO::Drivers::CANBus::publishReassembled(const quint32 can_id,
   data.append(static_cast<char>((can_id >> 16) & 0xFF));
   data.append(static_cast<char>((can_id >> 8) & 0xFF));
   data.append(static_cast<char>(can_id & 0xFF));
-  data.append(static_cast<char>(kLongFrameDlcMarker));
+  data.append(static_cast<char>(CanWire::kLongFrameDlcMarker));
   data.append(payload);
 
   publishReceivedData(std::move(data), stamp);
 }
 
 /**
- * @brief Publishes one burst of bus frames as a single chunk carrying its frame count and spacing.
- *        One CapturedData per frame put up to 8k queued emissions per second on the GUI thread;
- *        the logicalFramesHint/frameStep pair is what lets the batch keep per-frame times.
- *        The gap count casts to nanoseconds::rep, long on libstdc++, since qsizetype is long long.
+ * @brief Publishes one burst of bus frames as a single chunk with its frame count and spacing,
+ *        one queued emission per read instead of per frame; the reader cuts it back into frames
+ *        (spec 0132). A batch that would start inside the previous one's stamps starts just after
+ *        it. The gap count casts to nanoseconds::rep, long on libstdc++ (qsizetype is long long).
  */
 void IO::Drivers::CANBus::flushFrameBatch()
 {
@@ -952,6 +920,12 @@ void IO::Drivers::CANBus::flushFrameBatch()
   const qsizetype frames = m_batchedFrames;
   m_batchedFrames        = 0;
 
+  const auto lag = m_batchEndStamp - m_batchFirstStamp;
+  if (lag >= lag.zero() && lag < kMaxStampNudge)
+    m_batchFirstStamp = m_batchEndStamp + std::chrono::nanoseconds(1);
+
+  m_batchEndStamp =
+    m_batchFirstStamp + step * static_cast<std::chrono::nanoseconds::rep>(frames - 1);
   publishReceivedData(std::move(m_frameBatch), m_batchFirstStamp, step, frames);
   m_frameBatch = QByteArray();
 }

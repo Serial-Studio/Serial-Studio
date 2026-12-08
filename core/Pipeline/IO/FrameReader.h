@@ -32,6 +32,7 @@
 
 #include "Core/Checksum.h"
 #include "Core/CircularBuffer.h"
+#include "Core/IO/FrameConfig.h"
 #include "Core/IO/HAL_Driver.h"
 #include "Core/SerialStudio.h"
 #include "Core/ThirdParty/readerwriterqueue.h"
@@ -94,6 +95,7 @@ public slots:
   void setFinishSequences(const QList<QByteArray>& finishes);
   void setOperationMode(const SerialStudio::OperationMode mode);
   void setFrameDetectionMode(const SerialStudio::FrameDetection mode);
+  void setRecordFraming(const RecordFraming framing);
 
 private:
   struct PendingChunk {
@@ -115,6 +117,7 @@ private:
 
   [[nodiscard]] IO::CapturedData* claimCapturedSlot(IO::CapturedDataPtr& ptr);
   void enqueueCaptured(IO::CapturedDataPtr&& ptr, IO::CapturedData* cd, qsizetype frameEndPos);
+  [[nodiscard]] bool enqueueRecords(const IO::CapturedDataPtr& data, qsizetype records);
   void noteDroppedFrame();
 
   ValidationStatus checksum(const QByteArray& frame, qsizetype crcPosition);
@@ -141,6 +144,7 @@ private:
 
   SerialStudio::OperationMode m_operationMode;
   SerialStudio::FrameDetection m_frameDetectionMode;
+  RecordFraming m_recordFraming;
   CircularBuffer<QByteArray, char> m_circularBuffer;
   std::deque<PendingChunk> m_pendingChunks;
   moodycamel::ReaderWriterQueue<IO::CapturedDataPtr> m_queue;

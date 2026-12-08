@@ -1792,6 +1792,7 @@ message ProjectFrameParserDryRunRequest {
   int64 frameHeaderMask = 15;
   int64 frameHeaderValue = 16;
   int64 frameLength = 17;
+  int64 busType = 18;
 }
 
 message ProjectFrameParserGetCodeRequest {

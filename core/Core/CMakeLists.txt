@@ -73,6 +73,7 @@ qt_add_library(
   ModuleConstruction.h
   ModuleConstruction.cpp
   IO/FrameConfig.h
+  IO/CanWire.h
   DataModel/Frame.h
   DataModel/Frame.cpp
   DataModel/OutputWidget.h

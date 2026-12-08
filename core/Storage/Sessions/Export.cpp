@@ -852,6 +852,7 @@ QString Sessions::ExportWorker::buildReproClassJson() const
   json.insert(QStringLiteral("transformsPresent"), transformsPresent);
   json.insert(QStringLiteral("tablesPresent"), tablesPresent);
   json.insert(QStringLiteral("virtualDatasets"), virtualIds);
+  json.insert(QStringLiteral("canRecordSplit"), true);
   return QString::fromUtf8(QJsonDocument(json).toJson(QJsonDocument::Compact));
 }
 
