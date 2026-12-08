@@ -74,7 +74,7 @@ projects got.
 
 ## Acceptance Criteria
 
-- [ ] **AC1** — The unit-test run lists four new fuzz tests and all pass on the default
+- [x] **AC1** — The unit-test run lists four new fuzz tests and all pass on the default
   (no-fuzzer) configure. *(R1-R4, R6)*
 - [ ] **AC2** — With the fuzzer enabled under the address and undefined-behavior sanitizers,
   each new target runs five minutes from its seeds without a finding, or each finding is
@@ -86,7 +86,7 @@ projects got.
   forced failure produces a downloadable crash input. *(R7)*
 - [ ] **AC5** — The hotpath throughput gate reports the same figure before and after, within
   run-to-run noise. *(Constraints)*
-- [ ] **AC8** — The seed that splits an empty checksummed frame across two chunks passes, and the
+- [x] **AC8** — The seed that splits an empty checksummed frame across two chunks passes, and the
   existing frame-extraction unit suites still pass. *(R10)*
 - [ ] **AC6** (stage 2) — The parser-only configure succeeds on a machine with only the reduced
   Qt module set installed, and the default configure is byte-for-byte unchanged in what it

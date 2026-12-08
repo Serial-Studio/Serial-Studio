@@ -253,7 +253,7 @@ action can be checked for parity against its command.
   assistant tier ctest and the static assistant-corpus test show click and key resolve to
   always-confirm with device control on and blocked with it off, inventory and catalog resolve
   to safe, and screenshot resolves to confirm. (R8, R10)
-- [ ] **AC6** — pytest (the existing sealed-session integration test): in a sealed session all
+- [x] **AC6** — pytest (the existing sealed-session integration test): in a sealed session all
   five commands answer the sealed-session error. (R9)
 - [ ] **AC7** — ctest: a mutating command dispatched with UI origin records exactly one undo
   step, leaves the project modified, creates no checkpoint file, triggers no autosave write, and

@@ -254,7 +254,7 @@ leaves no slack for an onboarding that loses people before their first plot.
   repo's user-facing and generated surfaces (grep). The generator checks stay green.
 - [ ] **AC7** (R11) — The parser test with a 2-value sample against a project with indices 1–3
   shows index 3's dataset flagged.
-- [ ] **AC8** (R12, R16) — Integration test: a stream that yields fewer values than the highest
+- [x] **AC8** (R12, R16) — Integration test: a stream that yields fewer values than the highest
   index raises the new Problem Center finding. A composite widget with the wrong dataset count
   raises its finding. Both clear when fixed.
 - [x] **AC9** (R12) — `--benchmark-hotpath` passes all gates with no regression outside the

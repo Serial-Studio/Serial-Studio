@@ -209,7 +209,7 @@ its actual data.
 
 ## Acceptance Criteria
 
-- [ ] **AC1 (R1, R2, R3, R5) — unit tier.** Rates of 10 Hz, 1 kHz, 10 kHz, 48 kHz and
+- [x] **AC1 (R1, R2, R3, R5) — unit tier.** Rates of 10 Hz, 1 kHz, 10 kHz, 48 kHz and
   192 kHz, with windows of 1 s, 10 s and 300 s, on both lanes, each pass two checks:
   - After a full window of synthetic samples (frame-lane cases with ±20% timestamp
     jitter), the retained history equals the input sample-for-sample, from the first

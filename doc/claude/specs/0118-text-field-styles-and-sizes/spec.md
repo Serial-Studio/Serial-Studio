@@ -80,7 +80,7 @@ should use the size classes buttons already have.
 - [ ] **AC1** (R1, R7, R9) — Every example project and test fixture loads and saves
       byte-identical before and after (the existing round-trip tests and property-registry
       baselines).
-- [ ] **AC2** (R1, R6, R7, R9) — A unit test round-trips each style and each size through
+- [x] **AC2** (R1, R6, R7, R9) — A unit test round-trips each style and each size through
       save and load. It checks that a Standard, Normal field writes neither key, and that each
       style on the wrong kind reads as Standard while the stored value survives.
 - [x] **AC3** (R3) — A unit test drives the keypad decisions: which keys are offered for a

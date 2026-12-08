@@ -412,8 +412,8 @@ Tradeoffs and risks:
   remembers for it (maintainer).
 - [ ] **AC17** — `--kiosk --kiosk-screen <name>` without `--kiosk-control`: external dashboards
   stay docked, as before (maintainer).
-- [ ] **AC18** — A client given an identity greets under it (`tst_kiosk_control`, written and
-  syntax-checked, not yet built or run).
+- [x] **AC18** — A client given an identity greets under it (`tst_kiosk_control`, passing in
+  CI since 2026-12-08).
 
 ## Open Questions
 

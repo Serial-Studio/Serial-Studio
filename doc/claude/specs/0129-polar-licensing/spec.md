@@ -65,7 +65,7 @@ cancelled. Polar's guide is explicit: ship the app update before switching any s
 - [ ] **AC3** (R5) — After the benefits step of the import, a device activated before it validates
       at launch and consumes no extra seat. Maintainer, with the build key: Polar's activation
       list for the key shows the same count before and after.
-- [ ] **AC4** (R3, R4, R6) — `ctest -R polar_license` passes.
+- [x] **AC4** (R3, R4, R6) — `ctest -R polar_license` passes.
 - [ ] **AC5** (R7) — Deactivating a Polar-held license frees the seat in Polar's dashboard.
 - [ ] **AC6** (R9) — A commercial configure prints "License validated with Polar" for a moved key
       and "License validated with Lemon Squeezy" for one that has not moved.

@@ -67,17 +67,17 @@ This was found while checking a 2025 thesis that reported stale CAN values on a 
 
 ## Acceptance Criteria
 
-- [ ] **AC1** — A unit test feeds a CAN-framed reader one chunk of five 11-byte frames and gets
+- [x] **AC1** — A unit test feeds a CAN-framed reader one chunk of five 11-byte frames and gets
   five frames back, byte-identical and in order, stamped first stamp plus step times index
   (R1, R2).
-- [ ] **AC2** — A unit test feeds one chunk mixing a standard, an extended, a 12-byte and a
+- [x] **AC2** — A unit test feeds one chunk mixing a standard, an extended, a 12-byte and a
   64-byte FD frame and gets each back intact (R3).
-- [ ] **AC3** — Verifier pin: the same bytes fed with no frame count and no timing, through a
+- [x] **AC3** — Verifier pin: the same bytes fed with no frame count and no timing, through a
   reader configured from a CAN-source project snapshot, give the same frame count and bytes as
   AC1 (R6).
-- [ ] **AC4** — A truncated chunk, an out-of-range length byte and a reassembled long message
+- [x] **AC4** — A truncated chunk, an out-of-range length byte and a reassembled long message
   each come back as one whole frame (R7).
-- [ ] **AC5** — A reader that is not CAN-framed returns a CAN-shaped chunk whole. This is both
+- [x] **AC5** — A reader that is not CAN-framed returns a CAN-shaped chunk whole. This is both
   the non-CAN source and the replay path of a session recorded before the fix (R4, R6).
 - [ ] **AC6** — `--benchmark-hotpath --min-fps 256000` passes on the maintainer's build.
 - [ ] **AC7** — Maintainer, real adapter (SLCAN, Seeed, gs_usb or SocketCAN) with the CAN Bus

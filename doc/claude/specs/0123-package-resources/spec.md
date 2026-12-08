@@ -93,26 +93,26 @@ ships the readable project. This spec is not part of 4.2.2.
 
 ## Acceptance Criteria
 
-- [ ] **AC1:** (R1, R3) Unit test: a file and a folder of resources map to entries with their
+- [x] **AC1:** (R1, R3) Unit test: a file and a folder of resources map to entries with their
   relative paths. The size limit rests on the export's existing check, which has no unit test.
-- [ ] **AC2:** (R4, R6) Unit test: extraction writes exactly the resource entries, with their
+- [x] **AC2:** (R4, R6) Unit test: extraction writes exactly the resource entries, with their
   relative layout, into a folder only the user can read, and reports failure on an unwritable
   target.
 - [ ] **AC3:** (R4) Integration test: the existing "no marker reaches disk" test still passes
   for a package that also carries a resource, and the resource is on disk.
-- [ ] **AC4:** (R5) Unit test: a folder whose owning session is gone is removed by the sweep; a
+- [x] **AC4:** (R5) Unit test: a folder whose owning session is gone is removed by the sweep; a
   folder whose session is alive is kept.
 - [ ] **AC5:** (R7, R8) Integration test: a package whose control script starts a carried
   script through the project-folder command runs it, and the script's output file appears in
   the resources folder.
 - [ ] **AC6:** (R7) Covered by AC10: a package with no resources gets the package file's folder.
   No automated test reaches it, because only the project's script may ask.
-- [ ] **AC7:** (R9) Integration test: the four commands are refused to a network client. Unit
+- [x] **AC7:** (R9) Integration test: the four commands are refused to a network client. Unit
   test: once sealed, no API path inside the resources folder is allowed.
-- [ ] **AC8:** (R10, R11, R12) Unit test: consent bound to a package identity asks once, holds
+- [x] **AC8:** (R10, R11, R12) Unit test: consent bound to a package identity asks once, holds
   for the same identity, asks again for a different one, and is not granted by the
   command-line project rule.
-- [ ] **AC11:** (R0) Integration test against the marker package (option off): no resources
+- [x] **AC11:** (R0) Integration test against the marker package (option off): no resources
   folder holds its files. The script-side refusal with the option off has no automated test.
 - [ ] **AC9:** (R2) The maintainer reads the Resources section in the running Deploy dialog.
 - [ ] **AC10:** The maintainer exports the APU simulator project with its package placed in the

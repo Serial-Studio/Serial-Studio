@@ -122,7 +122,7 @@ it is free. That fixes the order of work: this spec lands before the registry PR
       LED Panels in the same relative order). Opening the migrated save again produces no
       further change and keeps its workspaces. This runs as a pytest integration test against
       the running app, loading pre-change files from a fixture directory.
-- [ ] **AC3 (R3, R4)** — The alarm-band applicability unit test gains cases for an LED Panel
+- [x] **AC3 (R3, R4)** — The alarm-band applicability unit test gains cases for an LED Panel
       member (bands draw and alarm), an LED Panel member with Hide on Dashboard (no widget, no
       alarm) and a dataset moved out of an LED Panel group (bands kept, inert). It passes under
       `ctest`.

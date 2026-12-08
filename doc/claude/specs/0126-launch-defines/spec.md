@@ -66,13 +66,13 @@ meant to be fixed and leaves the last session's value behind for the next one.
 
 ## Acceptance Criteria
 
-- [ ] **AC1** — `--help` lists `--define`. (Maintainer, built binary.)
+- [x] **AC1** — `--help` lists `--define`. (Maintainer, built binary.)
 - [ ] **AC2** — `--define engine=2`: a control script calling `system.getDefine` for `engine`
   gets `defined: true, value: "2"`; for `other` it gets `defined: false, value: ""`.
   (`pytest`, live app.)
 - [ ] **AC3** — `--define a=1 --define a=2` gives `"2"`; `--define "x=a=b"` gives `"a=b"`;
   `--define empty=` gives `defined: true, value: ""`. (Unit test of the parser; `pytest`.)
-- [ ] **AC4** — `--define novalue`, `--define "bad key=1"` and a 300-character value each end
+- [x] **AC4** — `--define novalue`, `--define "bad key=1"` and a 300-character value each end
   the process with one line on standard error and a non-zero exit code. (Unit test of the
   parser; `pytest` against the binary.)
 - [ ] **AC5** — Start with `--define engine=2`, quit, start again without it: `engine` is
@@ -83,7 +83,7 @@ meant to be fixed and leaves the last session's value behind for the next one.
 - [ ] **AC7** — The call works in the control script's top-level code, before any frame has
   arrived. (Maintainer, test cell.)
 - [ ] **AC8** — On Windows, `--define "note=two words"` gives `"two words"`. (Maintainer.)
-- [ ] **AC9** — The command tables agree: every classification test and generator check passes
+- [x] **AC9** — The command tables agree: every classification test and generator check passes
   with the two new commands. (CI.)
 
 ## Constraints & Invariants

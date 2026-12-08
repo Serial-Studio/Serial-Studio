@@ -79,11 +79,11 @@ do that build and send fixes upstream.
   opens (maintainer check against the OPC UA test server), and the plugin's file contains no
   dependency on the application's TLS library.
 - [ ] **AC4** (R5) — Configuring with the option off prints the skip line and the build succeeds.
-- [ ] **AC5** (R6, R7) — `reuse lint` passes; the acknowledgements text names CANsub, QMdnsEngine,
+- [x] **AC5** (R6, R7) — `reuse lint` passes; the acknowledgements text names CANsub, QMdnsEngine,
   Mbed TLS 4.2.0, Zephyr and picohttpparser; the provenance file has both trees.
-- [ ] **AC6** (R9) — Each packaging job asserts the plugin file exists in its package tree; on
+- [x] **AC6** (R9) — Each packaging job asserts the plugin file exists in its package tree; on
   macOS the bundle verifier passes for both slices of the plugin.
-- [ ] **AC7** (R8) — `documentation-verify.py` passes on the edited pages; the hint text carries no
+- [x] **AC7** (R8) — `documentation-verify.py` passes on the edited pages; the hint text carries no
   link.
 - [ ] **AC9** (R10) — `--headless --selftest-suite plugins` exits 0 on the maintainer's build and
   in CI on the Linux AppImages, both slices of the macOS DMG, and the unpacked Windows tree. The

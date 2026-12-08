@@ -107,9 +107,9 @@ in its style.
       icon pack.
 - [x] **AC3** (R3) — A CI job builds from a clean checkout with no access to the private art and
       passes the in-app self-test, for both the GPL and Pro configurations.
-- [ ] **AC4** (R4, R5) — An automated check confirms every free-set icon has both scales at every
+- [x] **AC4** (R4, R5) — An automated check confirms every free-set icon has both scales at every
       offered size, and that each scale has the expected pixel dimensions.
-- [ ] **AC5** (R6) — A test at 1×, 1.5× and 2× scale confirms the expected image is displayed on
+- [x] **AC5** (R6) — A test at 1×, 1.5× and 2× scale confirms the expected image is displayed on
       each way the application loads an icon.
 - [ ] **AC6** (R7) — The maintainer reviews a contact sheet of the full free set on each bundled
       theme.

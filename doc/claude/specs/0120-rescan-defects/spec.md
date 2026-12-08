@@ -139,7 +139,7 @@ at most once, and never once per API call.** No fix here adds a prompt.
 - [ ] **AC1** — A ctest suite pins the message-box decisions (R1, R4, R5, R7): refused while
   busy, a headless wait refused, a wait allowed only where granted, and a cancelled wait
   answering cancel.
-- [ ] **AC2** — A ctest suite pins the script command policy (R10, R11). Each refused command is
+- [x] **AC2** — A ctest suite pins the script command policy (R10, R11). Each refused command is
   refused for script origin and allowed otherwise. Saving to the project's own path is allowed;
   saving to another path is refused, as is saving to a path when the project has no file yet.
 - [x] **AC3** — A pytest integration test loads a project whose control script tries a refused

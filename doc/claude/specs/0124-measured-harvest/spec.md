@@ -77,7 +77,7 @@ on numbers instead of on the plan's October estimates.
       instrument widgets and the two pane headers the change touches, in a light and a dark
       theme (R2).
 - [x] **AC4** — The diff names no excluded path (R3).
-- [ ] **AC5** — The syntax check reports zero failures over the edited C++ files, and the
+- [x] **AC5** — The syntax check reports zero failures over the edited C++ files, and the
       app-free pytest tiers pass (R4).
 - [x] **AC6** — The ledger ratchet reads 44 or lower (five rows marked, two deleted) and is
       re-seeded downward, as is the duplicate-window census; the claim check reports zero
