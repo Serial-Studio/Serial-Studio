@@ -424,10 +424,16 @@
         <file>iconpacks/basic/commands/48/pictures-folder@2x.png</file>
         <file>iconpacks/basic/console/24/annotations.png</file>
         <file>iconpacks/basic/console/24/annotations@2x.png</file>
+        <file>iconpacks/basic/console/24/auto-reply.png</file>
+        <file>iconpacks/basic/console/24/auto-reply@2x.png</file>
+        <file>iconpacks/basic/console/24/bus-monitor.png</file>
+        <file>iconpacks/basic/console/24/bus-monitor@2x.png</file>
         <file>iconpacks/basic/console/24/clear.png</file>
         <file>iconpacks/basic/console/24/clear@2x.png</file>
         <file>iconpacks/basic/console/24/collapse-duplicates.png</file>
         <file>iconpacks/basic/console/24/collapse-duplicates@2x.png</file>
+        <file>iconpacks/basic/console/24/color-rules.png</file>
+        <file>iconpacks/basic/console/24/color-rules@2x.png</file>
         <file>iconpacks/basic/console/24/hexadecimal.png</file>
         <file>iconpacks/basic/console/24/hexadecimal@2x.png</file>
         <file>iconpacks/basic/console/24/plain-text.png</file>
@@ -440,10 +446,16 @@
         <file>iconpacks/basic/console/24/utilities@2x.png</file>
         <file>iconpacks/basic/console/32/annotations.png</file>
         <file>iconpacks/basic/console/32/annotations@2x.png</file>
+        <file>iconpacks/basic/console/32/auto-reply.png</file>
+        <file>iconpacks/basic/console/32/auto-reply@2x.png</file>
+        <file>iconpacks/basic/console/32/bus-monitor.png</file>
+        <file>iconpacks/basic/console/32/bus-monitor@2x.png</file>
         <file>iconpacks/basic/console/32/clear.png</file>
         <file>iconpacks/basic/console/32/clear@2x.png</file>
         <file>iconpacks/basic/console/32/collapse-duplicates.png</file>
         <file>iconpacks/basic/console/32/collapse-duplicates@2x.png</file>
+        <file>iconpacks/basic/console/32/color-rules.png</file>
+        <file>iconpacks/basic/console/32/color-rules@2x.png</file>
         <file>iconpacks/basic/console/32/hexadecimal.png</file>
         <file>iconpacks/basic/console/32/hexadecimal@2x.png</file>
         <file>iconpacks/basic/console/32/plain-text.png</file>

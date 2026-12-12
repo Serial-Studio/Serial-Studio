@@ -346,7 +346,7 @@ Item {
             visible: root.automationAllowed
             checked: root.toolPanel === "autoReply"
             onClicked: root.toggleToolPanel("autoReply")
-            icon.source: Cpp_Misc_IconRegistry.icon("console", "utilities", 32)
+            icon.source: Cpp_Misc_IconRegistry.icon("console", "auto-reply", 32)
             ToolTip.text: qsTr("Answer matching messages from a table of rules")
           }
 
@@ -357,7 +357,7 @@ Item {
             checked: root.toolPanel === "colorRules"
             onClicked: root.toggleToolPanel("colorRules")
             ToolTip.text: qsTr("Color words such as ERROR in the console")
-            icon.source: Cpp_Misc_IconRegistry.icon("console", "plain-text", 32)
+            icon.source: Cpp_Misc_IconRegistry.icon("console", "color-rules", 32)
           }
 
           RibbonButton {
@@ -367,7 +367,7 @@ Item {
             visible: root.busMonitorAllowed
             checked: root.toolPanel === "busMonitor"
             onClicked: root.toggleToolPanel("busMonitor")
-            icon.source: Cpp_Misc_IconRegistry.icon("console", "hexadecimal", 32)
+            icon.source: Cpp_Misc_IconRegistry.icon("console", "bus-monitor", 32)
             ToolTip.text: qsTr("List the messages on the line with their timing, and check "
                                + "Modbus RTU traffic for faults")
           }

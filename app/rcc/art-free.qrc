@@ -309,8 +309,11 @@
         <file>iconpacks/fine-line/commands/48/zoom-in.svg</file>
         <file>iconpacks/fine-line/commands/48/zoom-out.svg</file>
         <file>iconpacks/fine-line/console/48/annotations.svg</file>
+        <file>iconpacks/fine-line/console/48/auto-reply.svg</file>
+        <file>iconpacks/fine-line/console/48/bus-monitor.svg</file>
         <file>iconpacks/fine-line/console/48/clear.svg</file>
         <file>iconpacks/fine-line/console/48/collapse-duplicates.svg</file>
+        <file>iconpacks/fine-line/console/48/color-rules.svg</file>
         <file>iconpacks/fine-line/console/48/hexadecimal.svg</file>
         <file>iconpacks/fine-line/console/48/plain-text.svg</file>
         <file>iconpacks/fine-line/console/48/search.svg</file>

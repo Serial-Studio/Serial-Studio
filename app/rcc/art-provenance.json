@@ -3120,6 +3120,26 @@
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
+  "iconpacks/basic/console/24/auto-reply.png": {
+   "sha256": "87bee0bc3c1aebcb4bef50bf1753afab0fd8f3645dd12555cce4ba8e4ab70020",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/24/auto-reply@2x.png": {
+   "sha256": "bbf614f5c35b84bc9d2838bf78a070c8d18eec7960813a9ea2985c21aeba771c",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/24/bus-monitor.png": {
+   "sha256": "ed62204165c5e1f4a3bbb9b4024dc1bd6ff8362053723afc7baf2cb74b22bcb2",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/24/bus-monitor@2x.png": {
+   "sha256": "d9de93226cd7a4ba19fb4dbd11a03cf2261d1b49cc83b485d09cb58b4e2cad3a",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "iconpacks/basic/console/24/clear.png": {
    "sha256": "8b1a9f563734e2425158df4cbbc928ac52b01207d4584e505ae8489506458ae5",
    "source": "drawn",
@@ -3137,6 +3157,16 @@
   },
   "iconpacks/basic/console/24/collapse-duplicates@2x.png": {
    "sha256": "26f4ab7b2099e8279d55effe66659e06c4bd3a00bf0bc13a4662dcd04c2f3231",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/24/color-rules.png": {
+   "sha256": "6eafa067bb4537e84a67d8935ef10148f1668b0fc10cf6af04bfa7a8fec6c98d",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/24/color-rules@2x.png": {
+   "sha256": "cf6857847360e23d7b13cb63295e0d22410ebc25544f29d8be9f6c3ea36ead63",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -3200,6 +3230,26 @@
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
+  "iconpacks/basic/console/32/auto-reply.png": {
+   "sha256": "888aa162e2dde6b299839208fd73eae59c718ad203c3e9ee9fe7e438ff57d173",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/32/auto-reply@2x.png": {
+   "sha256": "84bd9328e0171eabc4d2ffbdb0b3fb2cf666adc4b8639460d9d3e22b91cf0b99",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/32/bus-monitor.png": {
+   "sha256": "9088cdc9a59555342381f2d42c333968adf0a5b22c636e54e7451de3ef660723",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/32/bus-monitor@2x.png": {
+   "sha256": "41fa8c9e68099c3bf290e5c7bb16a0397d41e179b51a722023c5d98304e9c879",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "iconpacks/basic/console/32/clear.png": {
    "sha256": "eadef53fe6519bd052d301449c46eacf23cd5cfc44f6a500f4ebda10958a86c4",
    "source": "drawn",
@@ -3217,6 +3267,16 @@
   },
   "iconpacks/basic/console/32/collapse-duplicates@2x.png": {
    "sha256": "cdbe9f40e14719a051ae8dc8de03dfce8897ac4385176845a0483bd37ddd59ed",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/32/color-rules.png": {
+   "sha256": "f1342c067bd76371c6f99151723f5026105a53f8a92d4ff518c56bd0a3e0277f",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/console/32/color-rules@2x.png": {
+   "sha256": "f6238d462a2382ce21f3a89450476718e44157e548ce591a8b223cfb4bf56a7d",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -4956,7 +5016,7 @@
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
   "iconpacks/basic/editor/24/add-profile@2x.png": {
-   "sha256": "3b9d0768267d4fc66bc3ede510aa84018cdc187ae6a68dc3cc850d5eeab752c3",
+   "sha256": "e60b621954d94344a00582bd1f1130ee7f510861a9c100206754457f6fb505de",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -5191,7 +5251,7 @@
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
   "iconpacks/basic/editor/24/frequency-markers.png": {
-   "sha256": "22a36276f9da6c1d671bee51adbea0cd0a733d1284c116b94f4c3a249675b414",
+   "sha256": "ffd0b6646ca86231200977abed5c6e591665b493e2cf32417789d52490528fbd",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -8685,6 +8745,16 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "iconpacks/fine-line/console/48/auto-reply.svg": {
+   "sha256": "91412806aee58d87b3a2ab69b18fe5f0fc4653168078d5cf079f9b3d830f40eb",
+   "source": "tabler",
+   "license": "MIT"
+  },
+  "iconpacks/fine-line/console/48/bus-monitor.svg": {
+   "sha256": "4b799480706252ce1edfd8ca70de61838ff613a6e242661199da8db9db5dd87e",
+   "source": "tabler",
+   "license": "MIT"
+  },
   "iconpacks/fine-line/console/48/clear.svg": {
    "sha256": "1f036008bdee1abc02c5fa221073983ed765c1f2554ffa38801434b7312d59c6",
    "source": "tabler",
@@ -8692,6 +8762,11 @@
   },
   "iconpacks/fine-line/console/48/collapse-duplicates.svg": {
    "sha256": "1b27e2deaff24659b873196ce0d4a9070844cd730c6bd3f61840bdf368a4f61d",
+   "source": "tabler",
+   "license": "MIT"
+  },
+  "iconpacks/fine-line/console/48/color-rules.svg": {
+   "sha256": "862bcf094d7fc31d7d2b534248115b83d8ccdd80bceecd256ea547c41d2da427",
    "source": "tabler",
    "license": "MIT"
   },
@@ -9947,7 +10022,7 @@
   },
   "icons/buttons/polar.svg": {
    "sha256": "c6781f3458c7be5d443988115bc8a5f605bc45a426129f9ea3eb7ce93fd477d4",
-   "source": "first-party",
+   "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
   "icons/buttons/print.svg": {
@@ -10494,16 +10569,22 @@
   "iconpacks/basic/commands/48/extensions",
   "iconpacks/basic/commands/48/pictures-folder",
   "iconpacks/basic/console/24/annotations",
+  "iconpacks/basic/console/24/auto-reply",
+  "iconpacks/basic/console/24/bus-monitor",
   "iconpacks/basic/console/24/clear",
   "iconpacks/basic/console/24/collapse-duplicates",
+  "iconpacks/basic/console/24/color-rules",
   "iconpacks/basic/console/24/hexadecimal",
   "iconpacks/basic/console/24/plain-text",
   "iconpacks/basic/console/24/search",
   "iconpacks/basic/console/24/settings",
   "iconpacks/basic/console/24/utilities",
   "iconpacks/basic/console/32/annotations",
+  "iconpacks/basic/console/32/auto-reply",
+  "iconpacks/basic/console/32/bus-monitor",
   "iconpacks/basic/console/32/clear",
   "iconpacks/basic/console/32/collapse-duplicates",
+  "iconpacks/basic/console/32/color-rules",
   "iconpacks/basic/console/32/hexadecimal",
   "iconpacks/basic/console/32/plain-text",
   "iconpacks/basic/console/32/search",

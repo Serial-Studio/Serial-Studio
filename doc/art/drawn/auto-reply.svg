@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<radialGradient id="s"><stop offset="0" stop-color="#000" stop-opacity=".42"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f4f4f4"/><stop offset="1" stop-color="#d4d4d4"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64baff"/><stop offset=".55" stop-color="#3689e6"/><stop offset="1" stop-color="#0d52bf"/></linearGradient>
+</defs>
+<ellipse cx="24" cy="43" rx="20" ry="3.2" fill="url(#s)"/>
+<path d="M8.5,4.500 H39.500 Q43.500,4.500 43.500,8.500 V28.500 Q43.500,32.500 39.500,32.500 H22.500 L12.500,41 V32.500 H8.500 Q4.500,32.500 4.500,28.500 V8.500 Q4.500,4.500 8.500,4.500 Z" fill="url(#m)" stroke="#485a6c" stroke-opacity=".7" stroke-linejoin="round"/>
+<path d="M8.500,5.500 H39.500" fill="none" stroke="#fff" stroke-opacity=".9"/>
+<path d="M10.500,18.500 L20.500,9.500 V15 H25 C32,15 37,19.500 37.500,27.500 C34.500,23.500 31,22.500 25,22.500 H20.500 V27.500 Z" fill="url(#f)" stroke="#0d52bf" stroke-opacity=".8" stroke-linejoin="round"/>
+<path d="M12.600,18.300 L19.500,12 V16 H25 C29.500,16 33,17.800 35,21" fill="none" stroke="#fff" stroke-opacity=".45" stroke-linejoin="round"/>
+</svg>
