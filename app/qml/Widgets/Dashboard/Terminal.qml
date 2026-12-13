@@ -278,7 +278,7 @@ Item {
         fadeColor: Cpp_ThemeManager.colors["window_toolbar_background"]
 
         //
-        // Console actions (collapsible): clear, find, collapse duplicates, annotations
+        // Console actions (collapsible): clear, find, collapse duplicates
         //
         Widgets.RibbonSection {
           collapsible: true
@@ -324,6 +324,18 @@ Item {
             icon.source: Cpp_Misc_IconRegistry.icon("console", "collapse-duplicates", 32)
             onClicked: Cpp_Console_Handler.collapseDuplicates = !Cpp_Console_Handler.collapseDuplicates
           }
+        }
+
+        //
+        // Console tools (collapsible): annotations, auto reply, color rules, bus monitor
+        //
+        Widgets.RibbonSection {
+          collapsible: true
+          collapsePriority: 5
+          compactCollapse: true
+          collapsedText: qsTr("Tools")
+          separatorColor: Cpp_ThemeManager.colors["widget_border"]
+          collapsedIcon: Cpp_Misc_IconRegistry.icon("console", "annotations", 32)
 
           RibbonButton {
             objectName: "console.annotations"

@@ -125,6 +125,9 @@ Item {
       case "transform":
         Cpp_JSON_ProjectEditor.openTransformEditorFor(node.groupId, node.datasetId)
         break
+      case "filter":
+        Cpp_JSON_ProjectEditor.openFilterEditorFor(node.groupId, node.datasetId)
+        break
       case "mqtt-publisher":
         Cpp_JSON_ProjectEditor.selectMqttPublisher()
         break

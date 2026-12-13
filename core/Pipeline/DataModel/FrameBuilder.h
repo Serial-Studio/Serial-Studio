@@ -58,6 +58,7 @@ extern "C" {
 #include "DataModel/DataTable.h"
 #include "DataModel/FrameBuilder/BlockPublisher.h"
 #include "DataModel/FrameBuilder/BlockStager.h"
+#include "DataModel/FrameBuilder/DatasetFilterBank.h"
 #include "DataModel/FrameBuilder/ExternalWiring.h"
 #include "DataModel/FrameBuilder/LatestFrameTap.h"
 #include "DataModel/FrameBuilder/QuickPlotBuilder.h"
@@ -166,6 +167,15 @@ public:
   [[nodiscard]] quint64 transformErrorCount() const noexcept;
   [[nodiscard]] int lastTransformDataset() const noexcept;
   [[nodiscard]] const QString& lastTransformError() const noexcept;
+
+  /**
+   * @brief The frame lane's filters, for the Problem Center's pulled read. Pipeline thread only:
+   *        reach it through invokeOnBuilderThreadBlocking.
+   */
+  [[nodiscard]] const DataModel::DatasetFilterBank& filterBank() const noexcept
+  {
+    return m_filters;
+  }
 
   using ReplayCell = DataModel::ReplayIngest::Cell;
 
@@ -324,6 +334,7 @@ private:
   DataModel::TransformCompiler m_transforms;
   DataModel::TransformDispatch m_dispatch;
   DataModel::ReplayIngest m_replay;
+  DataModel::DatasetFilterBank m_filters;
 
   bool m_streamValuesDirty;
   QSet<int> m_streamSourceIds;

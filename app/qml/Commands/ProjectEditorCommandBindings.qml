@@ -77,6 +77,7 @@ QtObject {
     "editor.navigateForward": root.cmdEditorNavigateForward,
     "editor.expandTree": root.cmdEditorExpandTree,
     "editor.collapseTree": root.cmdEditorCollapseTree,
+    "editor.editFilter": root.cmdEditorEditFilter,
     "editor.editAlarmBands": root.cmdEditorEditAlarmBands,
     "editor.editValueLabels": root.cmdEditorEditValueLabels,
     "editor.editFrequencyMarkers": root.cmdEditorEditFrequencyMarkers,
@@ -265,6 +266,12 @@ QtObject {
   readonly property bool datasetShown:
     Cpp_JSON_ProjectEditor.currentView === ProjectEditor.DatasetView
     && Cpp_JSON_ProjectEditor.selectedDatasetEnabled
+
+  readonly property QtObject cmdEditorEditFilter: QtObject {
+    readonly property bool visible: root.datasetShown
+    readonly property bool enabled: Cpp_CommercialBuild
+    function run() { Cpp_JSON_ProjectEditor.openFilterEditorForSelection() }
+  }
 
   readonly property QtObject cmdEditorEditAlarmBands: QtObject {
     readonly property bool visible: root.datasetShown && Cpp_JSON_ProjectEditor.alarmBandsApplicable

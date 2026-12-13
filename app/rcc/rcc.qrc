@@ -188,6 +188,23 @@
         <file>scripts/annotations/slip.js</file>
         <file>scripts/annotations/templates.json</file>
         <file>scripts/control/default_template.js</file>
+        <file>scripts/filters/band_pass.md</file>
+        <file>scripts/filters/band_stop.md</file>
+        <file>scripts/filters/deadband.md</file>
+        <file>scripts/filters/derivative.md</file>
+        <file>scripts/filters/exponential.md</file>
+        <file>scripts/filters/high_pass.md</file>
+        <file>scripts/filters/kalman_rate.md</file>
+        <file>scripts/filters/kalman_value.md</file>
+        <file>scripts/filters/lead_lag.md</file>
+        <file>scripts/filters/low_pass.md</file>
+        <file>scripts/filters/median.md</file>
+        <file>scripts/filters/moving_average.md</file>
+        <file>scripts/filters/notch.md</file>
+        <file>scripts/filters/one_euro.md</file>
+        <file>scripts/filters/rate_limiter.md</file>
+        <file>scripts/filters/savitzky_golay.md</file>
+        <file>scripts/filters/spike_rejection.md</file>
         <file>scripts/mqtt/js/aws_iot.js</file>
         <file>scripts/mqtt/js/home_assistant.js</file>
         <file>scripts/mqtt/js/influxdb.js</file>

@@ -19,8 +19,10 @@
  * SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
  */
 
+#include <QJsonObject>
 #include <QTest>
 
+#include "DataModel/Filters/FilterRegistry.h"
 #include "DataModel/FrameBuilder.h"
 #include "IO/StreamWorker.h"
 
@@ -182,6 +184,7 @@ private slots:
   void jsRunawayPerSampleTransformTimesOut();
   void outOfRangeChannelClearsItsColumn();
   void fftWindowPublishedWhenFilled();
+  void filterRunsAfterTheTransform();
 };
 
 /**
@@ -437,6 +440,69 @@ void TestStreamWorker::fftWindowPublishedWhenFilled()
   QCOMPARE(window.size(), std::size_t(8));
   QCOMPARE(window.front(), 3.0);
   QCOMPARE(window.back(), 10.0);
+  worker.stop();
+}
+
+/**
+ * @brief A filtered channel publishes what a bare filter tuned to the source's rate produces
+ *        from the transformed samples, block after block (spec 0133 R6): the filter runs after
+ *        the transform and keeps its state across blocks.
+ */
+void TestStreamWorker::filterRunsAfterTheTransform()
+{
+  const QString code = QStringLiteral("function transform(value)\n"
+                                      "  return value * 2\n"
+                                      "end\n");
+
+  StreamConfig config            = makeConfig(code);
+  config.datasets.front().filter = QStringLiteral("low_pass");
+  config.datasets.front().filterParams.insert(QStringLiteral("cutoff"), 2000.0);
+  config.datasets.front().filterParams.insert(QStringLiteral("order"), 3);
+
+  QString error;
+  auto reference = DataModel::makeFilterChannel(
+    QStringLiteral("low_pass"),
+    QJsonObject{
+      {QStringLiteral("cutoff"), 2000.0},
+      { QStringLiteral("order"),      3}
+  },
+    error);
+  if (!reference.has_value())
+    QSKIP("the filter catalog is not compiled into this build");
+
+  reference->setRate(48000.0);
+
+  StubDriver driver;
+  StreamWorker worker(&driver, config);
+  BlockCollector collector(worker);
+
+  std::vector<double> expected;
+  for (int b = 0; b < 3; ++b) {
+    std::vector<float> samples(256);
+    for (int n = 0; n < 256; ++n)
+      samples[static_cast<std::size_t>(n)] = static_cast<float>(((b * 256 + n) * 37) % 17) - 8.0f;
+
+    for (const float sample : samples)
+      expected.push_back(reference->step(2.0 * static_cast<double>(sample)));
+
+    driver.feed(makeBlock(samples));
+  }
+
+  for (int i = 0; i < 100 && collector.blocks().size() < 3; ++i)
+    QTest::qWait(20);
+
+  QCOMPARE(collector.blocks().size(), std::size_t(3));
+
+  std::size_t at = 0;
+  for (const auto& block : collector.blocks()) {
+    QCOMPARE(block->samples, qsizetype(256));
+    for (qsizetype k = 0; k < block->samples; ++k, ++at) {
+      const double got = block->columns.front().values[static_cast<std::size_t>(k)];
+      QVERIFY2(std::abs(got - expected[at]) <= 1e-9 * std::max(1.0, std::abs(expected[at])),
+               qPrintable(QString::number(at)));
+    }
+  }
+
   worker.stop();
 }
 

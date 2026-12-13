@@ -107,6 +107,7 @@ QtObject {
     "editor.menu.editFrameParser": root.cmdEditFrameParser,
     "editor.menu.editTransform": root.cmdEditTransform,
     "editor.menu.removeTransform": root.cmdRemoveTransform,
+    "editor.editFilter": root.cmdEditFilter,
     "editor.editAlarmBands": root.cmdEditAlarmBands,
     "editor.editValueLabels": root.cmdEditValueLabels,
     "editor.editFrequencyMarkers": root.cmdEditFrequencyMarkers,
@@ -747,6 +748,14 @@ QtObject {
         && Cpp_JSON_ProjectEditor.datasetDialogApplicable(dialog,
                                                           root.targetParentId,
                                                           root.targetId)
+  }
+
+  readonly property QtObject cmdEditFilter: QtObject {
+    readonly property bool enabled: Cpp_CommercialBuild
+    readonly property bool visible: root.datasetDialogApplies(ProjectEditor.FilterDialog)
+    function run() {
+      Cpp_JSON_ProjectEditor.openFilterEditorFor(root.targetParentId, root.targetId)
+    }
   }
 
   readonly property QtObject cmdEditAlarmBands: QtObject {

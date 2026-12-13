@@ -3771,982 +3771,992 @@ Włączaj tę opcję tylko w zaufanych sieciach. Niezaufani klienci mogą odczyt
         <translation>Edytuj Pętlę Sterowania</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
         <source>Edit Frame Parser</source>
         <translation>Edytuj Parser Ramek</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
         <source>Edit Frequency Markers</source>
         <translation>Edytuj Znaczniki Częstotliwości</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
         <source>Edit Value Labels</source>
         <translation>Edytuj Etykiety Wartości</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
         <source>EtherNet/IP</source>
         <translation>Ethernet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
         <source>Export Variables</source>
         <translation>Eksportuj Zmienne</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
         <source>Export this table's variables to CSV</source>
         <translation>Eksportuj zmienne tej tabeli do CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
         <source>Import Variables</source>
         <translation>Importuj Zmienne</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
         <source>Import this table's variables from CSV</source>
         <translation>Importuj zmienne tej tabeli z pliku CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
         <source>InfluxDB Sink</source>
         <translation>Ujście Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
         <source>LED Panel</source>
         <translation>Panel LED</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>Oznacz nazwane częstotliwości na wykresie FFT i wodospadzie tego zestawu danych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Mute Sounds</source>
         <translation>Wycisz Dźwięki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Open the frame parser for this device</source>
         <translation>Otwórz parser ramek dla tego urządzenia</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Open the historian documentation</source>
         <translation>Otwórz dokumentację historyka</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>Ustaw zakresy wartości, które kolorują widget tego zestawu danych i wyzwalają alarmy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>Wyświetlaj słowa zamiast liczb dla wartości tego zestawu danych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>Przełącz na tryb Szybkiego Wykresu (automatycznie wykryty format linii)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
         <source>Edit Transform Code</source>
         <translation>Edytuj Kod Transformacji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <source>Edit Filter</source>
+        <translation>Edytuj Filtr</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
         <source>Edit Workspace Widgets</source>
         <translation>Edytuj Widżety Przestrzeni Roboczej</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
         <source>Edit workspaces manually instead of using the automatic layout</source>
         <translation>Edytuj przestrzenie robocze ręcznie zamiast używać automatycznego układu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
         <source>Examples</source>
         <translation>Przykłady</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
         <source>Expand All</source>
         <translation>Rozwiń Wszystko</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
         <source>Expand every item in the project tree</source>
         <translation>Rozwiń każdy element w drzewie projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
         <source>Export</source>
         <translation>Eksportuj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
         <source>Export CSV</source>
         <translation>Eksportuj CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
         <source>Export PDF</source>
         <translation>Eksportuj PDF</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
         <source>Export selected session to CSV</source>
         <translation>Eksportuj wybraną sesję do CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
         <source>Extensions</source>
         <translation>Rozszerzenia</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
         <source>FFT Plot</source>
         <translation>Wykres FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
         <source>File Transmission</source>
         <translation>Transmisja Pliku</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
         <source>Fill every empty dataset alias from its title</source>
         <translation>Wypełnij każdy pusty alias zbioru danych z jego tytułu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
         <source>Freeze Dashboard</source>
         <translation>Zamroź Pulpit</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
         <source>Full Screen</source>
         <translation>Pełny Ekran</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
         <source>GPS Map</source>
         <translation>Mapa GPS</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
         <source>Gauge</source>
         <translation>Wskaźnik</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
         <source>Generate a PDF report for the selected session</source>
         <translation>Wygeneruj raport PDF dla wybranej sesji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
         <source>Generate a project from a Protocol Buffers (.proto) schema</source>
         <translation>Wygeneruj projekt ze schematu Protocol Buffers (.proto)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
         <source>Generic</source>
         <translation>Ogólny</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
         <source>Group</source>
         <translation>Grupa</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
         <source>Gyroscope</source>
         <translation>Żyroskop</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
         <source>HID</source>
         <translation>HID</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
         <source>Help</source>
         <translation>Pomoc</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
         <source>Help Center</source>
         <translation>Centrum Pomocy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
         <source>Hex Display</source>
         <translation>Wyświetlacz Szesnastkowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
         <source>Hide</source>
         <translation>Ukryj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
         <source>Hide this item from the dashboard and frame building</source>
         <translation>Ukryj ten element z pulpitu i budowania ramki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
         <source>Historian</source>
         <translation>Historyk</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
         <source>Image</source>
         <translation>Obraz</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
         <source>Image View</source>
         <translation>Widok Obrazu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
         <source>Import Protobuf Schema</source>
         <translation>Importuj Schemat Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
         <source>Knob</source>
         <translation>Pokrętło</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
         <source>License Management</source>
         <translation>Zarządzanie Licencją</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
         <source>Lock</source>
         <translation>Zablokuj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
         <source>Lock Project Editor</source>
         <translation>Zablokuj Edytor Projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
         <source>MDF4 File</source>
         <translation>Plik MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
         <source>MQTT Publisher</source>
         <translation>Wydawca MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
         <source>Macros</source>
         <translation>Makra</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
         <source>Make every hidden group visible again</source>
         <translation>Przywróć widoczność wszystkich ukrytych grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Zarządzaj licencją Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Meter</source>
         <translation>Miernik</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Minimize Window</source>
         <translation>Minimalizuj Okno</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Move Down</source>
         <translation>Przenieś w Dół</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>Move Up</source>
         <translation>Przenieś w Górę</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Move this item down among its siblings</source>
         <translation>Przenieś ten element w dół wśród jego elementów równorzędnych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Move this item out of every folder</source>
         <translation>Przenieś ten element poza wszystkie foldery</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Move this item up among its siblings</source>
         <translation>Przenieś ten element w górę wśród jego elementów równorzędnych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>Move to Folder</source>
         <translation>Przenieś do Folderu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Multi-Plot</source>
         <translation>Wykres Wielokrotny</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>Navigate Back</source>
         <translation>Nawiguj Wstecz</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Navigate Forward</source>
         <translation>Przejdź Dalej</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Network</source>
         <translation>Sieć</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
         <source>New</source>
         <translation>Nowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>New Folder</source>
         <translation>Nowy Folder</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>New Project</source>
         <translation>Nowy Projekt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>New Sub-Folder</source>
         <translation>Nowy Podfolder</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Next Workspace</source>
         <translation>Następny Obszar Roboczy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Notifications</source>
         <translation>Powiadomienia</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Open</source>
         <translation>Otwórz</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Open CSV</source>
         <translation>Otwórz CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Open MDF4</source>
         <translation>Otwórz MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Open Project</source>
         <translation>Otwórz Projekt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Open a session file</source>
         <translation>Otwórz plik sesji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Open an existing JSON project</source>
         <translation>Otwórz istniejący projekt JSON</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Open application settings and preferences</source>
         <translation>Otwórz ustawienia i preferencje aplikacji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Open the Assistant</source>
         <translation>Otwórz Asystenta</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Open the Project Editor documentation</source>
         <translation>Otwórz dokumentację Edytora Projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>Otwórz Edytor Projektu, aby utworzyć lub zmodyfikować układ JSON</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Open the canvas script for this group</source>
         <translation>Otwórz skrypt kanwy dla tej grupy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Open the project control loop</source>
         <translation>Otwórz pętlę sterującą projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Open the value transform for this dataset</source>
         <translation>Otwórz transformację wartości dla tego zbioru danych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Open the variables documentation</source>
         <translation>Otwórz dokumentację zmiennych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>Otwórz ten obszar roboczy, aby edytować jego widgety</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>Output</source>
         <translation>Wyjście</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>Output Panel</source>
         <translation>Panel Wyjściowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>Pause</source>
         <translation>Wstrzymaj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>Odtwórz plik CSV tak, jakby były to dane z czujników na żywo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>Odtwórz plik MDF4 tak, jakby były to dane z czujników na żywo (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>Odtwórz dźwięk każdego priorytetu alarmu i przejdź przez anunciator</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Plot</source>
         <translation>Wykres</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Preferences</source>
         <translation>Preferencje</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Previous Workspace</source>
         <translation>Poprzedni Obszar Roboczy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Problem Center</source>
         <translation>Centrum Problemów</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Process</source>
         <translation>Proces</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Project Editor</source>
         <translation>Edytor Projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Project File Mode</source>
         <translation>Tryb Pliku Projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Quick Plot Mode</source>
         <translation>Tryb Szybkiego Wykresu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Quit</source>
         <translation>Zakończ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>Przebuduj automatyczny układ obszaru roboczego</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Redo</source>
         <translation>Ponów</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Redo the last undone project edit</source>
         <translation>Ponów ostatnią cofniętą edycję projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Remote Dashboard</source>
         <translation>Zdalny Pulpit</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Remove Transform</source>
         <translation>Usuń Transformację</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Remove every user workspace</source>
         <translation>Usuń wszystkie obszary robocze użytkownika</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Remove the value transform from this dataset</source>
         <translation>Usuń transformację wartości z tego zbioru danych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Rename</source>
         <translation>Zmień Nazwę</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Rename this item</source>
         <translation>Zmień nazwę tego elementu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Replay</source>
         <translation>Odtwórz</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Replay selected session on the dashboard</source>
         <translation>Odtwórz wybraną sesję na pulpicie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Reset</source>
         <translation>Resetuj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Reset Alarms</source>
         <translation>Resetuj Alarmy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Reset to Auto Layout</source>
         <translation>Przywróć Automatyczny Układ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Restore</source>
         <translation>Przywróć</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Restore Backup</source>
         <translation>Przywróć Kopię Zapasową</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Restore Project</source>
         <translation>Przywróć Projekt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>Przywróć ostatnią automatyczną migawkę bieżącego projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Restore the project file from this session file</source>
         <translation>Przywróć plik projektu z tego pliku sesji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Resume</source>
         <translation>Wznów</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>Przejrzyj diagnostykę projektu, łącza i skryptu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Run API commands and script macros interactively</source>
         <translation>Uruchamiaj polecenia API i makra skryptów interaktywnie</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Save</source>
         <translation>Zapisz</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Save As</source>
         <translation>Zapisz Jako</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Save Project</source>
         <translation>Zapisz Projekt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Save Project As</source>
         <translation>Zapisz Projekt Jako</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Save as Project</source>
         <translation>Zapisz jako Projekt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Search</source>
         <translation>Szukaj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Wyszukaj i uruchom dowolne polecenie Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Seed Aliases from Titles</source>
         <translation>Wypełnij Aliasy z Tytułów</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Wybierz komunikację Bluetooth Low Energy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>Wybierz komunikację magistrali CAN (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>Wybierz komunikację EtherNet/IP (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Select HID device communication (Pro)</source>
         <translation>Wybierz komunikację urządzenia HID (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>Wybierz komunikację IEC 60870-5-104 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>Wybierz komunikację MODBUS (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>Wybierz komunikację OPC UA (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Select Serial port (UART) communication</source>
         <translation>Wybierz komunikację portu szeregowego (UART)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Wybierz komunikację Siemens S7comm (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Select TCP/UDP network communication</source>
         <translation>Wybierz komunikację sieciową TCP/UDP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Select audio input device (Pro)</source>
         <translation>Wybierz urządzenie wejścia audio (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>Wybierz komunikację potoku procesu (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Wybierz komunikację surowego USB (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>Ustaw hasło i zablokuj Edytor Projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Set a password to prevent session deletions</source>
         <translation>Ustaw hasło, aby zapobiec usuwaniu sesji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Show</source>
         <translation>Pokaż</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Show All Hidden Groups</source>
         <translation>Pokaż Wszystkie Ukryte Grupy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Show application info and license details</source>
         <translation>Pokaż informacje o aplikacji i szczegóły licencji</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>Pokaż ten zbiór danych jako wykres 2D</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Show this dataset as a bar or level</source>
         <translation>Pokaż ten zbiór danych jako słupek lub poziom</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Show this dataset as a compass</source>
         <translation>Pokaż ten zbiór danych jako kompas</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Show this dataset as a gauge</source>
         <translation>Pokaż ten zbiór danych jako wskaźnik</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>Pokaż ten zestaw danych jako wykres wodospadowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>Pokaż ten zestaw danych jako wykres FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Show this dataset as an analog meter</source>
         <translation>Pokaż ten zestaw danych jako miernik analogowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Show timestamps in the console</source>
         <translation>Pokaż znaczniki czasu w konsoli</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Silence Alarms</source>
         <translation>Wycisz Alarmy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Silence every alarm and event sound</source>
         <translation>Wycisz każdy dźwięk alarmu i zdarzenia</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Slider</source>
         <translation>Suwak</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <source>Smooth or clean up this dataset's value with a built-in filter</source>
+        <translation>Wyczyść lub wygładź wartość tego zestawu danych za pomocą wbudowanego filtru</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Start Menu</source>
         <translation>Menu Start</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>Zatrzymaj dźwięk alarmu; punkty pozostają niepotwierdzony i nowy alarm ponownie włącza dźwięk</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Stopwatch</source>
         <translation>Stoper</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>Przełącz na tryb Tylko Konsola (bez parsowania)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>Przełącz na tryb Pliku Projektu (parsowanie przez projekt)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Table</source>
         <translation>Tabela</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Test Alarm Sounds</source>
         <translation>Testuj Dźwięki Alarmów</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Text Field</source>
         <translation>Pole Tekstowe</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Toggle</source>
         <translation>Przełącznik</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Toggle hexadecimal console display</source>
         <translation>Przełącz wyświetlanie konsoli w formacie szesnastkowym</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Tools</source>
         <translation>Narzędzia</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Top Level</source>
         <translation>Najwyższy Poziom</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>Przekształć uruchomioną sesję Quick Plot w projekt, który możesz edytować</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Undo</source>
         <translation>Cofnij</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Undo the last project edit</source>
         <translation>Cofnij ostatnią edycję projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Unlock</source>
         <translation>Odblokuj</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Unmute Sounds</source>
         <translation>Wyłącz Wyciszenie Dźwięków</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Variables Help</source>
         <translation>Pomoc Zmiennych</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>Wyświetl szczegółową dokumentację i zadawaj pytania na DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Visualizations</source>
         <translation>Wizualizacje</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>Obserwuj pulpit innej instancji Serial Studio przez sieć</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Waterfall</source>
         <translation>Wykres Wodospadowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Web View</source>
         <translation>Widok Internetowy</translation>
     </message>
@@ -6854,6 +6864,14 @@ Włączaj tę opcję tylko w zaufanych sieciach. Niezaufani klienci mogą odczyt
     </message>
 </context>
 <context>
+    <name>DataModel::DatasetFilterModel</name>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetFilterModel.cpp" line="254"/>
+        <source>Parameters</source>
+        <translation>Parametry</translation>
+    </message>
+</context>
+<context>
     <name>DataModel::DatasetTransformEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="114"/>
@@ -7303,12 +7321,12 @@ v
         <translation>Serial Studio nie nadąża za danymi: pulpit nawigacyjny, nagranie lub klient API jest zbyt wolny, więc brakuje danych na wyświetlaczu i w nagraniach. Zamknij ciężki widget, zatrzymaj nagranie lub zmniejsz szybkość transmisji danych.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2304"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2322"/>
         <source>A dataset transform took longer than %1 ms, so the rest of this frame shows raw values. Simplify the transform so it keeps up.</source>
         <translation>Transformacja zbioru danych trwała dłużej niż %1 ms, więc reszta tej ramki pokazuje wartości surowe. Uprość transformację, aby nadążała.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2303"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2321"/>
         <source>JavaScript transform exceeded budget</source>
         <translation>Limit transformacji JavaScript przekroczony</translation>
     </message>
@@ -7316,92 +7334,92 @@ v
 <context>
     <name>DataModel::FrameParserModel</name>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Plain text (UTF-8)</source>
         <translation>Zwykły tekst (UTF-8)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Hexadecimal</source>
         <translation>Szesnastkowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Base64</source>
         <translation>Base64</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Binary (raw bytes)</source>
         <translation>Binarny (surowe bajty)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="287"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
         <source>End delimiter only</source>
         <translation>Tylko ogranicznik końcowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="288"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
         <source>Start + end delimiters</source>
         <translation>Ogranicznik początkowy + końcowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
         <source>Start delimiter only</source>
         <translation>Tylko ogranicznik początkowy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="292"/>
         <source>No delimiters (whole chunk)</source>
         <translation>Bez ograniczników (cały fragment)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="293"/>
         <source>Fixed length</source>
         <translation>Stała długość</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="302"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="304"/>
         <source>No Checksum</source>
         <translation>Bez Sumy Kontrolnej</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="333"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="335"/>
         <source>Select Frame Parser Template</source>
         <translation>Wybierz Szablon Parsera Ramek</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="334"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="336"/>
         <source>Choose a template to load:</source>
         <translation>Wybierz szablon do załadowania:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="650"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
         <source>Invalid hexadecimal input.</source>
         <translation>Nieprawidłowe dane szesnastkowe.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="688"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
         <source>No template selected.</source>
         <translation>Nie wybrano szablonu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="719"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
         <source>Dataset %1</source>
         <translation>Zestaw Danych %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="755"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>Wyodrębniono ramek: %1 | zużyto bajtów: %2 | buforowanych bajtów: %3 | odrzucono: %4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="826"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
         <source>Invalid JSON: %1</source>
         <translation>Nieprawidłowy JSON: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="922"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
         <source>Parameters</source>
         <translation>Parametry</translation>
     </message>
@@ -8294,12 +8312,12 @@ Dodać %4 zbiorów danych używając domyślnych wartości szablonu?</translatio
         <translation>Próg Włączenia LED (wymagany)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="616"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="618"/>
         <source>Edit Canvas Code</source>
         <translation>Edytuj Kod Canvas</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="640"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="642"/>
         <source>Edit Transmit Function</source>
         <translation>Edytuj Funkcję Transmisji</translation>
     </message>
@@ -9231,6 +9249,551 @@ Włącz go tylko dla skryptów, którym ufasz i które wcześniej przetestowałe
     </message>
 </context>
 <context>
+    <name>DatasetFilterEditor</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <source>Filter: %1</source>
+        <translation>Filtr: %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <source>Filter</source>
+        <translation>Filtr</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
+        <translation>Filtr czyści wartość tego zestawu danych po uruchomieniu jego transformacji, dzięki czemu pulpit nawigacyjny, alarmy i eksporty widzą przefiltrowaną wartość. Wybierz jeden z lewej strony i skonfiguruj go po prawej. Częstotliwości są w hercach: Serial Studio mierzy, jak szybko wartość się pojawia, i dostosowuje filtr do tego.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <source>Filters</source>
+        <translation>Filtry</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <source>No Filter</source>
+        <translation>Brak Filtru</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <source>Setup</source>
+        <translation>Konfiguracja</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
+        <translation>Ten zestaw danych nie ma filtru, więc jego wartość przechodzi bez zmian. Wybierz filtr, aby zobaczyć, jak działa i jak go dostroić.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <source>Dataset filters are not part of this build of Serial Studio.</source>
+        <translation>Filtry zestawów danych nie są częścią tej kompilacji Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <source>Cancel</source>
+        <translation>Anuluj</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <source>Discard changes.</source>
+        <translation>Odrzuć zmiany.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <source>Apply</source>
+        <translation>Zastosuj</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <source>Filter this dataset with these settings.</source>
+        <translation>Filtruj ten zestaw danych za pomocą tych ustawień.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <source>Remove the filter from this dataset.</source>
+        <translation>Usuń filtr z tego zbioru danych.</translation>
+    </message>
+</context>
+<context>
+    <name>DatasetFilters</name>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="66"/>
+        <source>The window must be an odd number of samples.</source>
+        <translation>Okno musi zawierać nieparzystą liczbę próbek.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="229"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="380"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="564"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="679"/>
+        <source>Window (samples)</source>
+        <translation>Okno (próbki)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <source>How many of the latest samples are averaged.</source>
+        <translation>Ile ostatnich próbek jest uśredniane.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="319"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
+        <source>Time constant (s)</source>
+        <translation>Stała czasowa (s)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <source>Time the output takes to cover 63 % of a step in the input.</source>
+        <translation>Czas potrzebny wyjściu na pokrycie 63 % skoku na wejściu.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <source>Odd number of samples. A spike shorter than half the window is removed.</source>
+        <translation>Nieparzysta liczba próbek. Impuls krótszy niż połowa okna jest usuwany.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <source>Odd number of samples the polynomial is fitted to. Longer smooths more and delays more.</source>
+        <translation>Nieparzysta liczba próbek, do których dopasowywany jest wielomian. Dłuższe wygładzanie więcej i opóźnia więcej.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="575"/>
+        <source>Polynomial order</source>
+        <translation>Rząd wielomianu</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
+        <source>Degree of the fitted polynomial. Higher follows sharp peaks more closely and smooths less.</source>
+        <translation>Stopień dopasowanego wielomianu. Wyższe wartości bardziej dokładnie śledzą ostre szczyty i mniej wygładzają.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="601"/>
+        <source>The polynomial order must be lower than the window.</source>
+        <translation>Rząd wielomianu musi być niższy niż okno.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="610"/>
+        <source>This window and order have no stable solution.</source>
+        <translation>To okno i rząd nie mają stabilnego rozwiązania.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
+        <source>Odd number of samples a new value is compared against.</source>
+        <translation>Nieparzysta liczba próbek, względem których porównywana jest nowa wartość.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="689"/>
+        <source>Threshold (standard deviations)</source>
+        <translation>Próg (odchylenia standardowe)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="690"/>
+        <source>How far from the window's median a value may be before it is replaced. Lower rejects more.</source>
+        <translation>Jak daleko od mediany okna wartość może się znajdować, zanim zostanie zastąpiona. Niższe wartości odrzucają więcej.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="733"/>
+        <source>Moving Average</source>
+        <translation>Średnia Ruchoma</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="734"/>
+        <source>Averages the latest samples to reduce random noise.</source>
+        <translation>Uśrednia najnowsze próbki, aby zmniejszyć szum losowy.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="742"/>
+        <source>Exponential Smoothing</source>
+        <translation>Wygładzanie Wykładnicze</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="743"/>
+        <source>Follows the input with a first-order lag set by a time constant.</source>
+        <translation>Śledzi wejście z opóźnieniem pierwszego rzędu ustawionym przez stałą czasową.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="752"/>
+        <source>Median</source>
+        <translation>Mediana</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="753"/>
+        <source>Removes short spikes without blurring edges.</source>
+        <translation>Usuwa krótkie skoki bez rozmywania krawędzi.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="761"/>
+        <source>Savitzky-Golay</source>
+        <translation>Savitzky-golay</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="762"/>
+        <source>Smooths while keeping the height and width of peaks.</source>
+        <translation>Wygładza, zachowując wysokość i szerokość pików.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
+        <source>Spike Rejection</source>
+        <translation>Odrzucanie Impulsów</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="772"/>
+        <source>Replaces outliers with the local median and leaves other samples alone.</source>
+        <translation>Zastępuje wartości odstające medianą lokalną i pozostawia inne próbki bez zmian.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
+        <source>Measurement noise (units²)</source>
+        <translation>Szum Pomiaru (jednostki²)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="63"/>
+        <source>Variance of the sensor's noise: the square of its standard deviation while the true value is still.</source>
+        <translation>Wariancja szumu czujnika: kwadrat jego odchylenia standardowego, gdy rzeczywista wartość jest nieruchoma.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
+        <source>Process noise (units² per second)</source>
+        <translation>Szum Procesu (jednostki² na sekundę)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="152"/>
+        <source>How fast the true value may wander. Higher follows changes sooner and lets more noise through.</source>
+        <translation>Jak szybko rzeczywista wartość może się zmieniać. Wyższa wartość śledzi zmiany szybciej i przepuszcza więcej szumu.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
+        <source>Process noise (units² per second³)</source>
+        <translation>Szum procesu (jednostki² na sekundę³)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="287"/>
+        <source>How hard the rate of change may be pushed around. Higher follows turns sooner and lets more noise through.</source>
+        <translation>Jak mocno tempo zmian może być zmieniane. Wyższe wartości szybciej śledzą zmiany i przepuszczają więcej szumu.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
+        <source>Minimum cutoff (Hz)</source>
+        <translation>Minimalna częstotliwość odcięcia (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="414"/>
+        <source>Cutoff while the value is still. Lower removes more jitter at rest.</source>
+        <translation>Częstotliwość odcięcia, gdy wartość jest nieruchoma. Niższe wartości usuwają więcej trzęsienia w spoczynku.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
+        <source>Speed coefficient</source>
+        <translation>Współczynnik prędkości</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="424"/>
+        <source>How much the cutoff rises per unit of speed. Higher cuts the lag during fast moves.</source>
+        <translation>O ile częstotliwość odcięcia rośnie na jednostkę prędkości. Wyższe wartości zmniejszają opóźnienie podczas szybkich ruchów.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
+        <source>Speed cutoff (Hz)</source>
+        <translation>Częstotliwość odcięcia prędkości (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="435"/>
+        <source>Cutoff of the low-pass applied to the measured speed. 1 Hz suits most signals.</source>
+        <translation>Częstotliwość odcięcia filtru dolnoprzepustowego zastosowanego do mierzonej prędkości. 1 Hz odpowiada większości sygnałów.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
+        <source>Kalman (Constant Value)</source>
+        <translation>Kalman (Wartość Stała)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="477"/>
+        <source>Estimates a slowly drifting value from noisy readings.</source>
+        <translation>Szacuje powoli dryfującą wartość na podstawie hałaśliwych pomiarów.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="486"/>
+        <source>Kalman (Constant Rate)</source>
+        <translation>Kalman (Stała Szybkość)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="487"/>
+        <source>Estimates a value that moves steadily, following ramps without lag.</source>
+        <translation>Estymuje wartość poruszającą się równomiernie, podążającą za rampami bez opóźnienia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="496"/>
+        <source>One Euro</source>
+        <translation>One Euro</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="497"/>
+        <source>Smooths hard at rest and follows fast moves with little lag.</source>
+        <translation>Wygładza mocno w spoczynku i podąża za szybkimi zmianami z małym opóźnieniem.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/DatasetFilter.cpp" line="256"/>
+        <source>%1 must be a whole number.</source>
+        <translation>%1 musi być liczbą całkowitą.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/DatasetFilter.cpp" line="263"/>
+        <source>%1 must be between %2 and %3.</source>
+        <translation>%1 musi być między %2 a %3.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="102"/>
+        <source>Smoothing</source>
+        <translation>Wygładzanie</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="104"/>
+        <source>Frequency</source>
+        <translation>Częstotliwość (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="106"/>
+        <source>Estimation</source>
+        <translation>Estymacja</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="108"/>
+        <source>Control</source>
+        <translation>Sterowanie</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="216"/>
+        <source>This version of Serial Studio has no filter named "%1".</source>
+        <translation>Ta wersja Serial Studio nie ma filtru o nazwie „%1".</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="356"/>
+        <source>Order</source>
+        <translation>Rząd</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="357"/>
+        <source>Steepness of the roll-off: each step adds 6 dB per octave and more delay.</source>
+        <translation>Stromość zbocza filtru: każdy stopień dodaje 6 dB na oktawę i większe opóźnienie.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="373"/>
+        <source>Cutoff (Hz)</source>
+        <translation>Częstotliwość Odcięcia (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="374"/>
+        <source>Frequency where the response is 3 dB down. Must be below half the sample rate.</source>
+        <translation>Częstotliwość, przy której odpowiedź spada o 3 dB. Musi być poniżej połowy częstotliwości próbkowania.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="392"/>
+        <source>Low edge (Hz)</source>
+        <translation>Dolna krawędź (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="393"/>
+        <source>Lower 3 dB frequency of the band.</source>
+        <translation>Dolna częstotliwość 3 dB pasma.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="401"/>
+        <source>High edge (Hz)</source>
+        <translation>Górna krawędź (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="402"/>
+        <source>Upper 3 dB frequency of the band. Must be below half the sample rate.</source>
+        <translation>Górna częstotliwość 3 dB pasma. Musi być poniżej połowy częstotliwości próbkowania.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="443"/>
+        <source>The low edge must be below the high edge.</source>
+        <translation>Dolna krawędź musi być poniżej górnej krawędzi.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="554"/>
+        <source>Frequency (Hz)</source>
+        <translation>Częstotliwość (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="555"/>
+        <source>Frequency to remove, such as 50 or 60 for mains hum. Must be below half the sample rate.</source>
+        <translation>Częstotliwość do usunięcia, taka jak 50 lub 60 dla szumu sieci. Musi być poniżej połowy częstotliwości próbkowania.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="565"/>
+        <source>Q</source>
+        <translation>Q</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="566"/>
+        <source>Sharpness: the removed band is the frequency divided by Q. Higher is narrower and rings longer.</source>
+        <translation>Ostrość: usunięte pasmo to częstotliwość podzielona przez Q. Wyższa wartość oznacza węższe pasmo i dłuższe oscylacje.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="606"/>
+        <source>Low-Pass</source>
+        <translation>Dolnoprzepustowy</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="607"/>
+        <source>Keeps slow changes and removes everything above a cutoff frequency.</source>
+        <translation>Zachowuje wolne zmiany i usuwa wszystko powyżej częstotliwości odcięcia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="616"/>
+        <source>High-Pass</source>
+        <translation>Górnoprzepustowy</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="617"/>
+        <source>Removes offset and slow drift and keeps everything above a cutoff frequency.</source>
+        <translation>Usuwa przesunięcie i powolny dryft oraz zachowuje wszystko powyżej częstotliwości odcięcia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="627"/>
+        <source>Band-Pass</source>
+        <translation>Pasmowoprzepustowy</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="628"/>
+        <source>Keeps only the frequencies between two edges.</source>
+        <translation>Zachowuje tylko częstotliwości między dwoma krawędziami.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="636"/>
+        <source>Band-Stop</source>
+        <translation>Pasmowozaporowy</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="637"/>
+        <source>Removes the frequencies between two edges.</source>
+        <translation>Usuwa częstotliwości między dwoma krawędziami.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="645"/>
+        <source>Notch</source>
+        <translation>Filtr Karbowy</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="646"/>
+        <source>Removes one frequency, such as mains hum, and passes the rest.</source>
+        <translation>Usuwa jedną częstotliwość, taką jak szum sieci, i przepuszcza resztę.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
+        <source>Rising rate (units per second)</source>
+        <translation>Szybkość wzrostu (jednostki na sekundę)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="121"/>
+        <source>Fastest the output may increase.</source>
+        <translation>Najszybsze możliwe zwiększenie wyjścia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
+        <source>Falling rate (units per second)</source>
+        <translation>Szybkość spadku (jednostki na sekundę)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="130"/>
+        <source>Fastest the output may decrease.</source>
+        <translation>Najszybsze możliwe zmniejszenie wyjścia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
+        <source>Threshold (units)</source>
+        <translation>Próg (jednostki)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="208"/>
+        <source>Smallest change that is let through. Set it just above the noise.</source>
+        <translation>Najmniejsza zmiana, która przechodzi. Ustaw ją tuż powyżej szumu.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="303"/>
+        <source>Smoothing applied to the rate of change. Longer is quieter and slower.</source>
+        <translation>Wygładzanie zastosowane do szybkości zmian. Dłuższe jest cichsze i wolniejsze.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
+        <source>Gain</source>
+        <translation>Wzmocnienie</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="417"/>
+        <source>Factor applied to a steady input.</source>
+        <translation>Współczynnik zastosowany do stałego wejścia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
+        <source>Lead time (s)</source>
+        <translation>Czas wyprzedzenia (s)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="426"/>
+        <source>Time constant of the zero. 0 makes a plain first-order lag.</source>
+        <translation>Stała czasowa zera. 0 daje zwykłe opóźnienie pierwszego rzędu.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
+        <source>Lag time (s)</source>
+        <translation>Czas opóźnienia (s)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="436"/>
+        <source>Time constant of the pole.</source>
+        <translation>Stała czasowa bieguna.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
+        <source>Rate Limiter</source>
+        <translation>Ogranicznik Szybkości Zmian</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="476"/>
+        <source>Stops the value from changing faster than a set slope.</source>
+        <translation>Zapobiega zmianie wartości szybciej niż ustalony gradient.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="485"/>
+        <source>Deadband</source>
+        <translation>Martwa Strefa</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="486"/>
+        <source>Holds the value until it has changed by more than a threshold.</source>
+        <translation>Utrzymuje wartość do czasu zmiany większej niż próg.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="495"/>
+        <source>Filtered Derivative</source>
+        <translation>Pochodna Filtrowana</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="496"/>
+        <source>Outputs the rate of change per second, smoothed by a time constant.</source>
+        <translation>Wyświetla szybkość zmian na sekundę, wygładzoną przez stałą czasową.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="505"/>
+        <source>Lead-Lag</source>
+        <translation>Lead-lag</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="506"/>
+        <source>First-order compensator with a gain, a lead time and a lag time.</source>
+        <translation>Kompensator pierwszego rzędu z wzmocnieniem, czasem wyprzedzenia i czasem opóźnienia.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="140"/>
+        <source>The filter's parameters do not work at the sample rate measured on this source. A cutoff or centre frequency must stay below half the sample rate and well above zero, and a notch needs a higher quality factor when its frequency is close to that half.</source>
+        <translation>Parametry filtru nie działają przy częstotliwości próbkowania zmierzonej na tym źródle. Częstotliwość odcięcia lub środkowa musi pozostać poniżej połowy częstotliwości próbkowania i znacznie powyżej zera, a filtr kerbowy wymaga wyższego współczynnika jakości, gdy jego częstotliwość jest bliska tej połowie.</translation>
+    </message>
+</context>
+<context>
     <name>DatasetView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="113"/>
@@ -9308,12 +9871,22 @@ Włącz go tylko dla skryptów, którym ufasz i które wcześniej przetestowałe
         <translation>Kalibruj, filtruj lub konwertuj wartość za pomocą krótkiego wzoru lub skryptu.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="320"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <source>Filter</source>
+        <translation>Filtr</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
+        <translation>Wygładź wartość lub usuń szum za pomocą wbudowanego filtru, takiego jak filtr dolnoprzepustowy, medianowy lub filtr Kalmana. Działa po transformacji.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>Utwórz kopię tego zestawu danych z tymi samymi ustawieniami.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
         <source>Remove this dataset from the group.</source>
         <translation>Usuń ten zestaw danych z grupy.</translation>
     </message>
@@ -9373,12 +9946,12 @@ Włącz go tylko dla skryptów, którym ufasz i które wcześniej przetestowałe
         <translation>Transformacja</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
         <source>Duplicate</source>
         <translation>Duplikuj</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
         <source>Delete</source>
         <translation>Usuń</translation>
     </message>
@@ -9489,74 +10062,74 @@ Włącz go tylko dla skryptów, którym ufasz i które wcześniej przetestowałe
 <context>
     <name>DiagramLayout</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="252"/>
         <source>Group</source>
         <translation>Grupa</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="369"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="785"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="819"/>
         <source>Folder</source>
         <translation>Folder</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="401"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="435"/>
         <source>Control Loop</source>
         <translation>Pętla Sterowania</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="737"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
         <source>empty</source>
         <translation>puste</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="481"/>
         <source>Frame Parser</source>
         <translation>Parser Ramek</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="454"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="488"/>
         <source>Device %1</source>
         <translation>Urządzenie %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="531"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="565"/>
         <source>Output Panel</source>
         <translation>Panel Wyjściowy</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="601"/>
         <source>Control</source>
         <translation>Sterowanie</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="600"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="634"/>
         <source>Outputs</source>
         <translation>Wyjścia</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="638"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="672"/>
         <source>Action</source>
         <translation>Akcja</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="723"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="757"/>
         <source>Table</source>
         <translation>Tabela</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="737"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
         <source>%1 regs</source>
         <translation>%1 rej.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="828"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="862"/>
         <source>Variables</source>
         <translation>Zmienne</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="872"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="906"/>
         <source>MQTT Publisher</source>
         <translation>Wydawca MQTT</translation>
     </message>
@@ -13653,15 +14226,15 @@ Dodaj tagi kontrolera powyżej, aby je odpytywać.</translation>
 <context>
     <name>IO::Drivers::CANBus</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="429"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="434"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="438"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="382"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="387"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="392"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="396"/>
         <source>CAN Bus Not Available</source>
         <translation>Magistrala CAN Niedostępna</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="435"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="393"/>
         <source>No CAN bus plugins found on this system.
 
 CAN bus support on macOS is limited and may require third-party hardware drivers.</source>
@@ -13670,37 +14243,37 @@ CAN bus support on macOS is limited and may require third-party hardware drivers
 Obsługa magistrali CAN w macOS jest ograniczona i może wymagać sterowników sprzętowych firm trzecich.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="439"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="397"/>
         <source>No CAN bus plugins are available on this platform.</source>
         <translation>Brak dostępnych wtyczek magistrali CAN na tej platformie.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="450"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="408"/>
         <source>Invalid CAN Configuration</source>
         <translation>Nieprawidłowa Konfiguracja CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="457"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="415"/>
         <source>Invalid Selection</source>
         <translation>Nieprawidłowy Wybór</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="465"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="423"/>
         <source>No Devices Available</source>
         <translation>Brak Dostępnych Urządzeń</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="376"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="334"/>
         <source>CAN Device Creation Failed</source>
         <translation>Tworzenie Urządzenia CAN Nie Powiodło Się</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="367"/>
         <source>CAN Connection Failed</source>
         <translation>Połączenie CAN Nie Powiodło Się</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="425"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="383"/>
         <source>No CAN bus plugins found on this system.
 
 On Linux, ensure SocketCAN kernel modules are loaded.</source>
@@ -13709,7 +14282,7 @@ On Linux, ensure SocketCAN kernel modules are loaded.</source>
 W systemie Linux upewnij się, że moduły jądra SOCKETCAN są załadowane.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="430"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="388"/>
         <source>No CAN bus plugins found on this system.
 
 On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
@@ -13718,98 +14291,98 @@ On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
 W systemie Windows zainstaluj sterowniki sprzętowe CAN (PEAK, VECTOR itp.).</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="451"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
         <source>The CAN bus configuration is incomplete. Select a valid plugin and interface.</source>
         <translation>Konfiguracja magistrali CAN jest niekompletna. Wybierz prawidłową wtyczkę i interfejs.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="458"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="416"/>
         <source>The selected plugin or interface is no longer available. Refresh the lists and try again.</source>
         <translation>Wybrana wtyczka lub interfejs nie jest już dostępny. Odśwież listy i spróbuj ponownie.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="466"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
         <source>The plugin or interface list is empty. Refresh the lists and ensure your CAN hardware is connected.</source>
         <translation>Lista wtyczek lub interfejsów jest pusta. Odśwież listy i upewnij się, że sprzęt CAN jest podłączony.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="378"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="336"/>
         <source>Unable to create CAN bus device. Check your hardware and drivers.</source>
         <translation>Nie można utworzyć urządzenia magistrali CAN. Sprawdź sprzęt i sterowniki.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="407"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="365"/>
         <source>Unable to connect to CAN bus device. Check your hardware connection and settings.</source>
         <translation>Nie można połączyć się z urządzeniem magistrali CAN. Sprawdź połączenie sprzętowe i ustawienia.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1016"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="981"/>
         <source>Error code: %1</source>
         <translation>Kod błędu: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1024"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="989"/>
         <source>CAN Bus Communication Error</source>
         <translation>Błąd Komunikacji Magistrali CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1133"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1105"/>
         <source>No CAN driver selected</source>
         <translation>Nie wybrano sterownika CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1070"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1035"/>
         <source>Load SocketCAN kernel modules first</source>
         <translation>Najpierw załaduj moduły jądra SOCKETCAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1063"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1028"/>
         <source>Connect a %1 adapter, then refresh</source>
         <translation>Podłącz adapter %1, a następnie odśwież</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1066"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1031"/>
         <source>Connect a CANsub via USB or Ethernet, then refresh</source>
         <translation>Podłącz urządzenie CANsub przez USB lub Ethernet, a następnie odśwież</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1073"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1038"/>
         <source>Set up a virtual CAN interface first</source>
         <translation>Najpierw skonfiguruj wirtualny interfejs CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1075"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1095"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1040"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1060"/>
         <source>No interfaces found for %1</source>
         <translation>Nie znaleziono interfejsów dla %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1079"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1044"/>
         <source>Install &lt;a href='https://www.peak-system.com/Drivers.523.0.html?&amp;L=1'&gt;PEAK CAN drivers&lt;/a&gt;</source>
         <translation>Zainstaluj &lt;a href='https://www.PEAK-system.com/Drivers.523.0.html?&amp;L=1'&gt;sterowniki PEAK CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1083"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1048"/>
         <source>Install &lt;a href='https://www.vector.com/us/en/products/products-a-z/libraries-drivers/'&gt;Vector CAN drivers&lt;/a&gt;</source>
         <translation>Zainstaluj &lt;a href='https://www.VECTOR.com/us/en/products/products-a-z/libraries-drivers/'&gt;sterowniki VECTOR CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1087"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1052"/>
         <source>Install &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;SysTec CAN drivers&lt;/a&gt;</source>
         <translation>Zainstaluj &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;sterowniki SysTec CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1090"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1055"/>
         <source>Install %1 drivers</source>
         <translation>Zainstaluj sterowniki %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1093"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1058"/>
         <source>Install %1 drivers for macOS</source>
         <translation>Zainstaluj sterowniki %1 dla macOS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1107"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1072"/>
         <source>
 
 If the interface is down, bring it up first:
@@ -13820,42 +14393,47 @@ sudo ip link set %1 up type can bitrate %2
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1243"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1152"/>
+        <source>Searching for CANsub devices…</source>
+        <translation>Wyszukiwanie urządzeń CANsub…</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1265"/>
         <source>Plugin</source>
         <translation>Wtyczka</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1251"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1273"/>
         <source>Interface</source>
         <translation>Interfejs</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1259"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1281"/>
         <source>Bitrate</source>
         <translation>Przepływność</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1268"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1290"/>
         <source>CAN FD</source>
         <translation>CAN FD</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1275"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1297"/>
         <source>Data Bitrate</source>
         <translation>Przepływność Danych</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1285"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1307"/>
         <source>Loopback</source>
         <translation>Loopback</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1292"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1314"/>
         <source>Listen-Only</source>
         <translation>Tylko Nasłuch</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1299"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1321"/>
         <source>Multi-Frame Reassembly</source>
         <translation>Składanie Ramek Wieloczęściowych</translation>
     </message>
@@ -16541,12 +17119,12 @@ Inny sterownik lub aplikacja może już go używać. W systemie Linux spróbuj w
 <context>
     <name>IO::FrameReader</name>
     <message>
-        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="430"/>
+        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="521"/>
         <source>Frames dropped</source>
         <translation>Utracone ramki</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="432"/>
+        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="523"/>
         <source>Data is arriving faster than Serial Studio can process it, and %1 frame(s) were dropped. Lower the data rate, or close widgets and recordings you don't need.</source>
         <translation>Dane przychodzą szybciej niż Serial Studio może je przetwarzać, i %1 ramka(ramek) została(y) pominięta(e). Obniż szybkość transmisji danych lub zamknij niepotrzebne widżety i nagrania.</translation>
     </message>
@@ -20813,7 +21391,12 @@ Dodaj grupy powyżej, aby odpytywać wiele typów rejestrów.</translation>
 <context>
     <name>NodeTransform</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="61"/>
+        <source>Open the filter of this dataset.</source>
+        <translation>Otwórz filtr tego zestawu danych.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="62"/>
         <source>Open the transform code editor for this dataset.</source>
         <translation>Otwórz edytor kodu transformacji dla tego zestawu danych.</translation>
     </message>
@@ -22127,17 +22710,17 @@ Kliknij Odśwież, aby zaktualizować listę.</translation>
         <translation>zmodyfikowano</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="539"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="566"/>
         <source>This project is password protected</source>
         <translation>Ten projekt jest chroniony hasłem</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="556"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="583"/>
         <source>Enter the password to make changes, or open a different project.</source>
         <translation>Wprowadź hasło, aby wprowadzić zmiany, lub otwórz inny projekt.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="608"/>
         <source>Unlock</source>
         <translation>Odblokuj</translation>
     </message>
@@ -22152,37 +22735,37 @@ Kliknij Odśwież, aby zaktualizować listę.</translation>
         <translation>Edytor Projektu pracuje na plikach projektu. Aby wrócić, wybierz inny Tryb Operacyjny w Konfiguracji Urządzenia.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="542"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="569"/>
         <source>Disconnect to edit the project</source>
         <translation>Rozłącz się, aby edytować projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="544"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="571"/>
         <source>Close the playback to edit the project</source>
         <translation>Zamknij odtwarzanie, aby edytować projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="557"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
         <source>The Project Editor needs Project File mode, which starts when the current session ends. The session keeps running until then.</source>
         <translation>Edytor Projektu wymaga Trybu Pliku Projektu, który uruchamia się po zakończeniu bieżącej sesji. Sesja będzie działać do tego czasu.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="609"/>
         <source>Disconnect and Edit</source>
         <translation>Rozłącz i Edytuj</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="601"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="628"/>
         <source>Open Other Project</source>
         <translation>Otwórz Inny Projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="602"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="629"/>
         <source>Close</source>
         <translation>Zamknij</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="618"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="645"/>
         <source>Create New Project</source>
         <translation>Utwórz Nowy Projekt</translation>
     </message>
@@ -22200,102 +22783,102 @@ Kliknij Odśwież, aby zaktualizować listę.</translation>
 <context>
     <name>ProjectEditorCommandBindings</name>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="108"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="109"/>
         <source>Save the current project</source>
         <translation>Zapisz bieżący projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="115"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="116"/>
         <source>Save the current project under a new name</source>
         <translation>Zapisz bieżący projekt pod nową nazwą</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="123"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="124"/>
         <source>Undo: %1</source>
         <translation>Cofnij: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="124"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="125"/>
         <source>Nothing to undo</source>
         <translation>Nic do cofnięcia</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="131"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="132"/>
         <source>Redo: %1</source>
         <translation>Ponów: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="132"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="133"/>
         <source>Nothing to redo</source>
         <translation>Nic do ponowienia</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="174"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="175"/>
         <source>Dataset Container</source>
         <translation>Kontener Zestawu Danych</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="175"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="176"/>
         <source>Image View</source>
         <translation>Widok Obrazu</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="176"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="177"/>
         <source>Web View</source>
         <translation>Widok Internetowy</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="190"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="191"/>
         <source>Add a custom JavaScript-rendered canvas widget</source>
         <translation>Dodaj niestandardowy widget canvas renderowany w JavaScript</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="191"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="192"/>
         <source>Canvas widgets require a Pro license, adding one will fall back to a data grid</source>
         <translation>Widgety canvas wymagają licencji Pro, dodanie jednego spowoduje powrót do siatki danych</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="192"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="193"/>
         <source>Canvas Widget</source>
         <translation>Widget Płótna</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="179"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="180"/>
         <source>LED Panel</source>
         <translation>Panel LED</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="180"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="181"/>
         <source>Multi-Plot</source>
         <translation>Wykres Wielokrotny</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="177"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="178"/>
         <source>Data Grid</source>
         <translation>Siatka Danych</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="178"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="179"/>
         <source>Bar Panel</source>
         <translation>Panel Słupkowy</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="181"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="182"/>
         <source>3D Plot</source>
         <translation>Wykres 3D</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="182"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="183"/>
         <source>Accelerometer</source>
         <translation>Akcelerometr</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="183"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="184"/>
         <source>Gyroscope</source>
         <translation>Żyroskop</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="184"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="185"/>
         <source>GPS Map</source>
         <translation>Mapa GPS</translation>
     </message>
@@ -22303,82 +22886,82 @@ Kliknij Odśwież, aby zaktualizować listę.</translation>
 <context>
     <name>ProjectEditorMenuBindings</name>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="425"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="426"/>
         <source>Dataset Container</source>
         <translation>Kontener Zestawu Danych</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="426"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="427"/>
         <source>Data Grid</source>
         <translation>Siatka Danych</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="427"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="428"/>
         <source>Bar Panel</source>
         <translation>Panel Słupkowy</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="428"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="429"/>
         <source>LED Panel</source>
         <translation>Panel LED</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="429"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="430"/>
         <source>Multi-Plot</source>
         <translation>Wykres Wielokrotny</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="430"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="431"/>
         <source>3D Plot</source>
         <translation>Wykres 3D</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="431"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="432"/>
         <source>Accelerometer</source>
         <translation>Akcelerometr</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="432"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="433"/>
         <source>Gyroscope</source>
         <translation>Żyroskop</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="433"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="434"/>
         <source>GPS Map</source>
         <translation>Mapa GPS</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="434"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="435"/>
         <source>Image View</source>
         <translation>Widok Obrazu</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="435"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="436"/>
         <source>Web View</source>
         <translation>Widok Internetowy</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="436"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="437"/>
         <source>Canvas Widget</source>
         <translation>Widget Płótna</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="640"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="641"/>
         <source>Hide Selected (%1)</source>
         <translation>Ukryj Zaznaczone (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="641"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="642"/>
         <source>Show Selected (%1)</source>
         <translation>Pokaż Zaznaczone (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="653"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="654"/>
         <source>Duplicate Selected (%1)</source>
         <translation>Duplikuj Zaznaczone (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="672"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="673"/>
         <source>Delete Selected (%1)</source>
         <translation>Usuń Zaznaczone (%1)</translation>
     </message>
@@ -24077,12 +24660,12 @@ function parse(%1) { ... }
 Parametr separatora nie jest już potrzebny.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ModuleManager.cpp" line="285"/>
+        <location filename="../../src/Misc/ModuleManager.cpp" line="286"/>
         <source>Critical</source>
         <translation>Krytyczny</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ModuleManager.cpp" line="285"/>
+        <location filename="../../src/Misc/ModuleManager.cpp" line="286"/>
         <source>Warning</source>
         <translation>Ostrzeżenie</translation>
     </message>
@@ -24577,7 +25160,7 @@ Parametr separatora nie jest już potrzebny.</translation>
         <translation>Konwersja częstotliwości próbkowania nie powiodła się dla tego pliku</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="60"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="59"/>
         <source>%n dataset transform(s)</source>
         <translation>
             <numerusform>%n transformacja/transformacje/transformacji zbioru danych</numerusform>
@@ -24586,7 +25169,16 @@ Parametr separatora nie jest już potrzebny.</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="61"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="62"/>
+        <source>%n dataset filter(s)</source>
+        <translation>
+            <numerusform>%n filtr(y) zestawu danych</numerusform>
+            <numerusform>%n filtr(y) zestawu danych</numerusform>
+            <numerusform>%n filtr(y) zestawu danych</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="65"/>
         <source>%n Variables table(s)</source>
         <translation>
             <numerusform>%n tabela/tabele/tabel zmiennych</numerusform>
@@ -24595,37 +25187,42 @@ Parametr separatora nie jest już potrzebny.</translation>
         </translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="65"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="72"/>
+        <source>This project uses %1, %2 and %3.</source>
+        <translation>Ten projekt używa %1, %2 i %3.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="74"/>
         <source>This project uses %1 and %2.</source>
         <translation>Ten projekt używa %1 i %2.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="67"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="76"/>
         <source>This project uses %1.</source>
         <translation>Ten projekt używa %1.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="70"/>
-        <source>A project with this content needs Serial Studio Pro to connect. To use it for free, remove the transforms and the tables from the project.</source>
-        <translation>Projekt z tą zawartością wymaga Serial Studio Pro do połączenia. Aby używać go bezpłatnie, usuń transformacje i tabele z projektu.</translation>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="79"/>
+        <source>A project with this content needs Serial Studio Pro to connect. To use it for free, remove the transforms, the filters and the tables from the project.</source>
+        <translation>Projekt z tą zawartością wymaga Serial Studio Pro do połączenia. Aby używać go bezpłatnie, usuń transformacje, filtry i tabele z projektu.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="98"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="108"/>
         <source>Get Serial Studio Pro</source>
         <translation>Zdobądź Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="102"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="112"/>
         <source>This feature requires Serial Studio Pro</source>
         <translation>Ta funkcja wymaga Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="103"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="113"/>
         <source>This build includes the GPLv3 feature set only. The official build adds the Pro features, with a free 14-day trial.</source>
         <translation>Ta kompilacja zawiera tylko zestaw funkcji GPLv3. Oficjalna kompilacja dodaje funkcje Pro z bezpłatnym 14-dniowym okresem próbnym.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="107"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="117"/>
         <source>Serial Studio Pro</source>
         <translation>Serial Studio Pro</translation>
     </message>
@@ -28075,52 +28672,52 @@ Dodaj adresy bezwzględne powyżej, aby odpytać sterownik.</translation>
         <translation>Zwiń</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="449"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="461"/>
         <source>Settings</source>
         <translation>Ustawienia</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="450"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="462"/>
         <source>Console settings</source>
         <translation>Ustawienia konsoli</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="670"/>
         <source>Find in console</source>
         <translation>Znajdź w konsoli</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="695"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="707"/>
         <source>%1 of %2</source>
         <translation>%1 z %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="696"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="708"/>
         <source>No results</source>
         <translation>Brak wyników</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="722"/>
         <source>Match case</source>
         <translation>Uwzględnij wielkość liter</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="724"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="736"/>
         <source>Previous match</source>
         <translation>Poprzednie dopasowanie</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="734"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="746"/>
         <source>Next match</source>
         <translation>Następne dopasowanie</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="755"/>
         <source>Close search</source>
         <translation>Zamknij wyszukiwanie</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="811"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="823"/>
         <source>Send a file to the connected device</source>
         <translation>Wyślij plik do podłączonego urządzenia</translation>
     </message>
@@ -28140,143 +28737,148 @@ Dodaj adresy bezwzględne powyżej, aby odpytać sterownik.</translation>
         <translation>Zwiń powtarzające się linie w jeden wpis</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="331"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="336"/>
+        <source>Tools</source>
+        <translation>Narzędzia</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="343"/>
         <source>Annotations</source>
         <translation>Adnotacje</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="334"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="346"/>
         <source>Label the incoming bytes with a decoder and inspect them</source>
         <translation>Oznacz przychodzące bajty dekoderem i sprawdź je</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="345"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="357"/>
         <source>Auto Reply</source>
         <translation>Automatyczna Odpowiedź</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="350"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="362"/>
         <source>Answer matching messages from a table of rules</source>
         <translation>Odpowiadaj na wiadomości pasujące do tabeli reguł</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="356"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="368"/>
         <source>Colors</source>
         <translation>Kolory</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="359"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
         <source>Color words such as ERROR in the console</source>
         <translation>Koloruj słowa takie jak ERROR w konsoli</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="366"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="378"/>
         <source>Bus Monitor</source>
         <translation>Monitor Magistrali</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="383"/>
         <source>List the messages on the line with their timing, and check Modbus RTU traffic for faults</source>
         <translation>Wyświetl wiadomości na linii z ich czasowaniem i sprawdź ruch Modbus RTU pod kątem błędów</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="401"/>
         <source>Resume</source>
         <translation>Wznów</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="401"/>
         <source>Pause</source>
         <translation>Wstrzymaj</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="394"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="406"/>
         <source>Resume console updates</source>
         <translation>Wznów aktualizacje konsoli</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="395"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="407"/>
         <source>Freeze the console display (data keeps logging)</source>
         <translation>Zamroź wyświetlanie konsoli (dane są nadal rejestrowane)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="413"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="425"/>
         <source>Format</source>
         <translation>Formatuj</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="420"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="432"/>
         <source>Text</source>
         <translation>Tekst</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="421"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="433"/>
         <source>Plain text display mode</source>
         <translation>Tryb wyświetlania zwykłego tekstu</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="430"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="986"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="998"/>
         <source>Hex</source>
         <translation>Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="431"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="443"/>
         <source>Hex display mode</source>
         <translation>Tryb wyświetlania szesnastkowego</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="529"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="541"/>
         <source>Scrollback Lines</source>
         <translation>Linie Przewijania</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="560"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="572"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>Interwał cyklicznego wysyłania (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="851"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="863"/>
         <source>Command library (history, pins and actions)</source>
         <translation>Biblioteka poleceń (historia, piny i akcje)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="877"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="889"/>
         <source>Send Data to Device</source>
         <translation>Wyślij Dane do Urządzenia</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1047"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1059"/>
         <source>Stop cyclic send</source>
         <translation>Zatrzymaj cykliczne wysyłanie</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1048"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1060"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>Powtarzaj bieżące polecenie co %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1067"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1079"/>
         <source>Send data to the device</source>
         <translation>Wyślij dane do urządzenia</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="480"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="492"/>
         <source>Show Timestamp</source>
         <translation>Pokaż Znacznik Czasu</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="488"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="500"/>
         <source>Echo</source>
         <translation>Echo</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="505"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="517"/>
         <source>Emulate VT-100</source>
         <translation>Emuluj VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="518"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="530"/>
         <source>ANSI Colors</source>
         <translation>Kolory ANSI</translation>
     </message>

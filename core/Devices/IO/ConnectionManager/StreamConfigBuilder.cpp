@@ -148,6 +148,8 @@ void IO::StreamConfigBuilder::appendProjectChannels(int deviceId, StreamConfig& 
       channel.transformLanguage = dataset.transformLanguage;
       channel.transformCode     = dataset.transformCode;
       channel.transformParams   = dataset.transformParams;
+      channel.filter            = dataset.filter;
+      channel.filterParams      = dataset.filterParams;
       channel.title             = dataset.title;
       channel.alias             = dataset.alias;
       channel.decoder           = DataModel::decoder_spec(dataset);

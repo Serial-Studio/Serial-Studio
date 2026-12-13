@@ -3771,982 +3771,992 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>Редагувати Цикл Керування</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
         <source>Edit Frame Parser</source>
         <translation>Редагувати Парсер Кадрів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
         <source>Edit Frequency Markers</source>
         <translation>Редагувати Маркери Частот</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
         <source>Edit Value Labels</source>
         <translation>Редагувати Мітки Значень</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
         <source>EtherNet/IP</source>
         <translation>Ethernet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
         <source>Export Variables</source>
         <translation>Експорт Змінних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
         <source>Export this table's variables to CSV</source>
         <translation>Експортувати змінні цієї таблиці до CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
         <source>Import Variables</source>
         <translation>Імпорт Змінних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
         <source>Import this table's variables from CSV</source>
         <translation>Імпортувати змінні цієї таблиці з CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
         <source>InfluxDB Sink</source>
         <translation>Приймач Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
         <source>LED Panel</source>
         <translation>LED-Панель</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>Позначити названі частоти на графіку FFT та водоспаді цього набору даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Mute Sounds</source>
         <translation>Вимкнути Звуки</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Open the frame parser for this device</source>
         <translation>Відкрити аналізатор кадрів для цього пристрою</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Open the historian documentation</source>
         <translation>Відкрити документацію історика</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>Встановити діапазони значень, які забарвлюють віджет цього набору даних та активують сигналізацію</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>Показувати слова замість чисел для значень цього набору даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>Перемкнутися в режим Швидкого Графіка (автоматично визначений формат рядка)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
         <source>Edit Transform Code</source>
         <translation>Редагувати Код Transform</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <source>Edit Filter</source>
+        <translation>Редагувати Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
         <source>Edit Workspace Widgets</source>
         <translation>Редагувати Віджети Робочого Простору</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
         <source>Edit workspaces manually instead of using the automatic layout</source>
         <translation>Редагувати робочі простори вручну замість використання автоматичного компонування</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
         <source>Examples</source>
         <translation>Приклади</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
         <source>Expand All</source>
         <translation>Розгорнути Все</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
         <source>Expand every item in the project tree</source>
         <translation>Розгорнути кожен елемент у дереві проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
         <source>Export</source>
         <translation>Експорт</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
         <source>Export CSV</source>
         <translation>Експортувати CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
         <source>Export PDF</source>
         <translation>Експортувати PDF</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
         <source>Export selected session to CSV</source>
         <translation>Експортувати вибрану сесію в CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
         <source>Extensions</source>
         <translation>Розширення</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
         <source>FFT Plot</source>
         <translation>FFT-Графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
         <source>File Transmission</source>
         <translation>Передача Файлу</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
         <source>Fill every empty dataset alias from its title</source>
         <translation>Заповнити кожен порожній псевдонім набору даних з його заголовка</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
         <source>Freeze Dashboard</source>
         <translation>Заморозити Панель</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
         <source>Full Screen</source>
         <translation>Повний Екран</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
         <source>GPS Map</source>
         <translation>Карта GPS</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
         <source>Gauge</source>
         <translation>Датчик</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
         <source>Generate a PDF report for the selected session</source>
         <translation>Згенерувати PDF-звіт для вибраної сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
         <source>Generate a project from a Protocol Buffers (.proto) schema</source>
         <translation>Згенерувати проєкт зі схеми Protocol Buffers (.proto)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
         <source>Generic</source>
         <translation>Загальний</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
         <source>Group</source>
         <translation>Група</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
         <source>Gyroscope</source>
         <translation>Гіроскоп</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
         <source>HID</source>
         <translation>HID</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
         <source>Help</source>
         <translation>Довідка</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
         <source>Help Center</source>
         <translation>Центр Довідки</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
         <source>Hex Display</source>
         <translation>Шістнадцятковий Дисплей</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
         <source>Hide</source>
         <translation>Приховати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
         <source>Hide this item from the dashboard and frame building</source>
         <translation>Приховати цей елемент з панелі та побудови кадру</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
         <source>Historian</source>
         <translation>Історик</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
         <source>Image</source>
         <translation>Зображення</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
         <source>Image View</source>
         <translation>Перегляд Зображень</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
         <source>Import Protobuf Schema</source>
         <translation>Імпортувати Схему Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
         <source>Knob</source>
         <translation>Регулятор</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
         <source>License Management</source>
         <translation>Керування Ліцензією</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
         <source>Lock</source>
         <translation>Заблокувати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
         <source>Lock Project Editor</source>
         <translation>Заблокувати Редактор Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
         <source>MDF4 File</source>
         <translation>Файл MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Видавець</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
         <source>Macros</source>
         <translation>Макроси</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
         <source>Make every hidden group visible again</source>
         <translation>Зробити всі приховані групи знову видимими</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Керуйте своєю ліцензією Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Meter</source>
         <translation>Лічильник</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Minimize Window</source>
         <translation>Згорнути Вікно</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Move Down</source>
         <translation>Перемістити Вниз</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>Move Up</source>
         <translation>Перемістити Вгору</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Move this item down among its siblings</source>
         <translation>Перемістити цей елемент вниз серед його сусідів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Move this item out of every folder</source>
         <translation>Перемістити цей елемент з усіх тек</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Move this item up among its siblings</source>
         <translation>Перемістити цей елемент вгору серед його сусідів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>Move to Folder</source>
         <translation>Перемістити до Теки</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Multi-Plot</source>
         <translation>Множинний Графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>Navigate Back</source>
         <translation>Перейти Назад</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Navigate Forward</source>
         <translation>Перейти Вперед</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Network</source>
         <translation>Мережа</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
         <source>New</source>
         <translation>Новий</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>New Folder</source>
         <translation>Нова Тека</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>New Project</source>
         <translation>Новий Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>New Sub-Folder</source>
         <translation>Нова Підтека</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Next Workspace</source>
         <translation>Наступний Робочий Простір</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Notifications</source>
         <translation>Сповіщення</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Open</source>
         <translation>Відкрити</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Open CSV</source>
         <translation>Відкрити CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Open MDF4</source>
         <translation>Відкрити MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Open Project</source>
         <translation>Відкрити Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Open a session file</source>
         <translation>Відкрити файл сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Open an existing JSON project</source>
         <translation>Відкрити існуючий JSON-проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Open application settings and preferences</source>
         <translation>Відкрити налаштування та параметри програми</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Open the Assistant</source>
         <translation>Відкрити Асистент</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Open the Project Editor documentation</source>
         <translation>Відкрити документацію Редактора Проєктів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>Відкрити Редактор Проєктів для створення або зміни JSON-макета</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Open the canvas script for this group</source>
         <translation>Відкрити скрипт полотна для цієї групи</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Open the project control loop</source>
         <translation>Відкрити цикл керування проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Open the value transform for this dataset</source>
         <translation>Відкрити перетворення значення для цього набору даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Open the variables documentation</source>
         <translation>Відкрити документацію змінних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>Відкрити цей робочий простір для редагування його віджетів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>Output</source>
         <translation>Вихід</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>Output Panel</source>
         <translation>Панель Виводу</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>Pause</source>
         <translation>Пауза</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>Відтворити CSV-файл як дані датчиків у реальному часі</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>Відтворити MDF4-файл як дані датчиків у реальному часі (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>Відтворити звук кожного пріоритету тривоги та пройти анунціатор</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Plot</source>
         <translation>Графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Preferences</source>
         <translation>Налаштування</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Previous Workspace</source>
         <translation>Попередній Робочий Простір</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Problem Center</source>
         <translation>Центр Проблем</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Process</source>
         <translation>Процес</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Project Editor</source>
         <translation>Редактор Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Project File Mode</source>
         <translation>Режим Файлу Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Quick Plot Mode</source>
         <translation>Режим Швидкого Графіка</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Quit</source>
         <translation>Вийти</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>Перебудувати автоматичне компонування робочого простору</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Redo</source>
         <translation>Повторити</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Redo the last undone project edit</source>
         <translation>Повторити останню скасовану зміну проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Remote Dashboard</source>
         <translation>Віддалена Панель</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Remove Transform</source>
         <translation>Видалити Перетворення</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Remove every user workspace</source>
         <translation>Видалити всі користувацькі робочі простори</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Remove the value transform from this dataset</source>
         <translation>Видалити перетворення значення з цього набору даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Rename</source>
         <translation>Перейменувати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Rename this item</source>
         <translation>Перейменувати цей елемент</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Replay</source>
         <translation>Відтворити</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Replay selected session on the dashboard</source>
         <translation>Відтворити вибрану сесію на панелі</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Reset</source>
         <translation>Скинути</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Reset Alarms</source>
         <translation>Скинути Тривоги</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Reset to Auto Layout</source>
         <translation>Скинути до Автоматичного Компонування</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Restore</source>
         <translation>Відновити</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Restore Backup</source>
         <translation>Відновити Резервну Копію</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Restore Project</source>
         <translation>Відновити Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>Відновити останній автоматичний знімок поточного проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Restore the project file from this session file</source>
         <translation>Відновити файл проєкту з цього файлу сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Resume</source>
         <translation>Продовжити</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>Переглянути діагностику проєкту, посилань та скриптів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Run API commands and script macros interactively</source>
         <translation>Інтерактивне виконання команд API та макросів скриптів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Save As</source>
         <translation>Зберегти Як</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Save Project</source>
         <translation>Зберегти Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Save Project As</source>
         <translation>Зберегти Проєкт Як</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Save as Project</source>
         <translation>Зберегти Проєкт Як</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Search</source>
         <translation>Пошук</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Пошук та виконання будь-якої команди Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Seed Aliases from Titles</source>
         <translation>Заповнити Псевдоніми з Назв</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Вибрати зв'язок Bluetooth Low Energy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>Вибрати зв'язок через CAN Bus (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>Вибрати зв'язок через EtherNet/IP (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Select HID device communication (Pro)</source>
         <translation>Вибрати зв'язок через HID пристрій (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>Вибрати зв'язок через IEC 60870-5-104 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>Вибрати зв'язок через MODBUS (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>Вибрати зв'язок через OPC UA (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Select Serial port (UART) communication</source>
         <translation>Вибрати зв'язок через послідовний порт (UART)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Вибрати зв'язок через Siemens S7comm (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Select TCP/UDP network communication</source>
         <translation>Вибрати зв'язок через мережу TCP/UDP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Select audio input device (Pro)</source>
         <translation>Вибрати аудіо пристрій введення (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>Вибрати зв'язок через канал процесу (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Вибрати прямий зв'язок через USB (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>Встановити пароль і заблокувати Редактор Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Set a password to prevent session deletions</source>
         <translation>Встановіть пароль, щоб запобігти видаленню сесій</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Show</source>
         <translation>Показати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Show All Hidden Groups</source>
         <translation>Показати Всі Приховані Групи</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Show application info and license details</source>
         <translation>Показати інформацію про програму та деталі ліцензії</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>Показати цей набір даних як 2D-графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Show this dataset as a bar or level</source>
         <translation>Показати цей набір даних як стовпчик або рівень</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Show this dataset as a compass</source>
         <translation>Показати цей набір даних як компас</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Show this dataset as a gauge</source>
         <translation>Показати цей набір даних як шкалу</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>Показати цей набір даних як каскадний графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>Показати цей набір даних як FFT-графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Show this dataset as an analog meter</source>
         <translation>Показати цей набір даних як аналоговий вимірювач</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Show timestamps in the console</source>
         <translation>Показувати мітки часу в консолі</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Silence Alarms</source>
         <translation>Заглушити Тривоги</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Silence every alarm and event sound</source>
         <translation>Заглушити всі звуки тривог та подій</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Slider</source>
         <translation>Повзунок</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <source>Smooth or clean up this dataset's value with a built-in filter</source>
+        <translation>Очистити або згладити значення цього набору даних за допомогою вбудованого фільтра</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Start Menu</source>
         <translation>Стартове Меню</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>Зупинити звук тривоги; точки залишаються непідтвердженими, нова тривога відтворюється знову</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Stopwatch</source>
         <translation>Секундомір</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>Перемкнутися в режим Тільки Консоль (без парсингу)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>Перемкнутися в режим Файлу Проєкту (парсинг через проєкт)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Table</source>
         <translation>Таблиця</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Test Alarm Sounds</source>
         <translation>Перевірити Звуки Тривог</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Text Field</source>
         <translation>Текстове Поле</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Toggle</source>
         <translation>Перемикач</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Toggle hexadecimal console display</source>
         <translation>Перемкнути шістнадцятковий режим консолі</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Tools</source>
         <translation>Інструменти</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Top Level</source>
         <translation>Верхній Рівень</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>Перетворити поточну сеанс Quick Plot на проект, який можна редагувати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Undo</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Undo the last project edit</source>
         <translation>Скасувати останню зміну проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Unlock</source>
         <translation>Розблокувати</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Unmute Sounds</source>
         <translation>Увімкнути Звуки</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Variables Help</source>
         <translation>Довідка Змінних</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>Переглянути детальну документацію та поставити запитання на DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Visualizations</source>
         <translation>Візуалізації</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>Спостерігати за панеллю іншого екземпляра Serial Studio через мережу</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Waterfall</source>
         <translation>Водоспад</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Web View</source>
         <translation>Веб-перегляд</translation>
     </message>
@@ -6854,6 +6864,14 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
 </context>
 <context>
+    <name>DataModel::DatasetFilterModel</name>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetFilterModel.cpp" line="254"/>
+        <source>Parameters</source>
+        <translation>Параметри</translation>
+    </message>
+</context>
+<context>
     <name>DataModel::DatasetTransformEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="114"/>
@@ -7303,12 +7321,12 @@ v
         <translation>Serial Studio не встигає за даними: панель керування, запис або клієнт API занадто повільні, тому деякі дані відсутні на дисплеї та в записах. Закрийте важкий віджет, зупиніть запис або зменшіть частоту передачі даних.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2304"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2322"/>
         <source>A dataset transform took longer than %1 ms, so the rest of this frame shows raw values. Simplify the transform so it keeps up.</source>
         <translation>Перетворення для одного з наборів даних тривало більше ніж %1 мс, тому решта цього фрейму показує сирі значення. Спростіть перетворення, щоб воно встигало.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2303"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2321"/>
         <source>JavaScript transform exceeded budget</source>
         <translation>Перетворення JavaScript перевищило ліміт</translation>
     </message>
@@ -7316,92 +7334,92 @@ v
 <context>
     <name>DataModel::FrameParserModel</name>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Plain text (UTF-8)</source>
         <translation>Звичайний текст (UTF-8)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Hexadecimal</source>
         <translation>Шістнадцятковий</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Base64</source>
         <translation>Base64</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Binary (raw bytes)</source>
         <translation>Бінарний (необроблені байти)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="287"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
         <source>End delimiter only</source>
         <translation>Лише кінцевий роздільник</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="288"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
         <source>Start + end delimiters</source>
         <translation>Початковий + кінцевий роздільники</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
         <source>Start delimiter only</source>
         <translation>Лише початковий роздільник</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="292"/>
         <source>No delimiters (whole chunk)</source>
         <translation>Без роздільників (весь фрагмент)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="293"/>
         <source>Fixed length</source>
         <translation>Фіксована довжина</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="302"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="304"/>
         <source>No Checksum</source>
         <translation>Без Контрольної Суми</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="333"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="335"/>
         <source>Select Frame Parser Template</source>
         <translation>Вибрати Шаблон Парсера Кадрів</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="334"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="336"/>
         <source>Choose a template to load:</source>
         <translation>Оберіть шаблон для завантаження:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="650"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
         <source>Invalid hexadecimal input.</source>
         <translation>Невірний шістнадцятковий ввід.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="688"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
         <source>No template selected.</source>
         <translation>Шаблон не вибрано.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="719"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
         <source>Dataset %1</source>
         <translation>Набір Даних %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="755"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>Видобуто кадрів: %1 | Спожито байтів: %2 | Буферизовано байтів: %3 | Відкинуто: %4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="826"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
         <source>Invalid JSON: %1</source>
         <translation>Невірний JSON: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="922"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
         <source>Parameters</source>
         <translation>Параметри</translation>
     </message>
@@ -8294,12 +8312,12 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>Поріг увімкнення LED (обов'язково)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="616"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="618"/>
         <source>Edit Canvas Code</source>
         <translation>Редагувати Код Полотна</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="640"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="642"/>
         <source>Edit Transmit Function</source>
         <translation>Редагувати Функцію Передачі</translation>
     </message>
@@ -9231,6 +9249,551 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     </message>
 </context>
 <context>
+    <name>DatasetFilterEditor</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <source>Filter: %1</source>
+        <translation>Фільтр: %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <source>Filter</source>
+        <translation>Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
+        <translation>Фільтр очищує значення цього набору даних після запуску його трансформації, тому панель керування, сигналізація та експорти бачать відфільтроване значення. Виберіть один зліва та налаштуйте його справа. Частоти вказані в герцах: Serial Studio вимірює, як швидко надходить значення, і налаштовує фільтр відповідно.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <source>Filters</source>
+        <translation>Фільтри</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <source>No Filter</source>
+        <translation>Без Фільтра</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <source>Setup</source>
+        <translation>Налаштування</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
+        <translation>Цей набір даних не має фільтра, тому його значення проходить без змін. Виберіть фільтр, щоб побачити, як він працює та як його налаштувати.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <source>Dataset filters are not part of this build of Serial Studio.</source>
+        <translation>Фільтри наборів даних не входять до цієї версії Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <source>Cancel</source>
+        <translation>Скасувати</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <source>Discard changes.</source>
+        <translation>Відхилити зміни.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <source>Apply</source>
+        <translation>Застосувати</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <source>Filter this dataset with these settings.</source>
+        <translation>Фільтрувати цей набір даних за цими параметрами.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <source>Remove the filter from this dataset.</source>
+        <translation>Видалити фільтр з цього набору даних.</translation>
+    </message>
+</context>
+<context>
+    <name>DatasetFilters</name>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="66"/>
+        <source>The window must be an odd number of samples.</source>
+        <translation>Вікно повинно містити непарну кількість зразків.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="229"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="380"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="564"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="679"/>
+        <source>Window (samples)</source>
+        <translation>Вікно (зразки)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <source>How many of the latest samples are averaged.</source>
+        <translation>Скільки останніх зразків усереднюється.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="319"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
+        <source>Time constant (s)</source>
+        <translation>Часова константа (с)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <source>Time the output takes to cover 63 % of a step in the input.</source>
+        <translation>Час, за який вихід охоплює 63 % стрибка на вході.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <source>Odd number of samples. A spike shorter than half the window is removed.</source>
+        <translation>Непарна кількість зразків. Імпульс коротший за половину вікна видаляється.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <source>Odd number of samples the polynomial is fitted to. Longer smooths more and delays more.</source>
+        <translation>Непарна кількість зразків, до яких підганяється поліном. Більше згладжує і більше затримує.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="575"/>
+        <source>Polynomial order</source>
+        <translation>Порядок полінома</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
+        <source>Degree of the fitted polynomial. Higher follows sharp peaks more closely and smooths less.</source>
+        <translation>Степінь підібраного полінома. Вищі значення точніше відслідковують гострі піки та менше згладжують.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="601"/>
+        <source>The polynomial order must be lower than the window.</source>
+        <translation>Порядок полінома має бути нижчим за розмір вікна.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="610"/>
+        <source>This window and order have no stable solution.</source>
+        <translation>Це вікно та порядок не мають стійкого рішення.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
+        <source>Odd number of samples a new value is compared against.</source>
+        <translation>Непарна кількість зразків, з якими порівнюється нове значення.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="689"/>
+        <source>Threshold (standard deviations)</source>
+        <translation>Поріг (стандартні відхилення)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="690"/>
+        <source>How far from the window's median a value may be before it is replaced. Lower rejects more.</source>
+        <translation>Наскільки далеко від медіани вікна значення може бути перед його заміною. Нижчі значення відхиляють більше.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="733"/>
+        <source>Moving Average</source>
+        <translation>Ковзна Середня</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="734"/>
+        <source>Averages the latest samples to reduce random noise.</source>
+        <translation>Усереднює останні зразки для зменшення випадкового шуму.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="742"/>
+        <source>Exponential Smoothing</source>
+        <translation>Експоненціальне Згладжування</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="743"/>
+        <source>Follows the input with a first-order lag set by a time constant.</source>
+        <translation>Відслідковує вхід із затримкою першого порядку, встановленою часовою константою.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="752"/>
+        <source>Median</source>
+        <translation>Медіана</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="753"/>
+        <source>Removes short spikes without blurring edges.</source>
+        <translation>Видаляє короткі викиди без розмивання країв.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="761"/>
+        <source>Savitzky-Golay</source>
+        <translation>Савіцький-голей</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="762"/>
+        <source>Smooths while keeping the height and width of peaks.</source>
+        <translation>Згладжує, зберігаючи висоту та ширину піків.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
+        <source>Spike Rejection</source>
+        <translation>Відхилення Викидів</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="772"/>
+        <source>Replaces outliers with the local median and leaves other samples alone.</source>
+        <translation>Замінює викиди локальною медіаною та залишає інші зразки без змін.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
+        <source>Measurement noise (units²)</source>
+        <translation>Шум вимірювання (одиниці²)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="63"/>
+        <source>Variance of the sensor's noise: the square of its standard deviation while the true value is still.</source>
+        <translation>Дисперсія шуму датчика: квадрат його стандартного відхилення, коли істинне значення залишається незмінним.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
+        <source>Process noise (units² per second)</source>
+        <translation>Шум процесу (одиниці² за секунду)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="152"/>
+        <source>How fast the true value may wander. Higher follows changes sooner and lets more noise through.</source>
+        <translation>Як швидко істинне значення може змінюватися. Вищі значення слідують змінам швидше та пропускають більше шуму.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
+        <source>Process noise (units² per second³)</source>
+        <translation>Шум процесу (одиниці² за секунду³)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="287"/>
+        <source>How hard the rate of change may be pushed around. Higher follows turns sooner and lets more noise through.</source>
+        <translation>Наскільки сильно може змінюватися швидкість зміни. Вища значення слідує за поворотами швидше й пропускає більше шуму.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
+        <source>Minimum cutoff (Hz)</source>
+        <translation>Мінімальна частота зрізу (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="414"/>
+        <source>Cutoff while the value is still. Lower removes more jitter at rest.</source>
+        <translation>Частота зрізу, коли значення стабільне. Нижча значення видаляє більше дрижання в спокої.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
+        <source>Speed coefficient</source>
+        <translation>Коефіцієнт швидкості</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="424"/>
+        <source>How much the cutoff rises per unit of speed. Higher cuts the lag during fast moves.</source>
+        <translation>Наскільки частота зрізу зростає на одиницю швидкості. Вища значення зменшує затримку під час швидких рухів.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
+        <source>Speed cutoff (Hz)</source>
+        <translation>Частота зрізу швидкості (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="435"/>
+        <source>Cutoff of the low-pass applied to the measured speed. 1 Hz suits most signals.</source>
+        <translation>Частота зрізу низькочастотного фільтра, застосованого до виміряної швидкості. 1 Гц підходить для більшості сигналів.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
+        <source>Kalman (Constant Value)</source>
+        <translation>Калман (Постійне Значення)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="477"/>
+        <source>Estimates a slowly drifting value from noisy readings.</source>
+        <translation>Оцінює повільно дрейфуюче значення з шумних вимірювань.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="486"/>
+        <source>Kalman (Constant Rate)</source>
+        <translation>Калман (Постійна Швидкість)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="487"/>
+        <source>Estimates a value that moves steadily, following ramps without lag.</source>
+        <translation>Оцінює значення, яке рухається рівномірно, слідуючи за рампами без затримки.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="496"/>
+        <source>One Euro</source>
+        <translation>One Euro</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="497"/>
+        <source>Smooths hard at rest and follows fast moves with little lag.</source>
+        <translation>Згладжує різко в спокої та слідує швидким рухам з мінімальною затримкою.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/DatasetFilter.cpp" line="256"/>
+        <source>%1 must be a whole number.</source>
+        <translation>%1 має бути цілим числом.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/DatasetFilter.cpp" line="263"/>
+        <source>%1 must be between %2 and %3.</source>
+        <translation>%1 має бути між %2 та %3.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="102"/>
+        <source>Smoothing</source>
+        <translation>Згладжування</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="104"/>
+        <source>Frequency</source>
+        <translation>Частота (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="106"/>
+        <source>Estimation</source>
+        <translation>Оцінювання</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="108"/>
+        <source>Control</source>
+        <translation>Керування</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="216"/>
+        <source>This version of Serial Studio has no filter named "%1".</source>
+        <translation>Ця версія Serial Studio не має фільтра з назвою "%1".</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="356"/>
+        <source>Order</source>
+        <translation>Порядок</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="357"/>
+        <source>Steepness of the roll-off: each step adds 6 dB per octave and more delay.</source>
+        <translation>Крутизна спаду: кожен крок додає 6 дБ на октаву та більше затримки.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="373"/>
+        <source>Cutoff (Hz)</source>
+        <translation>Частота Зрізу (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="374"/>
+        <source>Frequency where the response is 3 dB down. Must be below half the sample rate.</source>
+        <translation>Частота, де відгук знижується на 3 дБ. Повинна бути нижче половини частоти дискретизації.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="392"/>
+        <source>Low edge (Hz)</source>
+        <translation>Нижня межа (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="393"/>
+        <source>Lower 3 dB frequency of the band.</source>
+        <translation>Нижня частота 3 дБ смуги пропускання.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="401"/>
+        <source>High edge (Hz)</source>
+        <translation>Верхня межа (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="402"/>
+        <source>Upper 3 dB frequency of the band. Must be below half the sample rate.</source>
+        <translation>Верхня частота 3 дБ смуги пропускання. Повинна бути нижче половини частоти дискретизації.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="443"/>
+        <source>The low edge must be below the high edge.</source>
+        <translation>Нижня межа повинна бути нижче верхної межі.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="554"/>
+        <source>Frequency (Hz)</source>
+        <translation>Частота (Гц)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="555"/>
+        <source>Frequency to remove, such as 50 or 60 for mains hum. Must be below half the sample rate.</source>
+        <translation>Частота для видалення, наприклад 50 або 60 для мережевого гуркоту. Повинна бути нижче половини частоти дискретизації.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="565"/>
+        <source>Q</source>
+        <translation>Q</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="566"/>
+        <source>Sharpness: the removed band is the frequency divided by Q. Higher is narrower and rings longer.</source>
+        <translation>Гострота: видалена смуга — це частота, поділена на Q. Вища значення означає вужчу смугу та довші коливання.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="606"/>
+        <source>Low-Pass</source>
+        <translation>Низькочастотний Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="607"/>
+        <source>Keeps slow changes and removes everything above a cutoff frequency.</source>
+        <translation>Зберігає повільні зміни та видаляє все вище граничної частоти.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="616"/>
+        <source>High-Pass</source>
+        <translation>Високочастотний Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="617"/>
+        <source>Removes offset and slow drift and keeps everything above a cutoff frequency.</source>
+        <translation>Видаляє зміщення та повільний дрейф, зберігаючи все вище граничної частоти.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="627"/>
+        <source>Band-Pass</source>
+        <translation>Смуговий Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="628"/>
+        <source>Keeps only the frequencies between two edges.</source>
+        <translation>Зберігає лише частоти між двома межами.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="636"/>
+        <source>Band-Stop</source>
+        <translation>Режекторний Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="637"/>
+        <source>Removes the frequencies between two edges.</source>
+        <translation>Видаляє частоти між двома межами.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="645"/>
+        <source>Notch</source>
+        <translation>Фільтр Notch</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="646"/>
+        <source>Removes one frequency, such as mains hum, and passes the rest.</source>
+        <translation>Видаляє одну частоту, наприклад гудіння мережі, та пропускає решту.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
+        <source>Rising rate (units per second)</source>
+        <translation>Швидкість зростання (одиниці за секунду)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="121"/>
+        <source>Fastest the output may increase.</source>
+        <translation>Найбільша швидкість, з якою може зростати вихід.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
+        <source>Falling rate (units per second)</source>
+        <translation>Швидкість спадання (одиниці за секунду)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="130"/>
+        <source>Fastest the output may decrease.</source>
+        <translation>Найбільша швидкість, з якою може спадати вихід.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
+        <source>Threshold (units)</source>
+        <translation>Поріг (одиниці)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="208"/>
+        <source>Smallest change that is let through. Set it just above the noise.</source>
+        <translation>Найменша зміна, яка пропускається. Встановіть трохи вище рівня шуму.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="303"/>
+        <source>Smoothing applied to the rate of change. Longer is quieter and slower.</source>
+        <translation>Згладжування, застосоване до швидкості зміни. Більше — тихіше та повільніше.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
+        <source>Gain</source>
+        <translation>Коефіцієнт Підсилення</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="417"/>
+        <source>Factor applied to a steady input.</source>
+        <translation>Коефіцієнт, застосований до стійкого вхідного сигналу.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
+        <source>Lead time (s)</source>
+        <translation>Час випередження (с)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="426"/>
+        <source>Time constant of the zero. 0 makes a plain first-order lag.</source>
+        <translation>Часова константа нуля. 0 дає звичайне відставання першого порядку.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
+        <source>Lag time (s)</source>
+        <translation>Час відставання (с)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="436"/>
+        <source>Time constant of the pole.</source>
+        <translation>Часова константа полюса.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
+        <source>Rate Limiter</source>
+        <translation>Обмежувач Швидкості Змін</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="476"/>
+        <source>Stops the value from changing faster than a set slope.</source>
+        <translation>Запобігає змінам значення швидше, ніж встановлений нахил.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="485"/>
+        <source>Deadband</source>
+        <translation>Мертва Зона</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="486"/>
+        <source>Holds the value until it has changed by more than a threshold.</source>
+        <translation>Утримує значення, доки воно не змінилося більше ніж на поріг.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="495"/>
+        <source>Filtered Derivative</source>
+        <translation>Відфільтрована Похідна</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="496"/>
+        <source>Outputs the rate of change per second, smoothed by a time constant.</source>
+        <translation>Виводить швидкість зміни за секунду, згладжену часовою константою.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="505"/>
+        <source>Lead-Lag</source>
+        <translation>Свинець-відставання</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="506"/>
+        <source>First-order compensator with a gain, a lead time and a lag time.</source>
+        <translation>Компенсатор першого порядку з коефіцієнтом посилення, часом випередження та часом відставання.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="140"/>
+        <source>The filter's parameters do not work at the sample rate measured on this source. A cutoff or centre frequency must stay below half the sample rate and well above zero, and a notch needs a higher quality factor when its frequency is close to that half.</source>
+        <translation>Параметри фільтра не працюють при частоті дискретизації, виміряній на цьому джерелі. Частота зрізу або центральна частота повинна залишатися нижче половини частоти дискретизації та значно вище нуля, а для вирізу потрібен вищий коефіцієнт якості, коли його частота близька до цієї половини.</translation>
+    </message>
+</context>
+<context>
     <name>DatasetView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="113"/>
@@ -9308,12 +9871,22 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Калібрувати, фільтрувати або перетворювати значення за допомогою короткої формули або скрипту.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="320"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <source>Filter</source>
+        <translation>Фільтр</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
+        <translation>Згладьте значення або видаліть шум за допомогою вбудованого фільтра, такого як низькочастотний, медіанний або фільтр Калмана. Виконується після перетворення.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>Створити копію цього набору даних з тими ж параметрами.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
         <source>Remove this dataset from the group.</source>
         <translation>Видалити цей набір даних із групи.</translation>
     </message>
@@ -9373,12 +9946,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Перетворення</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
         <source>Duplicate</source>
         <translation>Дублювати</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
@@ -9489,74 +10062,74 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DiagramLayout</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="252"/>
         <source>Group</source>
         <translation>Група</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="369"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="785"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="819"/>
         <source>Folder</source>
         <translation>Папка</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="401"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="435"/>
         <source>Control Loop</source>
         <translation>Цикл Керування</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="737"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
         <source>empty</source>
         <translation>порожньо</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="481"/>
         <source>Frame Parser</source>
         <translation>Парсер Фреймів</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="454"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="488"/>
         <source>Device %1</source>
         <translation>Пристрій %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="531"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="565"/>
         <source>Output Panel</source>
         <translation>Панель Виводу</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="601"/>
         <source>Control</source>
         <translation>Керування</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="600"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="634"/>
         <source>Outputs</source>
         <translation>Виходи</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="638"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="672"/>
         <source>Action</source>
         <translation>Дія</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="723"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="757"/>
         <source>Table</source>
         <translation>Таблиця</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="737"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
         <source>%1 regs</source>
         <translation>%1 рег.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="828"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="862"/>
         <source>Variables</source>
         <translation>Змінні</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="872"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="906"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Видавець</translation>
     </message>
@@ -13653,15 +14226,15 @@ Add controller tags above to poll them.</source>
 <context>
     <name>IO::Drivers::CANBus</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="429"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="434"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="438"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="382"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="387"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="392"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="396"/>
         <source>CAN Bus Not Available</source>
         <translation>Magistrala CAN Недоступна</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="435"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="393"/>
         <source>No CAN bus plugins found on this system.
 
 CAN bus support on macOS is limited and may require third-party hardware drivers.</source>
@@ -13670,37 +14243,37 @@ CAN bus support on macOS is limited and may require third-party hardware drivers
 Підтримка magistrali CAN на macOS обмежена і може вимагати сторонніх апаратних драйверів.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="439"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="397"/>
         <source>No CAN bus plugins are available on this platform.</source>
         <translation>Плагіни magistrali CAN недоступні на цій платформі.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="450"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="408"/>
         <source>Invalid CAN Configuration</source>
         <translation>Недійсна Конфігурація CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="457"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="415"/>
         <source>Invalid Selection</source>
         <translation>Недійсний Вибір</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="465"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="423"/>
         <source>No Devices Available</source>
         <translation>Немає Доступних Пристроїв</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="376"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="334"/>
         <source>CAN Device Creation Failed</source>
         <translation>Не Вдалося Створити Пристрій CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="367"/>
         <source>CAN Connection Failed</source>
         <translation>Не Вдалося Підключитися до CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="425"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="383"/>
         <source>No CAN bus plugins found on this system.
 
 On Linux, ensure SocketCAN kernel modules are loaded.</source>
@@ -13709,7 +14282,7 @@ On Linux, ensure SocketCAN kernel modules are loaded.</source>
 У Linux переконайтеся, що завантажено модулі ядра SOCKETCAN.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="430"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="388"/>
         <source>No CAN bus plugins found on this system.
 
 On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
@@ -13718,98 +14291,98 @@ On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
 У Windows встановіть драйвери апаратного забезпечення CAN (PEAK, VECTOR тощо).</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="451"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
         <source>The CAN bus configuration is incomplete. Select a valid plugin and interface.</source>
         <translation>Конфігурація шини CAN неповна. Виберіть дійсний плагін та інтерфейс.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="458"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="416"/>
         <source>The selected plugin or interface is no longer available. Refresh the lists and try again.</source>
         <translation>Вибраний плагін або інтерфейс більше недоступний. Оновіть списки та спробуйте ще раз.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="466"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
         <source>The plugin or interface list is empty. Refresh the lists and ensure your CAN hardware is connected.</source>
         <translation>Список плагінів або інтерфейсів порожній. Оновіть списки та переконайтеся, що апаратне забезпечення CAN підключено.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="378"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="336"/>
         <source>Unable to create CAN bus device. Check your hardware and drivers.</source>
         <translation>Не вдалося створити пристрій шини CAN. Перевірте апаратне забезпечення та драйвери.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="407"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="365"/>
         <source>Unable to connect to CAN bus device. Check your hardware connection and settings.</source>
         <translation>Не вдалося підключитися до пристрою шини CAN. Перевірте апаратне підключення та налаштування.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1016"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="981"/>
         <source>Error code: %1</source>
         <translation>Код помилки: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1024"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="989"/>
         <source>CAN Bus Communication Error</source>
         <translation>Помилка Зв'язку Magistrali CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1133"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1105"/>
         <source>No CAN driver selected</source>
         <translation>Не вибрано драйвер CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1070"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1035"/>
         <source>Load SocketCAN kernel modules first</source>
         <translation>Спочатку завантажте модулі ядра SOCKETCAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1063"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1028"/>
         <source>Connect a %1 adapter, then refresh</source>
         <translation>Підключіть адаптер %1, потім оновіть</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1066"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1031"/>
         <source>Connect a CANsub via USB or Ethernet, then refresh</source>
         <translation>Підключіть CANsub через USB або Ethernet, потім оновіть</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1073"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1038"/>
         <source>Set up a virtual CAN interface first</source>
         <translation>Спочатку налаштуйте віртуальний інтерфейс CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1075"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1095"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1040"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1060"/>
         <source>No interfaces found for %1</source>
         <translation>Не знайдено інтерфейсів для %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1079"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1044"/>
         <source>Install &lt;a href='https://www.peak-system.com/Drivers.523.0.html?&amp;L=1'&gt;PEAK CAN drivers&lt;/a&gt;</source>
         <translation>Встановіть &lt;a href='https://www.PEAK-system.com/Drivers.523.0.html?&amp;L=1'&gt;драйвери PEAK CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1083"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1048"/>
         <source>Install &lt;a href='https://www.vector.com/us/en/products/products-a-z/libraries-drivers/'&gt;Vector CAN drivers&lt;/a&gt;</source>
         <translation>Встановіть &lt;a href='https://www.VECTOR.com/us/en/products/products-a-z/libraries-drivers/'&gt;драйвери VECTOR CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1087"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1052"/>
         <source>Install &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;SysTec CAN drivers&lt;/a&gt;</source>
         <translation>Встановіть &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;драйвери SysTec CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1090"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1055"/>
         <source>Install %1 drivers</source>
         <translation>Встановіть драйвери %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1093"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1058"/>
         <source>Install %1 drivers for macOS</source>
         <translation>Встановіть драйвери %1 для macOS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1107"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1072"/>
         <source>
 
 If the interface is down, bring it up first:
@@ -13820,42 +14393,47 @@ sudo ip link set %1 up type can bitrate %2
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1243"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1152"/>
+        <source>Searching for CANsub devices…</source>
+        <translation>Пошук пристроїв CANsub…</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1265"/>
         <source>Plugin</source>
         <translation>Плагін</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1251"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1273"/>
         <source>Interface</source>
         <translation>Інтерфейс</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1259"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1281"/>
         <source>Bitrate</source>
         <translation>Бітрейт</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1268"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1290"/>
         <source>CAN FD</source>
         <translation>CAN-FD</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1275"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1297"/>
         <source>Data Bitrate</source>
         <translation>Бітрейт Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1285"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1307"/>
         <source>Loopback</source>
         <translation>Зворотна Петля</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1292"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1314"/>
         <source>Listen-Only</source>
         <translation>Тільки Прослуховування</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1299"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1321"/>
         <source>Multi-Frame Reassembly</source>
         <translation>Збірка Багатокадрових Повідомлень</translation>
     </message>
@@ -16541,12 +17119,12 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>IO::FrameReader</name>
     <message>
-        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="430"/>
+        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="521"/>
         <source>Frames dropped</source>
         <translation>Втрачено кадрів</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="432"/>
+        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="523"/>
         <source>Data is arriving faster than Serial Studio can process it, and %1 frame(s) were dropped. Lower the data rate, or close widgets and recordings you don't need.</source>
         <translation>Дані надходять швидше, ніж Serial Studio може їх обробити, і %1 кадр(и) було(и) втрачено. Зменшіть швидкість передачі даних або закрийте непотрібні віджети та записи.</translation>
     </message>
@@ -20813,7 +21391,12 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>NodeTransform</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="61"/>
+        <source>Open the filter of this dataset.</source>
+        <translation>Відкрити фільтр цього набору даних.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="62"/>
         <source>Open the transform code editor for this dataset.</source>
         <translation>Відкрити редактор коду перетворення для цього набору даних.</translation>
     </message>
@@ -22127,17 +22710,17 @@ Click Refresh to update the list.</source>
         <translation>змінено</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="539"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="566"/>
         <source>This project is password protected</source>
         <translation>Цей проєкт захищено паролем</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="556"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="583"/>
         <source>Enter the password to make changes, or open a different project.</source>
         <translation>Введіть пароль для внесення змін або відкрийте інший проєкт.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="608"/>
         <source>Unlock</source>
         <translation>Розблокувати</translation>
     </message>
@@ -22152,37 +22735,37 @@ Click Refresh to update the list.</source>
         <translation>Редактор Проєкту працює з файлами проєктів. Щоб повернутися, виберіть інший Режим Роботи в Налаштуванні Пристрою.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="542"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="569"/>
         <source>Disconnect to edit the project</source>
         <translation>Відключіться, щоб редагувати проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="544"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="571"/>
         <source>Close the playback to edit the project</source>
         <translation>Закрийте відтворення, щоб редагувати проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="557"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
         <source>The Project Editor needs Project File mode, which starts when the current session ends. The session keeps running until then.</source>
         <translation>Редактор Проєкту потребує Режиму Файлу Проєкту, який запускається після завершення поточної сесії. Сесія продовжуватиме працювати до того часу.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="609"/>
         <source>Disconnect and Edit</source>
         <translation>Відключитися та Редагувати</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="601"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="628"/>
         <source>Open Other Project</source>
         <translation>Відкрити Інший Проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="602"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="629"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="618"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="645"/>
         <source>Create New Project</source>
         <translation>Створити Новий Проєкт</translation>
     </message>
@@ -22200,102 +22783,102 @@ Click Refresh to update the list.</source>
 <context>
     <name>ProjectEditorCommandBindings</name>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="108"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="109"/>
         <source>Save the current project</source>
         <translation>Зберегти поточний проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="115"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="116"/>
         <source>Save the current project under a new name</source>
         <translation>Зберегти поточний проєкт під новою назвою</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="123"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="124"/>
         <source>Undo: %1</source>
         <translation>Скасувати: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="124"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="125"/>
         <source>Nothing to undo</source>
         <translation>Нічого скасовувати</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="131"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="132"/>
         <source>Redo: %1</source>
         <translation>Повторити: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="132"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="133"/>
         <source>Nothing to redo</source>
         <translation>Нічого повторювати</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="174"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="175"/>
         <source>Dataset Container</source>
         <translation>Контейнер Наборів Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="175"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="176"/>
         <source>Image View</source>
         <translation>Перегляд Зображень</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="176"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="177"/>
         <source>Web View</source>
         <translation>Веб-перегляд</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="190"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="191"/>
         <source>Add a custom JavaScript-rendered canvas widget</source>
         <translation>Додати власний віджет canvas з рендерингом JavaScript</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="191"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="192"/>
         <source>Canvas widgets require a Pro license, adding one will fall back to a data grid</source>
         <translation>Віджети canvas потребують ліцензії Pro — додавання призведе до відображення як таблиця даних</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="192"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="193"/>
         <source>Canvas Widget</source>
         <translation>Віджет Полотна</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="179"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="180"/>
         <source>LED Panel</source>
         <translation>LED-Панель</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="180"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="181"/>
         <source>Multi-Plot</source>
         <translation>Множинний Графік</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="177"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="178"/>
         <source>Data Grid</source>
         <translation>Таблиця Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="178"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="179"/>
         <source>Bar Panel</source>
         <translation>Панель Стовпчиків</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="181"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="182"/>
         <source>3D Plot</source>
         <translation>3D Графік</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="182"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="183"/>
         <source>Accelerometer</source>
         <translation>Акселерометр</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="183"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="184"/>
         <source>Gyroscope</source>
         <translation>Гіроскоп</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="184"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="185"/>
         <source>GPS Map</source>
         <translation>Карта GPS</translation>
     </message>
@@ -22303,82 +22886,82 @@ Click Refresh to update the list.</source>
 <context>
     <name>ProjectEditorMenuBindings</name>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="425"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="426"/>
         <source>Dataset Container</source>
         <translation>Контейнер Набору Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="426"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="427"/>
         <source>Data Grid</source>
         <translation>Таблиця Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="427"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="428"/>
         <source>Bar Panel</source>
         <translation>Панель Стовпчиків</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="428"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="429"/>
         <source>LED Panel</source>
         <translation>LED-Панель</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="429"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="430"/>
         <source>Multi-Plot</source>
         <translation>Множинний Графік</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="430"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="431"/>
         <source>3D Plot</source>
         <translation>3D Графік</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="431"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="432"/>
         <source>Accelerometer</source>
         <translation>Акселерометр</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="432"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="433"/>
         <source>Gyroscope</source>
         <translation>Гіроскоп</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="433"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="434"/>
         <source>GPS Map</source>
         <translation>Карта GPS</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="434"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="435"/>
         <source>Image View</source>
         <translation>Перегляд Зображень</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="435"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="436"/>
         <source>Web View</source>
         <translation>Веб-перегляд</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="436"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="437"/>
         <source>Canvas Widget</source>
         <translation>Віджет Полотна</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="640"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="641"/>
         <source>Hide Selected (%1)</source>
         <translation>Приховати Вибране (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="641"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="642"/>
         <source>Show Selected (%1)</source>
         <translation>Показати Вибране (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="653"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="654"/>
         <source>Duplicate Selected (%1)</source>
         <translation>Дублювати Вибране (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="672"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="673"/>
         <source>Delete Selected (%1)</source>
         <translation>Видалити Вибране (%1)</translation>
     </message>
@@ -24077,12 +24660,12 @@ function parse(%1) { ... }
 Параметр роздільника більше не потрібен.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ModuleManager.cpp" line="285"/>
+        <location filename="../../src/Misc/ModuleManager.cpp" line="286"/>
         <source>Critical</source>
         <translation>Критично</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ModuleManager.cpp" line="285"/>
+        <location filename="../../src/Misc/ModuleManager.cpp" line="286"/>
         <source>Warning</source>
         <translation>Попередження</translation>
     </message>
@@ -24577,7 +25160,7 @@ function parse(%1) { ... }
         <translation>Не вдалося виконати перетворення частоти дискретизації для цього файлу</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="60"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="59"/>
         <source>%n dataset transform(s)</source>
         <translation>
             <numerusform>%n перетворення набору даних</numerusform>
@@ -24586,7 +25169,16 @@ function parse(%1) { ... }
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="61"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="62"/>
+        <source>%n dataset filter(s)</source>
+        <translation>
+            <numerusform>%n фільтр(и) набору даних</numerusform>
+            <numerusform>%n фільтр(и) набору даних</numerusform>
+            <numerusform>%n фільтр(и) набору даних</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="65"/>
         <source>%n Variables table(s)</source>
         <translation>
             <numerusform>%n таблиці змінних</numerusform>
@@ -24595,37 +25187,42 @@ function parse(%1) { ... }
         </translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="65"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="72"/>
+        <source>This project uses %1, %2 and %3.</source>
+        <translation>Цей проект використовує %1, %2 та %3.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="74"/>
         <source>This project uses %1 and %2.</source>
         <translation>Цей проект використовує %1 та %2.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="67"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="76"/>
         <source>This project uses %1.</source>
         <translation>Цей проект використовує %1.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="70"/>
-        <source>A project with this content needs Serial Studio Pro to connect. To use it for free, remove the transforms and the tables from the project.</source>
-        <translation>Проект з таким вмістом потребує Serial Studio Pro для підключення. Щоб використовувати його безплатно, видаліть трансформації та таблиці з проекту.</translation>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="79"/>
+        <source>A project with this content needs Serial Studio Pro to connect. To use it for free, remove the transforms, the filters and the tables from the project.</source>
+        <translation>Проєкт з цим вмістом потребує Serial Studio Pro для підключення. Щоб використовувати його безкоштовно, видаліть трансформації, фільтри та таблиці з проєкту.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="98"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="108"/>
         <source>Get Serial Studio Pro</source>
         <translation>Отримати Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="102"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="112"/>
         <source>This feature requires Serial Studio Pro</source>
         <translation>Ця функція вимагає Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="103"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="113"/>
         <source>This build includes the GPLv3 feature set only. The official build adds the Pro features, with a free 14-day trial.</source>
         <translation>Ця збірка включає лише набір функцій GPLv3. Офіційна збірка додає функції Pro з безплатним 14-денним пробним періодом.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="107"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="117"/>
         <source>Serial Studio Pro</source>
         <translation>Serial Studio Pro</translation>
     </message>
@@ -28075,52 +28672,52 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Згорнути</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="449"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="461"/>
         <source>Settings</source>
         <translation>Налаштування</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="450"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="462"/>
         <source>Console settings</source>
         <translation>Налаштування консолі</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="670"/>
         <source>Find in console</source>
         <translation>Знайти в консолі</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="695"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="707"/>
         <source>%1 of %2</source>
         <translation>%1 з %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="696"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="708"/>
         <source>No results</source>
         <translation>Результатів немає</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="722"/>
         <source>Match case</source>
         <translation>Враховувати регістр</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="724"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="736"/>
         <source>Previous match</source>
         <translation>Попередній збіг</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="734"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="746"/>
         <source>Next match</source>
         <translation>Наступний збіг</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="755"/>
         <source>Close search</source>
         <translation>Закрити пошук</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="811"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="823"/>
         <source>Send a file to the connected device</source>
         <translation>Надіслати файл до підключеного пристрою</translation>
     </message>
@@ -28140,143 +28737,148 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Згортати повторювані рядки в один запис</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="331"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="336"/>
+        <source>Tools</source>
+        <translation>Інструменти</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="343"/>
         <source>Annotations</source>
         <translation>Анотації</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="334"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="346"/>
         <source>Label the incoming bytes with a decoder and inspect them</source>
         <translation>Позначте вхідні байти декодером і перевірте їх</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="345"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="357"/>
         <source>Auto Reply</source>
         <translation>Авто-відповідь</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="350"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="362"/>
         <source>Answer matching messages from a table of rules</source>
         <translation>Відповідати на повідомлення, що відповідають таблиці правил</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="356"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="368"/>
         <source>Colors</source>
         <translation>Кольори</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="359"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
         <source>Color words such as ERROR in the console</source>
         <translation>Розфарбовувати слова на кшталт ERROR в консолі</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="366"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="378"/>
         <source>Bus Monitor</source>
         <translation>Монітор Шини</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="383"/>
         <source>List the messages on the line with their timing, and check Modbus RTU traffic for faults</source>
         <translation>Перелічіть повідомлення на рядку з їхнім часом та перевірте трафік Modbus RTU на наявність помилок</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="401"/>
         <source>Resume</source>
         <translation>Відновити</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="401"/>
         <source>Pause</source>
         <translation>Пауза</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="394"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="406"/>
         <source>Resume console updates</source>
         <translation>Відновити оновлення консолі</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="395"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="407"/>
         <source>Freeze the console display (data keeps logging)</source>
         <translation>Заморозити відображення консолі (дані продовжують записуватися)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="413"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="425"/>
         <source>Format</source>
         <translation>Форматувати</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="420"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="432"/>
         <source>Text</source>
         <translation>Текст</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="421"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="433"/>
         <source>Plain text display mode</source>
         <translation>Режим відображення звичайного тексту</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="430"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="986"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="998"/>
         <source>Hex</source>
         <translation>Хекс</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="431"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="443"/>
         <source>Hex display mode</source>
         <translation>Режим відображення Hex</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="529"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="541"/>
         <source>Scrollback Lines</source>
         <translation>Рядки Прокрутки</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="560"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="572"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>Інтервал циклічного відправлення (мс)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="851"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="863"/>
         <source>Command library (history, pins and actions)</source>
         <translation>Бібліотека команд (історія, піни та дії)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="877"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="889"/>
         <source>Send Data to Device</source>
         <translation>Надіслати Дані на Пристрій</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1047"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1059"/>
         <source>Stop cyclic send</source>
         <translation>Зупинити циклічне відправлення</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1048"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1060"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>Повторювати поточну команду кожні %1 мс</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1067"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1079"/>
         <source>Send data to the device</source>
         <translation>Надіслати дані на пристрій</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="480"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="492"/>
         <source>Show Timestamp</source>
         <translation>Показати Мітку Часу</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="488"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="500"/>
         <source>Echo</source>
         <translation>Ехо</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="505"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="517"/>
         <source>Emulate VT-100</source>
         <translation>Емулювати VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="518"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="530"/>
         <source>ANSI Colors</source>
         <translation>Кольори ANSI</translation>
     </message>

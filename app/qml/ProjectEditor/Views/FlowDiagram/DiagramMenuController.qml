@@ -107,6 +107,7 @@ QtObject {
       "action": "action",
       "table": "user-table",
       "transform": "transform",
+      "filter": "dataset",
       "controlscript": "control-script",
       "mqtt-publisher": "mqtt-publisher"
     }
@@ -132,7 +133,7 @@ QtObject {
       target.kind = ProjectEditor.KindGroup
       target.id = currentGroupId
       target.widget = type === "output-panel" ? "output-panel" : currentWidget
-    } else if (type === "dataset" || type === "transform") {
+    } else if (type === "dataset" || type === "transform" || type === "filter") {
       target.kind = ProjectEditor.KindDataset
       target.id = currentDatasetId
       target.parentId = currentGroupId

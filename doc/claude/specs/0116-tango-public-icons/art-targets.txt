@@ -420,6 +420,7 @@ editor/24/edit-code
 editor/24/expand
 editor/24/export-table
 editor/24/fft
+editor/24/filter
 editor/24/frequency-markers
 editor/24/group
 editor/24/help
@@ -492,6 +493,7 @@ editor/32/duplicate
 editor/32/edit-code
 editor/32/expand
 editor/32/export-table
+editor/32/filter
 editor/32/group
 editor/32/help
 editor/32/hide

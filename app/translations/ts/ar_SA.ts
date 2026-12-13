@@ -3771,982 +3771,992 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>تحرير حلقة التحكم</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
         <source>Edit Frame Parser</source>
         <translation>تحرير محلل الإطارات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
         <source>Edit Frequency Markers</source>
         <translation>تحرير علامات التردد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
         <source>Edit Value Labels</source>
         <translation>تحرير تسميات القيم</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
         <source>EtherNet/IP</source>
         <translation>EtherNet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
         <source>Export Variables</source>
         <translation>تصدير المتغيرات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
         <source>Export this table's variables to CSV</source>
         <translation>تصدير متغيرات هذا الجدول إلى CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
         <source>Import Variables</source>
         <translation>استيراد المتغيرات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
         <source>Import this table's variables from CSV</source>
         <translation>استيراد متغيرات هذا الجدول من CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
         <source>InfluxDB Sink</source>
         <translation>مصب InfluxDB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
         <source>LED Panel</source>
         <translation>لوحة LED</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>وضع علامات على الترددات المسماة على مخطط FFT ومخطط الشلال لمجموعة البيانات هذه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>Mute Sounds</source>
         <translation>كتم الأصوات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Open the frame parser for this device</source>
         <translation>فتح محلل الإطار لهذا الجهاز</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Open the historian documentation</source>
         <translation>فتح توثيق المؤرخ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>تعيين نطاقات القيم التي تلون أداة مجموعة البيانات هذه وتثير الإنذارات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>عرض كلمات بدلاً من الأرقام لقيم مجموعة البيانات هذه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>التبديل إلى وضع الرسم السريع (تنسيق السطر المكتشف تلقائياً)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
         <source>Edit Transform Code</source>
         <translation>تحرير كود التحويل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <source>Edit Filter</source>
+        <translation>تحرير المرشح</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
         <source>Edit Workspace Widgets</source>
         <translation>تحرير عناصر مساحة العمل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
         <source>Edit workspaces manually instead of using the automatic layout</source>
         <translation>تحرير مساحات العمل يدويًا بدلاً من استخدام التخطيط التلقائي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
         <source>Examples</source>
         <translation>أمثلة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
         <source>Expand All</source>
         <translation>توسيع الكل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
         <source>Expand every item in the project tree</source>
         <translation>توسيع كل عنصر في شجرة المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
         <source>Export</source>
         <translation>تصدير</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
         <source>Export CSV</source>
         <translation>تصدير CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
         <source>Export PDF</source>
         <translation>تصدير PDF</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
         <source>Export selected session to CSV</source>
         <translation>تصدير الجلسة المحددة إلى CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
         <source>Extensions</source>
         <translation>إضافات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
         <source>FFT Plot</source>
         <translation>رسم بياني FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
         <source>File Transmission</source>
         <translation>نقل الملفات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
         <source>Fill every empty dataset alias from its title</source>
         <translation>ملء كل اسم مستعار فارغ لمجموعة البيانات من عنوانها</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
         <source>Freeze Dashboard</source>
         <translation>تجميد لوحة المعلومات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
         <source>Full Screen</source>
         <translation>ملء الشاشة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
         <source>GPS Map</source>
         <translation>خريطة GPS</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
         <source>Gauge</source>
         <translation>مقياس</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
         <source>Generate a PDF report for the selected session</source>
         <translation>إنشاء تقرير PDF للجلسة المحددة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
         <source>Generate a project from a Protocol Buffers (.proto) schema</source>
         <translation>إنشاء مشروع من مخطط Protocol Buffers ‏(.proto)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
         <source>Generic</source>
         <translation>عام</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
         <source>Group</source>
         <translation>مجموعة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
         <source>Gyroscope</source>
         <translation>جيروسكوب</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
         <source>HID</source>
         <translation>HID</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
         <source>Help</source>
         <translation>مساعدة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
         <source>Help Center</source>
         <translation>مركز المساعدة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
         <source>Hex Display</source>
         <translation>عرض سداسي عشري</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
         <source>Hide</source>
         <translation>إخفاء</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
         <source>Hide this item from the dashboard and frame building</source>
         <translation>إخفاء هذا العنصر من لوحة المعلومات وبناء الإطار</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
         <source>Historian</source>
         <translation>المؤرخ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
         <source>Image</source>
         <translation>صورة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
         <source>Image View</source>
         <translation>عارض الصور</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
         <source>Import Protobuf Schema</source>
         <translation>استيراد مخطط Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
         <source>Knob</source>
         <translation>مقبض دوار</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
         <source>License Management</source>
         <translation>إدارة الترخيص</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
         <source>Lock</source>
         <translation>قفل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
         <source>Lock Project Editor</source>
         <translation>قفل محرر المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
         <source>MDF4 File</source>
         <translation>ملف MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
         <source>MQTT Publisher</source>
         <translation>ناشر MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
         <source>Macros</source>
         <translation>وحدات الماكرو</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
         <source>Make every hidden group visible again</source>
         <translation>جعل كل مجموعة مخفية مرئية مرة أخرى</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>إدارة ترخيص Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Meter</source>
         <translation>مقياس</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Minimize Window</source>
         <translation>تصغير النافذة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>Move Down</source>
         <translation>نقل لأسفل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>Move Up</source>
         <translation>نقل لأعلى</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Move this item down among its siblings</source>
         <translation>نقل هذا العنصر لأسفل بين أشقائه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Move this item out of every folder</source>
         <translation>نقل هذا العنصر خارج كل مجلد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>Move this item up among its siblings</source>
         <translation>نقل هذا العنصر لأعلى بين أشقائه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
         <source>Move to Folder</source>
         <translation>نقل إلى مجلد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Multi-Plot</source>
         <translation>رسم بياني متعدد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>Navigate Back</source>
         <translation>الرجوع للخلف</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Navigate Forward</source>
         <translation>التنقل للأمام</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>Network</source>
         <translation>الشبكة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
         <source>New</source>
         <translation>جديد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>New Folder</source>
         <translation>مجلد جديد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>New Project</source>
         <translation>مشروع جديد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>New Sub-Folder</source>
         <translation>مجلد فرعي جديد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
         <source>Next Workspace</source>
         <translation>مساحة العمل التالية</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Notifications</source>
         <translation>الإشعارات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Open</source>
         <translation>فتح</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Open CSV</source>
         <translation>فتح CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Open MDF4</source>
         <translation>فتح MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Open Project</source>
         <translation>فتح مشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Open a session file</source>
         <translation>فتح ملف جلسة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Open an existing JSON project</source>
         <translation>فتح مشروع JSON موجود</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Open application settings and preferences</source>
         <translation>فتح إعدادات التطبيق والتفضيلات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Open the Assistant</source>
         <translation>فتح المساعد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Open the Project Editor documentation</source>
         <translation>فتح توثيق محرر المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>فتح محرر المشروع لإنشاء أو تعديل تخطيط JSON</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Open the canvas script for this group</source>
         <translation>فتح نص اللوحة لهذه المجموعة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Open the project control loop</source>
         <translation>فتح حلقة التحكم بالمشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Open the value transform for this dataset</source>
         <translation>فتح تحويل القيمة لمجموعة البيانات هذه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>Open the variables documentation</source>
         <translation>فتح توثيق المتغيرات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>فتح مساحة العمل هذه لتحرير عناصرها</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>Output</source>
         <translation>الإخراج</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>Output Panel</source>
         <translation>لوحة الإخراج</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>Pause</source>
         <translation>إيقاف مؤقت</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>تشغيل ملف CSV كما لو كان بيانات حساس مباشرة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>تشغيل ملف MDF4 كما لو كان بيانات حساس مباشرة (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>تشغيل صوت كل أولوية إنذار والمرور عبر المنبه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Plot</source>
         <translation>رسم بياني</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Preferences</source>
         <translation>التفضيلات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Previous Workspace</source>
         <translation>مساحة العمل السابقة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Problem Center</source>
         <translation>مركز المشاكل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Process</source>
         <translation>العملية</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Project Editor</source>
         <translation>محرر المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Project File Mode</source>
         <translation>وضع ملف المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Quick Plot Mode</source>
         <translation>وضع الرسم السريع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Quit</source>
         <translation>إنهاء</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>إعادة بناء تخطيط مساحة العمل التلقائي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Redo</source>
         <translation>إعادة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Redo the last undone project edit</source>
         <translation>إعادة آخر تعديل تم التراجع عنه في المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Remote Dashboard</source>
         <translation>لوحة المعلومات عن بُعد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Remove Transform</source>
         <translation>إزالة التحويل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Remove every user workspace</source>
         <translation>إزالة جميع مساحات عمل المستخدم</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Remove the value transform from this dataset</source>
         <translation>إزالة تحويل القيمة من مجموعة البيانات هذه</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Rename</source>
         <translation>إعادة تسمية</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Rename this item</source>
         <translation>إعادة تسمية هذا العنصر</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Replay</source>
         <translation>إعادة تشغيل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
         <source>Replay selected session on the dashboard</source>
         <translation>إعادة تشغيل الجلسة المحددة على لوحة المعلومات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Reset</source>
         <translation>إعادة تعيين</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Reset Alarms</source>
         <translation>إعادة تعيين الإنذارات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Reset to Auto Layout</source>
         <translation>إعادة تعيين إلى التخطيط التلقائي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Restore</source>
         <translation>استعادة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Restore Backup</source>
         <translation>استعادة النسخة الاحتياطية</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Restore Project</source>
         <translation>استعادة المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>استعادة لقطة تلقائية حديثة للمشروع الحالي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Restore the project file from this session file</source>
         <translation>استعادة ملف المشروع من ملف الجلسة هذا</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Resume</source>
         <translation>استئناف</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>مراجعة تشخيصات المشروع والرابط والسكريبت</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Run API commands and script macros interactively</source>
         <translation>تشغيل أوامر API ووحدات ماكرو البرامج النصية بشكل تفاعلي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Save</source>
         <translation>حفظ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Save As</source>
         <translation>حفظ باسم</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Save Project</source>
         <translation>حفظ المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Save Project As</source>
         <translation>حفظ المشروع باسم</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Save as Project</source>
         <translation>حفظ باسم مشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Search</source>
         <translation>بحث</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Search and run any Serial Studio command</source>
         <translation>البحث عن وتشغيل أي أمر في Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Seed Aliases from Titles</source>
         <translation>إنشاء الأسماء المستعارة من العناوين</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>تحديد اتصال Bluetooth Low Energy</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>تحديد اتصال CAN Bus (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>تحديد اتصال EtherNet/IP ‏(Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Select HID device communication (Pro)</source>
         <translation>تحديد اتصال جهاز HID (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>تحديد اتصال IEC 60870-5-104 ‏(Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>تحديد اتصال MODBUS (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>تحديد اتصال OPC UA ‏(Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Select Serial port (UART) communication</source>
         <translation>تحديد اتصال المنفذ التسلسلي (UART)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>تحديد اتصال Siemens S7comm ‏(Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Select TCP/UDP network communication</source>
         <translation>تحديد اتصال شبكة TCP/UDP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Select audio input device (Pro)</source>
         <translation>تحديد جهاز إدخال الصوت (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>تحديد اتصال أنبوب العملية (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>تحديد اتصال USB الخام (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>تعيين كلمة مرور وقفل محرر المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Set a password to prevent session deletions</source>
         <translation>تعيين كلمة مرور لمنع حذف الجلسات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Show</source>
         <translation>عرض</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Show All Hidden Groups</source>
         <translation>إظهار جميع المجموعات المخفية</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Show application info and license details</source>
         <translation>عرض معلومات التطبيق وتفاصيل الترخيص</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>إظهار مجموعة البيانات هذه كرسم بياني ثنائي الأبعاد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Show this dataset as a bar or level</source>
         <translation>إظهار مجموعة البيانات هذه كشريط أو مستوى</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Show this dataset as a compass</source>
         <translation>إظهار مجموعة البيانات هذه كبوصلة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Show this dataset as a gauge</source>
         <translation>إظهار مجموعة البيانات هذه كمقياس</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>إظهار مجموعة البيانات هذه كرسم بياني انحداري</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>إظهار مجموعة البيانات هذه كرسم بياني FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Show this dataset as an analog meter</source>
         <translation>إظهار مجموعة البيانات هذه كمقياس تناظري</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Show timestamps in the console</source>
         <translation>عرض الطوابع الزمنية في وحدة التحكم</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Silence Alarms</source>
         <translation>إسكات الإنذارات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Silence every alarm and event sound</source>
         <translation>إسكات كل صوت إنذار وحدث</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Slider</source>
         <translation>شريط تمرير</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <source>Smooth or clean up this dataset's value with a built-in filter</source>
+        <translation>تنعيم أو تنظيف قيمة هذا المجموعة البيانية باستخدام مرشح مدمج</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Start Menu</source>
         <translation>قائمة البدء</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>إيقاف صوت الإنذار؛ تبقى النقاط غير مقرّة ويُعاد تشغيل الصوت عند إنذار جديد</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Stopwatch</source>
         <translation>ساعة إيقاف</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>التبديل إلى وضع وحدة التحكم فقط (بدون تحليل)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>التبديل إلى وضع ملف المشروع (التحليل عبر مشروع)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Table</source>
         <translation>جدول</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Test Alarm Sounds</source>
         <translation>اختبار أصوات الإنذار</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Text Field</source>
         <translation>حقل نصي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Toggle</source>
         <translation>مفتاح تبديل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Toggle hexadecimal console display</source>
         <translation>تبديل عرض وحدة التحكم بالنظام الست عشري</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Tools</source>
         <translation>أدوات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Top Level</source>
         <translation>المستوى الأعلى</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>تحويل جلسة Quick Plot الجارية إلى مشروع يمكنك تحريره</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Undo</source>
         <translation>تراجع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Undo the last project edit</source>
         <translation>التراجع عن آخر تعديل في المشروع</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Unlock</source>
         <translation>إلغاء القفل</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Unmute Sounds</source>
         <translation>إلغاء كتم الأصوات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Variables Help</source>
         <translation>مساعدة المتغيرات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>عرض الوثائق التفصيلية وطرح الأسئلة على DeepWiki</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Visualizations</source>
         <translation>التصورات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>مراقبة لوحة معلومات نسخة أخرى من Serial Studio عبر الشبكة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Waterfall</source>
         <translation>مخطط شلالي</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Web View</source>
         <translation>عارض الويب</translation>
     </message>
@@ -6854,6 +6864,14 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
     </message>
 </context>
 <context>
+    <name>DataModel::DatasetFilterModel</name>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetFilterModel.cpp" line="254"/>
+        <source>Parameters</source>
+        <translation>المعاملات</translation>
+    </message>
+</context>
+<context>
     <name>DataModel::DatasetTransformEditor</name>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/Editors/DatasetTransformEditor.cpp" line="114"/>
@@ -7298,12 +7316,12 @@ v
         <translation>لا يستطيع Serial Studio مواكبة البيانات: لوحة التحكم أو التسجيل أو عميل API بطيء جدًا، لذا تفقد بعض البيانات من العرض والتسجيلات. أغلق أداة ثقيلة أو أوقف التسجيل أو قلل معدل البيانات.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2303"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2321"/>
         <source>JavaScript transform exceeded budget</source>
         <translation>تم تجاوز حد تحويل JavaScript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2304"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder.cpp" line="2322"/>
         <source>A dataset transform took longer than %1 ms, so the rest of this frame shows raw values. Simplify the transform so it keeps up.</source>
         <translation>استغرق تحويل مجموعة بيانات وقتًا أطول من %1 مللي ثانية، لذا يعرض باقي هذا الإطار القيم الخام. بسّط التحويل حتى يواكب.</translation>
     </message>
@@ -7316,92 +7334,92 @@ v
 <context>
     <name>DataModel::FrameParserModel</name>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Plain text (UTF-8)</source>
         <translation>نص عادي (UTF-8)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Hexadecimal</source>
         <translation>سداسي عشري</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Base64</source>
         <translation>Base64</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="279"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="281"/>
         <source>Binary (raw bytes)</source>
         <translation>ثنائي (بايتات خام)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="287"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
         <source>End delimiter only</source>
         <translation>محدد النهاية فقط</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="288"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
         <source>Start + end delimiters</source>
         <translation>محدد البداية + النهاية</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="289"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
         <source>Start delimiter only</source>
         <translation>محدد البداية فقط</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="290"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="292"/>
         <source>No delimiters (whole chunk)</source>
         <translation>بدون محددات (الجزء كاملاً)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="291"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="293"/>
         <source>Fixed length</source>
         <translation>طول ثابت</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="302"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="304"/>
         <source>No Checksum</source>
         <translation>بدون مجموع تدقيق</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="333"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="335"/>
         <source>Select Frame Parser Template</source>
         <translation>اختر قالب محلل الإطارات</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="334"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="336"/>
         <source>Choose a template to load:</source>
         <translation>اختر قالباً لتحميله:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="650"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
         <source>Invalid hexadecimal input.</source>
         <translation>إدخال سداسي عشري غير صالح.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="688"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
         <source>No template selected.</source>
         <translation>لم يتم اختيار قالب.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="719"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
         <source>Dataset %1</source>
         <translation>مجموعة البيانات %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="755"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>تم استخراج %1 إطار | تم استهلاك %2 بايت | تم تخزين %3 بايت مؤقتًا | تم إسقاط %4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="826"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
         <source>Invalid JSON: %1</source>
         <translation>JSON غير صالح: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="922"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
         <source>Parameters</source>
         <translation>المعاملات</translation>
     </message>
@@ -8282,12 +8300,12 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>حد تشغيل LED (مطلوب)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="616"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="618"/>
         <source>Edit Canvas Code</source>
         <translation>تحرير كود اللوحة</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="640"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="642"/>
         <source>Edit Transmit Function</source>
         <translation>تحرير دالة الإرسال</translation>
     </message>
@@ -9231,6 +9249,551 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     </message>
 </context>
 <context>
+    <name>DatasetFilterEditor</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="40"/>
+        <source>Filter: %1</source>
+        <translation>المرشح: %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="41"/>
+        <source>Filter</source>
+        <translation>المرشح</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="96"/>
+        <source>A filter cleans up this dataset's value after its transform runs, so the dashboard, the alarms and the exports all see the filtered value. Pick one on the left and set it up on the right. Frequencies are in hertz: Serial Studio measures how fast the value arrives and tunes the filter to match.</source>
+        <translation>يقوم المرشح بتنظيف قيمة هذه المجموعة البيانية بعد تشغيل التحويل، بحيث يرى لوحة التحكم والتنبيهات والتصديرات جميعها القيمة المرشحة. اختر واحداً من اليسار وقم بإعداده على اليمين. الترددات بالهرتز: يقيس Serial Studio سرعة وصول القيمة ويضبط المرشح ليطابقها.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="116"/>
+        <source>Filters</source>
+        <translation>المرشحات</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="144"/>
+        <source>No Filter</source>
+        <translation>بدون مرشح</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="195"/>
+        <source>Setup</source>
+        <translation>الإعداد</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="283"/>
+        <source>This dataset has no filter, so its value passes through unchanged. Pick a filter to see how it works and how to tune it.</source>
+        <translation>هذه المجموعة البيانية لا تحتوي على مرشح، لذا تمر قيمتها دون تغيير. اختر مرشحاً لترى كيفية عمله وكيفية ضبطه.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="285"/>
+        <source>Dataset filters are not part of this build of Serial Studio.</source>
+        <translation>مرشحات المجموعات البيانية غير متضمنة في هذا الإصدار من Serial Studio.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="326"/>
+        <source>Cancel</source>
+        <translation>إلغاء</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="328"/>
+        <source>Discard changes.</source>
+        <translation>تجاهل التغييرات.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="338"/>
+        <source>Apply</source>
+        <translation>تطبيق</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="344"/>
+        <source>Filter this dataset with these settings.</source>
+        <translation>تصفية مجموعة البيانات هذه باستخدام هذه الإعدادات.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml" line="345"/>
+        <source>Remove the filter from this dataset.</source>
+        <translation>إزالة المرشح من مجموعة البيانات هذه.</translation>
+    </message>
+</context>
+<context>
+    <name>DatasetFilters</name>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="66"/>
+        <source>The window must be an odd number of samples.</source>
+        <translation>يجب أن تكون النافذة عدداً فردياً من العينات.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="229"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="380"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="564"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="679"/>
+        <source>Window (samples)</source>
+        <translation>النافذة (العينات)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <source>How many of the latest samples are averaged.</source>
+        <translation>عدد أحدث العينات التي يتم حساب متوسطها.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="319"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
+        <source>Time constant (s)</source>
+        <translation>ثابت الوقت (ث)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <source>Time the output takes to cover 63 % of a step in the input.</source>
+        <translation>الوقت الذي يستغرقه الإخراج للتغطية على 63 % من خطوة في الإدخال.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <source>Odd number of samples. A spike shorter than half the window is removed.</source>
+        <translation>عدد فردي من العينات. تتم إزالة الارتفاع الأقصر من نصف النافذة.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <source>Odd number of samples the polynomial is fitted to. Longer smooths more and delays more.</source>
+        <translation>عدد فردي من العينات يتم ملاءمة كثير الحدود عليها. التمويه الأطول يزيد التمويه والتأخير.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="575"/>
+        <source>Polynomial order</source>
+        <translation>ترتيب كثير الحدود</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
+        <source>Degree of the fitted polynomial. Higher follows sharp peaks more closely and smooths less.</source>
+        <translation>درجة كثير الحدود المُلائم. الدرجات الأعلى تتابع القمم الحادة بشكل أقرب وتُسهّل أقل.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="601"/>
+        <source>The polynomial order must be lower than the window.</source>
+        <translation>يجب أن تكون رتبة كثير الحدود أقل من حجم النافذة.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="610"/>
+        <source>This window and order have no stable solution.</source>
+        <translation>هذه النافذة والرتبة ليس لهما حل مستقر.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
+        <source>Odd number of samples a new value is compared against.</source>
+        <translation>عدد فردي من العينات تُقارن قيمة جديدة مقابلها.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="689"/>
+        <source>Threshold (standard deviations)</source>
+        <translation>الحد الأدنى (الانحرافات المعيارية)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="690"/>
+        <source>How far from the window's median a value may be before it is replaced. Lower rejects more.</source>
+        <translation>المسافة المسموحة من وسيط النافذة قبل استبدال القيمة. القيم الأقل ترفض أكثر.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="733"/>
+        <source>Moving Average</source>
+        <translation>المتوسط المتحرك</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="734"/>
+        <source>Averages the latest samples to reduce random noise.</source>
+        <translation>يحسب متوسط أحدث العينات لتقليل الضوضاء العشوائية.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="742"/>
+        <source>Exponential Smoothing</source>
+        <translation>التمويه الأسي</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="743"/>
+        <source>Follows the input with a first-order lag set by a time constant.</source>
+        <translation>يتابع الإدخال بتأخير من الدرجة الأولى يحدده ثابت زمني.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="752"/>
+        <source>Median</source>
+        <translation>الوسيط</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="753"/>
+        <source>Removes short spikes without blurring edges.</source>
+        <translation>يزيل الارتفاعات القصيرة دون تمويه الحواف.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="761"/>
+        <source>Savitzky-Golay</source>
+        <translation>Savitzky-Golay</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="762"/>
+        <source>Smooths while keeping the height and width of peaks.</source>
+        <translation>يسلس البيانات مع الحفاظ على ارتفاع وعرض القمم.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
+        <source>Spike Rejection</source>
+        <translation>رفض الارتفاعات</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="772"/>
+        <source>Replaces outliers with the local median and leaves other samples alone.</source>
+        <translation>يستبدل القيم الشاذة بالوسيط المحلي ويترك العينات الأخرى دون تغيير.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
+        <source>Measurement noise (units²)</source>
+        <translation>ضوضاء القياس (الوحدات²)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="63"/>
+        <source>Variance of the sensor's noise: the square of its standard deviation while the true value is still.</source>
+        <translation>تباين ضوضاء المستشعر: مربع الانحراف المعياري له عندما تكون القيمة الحقيقية ثابتة.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
+        <source>Process noise (units² per second)</source>
+        <translation>ضوضاء العملية (الوحدات² لكل ثانية)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="152"/>
+        <source>How fast the true value may wander. Higher follows changes sooner and lets more noise through.</source>
+        <translation>مدى سرعة تغير القيمة الحقيقية. القيم الأعلى تتابع التغييرات بشكل أسرع وتسمح بمزيد من الضوضاء.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
+        <source>Process noise (units² per second³)</source>
+        <translation>ضوضاء العملية (وحدات² لكل ثانية³)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="287"/>
+        <source>How hard the rate of change may be pushed around. Higher follows turns sooner and lets more noise through.</source>
+        <translation>مدى قوة دفع معدل التغيير. يتابع الانعطافات بشكل أسرع ويسمح بمرور ضوضاء أكثر.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
+        <source>Minimum cutoff (Hz)</source>
+        <translation>الحد الأدنى للقطع (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="414"/>
+        <source>Cutoff while the value is still. Lower removes more jitter at rest.</source>
+        <translation>التردد القطعي عندما تكون القيمة ثابتة. القيم المنخفضة تزيل الارتجاج أكثر عند السكون.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
+        <source>Speed coefficient</source>
+        <translation>معامل السرعة</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="424"/>
+        <source>How much the cutoff rises per unit of speed. Higher cuts the lag during fast moves.</source>
+        <translation>مقدار ارتفاع التردد القطعي لكل وحدة سرعة. القيم الأعلى تقلل التأخير أثناء الحركات السريعة.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
+        <source>Speed cutoff (Hz)</source>
+        <translation>تردد قطع السرعة (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="435"/>
+        <source>Cutoff of the low-pass applied to the measured speed. 1 Hz suits most signals.</source>
+        <translation>تردد القطع للمرشح تمرير منخفض المطبق على السرعة المقاسة. 1 Hz مناسب لمعظم الإشارات.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
+        <source>Kalman (Constant Value)</source>
+        <translation>Kalman (قيمة ثابتة)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="477"/>
+        <source>Estimates a slowly drifting value from noisy readings.</source>
+        <translation>يقدر قيمة تنجرف ببطء من قراءات مشوشة.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="486"/>
+        <source>Kalman (Constant Rate)</source>
+        <translation>كالمان (معدل ثابت)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="487"/>
+        <source>Estimates a value that moves steadily, following ramps without lag.</source>
+        <translation>يقدّر قيمة تتحرك بثبات، متابعة المنحدرات بدون تأخير.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="496"/>
+        <source>One Euro</source>
+        <translation>One Euro</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="497"/>
+        <source>Smooths hard at rest and follows fast moves with little lag.</source>
+        <translation>يسهّل بقوة عند السكون ويتابع الحركات السريعة بتأخير قليل.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/DatasetFilter.cpp" line="256"/>
+        <source>%1 must be a whole number.</source>
+        <translation>يجب أن يكون %1 عدداً صحيحاً.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/DatasetFilter.cpp" line="263"/>
+        <source>%1 must be between %2 and %3.</source>
+        <translation>يجب أن يكون %1 بين %2 و %3.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="102"/>
+        <source>Smoothing</source>
+        <translation>التنعيم</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="104"/>
+        <source>Frequency</source>
+        <translation>التردد (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="106"/>
+        <source>Estimation</source>
+        <translation>التقدير</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="108"/>
+        <source>Control</source>
+        <translation>عنصر تحكم</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="216"/>
+        <source>This version of Serial Studio has no filter named "%1".</source>
+        <translation>هذا الإصدار من Serial Studio لا يحتوي على مرشح باسم "%1".</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="356"/>
+        <source>Order</source>
+        <translation>الترتيب</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="357"/>
+        <source>Steepness of the roll-off: each step adds 6 dB per octave and more delay.</source>
+        <translation>انحدار الاستجابة: كل مرحلة تضيف 6 ديسيبل لكل أوكتاف وتأخيراً أكثر.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="373"/>
+        <source>Cutoff (Hz)</source>
+        <translation>التردد القطعي (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="374"/>
+        <source>Frequency where the response is 3 dB down. Must be below half the sample rate.</source>
+        <translation>التردد حيث تكون الاستجابة منخفضة بمقدار 3 ديسيبل. يجب أن يكون أقل من نصف معدل العينات.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="392"/>
+        <source>Low edge (Hz)</source>
+        <translation>الحافة المنخفضة (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="393"/>
+        <source>Lower 3 dB frequency of the band.</source>
+        <translation>تردد 3 ديسيبل المنخفض للنطاق.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="401"/>
+        <source>High edge (Hz)</source>
+        <translation>الحافة العالية (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="402"/>
+        <source>Upper 3 dB frequency of the band. Must be below half the sample rate.</source>
+        <translation>تردد 3 ديسيبل العالي للنطاق. يجب أن يكون أقل من نصف معدل العينات.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="443"/>
+        <source>The low edge must be below the high edge.</source>
+        <translation>يجب أن تكون الحافة المنخفضة أقل من الحافة العالية.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="554"/>
+        <source>Frequency (Hz)</source>
+        <translation>التردد (Hz)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="555"/>
+        <source>Frequency to remove, such as 50 or 60 for mains hum. Must be below half the sample rate.</source>
+        <translation>التردد المراد إزالته، مثل 50 أو 60 للتردد الكهربائي. يجب أن يكون أقل من نصف معدل العينات.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="565"/>
+        <source>Q</source>
+        <translation>Q</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="566"/>
+        <source>Sharpness: the removed band is the frequency divided by Q. Higher is narrower and rings longer.</source>
+        <translation>الحدة: النطاق المزال هو التردد مقسوماً على Q. القيمة الأعلى تعني نطاقاً أضيق وتذبذباً أطول.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="606"/>
+        <source>Low-Pass</source>
+        <translation>تمرير منخفض</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="607"/>
+        <source>Keeps slow changes and removes everything above a cutoff frequency.</source>
+        <translation>يحافظ على التغييرات البطيئة ويزيل كل شيء فوق تردد القطع.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="616"/>
+        <source>High-Pass</source>
+        <translation>تمرير عالٍ</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="617"/>
+        <source>Removes offset and slow drift and keeps everything above a cutoff frequency.</source>
+        <translation>يزيل الإزاحة والانجراف البطيء ويحافظ على كل شيء فوق تردد القطع.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="627"/>
+        <source>Band-Pass</source>
+        <translation>تمرير النطاق</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="628"/>
+        <source>Keeps only the frequencies between two edges.</source>
+        <translation>يحافظ على الترددات بين حافتين فقط.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="636"/>
+        <source>Band-Stop</source>
+        <translation>إيقاف النطاق</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="637"/>
+        <source>Removes the frequencies between two edges.</source>
+        <translation>يزيل الترددات بين حافتين.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="645"/>
+        <source>Notch</source>
+        <translation>حد الشق</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FrequencyFilters.cpp" line="646"/>
+        <source>Removes one frequency, such as mains hum, and passes the rest.</source>
+        <translation>يزيل تردداً واحداً، مثل الضجيج الكهربائي، ويمرر الباقي.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
+        <source>Rising rate (units per second)</source>
+        <translation>معدل الارتفاع (وحدات في الثانية)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="121"/>
+        <source>Fastest the output may increase.</source>
+        <translation>أسرع معدل يمكن للمخرجات أن تزداد به.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
+        <source>Falling rate (units per second)</source>
+        <translation>معدل الانخفاض (وحدات في الثانية)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="130"/>
+        <source>Fastest the output may decrease.</source>
+        <translation>أسرع معدل يمكن للمخرجات أن تنخفض به.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
+        <source>Threshold (units)</source>
+        <translation>الحد الأدنى (وحدات)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="208"/>
+        <source>Smallest change that is let through. Set it just above the noise.</source>
+        <translation>أصغر تغيير يُسمح بمروره. اضبطه فوق الضوضاء مباشرة.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="303"/>
+        <source>Smoothing applied to the rate of change. Longer is quieter and slower.</source>
+        <translation>تنعيم مطبق على معدل التغيير. الأطول أهدأ وأبطأ.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
+        <source>Gain</source>
+        <translation>الكسب</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="417"/>
+        <source>Factor applied to a steady input.</source>
+        <translation>العامل المطبق على مدخل ثابت</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
+        <source>Lead time (s)</source>
+        <translation>وقت التقدم (ث)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="426"/>
+        <source>Time constant of the zero. 0 makes a plain first-order lag.</source>
+        <translation>ثابت الوقت للصفر. القيمة 0 تعني تأخير من الدرجة الأولى البسيط.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
+        <source>Lag time (s)</source>
+        <translation>وقت التأخير (ث)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="436"/>
+        <source>Time constant of the pole.</source>
+        <translation>ثابت الوقت للقطب.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
+        <source>Rate Limiter</source>
+        <translation>محدد معدل التغيير</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="476"/>
+        <source>Stops the value from changing faster than a set slope.</source>
+        <translation>يمنع القيمة من التغير بسرعة أكبر من منحدر محدد.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="485"/>
+        <source>Deadband</source>
+        <translation>نطاق الإنذار الميت</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="486"/>
+        <source>Holds the value until it has changed by more than a threshold.</source>
+        <translation>يحافظ على القيمة حتى تتغير بأكثر من حد معين.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="495"/>
+        <source>Filtered Derivative</source>
+        <translation>المشتقة المرشحة</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="496"/>
+        <source>Outputs the rate of change per second, smoothed by a time constant.</source>
+        <translation>يُخرج معدل التغيير في الثانية، ممهد بثابت زمني.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="505"/>
+        <source>Lead-Lag</source>
+        <translation>Lead-Lag</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="506"/>
+        <source>First-order compensator with a gain, a lead time and a lag time.</source>
+        <translation>معوض من الدرجة الأولى بكسب وزمن تقدم وزمن تأخر.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="140"/>
+        <source>The filter's parameters do not work at the sample rate measured on this source. A cutoff or centre frequency must stay below half the sample rate and well above zero, and a notch needs a higher quality factor when its frequency is close to that half.</source>
+        <translation>معاملات المرشح لا تعمل بمعدل العينة المقاس على هذا المصدر. يجب أن تبقى تردد القطع أو التردد المركزي أقل من نصف معدل العينة وأعلى بكثير من الصفر، وتحتاج الحز إلى عامل جودة أعلى عندما يكون ترددها قريباً من ذلك النصف.</translation>
+    </message>
+</context>
+<context>
     <name>DatasetView</name>
     <message>
         <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="113"/>
@@ -9308,12 +9871,22 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>معايرة أو تصفية أو تحويل القيمة باستخدام صيغة أو نص برمجي قصير.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="320"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="308"/>
+        <source>Filter</source>
+        <translation>مرشح</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="314"/>
+        <source>Smooth the value or remove noise with a built-in filter, such as a low-pass, a median or a Kalman filter. Runs after the transform.</source>
+        <translation>ممهد القيمة أو إزالة الضوضاء باستخدام مرشح مدمج، مثل مرشح تمرير منخفض أو وسيط أو مرشح كالمان. يعمل بعد التحويل.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="334"/>
         <source>Make a copy of this dataset with the same settings.</source>
         <translation>إنشاء نسخة من هذا مجموعة البيانات بنفس الإعدادات</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="342"/>
         <source>Remove this dataset from the group.</source>
         <translation>إزالة هذا مجموعة البيانات من المجموعة</translation>
     </message>
@@ -9373,12 +9946,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>تحويل</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="329"/>
         <source>Duplicate</source>
         <translation>تكرار</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="325"/>
+        <location filename="../../qml/ProjectEditor/Views/DatasetView.qml" line="339"/>
         <source>Delete</source>
         <translation>حذف</translation>
     </message>
@@ -9489,74 +10062,74 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DiagramLayout</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="242"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="252"/>
         <source>Group</source>
         <translation>مجموعة</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="369"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="785"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="819"/>
         <source>Folder</source>
         <translation>مجلد</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="401"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="435"/>
         <source>Control Loop</source>
         <translation>حلقة التحكم</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="737"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="437"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
         <source>empty</source>
         <translation>فارغ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="481"/>
         <source>Frame Parser</source>
         <translation>محلل الإطارات</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="454"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="488"/>
         <source>Device %1</source>
         <translation>الجهاز %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="531"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="565"/>
         <source>Output Panel</source>
         <translation>لوحة الإخراج</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="601"/>
         <source>Control</source>
         <translation>عنصر تحكم</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="600"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="634"/>
         <source>Outputs</source>
         <translation>المخرجات</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="638"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="672"/>
         <source>Action</source>
         <translation>إجراء</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="723"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="757"/>
         <source>Table</source>
         <translation>جدول</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="737"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
         <source>%1 regs</source>
         <translation>%1 سجلات</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="828"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="862"/>
         <source>Variables</source>
         <translation>المتغيرات</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="872"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="906"/>
         <source>MQTT Publisher</source>
         <translation>ناشر MQTT</translation>
     </message>
@@ -13656,35 +14229,35 @@ Add controller tags above to poll them.</source>
 <context>
     <name>IO::Drivers::CANBus</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="376"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="334"/>
         <source>CAN Device Creation Failed</source>
         <translation>فشل إنشاء جهاز CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="378"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="336"/>
         <source>Unable to create CAN bus device. Check your hardware and drivers.</source>
         <translation>تعذر إنشاء جهاز ناقل CAN. تحقق من العتاد وبرامج التشغيل.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="367"/>
         <source>CAN Connection Failed</source>
         <translation>فشل الاتصال بـ CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="407"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="365"/>
         <source>Unable to connect to CAN bus device. Check your hardware connection and settings.</source>
         <translation>تعذر الاتصال بجهاز ناقل CAN. تحقق من توصيل العتاد والإعدادات.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="429"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="434"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="438"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="382"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="387"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="392"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="396"/>
         <source>CAN Bus Not Available</source>
         <translation>ناقل CAN غير متاح</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="425"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="383"/>
         <source>No CAN bus plugins found on this system.
 
 On Linux, ensure SocketCAN kernel modules are loaded.</source>
@@ -13693,7 +14266,7 @@ On Linux, ensure SocketCAN kernel modules are loaded.</source>
 على Linux، تأكد من تحميل وحدات نواة SOCKETCAN.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="430"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="388"/>
         <source>No CAN bus plugins found on this system.
 
 On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
@@ -13702,7 +14275,7 @@ On Windows, install CAN hardware drivers (PEAK, Vector, etc.).</source>
 على Windows، قم بتثبيت برامج تشغيل أجهزة CAN (PEAK، VECTOR، إلخ).</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="435"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="393"/>
         <source>No CAN bus plugins found on this system.
 
 CAN bus support on macOS is limited and may require third-party hardware drivers.</source>
@@ -13711,103 +14284,103 @@ CAN bus support on macOS is limited and may require third-party hardware drivers
 دعم ناقل CAN على macOS محدود وقد يتطلب برامج تشغيل أجهزة من جهات خارجية.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="439"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="397"/>
         <source>No CAN bus plugins are available on this platform.</source>
         <translation>لا توجد إضافات ناقل CAN متاحة على هذه المنصة.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="450"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="408"/>
         <source>Invalid CAN Configuration</source>
         <translation>إعداد CAN غير صالح</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="451"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="409"/>
         <source>The CAN bus configuration is incomplete. Select a valid plugin and interface.</source>
         <translation>إعداد ناقل CAN غير مكتمل. حدد إضافة وواجهة صالحة.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="457"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="415"/>
         <source>Invalid Selection</source>
         <translation>تحديد غير صالح</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="458"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="416"/>
         <source>The selected plugin or interface is no longer available. Refresh the lists and try again.</source>
         <translation>الإضافة أو الواجهة المحددة لم تعد متاحة. قم بتحديث القوائم وحاول مرة أخرى.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="465"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="423"/>
         <source>No Devices Available</source>
         <translation>لا توجد أجهزة متاحة</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="466"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="424"/>
         <source>The plugin or interface list is empty. Refresh the lists and ensure your CAN hardware is connected.</source>
         <translation>قائمة الإضافات أو الواجهات فارغة. حدّث القوائم وتأكد من توصيل عتاد CAN.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1016"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="981"/>
         <source>Error code: %1</source>
         <translation>رمز الخطأ: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1024"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="989"/>
         <source>CAN Bus Communication Error</source>
         <translation>خطأ في اتصال ناقل CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1063"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1028"/>
         <source>Connect a %1 adapter, then refresh</source>
         <translation>قم بتوصيل محول %1، ثم قم بالتحديث</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1066"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1031"/>
         <source>Connect a CANsub via USB or Ethernet, then refresh</source>
         <translation>قم بتوصيل CANsub عبر USB أو Ethernet، ثم قم بالتحديث</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1070"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1035"/>
         <source>Load SocketCAN kernel modules first</source>
         <translation>حمّل وحدات نواة SOCKETCAN أولاً</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1073"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1038"/>
         <source>Set up a virtual CAN interface first</source>
         <translation>أنشئ واجهة CAN افتراضية أولاً</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1075"/>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1095"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1040"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1060"/>
         <source>No interfaces found for %1</source>
         <translation>لم يُعثر على واجهات لـ %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1079"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1044"/>
         <source>Install &lt;a href='https://www.peak-system.com/Drivers.523.0.html?&amp;L=1'&gt;PEAK CAN drivers&lt;/a&gt;</source>
         <translation>ثبّت &lt;a href='https://www.PEAK-system.com/Drivers.523.0.html?&amp;L=1'&gt;تعريفات PEAK CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1083"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1048"/>
         <source>Install &lt;a href='https://www.vector.com/us/en/products/products-a-z/libraries-drivers/'&gt;Vector CAN drivers&lt;/a&gt;</source>
         <translation>ثبّت &lt;a href='https://www.VECTOR.com/us/en/products/products-a-z/libraries-drivers/'&gt;تعريفات VECTOR CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1087"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1052"/>
         <source>Install &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;SysTec CAN drivers&lt;/a&gt;</source>
         <translation>تثبيت &lt;a href='https://www.systec-electronic.com/en/company/support/driver'&gt;برامج تشغيل SysTec CAN&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1090"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1055"/>
         <source>Install %1 drivers</source>
         <translation>تثبيت برامج تشغيل %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1093"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1058"/>
         <source>Install %1 drivers for macOS</source>
         <translation>تثبيت برامج تشغيل %1 لنظام macOS</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1107"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1072"/>
         <source>
 
 If the interface is down, bring it up first:
@@ -13818,47 +14391,52 @@ sudo ip link set %1 up type can bitrate %2
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1133"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1105"/>
         <source>No CAN driver selected</source>
         <translation>لم يتم اختيار برنامج تشغيل CAN</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1243"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1152"/>
+        <source>Searching for CANsub devices…</source>
+        <translation>البحث عن أجهزة CANsub…</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1265"/>
         <source>Plugin</source>
         <translation>الإضافة</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1251"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1273"/>
         <source>Interface</source>
         <translation>الواجهة</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1259"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1281"/>
         <source>Bitrate</source>
         <translation>معدل البت</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1268"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1290"/>
         <source>CAN FD</source>
         <translation>CAN FD</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1275"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1297"/>
         <source>Data Bitrate</source>
         <translation>معدل بت البيانات</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1285"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1307"/>
         <source>Loopback</source>
         <translation>الحلقة الراجعة</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1292"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1314"/>
         <source>Listen-Only</source>
         <translation>الاستماع فقط</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1299"/>
+        <location filename="../../../core/Devices/IO/Drivers/CANBus.cpp" line="1321"/>
         <source>Multi-Frame Reassembly</source>
         <translation>إعادة تجميع الإطارات المتعددة</translation>
     </message>
@@ -16544,12 +17122,12 @@ Another driver or application may already have it open. On Linux, try unloading 
 <context>
     <name>IO::FrameReader</name>
     <message>
-        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="430"/>
+        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="521"/>
         <source>Frames dropped</source>
         <translation>إطارات مُسقَطة</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="432"/>
+        <location filename="../../../core/Pipeline/IO/FrameReader.cpp" line="523"/>
         <source>Data is arriving faster than Serial Studio can process it, and %1 frame(s) were dropped. Lower the data rate, or close widgets and recordings you don't need.</source>
         <translation>البيانات الواردة تصل أسرع من قدرة Serial Studio على معالجتها، وتم إسقاط %1 إطار. قلل معدل البيانات، أو أغلق الأدوات والتسجيلات التي لا تحتاجها.</translation>
     </message>
@@ -20816,7 +21394,12 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>NodeTransform</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="60"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="61"/>
+        <source>Open the filter of this dataset.</source>
+        <translation>فتح مرشح مجموعة البيانات هذه.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml" line="62"/>
         <source>Open the transform code editor for this dataset.</source>
         <translation>فتح محرر كود التحويل لمجموعة البيانات هذه.</translation>
     </message>
@@ -22130,17 +22713,17 @@ Click Refresh to update the list.</source>
         <translation>معدّل</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="539"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="566"/>
         <source>This project is password protected</source>
         <translation>هذا المشروع محمي بكلمة مرور</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="556"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="583"/>
         <source>Enter the password to make changes, or open a different project.</source>
         <translation>أدخل كلمة المرور لإجراء التغييرات، أو افتح مشروعًا آخر.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="581"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="608"/>
         <source>Unlock</source>
         <translation>إلغاء القفل</translation>
     </message>
@@ -22155,37 +22738,37 @@ Click Refresh to update the list.</source>
         <translation>محرر المشروع يعمل على ملفات المشروع. للعودة، اختر وضع تشغيل آخر في إعداد الجهاز.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="542"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="569"/>
         <source>Disconnect to edit the project</source>
         <translation>قطع الاتصال لتحرير المشروع</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="544"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="571"/>
         <source>Close the playback to edit the project</source>
         <translation>أغلق التشغيل لتحرير المشروع</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="557"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="584"/>
         <source>The Project Editor needs Project File mode, which starts when the current session ends. The session keeps running until then.</source>
         <translation>محرر المشروع يحتاج إلى وضع ملف المشروع، الذي يبدأ عند انتهاء الجلسة الحالية. تستمر الجلسة في التشغيل حتى ذلك الحين.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="582"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="609"/>
         <source>Disconnect and Edit</source>
         <translation>قطع الاتصال والتحرير</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="601"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="628"/>
         <source>Open Other Project</source>
         <translation>فتح مشروع آخر</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="602"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="629"/>
         <source>Close</source>
         <translation>إغلاق</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="618"/>
+        <location filename="../../qml/ProjectEditor/ProjectEditor.qml" line="645"/>
         <source>Create New Project</source>
         <translation>إنشاء مشروع جديد</translation>
     </message>
@@ -22203,102 +22786,102 @@ Click Refresh to update the list.</source>
 <context>
     <name>ProjectEditorCommandBindings</name>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="108"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="109"/>
         <source>Save the current project</source>
         <translation>حفظ المشروع الحالي</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="115"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="116"/>
         <source>Save the current project under a new name</source>
         <translation>حفظ المشروع الحالي باسم جديد</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="123"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="124"/>
         <source>Undo: %1</source>
         <translation>تراجع: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="124"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="125"/>
         <source>Nothing to undo</source>
         <translation>لا يوجد ما يمكن التراجع عنه</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="131"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="132"/>
         <source>Redo: %1</source>
         <translation>إعادة: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="132"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="133"/>
         <source>Nothing to redo</source>
         <translation>لا يوجد ما يمكن إعادته</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="174"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="175"/>
         <source>Dataset Container</source>
         <translation>حاوية مجموعة البيانات</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="175"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="176"/>
         <source>Image View</source>
         <translation>عارض الصور</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="176"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="177"/>
         <source>Web View</source>
         <translation>عارض الويب</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="190"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="191"/>
         <source>Add a custom JavaScript-rendered canvas widget</source>
         <translation>إضافة أداة لوحة مخصصة بلغة JavaScript</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="191"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="192"/>
         <source>Canvas widgets require a Pro license, adding one will fall back to a data grid</source>
         <translation>أدوات اللوحة تتطلب ترخيص Pro، إضافة واحدة ستعود إلى شبكة البيانات</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="192"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="193"/>
         <source>Canvas Widget</source>
         <translation>عنصر واجهة لوحة الرسم</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="179"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="180"/>
         <source>LED Panel</source>
         <translation>لوحة LED</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="180"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="181"/>
         <source>Multi-Plot</source>
         <translation>رسم بياني متعدد</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="177"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="178"/>
         <source>Data Grid</source>
         <translation>شبكة البيانات</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="178"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="179"/>
         <source>Bar Panel</source>
         <translation>لوحة الأعمدة</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="181"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="182"/>
         <source>3D Plot</source>
         <translation>رسم بياني ثلاثي الأبعاد</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="182"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="183"/>
         <source>Accelerometer</source>
         <translation>مقياس التسارع</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="183"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="184"/>
         <source>Gyroscope</source>
         <translation>جيروسكوب</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="184"/>
+        <location filename="../../qml/Commands/ProjectEditorCommandBindings.qml" line="185"/>
         <source>GPS Map</source>
         <translation>خريطة GPS</translation>
     </message>
@@ -22306,82 +22889,82 @@ Click Refresh to update the list.</source>
 <context>
     <name>ProjectEditorMenuBindings</name>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="425"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="426"/>
         <source>Dataset Container</source>
         <translation>حاوية مجموعة البيانات</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="426"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="427"/>
         <source>Data Grid</source>
         <translation>شبكة البيانات</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="427"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="428"/>
         <source>Bar Panel</source>
         <translation>لوحة الأعمدة</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="428"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="429"/>
         <source>LED Panel</source>
         <translation>لوحة LED</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="429"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="430"/>
         <source>Multi-Plot</source>
         <translation>رسم بياني متعدد</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="430"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="431"/>
         <source>3D Plot</source>
         <translation>رسم بياني ثلاثي الأبعاد</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="431"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="432"/>
         <source>Accelerometer</source>
         <translation>مقياس التسارع</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="432"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="433"/>
         <source>Gyroscope</source>
         <translation>جيروسكوب</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="433"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="434"/>
         <source>GPS Map</source>
         <translation>خريطة GPS</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="434"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="435"/>
         <source>Image View</source>
         <translation>عارض الصور</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="435"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="436"/>
         <source>Web View</source>
         <translation>عارض الويب</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="436"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="437"/>
         <source>Canvas Widget</source>
         <translation>عنصر واجهة لوحة الرسم</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="640"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="641"/>
         <source>Hide Selected (%1)</source>
         <translation>إخفاء المحدد (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="641"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="642"/>
         <source>Show Selected (%1)</source>
         <translation>إظهار المحدد (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="653"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="654"/>
         <source>Duplicate Selected (%1)</source>
         <translation>تكرار المحدد (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="672"/>
+        <location filename="../../qml/Commands/ProjectEditorMenuBindings.qml" line="673"/>
         <source>Delete Selected (%1)</source>
         <translation>حذف المحدد (%1)</translation>
     </message>
@@ -23766,12 +24349,12 @@ Reload it?</source>
         <translation>البيانات تصل، لكن لم يتم الكشف عن إطار كامل. تحقق من نهاية السطر أو محددات الإطار وطريقة التشغيل. يعرض مركز المشاكل ما يبلغ عنه الارتباط. في وضع الرسم السريع، سطر مثل 23.5,60 أو temp:23.5, hum:60 كافٍ.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ModuleManager.cpp" line="285"/>
+        <location filename="../../src/Misc/ModuleManager.cpp" line="286"/>
         <source>Critical</source>
         <translation>حرج</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ModuleManager.cpp" line="285"/>
+        <location filename="../../src/Misc/ModuleManager.cpp" line="286"/>
         <source>Warning</source>
         <translation>تحذير</translation>
     </message>
@@ -24583,7 +25166,7 @@ function parse(%1) { ... }
         <translation>فشل تحويل معدل العينة لهذا الملف</translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="60"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="59"/>
         <source>%n dataset transform(s)</source>
         <translation>
             <numerusform>%n تحويل قيمة مجموعة البيانات</numerusform>
@@ -24595,7 +25178,19 @@ function parse(%1) { ... }
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="61"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="62"/>
+        <source>%n dataset filter(s)</source>
+        <translation>
+            <numerusform>%n مرشح(ات) مجموعة بيانات</numerusform>
+            <numerusform>%n مرشح(ات) مجموعة بيانات</numerusform>
+            <numerusform>%n مرشح(ات) مجموعة بيانات</numerusform>
+            <numerusform>%n مرشح(ات) مجموعة بيانات</numerusform>
+            <numerusform>%n مرشح(ات) مجموعة بيانات</numerusform>
+            <numerusform>%n مرشح(ات) مجموعة بيانات</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="65"/>
         <source>%n Variables table(s)</source>
         <translation>
             <numerusform>%n جدول متغيرات</numerusform>
@@ -24607,37 +25202,42 @@ function parse(%1) { ... }
         </translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="65"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="72"/>
+        <source>This project uses %1, %2 and %3.</source>
+        <translation>يستخدم هذا المشروع %1 و%2 و%3.</translation>
+    </message>
+    <message>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="74"/>
         <source>This project uses %1 and %2.</source>
         <translation>يستخدم هذا المشروع %1 و%2.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="67"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="76"/>
         <source>This project uses %1.</source>
         <translation>يستخدم هذا المشروع %1.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="70"/>
-        <source>A project with this content needs Serial Studio Pro to connect. To use it for free, remove the transforms and the tables from the project.</source>
-        <translation>المشروع الذي يحتوي على هذا المحتوى يتطلب Serial Studio Pro للاتصال. لاستخدامه مجانًا، أزل التحويلات والجداول من المشروع.</translation>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="79"/>
+        <source>A project with this content needs Serial Studio Pro to connect. To use it for free, remove the transforms, the filters and the tables from the project.</source>
+        <translation>مشروع يحتوي على هذا المحتوى يحتاج إلى Serial Studio Pro للاتصال. لاستخدامه مجاناً، أزل التحويلات والمرشحات والجداول من المشروع.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="98"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="108"/>
         <source>Get Serial Studio Pro</source>
         <translation>احصل على Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="102"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="112"/>
         <source>This feature requires Serial Studio Pro</source>
         <translation>هذه الميزة تتطلب Serial Studio Pro</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="103"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="113"/>
         <source>This build includes the GPLv3 feature set only. The official build adds the Pro features, with a free 14-day trial.</source>
         <translation>يتضمن هذا الإصدار مجموعة ميزات GPLv3 فقط. يضيف الإصدار الرسمي ميزات Pro، مع نسخة تجريبية مجانية لمدة 14 يومًا.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="107"/>
+        <location filename="../../src/Misc/ProFeatureNotice.cpp" line="117"/>
         <source>Serial Studio Pro</source>
         <translation>Serial Studio Pro</translation>
     </message>
@@ -28087,52 +28687,52 @@ Add absolute addresses above to poll the controller.</source>
         <translation>طي</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="449"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="461"/>
         <source>Settings</source>
         <translation>الإعدادات</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="450"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="462"/>
         <source>Console settings</source>
         <translation>إعدادات وحدة التحكم</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="658"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="670"/>
         <source>Find in console</source>
         <translation>البحث في وحدة التحكم</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="695"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="707"/>
         <source>%1 of %2</source>
         <translation>%1 من %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="696"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="708"/>
         <source>No results</source>
         <translation>لا توجد نتائج</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="722"/>
         <source>Match case</source>
         <translation>مطابقة حالة الأحرف</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="724"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="736"/>
         <source>Previous match</source>
         <translation>التطابق السابق</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="734"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="746"/>
         <source>Next match</source>
         <translation>التطابق التالي</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="743"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="755"/>
         <source>Close search</source>
         <translation>إغلاق البحث</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="811"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="823"/>
         <source>Send a file to the connected device</source>
         <translation>إرسال ملف إلى الجهاز المتصل</translation>
     </message>
@@ -28152,143 +28752,148 @@ Add absolute addresses above to poll the controller.</source>
         <translation>طي الأسطر المتكررة في إدخال واحد</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="331"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="336"/>
+        <source>Tools</source>
+        <translation>الأدوات</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="343"/>
         <source>Annotations</source>
         <translation>التعليقات التوضيحية</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="334"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="346"/>
         <source>Label the incoming bytes with a decoder and inspect them</source>
         <translation>ضع علامة على البايتات الواردة باستخدام فاك تشفير وافحصها</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="345"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="357"/>
         <source>Auto Reply</source>
         <translation>الرد التلقائي</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="350"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="362"/>
         <source>Answer matching messages from a table of rules</source>
         <translation>الإجابة على الرسائل المطابقة من جدول القواعد</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="356"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="368"/>
         <source>Colors</source>
         <translation>الألوان</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="359"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
         <source>Color words such as ERROR in the console</source>
         <translation>ألوان الكلمات مثل ERROR في وحدة التحكم</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="366"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="378"/>
         <source>Bus Monitor</source>
         <translation>مراقب الخط</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="371"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="383"/>
         <source>List the messages on the line with their timing, and check Modbus RTU traffic for faults</source>
         <translation>اعرض الرسائل على الخط مع توقيتها، وتحقق من حركة Modbus RTU بحثًا عن الأخطاء</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="401"/>
         <source>Resume</source>
         <translation>استئناف</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="389"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="401"/>
         <source>Pause</source>
         <translation>إيقاف مؤقت</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="394"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="406"/>
         <source>Resume console updates</source>
         <translation>استئناف تحديثات وحدة التحكم</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="395"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="407"/>
         <source>Freeze the console display (data keeps logging)</source>
         <translation>تجميد عرض وحدة التحكم (يستمر تسجيل البيانات)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="413"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="425"/>
         <source>Format</source>
         <translation>تنسيق</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="420"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="432"/>
         <source>Text</source>
         <translation>نص</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="421"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="433"/>
         <source>Plain text display mode</source>
         <translation>وضع عرض النص العادي</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="430"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="986"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="998"/>
         <source>Hex</source>
         <translation>هيكس</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="431"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="443"/>
         <source>Hex display mode</source>
         <translation>وضع العرض السداسي عشري</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="529"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="541"/>
         <source>Scrollback Lines</source>
         <translation>سطور التمرير للخلف</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="560"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="572"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>فترة الإرسال الدوري (ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="851"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="863"/>
         <source>Command library (history, pins and actions)</source>
         <translation>مكتبة الأوامر (السجل والدبابيس والإجراءات)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="877"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="889"/>
         <source>Send Data to Device</source>
         <translation>إرسال البيانات إلى الجهاز</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1047"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1059"/>
         <source>Stop cyclic send</source>
         <translation>إيقاف الإرسال الدوري</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1048"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1060"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>كرر الأمر الحالي كل %1 ms</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1067"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1079"/>
         <source>Send data to the device</source>
         <translation>إرسال البيانات إلى الجهاز</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="480"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="492"/>
         <source>Show Timestamp</source>
         <translation>إظهار الطابع الزمني</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="488"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="500"/>
         <source>Echo</source>
         <translation>صدى</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="505"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="517"/>
         <source>Emulate VT-100</source>
         <translation>محاكاة VT-100</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="518"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="530"/>
         <source>ANSI Colors</source>
         <translation>ألوان ANSI</translation>
     </message>

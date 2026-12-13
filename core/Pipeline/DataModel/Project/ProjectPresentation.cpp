@@ -711,6 +711,7 @@ QVariantList DataModel::ProjectPresentation::groupsForDiagram() const
       dsMap[Keys::Units]                    = ds.units;
       dsMap[Keys::Widget]                   = ds.widget;
       dsMap[QStringLiteral("hasTransform")] = !ds.transformCode.trimmed().isEmpty();
+      dsMap[QStringLiteral("hasFilter")]    = !ds.filter.trimmed().isEmpty();
       datasets.append(dsMap);
     }
 

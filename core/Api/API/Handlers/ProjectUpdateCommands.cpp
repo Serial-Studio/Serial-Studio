@@ -36,6 +36,7 @@
 #include "Core/DataModel/FrameSupport.h"
 #include "Core/License.h"
 #include "Core/SerialStudio.h"
+#include "DataModel/Filters/FilterRegistry.h"
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
 
@@ -544,6 +545,16 @@ API::CommandResponse API::Handlers::ProjectUpdateCommands::datasetUpdate(const Q
 
   if (SerialStudio::authorsTransform(datasets[datasetId], d) && !Core::License::activated())
     return CommandResponse::makeError(id, ErrorCode::OperationFailed, transformsRequirePro());
+
+  if (SerialStudio::authorsFilter(datasets[datasetId], d) && !Core::License::activated())
+    return CommandResponse::makeError(id, ErrorCode::OperationFailed, filtersRequirePro());
+
+  QString filterError;
+  d.filter           = d.filter.trimmed();
+  const auto tunings = QJsonObject::fromVariantMap(d.filterParams);
+  if (SerialStudio::authorsFilter(datasets[datasetId], d)
+      && !DataModel::makeFilterChannel(d.filter, tunings, filterError))
+    return CommandResponse::makeError(id, ErrorCode::InvalidParam, filterError);
 
   if (consumed.size() > identityKeyCount)
     rebuildTree = true;

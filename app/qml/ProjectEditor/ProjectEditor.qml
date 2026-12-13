@@ -188,6 +188,33 @@ Widgets.SmartWindow {
   }
 
   //
+  // Lazy-loaded dataset filter dialog (spec 0133). Activated via Cpp_JSON_ProjectEditor signal.
+  //
+  Loader {
+    id: filterDialog
+
+    active: false
+    asynchronous: false
+    source: "qrc:/serial-studio.com/gui/qml/ProjectEditor/Dialogs/DatasetFilterEditor.qml"
+
+    onLoaded: filterDialog.item.closing.connect(() => filterDialog.active = false)
+
+    function show(gId, dId, title, filter, params) {
+      root.datasetDialogsProject = Cpp_JSON_ProjectModel.jsonFilePath
+      filterDialog.active = true
+      if (filterDialog.item)
+        filterDialog.item.showDialog(gId, dId, title, filter, params)
+    }
+  }
+
+  Connections {
+    target: Cpp_JSON_ProjectEditor
+    function onOpenFilterEditor(groupId, datasetId, title, filter, params) {
+      filterDialog.show(groupId, datasetId, title, filter, params)
+    }
+  }
+
+  //
   // Lazy-loaded frequency-marker editor dialog. Activated via Cpp_JSON_ProjectEditor signal.
   //
   Loader {

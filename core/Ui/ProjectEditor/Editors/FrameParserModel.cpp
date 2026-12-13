@@ -45,6 +45,7 @@
 #include "DataModel/Scripting/NativeTemplates/BinaryFieldLayout.h"
 #include "DataModel/Scripting/NativeTemplates/NativeTemplate.h"
 #include "IO/PipelineHost.h"
+#include "ProjectEditor/Editors/ParameterForm.h"
 #include "ProjectEditor/ProjectEditor.h"
 
 //--------------------------------------------------------------------------------------------------
@@ -919,73 +920,11 @@ void DataModel::FrameParserModel::rebuildParameterModel()
   if (tmpl && m_params.isEmpty())
     m_params = nativeTemplateDefaults(*tmpl);
 
-  auto* header = new QStandardItem();
-  header->setData(ProjectEditor::SectionHeader, ProjectEditor::WidgetType);
-  header->setData(tr("Parameters"), ProjectEditor::PlaceholderValue);
-  auto& registry = Core::services().iconRegistry;
-  header->setData(registry.iconById(QStringLiteral("editor/widget"), 16),
-                  ProjectEditor::ParameterIcon);
-  model->appendRow(header);
+  model->appendRow(ParameterForm::headerRow(tr("Parameters")));
 
   const auto specs = tmpl ? tmpl->params() : QList<NativeParamSpec>();
-  for (const auto& spec : specs) {
-    auto* item = new QStandardItem();
-    item->setEditable(true);
-    item->setData(true, ProjectEditor::Active);
-    item->setData(spec.key, ProjectEditor::ParameterKey);
-    item->setData(spec.label, ProjectEditor::ParameterName);
-    item->setData(spec.description, ProjectEditor::ParameterDescription);
-
-    const auto stored = m_params.value(spec.key);
-    switch (spec.type) {
-      case NativeParamType::Enum: {
-        item->setData(ProjectEditor::ComboBox, ProjectEditor::WidgetType);
-        item->setData(spec.optionLabels, ProjectEditor::ComboBoxData);
-        const auto idx = spec.optionValues.indexOf(stored.toString());
-        const auto def = spec.optionValues.indexOf(spec.defaultValue.toString());
-        item->setData(static_cast<int>(idx >= 0 ? idx : qMax<qsizetype>(0, def)),
-                      ProjectEditor::EditableValue);
-        break;
-      }
-      case NativeParamType::Bool:
-        item->setData(ProjectEditor::CheckBox, ProjectEditor::WidgetType);
-        item->setData(stored.toBool(spec.defaultValue.toBool()), ProjectEditor::EditableValue);
-        break;
-      case NativeParamType::Int:
-        item->setData(ProjectEditor::IntField, ProjectEditor::WidgetType);
-        item->setData(stored.toInt(spec.defaultValue.toInt()), ProjectEditor::EditableValue);
-        if (spec.minValue < spec.maxValue) {
-          item->setData(spec.minValue, ProjectEditor::MinValue);
-          item->setData(spec.maxValue, ProjectEditor::MaxValue);
-        }
-        break;
-      case NativeParamType::Float:
-        item->setData(ProjectEditor::FloatField, ProjectEditor::WidgetType);
-        item->setData(SerialStudio::toDouble(stored, SerialStudio::toDouble(spec.defaultValue)),
-                      ProjectEditor::EditableValue);
-        if (spec.minValue < spec.maxValue) {
-          item->setData(spec.minValue, ProjectEditor::MinValue);
-          item->setData(spec.maxValue, ProjectEditor::MaxValue);
-        }
-        break;
-      case NativeParamType::Json: {
-        const auto array = stored.isArray() ? stored.toArray() : spec.defaultValue.toArray();
-        const auto text  = QString::fromUtf8(QJsonDocument(array).toJson(QJsonDocument::Compact));
-        item->setData(ProjectEditor::TextField, ProjectEditor::WidgetType);
-        item->setData(text, ProjectEditor::EditableValue);
-        break;
-      }
-      case NativeParamType::Char:
-      case NativeParamType::String:
-      default:
-        item->setData(ProjectEditor::TextField, ProjectEditor::WidgetType);
-        item->setData(stored.toString(spec.defaultValue.toString()), ProjectEditor::EditableValue);
-        item->setData(spec.defaultValue.toString(), ProjectEditor::PlaceholderValue);
-        break;
-    }
-
-    model->appendRow(item);
-  }
+  for (const auto& spec : specs)
+    model->appendRow(ParameterForm::parameterRow(spec, m_params.value(spec.key)));
 
   auto* previous   = m_parameterModel;
   m_parameterModel = model;

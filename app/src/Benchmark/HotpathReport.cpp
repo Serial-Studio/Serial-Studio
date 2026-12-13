@@ -193,16 +193,20 @@ template<typename PrintFn>
               HotpathBenchmark::kDefaultChannels);
   }
 
-  verdict.allocCounted = native.allocationsPerFrame >= 0.0 && nativeMix.allocationsPerFrame >= 0.0;
+  const HotpathBenchmark::Result& filtered = results[kReportNativeFilters];
+  verdict.allocCounted = native.allocationsPerFrame >= 0.0 && nativeMix.allocationsPerFrame >= 0.0
+                      && filtered.allocationsPerFrame >= 0.0;
   verdict.allocGateOk  = !verdict.allocCounted
-                      || (native.allocationsPerFrame == 0.0 && nativeMix.allocationsPerFrame == 0.0);
+                      || (native.allocationsPerFrame == 0.0 && nativeMix.allocationsPerFrame == 0.0
+                          && filtered.allocationsPerFrame == 0.0);
   if (!verdict.allocGateOk)
-    printData("hotpath: allocation gate FAILED: native(numeric) %s/frame, native(mixed) %s/frame "
-              "(the Native lanes must not allocate per frame)\n",
+    printData("hotpath: allocation gate FAILED: native(numeric) %s/frame, native(mixed) %s/frame, "
+              "native(numeric)+filters %s/frame (the Native lanes must not allocate per frame)\n",
               allocationsText(native).toUtf8().constData(),
-              allocationsText(nativeMix).toUtf8().constData());
+              allocationsText(nativeMix).toUtf8().constData(),
+              allocationsText(filtered).toUtf8().constData());
 
-  if (native.allocTainted || nativeMix.allocTainted)
+  if (native.allocTainted || nativeMix.allocTainted || filtered.allocTainted)
     printData("hotpath: allocation count tainted (a thread ended inside a Native window); "
               "re-run to gate\n");
 

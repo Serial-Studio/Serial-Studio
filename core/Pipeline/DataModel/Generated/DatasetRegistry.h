@@ -233,6 +233,8 @@ inline constexpr DatasetProperty kDatasetProperties[] = {
   {"TransformLanguage", "transformLanguage", "transformLanguage", "Edit Dataset", "dataset", -1,
    PropertyType::Int, PropertyWidget::None, PersistRule::WithProperty, false, false, false,
    false},
+  {"Filter", "filter", "filter", "Edit Dataset", "dataset", -1, PropertyType::String,
+   PropertyWidget::None, PersistRule::WhenNonEmpty, false, false, false, false},
   {"Format", "format", "format", "Edit Dataset", "dataset", kDatasetView_Format,
    PropertyType::Int, PropertyWidget::ComboBox, PersistRule::WhenNonZero, true, false, false,
    false},
@@ -275,7 +277,7 @@ inline constexpr DatasetProperty kDatasetProperties[] = {
 /**
  * @brief Number of declared dataset properties.
  */
-inline constexpr int kDatasetPropertyCount = 53;
+inline constexpr int kDatasetPropertyCount = 54;
 
 /**
  * @brief Returns the property bound to a form-field id, or null when none is.

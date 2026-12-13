@@ -62,6 +62,7 @@ Item {
   property bool isOutput:      nd.modelData.type === "output"
   property bool isAction:      nd.modelData.type === "action"
   property bool isSource:      nd.modelData.type === "source"
+  property bool isFilter:      nd.modelData.type === "filter"
   property bool isDataset:     nd.modelData.type === "dataset"
   property bool isTransform:   nd.modelData.type === "transform"
   property bool isFP:          nd.modelData.type === "frameparser"
@@ -91,14 +92,15 @@ Item {
   }
 
   //
-  // Transform block (its own node, left-click opens editor)
+  // Transform or filter block (its own node, left-click opens the editor)
   //
   NodeTransform {
     zoom: nd.zoom
     active: nd.active
+    filter: nd.isFilter
     anchors.fill: parent
-    visible: nd.isTransform
-    showTooltip: nd.hovered && nd.isTransform
+    visible: nd.isTransform || nd.isFilter
+    showTooltip: nd.hovered && (nd.isTransform || nd.isFilter)
   }
 
   //
@@ -112,7 +114,8 @@ Item {
     anchors.fill: parent
     isSource: nd.isSource
     badgeVisible: nd.isSource || nd.isTable || nd.isControlScript
-    visible: !nd.isPill && !nd.isTransform && !nd.isGroupFolder && !nd.isOutputsFolder
+    visible: !nd.isPill && !nd.isTransform && !nd.isFilter && !nd.isGroupFolder
+             && !nd.isOutputsFolder
   }
 
   //

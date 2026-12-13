@@ -46,6 +46,8 @@ private slots:
   void newCodeAuthors();
   void languageOrParamsChangeAuthors();
   void formatsAndLabelsAreFree();
+  void filterIsProContent();
+  void filterAuthoring();
   void officialBuildNeedsALicenseToConnect();
 };
 
@@ -228,6 +230,66 @@ void TstProContent::formatsAndLabelsAreFree()
   relabelled.labels.push_back({2, QStringLiteral("Error")});
   relabelled.format = 1;
   QVERIFY(!SerialStudio::authorsTransform(labelled, relabelled));
+}
+
+/**
+ * @brief A project whose only Pro content is one filter counts it, apart from transforms and
+ *        tables; a blank id is no filter, and an id this version does not know still counts
+ *        (spec 0133 R11, AC9).
+ */
+void TstProContent::filterIsProContent()
+{
+  DataModel::Group group;
+  for (const auto& id : {QStringLiteral("low_pass"),
+                         QString(),
+                         QStringLiteral("  "),
+                         QStringLiteral("from_a_newer_version")}) {
+    DataModel::Dataset dataset;
+    dataset.filter = id;
+    group.datasets.push_back(dataset);
+  }
+
+  const std::vector<DataModel::Group> groups = {group};
+  const auto summary                         = SerialStudio::proContentSummary(groups, 0);
+  QCOMPARE(summary.filters, 2);
+  QCOMPARE(summary.transforms, 0);
+  QCOMPARE(summary.tables, 0);
+
+  const std::vector<DataModel::Group> transforms = {makeGroup({QStringLiteral("x")})};
+  QCOMPARE(SerialStudio::proContentSummary(transforms, 2).filters, 0);
+}
+
+/**
+ * @brief Setting a filter or changing its id or parameters is authoring; writing it back
+ *        unchanged, clearing it, or editing anything else on a filtered dataset is not.
+ */
+void TstProContent::filterAuthoring()
+{
+  DataModel::Dataset plain;
+  DataModel::Dataset filtered;
+  filtered.filter = QStringLiteral("low_pass");
+  filtered.filterParams.insert(QStringLiteral("cutoff"), 10.0);
+
+  QVERIFY(SerialStudio::authorsFilter(plain, filtered));
+  QVERIFY(!SerialStudio::authorsFilter(filtered, filtered));
+  QVERIFY(!SerialStudio::authorsFilter(filtered, plain));
+  QVERIFY(!SerialStudio::authorsTransform(plain, filtered));
+
+  auto retuned = filtered;
+  retuned.filterParams.insert(QStringLiteral("cutoff"), 25.0);
+  QVERIFY(SerialStudio::authorsFilter(filtered, retuned));
+
+  auto swapped   = filtered;
+  swapped.filter = QStringLiteral("median");
+  QVERIFY(SerialStudio::authorsFilter(filtered, swapped));
+
+  auto retitled  = filtered;
+  retitled.title = QStringLiteral("Pressure");
+  QVERIFY(!SerialStudio::authorsFilter(filtered, retitled));
+
+  auto orphaned = plain;
+  orphaned.filterParams.insert(QStringLiteral("cutoff"), 10.0);
+  QVERIFY(!SerialStudio::authorsFilter(plain, orphaned));
 }
 
 /**

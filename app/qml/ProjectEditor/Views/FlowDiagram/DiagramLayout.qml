@@ -75,6 +75,7 @@ QtObject {
       case "output":         return "out:"   + node.groupId + ":" + node.widgetId
       case "output-panel":   return "opnl:"  + node.groupId
       case "transform":      return "tx:"    + node.groupId + ":" + node.datasetId
+      case "filter":         return "flt:"   + node.groupId + ":" + node.datasetId
       case "action":         return "act:"   + node.actionId
       case "table":          return "tbl:"   + (node.tableName || "")
       case "controlscript":  return "controlscript"
@@ -190,8 +191,17 @@ QtObject {
     // -- folder / group / dataset columns (one column per folder level) -----
     const colFolder = colFP + colW                             // first folder column
     const colGrp    = colFolder + (maxFolderDepth + 1) * colW  // group column
+    // The filter block column exists only while some dataset carries a filter (spec 0133).
+    let anyFilter = false
+    for (const g of groups)
+      for (const d of (g.datasets || []))
+        if (d.hasFilter === true)
+          anyFilter = true
+
+    const blockStep = layout.transW + layout.transGap
     const colTrans  = colGrp + colW                            // transform block column
-    const colChip   = colTrans + layout.transW + layout.transGap  // dataset column
+    const colFilter = colTrans + blockStep                     // filter block column
+    const colChip   = (anyFilter ? colFilter : colTrans) + blockStep  // dataset column
 
     function folderX(depth) {
       return colFolder + depth * colW
@@ -276,21 +286,45 @@ QtObject {
             x1: colGrp + layout.nodeW, y1: cardY + layout.nodeH / 2,
             x2: colTrans,              y2: chipY + layout.chipH / 2
           })
-          newArrows.push({
-            x1: colTrans + layout.transW, y1: chipY + layout.chipH / 2,
-            x2: colChip,                  y2: chipY + layout.chipH / 2
-          })
         } else {
           newArrows.push({
             x1: colGrp + layout.nodeW, y1: cardY + layout.nodeH / 2,
             x2: colTrans,              y2: chipY + layout.chipH / 2,
             noHead: true
           })
-          newArrows.push({
-            x1: colTrans, y1: chipY + layout.chipH / 2,
-            x2: colChip,  y2: chipY + layout.chipH / 2
-          })
         }
+
+        //
+        // Filter block after the transform (spec 0133), then the run into the dataset pill.
+        //
+        let rowX = hasTransform ? colTrans + layout.transW : colTrans
+        if (ds.hasFilter === true) {
+          newArrows.push({
+            x1: rowX,      y1: chipY + layout.chipH / 2,
+            x2: colFilter, y2: chipY + layout.chipH / 2
+          })
+          newNodes.push({
+            type:      "filter",
+            sourceId:  sid,
+            groupId:   grp.groupId,
+            datasetId: ds.datasetId,
+            widgetId:  -1,
+            actionId:  -1,
+            x:         colFilter,
+            y:         chipY,
+            w:         layout.transW,
+            h:         layout.chipH,
+            label:     "",
+            icon:      "",
+            badge:     ""
+          })
+          rowX = colFilter + layout.transW
+        }
+
+        newArrows.push({
+          x1: rowX,    y1: chipY + layout.chipH / 2,
+          x2: colChip, y2: chipY + layout.chipH / 2
+        })
 
         newNodes.push({
           type:         "dataset",

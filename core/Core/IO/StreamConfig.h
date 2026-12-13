@@ -48,7 +48,8 @@ namespace IO {
 
 /**
  * @brief One dataset bound to a stream channel: dashboard identity, channel index, display
- *        reductions to run, and the optional per-dataset transform.
+ *        reductions to run, the optional per-dataset transform and the optional built-in
+ *        filter that runs after it (spec 0133).
  */
 struct StreamChannelConfig {
   int uniqueId          = -1;
@@ -59,6 +60,8 @@ struct StreamChannelConfig {
   int transformLanguage = 0;
   QString transformCode;
   QVariantMap transformParams;
+  QString filter;
+  QVariantMap filterParams;
   QString title;
   QString alias;
   DataModel::ValueDecoderSpec decoder;

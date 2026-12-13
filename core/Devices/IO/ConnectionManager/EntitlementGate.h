@@ -75,7 +75,8 @@ public:
 
 private:
   [[nodiscard]] bool connected() const;
-  [[nodiscard]] bool exceedsAdmitted(int transforms, int tables) const noexcept;
+  [[nodiscard]] bool exceedsAdmitted(const SerialStudio::ProContentSummary& content) const noexcept;
+  void admit(const SerialStudio::ProContentSummary& content) noexcept;
   void endGrownSession(bool raiseIntent);
 
   QObject* m_context;
@@ -87,6 +88,7 @@ private:
   bool m_builtEntitled;
   bool m_rebuildDeferred;
   int m_admittedTables;
+  int m_admittedFilters;
   int m_admittedTransforms;
 };
 

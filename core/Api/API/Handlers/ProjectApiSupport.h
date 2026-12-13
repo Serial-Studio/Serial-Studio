@@ -117,6 +117,7 @@ void appendStaleProjectWarning(QJsonObject& result,
  * @brief The refusal text both transform setters return without an entitlement (spec 0094 R9).
  */
 [[nodiscard]] QString transformsRequirePro();
+[[nodiscard]] QString filtersRequirePro();
 
 /**
  * @brief Refusal text when @p labels is not an array of objects, empty when it is (spec 0108).

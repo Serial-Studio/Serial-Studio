@@ -156,6 +156,12 @@
   "file": "Dataset-Transforms.md"
  },
  {
+  "id": "dataset-filters",
+  "title": "Dataset Filters (Pro)",
+  "section": "Scripting & Data Logic",
+  "file": "Dataset-Filters.md"
+ },
+ {
   "id": "data-tables",
   "title": "Variables (Pro)",
   "section": "Scripting & Data Logic",

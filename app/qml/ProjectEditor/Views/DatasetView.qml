@@ -301,6 +301,20 @@ Widgets.Pane {
               ToolTip.text: qsTr("Calibrate, filter, or convert the value with a short formula or "
                                  + "script.")
             }
+
+            Widgets.ToolbarButton {
+              iconSize: 24
+              toolbarButton: false
+              text: qsTr("Filter")
+              enabled: Cpp_CommercialBuild
+              objectName: "datasetView.filter"
+              Layout.alignment: Qt.AlignVCenter
+              onClicked: Cpp_JSON_ProjectEditor.openFilterEditorForSelection()
+              icon.source: Cpp_Misc_IconRegistry.icon("editor", "filter", 24)
+              ToolTip.text: qsTr("Smooth the value or remove noise with a built-in filter, such "
+                                 + "as a low-pass, a median or a Kalman filter. Runs after the "
+                                 + "transform.")
+            }
           }
 
           //

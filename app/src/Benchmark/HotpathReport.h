@@ -31,7 +31,7 @@ namespace Benchmark {
 
 /**
  * @brief Named rows: gated parser tiers, floor-gated lua exporter/dashboard rows, ungated
- *        dashboard(off).
+ *        dashboard(off), and the Native lane with a built-in filter on every channel (spec 0133).
  */
 enum ReportIndex {
   kReportData,
@@ -44,6 +44,7 @@ enum ReportIndex {
   kReportLuaX,
   kReportLuaD,
   kReportLuaDoff,
+  kReportNativeFilters,
   kReportCount
 };
 
@@ -56,7 +57,8 @@ static constexpr const char* kReportTags[kReportCount] = {"data-pipeline",
                                                           "js(mixed)",
                                                           "lua+exporters",
                                                           "lua+dashboard",
-                                                          "lua+dashboard(off)"};
+                                                          "lua+dashboard(off)",
+                                                          "native(numeric)+filters"};
 
 /**
  * @brief One ungated coverage row: an engine x {numeric,mixed} x {exporters,dashboard}

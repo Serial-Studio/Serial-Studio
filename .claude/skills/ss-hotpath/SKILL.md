@@ -127,7 +127,7 @@ It loads a project via `ProjectModel::loadFromJsonDocument` and drives the real 
 `FrameReader` extraction → `FrameBuilder` → frame parser → per-dataset transforms. The exit
 code (the release gate) fails if any gated tier misses.
 
-**Nine gated runs**, all tiered off `--min-fps` (so a `--min-fps 1` PGO training run stays
+**Ten gated runs**, all tiered off `--min-fps` (so a `--min-fps 1` PGO training run stays
 effectively ungated). The seven parser gates disable the parse-budget guard (the spec-0051
 fair-share governor, which a 100%-duty benchmark would engage) and run no exporters/dashboard, so
 they measure pure parse capacity; the two Lua reference floors run with consumers on and
@@ -139,6 +139,7 @@ exist to catch a consumer-path collapse, not to measure parsing:
 | native(numeric) | 4x | 1.024 MHz |
 | native(mixed) | 2x | 512 kHz |
 | lua(numeric) | 1x | 256 kHz |
+| native(numeric)+filters (a low-pass on every dataset; commercial builds, spec 0133) | 1x | 256 kHz |
 | js(numeric), lua(mixed) | 0.5x | 128 kHz |
 | js(mixed) | 0.25x | 64 kHz |
 | lua+exporters, lua+dashboard (floors) | 0.5x | 128 kHz |

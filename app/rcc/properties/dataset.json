@@ -605,6 +605,16 @@
       "signature": "void DataModel::writeDatasetTransformParams(QJsonObject& obj, const Dataset& d)",
       "origin": "Frame.cpp"
     },
+    "readFilterParams": {
+      "kind": "subEntity",
+      "signature": "void DataModel::readDatasetFilterParams(Dataset& d, const QJsonObject& obj)",
+      "origin": "Frame.cpp (spec 0133)"
+    },
+    "writeFilterParams": {
+      "kind": "subEntity",
+      "signature": "void DataModel::writeDatasetFilterParams(QJsonObject& obj, const Dataset& d)",
+      "origin": "Frame.cpp (spec 0133)"
+    },
     "readLabels": {
       "kind": "subEntity",
       "signature": "void DataModel::readDatasetLabels(Dataset& d, const QJsonObject& obj)",
@@ -624,6 +634,7 @@
     "readAlarmBands",
     "readFrequencyMarkers",
     "readTransformParams",
+    "readFilterParams",
     "readLabels",
     "normalizeRanges"
   ],
@@ -2001,6 +2012,28 @@
       }
     },
     {
+      "id": "Filter",
+      "wire": {
+        "exclude": "A filter is project content, like a transform; a declaration never carries one (spec 0133)."
+      },
+      "field": "filter",
+      "jsonKey": "Filter",
+      "type": "string",
+      "default": "",
+      "scope": "document",
+      "apiDescription": "Id of the built-in filter applied after the transform; empty for none",
+      "persist": "whenNonEmpty",
+      "undo": {
+        "label": "Edit Dataset",
+        "coalesce": false
+      },
+      "api": {
+        "expose": true,
+        "name": "filter"
+      },
+      "notes": "Edited through the filter dialog, not a form row (spec 0133). An id this version does not know still loads; the Problem Center reports it."
+    },
+    {
       "id": "Format",
       "wire": {
         "include": true
@@ -2401,6 +2434,13 @@
       "reason": "Monotonic GUI receipt time for instrument freshness; never serialized."
     },
     {
+      "field": "filterSlot",
+      "type": "int",
+      "persist": "never",
+      "default": -1,
+      "reason": "Index of this dataset's filter in the frame builder's bank (spec 0133), stamped when the bank is built; -1 means no filter runs."
+    },
+    {
       "field": "value",
       "type": "string",
       "jsonKey": "Value",
@@ -2522,6 +2562,18 @@
       "writeHook": "writeTransformParams",
       "apiName": "transformParams",
       "notes": "Named scalar parameters (number | string | bool) the dataset transform reads as `params` (spec 0083); nested values are dropped by the reader."
+    },
+    {
+      "field": "filterParams",
+      "wire": {
+        "exclude": "Parameters of a filter, which never rides the wire."
+      },
+      "jsonKey": "FilterParams",
+      "shape": "map",
+      "readHook": "readFilterParams",
+      "writeHook": "writeFilterParams",
+      "apiName": "filterParams",
+      "notes": "Numeric parameters of the built-in filter (spec 0133); written only while a filter is set, and a value that is not a number is dropped by the reader."
     },
     {
       "field": "labels",

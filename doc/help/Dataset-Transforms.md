@@ -668,6 +668,8 @@ The Transform Editor includes 34 ready-to-use templates for Lua and JavaScript. 
 
 ### Smoothing filters
 
+These templates are scripts whose smoothing is set per sample. For a filter tuned in hertz or seconds that follows the device's sample rate, with no code, see [Dataset Filters](Dataset-Filters.md).
+
 | Template                         | Description |
 |----------------------------------|-------------|
 | Moving Average                   | Averages the last N samples via a circular buffer. |
@@ -743,6 +745,7 @@ The Transform Editor includes 34 ready-to-use templates for Lua and JavaScript. 
 
 - [SDK Reference](SerialStudio-SDK.md): the full helper surface a transform can call (`tableGet`/`tableSet`, `deviceWrite`, `actionFire`, notifications, protocol encoders).
 - [Frame Parser Scripting](Frame-Parser.md): the `parse(frame)` function that feeds values to transforms.
+- [Dataset Filters](Dataset-Filters.md): built-in filters that run on the value after its transform.
 - [Variables](Variables.md): shared constants and computed variables available to every transform.
 - [Data Flow](Data-Flow.md): how data moves from device through parsing, transforms, and into the dashboard.
 - [Project Editor](Project-Editor.md): where you configure datasets, transforms, and tables.

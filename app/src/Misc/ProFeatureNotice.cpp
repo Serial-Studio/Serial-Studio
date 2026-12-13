@@ -54,21 +54,31 @@ QString Misc::ProFeatureNotice::contentDetail(const QString& featureId)
 
   const auto& project = DataModel::pipelineModules().projectModel;
   const auto summary  = SerialStudio::proContentSummary(project.groups(), project.tableCount());
-  if (summary.transforms <= 0 && summary.tables <= 0)
+  QStringList parts;
+  if (summary.transforms > 0)
+    parts.append(QObject::tr("%n dataset transform(s)", "", summary.transforms));
+
+  if (summary.filters > 0)
+    parts.append(QObject::tr("%n dataset filter(s)", "", summary.filters));
+
+  if (summary.tables > 0)
+    parts.append(QObject::tr("%n Variables table(s)", "", summary.tables));
+
+  if (parts.isEmpty())
     return QString();
 
-  const QString transforms = QObject::tr("%n dataset transform(s)", "", summary.transforms);
-  const QString tables     = QObject::tr("%n Variables table(s)", "", summary.tables);
-
   QString uses;
-  if (summary.transforms > 0 && summary.tables > 0)
-    uses = QObject::tr("This project uses %1 and %2.").arg(transforms, tables);
+  if (parts.size() == 3)
+    uses = QObject::tr("This project uses %1, %2 and %3.").arg(parts[0], parts[1], parts[2]);
+  else if (parts.size() == 2)
+    uses = QObject::tr("This project uses %1 and %2.").arg(parts[0], parts[1]);
   else
-    uses = QObject::tr("This project uses %1.").arg(summary.transforms > 0 ? transforms : tables);
+    uses = QObject::tr("This project uses %1.").arg(parts[0]);
 
   return QStringLiteral("\n\n") + uses + QStringLiteral(" ")
        + QObject::tr("A project with this content needs Serial Studio Pro to connect. To use it "
-                     "for free, remove the transforms and the tables from the project.");
+                     "for free, remove the transforms, the filters and the tables from the "
+                     "project.");
 }
 
 //--------------------------------------------------------------------------------------------------

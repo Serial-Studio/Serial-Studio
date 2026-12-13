@@ -15,13 +15,13 @@ The **Free** column in the tables below is what a GPL build contains. The offici
 
 ## Quick summary
 
-**Free:** Serial/UART, TCP, UDP, WebSocket, HTTP and Bluetooth LE; the widgets the table marks free (plots, gauges, compass, data grid, LED panel, terminal and more; GPS Map with its base layer only); the Project Editor without DBC import, dataset transforms, Variables or custom workspaces; CSV export and playback; the API Server.
+**Free:** Serial/UART, TCP, UDP, WebSocket, HTTP and Bluetooth LE; the widgets the table marks free (plots, gauges, compass, data grid, LED panel, terminal and more; GPS Map with its base layer only); the Project Editor without DBC import, dataset transforms, dataset filters, Variables or custom workspaces; CSV export and playback; the API Server.
 
 **Pro adds:**
 
 - Industrial and network protocols: MQTT, Modbus, CAN, OPC UA, S7, EtherNet/IP, IEC 104, audio, Raw USB, HID, Process I/O, and multi-device projects.
 - More widgets: 3D Plot, Waterfall, Image View, Canvas, output controls, extra GPS map layers.
-- Scripted data processing: dataset transforms, Variables, custom workspaces, DBC import.
+- Data processing: dataset transforms, dataset filters, Variables, custom workspaces, DBC import.
 - Recording and export: MDF4, Historian, InfluxDB, MQTT Publisher, console log export, WAV recording.
 - Tools and support: file transfers, AI Assistant, Notification Log, operator deployments, email support.
 
@@ -230,9 +230,9 @@ See [Devices - Multi-device mode](Devices.md#multi-device-mode)
 
 Three authoring features of the Project Editor (Pro). A [dataset transform](Dataset-Transforms.md) is a per-dataset JavaScript or Lua function that converts the raw parsed value before it reaches the dashboard. [Variables](Variables.md) are named values, grouped in tables, that transforms read and write. Custom workspaces replace the automatic dashboard tabs with ones the project defines.
 
-A project that contains a dataset transform or a Variables table needs a license or an active trial to connect, whatever created it. Right-click a dataset and choose **Remove Transform**, or delete the table, and the project connects free. The prompt shown at Connect lists how many transforms and tables the project has.
+A project that contains a dataset transform, a [dataset filter](Dataset-Filters.md) or a Variables table needs a license or an active trial to connect, whatever created it. Right-click a dataset and choose **Remove Transform**, set its filter to **No Filter**, or delete the table, and the project connects free. The prompt shown at Connect lists how many transforms, filters and tables the project has.
 
-Opening the transform editor, creating, duplicating, or importing a table, adding a variable, and switching a project to custom workspaces also each need a license or an active trial. Bringing transforms back while connected without a license, by opening such a project, undoing the removal or switching to project mode, ends the session with the same prompt. A session already running when a license or trial ended keeps running until you disconnect. CSV playback is not affected, because playback never runs a transform.
+Opening the transform editor, applying a dataset filter, creating, duplicating, or importing a table, adding a variable, and switching a project to custom workspaces also each need a license or an active trial. Bringing transforms back while connected without a license, by opening such a project, undoing the removal or switching to project mode, ends the session with the same prompt. A session already running when a license or trial ended keeps running until you disconnect. CSV playback is not affected, because playback never runs a transform.
 
 ### Notification Log
 

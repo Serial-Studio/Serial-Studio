@@ -25,7 +25,7 @@
 #include <QtTranslation>
 
 // clang-format off
-[[maybe_unused]] static constexpr std::array<const char*, 355> kCommandStrings = {{
+[[maybe_unused]] static constexpr std::array<const char*, 357> kCommandStrings = {{
   QT_TRANSLATE_NOOP("Commands", "3D Plot"),
   QT_TRANSLATE_NOOP("Commands", "AI Assistant"),
   QT_TRANSLATE_NOOP("Commands", "AI Wiki & Chat"),
@@ -185,6 +185,7 @@
   QT_TRANSLATE_NOOP("Commands", "Edit Alarm Bands"),
   QT_TRANSLATE_NOOP("Commands", "Edit Canvas Code"),
   QT_TRANSLATE_NOOP("Commands", "Edit Control Loop"),
+  QT_TRANSLATE_NOOP("Commands", "Edit Filter"),
   QT_TRANSLATE_NOOP("Commands", "Edit Frame Parser"),
   QT_TRANSLATE_NOOP("Commands", "Edit Frequency Markers"),
   QT_TRANSLATE_NOOP("Commands", "Edit Transform Code"),
@@ -355,6 +356,7 @@
   QT_TRANSLATE_NOOP("Commands", "Silence Alarms"),
   QT_TRANSLATE_NOOP("Commands", "Silence every alarm and event sound"),
   QT_TRANSLATE_NOOP("Commands", "Slider"),
+  QT_TRANSLATE_NOOP("Commands", "Smooth or clean up this dataset's value with a built-in filter"),
   QT_TRANSLATE_NOOP("Commands", "Start Menu"),
   QT_TRANSLATE_NOOP("Commands", "Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds"),
   QT_TRANSLATE_NOOP("Commands", "Stopwatch"),

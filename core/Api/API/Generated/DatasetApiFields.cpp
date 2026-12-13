@@ -133,6 +133,10 @@ static QString applyDatasetStringFields2(DataModel::Dataset& d,
   if (!key_transform_code.isEmpty())
     d.transformCode = params.value(key_transform_code).toString();
 
+  const auto key_filter = takeDatasetField(params, consumed, {Keys::Filter});
+  if (!key_filter.isEmpty())
+    d.filter = params.value(key_filter).toString();
+
   const auto key_labels_default = takeDatasetField(params, consumed, {Keys::LabelsDefault});
   if (!key_labels_default.isEmpty())
     d.labelsDefault = params.value(key_labels_default).toString().simplified();
@@ -543,6 +547,13 @@ static void applyDatasetSubEntityFields(DataModel::Dataset& d,
     readDatasetTransformParams(d, nested);
   }
 
+  const auto key_filter_params = takeDatasetField(params, consumed, {Keys::FilterParams});
+  if (!key_filter_params.isEmpty()) {
+    QJsonObject nested;
+    nested.insert(Keys::FilterParams, params.value(key_filter_params));
+    readDatasetFilterParams(d, nested);
+  }
+
   const auto key_labels = takeDatasetField(params, consumed, {Keys::Labels});
   if (!key_labels.isEmpty()) {
     QJsonObject nested;
@@ -857,6 +868,11 @@ static void datasetSchemaPart4(QJsonObject& props)
                                      "Transform script language: -1 inherit, 0 JavaScript, 1 Lua, "
                                      "3 Expression",
                                      QJsonArray()));
+  props.insert(Keys::Filter,
+               datasetSchemaProperty("string",
+                                     "Id of the built-in filter applied after the transform; "
+                                     "empty for none",
+                                     QJsonArray()));
   props.insert(Keys::Format,
                datasetSchemaProperty("integer",
                                      "Decodes the raw number before any transform: as fixed "
@@ -895,11 +911,6 @@ static void datasetSchemaPart4(QJsonObject& props)
                datasetSchemaProperty("number",
                                      "Added to the value after it is multiplied by the scale.",
                                      QJsonArray()));
-  props.insert(Keys::LabelsDefault,
-               datasetSchemaProperty("string",
-                                     "Text shown for a value no label row matches; empty shows "
-                                     "the number",
-                                     QJsonArray()));
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -909,6 +920,11 @@ static void datasetSchemaPart4(QJsonObject& props)
  */
 static void datasetSchemaPart5(QJsonObject& props)
 {
+  props.insert(Keys::LabelsDefault,
+               datasetSchemaProperty("string",
+                                     "Text shown for a value no label row matches; empty shows "
+                                     "the number",
+                                     QJsonArray()));
   props.insert(Keys::SourceId,
                datasetSchemaProperty("integer",
                                      "Source (device) this dataset belongs to",

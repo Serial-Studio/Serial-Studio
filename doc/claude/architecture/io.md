@@ -72,7 +72,7 @@ legacy CSV text path, so the branch inside `Audio::processInputBuffer` is delibe
 
 ## Opening a Link — One Synchronous Call, Several Async Dials Behind It
 
-**Contract (moved verbatim from CLAUDE.md, 2026-11-04):** A project with transforms or user tables refuses to CONNECT unlicensed (`IO::EntitlementGate`, rule in `SerialStudio::proContentSummary`), and a live unlicensed session ends when its content grows past what its connect admitted; it never runs with the math switched off, because uncalibrated values on a dashboard are worse than a refusal. A new authoring path (API command, importer, generator) needs the license refusal too, and removal paths stay ungated on purpose. Playback is not gated: replay never runs a transform.
+**Contract (moved verbatim from CLAUDE.md, 2026-11-04):** A project with transforms, dataset filters (spec 0133) or user tables refuses to CONNECT unlicensed (`IO::EntitlementGate`, rule in `SerialStudio::proContentSummary`), and a live unlicensed session ends when its content grows past what its connect admitted; it never runs with the math switched off, because uncalibrated values on a dashboard are worse than a refusal. A new authoring path (API command, importer, generator) needs the license refusal too, and removal paths stay ungated on purpose. Playback is not gated: replay never runs a transform or a filter.
 
 `DeviceManager::open(mode)` attaches to the pipeline if it is not attached yet
 (`attachToPipeline(m_frameConfig)`; `PipelineHost` creates the reader) and then calls
@@ -92,7 +92,7 @@ namesake of a removed 0034 hook, but a different, much smaller thing (see below)
 - **A connect the licensing state does not cover is refused first of all (specs 0092, 0094,
   0128).** `IO::EntitlementGate::refuseConnect()` runs at the top of `connectDevice()`, before
   `beginRequest()`, and names one of three reasons from `DeviceTableQuery::connectRefusal()`: a
-  gated bus, a multi-source project, or Pro content (a dataset with non-blank transform code or
+  gated bus, a multi-source project, or Pro content (a dataset with non-blank transform code or a filter, or
   a user table, counted by `SerialStudio::proContentSummary` over the project snapshot). It
   raises the Pro intent with the connect as its retry. The content reason applies in GPL builds
   too; the other two are commercial-only. A commercial build with no entitlement adds a fourth,

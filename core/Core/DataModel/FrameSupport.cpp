@@ -167,18 +167,22 @@ static bool hasCode(const QString& code)
 
 /**
  * @brief Summarizes the content that needs an entitlement to run: datasets with non-blank
- *        transform code, plus the user tables the caller counted.
+ *        transform code, datasets with a filter id (known to this version or not), plus the
+ *        user tables the caller counted.
  */
 SerialStudio::ProContentSummary SerialStudio::proContentSummary(
   const std::vector<DataModel::Group>& g, const int tableCount)
 {
+  int filters    = 0;
   int transforms = 0;
-  for (const auto& group : g)
-    for (const auto& dataset : group.datasets)
-      if (hasCode(dataset.transformCode))
-        ++transforms;
+  for (const auto& group : g) {
+    for (const auto& dataset : group.datasets) {
+      transforms += hasCode(dataset.transformCode) ? 1 : 0;
+      filters    += hasCode(dataset.filter) ? 1 : 0;
+    }
+  }
 
-  return {transforms, qMax(0, tableCount)};
+  return {transforms, qMax(0, tableCount), filters};
 }
 
 /**
@@ -194,6 +198,18 @@ bool SerialStudio::authorsTransform(const DataModel::Dataset& before,
   return after.transformCode != before.transformCode
       || after.transformLanguage != before.transformLanguage
       || after.transformParams != before.transformParams;
+}
+
+/**
+ * @brief Whether replacing @p before with @p after writes a filter: a non-blank id that differs
+ *        from what was there in id or parameters. Clearing never counts (spec 0133 R11).
+ */
+bool SerialStudio::authorsFilter(const DataModel::Dataset& before, const DataModel::Dataset& after)
+{
+  if (!hasCode(after.filter))
+    return false;
+
+  return after.filter != before.filter || after.filterParams != before.filterParams;
 }
 
 //--------------------------------------------------------------------------------------------------

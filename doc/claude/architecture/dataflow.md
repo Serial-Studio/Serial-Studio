@@ -220,6 +220,39 @@ NOT here: they are presentation, resolved on the GUI thread by `DataModel::Value
 block, export or Historian row ever carries a label. Benchmark row `native(numeric, decoded)` is
 ungated and prints the decoder's cost beside `native(numeric)`.
 
+### Built-In Dataset Filters (spec 0133)
+
+A dataset's `filter` (a catalog id) and `filterParams` (numbers only) name a compiled filter from
+`core/Pipeline/DataModel/Filters/`: 17 `FilterDescriptor` rows (`datasetFilters()`), each making an
+`IDatasetFilter` whose state is sized once. The bodies sit under `#ifdef BUILD_COMMERCIAL`; a GPL
+build has an empty catalog. `FilterChannel` wraps one filter with a `RateEstimator` (quarter-second
+windows of at least eight samples; a retune after four windows more than 5 % off), passes a
+non-finite input through and passes everything through until a rate-tuned filter knows its rate.
+
+- **Frame lane:** `DatasetFilterBank` is a `FrameBuilder` sub-object. `build()` runs in
+  `applyProjectSnapshot` BEFORE `invalidateFramePool()` and stamps the runtime field
+  `Dataset::filterSlot` on the template frame, which is what every pooled slot and source frame is
+  copied from; a slot stamped later would never reach them. The value tails call
+  `m_filters.filter(dataset, timestampMs)` after the transform, behind one `filterSlot >= 0`
+  compare, and the number is re-rendered in place with `render_number_in_place`: no allocation,
+  no lock. The final-value replay skips it, so playback never runs a filter.
+- **Reprocess passes** (`reprocessDatasetValues`) call `refilter()`: a channel-fed dataset takes
+  the value its filter last produced and is NOT stepped again; a computed dataset's recomputed
+  value is a new sample and steps. Stepping a channel-fed filter there would feed it one sample
+  several times a frame.
+- **Stream lane:** `StreamChannelConfig` carries `filter`/`filterParams`; `StreamProcessor` builds
+  the channel in its constructor, tunes it once from the block's rate and steps the scratch
+  samples after the transform and the timeout fallback.
+- **Lifetime:** `onConnectedChanged` resets the bank; a project edit rebuilds it.
+- **Entitlement:** a filter is Pro content in `SerialStudio::proContentSummary`, so the connect
+  gate refuses it; nothing on the pipeline checks a licence.
+- **Diagnostics are pulled:** the `script.filter` checker reads the project on the GUI thread and
+  pulls `FrameBuilder::filterBank().problems()` through `invokeOnBuilderThreadBlocking` at 1 Hz;
+  the stream lane exposes `StreamProcessor::filterFailureCount()`.
+
+Benchmark row `native(numeric)+filters` (a second-order low-pass on every dataset) is gated at
+`min-fps` in a commercial build and joins the allocation gate.
+
 ### The Session Boundary (spec 0075 A2)
 
 Recording sinks close on **`FrameBuilder::sessionBoundary(bool connected, bool paused)`**, not on
@@ -504,13 +537,13 @@ a debounced settle pass replays the exact trailing window through `replayChannel
 256 kHz is a CI gate, not a slogan. `--benchmark-hotpath` (`Benchmark::HotpathBenchmark`) drives the
 real parse pipeline in-process — `FrameReader` extraction → `FrameBuilder` → frame parser →
 per-dataset transforms → Dashboard — against a project loaded programmatically via
-`ProjectModel::loadFromJsonDocument`. **Nine runs are gated**, all tiered off `--min-fps` (default
+`ProjectModel::loadFromJsonDocument`. **Ten runs are gated**, all tiered off `--min-fps` (default
 256000) so a `--min-fps 1` PGO training run stays effectively ungated: **data-pipeline** at 4x
 (1.024 MHz; `runDataPipeline` — `FrameReader` extraction only, no parse; `HOTPATH_DATA_FPS`),
 **Native numeric** at 4x (1.024 MHz; Built-In `delimited` template,
 `HOTPATH_NATIVE_FPS`), **Native mixed** at 2x (512 kHz),
 **Lua numeric** at `min-fps` (256 kHz), **JS numeric** at half (128 kHz), **Lua mixed**
-(numeric + string columns) at half (128 kHz), **JS mixed** at a quarter (64 kHz), and two
+(numeric + string columns) at half (128 kHz), **JS mixed** at a quarter (64 kHz), **`native(numeric)+filters`** at `min-fps` (commercial builds; spec 0133), and two
 **consumer-path floors** at half: **`lua+exporters`** and **`lua+dashboard`**. The seven parser
 tiers disable the `FrameBuilder` parse-budget guard (the spec-0051 fair-share governor, which a
 100%-duty benchmark would engage) via `setParseBudgetEnabled(false)` and run **no** exporters or

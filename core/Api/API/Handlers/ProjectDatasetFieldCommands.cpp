@@ -33,6 +33,7 @@
 #include "Core/DataModel/FrameSupport.h"
 #include "Core/License.h"
 #include "Core/SerialStudio.h"
+#include "DataModel/Filters/FilterRegistry.h"
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
 
@@ -58,6 +59,7 @@ void API::Handlers::ProjectDatasetFieldCommands::registerCommands()
   registerAlarmCommands();
   registerMarkerCommands();
   registerLabelCommands();
+  registerFilterCommands();
 }
 
 /**
@@ -375,6 +377,83 @@ void API::Handlers::ProjectDatasetFieldCommands::registerMarkerCommands()
   return nullptr;
 }
 
+/**
+ * @brief Register the built-in dataset filter commands (spec 0133): catalog, schema, get, set.
+ */
+void API::Handlers::ProjectDatasetFieldCommands::registerFilterCommands()
+{
+  auto& registry = m_registry;
+
+  registry.registerCommand(
+    QStringLiteral("project.dataset.listFilters"),
+    QStringLiteral("List the built-in dataset filters. Returns {filters: [{id, name, "
+                   "description, family, needsRate}], count}. A filter runs on a dataset's "
+                   "value after its transform, in compiled code, so the dashboard, alarms and "
+                   "exports see the filtered value. family is one of smoothing, frequency, "
+                   "estimation or control; needsRate marks filters tuned in hertz or seconds, "
+                   "which "
+                   "wait for the sample rate to be measured before they start. Inspect one "
+                   "with project.dataset.getFilterSchema, apply it with "
+                   "project.dataset.setFilter. The list is empty in a build without the Pro "
+                   "modules."),
+    emptySchema(),
+    &datasetListFilters);
+
+  registry.registerCommand(
+    QStringLiteral("project.dataset.getFilterSchema"),
+    QStringLiteral("Get the parameter schema of a built-in dataset filter. Returns {id, name, "
+                   "description, family, params: [{key, type, label, description, default, "
+                   "min?, max?}]}. Every parameter is a number (type int or float)."),
+    makeSchema({
+      {QStringLiteral("filter"),
+       QStringLiteral("string"),
+       QStringLiteral("Filter id from project.dataset.listFilters")}
+  }),
+    &datasetGetFilterSchema);
+
+  registry.registerCommand(
+    QStringLiteral("project.dataset.getFilter"),
+    QStringLiteral(
+      "Get a dataset's built-in filter. Returns {groupId, datasetId, filter, "
+      "filterParams}; filter is an empty string and filterParams an empty object when the "
+      "dataset has none."),
+    makeSchema({
+      {  QString(Keys::GroupId),QStringLiteral("integer"),QStringLiteral("Owning group id")                  },
+      {QString(Keys::DatasetId),
+       QStringLiteral("integer"),
+       QStringLiteral("Dataset id within the group")}
+  }),
+    &datasetGetFilter);
+
+  registry.registerCommand(
+    QStringLiteral("project.dataset.setFilter"),
+    QStringLiteral(
+      "Set, change or remove a dataset's built-in filter. filter is an id from "
+      "project.dataset.listFilters; pass an empty string to remove the filter. "
+      "filterParams holds the numeric parameters from project.dataset.getFilterSchema; "
+      "a parameter left out takes its default, an unknown or non-numeric one is "
+      "refused, and so is a combination the filter rejects (the error says why). "
+      "Frequencies are in hertz and must stay below half the sample rate the "
+      "value arrives at. Setting or changing a filter needs a Pro license or an "
+      "active trial; removing one never does. Returns {groupId, datasetId, "
+      "filter, filterParams, updated}."),
+    makeSchema(
+      {
+        {  QString(Keys::GroupId),QStringLiteral("integer"),QStringLiteral("Owning group id")                           },
+        {QString(Keys::DatasetId),
+         QStringLiteral("integer"),
+         QStringLiteral("Dataset id within the group")           },
+        {   QString(Keys::Filter),
+         QStringLiteral("string"),
+         QStringLiteral("Filter id, or an empty string for none")}
+  },
+      {{QString(Keys::FilterParams),
+        QStringLiteral("object"),
+        QStringLiteral("Numeric parameters keyed by the schema's key; omitted keys take their "
+                       "defaults")}}),
+    &datasetSetFilter);
+}
+
 //--------------------------------------------------------------------------------------------------
 // Dataset field setters (v3.3)
 //--------------------------------------------------------------------------------------------------
@@ -507,6 +586,164 @@ API::CommandResponse API::Handlers::ProjectDatasetFieldCommands::datasetSetTrans
                      "virtual=true via project.dataset.update{virtual:true} "
                      "or the dataset will read empty channel data.");
 
+  return CommandResponse::makeSuccess(id, result);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Built-in dataset filters (spec 0133)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Lists the built-in filter catalog.
+ */
+API::CommandResponse API::Handlers::ProjectDatasetFieldCommands::datasetListFilters(
+  const QString& id, const QJsonObject& params)
+{
+  Q_UNUSED(params)
+
+  const auto filters = DataModel::datasetFilterCatalog();
+
+  QJsonObject result;
+  result[QStringLiteral("filters")] = filters;
+  result[QStringLiteral("count")]   = filters.size();
+  return CommandResponse::makeSuccess(id, result);
+}
+
+/**
+ * @brief Returns one filter's parameter schema.
+ */
+API::CommandResponse API::Handlers::ProjectDatasetFieldCommands::datasetGetFilterSchema(
+  const QString& id, const QJsonObject& params)
+{
+  if (!params.contains(Keys::Filter))
+    return CommandResponse::makeMissingParam(id, "filter");
+
+  const QString filter = params.value(Keys::Filter).toString();
+  const auto schema    = DataModel::datasetFilterSchema(filter);
+  if (schema.isEmpty())
+    return CommandResponse::makeError(
+      id,
+      ErrorCode::InvalidParam,
+      QStringLiteral("Unknown filter: \"%1\" (see project.dataset.listFilters)").arg(filter));
+
+  return CommandResponse::makeSuccess(id, schema);
+}
+
+/**
+ * @brief Returns the dataset's filter id and its stored parameters.
+ */
+API::CommandResponse API::Handlers::ProjectDatasetFieldCommands::datasetGetFilter(
+  const QString& id, const QJsonObject& params)
+{
+  const QStringList required{QString(Keys::GroupId), QString(Keys::DatasetId)};
+  for (const auto& key : required)
+    if (!params.contains(key))
+      return CommandResponse::makeError(
+        id, ErrorCode::MissingParam, QStringLiteral("Missing required parameter: %1").arg(key));
+
+  QString error;
+  const auto* dataset = labelTarget(params, error);
+  if (!dataset)
+    return CommandResponse::makeError(id, ErrorCode::InvalidParam, error);
+
+  QJsonObject result;
+  result[Keys::GroupId]      = params.value(Keys::GroupId).toInt();
+  result[Keys::DatasetId]    = params.value(Keys::DatasetId).toInt();
+  result[Keys::Filter]       = dataset->filter;
+  result[Keys::FilterParams] = QJsonObject::fromVariantMap(dataset->filterParams);
+  return CommandResponse::makeSuccess(id, result);
+}
+
+/**
+ * @brief Completes the parameters a caller sent for @p filter with the schema defaults; false
+ *        with @p error set for an unknown filter, an unknown key or a value that is not a number.
+ */
+[[nodiscard]] static bool resolveFilterParams(const QString& filter,
+                                              const QJsonObject& sent,
+                                              QJsonObject& out,
+                                              QString& error)
+{
+  const auto* descriptor = DataModel::datasetFilterById(filter);
+  if (!descriptor) {
+    error = QStringLiteral("Unknown filter: \"%1\" (see project.dataset.listFilters)").arg(filter);
+    return false;
+  }
+
+  out = DataModel::datasetFilterDefaults(*descriptor);
+  for (auto it = sent.constBegin(); it != sent.constEnd(); ++it) {
+    if (!out.contains(it.key())) {
+      error = QStringLiteral("Filter \"%1\" has no parameter \"%2\" (see "
+                             "project.dataset.getFilterSchema)")
+                .arg(filter, it.key());
+      return false;
+    }
+
+    if (!it.value().isDouble()) {
+      error = QStringLiteral("Parameter \"%1\" must be a number").arg(it.key());
+      return false;
+    }
+
+    out.insert(it.key(), it.value());
+  }
+
+  return true;
+}
+
+/**
+ * @brief Sets, changes or clears the dataset's filter. Authoring one needs an entitlement
+ *        (spec 0133 R11); clearing never does. A filter the pipeline would refuse is refused here
+ *        with the same text, so the project never stores one that cannot be built.
+ */
+API::CommandResponse API::Handlers::ProjectDatasetFieldCommands::datasetSetFilter(
+  const QString& id, const QJsonObject& params)
+{
+  const QStringList required{
+    QString(Keys::GroupId), QString(Keys::DatasetId), QString(Keys::Filter)};
+  for (const auto& key : required)
+    if (!params.contains(key))
+      return CommandResponse::makeError(
+        id, ErrorCode::MissingParam, QStringLiteral("Missing required parameter: %1").arg(key));
+
+  const auto sentParams = params.value(Keys::FilterParams);
+  if (!params.value(Keys::Filter).isString())
+    return CommandResponse::makeError(
+      id, ErrorCode::InvalidParam, QStringLiteral("filter must be a string"));
+
+  if (!sentParams.isUndefined() && !sentParams.isObject())
+    return CommandResponse::makeError(
+      id, ErrorCode::InvalidParam, QStringLiteral("filterParams must be an object"));
+
+  const int groupId   = params.value(Keys::GroupId).toInt();
+  const int datasetId = params.value(Keys::DatasetId).toInt();
+  const auto filter   = params.value(Keys::Filter).toString().trimmed();
+
+  QString error;
+  const auto* dataset = labelTarget(params, error);
+  if (!dataset)
+    return CommandResponse::makeError(id, ErrorCode::InvalidParam, error);
+
+  QJsonObject resolved;
+  const auto sent = sentParams.toObject();
+  if (!filter.isEmpty() && !resolveFilterParams(filter, sent, resolved, error))
+    return CommandResponse::makeError(id, ErrorCode::InvalidParam, error);
+
+  if (!filter.isEmpty() && !DataModel::makeFilterChannel(filter, resolved, error))
+    return CommandResponse::makeError(id, ErrorCode::InvalidParam, error);
+
+  DataModel::Dataset updated = *dataset;
+  updated.filter             = filter;
+  updated.filterParams       = resolved.toVariantMap();
+  if (SerialStudio::authorsFilter(*dataset, updated) && !Core::License::activated())
+    return CommandResponse::makeError(id, ErrorCode::OperationFailed, filtersRequirePro());
+
+  DataModel::pipelineModules().projectModel.updateDataset(groupId, datasetId, updated, false);
+
+  QJsonObject result;
+  result[Keys::GroupId]             = groupId;
+  result[Keys::DatasetId]           = datasetId;
+  result[Keys::Filter]              = filter;
+  result[Keys::FilterParams]        = resolved;
+  result[QStringLiteral("updated")] = true;
   return CommandResponse::makeSuccess(id, result);
 }
 

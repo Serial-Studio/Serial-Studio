@@ -94,6 +94,7 @@ One checker lists at most 50 findings per run; past that, its last row is a noti
 |---------|---------|
 | `script.parser` | The frame parser was switched off by the watchdog after exceeding its time budget on too many consecutive frames, so its source produces nothing until the script is fixed and reloaded (error), or the parser keeps failing (warning). |
 | `script.transform` | A dataset value transform is producing errors (warning). |
+| `script.filter` | A [dataset filter](Dataset-Filters.md) is not running, so its dataset shows the unfiltered value: the filter is unknown to this version, or its parameters cannot work at the measured sample rate (warning). |
 | `script.control` | The project's [Control Loop](Control-Loop.md) stopped on a runtime error and drives nothing until you fix it and reconnect (warning). Any alarm it held open needs an acknowledge. |
 | `extension.widget` | A widget extension package that could not be loaded. The [Widget Extension Development](Widget-Extension-Development.md) page lists each cause. |
 | `alarms.sounds` | An alarm sound file that cannot be used, aural alerts switched off while the project defines alarms, or no usable audio output device (warnings). See [Aural Alerts](Aural-Alerts.md). |

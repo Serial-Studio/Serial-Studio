@@ -82,6 +82,12 @@ qt_add_library(
   DataModel/Scripting/ScriptApiCall.cpp
   DataModel/Scripting/ScriptTemplates.cpp
   DataModel/Scripting/CFrameParser.cpp
+  DataModel/Filters/DatasetFilter.cpp
+  DataModel/Filters/FilterRegistry.cpp
+  DataModel/Filters/SmoothingFilters.cpp
+  DataModel/Filters/FrequencyFilters.cpp
+  DataModel/Filters/EstimationFilters.cpp
+  DataModel/Filters/ControlFilters.cpp
   DataModel/Scripting/NativeTemplates/NativeTemplate.cpp
   DataModel/Scripting/NativeTemplates/NativeTemplateRegistry.cpp
   DataModel/Scripting/NativeTemplates/TextTemplates.cpp
@@ -156,6 +162,7 @@ qt_add_library(
   DataModel/FrameBuilder/BuilderSupport.cpp
   DataModel/FrameBuilder/BlockStager.cpp
   DataModel/FrameBuilder/SessionAnnouncer.cpp
+  DataModel/FrameBuilder/DatasetFilterBank.cpp
   DataModel/FrameBuilder/ExternalWiring.cpp
   DataModel/FrameBuilder/ReplayIngest.cpp
   DataModel/FrameBuilder/ShortFrameWatch.cpp
@@ -224,6 +231,12 @@ qt_add_library(
   DataModel/Scripting/ScriptApiCall.h
   DataModel/Scripting/ScriptTemplates.h
   DataModel/Scripting/CFrameParser.h
+  DataModel/Filters/DatasetFilter.h
+  DataModel/Filters/FilterRegistry.h
+  DataModel/Filters/SmoothingFilters.h
+  DataModel/Filters/FrequencyFilters.h
+  DataModel/Filters/EstimationFilters.h
+  DataModel/Filters/ControlFilters.h
   DataModel/Scripting/NativeTemplates/NativeTemplate.h
   DataModel/Scripting/NativeTemplates/NativeTemplateSupport.h
   DataModel/Scripting/NativeTemplates/BinaryPackedStruct.h
@@ -300,6 +313,7 @@ qt_add_library(
   DataModel/FrameBuilder/BuilderSupport.h
   DataModel/FrameBuilder/BlockStager.h
   DataModel/FrameBuilder/SessionAnnouncer.h
+  DataModel/FrameBuilder/DatasetFilterBank.h
   DataModel/FrameBuilder/ExternalWiring.h
   DataModel/FrameBuilder/ReplayIngest.h
   DataModel/FrameBuilder/ShortFrameWatch.h

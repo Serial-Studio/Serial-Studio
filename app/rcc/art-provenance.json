@@ -5250,6 +5250,16 @@
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
+  "iconpacks/basic/editor/24/filter.png": {
+   "sha256": "30fc47110f362e61c28cf81782fa6033a5930cf5482532078c2594555993f23f",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/editor/24/filter@2x.png": {
+   "sha256": "7bba70ddcd68aec4189acbc336fcedf3be84569922758c7fa08346f3b6e9dbef",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "iconpacks/basic/editor/24/frequency-markers.png": {
    "sha256": "ffd0b6646ca86231200977abed5c6e591665b493e2cf32417789d52490528fbd",
    "source": "drawn",
@@ -5967,6 +5977,16 @@
   },
   "iconpacks/basic/editor/32/export-table@2x.png": {
    "sha256": "f55a0cc96d7acc28e00f162a458a08d43ffe4e938efacd95b37d6c8d2b1d9b83",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/editor/32/filter.png": {
+   "sha256": "d40e1eb9b1f0b63af16a08bfc007157a44a5cecb7f6c40a943eb7fdaf9320d98",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/editor/32/filter@2x.png": {
+   "sha256": "a4e404818741424638dffa95b65c9ddd09f537e7c559eb77a932f7c59e9d584a",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -9195,6 +9215,11 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "iconpacks/fine-line/editor/48/filter.svg": {
+   "sha256": "faef985063dbc84cc86b16d42de851b351a567365e2a15d1af9c8d400704899c",
+   "source": "tabler",
+   "license": "MIT"
+  },
   "iconpacks/fine-line/editor/48/frame-detection.svg": {
    "sha256": "704126e4b4aafde72be6bc1ceb48e6f5a41c6fd95053aeeaf10272a4f01943b1",
    "source": "tabler",
@@ -10782,6 +10807,7 @@
   "iconpacks/basic/editor/24/expand",
   "iconpacks/basic/editor/24/export-table",
   "iconpacks/basic/editor/24/fft",
+  "iconpacks/basic/editor/24/filter",
   "iconpacks/basic/editor/24/frequency-markers",
   "iconpacks/basic/editor/24/group",
   "iconpacks/basic/editor/24/help",
@@ -10854,6 +10880,7 @@
   "iconpacks/basic/editor/32/edit-code",
   "iconpacks/basic/editor/32/expand",
   "iconpacks/basic/editor/32/export-table",
+  "iconpacks/basic/editor/32/filter",
   "iconpacks/basic/editor/32/group",
   "iconpacks/basic/editor/32/help",
   "iconpacks/basic/editor/32/hide",

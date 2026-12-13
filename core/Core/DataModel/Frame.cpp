@@ -459,6 +459,41 @@ void DataModel::writeDatasetTransformParams(QJsonObject& obj, const Dataset& d)
 }
 
 /**
+ * @brief Populates @p d.filterParams from @p obj (spec 0133). Every filter parameter is a
+ *        number, so anything else is dropped with one warning: the file is untrusted input.
+ */
+void DataModel::readDatasetFilterParams(Dataset& d, const QJsonObject& obj)
+{
+  d.filterParams.clear();
+  if (!obj.contains(Keys::FilterParams))
+    return;
+
+  const auto params = obj.value(Keys::FilterParams).toObject();
+  for (auto it = params.constBegin(); it != params.constEnd(); ++it) {
+    if (it.key().isEmpty())
+      continue;
+
+    if (it.value().isDouble())
+      d.filterParams.insert(it.key(), it.value().toVariant());
+    else
+      qWarning() << "[Frame] Dataset" << d.uniqueId << "filter parameter" << it.key()
+                 << "dropped: only numbers are supported";
+  }
+}
+
+/**
+ * @brief Writes @p d.filterParams into @p obj only while a filter is set, so a project
+ *        without filters keeps the exact bytes it had before spec 0133.
+ */
+void DataModel::writeDatasetFilterParams(QJsonObject& obj, const Dataset& d)
+{
+  if (d.filter.isEmpty() || d.filterParams.isEmpty())
+    return;
+
+  obj.insert(Keys::FilterParams, QJsonObject::fromVariantMap(d.filterParams));
+}
+
+/**
  * @brief Populates @p d.labels from @p obj (spec 0108). A row whose value is not an integer an
  *        IEEE double holds exactly, or whose text is empty, is dropped; the table is sorted by
  *        value for the presentation lookup's binary search, and the first row of a key wins.

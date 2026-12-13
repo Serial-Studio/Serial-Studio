@@ -168,6 +168,12 @@ Every JSON key used in `.json`/`.ssproj` files is declared in `namespace Keys` i
   `Frame.h` doesn't need `AppInfo.h`.
 - Use `obj.contains(Keys::Foo)` to detect "field absent", not `std::isnan` on a default-zero
   read.
+- **Dataset filters (spec 0133)**: `filter` is a registry property written only when non-empty;
+  `filterParams` is a sub-entity of numbers read and written by `readDatasetFilterParams` /
+  `writeDatasetFilterParams` and written only while `filter` is set, so a project without filters
+  serializes byte for byte as before. `filterSlot` is a runtime field and is never serialized.
+  Authoring goes through `SerialStudio::authorsFilter` (editor: `EditorFilter::commit`; API:
+  `project.dataset.setFilter` and `project.dataset.update`); clearing is never gated.
 
 ## Dataset Property Registry (spec 0036)
 

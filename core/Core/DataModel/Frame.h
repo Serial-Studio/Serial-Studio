@@ -187,6 +187,7 @@ struct alignas(8) Dataset {
   int fftBallisticsRelease = 300;    ///< Ballistics release time in ms (display decay)
   int fftWindow            = 5;      ///< FFT window (SerialStudio::FFTWindow; 5 = Blackman-Harris)
   int transformLanguage    = -1;     ///< Transform script language (-1 = unset, 0 = JS, 1 = Lua)
+  int filterSlot           = -1;     ///< Runtime index into the builder's filter bank (-1 = none)
   int format               = 0;      ///< Decoder: 0 none, 1 fixed point, 2 bit field, 3 scale
   int formatWidth          = 16;     ///< Raw integer width in bits (fixed point, bit field)
   int formatFractionBits   = 0;      ///< Fixed-point fraction bits: the value is raw / 2^N
@@ -235,6 +236,8 @@ struct alignas(8) Dataset {
   QString labelsDefault;   ///< Catch-all label for a value no row matches; empty -> the number
   QString label;           ///< Runtime label text of the current value; never authored
   QVariantMap transformParams;  ///< Named values the transform reads as `params` (spec 0083)
+  QString filter;               ///< Built-in filter id run after the transform (spec 0133)
+  QVariantMap filterParams;     ///< Numeric parameters of the filter (spec 0133)
   QString displayFormat =
     QStringLiteral("0d");  ///< Tick/value label format on analog widgets ("0d" = integer)
   std::vector<AlarmBand> alarmBands;        ///< Colour-banded alarm zones (empty = no alarms)
@@ -1150,6 +1153,8 @@ void readDatasetFrequencyMarkers(Dataset& d, const QJsonObject& obj);
  */
 void readDatasetTransformParams(Dataset& d, const QJsonObject& obj);
 void writeDatasetTransformParams(QJsonObject& obj, const Dataset& d);
+void readDatasetFilterParams(Dataset& d, const QJsonObject& obj);
+void writeDatasetFilterParams(QJsonObject& obj, const Dataset& d);
 
 /**
  * @brief Read/write @p d.labels as a JSON array of {value, text} rows sorted by value.

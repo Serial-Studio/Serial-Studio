@@ -168,7 +168,7 @@ IO::DeviceTableQuery::ConnectRefusal IO::DeviceTableQuery::connectRefusal(
     return bus;
 
   const auto content = projectContent(mode);
-  if (content.transforms > 0 || content.tables > 0)
+  if (content.transforms > 0 || content.tables > 0 || content.filters > 0)
     return ConnectRefusal::ProContent;
 
   return ConnectRefusal::None;
@@ -176,13 +176,13 @@ IO::DeviceTableQuery::ConnectRefusal IO::DeviceTableQuery::connectRefusal(
 
 /**
  * @brief Counts the Pro content the project would run: none outside ProjectFile mode, where no
- *        project transform or table is in play.
+ *        project transform, table or filter is in play.
  */
 SerialStudio::ProContentSummary IO::DeviceTableQuery::projectContent(
   const SerialStudio::OperationMode mode) const
 {
   if (mode != SerialStudio::ProjectFile || !m_project)
-    return {0, 0};
+    return {0, 0, 0};
 
   return SerialStudio::proContentSummary(m_project->groups, m_project->userTableCount);
 }

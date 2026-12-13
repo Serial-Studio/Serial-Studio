@@ -30,7 +30,8 @@ namespace API {
 namespace Handlers {
 
 /**
- * @brief Per-dataset field setters: virtual flag, transform code, alarm bands, FFT markers.
+ * @brief Per-dataset field setters: virtual flag, transform code, filter, alarm bands, FFT
+ *        markers.
  */
 class ProjectDatasetFieldCommands {
 public:
@@ -41,6 +42,7 @@ public:
 private:
   void registerLabelCommands();
   void registerAlarmCommands();
+  void registerFilterCommands();
   void registerMarkerCommands();
   void registerFieldCommands();
 
@@ -60,6 +62,14 @@ private:
                                                             const QJsonObject& params);
   [[nodiscard]] static CommandResponse datasetSetTransformCode(const QString& id,
                                                                const QJsonObject& params);
+  [[nodiscard]] static CommandResponse datasetGetFilter(const QString& id,
+                                                        const QJsonObject& params);
+  [[nodiscard]] static CommandResponse datasetSetFilter(const QString& id,
+                                                        const QJsonObject& params);
+  [[nodiscard]] static CommandResponse datasetListFilters(const QString& id,
+                                                          const QJsonObject& params);
+  [[nodiscard]] static CommandResponse datasetGetFilterSchema(const QString& id,
+                                                              const QJsonObject& params);
 
   CommandRegistry& m_registry;
 };

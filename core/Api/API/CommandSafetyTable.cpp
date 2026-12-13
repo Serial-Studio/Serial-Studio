@@ -28,7 +28,7 @@
 namespace API::CommandSafety {
 
 // clang-format off
-static constexpr std::array<Entry, 473> kEntries = {{
+static constexpr std::array<Entry, 477> kEntries = {{
   {QLatin1StringView("alarms.acknowledge"), Tier::Confirm, false},
   {QLatin1StringView("alarms.clear"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("alarms.getProjectSounds"), Tier::Safe, false},
@@ -354,11 +354,15 @@ static constexpr std::array<Entry, 473> kEntries = {{
   {QLatin1StringView("project.dataset.getByUniqueId"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.getExecutionOrder"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.getFFTMarkers"), Tier::Safe, false},
+  {QLatin1StringView("project.dataset.getFilter"), Tier::Safe, false},
+  {QLatin1StringView("project.dataset.getFilterSchema"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.getLabels"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.list"), Tier::Safe, false},
+  {QLatin1StringView("project.dataset.listFilters"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.move"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setAlarmBands"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setFFTMarkers"), Tier::Confirm, false},
+  {QLatin1StringView("project.dataset.setFilter"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setLabels"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setOption"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setOptions"), Tier::Confirm, false},

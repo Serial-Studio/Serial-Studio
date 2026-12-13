@@ -366,6 +366,14 @@ QString API::Handlers::ProjectApiSupport::transformsRequirePro()
 }
 
 /**
+ * @brief The refusal text a filter write returns without an entitlement (spec 0133 R11).
+ */
+QString API::Handlers::ProjectApiSupport::filtersRequirePro()
+{
+  return Core::License::requiresProMessage(QStringLiteral("dataset filters"));
+}
+
+/**
  * @brief The refusal text for a value-label table that is not an array of objects, or empty when
  *        the shape holds; a malformed table is refused, never read as "clear every label".
  */

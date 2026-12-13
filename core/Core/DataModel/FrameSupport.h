@@ -36,12 +36,14 @@
 
 namespace SerialStudio {
 /**
- * @brief Counts of the project content that needs an entitlement to run (spec 0094): datasets
- *        with non-blank transform code and user tables. Both zero means the project is free.
+ * @brief Counts of the project content that needs an entitlement to run (specs 0094, 0133):
+ *        datasets with non-blank transform code, user tables and datasets with a built-in
+ *        filter. All zero means the project is free.
  */
 struct ProContentSummary {
   int transforms;
   int tables;
+  int filters;
 };
 
 [[nodiscard]] bool commercialCfg(const QVector<DataModel::Group>& g);
@@ -52,6 +54,7 @@ struct ProContentSummary {
                                                   int tableCount);
 [[nodiscard]] bool authorsTransform(const DataModel::Dataset& before,
                                     const DataModel::Dataset& after);
+[[nodiscard]] bool authorsFilter(const DataModel::Dataset& before, const DataModel::Dataset& after);
 [[nodiscard]] bool groupEligibleForWorkspace(const DataModel::Group& g);
 [[nodiscard]] XAxisMode groupXAxisMode(const DataModel::Group& g);
 }  // namespace SerialStudio

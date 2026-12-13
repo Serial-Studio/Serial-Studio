@@ -24,7 +24,7 @@ import QtQuick.Controls
 
 //
 // Small block drawn between a group card and a dataset pill when the dataset
-// carries a value transform.
+// carries a value transform, and a second one after it for a filter (spec 0133).
 //
 Rectangle {
   id: block
@@ -35,6 +35,7 @@ Rectangle {
   required property bool active
   required property real zoom
   required property bool showTooltip
+  property bool filter: false
 
   radius: 4 * block.zoom
   color: block.active
@@ -52,10 +53,11 @@ Rectangle {
     anchors.centerIn: parent
     sourceSize: Qt.size(14, 14)
     opacity: block.active ? 1.0 : 0.85
-    source: Cpp_Misc_IconRegistry.icon("editor", "transform", 16)
+    source: Cpp_Misc_IconRegistry.icon("editor", block.filter ? "filter" : "transform", 16)
   }
 
   ToolTip.delay: 400
   ToolTip.visible: block.showTooltip
-  ToolTip.text: qsTr("Open the transform code editor for this dataset.")
+  ToolTip.text: block.filter ? qsTr("Open the filter of this dataset.")
+                             : qsTr("Open the transform code editor for this dataset.")
 }

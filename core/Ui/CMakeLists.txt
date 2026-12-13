@@ -342,6 +342,7 @@ target_sources(
   ProjectEditor/EditorCommit.cpp
   ProjectEditor/EditorSummaries.cpp
   ProjectEditor/EditorMultiSelect.cpp
+  ProjectEditor/EditorFilter.cpp
   ProjectEditor/EditorInflux.cpp
   ProjectEditor/EditorMqtt.cpp
   ProjectEditor/EditorVocabulary.cpp
@@ -356,6 +357,8 @@ target_sources(
   ProjectEditor/Editors/MacroEditor.cpp
   ProjectEditor/Editors/SerialStudioCompleter.cpp
   ProjectEditor/Editors/FrameParserModel.cpp
+  ProjectEditor/Editors/ParameterForm.cpp
+  ProjectEditor/Editors/DatasetFilterModel.cpp
   ProjectEditor/Editors/ExpressionHighlighter.cpp
   ProjectEditor/Editors/OutputCodeEditor.cpp
   ProjectEditor/Editors/DatasetTransformEditor.cpp
@@ -370,6 +373,7 @@ target_sources(
   ProjectEditor/EditorCommit.h
   ProjectEditor/EditorSummaries.h
   ProjectEditor/EditorMultiSelect.h
+  ProjectEditor/EditorFilter.h
   ProjectEditor/EditorInflux.h
   ProjectEditor/EditorMqtt.h
   ProjectEditor/EditorVocabulary.h
@@ -386,6 +390,8 @@ target_sources(
   ProjectEditor/Editors/SerialStudioCompleter.h
   ProjectEditor/Editors/ExpressionHighlighter.h
   ProjectEditor/Editors/FrameParserModel.h
+  ProjectEditor/Editors/ParameterForm.h
+  ProjectEditor/Editors/DatasetFilterModel.h
   ProjectEditor/Editors/OutputCodeEditor.h
   ProjectEditor/Editors/DatasetTransformEditor.h
 )

@@ -836,6 +836,53 @@ ss_add_unit_test(tst_expression_transform
 )
 
 #
+# The built-in filter catalog (spec 0133) is empty without BUILD_COMMERCIAL. The define is set on
+# these six sources, not on the suites that compile them, so the catalog is present whatever the
+# application's own configuration and no other source of a suite (AppPlatform.cpp in
+# tst_stream_worker reads the same macro) changes shape with it.
+#
+set(SS_FILTER_SOURCES
+  ${SS_CORE_SRC}/Pipeline/DataModel/Filters/DatasetFilter.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Filters/FilterRegistry.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Filters/SmoothingFilters.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Filters/FrequencyFilters.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Filters/EstimationFilters.cpp
+  ${SS_CORE_SRC}/Pipeline/DataModel/Filters/ControlFilters.cpp
+)
+set_source_files_properties(${SS_FILTER_SOURCES} PROPERTIES COMPILE_DEFINITIONS BUILD_COMMERCIAL)
+
+#
+# Built-in dataset filters (spec 0133): every catalog entry against its reference vectors, the
+# parameter refusals, the frame-lane rate measurement and the pass-through rules.
+# NativeTemplate.cpp supplies the parameter readers the factories use.
+#
+ss_add_unit_test(tst_dataset_filters
+  SOURCES tst_dataset_filters.cpp
+          ${SS_FILTER_SOURCES}
+          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplate.cpp
+  LIBS    Qt6::Core
+          Qt6::Gui
+          SerialStudio::Core
+)
+if(TARGET tst_dataset_filters)
+  target_compile_definitions(tst_dataset_filters PRIVATE
+    SS_FILTER_DOCS_DIR="${CMAKE_SOURCE_DIR}/app/rcc/scripts/filters")
+endif()
+
+#
+# The frame lane's filter bank (spec 0133): slot stamping, refusals, the reprocess rule and the
+# reset on a connection edge.
+#
+ss_add_unit_test(tst_filter_bank
+  SOURCES tst_filter_bank.cpp
+          ${SS_CORE_SRC}/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp
+          ${SS_FILTER_SOURCES}
+          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplate.cpp
+  LIBS    Qt6::Core
+          Qt6::Gui
+          SerialStudio::Core
+)
+#
 # Frame annotation layer (spec 0059): the model, filter proxy, payload extraction, CSV export and
 # the JS decoder with carry-over. Console/Annotations.cpp reaches JsWatchdog, SSAssert and the
 # ScriptTemplates manifest helpers (which localise names through Misc::Translator, now in Core);
@@ -1595,12 +1642,15 @@ endif()
 # JsWatchdog TUs back the stream lane's JS timeout (spec 0075 A1) -- the interrupt is delivered by
 # that thread, so a suite that only linked the engine could never observe a runaway abort.
 # AppPlatform.cpp backs the MMCSS registration the worker runs on its own thread, and brings the
-# QtWidgets/platform link set every other AppPlatform consumer here carries.
+# QtWidgets/platform link set every other AppPlatform consumer here carries. The filter sources and
+# NativeTemplate.cpp back the built-in filter a channel runs after its transform (spec 0133).
 #
 ss_add_unit_test(tst_stream_worker
   SOURCES tst_stream_worker.cpp
           ${SS_CORE_SRC}/Core/IO/HAL_Driver.h
           ${SS_CORE_SRC}/Pipeline/IO/StreamWorker.cpp
+          ${SS_FILTER_SOURCES}
+          ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/NativeTemplates/NativeTemplate.cpp
           ${SS_CORE_SRC}/Pipeline/DataModel/FrameBuilder/TransformSupport.cpp
           ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/ChecksumApi.cpp
           ${SS_CORE_SRC}/Pipeline/DataModel/Scripting/ExpressionTransform.cpp

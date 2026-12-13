@@ -30,6 +30,7 @@ extern "C" {
 #include <atomic>
 #include <chrono>
 #include <memory>
+#include <optional>
 #include <QDeadlineTimer>
 #include <QJSEngine>
 #include <QJSValue>
@@ -43,6 +44,7 @@ extern "C" {
 #include "Core/IO/HAL_Driver.h"
 #include "Core/IO/StreamConfig.h"
 #include "Core/ThirdParty/readerwriterqueue.h"
+#include "DataModel/Filters/DatasetFilter.h"
 #include "DataModel/Scripting/ExpressionTransform.h"
 #include "DataModel/Scripting/JsWatchdog.h"
 #include "DataModel/Scripting/LuaMemoryBudget.h"
@@ -100,6 +102,11 @@ public:
     return m_transformErrors.load(std::memory_order_relaxed);
   }
 
+  [[nodiscard]] quint64 filterFailureCount() const noexcept
+  {
+    return m_filterFailures.load(std::memory_order_relaxed);
+  }
+
   [[nodiscard]] quint64 displayDropCount() const noexcept { return m_displayDrops; }
 
   [[nodiscard]] quint64 transformTimeoutCount() const noexcept
@@ -130,6 +137,8 @@ private:
     std::size_t fftHead = 0;
     bool exprValid      = false;
     DataModel::Expression::Runtime expr;
+    bool filterTuned = false;
+    std::optional<DataModel::FilterChannel> filter;
   };
 
   void processChannel(ChannelState& state,
@@ -145,6 +154,7 @@ private:
   [[nodiscard]] bool runLuaBlockTransform(ChannelState& state, quint64 blockNumber, double t0Ms);
   [[nodiscard]] bool runJsBlockTransform(ChannelState& state, quint64 blockNumber, double t0Ms);
   void runSampleTransform(ChannelState& state);
+  void tuneFilter(ChannelState& state, const IO::SampleBlock& block);
   SS_COLD void noteTransformTimeout(const ChannelState& state);
   void restoreRawSamples(const IO::SampleBlock& block, int index);
   void publishChannel(ChannelState& state, DataModel::BlockColumn& column);
@@ -186,6 +196,7 @@ private:
   // no interference padding is needed.
   std::atomic<quint64> m_transformErrors;
   std::atomic<quint64> m_transformTimeouts;
+  std::atomic<quint64> m_filterFailures;
   // code-verify on
 
   quint64 m_displayDrops;

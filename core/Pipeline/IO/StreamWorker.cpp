@@ -35,6 +35,7 @@ extern "C" {
 #include <cmath>
 #include <limits>
 #include <QDebug>
+#include <QJsonObject>
 #include <QList>
 #include <QScopedValueRollback>
 #include <QScopeGuard>
@@ -43,6 +44,7 @@ extern "C" {
 #include "Core/HotpathOptimization.h"
 #include "Core/SerialStudio.h"
 #include "Core/SSAssert.h"
+#include "DataModel/Filters/FilterRegistry.h"
 #include "DataModel/FrameBuilder.h"
 #include "DataModel/FrameBuilder/TransformCompiler.h"
 #include "DataModel/FrameBuilder/TransformSupport.h"
@@ -95,9 +97,9 @@ static void openSafeStreamLibs(lua_State* L)
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Constructs the worker-affine processor: per-channel state, reused float64 scratch and
- *        FFT rings sized from the configuration. Script engines compile later on the worker
- *        thread (compileEngines), never here.
+ * @brief Constructs the worker-affine processor: per-channel state, reused float64 scratch, FFT
+ *        rings and built-in filters (spec 0133) sized from the configuration. Script engines
+ *        compile later on the worker thread (compileEngines), never here.
  */
 IO::StreamProcessor::StreamProcessor(const StreamConfig& config,
                                      std::atomic<bool>* paused,
@@ -120,6 +122,7 @@ IO::StreamProcessor::StreamProcessor(const StreamConfig& config,
   , m_blocksProcessed(0)
   , m_transformErrors(0)
   , m_transformTimeouts(0)
+  , m_filterFailures(0)
   , m_displayDrops(0)
   , m_exprSlots()
   , m_hasExpressions(false)
@@ -133,6 +136,16 @@ IO::StreamProcessor::StreamProcessor(const StreamConfig& config,
     state.config = dataset;
     if (dataset.fft && dataset.fftSamples > 0)
       state.fftRing.resize(static_cast<std::size_t>(dataset.fftSamples), 0.0);
+
+    const QString filter = dataset.filter.trimmed();
+    QString filterError;
+    if (!filter.isEmpty())
+      state.filter = DataModel::makeFilterChannel(
+        filter, QJsonObject::fromVariantMap(dataset.filterParams), filterError);
+
+    if (!filter.isEmpty() && !state.filter)
+      qWarning().noquote() << "[StreamWorker] Dataset" << dataset.uniqueId
+                           << "runs unfiltered:" << filterError;
 
     m_channels.push_back(std::move(state));
   }
@@ -629,9 +642,10 @@ void IO::StreamProcessor::bindBlockColumns(DataModel::DataBlock& block) const
 }
 
 /**
- * @brief Runs one dataset's transform for the block, then fills its display payload and export
- *        column. A channel the source does not carry clears the column instead of republishing the
- *        previous block's samples (A12), and a watchdog timeout falls the block back to raw.
+ * @brief Runs one dataset's transform and then its filter for the block, then fills its display
+ *        payload and export column. A channel the source does not carry clears the column instead
+ *        of republishing the previous block's samples (A12), and a watchdog timeout falls the
+ *        block back to raw before the filter sees it.
  */
 void IO::StreamProcessor::processChannel(ChannelState& state,
                                          const IO::SampleBlock& block,
@@ -686,6 +700,13 @@ void IO::StreamProcessor::processChannel(ChannelState& state,
     noteTransformTimeout(state);
   }
 
+  if (state.filter) [[unlikely]] {
+    tuneFilter(state, block);
+    SS_NO_UNROLL
+    for (auto& sample : m_scratch)
+      sample = state.filter->step(sample);
+  }
+
   state.firstSampleIndex += static_cast<quint64>(frames);
 
   if (!m_scratch.empty()) [[likely]] {
@@ -695,6 +716,32 @@ void IO::StreamProcessor::processChannel(ChannelState& state,
   }
 
   publishChannel(state, *column);
+}
+
+/**
+ * @brief Tunes a channel's filter on its first block: to the rate the source declared, or to
+ *        the block's own step when it declared none. A rate the parameters cannot work at
+ *        leaves the channel unfiltered, said once in the log.
+ */
+void IO::StreamProcessor::tuneFilter(ChannelState& state, const IO::SampleBlock& block)
+{
+  SS_ASSERT(state.filter.has_value(), return);
+
+  if (state.filterTuned) [[likely]]
+    return;
+
+  const double step = std::chrono::duration<double>(block.dt).count();
+  const double rate = m_config.sampleRate > 0.0 ? m_config.sampleRate
+                    : step > 0.0                ? 1.0 / step
+                                                : 0.0;
+  state.filter->setRate(rate);
+  state.filterTuned = true;
+  if (!state.filter->failed())
+    return;
+
+  ++m_filterFailures;
+  qWarning() << "[StreamWorker] Dataset" << state.config.uniqueId
+             << "runs unfiltered: its filter cannot work at" << rate << "Hz";
 }
 
 /**
@@ -975,8 +1022,8 @@ void IO::StreamProcessor::publishFftWindow(const ChannelState& state,
 /**
  * @brief Evaluates every expression channel sample-major (spec 0060): per sample the processed
  *        channels publish their value into the SlotTable, then each expression channel
- *        evaluates its raw sample and publishes its result, so a sibling reads "the latest
- *        published value" exactly as on the frame lane. Allocation-free per sample.
+ *        evaluates its raw sample, filters it and publishes the result, so a sibling reads "the
+ *        latest published value" exactly as on the frame lane. Allocation-free per sample.
  */
 void IO::StreamProcessor::processExpressionChannels(const IO::SampleBlock& block,
                                                     DataModel::DataBlock& out)
@@ -993,6 +1040,10 @@ void IO::StreamProcessor::processExpressionChannels(const IO::SampleBlock& block
   for (std::size_t c = 0; c < m_channels.size(); ++c)
     if (m_channels[c].exprValid && out.columns[c].values.size() < frames)
       out.columns[c].values.resize(frames);
+
+  for (auto& state : m_channels)
+    if (state.exprValid && state.filter)
+      tuneFilter(state, block);
 
   for (std::size_t i = 0; i < frames; ++i) {
     const double t = t0Sec + static_cast<double>(i) * dtSec;
@@ -1018,7 +1069,8 @@ void IO::StreamProcessor::processExpressionChannels(const IO::SampleBlock& block
       if (state.config.decoder.format != DataModel::ValueFormatNone) [[unlikely]]
         v = DataModel::decode_value(state.config.decoder, v);
 
-      const double y           = state.expr.run(v, t, m_exprSlots);
+      const double computed    = state.expr.run(v, t, m_exprSlots);
+      const double y           = state.filter ? state.filter->step(computed) : computed;
       out.columns[c].values[i] = y;
       m_exprSlots.publish(state.config.uniqueId, y);
     }

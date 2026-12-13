@@ -32,6 +32,7 @@
 #include "Core/SerialStudio.h"
 #include "DataModel/Project/EntityKinds.h"
 #include "ProjectEditor/EditorCommit.h"
+#include "ProjectEditor/EditorFilter.h"
 #include "ProjectEditor/EditorForms.h"
 #include "ProjectEditor/EditorInflux.h"
 #include "ProjectEditor/EditorMqtt.h"
@@ -225,6 +226,11 @@ signals:
   void treeRebuildFinished(const QModelIndex& revealIndex);
   void openAlarmBandsEditor(
     int groupId, int datasetId, double rangeMin, double rangeMax, QVariantList currentBands);
+  void openFilterEditor(int groupId,
+                        int datasetId,
+                        const QString& title,
+                        const QString& filter,
+                        const QVariantMap& params);
   void openChannelSoundsEditor(QVariantList rows);
   void openConnectionSequenceEditor(int sourceId, const QString& json);
   void openFrequencyMarkersEditor(int groupId,
@@ -235,6 +241,7 @@ signals:
 
 private:
   friend class EditorCommit;
+  friend class EditorFilter;
   friend class EditorForms;
   friend class EditorInflux;
   friend class EditorMqtt;
@@ -381,6 +388,7 @@ public:
     AlarmBandsDialog,
     FrequencyMarkersDialog,
     ValueLabelsDialog,
+    FilterDialog,
   };
   Q_ENUM(DatasetDialog)
 
@@ -409,6 +417,15 @@ public:
   [[nodiscard]] Q_INVOKABLE bool datasetDialogApplicable(int dialog,
                                                          int groupId,
                                                          int datasetId) const;
+
+  [[nodiscard]] Q_INVOKABLE bool commitFilter(int groupId,
+                                              int datasetId,
+                                              const QString& filter,
+                                              const QVariantMap& params)
+  {
+    return m_filter.commit(groupId, datasetId, filter, params);
+  }
+
   [[nodiscard]] QVector<DataModel::Dataset> alarmBandSelection() const;
   [[nodiscard]] bool selectedGroupEnabled() const;
 
@@ -535,6 +552,11 @@ public slots:
   void openAlarmBandsEditorFor(int groupId, int datasetId);
   void openFrequencyMarkersEditorFor(int groupId, int datasetId);
   void openValueLabelsEditorFor(int groupId, int datasetId);
+
+  void openFilterEditorForSelection() { m_filter.open(m_selectedDataset); }
+
+  void openFilterEditorFor(int groupId, int datasetId) { m_filter.openFor(groupId, datasetId); }
+
   void commitFrequencyMarkers(int groupId, int datasetId, const QVariantList& markers);
   void changeDatasetOptionForSelection(int option, bool checked);
 
@@ -692,6 +714,7 @@ private:
   EditorMqtt m_mqtt;
   EditorInflux m_influx;
   EditorVocabulary m_vocabulary;
+  EditorFilter m_filter;
 };
 
 /**

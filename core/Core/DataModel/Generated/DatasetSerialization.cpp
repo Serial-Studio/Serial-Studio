@@ -171,6 +171,9 @@ static void writeDatasetStrings(QJsonObject& obj, const Dataset& d)
   if (!d.transformCode.isEmpty())
     obj.insert(Keys::TransformCode, d.transformCode);
 
+  if (!d.filter.isEmpty())
+    obj.insert(Keys::Filter, d.filter);
+
   if (!d.labelsDefault.isEmpty())
     obj.insert(Keys::LabelsDefault, d.labelsDefault.simplified());
 
@@ -203,6 +206,8 @@ static void writeDatasetSubEntities(QJsonObject& obj, const Dataset& d)
   }
 
   writeDatasetTransformParams(obj, d);
+
+  writeDatasetFilterParams(obj, d);
 
   writeDatasetLabels(obj, d);
 }
@@ -282,6 +287,7 @@ static void readDatasetStrings(Dataset& d, const QJsonObject& obj)
   d.widget = ss_jsr(obj, Keys::Widget, "").toString().simplified();
   d.displayFormat = ss_jsr(obj, Keys::DisplayFormat, "0d").toString();
   d.transformCode = ss_jsr(obj, Keys::TransformCode, "").toString();
+  d.filter = ss_jsr(obj, Keys::Filter, "").toString();
   d.labelsDefault = ss_jsr(obj, Keys::LabelsDefault, "").toString().simplified();
   d.value = ss_jsr(obj, Keys::Value, "").toString().simplified();
 }
@@ -321,6 +327,7 @@ static void finalizeDatasetRead(Dataset& d, const QJsonObject& obj)
   readDatasetAlarmBands(d, obj);
   readDatasetFrequencyMarkers(d, obj);
   readDatasetTransformParams(d, obj);
+  readDatasetFilterParams(d, obj);
   readDatasetLabels(d, obj);
   normalizeDatasetRanges(d);
 }

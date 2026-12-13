@@ -113,6 +113,9 @@ static bool s_allocStatsFailed = false;
 // Set around the ungated native(numeric, decoded) row: every dataset decodes as 16-bit Q4
 static bool s_decodeDatasets = false;
 
+// Set around the native(numeric)+filters row: every dataset runs a second-order 10 Hz low-pass
+static bool s_filterDatasets = false;
+
 #if defined(SS_ALLOC_STATS) && defined(SS_MIMALLOC_ACTIVE)
 /**
  * @brief Allocations recorded so far in mimalloc's main heap (spec 0084): the read merges the
@@ -258,6 +261,14 @@ QJsonObject HotpathBenchmark::buildProjectJson(int language, int channels, bool 
       ds.insert(Keys::Format, 1);
       ds.insert(Keys::FormatWidth, 16);
       ds.insert(Keys::FormatFractionBits, 4);
+    }
+
+    if (s_filterDatasets) {
+      QJsonObject params;
+      params.insert(QStringLiteral("cutoff"), 10);
+      params.insert(QStringLiteral("order"), 2);
+      ds.insert(Keys::Filter, QStringLiteral("low_pass"));
+      ds.insert(Keys::FilterParams, params);
     }
 
     datasets.append(ds);
@@ -1028,9 +1039,9 @@ static void runStreamPhase(double minSeconds)
 
 /**
  * @brief Runs the gated data + parser tiers (plus 0.5x floors on the lua exporter/dashboard
- *        reference rows, so a consumer-path collapse can't ship silently), then the ungated
- *        export x dashboard x engine coverage matrix so PGO training and CI exercise every
- *        consumer/engine combination.
+ *        reference rows, so a consumer-path collapse can't ship silently), the 1x filtered Native
+ *        row (spec 0133; ungated in a GPL build, whose catalog is empty), then the ungated export
+ *        x dashboard x engine coverage matrix so PGO training and CI exercise every combination.
  */
 SS_NO_PGO
 int HotpathBenchmark::runAndReport(
@@ -1068,6 +1079,15 @@ int HotpathBenchmark::runAndReport(
 
   results[kReportLuaDoff] =
     run(targetFrames, 1.0, minSeconds, SerialStudio::Lua, false, false, true, false);
+
+#ifdef BUILD_COMMERCIAL
+  const double filterTier = minFps;
+#else
+  const double filterTier = 1.0;
+#endif
+  s_filterDatasets              = true;
+  results[kReportNativeFilters] = parse(filterTier, SerialStudio::Native, false, false);
+  s_filterDatasets              = false;
 
   Result coverage[kCoverageCount] = {};
   for (int i = 0; i < kCoverageCount; ++i) {

@@ -402,6 +402,7 @@
           "readAlarmBands",
           "readFrequencyMarkers",
           "readTransformParams",
+          "readFilterParams",
           "readLabels",
           "normalizeRanges"
         ]

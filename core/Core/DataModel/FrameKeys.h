@@ -127,6 +127,8 @@ inline constexpr KeyView AlarmDb("alarmDb");
 inline constexpr KeyView TransformCode("transformCode");
 inline constexpr KeyView TransformLanguage("transformLanguage");
 inline constexpr KeyView TransformParams("transformParams");
+inline constexpr KeyView Filter("filter");
+inline constexpr KeyView FilterParams("filterParams");
 inline constexpr KeyView DatasetId("datasetId");
 inline constexpr KeyView UniqueId("uniqueId");
 inline constexpr KeyView NumericValue("numericValue");

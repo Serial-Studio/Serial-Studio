@@ -816,7 +816,9 @@ void DataModel::FrameBuilder::applyDeferredProjectSnapshot()
 
 /**
  * @brief Rebuilds m_frame from an already-collected project snapshot. Builder thread only, and it
- *        deliberately never reaches back to the GUI: the caller brought the data with it.
+ *        deliberately never reaches back to the GUI: the caller brought the data with it. The
+ *        filter bank is built before the pool is invalidated, so every later copy of the template
+ *        carries the slot its dataset was given (spec 0133).
  */
 void DataModel::FrameBuilder::applyProjectSnapshot(ProjectSnapshot snapshot)
 {
@@ -845,6 +847,7 @@ void DataModel::FrameBuilder::applyProjectSnapshot(ProjectSnapshot snapshot)
   m_projectDecoderMethod     = decoder;
 
   finalize_frame(m_frame);
+  m_filters.build(m_frame);
   invalidateFramePool();
   initializeTableStore(false);
   compileTransforms();
@@ -1401,6 +1404,7 @@ void DataModel::FrameBuilder::onConnectedChanged()
 
   m_lastConnectedState = nowConnected;
   m_quickPlot.reset();
+  m_filters.reset();
 
   emitSessionBoundary();
 
@@ -1506,7 +1510,7 @@ void DataModel::FrameBuilder::parseProjectFrameFor(int sourceId,
     TransformFrameInfo info;
     info.sourceId = sourceId;
 
-    if (!m_transforms.empty()) {
+    if (!m_transforms.empty() || !m_filters.empty()) {
       info.frameNumber = ++m_sourceFrameCounters[sourceId];
       info.timestampMs =
         std::chrono::duration_cast<std::chrono::milliseconds>(frameTs.time_since_epoch()).count();
@@ -1722,7 +1726,7 @@ int DataModel::FrameBuilder::trySpanLane(int sourceId,
   TransformFrameInfo info;
   info.sourceId = sourceId;
 
-  if (!m_transforms.empty()) [[unlikely]] {
+  if (!m_transforms.empty() || !m_filters.empty()) [[unlikely]] {
     info.frameNumber = ++m_sourceFrameCounters[sourceId];
     info.timestampMs =
       std::chrono::duration_cast<std::chrono::milliseconds>(data->timestamp.time_since_epoch())
@@ -1796,7 +1800,7 @@ int DataModel::FrameBuilder::tryCellLane(int sourceId,
     const auto frameTs = data->timestamp + step * row;
     TransformFrameInfo info;
     info.sourceId = sourceId;
-    if (!m_transforms.empty()) [[unlikely]] {
+    if (!m_transforms.empty() || !m_filters.empty()) [[unlikely]] {
       info.frameNumber = ++m_sourceFrameCounters[sourceId];
       info.timestampMs =
         std::chrono::duration_cast<std::chrono::milliseconds>(frameTs.time_since_epoch()).count();
@@ -2049,8 +2053,12 @@ void DataModel::FrameBuilder::applyDatasetValue(Dataset& dataset,
   DatasetDeps* dep = nullptr;
   if (m_changeDriven && dataset.virtual_ && !dataset.transformCode.isEmpty() && !finalValueReplay) {
     dep = &m_datasetDeps[dataset.uniqueId];
-    if (!dep->readSlots.empty() && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock))
+    if (!dep->readSlots.empty() && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock)) {
+      if (dataset.filterSlot >= 0) [[unlikely]]
+        m_filters.repeat(dataset, info.timestampMs);
+
       return;
+    }
   }
 
   if (replayColumns) [[unlikely]] {
@@ -2109,6 +2117,9 @@ void DataModel::FrameBuilder::applyDatasetValue(Dataset& dataset,
 
     decode_dataset_in_place(dataset, DecodeStage::Computed);
   }
+
+  if (dataset.filterSlot >= 0 && !finalValueReplay) [[unlikely]]
+    m_filters.filter(dataset, info.timestampMs);
 
   if (!dataset.isNumeric)
     dataset.numericValue = (dataset.wgtMax > dataset.wgtMin) ? dataset.wgtMin : 0.0;
@@ -2180,8 +2191,8 @@ SS_HOT void DataModel::FrameBuilder::applyDatasetValueCell(Dataset& dataset,
 
 /**
  * @brief The ONE per-dataset value tail both fast lanes share: value in place, numeric value from
- *        the hint or the token, raw mirror, capture, transform, clamp, expression publish. A null
- *        token is a computed dataset (no parsed input).
+ *        the hint or the token, raw mirror, capture, transform, filter, clamp, expression publish.
+ *        A null token is a computed dataset (no parsed input).
  */
 SS_HOT void DataModel::FrameBuilder::applyDatasetToken(Dataset& dataset,
                                                        const QByteArrayView* token,
@@ -2191,8 +2202,12 @@ SS_HOT void DataModel::FrameBuilder::applyDatasetToken(Dataset& dataset,
   DatasetDeps* dep = nullptr;
   if (m_changeDriven && dataset.virtual_ && !dataset.transformCode.isEmpty()) {
     dep = &m_datasetDeps[dataset.uniqueId];
-    if (!dep->readSlots.empty() && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock))
+    if (!dep->readSlots.empty() && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock)) {
+      if (dataset.filterSlot >= 0) [[unlikely]]
+        m_filters.repeat(dataset, info.timestampMs);
+
       return;
+    }
   }
 
   if (!token) {
@@ -2243,6 +2258,9 @@ SS_HOT void DataModel::FrameBuilder::applyDatasetToken(Dataset& dataset,
 
     decode_dataset_in_place(dataset, DecodeStage::Computed);
   }
+
+  if (dataset.filterSlot >= 0) [[unlikely]]
+    m_filters.filter(dataset, info.timestampMs);
 
   if (!dataset.isNumeric)
     dataset.numericValue = (dataset.wgtMax > dataset.wgtMin) ? dataset.wgtMin : 0.0;
@@ -2403,6 +2421,9 @@ bool DataModel::FrameBuilder::reprocessDatasetValues(DataModel::Frame& frame)
       }
 
       decode_dataset_in_place(dataset, DecodeStage::Computed);
+      if (dataset.filterSlot >= 0) [[unlikely]]
+        m_filters.refilter(dataset, info.timestampMs);
+
       if (!dataset.isNumeric)
         dataset.numericValue = (dataset.wgtMax > dataset.wgtMin) ? dataset.wgtMin : 0.0;
 

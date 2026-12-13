@@ -51,6 +51,7 @@ IO::EntitlementGate::EntitlementGate(const DeviceTableQuery& query,
   , m_builtEntitled(Core::License::activated())
   , m_rebuildDeferred(false)
   , m_admittedTables(0)
+  , m_admittedFilters(0)
   , m_admittedTransforms(0)
 {}
 
@@ -92,11 +93,24 @@ bool IO::EntitlementGate::sessionLive() const
 }
 
 /**
- * @brief Whether a content count runs past what the live session was admitted with.
+ * @brief Whether any content count runs past what the live session was admitted with.
  */
-bool IO::EntitlementGate::exceedsAdmitted(const int transforms, const int tables) const noexcept
+bool IO::EntitlementGate::exceedsAdmitted(
+  const SerialStudio::ProContentSummary& content) const noexcept
 {
-  return transforms > m_admittedTransforms || tables > m_admittedTables;
+  return content.transforms > m_admittedTransforms || content.tables > m_admittedTables
+      || content.filters > m_admittedFilters;
+}
+
+/**
+ * @brief Records @p content as what the session may run; one writer for the three counts, so a
+ *        new kind of Pro content cannot be admitted at one site and forgotten at another.
+ */
+void IO::EntitlementGate::admit(const SerialStudio::ProContentSummary& content) noexcept
+{
+  m_admittedTables     = content.tables;
+  m_admittedFilters    = content.filters;
+  m_admittedTransforms = content.transforms;
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -105,9 +119,9 @@ bool IO::EntitlementGate::exceedsAdmitted(const int transforms, const int tables
 
 /**
  * @brief Names what the current licensing state refuses about the pending connect: a gated bus or
- *        a multi-source project (spec 0092), or a project whose transforms or user tables need an
- *        entitlement to run (spec 0094). A GPL build keeps only the content reason; an official
- *        build with no license or running trial refuses every other connect too (spec 0128).
+ *        a multi-source project (spec 0092), or a project whose transforms, filters or user tables
+ *        need an entitlement (specs 0094, 0133). A GPL build keeps only the content reason; an
+ *        official build with no license or running trial refuses every other connect (spec 0128).
  */
 IO::DeviceTableQuery::ConnectRefusal IO::EntitlementGate::pendingRefusal() const
 {
@@ -140,7 +154,7 @@ QString IO::EntitlementGate::refusalReason(const Refusal refusal)
       return Core::License::requiresProMessage(QStringLiteral("projects with several sources"));
     case Refusal::ProContent:
       return Core::License::requiresProMessage(
-        QStringLiteral("projects that use dataset transforms or Variables"));
+        QStringLiteral("projects that use dataset transforms, dataset filters or Variables"));
     case Refusal::NoLicense:
       return QStringLiteral("A Serial Studio Pro license or a running trial is required to "
                             "connect to a device.");
@@ -158,9 +172,7 @@ bool IO::EntitlementGate::refuseConnect(const bool raiseIntent)
 {
   const auto refusal = pendingRefusal();
   if (refusal == Refusal::None) {
-    const auto content   = m_query.projectContent(m_mode);
-    m_admittedTables     = content.tables;
-    m_admittedTransforms = content.transforms;
+    admit(m_query.projectContent(m_mode));
     return false;
   }
 
@@ -183,7 +195,7 @@ bool IO::EntitlementGate::refuseConnect(const bool raiseIntent)
 bool IO::EntitlementGate::refuseRecovery() const
 {
   const auto content = m_query.projectContent(m_mode);
-  if (Core::License::activated() || !exceedsAdmitted(content.transforms, content.tables))
+  if (Core::License::activated() || !exceedsAdmitted(content))
     return false;
 
   qWarning().noquote() << "[ConnectionManager] Reconnect refused:"
@@ -218,21 +230,21 @@ void IO::EntitlementGate::queueReconnect()
 
 /**
  * @brief Watches the content a session may run. Entitled, that is whatever the project holds;
- *        without one, a live session whose project gains transforms or tables past its admission
- *        ends one event-loop turn later, after the load that brought them finishes. A licence
- *        ending changes no content, so a session running into R8 is left alone.
+ *        without one, a live session whose project gains transforms, filters or tables past its
+ *        admission ends one event-loop turn later, after the load that brought them finishes. A
+ *        licence ending changes no content, so a session running into R8 is left alone.
  */
 void IO::EntitlementGate::observeContent()
 {
   const auto content = m_query.projectContent(m_mode);
   if (Core::License::activated()) {
-    m_admittedTables     = content.tables;
-    m_admittedTransforms = content.transforms;
+    admit(content);
     return;
   }
 
-  const bool grew      = exceedsAdmitted(content.transforms, content.tables);
+  const bool grew      = exceedsAdmitted(content);
   m_admittedTables     = qMin(m_admittedTables, content.tables);
+  m_admittedFilters    = qMin(m_admittedFilters, content.filters);
   m_admittedTransforms = qMin(m_admittedTransforms, content.transforms);
   if (!grew || !sessionLive() || m_context == nullptr)
     return;
@@ -253,7 +265,7 @@ void IO::EntitlementGate::endGrownSession(const bool raiseIntent)
   if (Core::License::activated() || !sessionLive())
     return;
 
-  if (!exceedsAdmitted(content.transforms, content.tables))
+  if (!exceedsAdmitted(content))
     return;
 
   qWarning().noquote() << "[ConnectionManager] Session ended:"

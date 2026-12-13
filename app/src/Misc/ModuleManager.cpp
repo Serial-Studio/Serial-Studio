@@ -119,6 +119,7 @@
 #include "Misc/Utilities.h"
 #include "Platform/AppPlatform.h"
 #include "ProjectEditor/Editors/ControlScriptEditor.h"
+#include "ProjectEditor/Editors/DatasetFilterModel.h"
 #include "ProjectEditor/Editors/FrameParserModel.h"
 #include "ProjectEditor/Editors/JsCodeEditor.h"
 #include "ProjectEditor/Editors/MacroEditor.h"
@@ -697,6 +698,7 @@ void Misc::ModuleManager::registerQmlTypes()
   qmlRegisterType<DataModel::ProjectEditor>("SerialStudio", 1, 0, "ProjectEditor");
   qmlRegisterType<DataModel::OutputCodeEditor>("SerialStudio", 1, 0, "OutputCodeEditor");
   qmlRegisterType<DataModel::FrameParserModel>("SerialStudio", 1, 0, "FrameParserModel");
+  qmlRegisterType<DataModel::DatasetFilterModel>("SerialStudio", 1, 0, "DatasetFilterModel");
 
   qmlRegisterType<UI::DashboardWidget>("SerialStudio", 1, 0, "DashboardWidget");
 

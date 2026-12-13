@@ -850,6 +850,8 @@
         <file>iconpacks/basic/editor/24/export-table@2x.png</file>
         <file>iconpacks/basic/editor/24/fft.png</file>
         <file>iconpacks/basic/editor/24/fft@2x.png</file>
+        <file>iconpacks/basic/editor/24/filter.png</file>
+        <file>iconpacks/basic/editor/24/filter@2x.png</file>
         <file>iconpacks/basic/editor/24/frequency-markers.png</file>
         <file>iconpacks/basic/editor/24/frequency-markers@2x.png</file>
         <file>iconpacks/basic/editor/24/group.png</file>
@@ -994,6 +996,8 @@
         <file>iconpacks/basic/editor/32/expand@2x.png</file>
         <file>iconpacks/basic/editor/32/export-table.png</file>
         <file>iconpacks/basic/editor/32/export-table@2x.png</file>
+        <file>iconpacks/basic/editor/32/filter.png</file>
+        <file>iconpacks/basic/editor/32/filter@2x.png</file>
         <file>iconpacks/basic/editor/32/group.png</file>
         <file>iconpacks/basic/editor/32/group@2x.png</file>
         <file>iconpacks/basic/editor/32/help.png</file>

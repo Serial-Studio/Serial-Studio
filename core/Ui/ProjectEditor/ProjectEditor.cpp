@@ -134,6 +134,7 @@ DataModel::ProjectEditor::ProjectEditor()
   , m_mqtt(*this)
   , m_influx(*this)
   , m_vocabulary(*this)
+  , m_filter(*this, m_projectModelRef)
 {
   generateComboBoxModels();
 
@@ -366,6 +367,7 @@ bool DataModel::ProjectEditor::datasetDialogApplicable(int dialog, int groupId, 
     case FrequencyMarkersDialog:
       return datasetFrequencyMarkersApplicable(dataset);
     case ValueLabelsDialog:
+    case FilterDialog:
       return true;
   }
 

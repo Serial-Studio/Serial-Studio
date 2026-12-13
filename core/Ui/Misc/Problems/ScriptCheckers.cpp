@@ -22,9 +22,13 @@
 #include "Misc/Problems/ScriptCheckers.h"
 
 #include <QCoreApplication>
+#include <QJsonObject>
 #include <QString>
+#include <vector>
 
+#include "DataModel/Filters/FilterRegistry.h"
 #include "DataModel/FrameBuilder.h"
+#include "DataModel/FrameBuilder/DatasetFilterBank.h"
 #include "DataModel/FrameBuilder/TransformCompiler.h"
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
@@ -281,6 +285,93 @@ static void checkTransformErrors(QList<Finding>& out)
 }
 
 //--------------------------------------------------------------------------------------------------
+// Filter checks (spec 0133)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Assembles the finding for one dataset whose filter is not running.
+ */
+[[nodiscard]] static Finding filterFinding(int uniqueId, const QString& reason)
+{
+  return makeScriptFinding(
+    Misc::ProblemCenter::Warning,
+    "filter-not-running",
+    trScriptProblem("A dataset filter is not running"),
+    trScriptProblem("The filter of \"%1\" is not running, so the dataset shows its unfiltered "
+                    "value. %2")
+      .arg(scriptDatasetLabel(uniqueId), reason),
+    trScriptProblem("Open the dataset's filter and correct its settings, or remove the filter."),
+    uniqueId,
+    kScriptJumpDataset);
+}
+
+/**
+ * @brief Reports dense-lane filters that cannot run at their source's sample rate. The counter is
+ *        a worker-written atomic sampled here at 1 Hz (spec 0033); the block path never signals.
+ */
+static void checkStreamFilters(QList<Finding>& out)
+{
+  const auto& workers = DataModel::pipelineModules().pipelineHost.streamWorkers();
+  for (const auto& worker : workers) {
+    const auto* processor = worker ? worker->processor() : nullptr;
+    if (!processor || processor->filterFailureCount() == 0)
+      continue;
+
+    out.append(makeScriptFinding(
+      Misc::ProblemCenter::Warning,
+      "stream-filter-not-running",
+      trScriptProblem("A stream filter is not running"),
+      trScriptProblem("At least one dataset filter of \"%1\" cannot work at this source's "
+                      "sample rate, so that dataset shows unfiltered samples. A cutoff or centre "
+                      "frequency must stay below half the sample rate.")
+        .arg(scriptSourceLabel(worker->sourceId())),
+      trScriptProblem("Lower the frequency in each of this source's dataset filters."),
+      -1,
+      QString()));
+  }
+}
+
+/**
+ * @brief Reports every dataset whose filter is not running (R15). An unknown filter or values it
+ *        refuses are read from the project on this thread; a filter that fails only at the rate
+ *        measured on the wire is pulled from the pipeline thread, and only while the bank
+ *        counts one. The pipeline never signals.
+ */
+static void checkFilters(QList<Finding>& out)
+{
+  checkStreamFilters(out);
+
+  bool anyRunnable = false;
+  QList<int> reported;
+  for (const auto& group : scriptProjectModel().groups()) {
+    for (const auto& dataset : group.datasets) {
+      if (dataset.filter.trimmed().isEmpty())
+        continue;
+
+      QString error;
+      const auto params = QJsonObject::fromVariantMap(dataset.filterParams);
+      if (DataModel::makeFilterChannel(dataset.filter.trimmed(), params, error)) {
+        anyRunnable = true;
+        continue;
+      }
+
+      reported.append(dataset.uniqueId);
+      out.append(filterFinding(dataset.uniqueId, error));
+    }
+  }
+
+  auto& builder = DataModel::pipelineModules().frameBuilder;
+  if (!anyRunnable || builder.filterBank().failedCount() == 0)
+    return;
+
+  std::vector<DataModel::DatasetFilterBank::Problem> problems;
+  builder.invokeOnBuilderThreadBlocking([&] { problems = builder.filterBank().problems(); });
+  for (const auto& problem : problems)
+    if (!reported.contains(problem.uniqueId))
+      out.append(filterFinding(problem.uniqueId, problem.message));
+}
+
+//--------------------------------------------------------------------------------------------------
 // Control-script check
 //--------------------------------------------------------------------------------------------------
 
@@ -324,5 +415,6 @@ void Misc::ScriptCheckers::registerAll()
 
   center.registerChecker(QStringLiteral("script.parser"), triggers, checkParserErrors);
   center.registerChecker(QStringLiteral("script.transform"), triggers, checkTransformErrors);
+  center.registerChecker(QStringLiteral("script.filter"), triggers, checkFilters);
   center.registerChecker(QStringLiteral("script.control"), triggers, checkControlScriptStopped);
 }
