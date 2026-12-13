@@ -2,14 +2,14 @@
   "spec": "0039-session-context",
   "regenerate": "python scripts/code-verify.py --singleton-census --accept",
   "total": 802,
-  "files": 201,
+  "files": 204,
   "buckets": {
     "root": 213,
     "accessor": 71,
     "ctor-capture": 62,
     "deferred": 7,
-    "static-cache": 418,
-    "loose": 31
+    "static-cache": 409,
+    "loose": 40
   },
   "cross_library_total": 0,
   "per_edge": {},
@@ -45,7 +45,7 @@
     "Misc::CrashTracker": 10,
     "ConnectionManager": 10,
     "API::GRPC::GRPCServer": 9,
-    "MachineID": 9,
+    "MachineID": 8,
     "Misc::BackupManager": 8,
     "Licensing::Trial": 7,
     "Misc::Translator": 7,
@@ -53,14 +53,13 @@
     "MQTT::Publisher": 7,
     "Sessions::DatabaseManager": 7,
     "Misc::WorkspaceManager": 6,
+    "Licensing::MachineID": 6,
     "Misc::TimerEvents": 6,
     "InfluxDB::Export": 6,
     "DataModel::ProjectEditor": 6,
     "AI::FileSandbox": 6,
     "Licensing::OfflineLicense": 5,
-    "Licensing::MachineID": 5,
     "IO::FileTransmission": 5,
-    "ProjectModel": 5,
     "Polar": 4,
     "UI::TaskbarSettings": 4,
     "Misc::GraphicsBackend": 4,
@@ -68,6 +67,8 @@
     "Misc::ConnectionDiagnostics": 4,
     "API::CommandHandler": 4,
     "AI::Assistant": 4,
+    "QCanBus": 4,
+    "ProjectModel": 4,
     "UI::WidgetRegistry": 4,
     "Misc::ShortcutGenerator": 3,
     "Widgets::ImageExport": 3,
@@ -75,7 +76,6 @@
     "API::MirrorSession": 3,
     "MirrorPublisher": 3,
     "ProcessLauncher": 3,
-    "QCanBus": 3,
     "QCoreApplication": 3,
     "ConnectionDiagnostics": 3,
     "ImageExport": 3,
@@ -162,17 +162,6 @@
         "loose": 0
       }
     },
-    "app/src/Licensing/Polar.cpp": {
-      "total": 8,
-      "buckets": {
-        "root": 0,
-        "accessor": 1,
-        "ctor-capture": 0,
-        "deferred": 0,
-        "static-cache": 7,
-        "loose": 0
-      }
-    },
     "app/src/Licensing/MachineID.cpp": {
       "total": 1,
       "buckets": {
@@ -203,6 +192,17 @@
         "ctor-capture": 0,
         "deferred": 0,
         "static-cache": 6,
+        "loose": 0
+      }
+    },
+    "app/src/Licensing/Polar.cpp": {
+      "total": 8,
+      "buckets": {
+        "root": 0,
+        "accessor": 1,
+        "ctor-capture": 0,
+        "deferred": 0,
+        "static-cache": 7,
         "loose": 0
       }
     },
@@ -767,14 +767,36 @@
         "loose": 0
       }
     },
-    "core/Devices/IO/Drivers/CANBus.cpp": {
-      "total": 4,
+    "core/Devices/IO/Drivers/CANBus/CanBackends.cpp": {
+      "total": 1,
       "buckets": {
         "root": 0,
         "accessor": 0,
         "ctor-capture": 0,
         "deferred": 0,
-        "static-cache": 4,
+        "static-cache": 0,
+        "loose": 1
+      }
+    },
+    "core/Devices/IO/Drivers/CANBus/CansubDiscovery.cpp": {
+      "total": 1,
+      "buckets": {
+        "root": 0,
+        "accessor": 0,
+        "ctor-capture": 0,
+        "deferred": 0,
+        "static-cache": 0,
+        "loose": 1
+      }
+    },
+    "core/Devices/IO/Drivers/CANBus.cpp": {
+      "total": 3,
+      "buckets": {
+        "root": 0,
+        "accessor": 0,
+        "ctor-capture": 0,
+        "deferred": 0,
+        "static-cache": 3,
         "loose": 0
       }
     },
@@ -1109,13 +1131,13 @@
       }
     },
     "core/Pipeline/DataModel/Scripting/FrameParser.cpp": {
-      "total": 9,
+      "total": 8,
       "buckets": {
         "root": 0,
         "accessor": 1,
         "ctor-capture": 0,
         "deferred": 0,
-        "static-cache": 7,
+        "static-cache": 6,
         "loose": 1
       }
     },
@@ -1273,7 +1295,7 @@
         "loose": 0
       }
     },
-    "core/Storage/Replay/PlayerState.h": {
+    "core/Storage/Replay/PlayerState.cpp": {
       "total": 3,
       "buckets": {
         "root": 0,
@@ -1329,13 +1351,24 @@
       }
     },
     "core/Ui/AI/Assistant.cpp": {
-      "total": 6,
+      "total": 5,
       "buckets": {
         "root": 0,
         "accessor": 1,
         "ctor-capture": 1,
         "deferred": 0,
-        "static-cache": 4,
+        "static-cache": 3,
+        "loose": 0
+      }
+    },
+    "core/Ui/AI/Attachments.cpp": {
+      "total": 1,
+      "buckets": {
+        "root": 0,
+        "accessor": 0,
+        "ctor-capture": 0,
+        "deferred": 0,
+        "static-cache": 1,
         "loose": 0
       }
     },
@@ -1478,8 +1511,8 @@
         "accessor": 0,
         "ctor-capture": 0,
         "deferred": 0,
-        "static-cache": 19,
-        "loose": 0
+        "static-cache": 12,
+        "loose": 7
       }
     },
     "core/Ui/ApiHandlers/DashboardHandler.cpp": {

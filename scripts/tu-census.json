@@ -2,25 +2,25 @@
   "rule": "cxx-tu-too-long",
   "regenerate": "python scripts/code-verify.py --tu-census --accept",
   "threshold": 1500,
-  "excess": 2590,
+  "excess": 2520,
   "files": 11,
-  "worst": 2891,
+  "worst": 2912,
   "buckets": {
     "critical": 0,
     "god": 1,
     "oversized": 10
   },
   "per_file": {
-    "core/Pipeline/DataModel/FrameBuilder.cpp": 2891,
-    "core/Ui/UI/Widgets/Terminal.cpp": 1997,
-    "core/Ui/UI/Dashboard.cpp": 1782,
-    "core/Devices/IO/Drivers/OpcUa.cpp": 1602,
+    "core/Pipeline/DataModel/FrameBuilder.cpp": 2912,
+    "core/Ui/UI/Widgets/Terminal.cpp": 1988,
+    "core/Ui/UI/Dashboard.cpp": 1786,
+    "core/Devices/IO/Drivers/OpcUa.cpp": 1594,
     "core/Storage/CSV/Player.cpp": 1579,
-    "core/Devices/IO/Drivers/MQTT.cpp": 1577,
-    "core/Storage/MQTT/Publisher.cpp": 1570,
-    "core/Devices/IO/Drivers/Audio.cpp": 1552,
-    "core/Pipeline/DataModel/Project/ProjectLoader.cpp": 1535,
+    "core/Devices/IO/Drivers/MQTT.cpp": 1566,
+    "core/Storage/MQTT/Publisher.cpp": 1559,
+    "core/Devices/IO/Drivers/Audio.cpp": 1527,
+    "core/Devices/IO/ConnectionManager.cpp": 1504,
     "core/Ui/Misc/ExtensionManager.cpp": 1504,
-    "core/Ui/ApiHandlers/WorkspacesHandler.cpp": 1501
+    "app/src/Misc/ModuleManager.cpp": 1501
   }
 }
