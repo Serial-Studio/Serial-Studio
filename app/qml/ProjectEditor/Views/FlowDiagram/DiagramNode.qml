@@ -37,6 +37,20 @@ Item {
   property string pinnedKey: ""
 
   //
+  // Builder state (spec 0134): the selected block, the block a drag would drop on, and
+  // whether this block may be dragged to another place.
+  //
+  property string dropId: ""
+  property bool draggable: false
+  property string selectedKey: ""
+
+  signal selected(var node)
+  signal dragStarted(var node)
+  signal dragMoved(real sceneX, real sceneY)
+  signal dragEnded(real sceneX, real sceneY)
+  signal dragCanceled()
+
+  //
   // Emitted on a chevron/folder click; the view owns the collapse map
   //
   signal collapseToggled(string key)
@@ -78,7 +92,13 @@ Item {
                                     ? nd.modelData.key : ""
   readonly property bool isPinned: nd.pinnedKey === nodeKey
                                    && nodeKey !== ""
-  readonly property bool active: hovered || isPinned
+  readonly property bool isSelected: nd.selectedKey === nodeKey && nodeKey !== ""
+  readonly property bool active: hovered || isPinned || isSelected
+  readonly property string dropKey: nodeKey !== ""
+                                    ? nodeKey
+                                    : (nd.modelData.collapseKey !== undefined
+                                       ? nd.modelData.collapseKey : "")
+  readonly property bool isDropTarget: nd.dropId !== "" && nd.dropId === dropKey
 
   //
   // -- Pill (dataset / output widget) ---------------------------
@@ -139,18 +159,78 @@ Item {
     onClicked: nd.collapseToggled(nd.modelData.collapseKey)
   }
 
+  //
+  // Drop highlight: drawn over whichever visual the node uses
+  //
+  Rectangle {
+    z: 2
+    radius: 6
+    color: "transparent"
+    anchors.fill: parent
+    anchors.margins: -3
+    visible: nd.isDropTarget
+    border.width: 2 * nd.zoom
+    border.color: Cpp_ThemeManager.colors["highlight"]
+  }
+
   MouseArea {
+    id: nodeArea
+
+    property real pressX: 0
+    property real pressY: 0
+    property bool dragging: false
+
     hoverEnabled: true
     anchors.fill: parent
     enabled: !nd.isFolder
-    cursorShape:  Qt.PointingHandCursor
+    preventStealing: nd.draggable
     acceptedButtons: Qt.LeftButton | Qt.RightButton
+    cursorShape: dragging ? Qt.ClosedHandCursor : Qt.PointingHandCursor
     onEntered: nd.hovered = true
     onExited:  nd.hovered = false
+
+    onPressed: (mouse) => {
+      pressX = mouse.x
+      pressY = mouse.y
+    }
+
+    onPositionChanged: (mouse) => {
+      if (!pressed || !nd.draggable || !(mouse.buttons & Qt.LeftButton))
+        return
+
+      const far = Math.abs(mouse.x - pressX) + Math.abs(mouse.y - pressY) > 6
+      if (!dragging && far) {
+        dragging = true
+        nd.dragStarted(nd.modelData)
+      }
+
+      if (dragging) {
+        const p = nodeArea.mapToItem(null, mouse.x, mouse.y)
+        nd.dragMoved(p.x, p.y)
+      }
+    }
+
+    onReleased: (mouse) => {
+      if (!dragging)
+        return
+
+      dragging = false
+      const p = nodeArea.mapToItem(null, mouse.x, mouse.y)
+      nd.dragEnded(p.x, p.y)
+    }
+
+    onCanceled: {
+      if (dragging)
+        nd.dragCanceled()
+
+      dragging = false
+    }
 
     onClicked: (mouse) => {
       if (mouse.button === Qt.RightButton)
         nd.contextMenuRequested(nd.modelData)
+      else
+        nd.selected(nd.modelData)
     }
 
     onDoubleClicked: (mouse) => {

@@ -258,6 +258,7 @@
     "project.dataset.addMany",
     "project.dataset.duplicate",
     "project.dataset.move",
+    "project.dataset.moveToGroup",
     "project.dataset.setAlarmBands",
     "project.dataset.setFFTMarkers",
     "project.dataset.setFilter",
@@ -441,7 +442,10 @@
     "io.usb.setOutEndpointIndex",
     "io.usb.setTransferMode",
     "ui.automation.click",
-    "ui.automation.key"
+    "ui.automation.key",
+    "project.action.moveToSource",
+    "project.group.moveToSource",
+    "project.outputWidget.moveToPanel"
   ],
   "alwaysConfirm": [
     "alarms.clear",

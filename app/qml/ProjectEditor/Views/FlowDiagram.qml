@@ -56,6 +56,25 @@ Item {
     collapsedKeys = Object.assign({}, Cpp_JSON_ProjectModel.diagramCollapse)
   }
 
+  //
+  // Builder chrome (spec 0134). The three switches ride in the collapse map, so they are
+  // remembered with the project like the collapse state itself.
+  //
+  property string localKey: ""
+  property string selectedKey: ""
+  readonly property bool linksVisible: root.collapsedKeys["ui:links"] !== true
+  readonly property bool paletteVisible: root.collapsedKeys["ui:palette"] !== true
+  readonly property bool inspectorVisible: root.collapsedKeys["ui:inspector"] !== true
+
+  function toggleChrome(name) {
+    const next = Object.assign({}, root.collapsedKeys)
+    next["ui:" + name] = next["ui:" + name] !== true
+
+    root.collapsedKeys = next
+    Cpp_JSON_ProjectModel.setDiagramCollapse(next)
+    root.reloadDiagram()
+  }
+
   function toggleCollapse(key) {
     const next = Object.assign({}, root.collapsedKeys)
     next[key] = !diagramLayout.isCollapsed(key)
@@ -73,7 +92,8 @@ Item {
       Cpp_JSON_ProjectModel.sourcesForDiagram(),
       Cpp_JSON_ProjectModel.groupsForDiagram(),
       Cpp_JSON_ProjectModel.actionsForDiagram(),
-      Cpp_JSON_ProjectModel.tablesForDiagram()
+      Cpp_JSON_ProjectModel.tablesForDiagram(),
+      root.linksVisible ? Cpp_JSON_ProjectModel.linksForDiagram() : []
     )
 
     root.contentW = diagram.contentW
@@ -81,7 +101,127 @@ Item {
     root.nodes    = diagram.nodes
     root.arrows   = diagram.arrows
 
+    dragController.cancel()
+    dragController.nodes = diagram.nodes
+    root.refreshSelection()
     canvas.requestPaint()
+  }
+
+  function nodeByKey(key) {
+    for (const n of root.nodes)
+      if (n.key === key)
+        return n
+
+    return null
+  }
+
+  //
+  // The editor owns the selection; the diagram only mirrors it as a node key, so the
+  // highlight follows an add, a move or an undo without tracking ids here.
+  //
+  function refreshSelection() {
+    if (!Cpp_JSON_ProjectEditor.inspecting
+        || Cpp_JSON_ProjectEditor.inspectedView === ProjectEditor.ProjectView) {
+      if (root.localKey !== "" && root.nodeByKey(root.localKey) === null)
+        root.localKey = ""
+
+      root.selectedKey = root.localKey
+      return
+    }
+
+    const items = Cpp_JSON_ProjectEditor.inspecting
+                  ? Cpp_JSON_ProjectEditor.selectedTreeItems() : []
+    if (items.length !== 1) {
+      root.selectedKey = ""
+      return
+    }
+
+    const it = items[0]
+    let key  = ""
+    switch (it.kind) {
+    case ProjectEditor.KindSource:        key = "src:" + it.id; break
+    case ProjectEditor.KindAction:        key = "act:" + it.id; break
+    case ProjectEditor.KindDataset:       key = "ds:" + it.parentId + ":" + it.id; break
+    case ProjectEditor.KindOutputWidget:  key = "out:" + it.parentId + ":" + it.id; break
+    case ProjectEditor.KindGroup:
+      key = root.nodeByKey("opnl:" + it.id) !== null ? "opnl:" + it.id : "grp:" + it.id
+      break
+    }
+
+    root.selectedKey = key
+  }
+
+  //
+  // Single click on a node: select it in the editor with the view held, so the inspector
+  // shows its form and the page stays on the diagram.
+  //
+  function inspectNode(node) {
+    root.forceActiveFocus()
+    if (root.hasForm(node)) {
+      root.localKey = ""
+      Cpp_JSON_ProjectEditor.inspecting = true
+      root.selectInEditor(node, true)
+      Cpp_JSON_ProjectEditor.resyncInspection()
+    } else {
+      Cpp_JSON_ProjectEditor.clearInspection()
+      root.localKey = node.key
+    }
+
+    root.refreshSelection()
+  }
+
+  //
+  // Blocks the inspector has a form for. A script, a table or a sink is edited on its own
+  // page, so a single click only marks it here and the editor's selection stays put.
+  //
+  function hasForm(node) {
+    return ["source", "group", "dataset", "output", "output-panel", "action",
+            "transform", "filter"].indexOf(node.type) !== -1
+  }
+
+  function clearSelection() {
+    root.localKey = ""
+    Cpp_JSON_ProjectEditor.clearInspection()
+    root.refreshSelection()
+  }
+
+  //
+  // Runs one editor command against a node, the way its context menu entry would.
+  //
+  function runOn(node, commandId) {
+    if (node === null || Cpp_JSON_ProjectModel.locked)
+      return
+
+    menuController.loadNode(node)
+    menuBindings.setTarget(menuController.targetFor(node))
+    const behavior = menuModel.binding(commandId)
+    if (behavior !== null && behavior.visible !== false && behavior.enabled !== false)
+      behavior.run()
+
+    menuBindings.clearTarget()
+  }
+
+  //
+  // Drag plumbing: the palette and the nodes report the pointer in scene coordinates.
+  //
+  function dragTo(sceneX, sceneY) {
+    const p = root.mapFromItem(null, sceneX, sceneY)
+    const c = content.mapFromItem(null, sceneX, sceneY)
+    ghost.x = p.x + 14
+    ghost.y = p.y + 10
+    dragController.hover(c.x / root.zoom, c.y / root.zoom)
+  }
+
+  function beginDrag(payload) {
+    root.forceActiveFocus()
+    dragController.begin(payload)
+  }
+
+  function dropAt(sceneX, sceneY) {
+    const v = flickable.mapFromItem(null, sceneX, sceneY)
+    const c = content.mapFromItem(null, sceneX, sceneY)
+    const inside = v.x >= 0 && v.y >= 0 && v.x <= flickable.width && v.y <= flickable.height
+    dragController.drop(c.x / root.zoom, c.y / root.zoom, inside)
   }
 
   function resetZoom() {
@@ -91,9 +231,32 @@ Item {
   }
 
   //
-  // Double-click on a node: reveal it in the project editor.
+  // Double-click on a node: open its own page. A transform or filter block opens a dialog
+  // instead, so the diagram stays.
   //
   function selectNode(node) {
+    if (node.type === "transform" || node.type === "filter") {
+      root.selectInEditor(node, false)
+      return
+    }
+
+    if (root.hasForm(node)) {
+      Cpp_JSON_ProjectEditor.inspecting = true
+      root.selectInEditor(node, true)
+      Cpp_JSON_ProjectEditor.leaveInspection()
+      return
+    }
+
+    Cpp_JSON_ProjectEditor.clearInspection()
+    Cpp_JSON_ProjectEditor.inspecting = false
+    root.selectInEditor(node, false)
+  }
+
+  //
+  // `inspecting` is the caller's intent: show the block's form, or open what a double-click
+  // opens (the transform and filter dialogs differ).
+  //
+  function selectInEditor(node, inspecting) {
     switch (node.type) {
       case "source":
         Cpp_JSON_ProjectEditor.selectSource(node.sourceId)
@@ -117,16 +280,24 @@ Item {
         Cpp_JSON_ProjectEditor.selectAction(node.actionId)
         break
       case "table":
-        Cpp_JSON_ProjectEditor.selectUserTable(node.tableName)
+        Cpp_JSON_ProjectEditor.selectUserTable(node.tablePath)
         break
       case "controlscript":
         Cpp_JSON_ProjectEditor.selectControlScript()
         break
       case "transform":
-        Cpp_JSON_ProjectEditor.openTransformEditorFor(node.groupId, node.datasetId)
+        if (inspecting)
+          Cpp_JSON_ProjectEditor.selectDataset(node.groupId, node.datasetId)
+        else
+          Cpp_JSON_ProjectEditor.openTransformEditorFor(node.groupId, node.datasetId)
+
         break
       case "filter":
-        Cpp_JSON_ProjectEditor.openFilterEditorFor(node.groupId, node.datasetId)
+        if (inspecting)
+          Cpp_JSON_ProjectEditor.selectDataset(node.groupId, node.datasetId)
+        else
+          Cpp_JSON_ProjectEditor.openFilterEditorFor(node.groupId, node.datasetId)
+
         break
       case "mqtt-publisher":
         Cpp_JSON_ProjectEditor.selectMqttPublisher()
@@ -182,10 +353,84 @@ Item {
     function onLanguageChanged() { root.reloadDiagram() }
   }
 
+  //
+  // The editor's selection moved (a click here, an add, a move, an undo): mirror it.
+  //
+  Connections {
+    target: Cpp_JSON_ProjectEditor
+    function onSelectedTextChanged() { root.refreshSelection() }
+    function onInspectionChanged()   { root.refreshSelection() }
+  }
+
+  //
+  // Keyboard: Delete and duplicate act on the selected block, Escape cancels a drag.
+  //
+  Keys.onPressed: (event) => {
+    if (!root.activeFocus)
+      return
+
+    if (event.key === Qt.Key_Escape && dragController.active) {
+      dragController.cancel()
+      event.accepted = true
+      return
+    }
+
+    const node = root.selectedKey !== "" ? root.nodeByKey(root.selectedKey) : null
+    if (node === null)
+      return
+
+    if (event.key === Qt.Key_Delete || event.key === Qt.Key_Backspace) {
+      root.runOn(node, "editor.menu.delete")
+      event.accepted = true
+    } else if (event.key === Qt.Key_D && (event.modifiers & Qt.ControlModifier)) {
+      root.runOn(node, "editor.menu.duplicate")
+      event.accepted = true
+    }
+  }
+
   Component.onCompleted: { seedCollapseFromModel(); reloadDiagram() }
   onVisibleChanged: if (visible) { reloadDiagram(); canvas.requestPaint() }
   onWidthChanged:   if (visible && width > 0) reloadDiagram()
   onHeightChanged:  if (visible && height > 0) reloadDiagram()
+
+  //
+  // Block palette (left) and inspector (right); the canvas takes what is between them.
+  //
+  Diagram.DiagramPalette {
+    id: blockPalette
+
+    commandModel: menuModel
+    controller: dragController
+    visible: root.paletteVisible
+    width: visible ? implicitWidth : 0
+    anchors { top: parent.top; left: parent.left; bottom: parent.bottom }
+
+    onDragCanceled: dragController.cancel()
+    onDragStarted: (payload) => root.beginDrag(payload)
+    onDragEnded: (sceneX, sceneY) => root.dropAt(sceneX, sceneY)
+    onDragMoved: (sceneX, sceneY) => root.dragTo(sceneX, sceneY)
+    onAddRequested: (commandId) => dragController.addAt(
+                      commandId,
+                      root.selectedKey !== "" ? root.nodeByKey(root.selectedKey) : null)
+  }
+
+  Diagram.DiagramInspector {
+    id: inspector
+
+    visible: root.inspectorVisible
+    width: visible ? Math.min(implicitWidth, root.width * 0.4) : 0
+    anchors { top: parent.top; right: parent.right; bottom: parent.bottom }
+  }
+
+  Diagram.DiagramDragController {
+    id: dragController
+
+    bindings: menuBindings
+    commandModel: menuModel
+    nodeTargets: menuController
+
+    onRefused: (reason) => notice.show(reason)
+  }
 
   //
   // Flickable + scaled canvas.
@@ -194,7 +439,12 @@ Item {
     id: flickable
 
     clip: true
-    anchors.fill: parent
+    anchors {
+      top: parent.top
+      bottom: parent.bottom
+      right: inspector.left
+      left: blockPalette.right
+    }
     contentWidth:  Math.max(root.contentW * root.zoom, width)
     contentHeight: Math.max(root.contentH * root.zoom, height)
     boundsBehavior: Flickable.StopAtBounds
@@ -257,16 +507,23 @@ Item {
     // Scaled content item (sized to max(content, viewport) for the bg MouseArea)
     //
     Item {
+      id: content
+
       width:  Math.max(root.contentW * root.zoom, flickable.width)
       height: Math.max(root.contentH * root.zoom, flickable.height)
 
       //
-      // Background right-click -> "Add ..." menu
+      // Background: right-click opens the "Add ..." menu, left-click deselects
       //
       MouseArea {
         anchors.fill: parent
-        acceptedButtons: Qt.RightButton
-        onClicked: menuController.openForBackground()
+        acceptedButtons: Qt.LeftButton | Qt.RightButton
+        onClicked: (mouse) => {
+          if (mouse.button === Qt.RightButton)
+            menuController.openForBackground()
+          else
+            root.clearSelection()
+        }
       }
 
       //
@@ -278,6 +535,7 @@ Item {
         zoom: root.zoom
         arrows: root.arrows
         anchors.fill: parent
+        focusKey: root.selectedKey
 
         onAvailableChanged: if (available) root.reloadDiagram()
       }
@@ -290,8 +548,20 @@ Item {
 
         delegate: Diagram.DiagramNode {
           zoom: root.zoom
+          selectedKey: root.selectedKey
+          dropId: dragController.hoverId
           pinnedKey: menuController.pinnedKey
+          draggable: dragController.allowed && dragController.kindOfNode(modelData) !== ""
 
+          onDragCanceled: dragController.cancel()
+          onSelected: (node) => root.inspectNode(node)
+          onDragEnded: (sceneX, sceneY) => root.dropAt(sceneX, sceneY)
+          onDragMoved: (sceneX, sceneY) => root.dragTo(sceneX, sceneY)
+          onDragStarted: (node) => root.beginDrag({
+                           "origin": "node", "kind": dragController.kindOfNode(node),
+                           "commandId": "", "node": node,
+                           "label": node.label || "", "icon": node.icon || ""
+                         })
           onActivated: (node) => root.selectNode(node)
           onCollapseToggled: (key) => root.toggleCollapse(key)
           onContextMenuRequested: (node) => menuController.openForNode(node)
@@ -300,6 +570,85 @@ Item {
     }
   }
 
+  //
+  // Drag ghost: owned by the view, never by a node, so a rebuild cannot destroy it mid-drag
+  //
+  Rectangle {
+    id: ghost
+
+    z: 10
+    opacity: 0.9
+    height: 24
+    radius: height / 2
+    visible: dragController.active
+    width: ghostRow.implicitWidth + 20
+    color: Cpp_ThemeManager.colors["highlight"]
+
+    Row {
+      id: ghostRow
+
+      spacing: 6
+      anchors.centerIn: parent
+
+      Image {
+        width: 14
+        height: 14
+        sourceSize: Qt.size(14, 14)
+        visible: source.toString() !== ""
+        anchors.verticalCenter: parent.verticalCenter
+        source: dragController.active ? dragController.payload.icon : ""
+      }
+
+      Text {
+        anchors.verticalCenter: parent.verticalCenter
+        font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
+        color: Cpp_ThemeManager.colors["highlighted_text"]
+        text: dragController.active ? dragController.payload.label : ""
+      }
+    }
+  }
+
+  //
+  // Refusal notice: why a drop did nothing
+  //
+  Rectangle {
+    id: notice
+
+    function show(reason) {
+      noticeText.text = reason
+      notice.visible = true
+      noticeTimer.restart()
+    }
+
+    z: 9
+    radius: 5
+    height: 28
+    visible: false
+    border.width: 1
+    width: noticeText.implicitWidth + 24
+    color: Cpp_ThemeManager.colors["groupbox_background"]
+    border.color: Cpp_ThemeManager.colors["groupbox_border"]
+    anchors {
+      bottomMargin: 12
+      bottom: parent.bottom
+      horizontalCenter: flickable.horizontalCenter
+    }
+
+    Text {
+      id: noticeText
+
+      anchors.centerIn: parent
+      font: Cpp_Misc_CommonFonts.uiFont
+      color: Cpp_ThemeManager.colors["text"]
+    }
+
+    Timer {
+      id: noticeTimer
+
+      interval: 3500
+      onTriggered: notice.visible = false
+    }
+  }
 
   //
   // Painter Code Dialog (commercial; resolved on first open)

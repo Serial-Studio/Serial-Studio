@@ -18,10 +18,6 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   plus the add badge) and `editor/frequency-markers` (24 px; an Icons8 pick). Until then the
   Office set falls back to Basic's drawings for these two.
 
-- [ ] Spec 0134 (to write after spec 0133 lands): build a project from the Project Editor's
-  overview diagram, Simulink style. Asked for by the maintainer on 2026-12-12; the filter block
-  of spec 0133 is its first case.
-
 - [ ] Spec 0127 placeholder: `commands/lanes` (the Multi-Plot toolbar) borrows
   `commands/poliline` in `MultiPlot.qml` and in the `Plots.md` toolbar table until it has its
   own glyph.

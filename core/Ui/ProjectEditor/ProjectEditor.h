@@ -35,6 +35,7 @@
 #include "ProjectEditor/EditorFilter.h"
 #include "ProjectEditor/EditorForms.h"
 #include "ProjectEditor/EditorInflux.h"
+#include "ProjectEditor/EditorInspection.h"
 #include "ProjectEditor/EditorMqtt.h"
 #include "ProjectEditor/EditorMultiSelect.h"
 #include "ProjectEditor/EditorSelection.h"
@@ -99,6 +100,13 @@ class ProjectEditor : public QObject {
   Q_PROPERTY(CurrentView currentView
              READ currentView
              NOTIFY currentViewChanged)
+  Q_PROPERTY(bool inspecting
+             READ inspecting
+             WRITE setInspecting
+             NOTIFY inspectionChanged)
+  Q_PROPERTY(CurrentView inspectedView
+             READ inspectedView
+             NOTIFY inspectionChanged)
   Q_PROPERTY(bool canGoBack
              READ canGoBack
              NOTIFY navHistoryChanged)
@@ -213,6 +221,7 @@ signals:
   void groupModelChanged();
   void sourceModelChanged();
   void currentViewChanged();
+  void inspectionChanged();
   void navHistoryChanged();
   void selectedTextChanged();
   void actionModelChanged();
@@ -244,6 +253,7 @@ private:
   friend class EditorFilter;
   friend class EditorForms;
   friend class EditorInflux;
+  friend class EditorInspection;
   friend class EditorMqtt;
   friend class EditorMultiSelect;
   friend class EditorSelection;
@@ -393,6 +403,19 @@ public:
   Q_ENUM(DatasetDialog)
 
   [[nodiscard]] CurrentView currentView() const;
+
+  [[nodiscard]] bool inspecting() const noexcept { return m_inspection.active(); }
+
+  [[nodiscard]] CurrentView inspectedView() const noexcept
+  {
+    return static_cast<CurrentView>(m_inspection.heldView());
+  }
+
+  [[nodiscard]] CurrentView contentView() const noexcept
+  {
+    return static_cast<CurrentView>(m_inspection.contentView(m_currentView));
+  }
+
   [[nodiscard]] bool canGoBack() const noexcept;
   [[nodiscard]] bool canGoForward() const noexcept;
   [[nodiscard]] Q_INVOKABLE int navDirection() const noexcept;
@@ -542,6 +565,19 @@ public slots:
   void openTransformEditor();
   void openTransformEditorFor(int groupId, int datasetId);
   void setSuppressViewChange(bool suppress) noexcept;
+
+  void setInspecting(bool inspecting) { m_inspection.setActive(inspecting); }
+
+  void clearInspection() { m_inspection.clear(); }
+
+  void resyncInspection() { m_inspection.resync(); }
+
+  void leaveInspection()
+  {
+    m_inspection.resync();
+    m_inspection.setActive(false);
+  }
+
   void openAlarmBandsEditorForSelection();
   void commitAlarmBands(int groupId, int datasetId, const QVariantList& bands);
   void commitConnectionSequence(int sourceId, const QString& json);
@@ -713,6 +749,7 @@ private:
   EditorMultiSelect m_multiSelect;
   EditorMqtt m_mqtt;
   EditorInflux m_influx;
+  EditorInspection m_inspection;
   EditorVocabulary m_vocabulary;
   EditorFilter m_filter;
 };

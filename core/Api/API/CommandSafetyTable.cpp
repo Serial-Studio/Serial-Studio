@@ -28,7 +28,7 @@
 namespace API::CommandSafety {
 
 // clang-format off
-static constexpr std::array<Entry, 477> kEntries = {{
+static constexpr std::array<Entry, 481> kEntries = {{
   {QLatin1StringView("alarms.acknowledge"), Tier::Confirm, false},
   {QLatin1StringView("alarms.clear"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("alarms.getProjectSounds"), Tier::Safe, false},
@@ -323,6 +323,7 @@ static constexpr std::array<Entry, 477> kEntries = {{
   {QLatin1StringView("project.action.delete"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("project.action.duplicate"), Tier::Confirm, false},
   {QLatin1StringView("project.action.list"), Tier::Safe, false},
+  {QLatin1StringView("project.action.moveToSource"), Tier::AlwaysConfirm, true},
   {QLatin1StringView("project.action.update"), Tier::Confirm, false},
   {QLatin1StringView("project.activate"), Tier::Confirm, false},
   {QLatin1StringView("project.batch"), Tier::Confirm, false},
@@ -360,6 +361,7 @@ static constexpr std::array<Entry, 477> kEntries = {{
   {QLatin1StringView("project.dataset.list"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.listFilters"), Tier::Safe, false},
   {QLatin1StringView("project.dataset.move"), Tier::Confirm, false},
+  {QLatin1StringView("project.dataset.moveToGroup"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setAlarmBands"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setFFTMarkers"), Tier::Confirm, false},
   {QLatin1StringView("project.dataset.setFilter"), Tier::Confirm, false},
@@ -394,6 +396,7 @@ static constexpr std::array<Entry, 477> kEntries = {{
   {QLatin1StringView("project.group.get"), Tier::Safe, false},
   {QLatin1StringView("project.group.list"), Tier::Safe, false},
   {QLatin1StringView("project.group.move"), Tier::Confirm, false},
+  {QLatin1StringView("project.group.moveToSource"), Tier::AlwaysConfirm, true},
   {QLatin1StringView("project.group.update"), Tier::Confirm, false},
   {QLatin1StringView("project.loadJson"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("project.mqtt.publisher.getConfig"), Tier::Safe, false},
@@ -409,6 +412,7 @@ static constexpr std::array<Entry, 477> kEntries = {{
   {QLatin1StringView("project.outputWidget.dryRun"), Tier::Safe, false},
   {QLatin1StringView("project.outputWidget.duplicate"), Tier::Confirm, false},
   {QLatin1StringView("project.outputWidget.get"), Tier::Safe, false},
+  {QLatin1StringView("project.outputWidget.moveToPanel"), Tier::AlwaysConfirm, true},
   {QLatin1StringView("project.outputWidget.update"), Tier::Confirm, false},
   {QLatin1StringView("project.painter.dryRun"), Tier::Safe, false},
   {QLatin1StringView("project.painter.getCode"), Tier::Safe, false},

@@ -34,6 +34,13 @@ Canvas {
   property real zoom: 1.0
   property var arrows: []
 
+  //
+  // Key of the hovered or selected block; its links are drawn in the highlight color.
+  //
+  property string focusKey: ""
+
+  onFocusKeyChanged: requestPaint()
+
   onPaint: {
     const ctx = getContext("2d")
     ctx.clearRect(0, 0, width, height)
@@ -44,14 +51,20 @@ Canvas {
       const x1 = a.x1 * z, y1 = a.y1 * z
       const x2 = a.x2 * z, y2 = a.y2 * z
 
-      ctx.strokeStyle = Cpp_ThemeManager.colors["mid"]
-      ctx.fillStyle   = Cpp_ThemeManager.colors["mid"]
-      ctx.lineWidth   = 1.5 * z
-      ctx.setLineDash([])
+      const isLink  = a.link !== undefined
+      const focused = isLink && canvas.focusKey !== ""
+                      && (a.fromKey === canvas.focusKey || a.toKey === canvas.focusKey)
+      const color   = focused ? Cpp_ThemeManager.colors["highlight"]
+                              : Cpp_ThemeManager.colors["mid"]
+
+      ctx.strokeStyle = color
+      ctx.fillStyle   = color
+      ctx.globalAlpha = isLink && !focused ? 0.55 : 1.0
+      ctx.lineWidth   = (isLink ? 1.0 : 1.5) * z
 
       const hl  = 7 * z
       const sin = Math.sin(Math.PI / 6)
-      ctx.setLineDash([])
+      ctx.setLineDash(isLink ? [4 * z, 3 * z] : [])
 
       if (a.verticalEnd) {
         const dirY = (y2 >= y1) ? 1 : -1

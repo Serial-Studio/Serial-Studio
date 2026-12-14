@@ -116,7 +116,7 @@ bool EditorSelection::selectSourceItem(QStandardItem* item)
     }
   }
 
-  if (m_editor.m_currentView == SourceView && live.sourceId == m_editor.m_selectedSource.sourceId)
+  if (m_editor.contentView() == SourceView && live.sourceId == m_editor.m_selectedSource.sourceId)
     return true;
 
   m_editor.setCurrentView(SourceView);
@@ -603,6 +603,8 @@ void EditorSelection::navigateBack()
   if (!canGoBack() || !m_editor.m_selectionModel)
     return;
 
+  m_editor.m_inspection.setActive(false);
+
   QStandardItem* target = nullptr;
   const int index       = m_nav.previousResolvable([this, &target](const NavEntry& entry) {
     target = resolveNavEntry(entry);
@@ -638,6 +640,8 @@ void EditorSelection::navigateForward()
 {
   if (!canGoForward() || !m_editor.m_selectionModel)
     return;
+
+  m_editor.m_inspection.setActive(false);
 
   QStandardItem* target = nullptr;
   const int index       = m_nav.nextResolvable([this, &target](const NavEntry& entry) {

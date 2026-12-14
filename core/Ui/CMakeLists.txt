@@ -344,6 +344,7 @@ target_sources(
   ProjectEditor/EditorMultiSelect.cpp
   ProjectEditor/EditorFilter.cpp
   ProjectEditor/EditorInflux.cpp
+  ProjectEditor/EditorInspection.cpp
   ProjectEditor/EditorMqtt.cpp
   ProjectEditor/EditorVocabulary.cpp
   ProjectEditor/ProjectNavHistory.cpp
@@ -375,6 +376,7 @@ target_sources(
   ProjectEditor/EditorMultiSelect.h
   ProjectEditor/EditorFilter.h
   ProjectEditor/EditorInflux.h
+  ProjectEditor/EditorInspection.h
   ProjectEditor/EditorMqtt.h
   ProjectEditor/EditorVocabulary.h
   ProjectEditor/ProjectEditorIcons.h

@@ -811,12 +811,12 @@ bool EditorSummaries::canMoveCurrent(int direction) const
 {
   const int step = direction < 0 ? -1 : 1;
 
-  if (m_editor.m_currentView == GroupView) {
+  if (m_editor.contentView() == GroupView) {
     const int target = m_editor.m_selectedGroup.groupId + step;
     return m_editor.m_selectedGroup.groupId >= 0 && target >= 0 && target < m_model.groupCount();
   }
 
-  if (m_editor.m_currentView == ActionView) {
+  if (m_editor.contentView() == ActionView) {
     const int target = m_editor.m_selectedAction.actionId + step;
     return m_editor.m_selectedAction.actionId >= 0 && target >= 0
         && target < static_cast<int>(m_model.actions().size());
@@ -824,7 +824,7 @@ bool EditorSummaries::canMoveCurrent(int direction) const
 
   const auto& groups = m_model.groups();
 
-  if (m_editor.m_currentView == DatasetView) {
+  if (m_editor.contentView() == DatasetView) {
     const int gid = m_editor.m_selectedDataset.groupId;
     if (gid < 0 || static_cast<size_t>(gid) >= groups.size())
       return false;
@@ -834,7 +834,7 @@ bool EditorSummaries::canMoveCurrent(int direction) const
         && target < static_cast<int>(groups[static_cast<size_t>(gid)].datasets.size());
   }
 
-  if (m_editor.m_currentView == OutputWidgetView) {
+  if (m_editor.contentView() == OutputWidgetView) {
     const int gid = m_editor.m_selectedOutputWidget.groupId;
     if (gid < 0 || static_cast<size_t>(gid) >= groups.size())
       return false;
@@ -844,12 +844,12 @@ bool EditorSummaries::canMoveCurrent(int direction) const
         && target < static_cast<int>(groups[static_cast<size_t>(gid)].outputWidgets.size());
   }
 
-  if (m_editor.m_currentView == WorkspaceView)
+  if (m_editor.contentView() == WorkspaceView)
     return siblingWorkspaceIndex(m_model.editorWorkspaces(), m_editor.m_selectedWorkspaceId, step)
         >= 0;
 
-  return m_editor.m_currentView == GroupFolderView || m_editor.m_currentView == TableFolderView
-      || m_editor.m_currentView == WorkspaceFolderView;
+  return m_editor.contentView() == GroupFolderView || m_editor.contentView() == TableFolderView
+      || m_editor.contentView() == WorkspaceFolderView;
 }
 
 /**
@@ -857,7 +857,7 @@ bool EditorSummaries::canMoveCurrent(int direction) const
  */
 bool EditorSummaries::moveCurrentGroup(int direction)
 {
-  if (m_editor.m_currentView != GroupView)
+  if (m_editor.contentView() != GroupView)
     return false;
 
   const int gid = m_editor.m_selectedGroup.groupId;
@@ -881,7 +881,7 @@ bool EditorSummaries::moveCurrentGroup(int direction)
  */
 bool EditorSummaries::moveCurrentDataset(int direction)
 {
-  if (m_editor.m_currentView != DatasetView)
+  if (m_editor.contentView() != DatasetView)
     return false;
 
   const int gid = m_editor.m_selectedDataset.groupId;
@@ -910,7 +910,7 @@ bool EditorSummaries::moveCurrentDataset(int direction)
  */
 bool EditorSummaries::moveCurrentAction(int direction)
 {
-  if (m_editor.m_currentView != ActionView)
+  if (m_editor.contentView() != ActionView)
     return false;
 
   const int aid = m_editor.m_selectedAction.actionId;
@@ -931,7 +931,7 @@ bool EditorSummaries::moveCurrentAction(int direction)
  */
 bool EditorSummaries::moveCurrentOutputWidget(int direction)
 {
-  if (m_editor.m_currentView != OutputWidgetView)
+  if (m_editor.contentView() != OutputWidgetView)
     return false;
 
   const int gid = m_editor.m_selectedOutputWidget.groupId;

@@ -39,7 +39,7 @@ static constexpr qint64 kNeverRefiltered = std::numeric_limits<qint64>::min();
 /**
  * @brief What a slot holds before its filter has taken a sample.
  */
-static constexpr double kNoSample = std::numeric_limits<double>::quiet_NaN();
+static constexpr double kUnfedSample = std::numeric_limits<double>::quiet_NaN();
 
 //--------------------------------------------------------------------------------------------------
 // Construction and build
@@ -96,8 +96,12 @@ void DataModel::DatasetFilterBank::build(Frame& frame)
       }
 
       dataset.filterSlot = static_cast<int>(m_slots.size());
-      m_slots.push_back(
-        {std::move(*channel), kNeverRefiltered, kNoSample, kNoSample, dataset.uniqueId, false});
+      m_slots.push_back({std::move(*channel),
+                         kNeverRefiltered,
+                         kUnfedSample,
+                         kUnfedSample,
+                         dataset.uniqueId,
+                         false});
     }
   }
 
@@ -112,8 +116,8 @@ void DataModel::DatasetFilterBank::reset() noexcept
 {
   for (auto& slot : m_slots) {
     slot.channel.reset();
-    slot.input        = kNoSample;
-    slot.held         = kNoSample;
+    slot.input        = kUnfedSample;
+    slot.held         = kUnfedSample;
     slot.refilteredMs = kNeverRefiltered;
     slot.failed       = false;
   }

@@ -85,6 +85,21 @@ QtObject {
   }
 
   //
+  // Visible block for one end of a link: the block itself, or its group card when the group
+  // is collapsed; undefined when a collapsed folder or device hides both.
+  //
+  function linkEnd(byKey, key) {
+    if (byKey[key] !== undefined)
+      return byKey[key]
+
+    const parts = key.split(":")
+    if ((parts[0] === "ds" || parts[0] === "tx") && parts.length === 3)
+      return byKey["grp:" + parts[1]]
+
+    return undefined
+  }
+
+  //
   // True when the project's MQTT Publisher is enabled (Pro-only context property).
   //
   function mqttPublisherEnabled() {
@@ -97,10 +112,11 @@ QtObject {
   // Column layout L->R: Device | Frame Parser/Actions/Outputs | Folders | Groups & Datasets.
   // Returns { nodes, arrows, contentW, contentH }.
   //
-  function build(sources, groups, actions, tables) {
+  function build(sources, groups, actions, tables, links) {
     const newNodes  = []
     const newArrows = []
     tables = tables || []
+    links  = links  || []
 
     // -- fixed left columns (device + frame parser); folder/group columns computed below -----
     const colW   = layout.nodeW + layout.hGap
@@ -243,6 +259,7 @@ QtObject {
         actionId:     -1,
         widget:       grp.widget || "",
         collapsed:    collapsed,
+        acceptsDatasets: grp.acceptsDatasets === true,
         collapseKey:  dsList.length > 0 ? ("grp:" + grp.groupId) : undefined,
         siblingCount: groups.length,
         x:            colGrp,
@@ -762,6 +779,7 @@ QtObject {
           datasetId: -1,
           actionId:  -1,
           tableName: tbl.name || "",
+          tablePath: tbl.path || tbl.name || "",
           x:         colTbl,
           y:         centerY - layout.nodeH / 2,
           w:         layout.nodeW,
@@ -944,6 +962,29 @@ QtObject {
     //
     for (const n of newNodes)
       n.key = layout.nodeKey(n)
+
+    //
+    // Links beside the flow (spec 0134): table reads and computed inputs, resolved to the
+    // blocks that are visible now. An end hidden in a collapsed group lands on the group.
+    //
+    const byKey = {}
+    for (const n of newNodes)
+      if (n.key !== "")
+        byKey[n.key] = n
+
+    for (const link of links) {
+      const from = layout.linkEnd(byKey, link.from)
+      const to   = layout.linkEnd(byKey, link.to)
+      if (!from || !to || from === to)
+        continue
+
+      const forward = from.x + from.w <= to.x
+      newArrows.push({
+        x1: forward ? from.x + from.w : from.x, y1: from.y + from.h / 2,
+        x2: forward ? to.x : to.x + to.w,       y2: to.y + to.h / 2,
+        link: link.kind, fromKey: from.key, toKey: to.key
+      })
+    }
 
     return {
       "nodes":    newNodes,

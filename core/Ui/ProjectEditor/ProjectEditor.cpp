@@ -133,6 +133,7 @@ DataModel::ProjectEditor::ProjectEditor()
   , m_multiSelect(*this, m_projectModelRef)
   , m_mqtt(*this)
   , m_influx(*this)
+  , m_inspection(*this)
   , m_vocabulary(*this)
   , m_filter(*this, m_projectModelRef)
 {
@@ -745,6 +746,9 @@ void DataModel::ProjectEditor::generateComboBoxModels()
 void DataModel::ProjectEditor::setCurrentView(const DataModel::ProjectEditor::CurrentView view)
 {
   if (m_suppressViewChange) [[unlikely]]
+    return;
+
+  if (m_inspection.divert(m_currentView, view))
     return;
 
   if (m_currentView == view)

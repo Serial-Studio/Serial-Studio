@@ -380,6 +380,9 @@ set(QML_SOURCES
   qml/ProjectEditor/Views/FlowDiagram/DiagramIcons.qml
   qml/ProjectEditor/Views/FlowDiagram/DiagramArrows.qml
   qml/ProjectEditor/Views/FlowDiagram/DiagramNode.qml
+  qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml
+  qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml
+  qml/ProjectEditor/Views/FlowDiagram/DiagramDragController.qml
   qml/ProjectEditor/Views/FlowDiagram/DiagramMenuController.qml
   qml/ProjectEditor/Views/FlowDiagram/NodePill.qml
   qml/ProjectEditor/Views/FlowDiagram/NodeTransform.qml

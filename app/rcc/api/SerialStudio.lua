@@ -1762,6 +1762,13 @@ function project.action.list()
   return apiCall('project.action.list', p)
 end
 
+function project.action.moveToSource(actionId, sourceId)
+  local p = {}
+  p['actionId'] = actionId
+  p['sourceId'] = sourceId
+  return apiCall('project.action.moveToSource', p)
+end
+
 function project.action.update(actionId)
   local p = {}
   p['actionId'] = actionId
@@ -1970,6 +1977,19 @@ function project.dataset.getFFTMarkers(groupId, datasetId)
   return apiCall('project.dataset.getFFTMarkers', p)
 end
 
+function project.dataset.getFilter(groupId, datasetId)
+  local p = {}
+  p['groupId'] = groupId
+  p['datasetId'] = datasetId
+  return apiCall('project.dataset.getFilter', p)
+end
+
+function project.dataset.getFilterSchema(filter)
+  local p = {}
+  p['filter'] = filter
+  return apiCall('project.dataset.getFilterSchema', p)
+end
+
 function project.dataset.getLabels(groupId, datasetId)
   local p = {}
   p['groupId'] = groupId
@@ -1983,12 +2003,25 @@ function project.dataset.list(options)
   return apiCall('project.dataset.list', p)
 end
 
+function project.dataset.listFilters()
+  local p = {}
+  return apiCall('project.dataset.listFilters', p)
+end
+
 function project.dataset.move(uniqueId, newPosition, options)
   local p = {}
   p['uniqueId'] = uniqueId
   p['newPosition'] = newPosition
   if options then for k, v in pairs(options) do p[k] = v end end
   return apiCall('project.dataset.move', p)
+end
+
+function project.dataset.moveToGroup(uniqueId, groupId, options)
+  local p = {}
+  p['uniqueId'] = uniqueId
+  p['groupId'] = groupId
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('project.dataset.moveToGroup', p)
 end
 
 function project.dataset.setAlarmBands(groupId, datasetId, alarmBands)
@@ -2005,6 +2038,15 @@ function project.dataset.setFFTMarkers(groupId, datasetId, fftMarkers)
   p['datasetId'] = datasetId
   p['fftMarkers'] = fftMarkers
   return apiCall('project.dataset.setFFTMarkers', p)
+end
+
+function project.dataset.setFilter(groupId, datasetId, filter, options)
+  local p = {}
+  p['groupId'] = groupId
+  p['datasetId'] = datasetId
+  p['filter'] = filter
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('project.dataset.setFilter', p)
 end
 
 function project.dataset.setLabels(groupId, datasetId, labels, options)
@@ -2219,6 +2261,13 @@ function project.group.move(groupId, newPosition, options)
   return apiCall('project.group.move', p)
 end
 
+function project.group.moveToSource(groupId, sourceId)
+  local p = {}
+  p['groupId'] = groupId
+  p['sourceId'] = sourceId
+  return apiCall('project.group.moveToSource', p)
+end
+
 function project.group.update(groupId)
   local p = {}
   p['groupId'] = groupId
@@ -2310,6 +2359,15 @@ function project.outputWidget.get(groupId, widgetId)
   p['groupId'] = groupId
   p['widgetId'] = widgetId
   return apiCall('project.outputWidget.get', p)
+end
+
+function project.outputWidget.moveToPanel(groupId, widgetId, toGroupId, options)
+  local p = {}
+  p['groupId'] = groupId
+  p['widgetId'] = widgetId
+  p['toGroupId'] = toGroupId
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('project.outputWidget.moveToPanel', p)
 end
 
 function project.outputWidget.update(groupId, widgetId)

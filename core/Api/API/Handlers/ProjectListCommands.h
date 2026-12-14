@@ -43,6 +43,16 @@ public:
 
 private:
   void registerResolverCommands();
+  void registerReparentCommands();
+
+  [[nodiscard]] static CommandResponse groupMoveToSource(const QString& id,
+                                                         const QJsonObject& params);
+  [[nodiscard]] static CommandResponse actionMoveToSource(const QString& id,
+                                                          const QJsonObject& params);
+  [[nodiscard]] static CommandResponse datasetMoveToGroup(const QString& id,
+                                                          const QJsonObject& params);
+  [[nodiscard]] static CommandResponse outputWidgetMoveToPanel(const QString& id,
+                                                               const QJsonObject& params);
 
   [[nodiscard]] static CommandResponse groupMove(const QString& id, const QJsonObject& params);
   [[nodiscard]] static CommandResponse groupsList(const QString& id, const QJsonObject& params);

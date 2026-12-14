@@ -29,8 +29,10 @@
 #include "AppState.h"
 #include "Core/DataModel/PropertyValidators.h"
 #include "Core/SerialStudio.h"
+#include "DataModel/Project/ProjectEntities.h"
 #include "DataModel/Project/ProjectTables.h"
 #include "DataModel/ProjectModel.h"
+#include "DataModel/Scripting/ScriptReferenceScan.h"
 
 namespace DataModel {
 
@@ -721,18 +723,20 @@ QVariantList DataModel::ProjectPresentation::groupsForDiagram() const
     outputWidgets.reserve(static_cast<qsizetype>(grp.outputWidgets.size()));
     for (const auto& ow : grp.outputWidgets) {
       QVariantMap owMap;
+      owMap[Keys::SourceId]   = ow.sourceId;
       owMap[Keys::Title]      = ow.title;
       owMap[Keys::OutputType] = static_cast<int>(ow.type);
       outputWidgets.append(owMap);
     }
 
-    map[Keys::SourceId]       = grp.sourceId;
-    map[Keys::Title]          = grp.title;
-    map[Keys::Widget]         = grp.widget;
-    map[Keys::GroupType]      = static_cast<int>(grp.groupType);
-    map[Keys::ParentFolderId] = grp.parentFolderId;
-    map[Keys::Datasets]       = datasets;
-    map[Keys::OutputWidgets]  = outputWidgets;
+    map[Keys::SourceId]                    = grp.sourceId;
+    map[Keys::Title]                       = grp.title;
+    map[Keys::Widget]                      = grp.widget;
+    map[Keys::GroupType]                   = static_cast<int>(grp.groupType);
+    map[Keys::ParentFolderId]              = grp.parentFolderId;
+    map[QStringLiteral("acceptsDatasets")] = ProjectEntities::acceptsDatasets(grp);
+    map[Keys::Datasets]                    = datasets;
+    map[Keys::OutputWidgets]               = outputWidgets;
     result.append(map);
   }
 
@@ -774,10 +778,152 @@ QVariantList DataModel::ProjectPresentation::tablesForDiagram() const
   for (const auto& tbl : tables) {
     QVariantMap map;
     map[Keys::Name]                      = tbl.name;
+    map[QStringLiteral("path")]          = m_model.m_tables.tablePathFor(tbl);
     map[Keys::ParentFolderId]            = tbl.parentFolderId;
     map[QStringLiteral("registerCount")] = static_cast<int>(tbl.registers.size());
     result.append(map);
   }
 
   return result;
+}
+
+//--------------------------------------------------------------------------------------------------
+// Diagram links (spec 0134)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Scans @p code for literal table and dataset names. A language of JavaScript or Lua
+ *        picks that comment syntax; any other value scans both ways and merges, since a
+ *        display link from a commented-out call costs less than a missing one.
+ */
+[[nodiscard]] static DataModel::ScriptReferenceScan::References scanScript(const QString& code,
+                                                                           const int language)
+{
+  namespace Scan = DataModel::ScriptReferenceScan;
+  if (language == SerialStudio::JavaScript || language == SerialStudio::Lua)
+    return Scan::scan(code, language == SerialStudio::Lua);
+
+  auto refs      = Scan::scan(code, false);
+  const auto lua = Scan::scan(code, true);
+  for (const auto& table : lua.tables)
+    if (!refs.tables.contains(table))
+      refs.tables.append(table);
+
+  for (const auto& alias : lua.datasetAliases)
+    if (!refs.datasetAliases.contains(alias))
+      refs.datasetAliases.append(alias);
+
+  for (const int id : lua.datasetIds)
+    if (!refs.datasetIds.contains(id))
+      refs.datasetIds.append(id);
+
+  return refs;
+}
+
+/**
+ * @brief Appends one link record; the keys are the overview diagram's node keys.
+ */
+static void appendLink(QVariantList& links,
+                       const QString& kind,
+                       const QString& from,
+                       const QString& to)
+{
+  QVariantMap link;
+  link[QStringLiteral("kind")] = kind;
+  link[QStringLiteral("from")] = from;
+  link[QStringLiteral("to")]   = to;
+  links.append(link);
+}
+
+/**
+ * @brief Appends a table link to @p reader for each existing table @p refs names.
+ */
+static void appendTableLinks(QVariantList& links,
+                             const DataModel::ScriptReferenceScan::References& refs,
+                             const QSet<QString>& tables,
+                             const QString& reader)
+{
+  for (const auto& table : refs.tables)
+    if (tables.contains(table))
+      appendLink(links, QStringLiteral("table"), QStringLiteral("tbl:") + table, reader);
+}
+
+/**
+ * @brief Builds the diagram node key of a dataset's pill ("ds") or transform block ("tx").
+ */
+[[nodiscard]] static QString datasetNodeKey(const QLatin1StringView prefix,
+                                            const DataModel::Group& group,
+                                            const DataModel::Dataset& dataset)
+{
+  return prefix + QLatin1Char(':') + QString::number(group.groupId) + QLatin1Char(':')
+       + QString::number(dataset.datasetId);
+}
+
+/**
+ * @brief Appends the links of one dataset transform: the tables it names and the datasets it
+ *        reads by unique id or alias.
+ */
+static void appendTransformLinks(QVariantList& links,
+                                 const DataModel::Group& group,
+                                 const DataModel::Dataset& dataset,
+                                 const QSet<QString>& tables,
+                                 const QHash<int, QString>& pillByUid,
+                                 const QHash<QString, QString>& pillByAlias)
+{
+  if (dataset.transformCode.trimmed().isEmpty())
+    return;
+
+  const auto reader = datasetNodeKey(QLatin1StringView("tx"), group, dataset);
+  const auto refs   = scanScript(dataset.transformCode, dataset.transformLanguage);
+  appendTableLinks(links, refs, tables, reader);
+
+  QStringList inputs;
+  for (const int uid : refs.datasetIds)
+    inputs.append(pillByUid.value(uid));
+
+  for (const auto& alias : refs.datasetAliases)
+    inputs.append(pillByAlias.value(alias));
+
+  for (const auto& input : std::as_const(inputs))
+    if (!input.isEmpty())
+      appendLink(links, QStringLiteral("dataset"), input, reader);
+}
+
+/**
+ * @brief Returns the links the overview diagram draws beside the flow: a table to every script
+ *        that names it, and a dataset to every transform that reads it. Derived from script
+ *        text by a literal-name scan, so it is a display aid and never a dependency graph.
+ */
+QVariantList DataModel::ProjectPresentation::linksForDiagram() const
+{
+  QSet<QString> tables;
+  for (const auto& table : m_model.tables())
+    tables.insert(table.name);
+
+  QHash<int, QString> pillByUid;
+  QHash<QString, QString> pillByAlias;
+  for (const auto& group : m_model.groups())
+    for (const auto& dataset : group.datasets) {
+      const auto key = datasetNodeKey(QLatin1StringView("ds"), group, dataset);
+      pillByUid.insert(dataset.uniqueId, key);
+      if (!dataset.alias.isEmpty())
+        pillByAlias.insert(dataset.alias, key);
+    }
+
+  QVariantList links;
+  for (const auto& source : m_model.sources())
+    if (source.frameParserLanguage != SerialStudio::Native)
+      appendTableLinks(links,
+                       scanScript(source.frameParserCode, source.frameParserLanguage),
+                       tables,
+                       QStringLiteral("fp:%1").arg(source.sourceId));
+
+  appendTableLinks(
+    links, scanScript(m_model.controlScriptCode(), -1), tables, QStringLiteral("controlscript"));
+
+  for (const auto& group : m_model.groups())
+    for (const auto& dataset : group.datasets)
+      appendTransformLinks(links, group, dataset, tables, pillByUid, pillByAlias);
+
+  return links;
 }

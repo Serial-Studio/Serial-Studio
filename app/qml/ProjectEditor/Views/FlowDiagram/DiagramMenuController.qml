@@ -72,6 +72,22 @@ QtObject {
 
   function openForNode(node) {
     pinnedKey = node.key !== undefined ? node.key : ""
+    menuController.loadNode(node)
+
+    const surface = menuController.surfaceFor(node.type)
+    if (surface.length === 0) {
+      pinnedKey = ""
+      return
+    }
+
+    menuController.bindings.setTarget(menuController.targetFor(node))
+    menuController.menu.openSurface("editor-menu/" + surface)
+  }
+
+  //
+  // Copies a node's ids into the shared state that targetFor() reads.
+  //
+  function loadNode(node) {
     currentType = node.type
     currentWidget = node.widget !== undefined ? node.widget : ""
     currentLabel = node.label !== undefined ? node.label : ""
@@ -82,15 +98,6 @@ QtObject {
     currentWidgetId = node.widgetId !== undefined ? node.widgetId : -1
     currentActionId = node.actionId !== undefined ? node.actionId : -1
     currentSiblingCount = node.siblingCount !== undefined ? node.siblingCount : 0
-
-    const surface = menuController.surfaceFor(node.type)
-    if (surface.length === 0) {
-      pinnedKey = ""
-      return
-    }
-
-    menuController.bindings.setTarget(menuController.targetFor(node))
-    menuController.menu.openSurface("editor-menu/" + surface)
   }
 
   //

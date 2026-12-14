@@ -166,6 +166,9 @@ void DataModel::ProjectEntities::updateGroup(const int groupId,
   for (auto& dataset : stored.datasets)
     dataset.sourceId = stored.sourceId;
 
+  for (auto& widget : stored.outputWidgets)
+    widget.sourceId = stored.sourceId;
+
   if (rebuildTree)
     Q_EMIT m_model.groupsChanged();
   else

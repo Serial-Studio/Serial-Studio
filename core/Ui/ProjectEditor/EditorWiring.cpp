@@ -36,6 +36,7 @@
 #include "Core/Services.h"
 #include "Core/Translator.h"
 #include "DataModel/FrameBuilder.h"
+#include "DataModel/Project/ProjectReparent.h"
 #include "DataModel/ProjectModel.h"
 #include "IO/ConnectionManager.h"
 #include "ProjectEditor/ProjectEditor.h"
@@ -108,14 +109,14 @@ void EditorWiring::wireProjectModelRebuilds()
     [this] {
       m_editor.m_tree.scheduleTreeRebuild();
 
-      if (m_editor.m_currentView == GroupView)
+      if (m_editor.contentView() == GroupView)
         m_editor.m_forms.buildGroupModel(m_editor.m_selectedGroup);
-      else if (m_editor.m_currentView == DatasetView)
+      else if (m_editor.contentView() == DatasetView)
         m_editor.m_forms.buildDatasetModel(m_editor.m_selectedDataset);
     },
     Qt::QueuedConnection);
   QObject::connect(&pm, &DataModel::ProjectModel::modifiedChanged, &m_editor, [this] {
-    if (m_editor.m_currentView != ProjectView || !m_editor.m_projectModel)
+    if (m_editor.contentView() != ProjectView || !m_editor.m_projectModel)
       return;
 
     const auto title = m_model.title();
@@ -133,17 +134,17 @@ void EditorWiring::wireProjectModelRebuilds()
     m_editor.m_forms.buildProjectModel();
   });
   QObject::connect(&pm, &DataModel::ProjectModel::frameDetectionChanged, &m_editor, [this] {
-    if (m_editor.m_currentView == ProjectView)
+    if (m_editor.contentView() == ProjectView)
       m_editor.m_forms.buildProjectModel();
   });
   QObject::connect(
     &Core::services().iconRegistry, &Misc::IconRegistry::revisionChanged, &m_editor, [this] {
       m_editor.m_tree.scheduleTreeRebuild();
-      if (m_editor.m_currentView == ProjectView)
+      if (m_editor.contentView() == ProjectView)
         m_editor.m_forms.buildProjectModel();
-      else if (m_editor.m_currentView == GroupView)
+      else if (m_editor.contentView() == GroupView)
         m_editor.m_forms.buildGroupModel(m_editor.m_selectedGroup);
-      else if (m_editor.m_currentView == DatasetView)
+      else if (m_editor.contentView() == DatasetView)
         m_editor.m_forms.buildDatasetModel(m_editor.m_selectedDataset);
     });
   wireProjectFileSignals();
@@ -352,6 +353,38 @@ void EditorWiring::wireOutputWidgetSignals()
 
   QObject::connect(
     &pm,
+    &DataModel::ProjectModel::datasetReparented,
+    &m_editor,
+    [this](int groupId, int datasetId, int toGroupId, int toDatasetId) {
+      if (m_editor.contentView() != ProjectEditor::DatasetView)
+        return;
+
+      const auto& shown = m_editor.m_selectedDataset;
+      const auto slot   = DataModel::slotAfterMove(
+        {shown.groupId, shown.datasetId}, groupId, datasetId, toGroupId, toDatasetId);
+      m_editor.m_pendingSelectionKind    = ProjectEditor::PendingSelectionKind::Dataset;
+      m_editor.m_pendingSelectionGroupId = slot.parent;
+      m_editor.m_pendingSelectionItemId  = slot.index;
+    });
+
+  QObject::connect(&pm,
+                   &DataModel::ProjectModel::outputWidgetReparented,
+                   &m_editor,
+                   [this](int groupId, int widgetId, int toGroupId, int toWidgetId) {
+                     if (m_editor.contentView() != ProjectEditor::OutputWidgetView)
+                       return;
+
+                     const auto& shown = m_editor.m_selectedOutputWidget;
+                     const auto slot   = DataModel::slotAfterMove(
+                       {shown.groupId, shown.widgetId}, groupId, widgetId, toGroupId, toWidgetId);
+                     m_editor.m_pendingSelectionKind =
+                       ProjectEditor::PendingSelectionKind::OutputWidget;
+                     m_editor.m_pendingSelectionGroupId = slot.parent;
+                     m_editor.m_pendingSelectionItemId  = slot.index;
+                   });
+
+  QObject::connect(
+    &pm,
     &DataModel::ProjectModel::outputWidgetAdded,
     &m_editor,
     [this](int groupId, int widgetId) {
@@ -444,7 +477,7 @@ void EditorWiring::wireSourceSignals()
     &DataModel::ProjectModel::sourceConnectionChanged,
     &m_editor,
     [this](int sourceId) {
-      if (m_editor.m_currentView != SourceView || m_editor.m_selectedSource.sourceId != sourceId)
+      if (m_editor.contentView() != SourceView || m_editor.m_selectedSource.sourceId != sourceId)
         return;
 
       for (const auto& source : m_model.sources()) {
@@ -521,7 +554,7 @@ void EditorWiring::wireExternalSignals()
     m_editor.generateComboBoxModels();
     m_editor.m_tree.buildTreeModel();
 
-    switch (m_editor.m_currentView) {
+    switch (m_editor.contentView()) {
       case ProjectView:
         m_editor.m_forms.buildProjectModel();
         break;
@@ -551,13 +584,13 @@ void EditorWiring::wireExternalSignals()
   static auto& widgetCatalog = UI::WidgetExtensions::instance();
   QObject::connect(&widgetCatalog, &UI::WidgetExtensions::catalogChanged, &m_editor, [this] {
     m_editor.generateComboBoxModels();
-    if (m_editor.m_currentView == GroupView)
+    if (m_editor.contentView() == GroupView)
       m_editor.m_forms.buildGroupModel(m_editor.m_selectedGroup);
   });
 
   QObject::connect(
     &m_editor.m_connectionManager, &IO::ConnectionManager::driverChanged, &m_editor, [this] {
-      if (m_editor.m_currentView != SourceView)
+      if (m_editor.contentView() != SourceView)
         return;
 
       const auto& sources = m_model.sources();
@@ -576,7 +609,7 @@ void EditorWiring::wireExternalSignals()
     &DataModel::ProjectModel::sourceChanged,
     &m_editor,
     [this](int sourceId) {
-      if (m_editor.m_currentView != SourceView || sourceId != m_editor.m_selectedSource.sourceId)
+      if (m_editor.contentView() != SourceView || sourceId != m_editor.m_selectedSource.sourceId)
         return;
 
       const auto& sources = m_model.sources();

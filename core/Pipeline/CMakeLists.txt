@@ -148,6 +148,7 @@ qt_add_library(
   DataModel/Project/ProjectSources.cpp
   DataModel/Project/ProjectEntities.cpp
   DataModel/Project/ProjectOutputWidgets.cpp
+  DataModel/Project/ProjectReparent.cpp
   DataModel/Project/ProjectBulkOps.cpp
   DataModel/Project/WorkspaceKeys.cpp
   DataModel/Importers/ProtoImporter.cpp
@@ -193,6 +194,7 @@ qt_add_library(
   DataModel/Scripting/ReplayRowCodec.h
   DataModel/Scripting/LineFormat.h
   DataModel/Scripting/JsonLeafScanner.h
+  DataModel/Scripting/ScriptReferenceScan.h
   DataModel/Scripting/ScriptDeviceWait.h
   DataModel/Scripting/ScriptFrameShaping.h
   DataModel/Scripting/ScriptResult.h
@@ -294,6 +296,7 @@ qt_add_library(
   DataModel/Project/ProjectSources.h
   DataModel/Project/ProjectEntities.h
   DataModel/Project/ProjectOutputWidgets.h
+  DataModel/Project/ProjectReparent.h
   DataModel/Project/ProjectBulkOps.h
   DataModel/Project/ProjectNaming.h
   DataModel/Project/WorkspaceKeys.h

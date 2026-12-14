@@ -138,6 +138,22 @@ over both. The console-tier history/pins (`Console::SendLibrary`) are QSettings 
 never enter the project file; promotion uses the one-undo-step
 `ProjectModel::addActionFromTemplate()`.
 
+## Overview Builder (spec 0134)
+
+- The overview diagram (`FlowDiagram.qml`) edits the project only through the command
+  registry and `ProjectModel` slots; it holds no project state of its own, and its node list is
+  rebuilt from the model after every change.
+- Moves to another parent live in the `ProjectReparent` sub-object. The check and apply steps
+  are header-inline functions on plain vectors (`ProjectReparent.h`) because `ProjectModel`
+  cannot be linked into a unit test; each slot returns a refusal reason, empty when it moved.
+  A dataset keeps its `uniqueId` and `index`; a panel's last control cannot leave it.
+- The inspector reuses the editor's form models. `ProjectEditor::inspecting` holds the view on
+  the project page while the selection moves; code that fills a form reads `contentView()`,
+  never `m_currentView`, or the inspector shows a stale form.
+- Dashed links come from `ProjectModel::linksForDiagram()`, a literal-name scan of the scripts
+  (`ScriptReferenceScan.h`). The palette, links and inspector switches are `ui:` keys in the
+  diagram collapse map, not project keys of their own.
+
 ## Multi-Source Architecture
 
 - `DataModel::Source` entries in `Frame.h`. `FrameBuilder::hotpathRxSourceFrame(sourceId, data)`

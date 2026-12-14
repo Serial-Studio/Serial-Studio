@@ -2085,6 +2085,13 @@ project.action.list = function() {
   return apiCall('project.action.list', p);
 };
 
+project.action.moveToSource = function(actionId, sourceId) {
+  var p = {};
+  p['actionId'] = actionId;
+  p['sourceId'] = sourceId;
+  return apiCall('project.action.moveToSource', p);
+};
+
 project.action.update = function(actionId) {
   var p = {};
   p['actionId'] = actionId;
@@ -2293,6 +2300,19 @@ project.dataset.getFFTMarkers = function(groupId, datasetId) {
   return apiCall('project.dataset.getFFTMarkers', p);
 };
 
+project.dataset.getFilter = function(groupId, datasetId) {
+  var p = {};
+  p['groupId'] = groupId;
+  p['datasetId'] = datasetId;
+  return apiCall('project.dataset.getFilter', p);
+};
+
+project.dataset.getFilterSchema = function(filter) {
+  var p = {};
+  p['filter'] = filter;
+  return apiCall('project.dataset.getFilterSchema', p);
+};
+
 project.dataset.getLabels = function(groupId, datasetId) {
   var p = {};
   p['groupId'] = groupId;
@@ -2306,12 +2326,25 @@ project.dataset.list = function(options) {
   return apiCall('project.dataset.list', p);
 };
 
+project.dataset.listFilters = function() {
+  var p = {};
+  return apiCall('project.dataset.listFilters', p);
+};
+
 project.dataset.move = function(uniqueId, newPosition, options) {
   var p = {};
   p['uniqueId'] = uniqueId;
   p['newPosition'] = newPosition;
   if (options) for (var k in options) p[k] = options[k];
   return apiCall('project.dataset.move', p);
+};
+
+project.dataset.moveToGroup = function(uniqueId, groupId, options) {
+  var p = {};
+  p['uniqueId'] = uniqueId;
+  p['groupId'] = groupId;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('project.dataset.moveToGroup', p);
 };
 
 project.dataset.setAlarmBands = function(groupId, datasetId, alarmBands) {
@@ -2328,6 +2361,15 @@ project.dataset.setFFTMarkers = function(groupId, datasetId, fftMarkers) {
   p['datasetId'] = datasetId;
   p['fftMarkers'] = fftMarkers;
   return apiCall('project.dataset.setFFTMarkers', p);
+};
+
+project.dataset.setFilter = function(groupId, datasetId, filter, options) {
+  var p = {};
+  p['groupId'] = groupId;
+  p['datasetId'] = datasetId;
+  p['filter'] = filter;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('project.dataset.setFilter', p);
 };
 
 project.dataset.setLabels = function(groupId, datasetId, labels, options) {
@@ -2542,6 +2584,13 @@ project.group.move = function(groupId, newPosition, options) {
   return apiCall('project.group.move', p);
 };
 
+project.group.moveToSource = function(groupId, sourceId) {
+  var p = {};
+  p['groupId'] = groupId;
+  p['sourceId'] = sourceId;
+  return apiCall('project.group.moveToSource', p);
+};
+
 project.group.update = function(groupId) {
   var p = {};
   p['groupId'] = groupId;
@@ -2633,6 +2682,15 @@ project.outputWidget.get = function(groupId, widgetId) {
   p['groupId'] = groupId;
   p['widgetId'] = widgetId;
   return apiCall('project.outputWidget.get', p);
+};
+
+project.outputWidget.moveToPanel = function(groupId, widgetId, toGroupId, options) {
+  var p = {};
+  p['groupId'] = groupId;
+  p['widgetId'] = widgetId;
+  p['toGroupId'] = toGroupId;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('project.outputWidget.moveToPanel', p);
 };
 
 project.outputWidget.update = function(groupId, widgetId) {

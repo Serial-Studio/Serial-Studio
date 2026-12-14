@@ -483,8 +483,8 @@ Widgets.Pane {
           elide: Label.ElideRight
           color: Cpp_ThemeManager.colors["text"]
           font: Cpp_Misc_CommonFonts.uiFont
-          text: qsTr("Double-click a block to edit it. Right-click anywhere "
-                     + "to add a group, dataset, action, Variables table, or device.")
+          text: qsTr("Drag a block from the palette onto the diagram, or right-click "
+                     + "to add one. Click a block to edit it; double-click opens its page.")
 
           anchors {
             leftMargin: 12
@@ -503,6 +503,61 @@ Widgets.Pane {
             rightMargin: 8
             right: parent.right
             verticalCenter: parent.verticalCenter
+          }
+
+          //
+          // Builder chrome switches (spec 0134): palette, links, inspector
+          //
+          Repeater {
+            model: [
+              { "name": "palette", "text": qsTr("Palette"), "on": diagram.paletteVisible,
+                "tip": qsTr("Show or hide the block palette") },
+              { "name": "links", "text": qsTr("Links"), "on": diagram.linksVisible,
+                "tip": qsTr("Show or hide table and computed dataset links") },
+              { "name": "inspector", "text": qsTr("Inspector"), "on": diagram.inspectorVisible,
+                "tip": qsTr("Show or hide the settings of the selected block") }
+            ]
+
+            delegate: Rectangle {
+              id: chromeSwitch
+
+              required property var modelData
+
+              radius: 5
+              height: 26
+              border.width: 1
+              width: chromeLabel.implicitWidth + 16
+              objectName: "diagram.toggle." + modelData.name
+              border.color: Cpp_ThemeManager.colors["groupbox_border"]
+              color: modelData.on ? Cpp_ThemeManager.colors["highlight"]
+                                  : Cpp_ThemeManager.colors["groupbox_background"]
+
+              Text {
+                id: chromeLabel
+
+                anchors.centerIn: parent
+                text: chromeSwitch.modelData.text
+                font: Cpp_Misc_CommonFonts.customUiFont(Cpp_Misc_CommonFonts.kScaleSmall)
+                color: chromeSwitch.modelData.on ? Cpp_ThemeManager.colors["highlighted_text"]
+                                                 : Cpp_ThemeManager.colors["text"]
+              }
+
+              MouseArea {
+                hoverEnabled: true
+                anchors.fill: parent
+                cursorShape: Qt.PointingHandCursor
+                onClicked: diagram.toggleChrome(chromeSwitch.modelData.name)
+
+                ToolTip.delay: 700
+                ToolTip.visible: containsMouse
+                ToolTip.text: chromeSwitch.modelData.tip
+              }
+            }
+          }
+
+          Item {
+            width: 8
+            height: 1
           }
 
           Rectangle {

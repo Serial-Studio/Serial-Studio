@@ -2632,6 +2632,28 @@ ss_add_unit_test(tst_project_folders
 )
 
 #
+# Re-parenting moves (spec 0134): the header-inline check and apply steps on plain group
+# vectors. Undo, the lock and workspace references need ProjectModel and are covered by
+# tests/integration/test_project_reparent.py.
+#
+ss_add_unit_test(tst_project_reparent
+  SOURCES tst_project_reparent.cpp
+  LIBS    Qt6::Core
+          Qt6::Gui
+          SerialStudio::Core
+)
+
+#
+# Script reference scan (spec 0134 AC8): the header-only literal-name scan behind the overview
+# diagram's table and dataset links.
+#
+ss_add_unit_test(tst_script_reference_scan
+  SOURCES tst_script_reference_scan.cpp
+  LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+#
 # Canvas widget enum mappers (spec 0070): the five Canvas2D string<->Qt maps, header-inline
 # so the per-frame call sites keep full inlinability. Commercial-only headers.
 #

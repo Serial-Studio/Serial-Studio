@@ -43,6 +43,7 @@
 #include "DataModel/Project/ProjectOutputWidgets.h"
 #include "DataModel/Project/ProjectPersistence.h"
 #include "DataModel/Project/ProjectPresentation.h"
+#include "DataModel/Project/ProjectReparent.h"
 #include "DataModel/Project/ProjectSources.h"
 #include "DataModel/Project/ProjectTables.h"
 #include "DataModel/Project/ProjectWorkspaceProfiles.h"
@@ -254,6 +255,8 @@ signals:
   void sourceDeleted();
   void outputWidgetAdded(int groupId, int widgetId);
   void outputWidgetDeleted(int groupId);
+  void datasetReparented(int groupId, int datasetId, int toGroupId, int toDatasetId);
+  void outputWidgetReparented(int groupId, int widgetId, int toGroupId, int toWidgetId);
   void editorSelectionRequested(int kind, int id, const QString& path);
 
 private:
@@ -281,6 +284,7 @@ private:
   friend class ProjectOutputWidgets;
   friend class ProjectPersistence;
   friend class ProjectPresentation;
+  friend class ProjectReparent;
   friend class ProjectSources;
   friend class ProjectTables;
   friend class ProjectWorkspaceProfiles;
@@ -551,6 +555,11 @@ public:
   Q_INVOKABLE [[nodiscard]] QVariantList tablesForDiagram() const
   {
     return m_presentation.tablesForDiagram();
+  }
+
+  Q_INVOKABLE [[nodiscard]] QVariantList linksForDiagram() const
+  {
+    return m_presentation.linksForDiagram();
   }
 
   Q_INVOKABLE [[nodiscard]] bool datasetHasTransform(int groupId, int datasetId) const
@@ -862,6 +871,29 @@ public slots:
   void moveOutputWidget(int groupId, int fromWidgetId, int toWidgetId)
   {
     m_outputWidgets.moveOutputWidget(groupId, fromWidgetId, toWidgetId);
+  }
+
+  [[nodiscard]] QString moveGroupToSource(int groupId, int sourceId)
+  {
+    return m_reparent.moveGroupToSource(groupId, sourceId);
+  }
+
+  [[nodiscard]] QString moveActionToSource(int actionId, int sourceId)
+  {
+    return m_reparent.moveActionToSource(actionId, sourceId);
+  }
+
+  [[nodiscard]] QString moveDatasetToGroup(int groupId, int datasetId, int toGroupId, int toIndex)
+  {
+    return m_reparent.moveDatasetToGroup(groupId, datasetId, toGroupId, toIndex);
+  }
+
+  [[nodiscard]] QString moveOutputWidgetToPanel(int groupId,
+                                                int widgetId,
+                                                int toGroupId,
+                                                int toIndex)
+  {
+    return m_reparent.moveOutputWidgetToPanel(groupId, widgetId, toGroupId, toIndex);
   }
 
   void ensureValidGroup(int sourceId = -1) { m_entities.ensureValidGroup(sourceId); }
@@ -1418,6 +1450,7 @@ private:
   ProjectSources m_sourceOps;
   ProjectEntities m_entities;
   ProjectOutputWidgets m_outputWidgets;
+  ProjectReparent m_reparent;
   ProjectBulkOps m_bulk;
   DeclarationWatch m_declarationWatch;
 };

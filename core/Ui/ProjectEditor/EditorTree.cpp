@@ -1018,7 +1018,7 @@ void EditorTree::buildTreeItems(QStandardItem* root, QHash<QString, bool>& expan
  */
 QStandardItem* EditorTree::entitySelectionItem() const
 {
-  if (m_editor.m_currentView == DatasetView) {
+  if (m_editor.contentView() == DatasetView) {
     const auto gid = m_editor.m_selectedDataset.groupId;
     const auto did = m_editor.m_selectedDataset.datasetId;
     return findMappedItem(m_editor.m_datasetItems, [gid, did](const auto& v) {
@@ -1026,24 +1026,24 @@ QStandardItem* EditorTree::entitySelectionItem() const
     });
   }
 
-  if (m_editor.m_currentView == GroupView) {
+  if (m_editor.contentView() == GroupView) {
     const auto gid = m_editor.m_selectedGroup.groupId;
     return findMappedItem(m_editor.m_groupItems, [gid](const auto& v) { return v.groupId == gid; });
   }
 
-  if (m_editor.m_currentView == ActionView) {
+  if (m_editor.contentView() == ActionView) {
     const auto aid = m_editor.m_selectedAction.actionId;
     return findMappedItem(m_editor.m_actionItems,
                           [aid](const auto& v) { return v.actionId == aid; });
   }
 
-  if (m_editor.m_currentView == SourceView) {
+  if (m_editor.contentView() == SourceView) {
     const auto sid = m_editor.m_selectedSource.sourceId;
     return findMappedItem(m_editor.m_sourceItems,
                           [sid](const auto& v) { return v.sourceId == sid; });
   }
 
-  if (m_editor.m_currentView == OutputWidgetView) {
+  if (m_editor.contentView() == OutputWidgetView) {
     const auto gid = m_editor.m_selectedOutputWidget.groupId;
     const auto wid = m_editor.m_selectedOutputWidget.widgetId;
     return findMappedItem(m_editor.m_outputWidgetItems, [gid, wid](const auto& v) {
@@ -1051,7 +1051,7 @@ QStandardItem* EditorTree::entitySelectionItem() const
     });
   }
 
-  if (m_editor.m_currentView == SourceFrameParserView) {
+  if (m_editor.contentView() == SourceFrameParserView) {
     const auto sid = m_editor.m_selectedSource.sourceId;
     return findMappedItem(m_editor.m_sourceParserItems,
                           [sid](const auto& v) { return v.sourceId == sid; });
@@ -1067,72 +1067,72 @@ QStandardItem* EditorTree::entitySelectionItem() const
  */
 QStandardItem* EditorTree::containerSelectionItem() const
 {
-  if (m_editor.m_currentView == DataTablesView)
+  if (m_editor.contentView() == DataTablesView)
     return m_editor.m_tablesRootItem;
 
-  if (m_editor.m_currentView == SystemDatasetsView)
+  if (m_editor.contentView() == SystemDatasetsView)
     return m_editor.m_systemDatasetsItem;
 
-  if (m_editor.m_currentView == UserTableView) {
+  if (m_editor.contentView() == UserTableView) {
     const auto name = m_editor.m_selectedUserTable;
     auto* item =
       findMappedItem(m_editor.m_userTableItems, [&name](const auto& v) { return v == name; });
     return item ? item : m_editor.m_tablesRootItem;
   }
 
-  if (m_editor.m_currentView == WorkspacesView)
+  if (m_editor.contentView() == WorkspacesView)
     return m_editor.m_workspacesRootItem;
 
-  if (m_editor.m_currentView == WorkspaceView) {
+  if (m_editor.contentView() == WorkspaceView) {
     const int wid = m_editor.m_selectedWorkspaceId;
     auto* item =
       findMappedItem(m_editor.m_workspaceItems, [wid](const auto& v) { return v == wid; });
     return item ? item : m_editor.m_workspacesRootItem;
   }
 
-  if (m_editor.m_currentView == GroupsView)
+  if (m_editor.contentView() == GroupsView)
     return m_editor.m_groupsRootItem;
 
-  if (m_editor.m_currentView == GroupFolderView) {
+  if (m_editor.contentView() == GroupFolderView) {
     const int fid = m_editor.m_selectedGroupFolderId;
     auto* item =
       findMappedItem(m_editor.m_groupFolderItems, [fid](const auto& v) { return v == fid; });
     return item ? item : m_editor.m_groupsRootItem;
   }
 
-  if (m_editor.m_currentView == TableFolderView) {
+  if (m_editor.contentView() == TableFolderView) {
     const int fid = m_editor.m_selectedTableFolderId;
     auto* item =
       findMappedItem(m_editor.m_tableFolderItems, [fid](const auto& v) { return v == fid; });
     return item ? item : m_editor.m_tablesRootItem;
   }
 
-  if (m_editor.m_currentView == WorkspaceFolderView) {
+  if (m_editor.contentView() == WorkspaceFolderView) {
     const int fid = m_editor.m_selectedFolderId;
     auto* item =
       findMappedItem(m_editor.m_workspaceFolderItems, [fid](const auto& v) { return v == fid; });
     return item ? item : m_editor.m_workspacesRootItem;
   }
 
-  if (m_editor.m_currentView == MqttPublisherView)
+  if (m_editor.contentView() == MqttPublisherView)
     return m_editor.m_mqttPublisherItem;
 
-  if (m_editor.m_currentView == InfluxSinkView)
+  if (m_editor.contentView() == InfluxSinkView)
     return m_editor.m_influxSinkItem;
 
-  if (m_editor.m_currentView == ControlScriptView)
+  if (m_editor.contentView() == ControlScriptView)
     return m_editor.m_controlScriptItem;
 
-  if (m_editor.m_currentView == TransformLibraryView)
+  if (m_editor.contentView() == TransformLibraryView)
     return m_editor.m_transformLibraryItem;
 
-  if (m_editor.m_currentView == JsLibraryView)
+  if (m_editor.contentView() == JsLibraryView)
     return m_editor.m_jsLibraryItem;
 
-  if (m_editor.m_currentView == ProjectScriptsView)
+  if (m_editor.contentView() == ProjectScriptsView)
     return m_editor.m_scriptsRootItem;
 
-  if (m_editor.m_currentView == DataExportView)
+  if (m_editor.contentView() == DataExportView)
     return m_editor.m_exportRootItem;
 
   return nullptr;

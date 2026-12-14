@@ -1834,6 +1834,14 @@
       "reserved": [],
       "next": 2
     },
+    "project.action.moveToSource": {
+      "fields": {
+        "actionId": 2,
+        "sourceId": 3
+      },
+      "reserved": [],
+      "next": 4
+    },
     "project.action.update": {
       "fields": {
         "actionId": 2
@@ -2076,6 +2084,21 @@
       "reserved": [],
       "next": 4
     },
+    "project.dataset.getFilter": {
+      "fields": {
+        "datasetId": 2,
+        "groupId": 3
+      },
+      "reserved": [],
+      "next": 4
+    },
+    "project.dataset.getFilterSchema": {
+      "fields": {
+        "filter": 2
+      },
+      "reserved": [],
+      "next": 3
+    },
     "project.dataset.getLabels": {
       "fields": {
         "datasetId": 2,
@@ -2092,10 +2115,24 @@
       "reserved": [],
       "next": 4
     },
+    "project.dataset.listFilters": {
+      "fields": {},
+      "reserved": [],
+      "next": 2
+    },
     "project.dataset.move": {
       "fields": {
         "dryRun": 2,
         "newPosition": 3,
+        "uniqueId": 4
+      },
+      "reserved": [],
+      "next": 5
+    },
+    "project.dataset.moveToGroup": {
+      "fields": {
+        "groupId": 2,
+        "position": 3,
         "uniqueId": 4
       },
       "reserved": [],
@@ -2118,6 +2155,16 @@
       },
       "reserved": [],
       "next": 5
+    },
+    "project.dataset.setFilter": {
+      "fields": {
+        "datasetId": 2,
+        "filter": 3,
+        "filterParams": 4,
+        "groupId": 5
+      },
+      "reserved": [],
+      "next": 6
     },
     "project.dataset.setLabels": {
       "fields": {
@@ -2196,6 +2243,7 @@
         "fftSamples": 15,
         "fftSamplingRate": 16,
         "fftWindow": 17,
+        "filter": 54,
         "format": 45,
         "formatBitOffset": 46,
         "formatBitWidth": 47,
@@ -2233,7 +2281,7 @@
       "reserved": [
         21
       ],
-      "next": 54
+      "next": 55
     },
     "project.declaration.adopt": {
       "fields": {
@@ -2438,6 +2486,14 @@
       "reserved": [],
       "next": 5
     },
+    "project.group.moveToSource": {
+      "fields": {
+        "groupId": 2,
+        "sourceId": 3
+      },
+      "reserved": [],
+      "next": 4
+    },
     "project.group.update": {
       "fields": {
         "groupId": 2
@@ -2573,6 +2629,16 @@
       },
       "reserved": [],
       "next": 4
+    },
+    "project.outputWidget.moveToPanel": {
+      "fields": {
+        "groupId": 2,
+        "position": 3,
+        "toGroupId": 4,
+        "widgetId": 5
+      },
+      "reserved": [],
+      "next": 6
     },
     "project.outputWidget.update": {
       "fields": {

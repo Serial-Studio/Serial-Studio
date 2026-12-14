@@ -3583,6 +3583,24 @@
         ]
     },
     {
+        "description": "Point an action at another device: its bytes are then sent there.",
+        "name": "project.action.moveToSource",
+        "properties": {
+            "actionId": {
+                "description": "Action id to move.",
+                "type": "integer"
+            },
+            "sourceId": {
+                "description": "Device (source) id to target.",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "actionId",
+            "sourceId"
+        ]
+    },
+    {
         "description": "Patch action fields by id (params: actionId, plus any of title, icon, txData, eolSequence, timerMode, timerIntervalMs, repeatCount, sourceId, txEncoding, binaryData, autoExecuteOnConnect, and checksum: a registry name like 'CRC-16-MODBUS', empty = none, appended to the payload after the EOL). Unknown fields are accepted but ignored, and surfaced in result.warnings[].fields with code 'unknown_field'.",
         "name": "project.action.update",
         "properties": {
@@ -4151,6 +4169,37 @@
         ]
     },
     {
+        "description": "Get a dataset's built-in filter. Returns {groupId, datasetId, filter, filterParams}; filter is an empty string and filterParams an empty object when the dataset has none.",
+        "name": "project.dataset.getFilter",
+        "properties": {
+            "datasetId": {
+                "description": "Dataset id within the group",
+                "type": "integer"
+            },
+            "groupId": {
+                "description": "Owning group id",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "groupId",
+            "datasetId"
+        ]
+    },
+    {
+        "description": "Get the parameter schema of a built-in dataset filter. Returns {id, name, description, family, params: [{key, type, label, description, default, min?, max?}]}. Every parameter is a number (type int or float).",
+        "name": "project.dataset.getFilterSchema",
+        "properties": {
+            "filter": {
+                "description": "Filter id from project.dataset.listFilters",
+                "type": "string"
+            }
+        },
+        "required": [
+            "filter"
+        ]
+    },
+    {
         "description": "Returns the dataset's value labels: labels is an array of {value (integer), text} sorted by value, labelsDefault the catch-all text shown for a value no row lists (empty = show the number). Labels change only how the value reads as text; plots, alarms, exports and the API's numeric fields keep the number.",
         "name": "project.dataset.getLabels",
         "properties": {
@@ -4185,6 +4234,14 @@
         ]
     },
     {
+        "description": "List the built-in dataset filters. Returns {filters: [{id, name, description, family, needsRate}], count}. A filter runs on a dataset's value after its transform, in compiled code, so the dashboard, alarms and exports see the filtered value. family is one of smoothing, frequency, estimation or control; needsRate marks filters tuned in hertz or seconds, which wait for the sample rate to be measured before they start. Inspect one with project.dataset.getFilterSchema, apply it with project.dataset.setFilter. The list is empty in a build without the Pro modules.",
+        "name": "project.dataset.listFilters",
+        "properties": {
+        },
+        "required": [
+        ]
+    },
+    {
         "description": "Reorder a dataset within its group. Changes datasetId (and therefore uniqueId) for the moved dataset and any it crossed; workspace refs re-anchor automatically. Scripts that pinned a uniqueId must be updated -- prefer dataset.getByPath in scripts. Pass dryRun:true to preview the renumbering without committing.",
         "name": "project.dataset.move",
         "properties": {
@@ -4207,6 +4264,31 @@
         "required": [
             "uniqueId",
             "newPosition"
+        ]
+    },
+    {
+        "description": "Move a dataset to another group. uniqueId, frame index and every setting are kept; the dataset takes the new group's device, and datasetId is renumbered in both groups. The target must be a group that takes datasets (not an output panel or a fixed-layout widget group).",
+        "name": "project.dataset.moveToGroup",
+        "properties": {
+            "groupId": {
+                "description": "Group id to move the dataset into.",
+                "type": "integer"
+            },
+            "position": {
+                "description": "0-based position in the target group; omit to append.",
+                "type": "integer"
+            },
+            "uniqueId": {
+                "description": "Dataset selector to move: integer uniqueId or string alias.",
+                "type": [
+                    "integer",
+                    "string"
+                ]
+            }
+        },
+        "required": [
+            "uniqueId",
+            "groupId"
         ]
     },
     {
@@ -4319,6 +4401,33 @@
             "groupId",
             "datasetId",
             "fftMarkers"
+        ]
+    },
+    {
+        "description": "Set, change or remove a dataset's built-in filter. filter is an id from project.dataset.listFilters; pass an empty string to remove the filter. filterParams holds the numeric parameters from project.dataset.getFilterSchema; a parameter left out takes its default, an unknown or non-numeric one is refused, and so is a combination the filter rejects (the error says why). Frequencies are in hertz and must stay below half the sample rate the value arrives at. Setting or changing a filter needs a Pro license or an active trial; removing one never does. Returns {groupId, datasetId, filter, filterParams, updated}.",
+        "name": "project.dataset.setFilter",
+        "properties": {
+            "datasetId": {
+                "description": "Dataset id within the group",
+                "type": "integer"
+            },
+            "filter": {
+                "description": "Filter id, or an empty string for none",
+                "type": "string"
+            },
+            "filterParams": {
+                "description": "Numeric parameters keyed by the schema's key; omitted keys take their defaults",
+                "type": "object"
+            },
+            "groupId": {
+                "description": "Owning group id",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "groupId",
+            "datasetId",
+            "filter"
         ]
     },
     {
@@ -4621,6 +4730,10 @@
                     14
                 ],
                 "type": "integer"
+            },
+            "filter": {
+                "description": "Id of the built-in filter applied after the transform; empty for none",
+                "type": "string"
             },
             "format": {
                 "description": "Decodes the raw number before any transform: as fixed point, as a group of bits, or with a scale and offset.",
@@ -5243,6 +5356,24 @@
         ]
     },
     {
+        "description": "Point a group or an output panel at another device. Its datasets and output controls follow, so an output panel then writes to that device.",
+        "name": "project.group.moveToSource",
+        "properties": {
+            "groupId": {
+                "description": "Group id to move.",
+                "type": "integer"
+            },
+            "sourceId": {
+                "description": "Device (source) id to move it to.",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "groupId",
+            "sourceId"
+        ]
+    },
+    {
         "description": "Patch group fields by id (params: groupId, plus any of title, widget, columns, sourceId, painterCode). Unknown fields are accepted but ignored, and surfaced in result.warnings[].fields with code 'unknown_field'.",
         "name": "project.group.update",
         "properties": {
@@ -5578,6 +5709,33 @@
         "required": [
             "groupId",
             "widgetId"
+        ]
+    },
+    {
+        "description": "Move an output control to another output panel; it then writes to that panel's device. A panel keeps at least one control.",
+        "name": "project.outputWidget.moveToPanel",
+        "properties": {
+            "groupId": {
+                "description": "Group id of the panel that holds the control.",
+                "type": "integer"
+            },
+            "position": {
+                "description": "0-based position in the target panel; omit to append.",
+                "type": "integer"
+            },
+            "toGroupId": {
+                "description": "Group id of the output panel to move it into.",
+                "type": "integer"
+            },
+            "widgetId": {
+                "description": "0-based position of the control in that panel.",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "groupId",
+            "widgetId",
+            "toGroupId"
         ]
     },
     {

@@ -402,7 +402,7 @@ The scripts, Data Export and Control Loop nodes are optional and not needed for 
 
 ## Project Overview diagram
 
-Select the project root in the tree and the right panel shows the **Project Summary** pane: the **Project Title** field in a bar at the top, and below it the **Project Overview**, a read-only diagram of the entire project configuration, laid out left-to-right in four columns:
+Select the project root in the tree and the right panel shows the **Project Summary** pane: the **Project Title** field in a bar at the top, and below it the **Project Overview**, a diagram of the entire project configuration that you can also build the project in, laid out left-to-right in four columns:
 
 1. **Sources** (devices). One card per device, with its bus type, frame detection, and decoder.
 2. **Frame parsers and actions**. The parser script attached to each source, plus any global action buttons.
@@ -416,6 +416,28 @@ The diagram is interactive:
 - **Double-click any block** to jump into the matching configuration form. Double-clicking a source card opens that source's settings; a group card opens the group form; a dataset pill opens the dataset form; a frame-parser card opens the script editor; an action card opens the action form; a shared-table card opens the table editor; an output-widget card opens the output editor.
 - **Right-click any block** for a context menu tailored to that node: add a sibling group, add a dataset to that group, rename, move up or down, duplicate, delete, edit the frame parser or canvas code, and open a dataset's transform, alarm bands, value labels or frequency markers. Right-clicking empty background opens the "add source / add table / add action" shortcuts. This lets you grow a project once the high-level shape is in place without walking back through the tree on the left.
 - **Ctrl+scroll wheel** zooms the diagram in and out; plain scrolling pans it (Shift+scroll pans horizontally). The toolbar has a reset-zoom button.
+
+### Building a project in the diagram
+
+The Project Overview has a block palette on its left and an inspector on its right, so a whole project can be assembled without leaving the diagram. Three switches in the bar above it, **Palette**, **Links** and **Inspector**, show or hide each part; the project file remembers them.
+
+A typical first project goes like this:
+
+1. Drag **Group** from the palette onto the device card. A new group appears, wired to that device.
+2. Drag **Dataset** onto the group. Drop it on an existing dataset instead and the new one lands in that dataset's group.
+3. Click the new dataset. Its settings open in the inspector, the same form the dataset page shows. Set the title, the frame index and the widgets there.
+4. Repeat for the rest of the channels, then save.
+
+What the diagram accepts:
+
+- **Add from the palette.** Drag a palette entry onto the block that will own it, or click the entry to add it to the selected block. The palette lists the same items as the right-click menu, in the same order. An entry that needs Serial Studio Pro carries a **Pro** tag in the GPL build.
+- **Move by dragging.** Drag a dataset onto another group to move it there; it keeps its title, frame index, widgets and every dashboard reference, and takes the new group's device. Drag a group, an output panel or an action onto a device card to point it at that device. Drag an output control onto another output panel to move it; a panel keeps at least one control. A group with a fixed set of datasets (GPS, accelerometer and the like) keeps them, and a Multi-Plot, Data Grid, Bar or LED group keeps its last one. Dragging onto a sibling reorders, and dragging a group or a table onto a folder files it there.
+- **A drop that cannot work says why.** The block under the pointer lights up only when the drop is valid. Drop anywhere else and a short notice at the bottom of the diagram names the reason; the project is left as it was.
+- **Edit in the inspector.** A single click selects a device, group, dataset, output control or action and shows its form; a double-click still opens the block's own page. A frame parser, a Variables table, the Control Loop and the MQTT publisher are edited on their own pages, so a single click only marks them. Click the empty background to deselect.
+- **Keyboard.** **Delete** removes the selected block (with the usual confirmation), **Ctrl+D** (Cmd+D on macOS) duplicates it, and **Esc** cancels a drag in progress.
+- **Links.** With **Links** on, dashed lines show what the solid arrows leave out: a transform, the frame parser or the Control Loop that reads or writes a Variables table by name, and a transform that reads another dataset with `datasetGetRaw` or `datasetGetFinal`. Only names and ids written as plain literals in the script are found; a name built at run time draws no line.
+
+Every change made here goes through the same undo history as the tree, so **Ctrl+Z** (Cmd+Z on macOS) takes back a drop. A locked project shows the diagram but accepts no drags.
 
 ## Organizing with folders
 

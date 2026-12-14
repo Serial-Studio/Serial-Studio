@@ -92,6 +92,7 @@ DataModel::ProjectModel::ProjectModel(Core::Bus::MessageBus& bus)
   , m_sourceOps(*this)
   , m_entities(*this)
   , m_outputWidgets(*this)
+  , m_reparent(*this)
   , m_bulk(*this)
   , m_declarationWatch(*this, bus)
 {

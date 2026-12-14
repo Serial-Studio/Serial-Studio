@@ -98,6 +98,7 @@ public:
   [[nodiscard]] QVariantList groupsForDiagram() const;
   [[nodiscard]] QVariantList actionsForDiagram() const;
   [[nodiscard]] QVariantList tablesForDiagram() const;
+  [[nodiscard]] QVariantList linksForDiagram() const;
 
 private:
   void stageDisplayTitle(const QString& key, const QString& title);

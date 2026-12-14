@@ -1423,6 +1423,12 @@ message ProjectActionListRequest {
   string id = 1;
 }
 
+message ProjectActionMoveToSourceRequest {
+  string id = 1;
+  int64 actionId = 2;
+  int64 sourceId = 3;
+}
+
 message ProjectActionUpdateRequest {
   string id = 1;
   int64 actionId = 2;
@@ -1607,6 +1613,17 @@ message ProjectDatasetGetFFTMarkersRequest {
   int64 groupId = 3;
 }
 
+message ProjectDatasetGetFilterRequest {
+  string id = 1;
+  int64 datasetId = 2;
+  int64 groupId = 3;
+}
+
+message ProjectDatasetGetFilterSchemaRequest {
+  string id = 1;
+  string filter = 2;
+}
+
 message ProjectDatasetGetLabelsRequest {
   string id = 1;
   int64 datasetId = 2;
@@ -1619,10 +1636,21 @@ message ProjectDatasetListRequest {
   int64 offset = 3;
 }
 
+message ProjectDatasetListFiltersRequest {
+  string id = 1;
+}
+
 message ProjectDatasetMoveRequest {
   string id = 1;
   bool dryRun = 2;
   int64 newPosition = 3;
+  google.protobuf.Struct uniqueId = 4;
+}
+
+message ProjectDatasetMoveToGroupRequest {
+  string id = 1;
+  int64 groupId = 2;
+  int64 position = 3;
   google.protobuf.Struct uniqueId = 4;
 }
 
@@ -1638,6 +1666,14 @@ message ProjectDatasetSetFFTMarkersRequest {
   int64 datasetId = 2;
   google.protobuf.ListValue fftMarkers = 3;
   int64 groupId = 4;
+}
+
+message ProjectDatasetSetFilterRequest {
+  string id = 1;
+  int64 datasetId = 2;
+  string filter = 3;
+  google.protobuf.Struct filterParams = 4;
+  int64 groupId = 5;
 }
 
 message ProjectDatasetSetLabelsRequest {
@@ -1739,6 +1775,7 @@ message ProjectDatasetUpdateRequest {
   bool formatSigned = 51;
   int64 formatWidth = 52;
   string labelsDefault = 53;
+  string filter = 54;
 }
 
 message ProjectDeclarationAdoptRequest {
@@ -1902,6 +1939,12 @@ message ProjectGroupMoveRequest {
   int64 newPosition = 4;
 }
 
+message ProjectGroupMoveToSourceRequest {
+  string id = 1;
+  int64 groupId = 2;
+  int64 sourceId = 3;
+}
+
 message ProjectGroupUpdateRequest {
   string id = 1;
   int64 groupId = 2;
@@ -2010,6 +2053,14 @@ message ProjectOutputWidgetGetRequest {
   string id = 1;
   int64 groupId = 2;
   int64 widgetId = 3;
+}
+
+message ProjectOutputWidgetMoveToPanelRequest {
+  string id = 1;
+  int64 groupId = 2;
+  int64 position = 3;
+  int64 toGroupId = 4;
+  int64 widgetId = 5;
 }
 
 message ProjectOutputWidgetUpdateRequest {
@@ -3420,6 +3471,9 @@ service SerialStudioTypedAPI {
   // List all actions
   rpc ProjectActionList(ProjectActionListRequest) returns (CommandResponse);
 
+  // Point an action at another device: its bytes are then sent there.
+  rpc ProjectActionMoveToSource(ProjectActionMoveToSourceRequest) returns (CommandResponse);
+
   // Patch action fields by id (params: actionId, plus any of title, icon, txData, eolSequence, timerMode, timerIntervalMs, repeatCount, sourceId, txEncoding, binaryData, autoExecuteOnConnect, and checksum: a registry name like 'CRC-16-MODBUS', empty = none, appended to the payload after the EOL). Unknown fields are accepted but ignored, and surfaced in result.warnings[].fields with code 'unknown_field'.
   rpc ProjectActionUpdate(ProjectActionUpdateRequest) returns (CommandResponse);
 
@@ -3539,14 +3593,26 @@ service SerialStudioTypedAPI {
   // Returns the dataset's FFT frequency markers as a JSON array. Each entry: {freq (Hz), endFreq (optional; present only for band markers), label, color ("#rrggbb" override or empty for the theme accent), warningDb, alarmDb (optional display-dB thresholds; omitted when unset)}. Also returns nyquist (fftSamplingRate / 2) so callers can validate frequencies before writing back. An empty array means no markers configured.
   rpc ProjectDatasetGetFFTMarkers(ProjectDatasetGetFFTMarkersRequest) returns (CommandResponse);
 
+  // Get a dataset's built-in filter. Returns {groupId, datasetId, filter, filterParams}; filter is an empty string and filterParams an empty object when the dataset has none.
+  rpc ProjectDatasetGetFilter(ProjectDatasetGetFilterRequest) returns (CommandResponse);
+
+  // Get the parameter schema of a built-in dataset filter. Returns {id, name, description, family, params: [{key, type, label, description, default, min?, max?}]}. Every parameter is a number (type int or float).
+  rpc ProjectDatasetGetFilterSchema(ProjectDatasetGetFilterSchemaRequest) returns (CommandResponse);
+
   // Returns the dataset's value labels: labels is an array of {value (integer), text} sorted by value, labelsDefault the catch-all text shown for a value no row lists (empty = show the number). Labels change only how the value reads as text; plots, alarms, exports and the API's numeric fields keep the number.
   rpc ProjectDatasetGetLabels(ProjectDatasetGetLabelsRequest) returns (CommandResponse);
 
   // List all datasets across all groups. Large projects: pass offset/limit to page the flattened dataset array (reply carries window/nextOffset/projectEpoch); datasetCount always reflects the whole project. Prefer project.search to find datasets by partial name.
   rpc ProjectDatasetList(ProjectDatasetListRequest) returns (CommandResponse);
 
+  // List the built-in dataset filters. Returns {filters: [{id, name, description, family, needsRate}], count}. A filter runs on a dataset's value after its transform, in compiled code, so the dashboard, alarms and exports see the filtered value. family is one of smoothing, frequency, estimation or control; needsRate marks filters tuned in hertz or seconds, which wait for the sample rate to be measured before they start. Inspect one with project.dataset.getFilterSchema, apply it with project.dataset.setFilter. The list is empty in a build without the Pro modules.
+  rpc ProjectDatasetListFilters(ProjectDatasetListFiltersRequest) returns (CommandResponse);
+
   // Reorder a dataset within its group. Changes datasetId (and therefore uniqueId) for the moved dataset and any it crossed; workspace refs re-anchor automatically. Scripts that pinned a uniqueId must be updated -- prefer dataset.getByPath in scripts. Pass dryRun:true to preview the renumbering without committing.
   rpc ProjectDatasetMove(ProjectDatasetMoveRequest) returns (CommandResponse);
+
+  // Move a dataset to another group. uniqueId, frame index and every setting are kept; the dataset takes the new group's device, and datasetId is renumbered in both groups. The target must be a group that takes datasets (not an output panel or a fixed-layout widget group).
+  rpc ProjectDatasetMoveToGroup(ProjectDatasetMoveToGroupRequest) returns (CommandResponse);
 
   // Atomically replaces the dataset's alarmBands array. Each band entry must provide numeric min and max (max>min; bands with max<=min are silently dropped and counted in result.droppedInvalid), and an integer severity (0=Info, 1=OK, 2=Warning, 3=Critical). color is optional ("#rrggbb" override; empty/missing = severity's theme colour). label is optional (surfaces in band-edge notifications). blink is optional (boolean; LED panels flash the LED while the band is active). Bands may have gaps and may overlap; rendering paints them in array order behind the value indicator. Severity >= Warning triggers a notification and an alarm point when the value enters the band, whether or not the widget is on screen (3-second per-dataset cooldown suppresses oscillation spam). That happens only when the dataset has a bar, gauge or meter widget or is an LED-panel member (and is not hidden from the dashboard), or belongs to a bar-panel group, and suppressAlarms is false; bands on any other dataset are stored but never notify or alarm, and a suppressed dataset still draws them. A dataset with alarmsWhileVisible set alarms only while a widget showing it is on screen, and a reveal into a band counts as entering it.
   // Pass an empty array to clear all alarms.
@@ -3554,6 +3620,9 @@ service SerialStudioTypedAPI {
 
   // Atomically replaces the dataset's fftMarkers array (FFT plot + waterfall frequency markers). Each entry must provide a finite freq > 0 in Hz; invalid entries are silently dropped and counted in result.droppedInvalid. endFreq is optional (> freq turns the marker into a band; otherwise it is a point marker). label and color ("#rrggbb") are optional. warningDb and alarmDb are optional display-dB thresholds evaluated against the rendered spectrum; when both are present and reversed they are swapped. Pass an empty array to clear all markers.
   rpc ProjectDatasetSetFFTMarkers(ProjectDatasetSetFFTMarkersRequest) returns (CommandResponse);
+
+  // Set, change or remove a dataset's built-in filter. filter is an id from project.dataset.listFilters; pass an empty string to remove the filter. filterParams holds the numeric parameters from project.dataset.getFilterSchema; a parameter left out takes its default, an unknown or non-numeric one is refused, and so is a combination the filter rejects (the error says why). Frequencies are in hertz and must stay below half the sample rate the value arrives at. Setting or changing a filter needs a Pro license or an active trial; removing one never does. Returns {groupId, datasetId, filter, filterParams, updated}.
+  rpc ProjectDatasetSetFilter(ProjectDatasetSetFilterRequest) returns (CommandResponse);
 
   // Atomically replaces the dataset's value labels. Each entry is {value, text} where value must be an integer (a non-integer value is refused with an error); rows with empty text or a repeated value are dropped and counted in result.droppedInvalid (the first row of a value wins). The dataset's value is rounded to the nearest integer before the lookup, and wherever it is shown as text the matching row's text replaces it; plots, alarms, exports and numeric API fields keep the number. labelsDefault (optional) sets the catch-all text for unlisted values. Labels are not Pro content. Pass an empty array to clear all labels.
   rpc ProjectDatasetSetLabels(ProjectDatasetSetLabelsRequest) returns (CommandResponse);
@@ -3664,6 +3733,9 @@ service SerialStudioTypedAPI {
   // Reorder a group within the project. Changes groupId for the moved group and any it crossed (which propagates to dataset uniqueIds). Workspace refs re-anchor automatically; scripts pinning a uniqueId must be updated. Pass dryRun:true to preview the renumbering.
   rpc ProjectGroupMove(ProjectGroupMoveRequest) returns (CommandResponse);
 
+  // Point a group or an output panel at another device. Its datasets and output controls follow, so an output panel then writes to that device.
+  rpc ProjectGroupMoveToSource(ProjectGroupMoveToSourceRequest) returns (CommandResponse);
+
   // Patch group fields by id (params: groupId, plus any of title, widget, columns, sourceId, painterCode). Unknown fields are accepted but ignored, and surfaced in result.warnings[].fields with code 'unknown_field'.
   rpc ProjectGroupUpdate(ProjectGroupUpdateRequest) returns (CommandResponse);
 
@@ -3708,6 +3780,9 @@ service SerialStudioTypedAPI {
 
   // Read the current configuration of an output widget (params: groupId, widgetId). Returns title, icon, type, checkable, color, size, on/offLabel, min/max/step/initialValue, transmitFunction, and the state binding (stateSource with its stateDatasetId or stateTable/stateVariable, stateOnValue, stateConfirmMs) when one is set, and the reply binding (replyTokenDatasetId, replyCodeDatasetId, replyMessageDatasetId, with stateConfirmMs) when one is set. Also returns inputKind (0=text, 1=number; a text field only), decimals (-1 = automatic), units and quantize, the style (0=standard, 1=illuminated button, 2=emergency stop, 3=selector knob, and for a text field 4=readout display, 5=keypad entry, 6=command line, 7=compact) and labels (the selector's comma-separated position labels, springReturn when it returns to initialValue on release): a slider, a knob and a number field refuse a value outside minValue to maxValue as out of range, so read these before driving a control. Use BEFORE rewriting the transmitFunction so you preserve the user's current ranges and labels.
   rpc ProjectOutputWidgetGet(ProjectOutputWidgetGetRequest) returns (CommandResponse);
+
+  // Move an output control to another output panel; it then writes to that panel's device. A panel keeps at least one control.
+  rpc ProjectOutputWidgetMoveToPanel(ProjectOutputWidgetMoveToPanelRequest) returns (CommandResponse);
 
   // Patch output-widget fields by id (params: groupId, widgetId, plus any of title, icon, transmitFunction, sourceId, txEncoding, monoIcon, checkable, color, size, onLabel, offLabel, minValue, maxValue, stepSize, initialValue, stateSource, stateDatasetId, stateTable, stateVariable, stateOnValue, stateConfirmMs, inputKind, decimals, units, quantize, style, labels, springReturn, replyTokenDatasetId, replyCodeDatasetId, replyMessageDatasetId). style is 0=standard, 1=illuminated and 2=emergency stop for a button (an emergency stop always latches), and 3=selector for a knob, with one detent per stepSize from minValue to maxValue named by labels (comma-separated, one per position) and, with springReturn, going back to initialValue (sent once) when let go. A text field takes 4=readout display and 5=keypad entry (a number field), 6=command line (a text field) and 7=compact; a style its inputKind cannot take draws as standard but is kept. A style the control type does not take reverts to standard. A checkable button latches and transmits 1 (on) / 0 (off) like a toggle, instead of pulsing a single value on click; color is a hex fill override (empty = group accent) and size (a button or a text field) is 0=small, 1=normal, 2=large, 3=extra large. stateSource binds the displayed state to feedback (0=none, 1=dataset via stateDatasetId, 2=variable via stateTable/stateVariable); stateOnValue is the value that reads as on (empty = any non-zero) and stateConfirmMs how long a request stays outstanding. The reply ids are dataset uniqueIds (-1 = unbound): the device echoes the token transmit(value, token) was given in the token dataset and reports a result code (0 acknowledges, anything else refuses) with an optional message; token and code must both be set. inputKind is 0=text, 1=number for a text field; a number field, slider and knob enforce minValue to maxValue before transmit() runs and refuse a value outside it as out of range, so a transmitFunction needs no range clamp. decimals (-1 = automatic) and units are display only; quantize snaps a typed number field value to stepSize counted from minValue. The transmitFunction is **JavaScript only** -- runs in QJSEngine to convert UI state into device bytes. **Call meta.fetchScriptingDocs{kind:'output_widget_js'} before authoring** for the function signature (transmit(value) returning a Uint8Array / string), the per-widget value semantics, and the injected Modbus/CAN helper globals (modbusWriteRegister / modbusWriteRegisters / modbusWriteCoil / modbusWriteFloat, each with an optional trailing unit 1..247 to write to another unit on the bus / canSendFrame / canSendValue). Validate first with project.outputWidget.dryRun.
   rpc ProjectOutputWidgetUpdate(ProjectOutputWidgetUpdateRequest) returns (CommandResponse);

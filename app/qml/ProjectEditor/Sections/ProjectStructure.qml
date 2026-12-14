@@ -511,6 +511,7 @@ Widgets.Pane {
                           if (nextIndex.isValid)
                           treeView.selectionModel.setCurrentIndex(nextIndex, ItemSelectionModel.ClearAndSelect)
 
+                          Cpp_JSON_ProjectEditor.leaveInspection()
                           event.accepted = true
                         }
 
@@ -520,6 +521,7 @@ Widgets.Pane {
                           if (prevIndex.isValid)
                           treeView.selectionModel.setCurrentIndex(prevIndex, ItemSelectionModel.ClearAndSelect)
 
+                          Cpp_JSON_ProjectEditor.leaveInspection()
                           event.accepted = true
                         }
 
@@ -625,6 +627,7 @@ Widgets.Pane {
           treeView.forceActiveFocus()
           let index = treeView.index(row, column)
           treeView.selectionModel.setCurrentIndex(index, ItemSelectionModel.ClearAndSelect)
+          Cpp_JSON_ProjectEditor.leaveInspection()
         }
 
         //
@@ -693,6 +696,7 @@ Widgets.Pane {
                          if (mouse.modifiers & Qt.ControlModifier) {
                            treeView.selectionModel.select(idx, ItemSelectionModel.Toggle)
                            treeView.selectionModel.setCurrentIndex(idx, ItemSelectionModel.NoUpdate)
+                           Cpp_JSON_ProjectEditor.leaveInspection()
                            return
                          }
 
@@ -710,6 +714,7 @@ Widgets.Pane {
                              }
 
                              treeView.selectionModel.setCurrentIndex(idx, ItemSelectionModel.NoUpdate)
+                             Cpp_JSON_ProjectEditor.leaveInspection()
                              return
                            }
                          }

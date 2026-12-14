@@ -22,6 +22,8 @@
 #include "API/Handlers/ProjectListCommands.h"
 
 #include <algorithm>
+#include <climits>
+#include <initializer_list>
 #include <QJsonArray>
 #include <QJsonObject>
 #include <QStringList>
@@ -212,6 +214,81 @@ void API::Handlers::ProjectListCommands::registerMoveCommands()
         QStringLiteral("If true, return the affected entities without committing. Auto-runs "
                        "without an approval card.")}}),
     &groupMove);
+
+  registerReparentCommands();
+}
+
+/**
+ * @brief Register the moves to another parent (spec 0134). The three that change which device
+ *        an action or an output control writes to are classed as device writes.
+ */
+void API::Handlers::ProjectListCommands::registerReparentCommands()
+{
+  auto& registry = m_registry;
+
+  registry.registerCommand(
+    QStringLiteral("project.dataset.moveToGroup"),
+    QStringLiteral("Move a dataset to another group. uniqueId, frame index and every setting "
+                   "are kept; the dataset takes the new group's device, and datasetId is "
+                   "renumbered in both groups. The target must be a group that takes "
+                   "datasets (not an output panel or a fixed-layout widget group)."),
+    makeSchema(
+      {
+        {QString(Keys::UniqueId),
+         QStringLiteral("integer|string"),
+         QStringLiteral("Dataset selector to move: integer uniqueId or string alias.")},
+        { QString(Keys::GroupId),
+         QStringLiteral("integer"),
+         QStringLiteral("Group id to move the dataset into.")                         }
+  },
+      {{QStringLiteral("position"),
+        QStringLiteral("integer"),
+        QStringLiteral("0-based position in the target group; omit to append.")}}),
+    &datasetMoveToGroup);
+
+  registry.registerCommand(
+    QStringLiteral("project.group.moveToSource"),
+    QStringLiteral("Point a group or an output panel at another device. Its datasets and "
+                   "output controls follow, so an output panel then writes to that device."),
+    makeSchema({
+      { QString(Keys::GroupId),QStringLiteral("integer"),QStringLiteral("Group id to move.")                      },
+      {QString(Keys::SourceId),
+       QStringLiteral("integer"),
+       QStringLiteral("Device (source) id to move it to.")}
+  }),
+    &groupMoveToSource);
+
+  registry.registerCommand(
+    QStringLiteral("project.outputWidget.moveToPanel"),
+    QStringLiteral("Move an output control to another output panel; it then writes to that "
+                   "panel's device. A panel keeps at least one control."),
+    makeSchema(
+      {
+        {     QString(Keys::GroupId),
+         QStringLiteral("integer"),
+         QStringLiteral("Group id of the panel that holds the control.") },
+        { QStringLiteral("widgetId"),
+         QStringLiteral("integer"),
+         QStringLiteral("0-based position of the control in that panel.")},
+        {QStringLiteral("toGroupId"),
+         QStringLiteral("integer"),
+         QStringLiteral("Group id of the output panel to move it into.") }
+  },
+      {{QStringLiteral("position"),
+        QStringLiteral("integer"),
+        QStringLiteral("0-based position in the target panel; omit to append.")}}),
+    &outputWidgetMoveToPanel);
+
+  registry.registerCommand(
+    QStringLiteral("project.action.moveToSource"),
+    QStringLiteral("Point an action at another device: its bytes are then sent there."),
+    makeSchema({
+      {QString(Keys::ActionId),QStringLiteral("integer"),QStringLiteral("Action id to move.")                 },
+      {QString(Keys::SourceId),
+       QStringLiteral("integer"),
+       QStringLiteral("Device (source) id to target.")}
+  }),
+    &actionMoveToSource);
 }
 
 /**
@@ -632,6 +709,176 @@ API::CommandResponse API::Handlers::ProjectListCommands::datasetMove(const QStri
 
   attachProjectEpoch(result);
   return CommandResponse::makeSuccess(id, result);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Moves to another parent (spec 0134)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Returns the first of @p names that @p params lacks, empty when all are present.
+ */
+[[nodiscard]] static QString firstMissing(const QJsonObject& params,
+                                          std::initializer_list<QString> names)
+{
+  for (const auto& name : names)
+    if (!params.contains(name))
+      return name;
+
+  return {};
+}
+
+/**
+ * @brief Whether @p value is a whole number: an id or a position sent as text, a fraction or
+ *        null would otherwise read as a default and move something the caller did not name.
+ */
+[[nodiscard]] static bool isWholeNumber(const QJsonValue& value)
+{
+  return value.isDouble() && value.toInt(INT_MIN) != INT_MIN;
+}
+
+/**
+ * @brief Reads the optional `position`: absent means append, anything but a whole number
+ *        sets @p ok false.
+ */
+[[nodiscard]] static int readPosition(const QJsonObject& params, bool& ok)
+{
+  const auto value = params.value(QStringLiteral("position"));
+  ok               = value.isUndefined() || isWholeNumber(value);
+  return value.isUndefined() ? INT_MAX : value.toInt(INT_MAX);
+}
+
+/**
+ * @brief Wraps a model move: a refusal reason becomes an error, success returns @p result.
+ */
+[[nodiscard]] static API::CommandResponse moveOutcome(const QString& id,
+                                                      const QString& refusal,
+                                                      const QJsonObject& fields,
+                                                      const QJsonObject& params,
+                                                      const qint64 preEpoch)
+{
+  if (!refusal.isEmpty())
+    return API::CommandResponse::makeError(id, API::ErrorCode::InvalidParam, refusal);
+
+  QJsonObject result              = fields;
+  result[QStringLiteral("moved")] = true;
+  appendStaleProjectWarning(result, params, preEpoch);
+  attachProjectEpoch(result);
+  return API::CommandResponse::makeSuccess(id, result);
+}
+
+/**
+ * @brief Moves a dataset to another group, keeping its identity.
+ */
+API::CommandResponse API::Handlers::ProjectListCommands::datasetMoveToGroup(
+  const QString& id, const QJsonObject& params)
+{
+  const auto missing = firstMissing(params, {QString(Keys::UniqueId), QString(Keys::GroupId)});
+  if (!missing.isEmpty())
+    return CommandResponse::makeMissingParam(id, qPrintable(missing));
+
+  const auto selector = params.value(Keys::UniqueId);
+  if (!selector.isString() && !isWholeNumber(selector))
+    return CommandResponse::makeError(
+      id, ErrorCode::InvalidParam, QStringLiteral("uniqueId must be an integer or an alias"));
+
+  QString error;
+  const auto match = resolveDatasetSelector(selector, error);
+  if (!match.dataset)
+    return CommandResponse::makeError(id, ErrorCode::InvalidParam, error);
+
+  bool whole          = false;
+  const int uniqueId  = match.dataset->uniqueId;
+  const int toGroupId = params.value(Keys::GroupId).toInt(-1);
+  const int position  = readPosition(params, whole);
+  if (!whole)
+    return CommandResponse::makeError(
+      id, ErrorCode::InvalidParam, QStringLiteral("position must be an integer"));
+
+  auto& pm            = DataModel::pipelineModules().projectModel;
+  const auto preEpoch = captureProjectEpoch();
+  const auto refusal =
+    pm.moveDatasetToGroup(match.group->groupId, match.dataset->datasetId, toGroupId, position);
+
+  QJsonObject result;
+  result[Keys::UniqueId] = uniqueId;
+  result[Keys::GroupId]  = toGroupId;
+  return moveOutcome(id, refusal, result, params, preEpoch);
+}
+
+/**
+ * @brief Points a group or output panel at another device.
+ */
+API::CommandResponse API::Handlers::ProjectListCommands::groupMoveToSource(
+  const QString& id, const QJsonObject& params)
+{
+  const auto missing = firstMissing(params, {QString(Keys::GroupId), QString(Keys::SourceId)});
+  if (!missing.isEmpty())
+    return CommandResponse::makeMissingParam(id, qPrintable(missing));
+
+  const int groupId  = params.value(Keys::GroupId).toInt(-1);
+  const int sourceId = params.value(Keys::SourceId).toInt(-1);
+
+  auto& pm            = DataModel::pipelineModules().projectModel;
+  const auto preEpoch = captureProjectEpoch();
+  const auto refusal  = pm.moveGroupToSource(groupId, sourceId);
+
+  QJsonObject result;
+  result[Keys::GroupId]  = groupId;
+  result[Keys::SourceId] = sourceId;
+  return moveOutcome(id, refusal, result, params, preEpoch);
+}
+
+/**
+ * @brief Moves an output control to another output panel.
+ */
+API::CommandResponse API::Handlers::ProjectListCommands::outputWidgetMoveToPanel(
+  const QString& id, const QJsonObject& params)
+{
+  const auto missing = firstMissing(
+    params, {QString(Keys::GroupId), QStringLiteral("widgetId"), QStringLiteral("toGroupId")});
+  if (!missing.isEmpty())
+    return CommandResponse::makeMissingParam(id, qPrintable(missing));
+
+  const int groupId   = params.value(Keys::GroupId).toInt(-1);
+  const int widgetId  = params.value(QStringLiteral("widgetId")).toInt(-1);
+  bool whole          = false;
+  const int toGroupId = params.value(QStringLiteral("toGroupId")).toInt(-1);
+  const int position  = readPosition(params, whole);
+  if (!whole)
+    return CommandResponse::makeError(
+      id, ErrorCode::InvalidParam, QStringLiteral("position must be an integer"));
+
+  auto& pm            = DataModel::pipelineModules().projectModel;
+  const auto preEpoch = captureProjectEpoch();
+  const auto refusal  = pm.moveOutputWidgetToPanel(groupId, widgetId, toGroupId, position);
+
+  QJsonObject result;
+  result[Keys::GroupId] = toGroupId;
+  return moveOutcome(id, refusal, result, params, preEpoch);
+}
+
+/**
+ * @brief Points an action at another device.
+ */
+API::CommandResponse API::Handlers::ProjectListCommands::actionMoveToSource(
+  const QString& id, const QJsonObject& params)
+{
+  const auto missing = firstMissing(params, {QString(Keys::ActionId), QString(Keys::SourceId)});
+  if (!missing.isEmpty())
+    return CommandResponse::makeMissingParam(id, qPrintable(missing));
+
+  const int actionId = params.value(Keys::ActionId).toInt(-1);
+  const int sourceId = params.value(Keys::SourceId).toInt(-1);
+
+  auto& pm            = DataModel::pipelineModules().projectModel;
+  const auto preEpoch = captureProjectEpoch();
+  const auto refusal  = pm.moveActionToSource(actionId, sourceId);
+
+  QJsonObject result;
+  result[Keys::ActionId] = actionId;
+  result[Keys::SourceId] = sourceId;
+  return moveOutcome(id, refusal, result, params, preEpoch);
 }
 
 /**
