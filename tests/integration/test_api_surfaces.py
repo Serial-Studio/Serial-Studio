@@ -134,9 +134,11 @@ def test_sdk_wrapper_sets_every_declared_field(api_client, clean_state):
             params[name] = domains[name][0]
         elif name in ("color", "alias", "transformCode", "widget"):
             continue
-        elif prop.get("validate"):
+        elif prop.get("validate") or name == "filter":
             # Validated fields reject arbitrary samples (e.g. transformLanguage
             # only accepts -1/0/1); the declared default is always in-domain.
+            # filter has no manifest validator but is checked against the
+            # filter registry, which rejects an id it does not know.
             params[name] = prop["default"]
         else:
             params[name] = samples[prop["type"]]
