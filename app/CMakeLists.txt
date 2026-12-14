@@ -471,6 +471,11 @@ set(QML_SOURCES
   qml/Widgets/PanelTab.qml
   qml/Widgets/MiniWindow.qml
   qml/Widgets/Pane.qml
+  qml/Widgets/Docking/DockArea.qml
+  qml/Widgets/Docking/DockDropOverlay.qml
+  qml/Widgets/Docking/DockPane.qml
+  qml/Widgets/Docking/DockRail.qml
+  qml/Widgets/Docking/DockStack.qml
   qml/Widgets/PaneSplitter.qml
   qml/Widgets/PanelBezel.qml
   qml/Widgets/PanelLensFacets.qml

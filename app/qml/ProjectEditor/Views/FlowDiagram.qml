@@ -26,6 +26,7 @@ import SerialStudio
 
 import "../../Widgets" as Widgets
 import "../../Commands" as Commands
+import "../../Widgets/Docking" as Docking
 import "FlowDiagram" as Diagram
 
 Item {
@@ -394,32 +395,59 @@ Item {
   onHeightChanged:  if (visible && height > 0) reloadDiagram()
 
   //
-  // Block palette (left) and inspector (right); the canvas takes what is between them.
+  // Dock area (spec 0135): the block palette and the inspector dock around the canvas, which
+  // the area adopts as its content. The 1 px lift lays the top rule over the stats bar's.
   //
-  Diagram.DiagramPalette {
-    id: blockPalette
+  Docking.DockArea {
+    id: dock
 
-    commandModel: menuModel
-    controller: dragController
-    visible: root.paletteVisible
-    width: visible ? implicitWidth : 0
-    anchors { top: parent.top; left: parent.left; bottom: parent.bottom }
+    content: flickable
+    anchors.fill: parent
+    anchors.topMargin: -1
+    settingsKey: "ProjectOverview"
+    mirrored: Cpp_Misc_Translator.rtl
 
-    onDragCanceled: dragController.cancel()
-    onDragStarted: (payload) => root.beginDrag(payload)
-    onDragEnded: (sceneX, sceneY) => root.dropAt(sceneX, sceneY)
-    onDragMoved: (sceneX, sceneY) => root.dragTo(sceneX, sceneY)
-    onAddRequested: (commandId) => dragController.addAt(
-                      commandId,
-                      root.selectedKey !== "" ? root.nodeByKey(root.selectedKey) : null)
-  }
+    Docking.DockPane {
+      minimumSize: 150
+      paneId: "palette"
+      preferredSize: 172
+      defaultEdge: "left"
+      title: qsTr("Palette")
+      shown: root.paletteVisible
+      icon: Cpp_Misc_IconRegistry.icon("editor", "dashboard-widgets", 16)
 
-  Diagram.DiagramInspector {
-    id: inspector
+      Diagram.DiagramPalette {
+        id: blockPalette
 
-    visible: root.inspectorVisible
-    width: visible ? Math.min(implicitWidth, root.width * 0.4) : 0
-    anchors { top: parent.top; right: parent.right; bottom: parent.bottom }
+        anchors.fill: parent
+        commandModel: menuModel
+        controller: dragController
+
+        onDragCanceled: dragController.cancel()
+        onDragStarted: (payload) => root.beginDrag(payload)
+        onDragEnded: (sceneX, sceneY) => root.dropAt(sceneX, sceneY)
+        onDragMoved: (sceneX, sceneY) => root.dragTo(sceneX, sceneY)
+        onAddRequested: (commandId) => dragController.addAt(
+                          commandId,
+                          root.selectedKey !== "" ? root.nodeByKey(root.selectedKey) : null)
+      }
+    }
+
+    Docking.DockPane {
+      minimumSize: 240
+      preferredSize: 320
+      paneId: "inspector"
+      defaultEdge: "right"
+      title: inspector.title
+      shown: root.inspectorVisible
+      icon: Cpp_Misc_IconRegistry.icon("panes", "details", 16)
+
+      Diagram.DiagramInspector {
+        id: inspector
+
+        anchors.fill: parent
+      }
+    }
   }
 
   Diagram.DiagramDragController {
@@ -433,18 +461,12 @@ Item {
   }
 
   //
-  // Flickable + scaled canvas.
+  // Flickable + scaled canvas; the dock area parents and sizes it.
   //
   Flickable {
     id: flickable
 
     clip: true
-    anchors {
-      top: parent.top
-      bottom: parent.bottom
-      right: inspector.left
-      left: blockPalette.right
-    }
     contentWidth:  Math.max(root.contentW * root.zoom, width)
     contentHeight: Math.max(root.contentH * root.zoom, height)
     boundsBehavior: Flickable.StopAtBounds
@@ -631,7 +653,7 @@ Item {
     anchors {
       bottomMargin: 12
       bottom: parent.bottom
-      horizontalCenter: flickable.horizontalCenter
+      horizontalCenter: parent.horizontalCenter
     }
 
     Text {

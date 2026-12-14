@@ -28,7 +28,7 @@ import SerialStudio
 // Block palette of the project flow diagram (spec 0134). Its entries are the commands of
 // the diagram's own "add" menus, so a block added to a menu shows up here unasked.
 //
-Rectangle {
+Item {
   id: blockPalette
 
   //
@@ -49,9 +49,6 @@ Rectangle {
   signal dragCanceled()
 
   implicitWidth: 172
-  color: Cpp_ThemeManager.colors["groupbox_background"]
-  border.width: 1
-  border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
   readonly property var sections: {
     blockPalette.commandModel.revision
@@ -102,7 +99,6 @@ Rectangle {
   Flickable {
     clip: true
     anchors.fill: parent
-    anchors.margins: 1
     contentHeight: column.implicitHeight + 8
     boundsBehavior: Flickable.StopAtBounds
     ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }

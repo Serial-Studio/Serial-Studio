@@ -30,13 +30,10 @@ import ".." as Views
 // Inspector of the flow diagram (spec 0134): the selected block's form, beside the diagram.
 // It is the editor's own form model, so an edit commits as it does on the item's page.
 //
-Rectangle {
+Item {
   id: inspector
 
   implicitWidth: 320
-  color: Cpp_ThemeManager.colors["groupbox_background"]
-  border.width: 1
-  border.color: Cpp_ThemeManager.colors["groupbox_border"]
 
   //
   // Form model that matches the view the selection asked for; null when that view has no
@@ -57,32 +54,15 @@ Rectangle {
   readonly property bool hasSelection:
     Cpp_JSON_ProjectEditor.inspectedView !== ProjectEditor.ProjectView
 
-  Text {
-    id: caption
-
-    height: 28
-    leftPadding: 10
-    rightPadding: 10
-    font: Cpp_Misc_CommonFonts.boldUiFont
-    elide: Text.ElideRight
-    verticalAlignment: Text.AlignVCenter
-    color: Cpp_ThemeManager.colors["text"]
-    text: inspector.hasSelection ? Cpp_JSON_ProjectEditor.selectedText : qsTr("Inspector")
-    anchors { top: parent.top; left: parent.left; right: parent.right }
-  }
-
-  Rectangle {
-    id: rule
-
-    height: 1
-    color: Cpp_ThemeManager.colors["groupbox_border"]
-    anchors { top: caption.bottom; left: parent.left; right: parent.right }
-  }
+  //
+  // Caption of the pane this inspector sits in: the selected block's name.
+  //
+  readonly property string title: inspector.hasSelection ? Cpp_JSON_ProjectEditor.selectedText
+                                                           : qsTr("Inspector")
 
   Loader {
+    anchors.fill: parent
     active: inspector.formModel !== null
-    anchors { top: rule.bottom; left: parent.left; right: parent.right; bottom: parent.bottom }
-    anchors.margins: 1
 
     sourceComponent: ScrollView {
       id: view
@@ -109,7 +89,7 @@ Rectangle {
     visible: inspector.formModel === null
     horizontalAlignment: Text.AlignHCenter
     color: Cpp_ThemeManager.colors["text"]
-    anchors { top: rule.bottom; left: parent.left; right: parent.right }
+    anchors { top: parent.top; left: parent.left; right: parent.right }
     text: inspector.hasSelection
           ? qsTr("This block opens in its own page. Double-click it on the diagram.")
           : qsTr("Click a block to edit its settings here. "

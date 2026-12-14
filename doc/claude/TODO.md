@@ -29,6 +29,9 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 - [ ] Standards audit of 2026-12-01: 68 open items, by severity, each with a ready prompt, in
   [TODO-standards-audit.md](TODO-standards-audit.md). Its first section verifies the audit's
   uncommitted edits (seven C++ files never compiled) before anything else lands.
+- [ ] Spec 0135 (dockable panes), maintainer-only: nothing in it has been seen in the running
+  app. Walk AC1, AC2, AC4, AC6, AC7 and AC8 in its `spec.md` on the Project Overview, and run
+  `pytest tests/integration/test_ui_automation.py -k overview` with the editor open there.
 - [ ] Spec 0127 (bench tools), maintainer-only: AC9, AC13, the visual half of AC14 and AC15
   (`--benchmark-hotpath`) in its `spec.md`. Its eight suites and the three Quick Plot suites
   pass in CI (run of 2026-12-08); nothing in it has been walked by hand.

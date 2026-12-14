@@ -364,3 +364,40 @@ def test_screenshot_decodes_and_matches_the_element_crop(ui):
     half_width, _ = _png_size(half["png"])
     assert half["scale"] == 0.5
     assert abs(half_width - round(crop_width * 0.5)) <= 1
+
+
+# --- Spec 0135: the overview's docked panes ----------------------------------------------------
+
+EDITOR = "projectEditor"
+PALETTE_TAB = "dock.ProjectOverview.tab.palette"
+PALETTE_RAIL = "dock.ProjectOverview.rail.palette"
+PALETTE_ENTRY = "diagram.blockPalette."
+
+
+def _palette_entries(client: SerialStudioClient) -> list[dict]:
+    return [e for e in _elements(client, EDITOR) if e["id"].startswith(PALETTE_ENTRY)]
+
+
+def test_overview_palette_is_reachable_wherever_it_is_docked(ui):
+    """Needs the Project Editor open on the overview with the Palette switch on.
+
+    The arrangement is the maintainer's: docked or stacked the palette shows a tab, folded it
+    shows a rail button that opens it. Either way its entries keep their names.
+    """
+    if EDITOR not in _windows(ui):
+        pytest.skip("open the Project Editor on the project overview first")
+
+    ids = {e["id"] for e in _elements(ui, EDITOR)}
+    if PALETTE_TAB not in ids and PALETTE_RAIL not in ids:
+        pytest.skip("the overview is not showing, or its Palette switch is off")
+
+    if PALETTE_TAB in ids:
+        _drive(ui, "ui.automation.click", {"window": EDITOR, "id": PALETTE_TAB})
+    else:
+        _drive(ui, "ui.automation.click", {"window": EDITOR, "id": PALETTE_RAIL})
+
+    assert _wait_until(
+        lambda: bool(_palette_entries(ui)), WINDOW_TIMEOUT
+    ), "no palette entry is listed after selecting the palette"
+    entry = _palette_entries(ui)[0]
+    assert entry["width"] > 0 and entry["height"] > 0

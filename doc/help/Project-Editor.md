@@ -439,6 +439,17 @@ What the diagram accepts:
 
 Every change made here goes through the same undo history as the tree, so **Ctrl+Z** (Cmd+Z on macOS) takes back a drop. A locked project shows the diagram but accepts no drags.
 
+### Arranging the palette and inspector
+
+The palette and the inspector are panes that dock around the diagram. Arrange them to suit the window:
+
+- **Resize.** Drag the border between a pane and the diagram. A pane stops at the width its contents need, and the diagram keeps at least 240 pixels.
+- **Move.** Drag a pane by its caption. Highlighted areas appear on the left, the right and the bottom of the diagram; release over one to dock the pane there. Releasing anywhere else leaves the pane where it was.
+- **Stack.** Drop a pane onto the other one and the two share that place as tabs. Click a tab to bring its pane forward, or drag a tab to another highlighted area to separate the panes again.
+- **Small windows.** When the window is too narrow for the side panes and the diagram, the panes fold into a strip of buttons on their edge and the diagram takes the space. Click a button to open its pane over the diagram; click it again, click the diagram or press **Esc** to close it. Widening the window brings the panes back at their previous sizes.
+
+Serial Studio remembers the arrangement on this computer and uses it for every project. The **Palette** and **Inspector** switches still show or hide each pane, and a pane that is switched back on returns to the place it left.
+
 ## Organizing with folders
 
 Once a project grows past a handful of groups, the flat tree gets long. Folders let you file items under named, collapsible containers so the tree stays readable. Folders are available in every edition (free and Pro); they are purely organizational and never change how data is parsed.
