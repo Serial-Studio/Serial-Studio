@@ -611,20 +611,44 @@ static void mergeGroups(MDF4::PlayerDecodePayload& payload, DecodeState& state)
 }
 
 /**
+ * @brief Constructs the reader and reads the file structure, nullptr when either fails. mdflib
+ *        throws on a short read (a truncated ID block does it in the constructor), and nothing
+ *        above this worker's slot catches, so the exception ends here.
+ */
+static std::unique_ptr<mdf::MdfReader> readStructure(const QString& filePath, bool& opened)
+{
+  opened = false;
+  try {
+    auto reader = std::make_unique<mdf::MdfReader>(filePath.toStdString());
+    if (!reader->IsOk())
+      return nullptr;
+
+    opened = true;
+    if (!reader->ReadEverythingButData())
+      return nullptr;
+
+    return reader;
+  } catch (const std::exception&) {
+    return nullptr;
+  }
+}
+
+/**
  * @brief Opens the reader and reads the file structure; fills the payload's error strings and
  *        returns nullptr on failure.
  */
 static std::unique_ptr<mdf::MdfReader> openStructure(const QString& filePath,
                                                      MDF4::PlayerDecodePayload& payload)
 {
-  auto reader = std::make_unique<mdf::MdfReader>(filePath.toStdString());
-  if (!reader->IsOk()) {
+  bool opened = false;
+  auto reader = readStructure(filePath, opened);
+  if (!reader && !opened) {
     payload.errorTitle = QObject::tr("Cannot open MDF4 file");
     payload.errorBody  = QObject::tr("The file may be corrupted or in an unsupported format.");
     return nullptr;
   }
 
-  if (!reader->ReadEverythingButData()) {
+  if (!reader) {
     payload.errorTitle = QObject::tr("Invalid MDF4 file");
     payload.errorBody  = QObject::tr("Failed to read file structure. The file may be corrupted.");
     return nullptr;
@@ -663,6 +687,19 @@ static std::unique_ptr<mdf::MdfReader> openStructure(const QString& filePath,
 }
 
 /**
+ * @brief Reads one data group through its attached observers; a short read that mdflib reports
+ *        by throwing counts as a failed read, the same as one it reports by returning false.
+ */
+[[nodiscard]] static bool readGroupData(mdf::MdfReader& reader, mdf::IDataGroup& group)
+{
+  try {
+    return reader.ReadData(group);
+  } catch (const std::exception&) {
+    return false;
+  }
+}
+
+/**
  * @brief Runs the observer decode over every data group into per-group columns; returns false
  *        when any ReadData call reported failure (truncated/corrupt data section).
  */
@@ -690,7 +727,7 @@ static bool readAllGroups(MDF4::PlayerLoaderWorker* worker,
       observers.push_back(std::move(obs));
     }
 
-    read_ok = reader.ReadData(*dg) && read_ok;
+    read_ok = readGroupData(reader, *dg) && read_ok;
 
     for (auto& obs : observers)
       obs->DetachObserver();
@@ -709,7 +746,7 @@ static bool readAllGroups(MDF4::PlayerLoaderWorker* worker,
                                     timeConfig.legacyMasterTimeChannel,
                                     timeConfig.legacyTimeRecId);
       tsObs.AttachObserver();
-      read_ok = reader.ReadData(*dg) && read_ok;
+      read_ok = readGroupData(reader, *dg) && read_ok;
       tsObs.DetachObserver();
       break;
     }
