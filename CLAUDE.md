@@ -282,7 +282,6 @@ breaks silently in each one: [doc/claude/subsystem-contracts.md](doc/claude/subs
 | The driving surface (spec 0101): `core/Ui/UI/Automation/`, `AutomationHandler`, an `objectName` under `app/qml`, or the `DrivesUi` consent | [automation.md](doc/claude/architecture/automation.md) |
 | Quick Plot parsing: `LineFormat`, `QuickPlotFormatState`, `QuickPlotBuilder`, `line_values`, Save as Project (spec 0106) | [dataflow.md](doc/claude/architecture/dataflow.md) "The Quick Plot Lane" |
 | A `#ss` declaration, `declaration.json`, a `wire` flag or `firmware/` (spec 0111) | [dataflow.md](doc/claude/architecture/dataflow.md) "Device Declarations" |
-| Dockable panes: `app/qml/Widgets/Docking/`, the overview's palette and inspector, or giving another pane set docking (spec 0135) | [docking.md](doc/claude/architecture/docking.md) "Contract" |
 
 ## Code Style — Essentials
 

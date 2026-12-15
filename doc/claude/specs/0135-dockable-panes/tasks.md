@@ -83,7 +83,7 @@ updated: 2026-12-14
 
 ### T8 — Docs
 
-- **Files:** `doc/help/Project-Editor.md`, `doc/claude/architecture/docking.md`, `CLAUDE.md`
+- **Files:** `doc/help/Project-Editor.md`, `doc/claude/architecture/docking.md`, `doc/claude/architecture.md`
 - **Does:** A user section on arranging the two panes; the component contract for the next
   adopter.
 - **Verify:** `documentation-verify.py` on the help page.

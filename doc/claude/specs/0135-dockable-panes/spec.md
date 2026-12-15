@@ -257,7 +257,8 @@ Where the build differs from the Design above (2026-12-14):
   `.vertical`. The handle is one shared delegate and cannot know its edge.
 - **`ProjectView.qml` is untouched.** Its switches already drive the two properties each
   pane's `shown` reads.
-- **Contributor doc:** `doc/claude/architecture/docking.md` plus one row in `CLAUDE.md`.
+- **Contributor doc:** `doc/claude/architecture/docking.md`, indexed from
+  `doc/claude/architecture.md` (a row in `CLAUDE.md` broke its context budget in CI).
 - **AC3 ran on stand-in panes** (a scrolled `Flickable`, a form behind a `Loader`), not the
   real inspector, which needs the application's models. The real one is the maintainer's walk.
 - **A stack takes the largest minimum of its panes,** so stacking the inspector onto the
