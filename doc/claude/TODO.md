@@ -14,10 +14,6 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 
 <!-- claim-verify off -->
 
-- [ ] House art in the private `Icons` repository for `editor/add-profile` (24 px; `id-card`
-  plus the add badge) and `editor/frequency-markers` (24 px; an Icons8 pick). Until then the
-  Office set falls back to Basic's drawings for these two.
-
 - [ ] Spec 0127 placeholder: `commands/lanes` (the Multi-Plot toolbar) borrows
   `commands/poliline` in `MultiPlot.qml` and in the `Plots.md` toolbar table until it has its
   own glyph.

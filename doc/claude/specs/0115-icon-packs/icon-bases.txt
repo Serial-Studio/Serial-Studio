@@ -171,7 +171,7 @@ devices|phone, tablet and monitor|multiple devices;devices;responsive|licensing/
 at-sign|@ sign|email;at sign;mail|licensing/email
 certificate|certificate with a seal|certificate;diploma;license|licensing/license
 card-shield|credit card with a shield|subscription;premium;secure payment;plan|licensing/plan
-id-card|ID card with a user|user;id card;contact card|licensing/user
+id-card|ID card with a user|user;id card;contact card|licensing/user;editor/add-profile+plus
 monitor-check|monitor with a check mark|verified device;monitor check;fingerprint;approved|licensing/uuid
 warning-red|red triangle with exclamation|high priority;error;critical|notifications/critical
 warning|yellow triangle with exclamation|warning;error triangle;caution|notifications/warning
@@ -187,3 +187,8 @@ hammer|claw hammer|hammer;tools|illustrations/hammer
 microphone|studio microphone|microphone|illustrations/no-mic+no
 nothing-found|magnifier with a cross, nothing found|nothing found;no results;search|illustrations/no-results
 light-bulb|glowing light bulb, a tip|light bulb;idea;light|illustrations/tip
+auto-reply|speech bubble holding a reply arrow|reply;auto reply;message reply|console/auto-reply
+bus-monitor|messages on two lanes over a time axis with one in red|timeline;bus monitor;sequence|console/bus-monitor
+color-rules|three lines of text each led by a color tag|highlight;color rules;text color|console/color-rules
+signal-filter|noisy trace with the smooth filtered curve drawn over it|signal filter;smoothing;wave|editor/filter
+frequency-markers|spectrum with two marker lines on its peaks|frequency markers;spectrum marker;flag|editor/frequency-markers
