@@ -21,11 +21,24 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <cstdio>
 #include <QByteArray>
 #include <QJsonObject>
 #include <QString>
+#include <QtLogging>
 
 #include "AI/SseEventReader.h"
+
+/**
+ * @brief Drops warnings and passes everything else to stderr. The reader warns about every frame
+ *        whose JSON does not parse, which is nearly every frame a fuzzer writes: one five-minute
+ *        run logged 812 MB.
+ */
+static void quietWarnings(QtMsgType type, const QMessageLogContext&, const QString& message)
+{
+  if (type != QtWarningMsg)
+    std::fprintf(stderr, "%s\n", qPrintable(message));
+}
 
 /**
  * @brief Feeds provider stream bytes to the SSE parser, once whole and once split at a
@@ -35,6 +48,9 @@
  */
 extern "C" int LLVMFuzzerTestOneInput(const uint8_t* data, size_t size)
 {
+  static const auto s_previous_handler = qInstallMessageHandler(quietWarnings);
+  (void)s_previous_handler;
+
   if (size == 0)
     return 0;
 
