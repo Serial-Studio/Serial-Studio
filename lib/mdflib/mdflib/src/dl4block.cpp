@@ -50,7 +50,6 @@ uint64_t Dl4Block::Read(std::streambuf& buffer) {
   if (flags_ & Dl4Flags::EqualLength) {
     bytes += ReadNumber(buffer, equal_length_);
   } else {
-    offset_list_.reserve(nof_blocks_);
     for (uint32_t ii = 0; ii < nof_blocks_; ++ii) {
       uint64_t offset = 0;
       bytes += ReadNumber(buffer, offset);

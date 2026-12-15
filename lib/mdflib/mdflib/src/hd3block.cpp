@@ -221,7 +221,9 @@ uint64_t Hd3Block::Write(std::streambuf& buffer) {
 
 void Hd3Block::ReadMeasurementInfo(std::streambuf& buffer) {
   dg_list_.clear();
+  LinkChain chain;
   for (auto link = Link(kIndexDg); link > 0; /* No ++ here*/) {
+    chain.Visit(link);
     auto dg = std::make_unique<Dg3Block>();
     dg->Init(*this);
     SetFilePosition(buffer, link);

@@ -178,7 +178,9 @@ uint64_t Cg3Block::Write(std::streambuf& buffer) {
 
 void Cg3Block::ReadCnList(std::streambuf& buffer) {
   if (cn_list_.empty() && Link(kIndexCn) > 0) {
+    LinkChain chain;
     for (auto link = Link(kIndexCn); link > 0; /* No ++ here*/) {
+      chain.Visit(link);
       auto cn = std::make_unique<Cn3Block>();
       cn->Init(*this);
       SetFilePosition(buffer, link);
@@ -191,7 +193,9 @@ void Cg3Block::ReadCnList(std::streambuf& buffer) {
 
 void Cg3Block::ReadSrList(std::streambuf& buffer) {
   if (sr_list_.empty() && Link(kIndexSr) > 0) {
+    LinkChain chain;
     for (auto link = Link(kIndexSr); link > 0; /* No ++ here*/) {
+      chain.Visit(link);
       auto sr = std::make_unique<Sr3Block>();
       sr->Init(*this);
       SetFilePosition(buffer, link);

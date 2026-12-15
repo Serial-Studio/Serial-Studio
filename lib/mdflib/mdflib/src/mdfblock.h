@@ -7,7 +7,9 @@
 #include <cstdio>
 #include <iomanip>
 #include <memory>
+#include <set>
 #include <sstream>
+#include <stdexcept>
 #include <string>
 #include <vector>
 
@@ -48,6 +50,26 @@ int64_t GetLastFilePosition(std::streambuf& buffer);
 void SetFilePosition(std::streambuf& buffer, int64_t position);
 void SetFirstFilePosition(std::streambuf& buffer);
 uint64_t StepFilePosition(std::streambuf& buffer, uint64_t steps);
+
+/** \brief Bytes between a position and the end of the file. Keeps the current position. */
+[[nodiscard]] uint64_t BytesToEnd(std::streambuf& buffer, int64_t position);
+
+/** \brief Walks one linked list of blocks and throws when a link repeats.
+ *
+ * A corrupt file can link a block back to an earlier one, which otherwise
+ * reads blocks until the memory is exhausted.
+ */
+class LinkChain {
+ public:
+  void Visit(int64_t link) {
+    if (!visited_.insert(link).second) {
+      throw std::runtime_error("Circular block link detected.");
+    }
+  }
+
+ private:
+  std::set<int64_t> visited_;
+};
 
 [[nodiscard]] std::string ReadBlockType(std::streambuf& buffer);
 uint64_t ReadByte(std::streambuf& buffer, std::vector<uint8_t> &dest, uint64_t size);
@@ -270,6 +292,8 @@ class MdfBlock {
 
  private:
   const MdfBlock* parent_ = nullptr; ///< Set by the Init() function
+
+  void CheckNesting() const;  ///< Throws if the block is nested in itself.
 };
 
 /*
@@ -424,8 +448,10 @@ template <typename T>
 void MdfBlock::ReadLink4List(std::streambuf& buffer,
                                    std::vector<std::unique_ptr<T>> &block_list,
                                    size_t link_index) {
-  if (block_list.empty() && (Link(link_index) > 0))
+  if (block_list.empty() && (Link(link_index) > 0)) {
+    LinkChain chain;
     for (int64_t link = Link(link_index); link > 0; /* No ++ here*/) {
+      chain.Visit(link);
       auto block = std::make_unique<T>();
       block->Init(*this);
       SetFilePosition(buffer, link);
@@ -433,6 +459,7 @@ void MdfBlock::ReadLink4List(std::streambuf& buffer,
       link = block->Link(0);
       block_list.emplace_back(std::move(block));
     }
+  }
 }
 
 template <typename T>

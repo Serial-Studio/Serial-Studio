@@ -415,7 +415,9 @@ uint64_t Cn4Block::Read(std::streambuf& buffer) {
     auto block_type = ReadBlockType(buffer);
 
     if (cx_list_.empty() && (Link(kIndexCx) > 0)) {
+      LinkChain chain;
       for (auto link = Link(kIndexCx); link > 0; /* No ++ here*/) {
+        chain.Visit(link);
         if (block_type == "CA") {
           auto ca_block = std::make_unique<Ca4Block>();
           ca_block->Init(*this);
@@ -431,6 +433,8 @@ uint64_t Cn4Block::Read(std::streambuf& buffer) {
           cn_block->Read(buffer);
           link = cn_block->Link(0);
           cx_list_.emplace_back(std::move(cn_block));
+        } else {
+          break;  // Not a composition block
         }
       }
     }
@@ -643,28 +647,20 @@ bool Cn4Block::GetTextValue(const std::vector<uint8_t> &record_buffer,
     // Index into the local data buffer
     uint64_t index = 0;
     valid = GetUnsignedValue(record_buffer, index);
-    if (index + 4 > data_list_.size()) {
+    if (data_list_.size() < 4 || index > data_list_.size() - 4) {
       return false;
     }
     const LittleBuffer<uint32_t> length(data_list_, static_cast<size_t>(index) );
-    try {
+    if (length.value() <= data_list_.size() - 4 - index) {
       temp.resize(length.value(), 0);
-    } catch (const std::exception&) {
-      return false;
-    }
-    if (index + 4 + length.value() <= data_list_.size()) {
       memcpy(temp.data(), data_list_.data() + index + 4, length.value());
     } else {
       valid = false;
     }
 
   } else {
-    try {
-      temp.resize(nof_bytes);
-    } catch(const std::exception&) {
-      return false;
-    }
     if (offset + nof_bytes <= record_buffer.size()) {
+      temp.resize(nof_bytes);
       memcpy(temp.data(), record_buffer.data() + offset, nof_bytes);
     } else {
       valid = false;
@@ -768,28 +764,23 @@ bool Cn4Block::GetByteArrayValue(const std::vector<uint8_t> &record_buffer,
     // in a SD block.
     uint64_t index = 0;  // Actual offset into the data block.
     valid = GetUnsignedValue(record_buffer, index);
-    if (index + 4 > data_list_.size()) {
+    if (data_list_.size() < 4 || index > data_list_.size() - 4) {
       return false;
     }
     const LittleBuffer<uint32_t> length(data_list_, static_cast<size_t>(index) );
-    try {
+    dest.clear();
+    if (length.value() <= data_list_.size() - 4 - index) {
       dest.resize(length.value(), 0);
-    } catch (const std::exception&) {
-      return false; // Return invalid value
-    }
-    if (index + 4 + length.value() <= data_list_.size()) {
       memcpy(dest.data(), data_list_.data() + index + 4, length.value());
     } else {
       valid = false;
     }
 
   } else {
-    try {
+    dest.clear();
+    if (offset <= record_buffer.size() &&
+        nof_bytes <= record_buffer.size() - offset) {
       dest.resize(static_cast<size_t>(nof_bytes), 0);
-    } catch (const std::exception&) {
-      return false; // Return invalid value
-    }
-    if (offset + nof_bytes <= record_buffer.size()) {
       memcpy(dest.data(), record_buffer.data() + offset, static_cast<size_t>(nof_bytes) );
     } else {
       valid = false;

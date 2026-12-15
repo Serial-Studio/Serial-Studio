@@ -83,13 +83,8 @@ void Sr3Block::ReadData(std::streambuf& buffer) const {
     data_list_.clear();
     return;
   }
-  try {
-    data_list_.resize(static_cast<size_t>(data_size), 0);
-  } catch (const std::exception&) {
-    data_list_.clear();
-    return;
-  }
 
+  // ReadByte() checks the size against the file before it allocates
   SetFilePosition(buffer, Link(kIndexData));
   ReadByte(buffer,data_list_, data_size);
 }

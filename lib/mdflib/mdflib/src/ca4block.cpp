@@ -12,6 +12,9 @@ namespace {
 constexpr size_t kIndexComposition = 0;
 constexpr size_t kIndexArray = 1;
 
+// Upper limit of elements stored in their own CG or DG blocks
+constexpr uint64_t kMaxTemplateElements = 1ULL << 20;
+
 std::string MakeTypeString(uint8_t type) {
   switch (type) {
     case 0:
@@ -285,15 +288,21 @@ uint64_t Ca4Block::Read(std::streambuf& buffer) {
   const auto prod_dim = ProductOfArray();
   const auto max_bytes = BlockLength();
   if ((flags_ & CaFlag::FixedAxis) != 0) {
-    axis_value_list_.resize(static_cast<size_t>(sum_dim), 0.0);
-    for (double& axis_value : axis_value_list_) {
+    // Grow with the reads, the sum may come from a corrupt file
+    axis_value_list_.clear();
+    for (uint64_t axis = 0; axis < sum_dim; ++axis) {
+      double axis_value = 0.0;
       bytes += ReadNumber(buffer, axis_value);
+      axis_value_list_.push_back(axis_value);
     }
   }
 
   switch (Storage()) {
     case ArrayStorage::CgTemplate:
     case ArrayStorage::DgTemplate: {
+      if (prod_dim > kMaxTemplateElements) {
+        throw std::runtime_error("Invalid array size.");
+      }
       cycle_count_list_.resize(static_cast<size_t>(prod_dim), 0);
       for (uint64_t& cycle : cycle_count_list_) {
         if (bytes + 8 <= max_bytes) {

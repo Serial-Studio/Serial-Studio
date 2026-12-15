@@ -57,6 +57,7 @@
       "version": "2.3",
       "ref": null,
       "asserted_in": "lib/mdflib/CMakeLists.txt (project VERSION)",
+      "patches": "Guards against corrupt files, found by fuzz_mdf4_reader (CI run 49537049538) and by reading the code behind it; to be sent upstream. All in lib/mdflib/mdflib/src. (1) LinkChain in mdfblock.h: every walk over a linked block list throws when a link repeats. (2) MdfBlock::CheckNesting(): a block nested in itself throws. (3) ReadHeader4(), ReadByte(), ReadStr(), Dz4Block::Read() and the CA, DL, SR3 and CN4 readers check a size against the file before they allocate or loop. (4) ReadCache: a record larger than the remaining data ends the read, and so does a record that consumes nothing.",
       "vendored": "full source tree"
     },
     {

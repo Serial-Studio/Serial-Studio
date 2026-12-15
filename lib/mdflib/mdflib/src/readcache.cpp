@@ -53,6 +53,7 @@ bool ReadCache::ParseRecord() {
     return false;
   }
   bool continue_reading = true;
+  const uint64_t start_count = data_count_;
   try {
     const auto record_id = ParseRecordId();
     const auto itr_group = available_cg_list_.size() == 1 ?
@@ -77,7 +78,7 @@ bool ReadCache::ParseRecord() {
           channel_group->IncrementSample();
         }
       } else {
-        std::vector<uint8_t> record(length.value(), 0);
+        std::vector<uint8_t> record(CheckSize(length.value()), 0);
         GetArray(record);
         const size_t sample = channel_group->Sample();
         if (sample < channel_group->NofSamples()) {
@@ -98,7 +99,7 @@ bool ReadCache::ParseRecord() {
           channel_group->IncrementSample();
         }
       } else {
-        std::vector<uint8_t> record(record_size, 0);
+        std::vector<uint8_t> record(CheckSize(record_size), 0);
         GetArray(record);
         const size_t sample = channel_group->Sample();
         if (sample < channel_group->NofSamples()) {
@@ -113,7 +114,8 @@ bool ReadCache::ParseRecord() {
     return false;
   }
 
-  return continue_reading;
+  // A zero-sized record consumes nothing and would be parsed forever
+  return continue_reading && data_count_ > start_count;
 }
 
 bool ReadCache::ParseRangeRecord(DgRange& range) {
@@ -161,7 +163,7 @@ bool ReadCache::ParseRangeRecord(DgRange& range) {
           channel_group->IncrementSample();
         }
       } else {
-        std::vector<uint8_t> record(length.value(), 0);
+        std::vector<uint8_t> record(CheckSize(length.value()), 0);
         GetArray(record);
         if (sample < channel_group->NofSamples()) {
           continue_reading = dg4_block_->NotifySampleObservers(sample,
@@ -192,7 +194,7 @@ bool ReadCache::ParseRangeRecord(DgRange& range) {
           channel_group->IncrementSample();
         }
       } else {
-        std::vector<uint8_t> record(record_size, 0);
+        std::vector<uint8_t> record(CheckSize(record_size), 0);
         GetArray(record);
         if (sample < channel_group->NofSamples()) {
           continue_reading = dg4_block_->NotifySampleObservers(sample,
@@ -230,7 +232,7 @@ bool ReadCache::ParseSignalData() {
         skip = true;
         offset_ += 4 + length.value();
       } else {
-        std::vector<uint8_t> raw_data(length.value());
+        std::vector<uint8_t> raw_data(CheckSize(length.value()));
         GetArray(raw_data);
         if (callback_) {
           callback_(offset_, raw_data);
@@ -276,7 +278,7 @@ bool ReadCache::ParseSignalDataOffset(uint64_t offset) {
     if (data_count_ + nof_bytes > max_data_count_ ) {
       return false;
     }
-    std::vector<uint8_t> raw_data(length.value());
+    std::vector<uint8_t> raw_data(CheckSize(length.value()));
     GetArray(raw_data);
 
     if (callback_) {
@@ -324,7 +326,7 @@ bool ReadCache::ParseVlsdCgData() {
           offset_ += 4 + length.value();
           skip = true;
         } else {
-          std::vector<uint8_t> raw_data(length.value());
+          std::vector<uint8_t> raw_data(CheckSize(length.value()));
           GetArray(raw_data);
           if (callback_) {
             callback_(offset_, raw_data);
@@ -449,6 +451,14 @@ uint64_t ReadCache::ParseRecordId() {
   throw std::runtime_error("Invalid record ID size.");
 }
 
+
+size_t ReadCache::CheckSize(size_t nof_bytes) const {
+  if (data_count_ > max_data_count_ ||
+      nof_bytes > max_data_count_ - data_count_) {
+    throw std::runtime_error("Record exceeds the data block.");
+  }
+  return nof_bytes;
+}
 
 void ReadCache::GetArray(std::vector<uint8_t> &buffer) {
   const auto nof_bytes = buffer.size();

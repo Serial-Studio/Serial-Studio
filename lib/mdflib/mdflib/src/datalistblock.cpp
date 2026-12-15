@@ -52,7 +52,9 @@ void DataListBlock::ReadBlockList(std::streambuf& buffer, size_t data_index) {
       di_block->Read(buffer);
       block_list_.emplace_back(std::move(di_block));
     } else if (block_type == "DL") {
+      LinkChain chain;
       for (auto link = Link(data_index); link > 0; /* no increment here*/) {
+        chain.Visit(link);
         SetFilePosition(buffer, link);
         auto dl = std::make_unique<Dl4Block>();
         dl->Init(*this);
@@ -61,7 +63,9 @@ void DataListBlock::ReadBlockList(std::streambuf& buffer, size_t data_index) {
         block_list_.emplace_back(std::move(dl));
       }
     } else if (block_type == "LD") {
+      LinkChain chain;
       for (auto link = Link(data_index); link > 0; /* no increment here*/) {
+        chain.Visit(link);
         SetFilePosition(buffer, link);
         auto ld_block = std::make_unique<Ld4Block>();
         ld_block->Init(*this);
@@ -75,7 +79,9 @@ void DataListBlock::ReadBlockList(std::streambuf& buffer, size_t data_index) {
       hl->Read(buffer);
       block_list_.emplace_back(std::move(hl));
     } else if (block_type == "SR") {
+      LinkChain chain;
       for (auto link = Link(data_index); link > 0; /* no increment here*/) {
+        chain.Visit(link);
         SetFilePosition(buffer, link);
         auto sr = std::make_unique<Sr4Block>();
         sr->Init(*this);
@@ -110,7 +116,8 @@ void DataListBlock::ReadBlockList(std::streambuf& buffer, size_t data_index) {
 void DataListBlock::ReadLinkList(std::streambuf& buffer, size_t data_index,
                                  uint32_t nof_link) {
   if (block_list_.empty()) {
-    for (uint32_t ii = 0; ii < nof_link; ++ii) {
+    for (uint32_t ii = 0;
+         ii < nof_link && data_index + ii < link_list_.size(); ++ii) {
       auto link = Link(data_index + ii);
       if (link <= 0) {
         continue;

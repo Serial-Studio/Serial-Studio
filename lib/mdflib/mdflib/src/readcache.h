@@ -82,6 +82,7 @@ class ReadCache {
 
   uint64_t ParseRecordId();
   bool GetNextByte(uint8_t& input);
+  [[nodiscard]] size_t CheckSize(size_t nof_bytes) const;
   void GetArray(std::vector<uint8_t>& buffer);
   void SkipBytes(size_t nof_skip);
    bool SkipByte();

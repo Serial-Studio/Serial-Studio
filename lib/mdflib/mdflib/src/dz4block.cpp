@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
+#include <algorithm>
 #include <cstdio>
 #include <string>
 #include <utility>
@@ -14,6 +15,9 @@
 
 
 namespace {
+
+// Deflate cannot compress better than this
+constexpr uint64_t kMaxDeflateRatio = 1032;
 
 std::string MakeZipTypeString(uint8_t type) {
   switch (type) {
@@ -50,6 +54,12 @@ uint64_t Dz4Block::Read(std::streambuf& buffer) {
   bytes += ReadNumber(buffer, orig_data_length_);
   bytes += ReadNumber(buffer, data_length_);
   data_position_ = GetFilePosition(buffer);
+  // Both lengths size buffers later on. Limit them to what the file can hold,
+  // so a truncated file still opens.
+  data_length_ = std::min(data_length_, BytesToEnd(buffer, data_position_));
+  if (orig_data_length_ / kMaxDeflateRatio > data_length_) {
+    orig_data_length_ = data_length_ * kMaxDeflateRatio;
+  }
   return bytes;
 }
 
@@ -119,6 +129,11 @@ uint64_t Dz4Block::CopyDataToBuffer(std::streambuf& from_file,
     return 0;
   }
 
+  if (dest.size() < buffer_index ||
+      dest.size() - buffer_index < orig_data_length_) {
+    throw std::runtime_error("Buffer overflow detected.");
+  }
+
   SetFilePosition(from_file, data_position_);
 
   uint64_t count = 0;
@@ -129,6 +144,7 @@ uint64_t Dz4Block::CopyDataToBuffer(std::streambuf& from_file,
                               static_cast<std::streamsize>(temp.size()) );
       ByteArray out(static_cast<size_t>(orig_data_length_), 0);
       Inflate(temp, out);
+      out.resize(static_cast<size_t>(orig_data_length_), 0); // May be short
       count = orig_data_length_;
       memcpy(dest.data() + buffer_index, out.data(), static_cast<size_t>(count) );
       buffer_index += count;
@@ -141,6 +157,7 @@ uint64_t Dz4Block::CopyDataToBuffer(std::streambuf& from_file,
                       static_cast<std::streamsize>(temp.size()) );
       ByteArray out(static_cast<size_t>( orig_data_length_ ), 0);
       Inflate(temp, out);
+      out.resize(static_cast<size_t>(orig_data_length_), 0); // May be short
       InvTranspose(out, parameter_);
 
       count = orig_data_length_;

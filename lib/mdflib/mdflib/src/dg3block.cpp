@@ -75,7 +75,9 @@ uint64_t Dg3Block::Read(std::streambuf& buffer) {
   }
 
   cg_list_.clear();
+  LinkChain chain;
   for (auto link = Link(kIndexCg); link > 0; /* No ++ here*/) {
+    chain.Visit(link);
     auto cg3 = std::make_unique<Cg3Block>();
     cg3->Init(*this);
     SetFilePosition(buffer, link);

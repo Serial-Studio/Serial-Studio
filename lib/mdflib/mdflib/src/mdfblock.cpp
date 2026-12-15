@@ -6,6 +6,7 @@
 
 #include <cstdio>
 
+#include <algorithm>
 #include <chrono>
 #include <ios>
 #include <sstream>
@@ -21,6 +22,16 @@
 
 using namespace std::chrono_literals;
 using namespace std::filesystem;
+
+namespace {
+
+// Sizes up to this are allocated without comparing them with the file size
+constexpr uint64_t kUncheckedSize = 0x10000;
+
+// Far above any real file, low enough to keep the recursive reads on the stack
+constexpr size_t kMaxNesting = 128;
+
+}  // namespace
 
 namespace mdf::detail {
 /*
@@ -175,6 +186,13 @@ uint64_t StepFilePosition(std::streambuf& buffer, uint64_t steps) {
   return steps;
 }
 
+uint64_t BytesToEnd(std::streambuf& buffer, int64_t position) {
+  const auto current = GetFilePosition(buffer);
+  const auto last = GetLastFilePosition(buffer);
+  SetFilePosition(buffer, current);
+  return last > position ? static_cast<uint64_t>(last - position) : 0;
+}
+
 std::string ReadBlockType(std::streambuf& buffer) {
   std::string type_mdf3;
   ReadStr(buffer, type_mdf3, 2);
@@ -192,6 +210,12 @@ uint64_t ReadByte(std::streambuf& buffer,
   if (size == 0) {
     dest.clear();
     return 0;
+  }
+
+  // The size may come from a corrupt file, so check it before allocating
+  if (size > kUncheckedSize &&
+      size > BytesToEnd(buffer, GetFilePosition(buffer))) {
+    throw std::ios_base::failure("End of stream reached (EOF).");
   }
 
   dest.resize(static_cast<size_t>(size), 0);
@@ -224,6 +248,11 @@ uint64_t ReadStr(std::streambuf& buffer, std::string &dest, uint64_t size) {
   uint64_t ii;
   for (ii = 0; ii < size; ++ii) {
     const int input = buffer.sbumpc();
+    if (input == std::char_traits<char>::eof()) {
+      // Keep the text so far. There is no file position left to correct.
+      ii = size;
+      break;
+    }
     if (input == '\0') {
       ++ii;
       break;
@@ -401,8 +430,18 @@ size_t MdfBlock::ReadHeader4(std::FILE *file) {
 }
 */
 
+void MdfBlock::CheckNesting() const {
+  size_t depth = 0;
+  for (const auto* block = parent_; block != nullptr; block = block->parent_) {
+    if (block->file_position_ == file_position_ || ++depth > kMaxNesting) {
+      throw std::runtime_error("Circular block nesting detected.");
+    }
+  }
+}
+
 uint64_t MdfBlock::ReadHeader3(std::streambuf& buffer) {
   file_position_ = GetFilePosition(buffer);
+  CheckNesting();
   uint64_t bytes = ReadStr(buffer, block_type_, 2);
   if (block_type_ == "##") {
     throw std::runtime_error("MDF 4 header detected. This is not an MDF 3 file.");
@@ -427,10 +466,17 @@ uint64_t MdfBlock::ReadLinks3(std::streambuf& buffer, size_t nof_links) {
 
 uint64_t MdfBlock::ReadHeader4(std::streambuf& buffer) {
   file_position_ = GetFilePosition(buffer);
+  CheckNesting();
   uint64_t bytes = ReadStr(buffer, block_type_, 4);
   uint32_t reserved = 0;
   bytes += ReadNumber(buffer, reserved);
   bytes += ReadNumber(buffer, block_length_);
+  // A block cannot be longer than the rest of the file. Data sizes and read
+  // loops derive from this length.
+  if (block_length_ > kUncheckedSize) {
+    block_length_ =
+        std::min(block_length_, BytesToEnd(buffer, file_position_));
+  }
   bytes += ReadNumber(buffer, link_count_);
 
   block_size_ = static_cast<uint16_t>(block_length_);
