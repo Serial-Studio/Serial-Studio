@@ -663,6 +663,8 @@ void TstCFrameParser::urlEncodedDecodesPercentEscapes()
            QStringList({QStringLiteral("25"), QStringLiteral("a b")}));
   QCOMPARE(firstRow(parser.parseString(QStringLiteral("name=c+d"))),
            QStringList({QStringLiteral("25"), QStringLiteral("c d")}));
+  QCOMPARE(firstRow(parser.parseString(QStringLiteral("name=%-a%+5%4A%4b"))),
+           QStringList({QStringLiteral("25"), QStringLiteral("%-a% 5JK")}));
 }
 
 /**
