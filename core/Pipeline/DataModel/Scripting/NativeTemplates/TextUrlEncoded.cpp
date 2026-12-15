@@ -37,7 +37,27 @@ using namespace DataModel::TemplateSupport;
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Decodes a percent-encoded string ('+' becomes space, %XX becomes a character).
+ * @brief Value of one hexadecimal digit, or -1; a sign or a space is no digit, where
+ *        QStringView::toInt reads "-a" as -10 and builds a QChar out of range.
+ */
+[[nodiscard]] static int hexDigit(QChar c)
+{
+  const char16_t u = c.unicode();
+  if (u >= u'0' && u <= u'9')
+    return u - u'0';
+
+  if (u >= u'a' && u <= u'f')
+    return u - u'a' + 10;
+
+  if (u >= u'A' && u <= u'F')
+    return u - u'A' + 10;
+
+  return -1;
+}
+
+/**
+ * @brief Decodes a percent-encoded string ('+' becomes space, %XX becomes a character). A '%'
+ *        that two hexadecimal digits do not follow is kept as it is.
  */
 [[nodiscard]] static QString percentDecode(QStringView text)
 {
@@ -53,9 +73,10 @@ using namespace DataModel::TemplateSupport;
     const QChar c = text.at(i);
 
     if (c == QLatin1Char('%') && i + 2 < len) {
-      bool ok        = false;
-      const int code = text.mid(i + 1, 2).toInt(&ok, 16);
-      result.append(ok ? QChar(code) : c);
+      const int high = hexDigit(text.at(i + 1));
+      const int low  = hexDigit(text.at(i + 2));
+      const bool ok  = high >= 0 && low >= 0;
+      result.append(ok ? QChar(static_cast<char16_t>(high * 16 + low)) : c);
       i += ok ? 3 : 1;
       continue;
     }
