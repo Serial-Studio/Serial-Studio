@@ -688,7 +688,7 @@ project.workspace.addWidget {
   groupId: 0
 }
 
-// 7. Autosave handles the disk write. Do not call project.save unless
+// 7. The edits stay in memory. Do not call project.save unless
 //    the user explicitly asked for Save or Save As.
 ```
 

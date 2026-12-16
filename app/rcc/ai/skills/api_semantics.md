@@ -362,7 +362,7 @@ project.batch {
 ```
 
 Returns `{results: [{index, command, success, result|error}, ...],
-total, succeeded, failed, aborted}`. Each op is dispatched through
+total, succeeded, failed, aborted, autoSaveMode}`. Each op is dispatched through
 the same `CommandRegistry::execute` path as a direct call, so per-op
 error semantics (validation_failed, missing_param, etc.) are
 unchanged.
@@ -376,9 +376,11 @@ Critical caveats:
 - **Nested batches are rejected** (`command: "project.batch"` inside
   ops returns INVALID_PARAM). Don't wire batch into batch.
 - **Hard cap 1024 ops.** Split larger workloads.
-- **Autosave is suspended for the whole window** and flushed once at
-  the end. The on-disk file ends up consistent with the in-memory state
-  even if individual ops emit `widgetSettingsChanged` mid-loop.
+- **Autosave is suspended for the whole window.** `autoSaveMode` says
+  where the edits ended up: `"flushed"` (on disk), `"unsaved"` (in memory
+  only), `"blocked"` (another program changed the file, nothing written)
+  or `"none"` (dry run). Batches you run as the assistant stay in memory
+  until a save, so expect `"unsaved"`.
 
 When to use:
 

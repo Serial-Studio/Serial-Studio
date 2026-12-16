@@ -112,6 +112,13 @@
   SHA-256 content compare against `m_diskFileHash` → prompt to reload (or notification +
   `setModified(true)` in suppressed/API mode). Deletion posts a warning and dirties the
   project so a save can recreate the file. Signal: `projectFileChangedOnDisk()`.
+- **The autosave never writes over an external edit.** A detected change sets `m_diskConflict`,
+  which blocks `autoSave()` (flushes included) until an explicit save or a load clears it through
+  `watchProjectFile()`. `autoSave()` also hashes the file before writing, because a timer already
+  running can fire inside the watcher's debounce. A blocked autosave still runs `syncRuntime()`,
+  and an API `project.open` of the same path reloads during a conflict. GUI opens keep the
+  same-path shortcut: the Project Editor re-opens the current path by itself, and a reload there
+  would discard the version the user chose to keep.
 - **Invariant**: every successful disk write or load must re-arm the watcher + hash via
   `watchProjectFile()`. `writeProjectFile()`, `loadFromJsonDocument()`, and `newJsonFile()`
   already do; a new save/load path that bypasses them will make self-writes look like

@@ -81,7 +81,8 @@ directly to `setCode` to flip and replace in one call.
    / `checksumAlgorithm` args are ALSO persisted to the source config
    on success (reply carries the outcome under `frameConfig`), so one
    apply call configures both the code and the extraction settings.
-6. Auto-save will write to disk within ~1s.
+6. The change is live but not on disk. Call `project.save` only when the
+   user asks to save.
 
 ## Delimiters live on the SOURCE, not the parser
 

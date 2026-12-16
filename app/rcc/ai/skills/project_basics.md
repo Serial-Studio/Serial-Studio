@@ -183,7 +183,7 @@ Before you issue a 2nd similar mutation in the same turn, ask: "is the
 
 40 sequential `project.dataset.update` calls is 40 round-trips AND 40
 autosave-debounce restarts. The batch endpoints collapse that into ONE
-suspended-autosave window with one final save.
+suspended-autosave window.
 
 ### `project.batch`: exact shape
 
@@ -264,8 +264,13 @@ before the next call if you need to keep editing them.
 - Nested batches rejected: `command: "project.batch"` inside ops is an
   immediate error.
 - Hard cap **1024** ops per `project.batch` call. Split larger workloads.
-- After the batch, the server flushes one autosave; you should NOT call
-  `project.save` afterwards.
+- A batch you run leaves its edits in memory, so `autoSaveMode` normally
+  reads `"unsaved"`. That is not a failure: don't retry, and don't call
+  `project.save` unless the user asked to save. Never tell the user the
+  file was saved unless `autoSaveMode` is `"flushed"`.
+- `"blocked"` means another program changed the project file. Tell the
+  user and let them choose: `project.save` overwrites that version,
+  `project.open` with the same path loads it and drops the edits.
 - Read `result.warnings` on every per-op result. `unknown_field`
   warnings mean the misnamed keys were silently dropped. See
   `api_semantics` for the unknown-field protocol.

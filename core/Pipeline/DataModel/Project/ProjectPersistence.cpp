@@ -93,6 +93,7 @@ DataModel::ProjectPersistence::ProjectPersistence(ProjectModel& model)
   , m_fileWatcher(new QFileSystemWatcher(this))
   , m_diskCheckTimer(new QTimer(this))
   , m_diskPromptActive(false)
+  , m_diskConflict(false)
   , m_diskCheckRetries(0)
 {
   m_autoSaveTimer->setSingleShot(true);
@@ -468,7 +469,8 @@ bool DataModel::ProjectPersistence::writeProjectFile(const QString& path)
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Silently writes the current project to disk; called from the debounce timer.
+ * @brief Silently writes the current project to disk; called from the debounce timer. Never
+ *        writes over another program's edit: that takes an explicit save.
  */
 void DataModel::ProjectPersistence::autoSave()
 {
@@ -482,6 +484,9 @@ void DataModel::ProjectPersistence::autoSave()
   if (appState.operationMode() != SerialStudio::ProjectFile)
     return;
 
+  if (deferAutoSaveToDisk())
+    return;
+
   if (!writeProjectFile(m_model.m_filePath)) {
     qWarning() << "[ProjectModel] Auto-save failed";
     return;
@@ -492,6 +497,28 @@ void DataModel::ProjectPersistence::autoSave()
 
   if (m_runtimeDirty)
     syncRuntime();
+}
+
+/**
+ * @brief Returns true when the autosave must leave the file alone because another program changed
+ *        it. A change the watcher has not resolved yet re-arms both timers, so a write that turns
+ *        out to be identical only delays the save. The live pipeline still syncs, since the
+ *        autosave is what normally carries an edit to it.
+ */
+bool DataModel::ProjectPersistence::deferAutoSaveToDisk()
+{
+  if (!m_diskConflict && !diskFileDiverged())
+    return false;
+
+  if (!m_diskConflict) {
+    m_diskCheckTimer->start();
+    m_autoSaveTimer->start();
+  }
+
+  if (m_runtimeDirty)
+    syncRuntime();
+
+  return true;
 }
 
 /**
@@ -613,9 +640,31 @@ QByteArray DataModel::ProjectPersistence::hashProjectFile(const QString& path)
 }
 
 /**
- * @brief Re-arms the filesystem watcher on the project path and caches the on-disk content hash;
- *        called after every successful write or load so self-saves are recognized as such
- *        (QSaveFile's atomic rename drops the previous watch on some platforms).
+ * @brief Returns true from the moment another program's edit is detected until the next explicit
+ *        save or load; the autosave stays off and an API open of the same path reloads.
+ */
+bool DataModel::ProjectPersistence::diskConflict() const noexcept
+{
+  return m_diskConflict;
+}
+
+/**
+ * @brief Returns true when the project file no longer holds what was last written or loaded. A
+ *        missing or unreadable file does not count.
+ */
+bool DataModel::ProjectPersistence::diskFileDiverged() const
+{
+  if (m_diskFileHash.isEmpty())
+    return false;
+
+  const auto hash = hashProjectFile(m_model.m_filePath);
+  return !hash.isEmpty() && hash != m_diskFileHash;
+}
+
+/**
+ * @brief Re-arms the filesystem watcher on the project path, caches the on-disk content hash and
+ *        ends any disk conflict; called after every successful write or load so self-saves are
+ *        recognized as such (QSaveFile's atomic rename drops the previous watch on some platforms).
  */
 void DataModel::ProjectPersistence::watchProjectFile()
 {
@@ -623,6 +672,7 @@ void DataModel::ProjectPersistence::watchProjectFile()
   if (!watched.isEmpty())
     m_fileWatcher->removePaths(watched);
 
+  m_diskConflict     = false;
   m_diskCheckRetries = 0;
   m_diskFileHash.clear();
   if (m_model.m_filePath.isEmpty() || !QFile::exists(m_model.m_filePath))
@@ -674,6 +724,7 @@ void DataModel::ProjectPersistence::resolveDiskFileChange()
   if (hash == m_diskFileHash)
     return;
 
+  m_diskConflict = true;
   m_diskFileHash = hash;
   Q_EMIT m_model.projectFileChangedOnDisk();
 
@@ -737,6 +788,7 @@ void DataModel::ProjectPersistence::restoreDetachedDocument(const QString& path)
 
   m_model.m_filePath = path;
   watchProjectFile();
+  m_diskConflict = true;
 
   const bool wasModified = m_model.m_modified;
   m_model.m_modified     = true;

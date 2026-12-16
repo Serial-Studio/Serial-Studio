@@ -61,6 +61,7 @@ public:
 
   [[nodiscard]] bool autoSaveHeld() const noexcept;
   [[nodiscard]] bool autoSaveSuspended() const noexcept;
+  [[nodiscard]] bool diskConflict() const noexcept;
   [[nodiscard]] bool runtimeDirty() const noexcept;
   void setRuntimeDirty(bool dirty) noexcept;
 
@@ -83,6 +84,8 @@ private:
   void serializeWorkspacesAndTables(QJsonObject& json) const;
   void serializePresentationAndSinks(QJsonObject& json) const;
 
+  [[nodiscard]] bool deferAutoSaveToDisk();
+  [[nodiscard]] bool diskFileDiverged() const;
   void promptDiskFileReload();
   void restoreDetachedDocument(const QString& path);
   [[nodiscard]] static QByteArray hashProjectFile(const QString& path);
@@ -98,6 +101,7 @@ private:
   QFileSystemWatcher* m_fileWatcher;
   QTimer* m_diskCheckTimer;
   bool m_diskPromptActive;
+  bool m_diskConflict;
   int m_diskCheckRetries;
   QByteArray m_diskFileHash;
 };

@@ -342,6 +342,18 @@ static std::optional<API::CommandResponse> ensureBatchDryRunCompatible(const QSt
 }  // namespace API::Handlers
 
 /**
+ * @brief Names what the closing flush really did, read from the document afterwards: the flush
+ *        stands aside for a held, locked or path-less project and for another program's edit.
+ */
+static QString batchAutoSaveMode(const DataModel::ProjectModel& project)
+{
+  if (!project.modified() && !project.jsonFilePath().isEmpty())
+    return QStringLiteral("flushed");
+
+  return project.diskConflict() ? QStringLiteral("blocked") : QStringLiteral("unsaved");
+}
+
+/**
  * @brief Runs an array of project mutations under a single suspended-autosave window.
  */
 API::CommandResponse API::Handlers::ProjectBatchCommands::projectBatch(const QString& id,
@@ -383,22 +395,29 @@ API::CommandResponse API::Handlers::ProjectBatchCommands::projectBatch(const QSt
     }
   }
 
+  QString autoSaveMode = QStringLiteral("none");
   if (!isDryRun) {
     project.setAutoSaveSuspended(false);
     project.flushAutoSave();
+    autoSaveMode = batchAutoSaveMode(project);
   }
 
   QJsonObject result;
   if (isDryRun)
     result[QStringLiteral("dryRun")] = true;
 
-  result[QStringLiteral("results")]   = results;
-  result[QStringLiteral("total")]     = ops.size();
-  result[QStringLiteral("succeeded")] = successCount;
-  result[QStringLiteral("failed")]    = failureCount;
-  result[QStringLiteral("aborted")]   = aborted;
-  result[QStringLiteral("autoSaveMode")] =
-    isDryRun ? QStringLiteral("none") : QStringLiteral("flushed");
+  result[QStringLiteral("results")]      = results;
+  result[QStringLiteral("total")]        = ops.size();
+  result[QStringLiteral("succeeded")]    = successCount;
+  result[QStringLiteral("failed")]       = failureCount;
+  result[QStringLiteral("aborted")]      = aborted;
+  result[QStringLiteral("autoSaveMode")] = autoSaveMode;
+  if (autoSaveMode == QLatin1String("blocked"))
+    result[QStringLiteral("warning")] =
+      QStringLiteral("Not saved: another program changed the project file. Call project.save to "
+                     "overwrite it, or project.open with the same path to load its version and "
+                     "discard these edits.");
+
   if (isDryRun)
     result[QStringLiteral("warning")] =
       QStringLiteral("DRY RUN: no ops were committed. Each op's per-result still carries the "

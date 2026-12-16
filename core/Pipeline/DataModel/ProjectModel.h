@@ -1372,6 +1372,8 @@ public:
 
   [[nodiscard]] bool autoSaveHeld() const noexcept { return m_persistence.autoSaveHeld(); }
 
+  [[nodiscard]] bool diskConflict() const noexcept { return m_persistence.diskConflict(); }
+
   void setAutoSaveHeld(bool held) noexcept { m_persistence.setAutoSaveHeld(held); }
 
 private:

@@ -167,7 +167,7 @@ Why it matters:
 - Each individual call round-trips through autosave + tree-model rebuild.
   At 40 datasets, that's 40× the latency and 40× the QML model thrash.
 - `assistant.project.bulkApply` / `project.batch` suspends autosave for the whole batch, applies every
-  op sequentially under one save-flush, and returns per-op results in
+  op sequentially, and returns per-op results in
   order (same self-correction signal as N round-trips, fraction of the
   cost).
 - Max 1024 ops per batch. Caller decides `stopOnError` (default false,

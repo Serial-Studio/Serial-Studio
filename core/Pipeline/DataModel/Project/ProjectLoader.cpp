@@ -608,8 +608,9 @@ void DataModel::ProjectLoader::openDeployment(const QString& path)
 
 /**
  * @brief Loads a project from the given .ssproj/.json path. Re-opening the path already loaded
- *        does nothing and reports success: a reload would discard unsaved edits. Callers that
- *        need to know whether the document was re-applied read lastOpenReloaded().
+ *        does nothing and reports success: a reload would discard unsaved edits. An API open
+ *        does reload a file another program changed; the GUI asked about that already, and the
+ *        Project Editor re-opens the current path on its own. lastOpenReloaded() tells which.
  */
 bool DataModel::ProjectLoader::openJsonFile(const QString& path)
 {
@@ -625,7 +626,9 @@ bool DataModel::ProjectLoader::openJsonFile(const QString& path)
   }
 
   m_lastOpenReloaded = true;
-  if (m_model.m_filePath == resolved && !m_model.m_groups.empty()) {
+  const bool takeDiskVersion =
+    m_model.m_suppressMessageBoxes && m_model.m_persistence.diskConflict();
+  if (m_model.m_filePath == resolved && !m_model.m_groups.empty() && !takeDiskVersion) {
     m_lastOpenReloaded = false;
     return true;
   }

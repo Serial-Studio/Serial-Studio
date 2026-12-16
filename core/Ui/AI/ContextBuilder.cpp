@@ -340,10 +340,11 @@ static QString buildRoleBlock(bool device_control, bool memory_on, bool probe_on
            "perform it. \"Set up an IMU project\" means add the source, the groups, "
            "the datasets, the parser, and stop -- not \"I'll start by ...\".\n"
            "\n"
-           "Auto-save is automatic\n"
-           "Every successful mutating tool call schedules a project file save within "
-           "~1 second. Do NOT call project.save after edits. Only call it when the "
-           "user explicitly asks (\"save\", \"save as\", new file path).\n"
+           "Saving is the user's decision\n"
+           "Your edits apply in memory and schedule a recovery checkpoint; they do not "
+           "write the project file. Do NOT call project.save after edits. Only call it when "
+           "the user explicitly asks (\"save\", \"save as\", new file path), and never say "
+           "the file was saved otherwise.\n"
            "\n"
            "Bulk edits -- batch from the start, never loop\n"
            "If a request scales with N (\"rename these 40 datasets\", \"set units on "
@@ -589,7 +590,7 @@ QString AI::ContextBuilder::howToRecipe(const QString& task)
                           "it's deprecated and easy to misuse when you forget the "
                           "currently-enabled flags. For non-option fields (title, "
                           "units, ranges, transformCode) use project.dataset.update.\n"
-                          "4. Autosave handles the disk write; do not call project.save "
+                          "4. Edits stay in memory; do not call project.save "
                           "unless the user asked for Save/Save As.\n");
 
   if (task == QStringLiteral("add_transform"))
@@ -617,7 +618,7 @@ QString AI::ContextBuilder::howToRecipe(const QString& task)
                           "value); read peer datasets with datasetGetRaw(uniqueId) and "
                           "datasetGetFinal(uniqueId) (final only sees datasets earlier "
                           "in the per-frame processing order).\n"
-                          "6. Autosave handles the disk write; do not call project.save "
+                          "6. Edits stay in memory; do not call project.save "
                           "unless the user asked for Save/Save As.\n");
 
   if (task == QStringLiteral("use_constants_table"))
@@ -651,7 +652,7 @@ QString AI::ContextBuilder::howToRecipe(const QString& task)
                           "fall back to tableGet('__datasets__', 'raw:<uid>') if you "
                           "need to introspect at runtime. Run project.dataset.list to "
                           "discover uniqueIds.\n"
-                          "6. Autosave handles the disk write; do not call project.save "
+                          "6. Edits stay in memory; do not call project.save "
                           "unless the user asked for Save/Save As.\n");
 
   if (task == QStringLiteral("bulk_dataset_edit"))
@@ -710,8 +711,10 @@ QString AI::ContextBuilder::howToRecipe(const QString& task)
       "were skipped, the rest of that op's params applied. Do NOT report "
       "success without scanning results for failures.\n"
       "\n"
-      "6. The batch flushes one autosave at the end. Do NOT call project.save "
-      "yourself unless the user asked for Save As.\n"
+      "6. The edits stay in memory, so autoSaveMode normally reads \"unsaved\"; that is "
+      "not a failure. Do NOT call project.save yourself unless the user asked to save. "
+      "\"blocked\" means another program changed the file: tell the user and let them "
+      "choose.\n"
       "\n"
       "Trigger reminder: if you've already issued 2 individual project.dataset.* "
       "mutations and the 3rd is going to look the same, STOP and convert the "

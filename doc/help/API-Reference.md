@@ -3724,6 +3724,15 @@ wrapped command's success payload) or `error` (`code`, `message`, optional `data
 When `dryRun` is true, the top-level response also includes `"dryRun": true`,
 `autoSaveMode` is `"none"`, and a `warning` notes that no ops were committed.
 
+`autoSaveMode` says whether the edits reached the project file:
+- `"flushed"`: the file holds the current project.
+- `"blocked"`: another program changed the file, so nothing was written. A `warning` is
+  included. Call `project.save` to overwrite the file, or `project.open` with the same path
+  to load the other program's version and discard your edits.
+- `"unsaved"`: the edits are only in memory, for example because the project has no file yet
+  or is locked. Call `project.save` to write them.
+- `"none"`: dry run.
+
 **Example:**
 ```json
 {

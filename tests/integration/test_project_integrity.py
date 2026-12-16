@@ -28,6 +28,9 @@ import pytest
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "projects" / "legacy"
 
+# Longer than the 1.5 s autosave debounce, so a write it was going to make has happened.
+AUTOSAVE_SETTLE_S = 2.5
+
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
@@ -371,11 +374,13 @@ def test_corrupt_external_write_keeps_document_attached(
 
     The reload prompt itself is GUI-only (API mode keeps the in-memory document
     by design), so this covers the API half: the watcher fires, the document
-    stays attached to its path and stays saveable.
+    stays attached to its path and stays saveable. The autosave the save left
+    running must not write over the other program's content; only a save may.
     """
+    external = "{ this is not valid json"
     path = _seed_saved_project(api_client, tmp_path, "ExternalWrite")
 
-    path.write_text("{ this is not valid json", encoding="utf-8")
+    path.write_text(external, encoding="utf-8")
 
     snapshot = _wait_for_modified(api_client)
     assert snapshot["filePath"] == str(path)
@@ -384,5 +389,62 @@ def test_corrupt_external_write_keeps_document_attached(
         snapshot["modified"] is True
     ), f"the external write was never reported; the file now starts with {on_disk!r}"
 
+    time.sleep(AUTOSAVE_SETTLE_S)
+    assert path.read_text(encoding="utf-8") == external, "the autosave overwrote it"
+    assert _snapshot(api_client)["modified"] is True
+
     _save_to(api_client, path)
     assert json.loads(path.read_text())["title"] == "ExternalWrite"
+
+
+@pytest.mark.project
+def test_external_edit_survives_later_edits_and_reopens(
+    api_client, clean_state, tmp_path
+):
+    """An edit made after an external change never autosaves over it, and opening
+    the same path loads the other program's version instead of doing nothing."""
+    path = _seed_saved_project(api_client, tmp_path, "ExternalEdit")
+
+    document = json.loads(path.read_text(encoding="utf-8"))
+    document["title"] = "Edited Elsewhere"
+    external = json.dumps(document)
+    path.write_text(external, encoding="utf-8")
+    assert _wait_for_modified(api_client)["modified"] is True
+
+    _pace()
+    api_client.command("project.setTitle", {"title": "Edited Here"})
+    time.sleep(AUTOSAVE_SETTLE_S)
+    assert path.read_text(encoding="utf-8") == external, "the autosave overwrote it"
+
+    _pace()
+    result = api_client.command("project.open", {"filePath": str(path)})
+    assert result["reloaded"] is True
+    assert _snapshot(api_client)["title"] == "Edited Elsewhere"
+
+
+@pytest.mark.project
+def test_batch_reports_whether_its_edits_reached_disk(
+    api_client, clean_state, tmp_path
+):
+    """project.batch says "flushed" only when the file really holds the edits."""
+
+    def retitle(title: str) -> dict:
+        _pace()
+        op = {"command": "project.setTitle", "params": {"title": title}}
+        return api_client.command("project.batch", {"ops": [op]})
+
+    api_client.add_dataset(api_client.add_group("Sensors"))
+    assert retitle("No File Yet")["autoSaveMode"] == "unsaved"
+
+    path = _seed_saved_project(api_client, tmp_path, "BatchMode")
+    assert retitle("Batched")["autoSaveMode"] == "flushed"
+    assert json.loads(path.read_text(encoding="utf-8"))["title"] == "Batched"
+
+    external = "{ this is not valid json"
+    path.write_text(external, encoding="utf-8")
+    assert _wait_for_modified(api_client)["modified"] is True
+
+    result = retitle("Blocked")
+    assert result["autoSaveMode"] == "blocked"
+    assert "project.save" in result["warning"]
+    assert path.read_text(encoding="utf-8") == external
