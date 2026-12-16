@@ -6699,22 +6699,22 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>मान</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>रोकें</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>फिर से शुरू करें</translation>
     </message>
     <message>
-        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
+        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <source>Awaiting data…</source>
         <translation>डेटा की प्रतीक्षा में…</translation>
     </message>
@@ -8083,8 +8083,8 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>डैशबोर्ड पर छिपाएँ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <source>Automatic</source>
         <translation>स्वचालित</translation>
     </message>
@@ -8312,12 +8312,12 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>LED ऑन थ्रेशोल्ड (आवश्यक)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="618"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="619"/>
         <source>Edit Canvas Code</source>
         <translation>कैनवास कोड एडिट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="642"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="643"/>
         <source>Edit Transmit Function</source>
         <translation>ट्रांसमिट फ़ंक्शन एडिट करें</translation>
     </message>
@@ -8623,73 +8623,73 @@ Add %4 dataset(s) using the template's defaults?</source>
 <context>
     <name>DataModel::ProjectModel</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="283"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="284"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="293"/>
         <source>Lock Project</source>
         <translation>प्रोजेक्ट लॉक करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="284"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="285"/>
         <source>Choose a password to lock the project:</source>
         <translation>प्रोजेक्ट लॉक करने के लिए पासवर्ड चुनें:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="293"/>
         <source>Confirm the password:</source>
         <translation>पासवर्ड की पुष्टि करें:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
         <source>Passwords do not match</source>
         <translation>पासवर्ड मेल नहीं खाते</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="299"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>दर्ज किए गए दोनों पासवर्ड मेल नहीं खाते। प्रोजेक्ट लॉक नहीं किया गया।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="335"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="336"/>
         <source>Unlock Project</source>
         <translation>प्रोजेक्ट अनलॉक करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="336"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="337"/>
         <source>Enter the project password:</source>
         <translation>प्रोजेक्ट पासवर्ड दर्ज करें:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="346"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="347"/>
         <source>Incorrect password</source>
         <translation>गलत पासवर्ड</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="348"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>दर्ज किया गया पासवर्ड प्रोजेक्ट फ़ाइल में संग्रहीत पासवर्ड से मेल नहीं खाता।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="459"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="460"/>
         <source>Save Quick Plot as Project</source>
         <translation>क्विक प्लॉट को प्रोजेक्ट के रूप में सहेजें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="460"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="461"/>
         <source>Quick Plot Project</source>
         <translation>क्विक प्लॉट प्रोजेक्ट</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="517"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="518"/>
         <source>New Project</source>
         <translation>नया प्रोजेक्ट</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1067"/>
         <source>Edit Control Loop</source>
         <translation>कंट्रोल लूप एडिट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1213"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8698,164 +8698,164 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 इसे केवल उन स्क्रिप्ट के लिए सक्षम करें जिन पर आप विश्वास करते हैं और पहले Safe mode में परीक्षण कर चुके हैं।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="659"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="660"/>
         <source>Change MQTT Publisher</source>
         <translation>MQTT प्रकाशक बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="675"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="676"/>
         <source>Change InfluxDB Sink</source>
         <translation>InfluxDB सिंक बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="691"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="692"/>
         <source>Change Alarm Sounds</source>
         <translation>अलार्म ध्वनियाँ बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1050"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1051"/>
         <source>Change Project Title</source>
         <translation>प्रोजेक्ट शीर्षक बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1085"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1086"/>
         <source>Edit Shared Library</source>
         <translation>शेयर्ड लाइब्रेरी संपादित करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1102"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit JavaScript Library</source>
         <translation>JavaScript लाइब्रेरी संपादित करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1119"/>
         <source>Change Point Count</source>
         <translation>पॉइंट संख्या बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1137"/>
         <source>Change Plot Time Range</source>
         <translation>प्लॉट टाइम रेंज बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1158"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1159"/>
         <source>Toggle Freeze</source>
         <translation>फ्रीज टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1173"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>परिवर्तन-संचालित ट्रांसफॉर्म्स टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1190"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>तेज़ Lua निष्पादन टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1211"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>तेज़ Lua निष्पादन सक्षम करें?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1218"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1219"/>
         <source>Fast Lua Execution</source>
         <translation>तेज़ Lua निष्पादन</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1247"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
         <source>Change Frame Start Sequence</source>
         <translation>फ्रेम स्टार्ट सीक्वेंस बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1266"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1267"/>
         <source>Change Frame End Sequence</source>
         <translation>फ्रेम एंड सीक्वेंस बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1285"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1286"/>
         <source>Change Checksum</source>
         <translation>चेकसम बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1304"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1305"/>
         <source>Change Frame Detection</source>
         <translation>फ्रेम डिटेक्शन बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1324"/>
         <source>Change Decoder</source>
         <translation>डिकोडर बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1343"/>
         <source>Toggle Hex Delimiters</source>
         <translation>हेक्स डिलीमिटर टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="177"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="186"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="200"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="178"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="187"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="201"/>
         <source>Project error</source>
         <translation>प्रोजेक्ट त्रुटि</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="177"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="178"/>
         <source>Project title cannot be empty!</source>
         <translation>प्रोजेक्ट शीर्षक खाली नहीं हो सकता!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="186"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="187"/>
         <source>You need to add at least one group!</source>
         <translation>आपको कम से कम एक ग्रुप जोड़ना होगा!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="200"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="201"/>
         <source>You need to add at least one dataset!</source>
         <translation>आपको कम से कम एक डेटासेट जोड़ना होगा!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="240"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="241"/>
         <source>Your project needs a title</source>
         <translation>आपके प्रोजेक्ट को एक शीर्षक चाहिए</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="242"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="243"/>
         <source>Add a group to get started</source>
         <translation>शुरू करने के लिए एक समूह जोड़ें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="244"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="245"/>
         <source>Add a dataset to a group</source>
         <translation>किसी समूह में एक डेटासेट जोड़ें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="258"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="259"/>
         <source>Open the Project view at the top of the tree and enter a name. You can rename the project at any time.</source>
         <translation>ट्री के शीर्ष पर प्रोजेक्ट व्यू खोलें और एक नाम दर्ज करें। आप किसी भी समय प्रोजेक्ट का नाम बदल सकते हैं।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="262"/>
         <source>Groups organize datasets into dashboard widgets. Use the Group button in the toolbar above to create one, then add datasets to it.</source>
         <translation>समूह डेटासेट को डैशबोर्ड विजेट में व्यवस्थित करते हैं। एक बनाने के लिए ऊपर टूलबार में समूह बटन का उपयोग करें, फिर उसमें डेटासेट जोड़ें।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="265"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="266"/>
         <source>Datasets are the values that appear on the dashboard. Select a group in the tree and use the Dataset button in the toolbar to add one.</source>
         <translation>डेटासेट वे मान हैं जो डैशबोर्ड पर दिखाई देते हैं। ट्री में एक समूह चुनें और एक जोड़ने के लिए टूलबार में डेटासेट बटन का उपयोग करें।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="461"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="462"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studio प्रोजेक्ट फ़ाइलें (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="877"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="878"/>
         <source>Untitled Project</source>
         <translation>अनाम प्रोजेक्ट</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="895"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="896"/>
         <source>Device A</source>
         <translation>डिवाइस A</translation>
     </message>
@@ -9319,66 +9319,66 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DatasetFilters</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="66"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="67"/>
         <source>The window must be an odd number of samples.</source>
         <translation>विंडो नमूनों की एक विषम संख्या होनी चाहिए</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="229"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="380"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="564"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
         <source>Window (samples)</source>
         <translation>विंडो (नमूने)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="231"/>
         <source>How many of the latest samples are averaged.</source>
         <translation>नवीनतम कितने नमूनों का औसत लिया जाता है</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="319"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
         <source>Time constant (s)</source>
         <translation>समय स्थिरांक (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="321"/>
         <source>Time the output takes to cover 63 % of a step in the input.</source>
         <translation>आउटपुट को इनपुट में एक चरण के 63% को कवर करने में लगने वाला समय</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="382"/>
         <source>Odd number of samples. A spike shorter than half the window is removed.</source>
         <translation>नमूनों की विषम संख्या। आधी विंडो से छोटी स्पाइक हटा दी जाती है</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="566"/>
         <source>Odd number of samples the polynomial is fitted to. Longer smooths more and delays more.</source>
         <translation>नमूनों की विषम संख्या जिसमें बहुपद फ़िट किया जाता है। लंबा होने से अधिक स्मूथ होता है और अधिक देरी होती है</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
         <source>Polynomial order</source>
         <translation>बहुपद क्रम</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="577"/>
         <source>Degree of the fitted polynomial. Higher follows sharp peaks more closely and smooths less.</source>
         <translation>फिट किए गए बहुपद की डिग्री। उच्च तीव्र शिखरों का अधिक निकटता से अनुसरण करता है और कम सुगम करता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="601"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="602"/>
         <source>The polynomial order must be lower than the window.</source>
         <translation>बहुपद क्रम विंडो से कम होना चाहिए।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="610"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="612"/>
         <source>This window and order have no stable solution.</source>
         <translation>इस विंडो और क्रम का कोई स्थिर समाधान नहीं है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="681"/>
         <source>Odd number of samples a new value is compared against.</source>
         <translation>नमूनों की विषम संख्या जिसके विरुद्ध एक नया मान तुलना की जाती है।</translation>
     </message>
@@ -9433,102 +9433,102 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>चोटियों की ऊंचाई और चौड़ाई को बनाए रखते हुए सुगम बनाता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="770"/>
         <source>Spike Rejection</source>
         <translation>स्पाइक अस्वीकृति</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="772"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
         <source>Replaces outliers with the local median and leaves other samples alone.</source>
         <translation>बाहरी मानों को स्थानीय माध्यिका से बदलता है और अन्य नमूनों को अकेला छोड़ता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="61"/>
         <source>Measurement noise (units²)</source>
         <translation>मापन शोर (इकाइयाँ²)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="63"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
         <source>Variance of the sensor's noise: the square of its standard deviation while the true value is still.</source>
         <translation>सेंसर के शोर का विचरण: इसके मानक विचलन का वर्ग जब सही मान स्थिर हो।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="150"/>
         <source>Process noise (units² per second)</source>
         <translation>प्रक्रिया शोर (इकाइयाँ² प्रति सेकंड)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="152"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
         <source>How fast the true value may wander. Higher follows changes sooner and lets more noise through.</source>
         <translation>सही मान कितनी तेजी से भटक सकता है। अधिक मान परिवर्तनों का तेजी से पालन करता है और अधिक शोर को गुजरने देता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="285"/>
         <source>Process noise (units² per second³)</source>
         <translation>प्रक्रिया शोर (इकाई² प्रति सेकंड³)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
         <source>How hard the rate of change may be pushed around. Higher follows turns sooner and lets more noise through.</source>
         <translation>परिवर्तन की दर को कितनी मजबूती से धकेला जा सकता है। उच्च मान मोड़ों का तेजी से पालन करता है और अधिक शोर को गुजरने देता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="412"/>
         <source>Minimum cutoff (Hz)</source>
         <translation>न्यूनतम कटऑफ (Hz)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="414"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
         <source>Cutoff while the value is still. Lower removes more jitter at rest.</source>
         <translation>जब मान स्थिर हो तो कटऑफ। निम्न मान विश्राम पर अधिक जिटर को हटाता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="422"/>
         <source>Speed coefficient</source>
         <translation>गति गुणांक</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="424"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
         <source>How much the cutoff rises per unit of speed. Higher cuts the lag during fast moves.</source>
         <translation>कटऑफ प्रति इकाई गति में कितना बढ़ता है। उच्च मान तेज गति के दौरान विलंब को कम करता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="433"/>
         <source>Speed cutoff (Hz)</source>
         <translation>गति कटऑफ (Hz)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
         <source>Cutoff of the low-pass applied to the measured speed. 1 Hz suits most signals.</source>
         <translation>मापी गई गति पर लागू निम्न-पास का कटऑफ। 1 Hz अधिकांश संकेतों के लिए उपयुक्त है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="475"/>
         <source>Kalman (Constant Value)</source>
         <translation>Kalman (स्थिर मान)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="477"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
         <source>Estimates a slowly drifting value from noisy readings.</source>
         <translation>शोरपूर्ण रीडिंग से धीरे-धीरे बहाव वाले मान का अनुमान लगाता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="486"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="484"/>
         <source>Kalman (Constant Rate)</source>
         <translation>कलमैन (स्थिर दर)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="487"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="485"/>
         <source>Estimates a value that moves steadily, following ramps without lag.</source>
         <translation>एक ऐसे मान का अनुमान लगाता है जो स्थिर गति से चलता है, विलंब के बिना रैंप का पालन करता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="494"/>
         <source>One Euro</source>
         <translation>वन यूरो</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="497"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="495"/>
         <source>Smooths hard at rest and follows fast moves with little lag.</source>
         <translation>विश्राम पर कठोरता से सुचारू करता है और तेज़ गतिविधियों का कम विलंब के साथ पालन करता है।</translation>
     </message>
@@ -9543,27 +9543,27 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>%1 को %2 और %3 के बीच होना चाहिए।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="102"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="101"/>
         <source>Smoothing</source>
         <translation>स्मूदिंग</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="104"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="103"/>
         <source>Frequency</source>
         <translation>फ्रीक्वेंसी (Hz)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="106"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="105"/>
         <source>Estimation</source>
         <translation>अनुमान</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="108"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="107"/>
         <source>Control</source>
         <translation>नियंत्रण</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="216"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="215"/>
         <source>This version of Serial Studio has no filter named "%1".</source>
         <translation>Serial Studio के इस संस्करण में "%1" नाम का कोई फ़िल्टर नहीं है।</translation>
     </message>
@@ -9683,112 +9683,112 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>एक आवृत्ति, जैसे मेन्स हम को हटाता है, और बाकी को पास करता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="119"/>
         <source>Rising rate (units per second)</source>
         <translation>राइजिंग रेट (इकाइयाँ प्रति सेकंड)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="121"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
         <source>Fastest the output may increase.</source>
         <translation>आउटपुट सबसे तेजी से बढ़ सकता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="128"/>
         <source>Falling rate (units per second)</source>
         <translation>फॉलिंग रेट (इकाइयाँ प्रति सेकंड)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="130"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
         <source>Fastest the output may decrease.</source>
         <translation>आउटपुट सबसे तेजी से घट सकता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="206"/>
         <source>Threshold (units)</source>
         <translation>थ्रेशोल्ड (इकाइयाँ)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="208"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
         <source>Smallest change that is let through. Set it just above the noise.</source>
         <translation>सबसे छोटा परिवर्तन जो गुजरने दिया जाता है। इसे शोर के ठीक ऊपर सेट करें।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="303"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
         <source>Smoothing applied to the rate of change. Longer is quieter and slower.</source>
         <translation>परिवर्तन की दर पर लागू स्मूदिंग। लंबा शांत और धीमा है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="415"/>
         <source>Gain</source>
         <translation>गेन</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="417"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
         <source>Factor applied to a steady input.</source>
         <translation>स्थिर इनपुट पर लागू किया गया कारक</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="424"/>
         <source>Lead time (s)</source>
         <translation>लीड समय (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="426"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
         <source>Time constant of the zero. 0 makes a plain first-order lag.</source>
         <translation>शून्य का समय स्थिरांक। 0 एक सादा प्रथम-क्रम विलंब बनाता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="434"/>
         <source>Lag time (s)</source>
         <translation>विलंब समय (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="436"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
         <source>Time constant of the pole.</source>
         <translation>ध्रुव का समय स्थिरांक</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="474"/>
         <source>Rate Limiter</source>
         <translation>दर सीमक</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="476"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
         <source>Stops the value from changing faster than a set slope.</source>
         <translation>मान को निर्धारित ढलान से तेजी से बदलने से रोकता है</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="485"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="483"/>
         <source>Deadband</source>
         <translation>डेडबैंड</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="486"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="484"/>
         <source>Holds the value until it has changed by more than a threshold.</source>
         <translation>मान को तब तक रखता है जब तक वह एक सीमा से अधिक नहीं बदल जाता</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="495"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="493"/>
         <source>Filtered Derivative</source>
         <translation>फ़िल्टर किया गया व्युत्पन्न</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="494"/>
         <source>Outputs the rate of change per second, smoothed by a time constant.</source>
         <translation>प्रति सेकंड परिवर्तन की दर को आउटपुट करता है, जिसे एक समय स्थिरांक द्वारा सुचारू किया जाता है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="505"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="503"/>
         <source>Lead-Lag</source>
         <translation>लीड-लैग</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="506"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="504"/>
         <source>First-order compensator with a gain, a lead time and a lag time.</source>
         <translation>लाभ, लीड समय और लैग समय के साथ प्रथम-क्रम मुआवजा।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="140"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="144"/>
         <source>The filter's parameters do not work at the sample rate measured on this source. A cutoff or centre frequency must stay below half the sample rate and well above zero, and a notch needs a higher quality factor when its frequency is close to that half.</source>
         <translation>फ़िल्टर के पैरामीटर इस स्रोत पर मापी गई नमूना दर पर काम नहीं करते। कटऑफ या केंद्र आवृत्ति नमूना दर के आधे से नीचे और शून्य से अच्छी तरह ऊपर रहनी चाहिए, और एक नॉच को उच्च गुणवत्ता कारक की आवश्यकता होती है जब इसकी आवृत्ति उस आधे के करीब हो।</translation>
     </message>
@@ -10060,78 +10060,114 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     </message>
 </context>
 <context>
+    <name>DiagramInspector</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml" line="61"/>
+        <source>Inspector</source>
+        <translation>इंस्पेक्टर</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml" line="94"/>
+        <source>This block opens in its own page. Double-click it on the diagram.</source>
+        <translation>यह ब्लॉक अपने पृष्ठ पर खुलता है। आरेख पर इसे डबल-क्लिक करें।</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml" line="95"/>
+        <source>Click a block to edit its settings here. Drag a block from the palette onto the diagram to add it.</source>
+        <translation>ब्लॉक को संपादित करने के लिए यहाँ क्लिक करें। आरेख पर पैलेट से ब्लॉक को ड्रैग करके जोड़ें।</translation>
+    </message>
+</context>
+<context>
     <name>DiagramLayout</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="252"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="269"/>
         <source>Group</source>
         <translation>समूह</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="420"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="837"/>
         <source>Folder</source>
         <translation>फ़ोल्डर</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="435"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="452"/>
         <source>Control Loop</source>
         <translation>नियंत्रण लूप</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="437"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="454"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="789"/>
         <source>empty</source>
         <translation>खाली</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="481"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="498"/>
         <source>Frame Parser</source>
         <translation>फ़्रेम पार्सर</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="488"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="505"/>
         <source>Device %1</source>
         <translation>डिवाइस %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="565"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="582"/>
         <source>Output Panel</source>
         <translation>आउटपुट पैनल</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="601"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="618"/>
         <source>Control</source>
         <translation>नियंत्रण</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="634"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="651"/>
         <source>Outputs</source>
         <translation>आउटपुट</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="689"/>
         <source>Action</source>
         <translation>एक्शन</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="757"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="774"/>
         <source>Table</source>
         <translation>टेबल</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="789"/>
         <source>%1 regs</source>
         <translation>%1 रजिस्टर</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="862"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="880"/>
         <source>Variables</source>
         <translation>वेरिएबल</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="906"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="924"/>
         <source>MQTT Publisher</source>
         <translation>MQTT प्रकाशक</translation>
+    </message>
+</context>
+<context>
+    <name>DiagramPalette</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml" line="83"/>
+        <source>Project</source>
+        <translation>प्रोजेक्ट</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml" line="185"/>
+        <source>Pro</source>
+        <translation>Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml" line="211"/>
+        <source>Drag onto the diagram, or click to add</source>
+        <translation>आरेख पर ड्रैग करें, या जोड़ने के लिए क्लिक करें</translation>
     </message>
 </context>
 <context>
@@ -12813,6 +12849,14 @@ Add controller tags above to poll them.</source>
         <location filename="../../qml/Dialogs/FileTransmission.qml" line="425"/>
         <source>Begin Transmission</source>
         <translation>ट्रांसमिशन शुरू करें</translation>
+    </message>
+</context>
+<context>
+    <name>FlowDiagram</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram.qml" line="415"/>
+        <source>Palette</source>
+        <translation>पैलेट</translation>
     </message>
 </context>
 <context>
@@ -20140,8 +20184,8 @@ Would you like to open the download page?</source>
         <translation>Info.plist नहीं लिखा जा सका: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Windows शॉर्टकट राइटर इस प्लेटफ़ॉर्म पर उपलब्ध नहीं है।</translation>
     </message>
@@ -20172,8 +20216,8 @@ Would you like to open the download page?</source>
         <translation>.lnk फ़ाइल सहेजना विफल (HRESULT 0x%1)।</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>macOS शॉर्टकट राइटर इस प्लेटफ़ॉर्म पर उपलब्ध नहीं है।</translation>
     </message>
@@ -20880,39 +20924,39 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <source>Bytes per value</source>
         <translation>प्रति मान बाइट्स</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>प्रत्येक चैनल मान में संयोजित बाइट्स की संख्या।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>एंडियननेस</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>मल्टी-बाइट मानों को संयोजित करते समय उपयोग किया जाने वाला बाइट क्रम।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <source>Signed values</source>
         <translation>साइन किए गए मान</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>प्रत्येक मान को two's-complement साइन किए गए के रूप में व्याख्यायित करता है।</translation>
     </message>
@@ -20927,9 +20971,9 @@ Add groups above to poll multiple register types.</source>
         <translation>अल्पविराम से अलग किए गए tag:index प्रविष्टियाँ, जैसे 1:0,2:1,3:2। टैग दशमलव या 0x-उपसर्गित हेक्स हो सकते हैं।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>चेकसम सत्यापित करें</translation>
     </message>
@@ -21142,7 +21186,7 @@ Add groups above to poll multiple register types.</source>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextIniConfig.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextKeyValue.cpp" line="148"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="152"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="173"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextYamlData.cpp" line="174"/>
         <source>Keys (in channel order)</source>
         <translation>कुंजियाँ (चैनल क्रम में)</translation>
@@ -21210,13 +21254,13 @@ Add groups above to poll multiple register types.</source>
         <translation>उन वाक्यों को अस्वीकार करता है जिनका *hh checksum मेल नहीं खाता।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="153"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="174"/>
         <source>Comma-separated parameter names. The position of each key sets its channel index.</source>
         <translation>कॉमा-विभाजित पैरामीटर नाम। प्रत्येक की की स्थिति उसका चैनल इंडेक्स सेट करती है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <source>Fields (in channel order)</source>
         <translation>फ़ील्ड (चैनल क्रम में)</translation>
     </message>
@@ -23264,8 +23308,8 @@ Reload it?</source>
         <translation>क्या आप आउटपुट विजेट "%1" को हटाना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>यह क्रिया पूर्ववत नहीं की जा सकती। क्या आप आगे बढ़ना चाहते हैं?</translation>
     </message>
@@ -23286,23 +23330,23 @@ Reload it?</source>
         <translation>आउटपुट विजेट मूव करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="550"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="552"/>
         <source>Rename Widget</source>
         <translation>विजेट का नाम बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="551"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="553"/>
         <source>Display title (empty restores the original):</source>
         <translation>प्रदर्शन शीर्षक (खाली करने पर मूल बहाल होगा):</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="630"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="655"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="632"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="657"/>
         <source>Time</source>
         <translation>समय</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="631"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
         <source>Samples</source>
         <translation>सैंपल</translation>
     </message>
@@ -23312,178 +23356,178 @@ Reload it?</source>
         <translation>समूह एडिट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="204"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="207"/>
         <source>Remove Transform</source>
         <translation>ट्रांसफ़ॉर्म हटाएं</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="220"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="223"/>
         <source>Edit Dataset</source>
         <translation>डेटासेट संपादित करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="263"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="266"/>
         <source>Edit Action</source>
         <translation>एक्शन संपादित करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="284"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="287"/>
         <source>Seed Dataset Aliases</source>
         <translation>डेटासेट एलियास सीड करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="321"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="324"/>
         <source>Toggle Group</source>
         <translation>ग्रुप टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="344"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="347"/>
         <source>Toggle Dataset</source>
         <translation>डेटासेट टॉगल करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="376"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>क्या आप ग्रुप "%1" को डिलीट करना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="380"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="383"/>
         <source>Delete Group</source>
         <translation>ग्रुप डिलीट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="407"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="410"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>क्या आप एक्शन "%1" को डिलीट करना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="418"/>
         <source>Delete Action</source>
         <translation>एक्शन डिलीट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="437"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>क्या आप डेटासेट "%1" को डिलीट करना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="448"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="451"/>
         <source>Delete Dataset</source>
         <translation>डेटासेट डिलीट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="505"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1204"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="508"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1207"/>
         <source>Duplicate Group</source>
         <translation>ग्रुप डुप्लिकेट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="543"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1322"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="546"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1325"/>
         <source>Duplicate Action</source>
         <translation>एक्शन डुप्लिकेट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="572"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1265"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1268"/>
         <source>Duplicate Dataset</source>
         <translation>डेटासेट डुप्लिकेट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="625"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="871"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="628"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="874"/>
         <source>Add Group</source>
         <translation>समूह जोड़ें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="650"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="653"/>
         <source>Group</source>
         <translation>समूह</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="662"/>
         <source>Add Dataset</source>
         <translation>डेटासेट जोड़ें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="671"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
         <source>New Dataset</source>
         <translation>नया डेटासेट</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="677"/>
         <source>New Plot</source>
         <translation>नया प्लॉट</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="678"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="681"/>
         <source>New FFT Plot</source>
         <translation>नया FFT प्लॉट</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="685"/>
         <source>New Bar</source>
         <translation>नया बार</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="689"/>
         <source>New Gauge</source>
         <translation>नया गेज</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="693"/>
         <source>New Compass</source>
         <translation>नया कंपास</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="696"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Meter</source>
         <translation>नया मीटर</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="700"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="703"/>
         <source>New Waterfall</source>
         <translation>नया वॉटरफॉल</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="726"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="729"/>
         <source>Edit Canvas Datasets</source>
         <translation>कैनवास डेटासेट एडिट करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="747"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="750"/>
         <source>Channel %1</source>
         <translation>चैनल %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="770"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="773"/>
         <source>Change Dataset Option</source>
         <translation>डेटासेट विकल्प बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="820"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="843"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="823"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="846"/>
         <source>Add Action</source>
         <translation>एक्शन जोड़ें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="824"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="849"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="827"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>New Action</source>
         <translation>नया एक्शन</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="904"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="907"/>
         <source>Change Group Widget</source>
         <translation>समूह विजेट बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="953"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="956"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>क्या आप वाकई ग्रुप-स्तरीय विजेट बदलना चाहते हैं?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="954"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="957"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>इस ग्रुप के मौजूदा डेटासेट हटा दिए जाएंगे</translation>
     </message>
@@ -23535,23 +23579,23 @@ Reload it?</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1030"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1033"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="691"/>
         <source>Move Group</source>
         <translation>समूह मूव करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1087"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1090"/>
         <source>Move Dataset</source>
         <translation>डेटासेट मूव करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1129"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1132"/>
         <source>Move Action</source>
         <translation>एक्शन मूव करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1349"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1352"/>
         <source>Rename Group</source>
         <translation>समूह का नाम बदलें</translation>
     </message>
@@ -23592,17 +23636,17 @@ Reload it?</source>
         <translation>नया वर्कस्पेस प्रोफ़ाइल</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>नाम:</translation>
     </message>
@@ -23632,12 +23676,12 @@ Reload it?</source>
         <translation>इनके वर्कस्पेस दिखाएं:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1371"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1374"/>
         <source>Rename Dataset</source>
         <translation>डेटासेट का नाम बदलें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1389"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1392"/>
         <source>Rename Action</source>
         <translation>एक्शन का नाम बदलें</translation>
     </message>
@@ -23813,15 +23857,15 @@ Reload it?</source>
         <translation>स्ट्रीम लेन बदलें</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>कार्यस्थान</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <source>New Workspace</source>
         <translation>नया कार्यस्थान</translation>
     </message>
@@ -23937,15 +23981,15 @@ Reload it?</source>
         <translation>टेबल मूव करें</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <source>New Variables Table</source>
         <translation>नई वेरिएबल्स तालिका</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>वेरिएबल्स तालिका</translation>
     </message>
@@ -23953,6 +23997,61 @@ Reload it?</source>
         <location filename="../../../core/Core/DataModel/LedPanelGroup.cpp" line="50"/>
         <source>%1 LEDs</source>
         <translation>%1 LED</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="50"/>
+        <source>The project is locked.</source>
+        <translation>प्रोजेक्ट लॉक है।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="97"/>
+        <source>The item to move does not exist.</source>
+        <translation>स्थानांतरित करने के लिए आइटम मौजूद नहीं है।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="99"/>
+        <source>The place to move it to does not exist.</source>
+        <translation>इसे स्थानांतरित करने के लिए स्थान मौजूद नहीं है।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="101"/>
+        <source>The item is already there.</source>
+        <translation>आइटम पहले से वहीं है।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="103"/>
+        <source>That place does not take this kind of item.</source>
+        <translation>वह स्थान इस प्रकार के आइटम को स्वीकार नहीं करता है।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="105"/>
+        <source>A panel keeps at least one control.</source>
+        <translation>एक पैनल में कम से कम एक नियंत्रण होना चाहिए।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="107"/>
+        <source>This group needs that dataset.</source>
+        <translation>इस समूह को उस डेटासेट की आवश्यकता है।</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="135"/>
+        <source>Move Group to Device</source>
+        <translation>समूह को डिवाइस में मूव करें</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="164"/>
+        <source>Move Action to Device</source>
+        <translation>एक्शन को डिवाइस में मूव करें</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="201"/>
+        <source>Move Dataset to Group</source>
+        <translation>डेटासेट को समूह में मूव करें</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="247"/>
+        <source>Move Control to Panel</source>
+        <translation>नियंत्रण को पैनल में मूव करें</translation>
     </message>
 </context>
 <context>
@@ -24079,11 +24178,6 @@ Reload it?</source>
         <translation>डिवाइसेस</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="486"/>
-        <source>Double-click a block to edit it. Right-click anywhere to add a group, dataset, action, Variables table, or device.</source>
-        <translation>संपादित करने के लिए किसी ब्लॉक पर डबल-क्लिक करें। समूह, डेटासेट, क्रिया, वेरिएबल्स तालिका, या डिवाइस जोड़ने के लिए कहीं भी राइट-क्लिक करें।</translation>
-    </message>
-    <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="300"/>
         <source>Channel Sounds:</source>
         <translation>चैनल साउंड्स:</translation>
@@ -24167,6 +24261,41 @@ Reload it?</source>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="398"/>
         <source>Actions</source>
         <translation>एक्शन्स</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="486"/>
+        <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
+        <translation>पैलेट से एक ब्लॉक को आरेख पर खींचें, या एक जोड़ने के लिए राइट-क्लिक करें। किसी ब्लॉक को संपादित करने के लिए क्लिक करें; इसके पृष्ठ को खोलने के लिए डबल-क्लिक करें।</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="513"/>
+        <source>Palette</source>
+        <translation>पैलेट</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="514"/>
+        <source>Show or hide the block palette</source>
+        <translation>ब्लॉक पैलेट दिखाएं या छिपाएं</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="515"/>
+        <source>Links</source>
+        <translation>लिंक</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="516"/>
+        <source>Show or hide table and computed dataset links</source>
+        <translation>तालिका और कंप्यूटेड डेटासेट लिंक दिखाएं या छिपाएं</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="517"/>
+        <source>Inspector</source>
+        <translation>इंस्पेक्टर</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="518"/>
+        <source>Show or hide the settings of the selected block</source>
+        <translation>चयनित ब्लॉक की सेटिंग्स दिखाएं या छिपाएं</translation>
     </message>
 </context>
 <context>
@@ -24427,8 +24556,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <source>Frame Parser Disabled</source>
         <translation>Frame Parser अक्षम</translation>
     </message>
@@ -24494,8 +24623,8 @@ Serial Studio असमर्थित ऑपरेटरों को bit.* क
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <source>Missing Parse Function</source>
         <translation>Parse फ़ंक्शन अनुपलब्ध</translation>
     </message>
@@ -24511,8 +24640,8 @@ function parse(frame) ... end</source>
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <source>Parse Function Runtime Error</source>
         <translation>Parse फ़ंक्शन रनटाइम त्रुटि</translation>
     </message>
@@ -24907,22 +25036,22 @@ function parse(%1) { ... }
         <translation>कस्टम…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="622"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="646"/>
         <source>Cannot open MDF4 file</source>
         <translation>MDF4 फ़ाइल नहीं खोली जा सकती</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="623"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="647"/>
         <source>The file may be corrupted or in an unsupported format.</source>
         <translation>फ़ाइल दूषित हो सकती है या असमर्थित प्रारूप में हो सकती है।</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="628"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="652"/>
         <source>Invalid MDF4 file</source>
         <translation>अमान्य MDF4 फ़ाइल</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="629"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="653"/>
         <source>Failed to read file structure. The file may be corrupted.</source>
         <translation>फ़ाइल संरचना पढ़ने में विफल। फ़ाइल दूषित हो सकती है।</translation>
     </message>

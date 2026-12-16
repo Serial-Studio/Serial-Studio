@@ -6699,22 +6699,22 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Giá Trị</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Tạm Dừng</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Tiếp Tục</translation>
     </message>
     <message>
-        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
+        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <source>Awaiting data…</source>
         <translation>Đang chờ dữ liệu…</translation>
     </message>
@@ -8113,8 +8113,8 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
         <translation>Volt, Ampe, v.v.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <source>Automatic</source>
         <translation>Tự Động</translation>
     </message>
@@ -8300,12 +8300,12 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
         <translation>Ngưỡng Bật LED (bắt buộc)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="618"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="619"/>
         <source>Edit Canvas Code</source>
         <translation>Chỉnh Sửa Mã Canvas</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="642"/>
+        <location filename="../../../core/Ui/ProjectEditor/ProjectEditor.cpp" line="643"/>
         <source>Edit Transmit Function</source>
         <translation>Chỉnh Sửa Hàm Truyền</translation>
     </message>
@@ -8623,130 +8623,130 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
 <context>
     <name>DataModel::ProjectModel</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="177"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="186"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="200"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="178"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="187"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="201"/>
         <source>Project error</source>
         <translation>Lỗi dự án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="177"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="178"/>
         <source>Project title cannot be empty!</source>
         <translation>Tiêu đề dự án không được để trống!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="186"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="187"/>
         <source>You need to add at least one group!</source>
         <translation>Bạn cần thêm ít nhất một nhóm!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="200"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="201"/>
         <source>You need to add at least one dataset!</source>
         <translation>Bạn cần thêm ít nhất một tập dữ liệu!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="240"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="241"/>
         <source>Your project needs a title</source>
         <translation>Dự án của bạn cần có tiêu đề</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="242"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="243"/>
         <source>Add a group to get started</source>
         <translation>Thêm một nhóm để bắt đầu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="244"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="245"/>
         <source>Add a dataset to a group</source>
         <translation>Thêm tập dữ liệu vào nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="258"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="259"/>
         <source>Open the Project view at the top of the tree and enter a name. You can rename the project at any time.</source>
         <translation>Mở chế độ xem Dự án ở đầu cây và nhập tên. Bạn có thể đổi tên dự án bất cứ lúc nào.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="262"/>
         <source>Groups organize datasets into dashboard widgets. Use the Group button in the toolbar above to create one, then add datasets to it.</source>
         <translation>Nhóm tổ chức các tập dữ liệu thành widget bảng điều khiển. Sử dụng nút Nhóm trên thanh công cụ để tạo nhóm, sau đó thêm tập dữ liệu vào đó.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="265"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="266"/>
         <source>Datasets are the values that appear on the dashboard. Select a group in the tree and use the Dataset button in the toolbar to add one.</source>
         <translation>Tập dữ liệu là các giá trị xuất hiện trên bảng điều khiển. Chọn một nhóm trong cây và sử dụng nút Tập dữ liệu trên thanh công cụ để thêm.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="283"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="284"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="293"/>
         <source>Lock Project</source>
         <translation>Khóa Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="284"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="285"/>
         <source>Choose a password to lock the project:</source>
         <translation>Chọn mật khẩu để khóa dự án:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="292"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="293"/>
         <source>Confirm the password:</source>
         <translation>Xác nhận mật khẩu:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="297"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
         <source>Passwords do not match</source>
         <translation>Mật khẩu không khớp</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="299"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Hai mật khẩu bạn nhập không khớp. Dự án chưa được khóa.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="335"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="336"/>
         <source>Unlock Project</source>
         <translation>Mở Khóa Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="336"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="337"/>
         <source>Enter the project password:</source>
         <translation>Nhập mật khẩu dự án:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="346"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="347"/>
         <source>Incorrect password</source>
         <translation>Mật khẩu không đúng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="348"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>Mật khẩu bạn nhập không khớp với mật khẩu được lưu trong tệp dự án.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="459"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="460"/>
         <source>Save Quick Plot as Project</source>
         <translation>Lưu Biểu Đồ Nhanh dưới Dạng Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="460"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="461"/>
         <source>Quick Plot Project</source>
         <translation>Dự Án Biểu Đồ Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="517"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="518"/>
         <source>New Project</source>
         <translation>Dự Án Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="691"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="692"/>
         <source>Change Alarm Sounds</source>
         <translation>Thay Đổi Âm Thanh Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1067"/>
         <source>Edit Control Loop</source>
         <translation>Chỉnh Sửa Vòng Lặp Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1213"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8755,107 +8755,107 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong Chế độ An toàn trước tiên.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="659"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="660"/>
         <source>Change MQTT Publisher</source>
         <translation>Thay Đổi MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="675"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="676"/>
         <source>Change InfluxDB Sink</source>
         <translation>Thay Đổi Đích Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1050"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1051"/>
         <source>Change Project Title</source>
         <translation>Thay Đổi Tiêu Đề Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1085"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1086"/>
         <source>Edit Shared Library</source>
         <translation>Chỉnh Sửa Thư Viện Dùng Chung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1102"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1103"/>
         <source>Edit JavaScript Library</source>
         <translation>Chỉnh Sửa Thư Viện Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1119"/>
         <source>Change Point Count</source>
         <translation>Thay Đổi Số Lượng Điểm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1136"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1137"/>
         <source>Change Plot Time Range</source>
         <translation>Thay Đổi Phạm Vi Thời Gian Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1158"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1159"/>
         <source>Toggle Freeze</source>
         <translation>Bật/tắt Đóng Băng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1173"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Bật/tắt Biến Đổi theo Thay Đổi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1190"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1191"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Bật/tắt Thực Thi Lua Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1211"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Bật Thực Thi Lua Nhanh?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1218"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1219"/>
         <source>Fast Lua Execution</source>
         <translation>Thực Thi Lua Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1247"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
         <source>Change Frame Start Sequence</source>
         <translation>Thay Đổi Chuỗi Bắt Đầu Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1266"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1267"/>
         <source>Change Frame End Sequence</source>
         <translation>Thay Đổi Chuỗi Kết Thúc Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1285"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1286"/>
         <source>Change Checksum</source>
         <translation>Thay Đổi Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1304"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1305"/>
         <source>Change Frame Detection</source>
         <translation>Thay Đổi Phát Hiện Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1324"/>
         <source>Change Decoder</source>
         <translation>Thay Đổi Bộ Giải Mã</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1343"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Bật/tắt Dấu Phân Cách Hex</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="461"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="462"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Tệp Dự Án Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="877"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="878"/>
         <source>Untitled Project</source>
         <translation>Dự Án Chưa Đặt Tên</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="895"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="896"/>
         <source>Device A</source>
         <translation>Thiết Bị A</translation>
     </message>
@@ -9319,66 +9319,66 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
 <context>
     <name>DatasetFilters</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="66"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="67"/>
         <source>The window must be an odd number of samples.</source>
         <translation>Cửa sổ phải là một số lẻ của các mẫu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="229"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="380"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="564"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
         <source>Window (samples)</source>
         <translation>Cửa Sổ (mẫu)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="230"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="231"/>
         <source>How many of the latest samples are averaged.</source>
         <translation>Có bao nhiêu mẫu gần đây được lấy trung bình.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="319"/>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
         <source>Time constant (s)</source>
         <translation>Hằng số thời gian (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="321"/>
         <source>Time the output takes to cover 63 % of a step in the input.</source>
         <translation>Thời gian đầu ra cần để bao phủ 63 % của một bước nhảy trong đầu vào.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="381"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="382"/>
         <source>Odd number of samples. A spike shorter than half the window is removed.</source>
         <translation>Số lẻ của các mẫu. Một xung ngắn hơn nửa cửa sổ sẽ bị loại bỏ.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="565"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="566"/>
         <source>Odd number of samples the polynomial is fitted to. Longer smooths more and delays more.</source>
         <translation>Số lẻ của các mẫu mà đa thức được khớp với. Làm mịn lâu hơn và trễ hơn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
         <source>Polynomial order</source>
         <translation>Bậc đa thức</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="576"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="577"/>
         <source>Degree of the fitted polynomial. Higher follows sharp peaks more closely and smooths less.</source>
         <translation>Bậc của đa thức được điều chỉnh. Bậc cao hơn theo dõi các đỉnh nhọn chặt chẽ hơn và làm mịn ít hơn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="601"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="602"/>
         <source>The polynomial order must be lower than the window.</source>
         <translation>Bậc đa thức phải thấp hơn cửa sổ.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="610"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="612"/>
         <source>This window and order have no stable solution.</source>
         <translation>Cửa sổ và bậc này không có giải pháp ổn định.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="680"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="681"/>
         <source>Odd number of samples a new value is compared against.</source>
         <translation>Số lẻ mẫu được so sánh với giá trị mới.</translation>
     </message>
@@ -9433,102 +9433,102 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Làm mịn trong khi giữ nguyên chiều cao và chiều rộng của các đỉnh.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="770"/>
         <source>Spike Rejection</source>
         <translation>Loại Bỏ Xung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="772"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="771"/>
         <source>Replaces outliers with the local median and leaves other samples alone.</source>
         <translation>Thay thế các giá trị ngoại lệ bằng trung vị cục bộ và để các mẫu khác không thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="61"/>
         <source>Measurement noise (units²)</source>
         <translation>Nhiễu Đo Lường (đơn vị²)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="63"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="62"/>
         <source>Variance of the sensor's noise: the square of its standard deviation while the true value is still.</source>
         <translation>Phương sai của nhiễu cảm biến: bình phương độ lệch chuẩn của nó khi giá trị thực vẫn không thay đổi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="150"/>
         <source>Process noise (units² per second)</source>
         <translation>Nhiễu Quá Trình (đơn vị² trên giây)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="152"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="151"/>
         <source>How fast the true value may wander. Higher follows changes sooner and lets more noise through.</source>
         <translation>Tốc độ giá trị thực có thể thay đổi. Giá trị cao hơn theo dõi các thay đổi nhanh hơn và cho phép nhiều nhiễu đi qua.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="285"/>
         <source>Process noise (units² per second³)</source>
         <translation>Nhiễu quá trình (đơn vị² trên giây³)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="286"/>
         <source>How hard the rate of change may be pushed around. Higher follows turns sooner and lets more noise through.</source>
         <translation>Mức độ khó có thể thay đổi tốc độ thay đổi. Theo dõi rẽ nhanh hơn và cho phép nhiều nhiễu hơn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="412"/>
         <source>Minimum cutoff (Hz)</source>
         <translation>Tần số cắt tối thiểu (Hz)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="414"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="413"/>
         <source>Cutoff while the value is still. Lower removes more jitter at rest.</source>
         <translation>Tần số cắt khi giá trị đứng yên. Giảm nhiều rung động khi đứng yên.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="422"/>
         <source>Speed coefficient</source>
         <translation>Hệ số tốc độ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="424"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="423"/>
         <source>How much the cutoff rises per unit of speed. Higher cuts the lag during fast moves.</source>
         <translation>Mức độ tần số cắt tăng trên mỗi đơn vị tốc độ. Giảm độ trễ trong chuyển động nhanh.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="433"/>
         <source>Speed cutoff (Hz)</source>
         <translation>Tần số cắt tốc độ (Hz)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="434"/>
         <source>Cutoff of the low-pass applied to the measured speed. 1 Hz suits most signals.</source>
         <translation>Tần số cắt của bộ lọc thông thấp được áp dụng cho tốc độ đo được. 1 Hz phù hợp với hầu hết các tín hiệu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="475"/>
         <source>Kalman (Constant Value)</source>
         <translation>Kalman (Giá Trị Không Đổi)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="477"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="476"/>
         <source>Estimates a slowly drifting value from noisy readings.</source>
         <translation>Ước tính một giá trị thay đổi chậm từ các phép đo nhiễu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="486"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="484"/>
         <source>Kalman (Constant Rate)</source>
         <translation>Kalman (Tốc Độ Không Đổi)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="487"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="485"/>
         <source>Estimates a value that moves steadily, following ramps without lag.</source>
         <translation>Ước tính một giá trị chuyển động đều đặn, theo dõi các đường dốc mà không có độ trễ.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="494"/>
         <source>One Euro</source>
         <translation>One Euro</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="497"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/EstimationFilters.cpp" line="495"/>
         <source>Smooths hard at rest and follows fast moves with little lag.</source>
         <translation>Làm mịn mạnh khi đứng yên và theo dõi các chuyển động nhanh với độ trễ nhỏ.</translation>
     </message>
@@ -9543,27 +9543,27 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>%1 phải nằm trong khoảng từ %2 đến %3.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="102"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="101"/>
         <source>Smoothing</source>
         <translation>Làm Mịn</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="104"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="103"/>
         <source>Frequency</source>
         <translation>Tần Số</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="106"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="105"/>
         <source>Estimation</source>
         <translation>Ước Tính</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="108"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="107"/>
         <source>Control</source>
         <translation>Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="216"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/FilterRegistry.cpp" line="215"/>
         <source>This version of Serial Studio has no filter named "%1".</source>
         <translation>Phiên bản Serial Studio này không có bộ lọc có tên "%1".</translation>
     </message>
@@ -9683,112 +9683,112 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Loại bỏ một tần số, chẳng hạn như tiếng rè của điện lưới, và cho phép các tần số khác đi qua.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="119"/>
         <source>Rising rate (units per second)</source>
         <translation>Tốc độ Tăng (đơn vị trên giây)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="121"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="120"/>
         <source>Fastest the output may increase.</source>
         <translation>Tốc độ nhanh nhất mà đầu ra có thể tăng.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="128"/>
         <source>Falling rate (units per second)</source>
         <translation>Tốc độ Giảm (đơn vị trên giây)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="130"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="129"/>
         <source>Fastest the output may decrease.</source>
         <translation>Tốc độ nhanh nhất mà đầu ra có thể giảm.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="206"/>
         <source>Threshold (units)</source>
         <translation>Ngưỡng (đơn vị)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="208"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="207"/>
         <source>Smallest change that is let through. Set it just above the noise.</source>
         <translation>Thay đổi nhỏ nhất được cho phép đi qua. Đặt nó chỉ phía trên tiếng ồn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="303"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="302"/>
         <source>Smoothing applied to the rate of change. Longer is quieter and slower.</source>
         <translation>Làm mịn được áp dụng cho tốc độ thay đổi. Càng dài càng yên tĩnh và chậm.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="415"/>
         <source>Gain</source>
         <translation>Độ Lợi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="417"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="416"/>
         <source>Factor applied to a steady input.</source>
         <translation>Hệ Số Áp Dụng cho Đầu Vào Ổn Định</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="424"/>
         <source>Lead time (s)</source>
         <translation>Thời Gian Dẫn (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="426"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="425"/>
         <source>Time constant of the zero. 0 makes a plain first-order lag.</source>
         <translation>Hằng Số Thời Gian của Zero. 0 tạo ra độ trễ bậc nhất thuần túy.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="434"/>
         <source>Lag time (s)</source>
         <translation>Thời Gian Trễ (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="436"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="435"/>
         <source>Time constant of the pole.</source>
         <translation>Hằng Số Thời Gian của Pole.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="474"/>
         <source>Rate Limiter</source>
         <translation>Bộ Giới Hạn Tốc Độ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="476"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="475"/>
         <source>Stops the value from changing faster than a set slope.</source>
         <translation>Ngăn chặn giá trị thay đổi nhanh hơn một độ dốc được đặt.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="485"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="483"/>
         <source>Deadband</source>
         <translation>Vùng Chết</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="486"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="484"/>
         <source>Holds the value until it has changed by more than a threshold.</source>
         <translation>Giữ giá trị cho đến khi nó thay đổi nhiều hơn một ngưỡng.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="495"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="493"/>
         <source>Filtered Derivative</source>
         <translation>Đạo Hàm Được Lọc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="496"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="494"/>
         <source>Outputs the rate of change per second, smoothed by a time constant.</source>
         <translation>Xuất ra tốc độ thay đổi trên giây, được làm mịn bởi hằng số thời gian.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="505"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="503"/>
         <source>Lead-Lag</source>
         <translation>Lead-lag</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="506"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="504"/>
         <source>First-order compensator with a gain, a lead time and a lag time.</source>
         <translation>Bộ bù bậc nhất với độ lợi, thời gian lead và thời gian lag.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="140"/>
+        <location filename="../../../core/Pipeline/DataModel/FrameBuilder/DatasetFilterBank.cpp" line="144"/>
         <source>The filter's parameters do not work at the sample rate measured on this source. A cutoff or centre frequency must stay below half the sample rate and well above zero, and a notch needs a higher quality factor when its frequency is close to that half.</source>
         <translation>Các tham số của bộ lọc không hoạt động ở tốc độ lấy mẫu được đo trên nguồn này. Tần số cắt hoặc tần số trung tâm phải nằm dưới nửa tốc độ lấy mẫu và cao hơn nhiều so với không, và một notch cần hệ số chất lượng cao hơn khi tần số của nó gần với nửa đó.</translation>
     </message>
@@ -10060,78 +10060,114 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
     </message>
 </context>
 <context>
+    <name>DiagramInspector</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml" line="61"/>
+        <source>Inspector</source>
+        <translation>Trình Kiểm Tra</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml" line="94"/>
+        <source>This block opens in its own page. Double-click it on the diagram.</source>
+        <translation>Khối này mở trong trang riêng của nó. Nhấp đúp vào nó trên sơ đồ.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramInspector.qml" line="95"/>
+        <source>Click a block to edit its settings here. Drag a block from the palette onto the diagram to add it.</source>
+        <translation>Nhấp vào một khối để chỉnh sửa cài đặt của nó tại đây. Kéo một khối từ bảng màu lên sơ đồ để thêm nó.</translation>
+    </message>
+</context>
+<context>
     <name>DiagramLayout</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="252"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="269"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="403"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="819"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="420"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="837"/>
         <source>Folder</source>
         <translation>Thư Mục</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="435"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="452"/>
         <source>Control Loop</source>
         <translation>Vòng Lặp Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="437"/>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="454"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="789"/>
         <source>empty</source>
         <translation>trống</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="481"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="498"/>
         <source>Frame Parser</source>
         <translation>Bộ Phân Tích Frame</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="488"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="505"/>
         <source>Device %1</source>
         <translation>Thiết Bị %1</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="565"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="582"/>
         <source>Output Panel</source>
         <translation>Bảng Điều Khiển Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="601"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="618"/>
         <source>Control</source>
         <translation>Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="634"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="651"/>
         <source>Outputs</source>
         <translation>Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="672"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="689"/>
         <source>Action</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="757"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="774"/>
         <source>Table</source>
         <translation>Bảng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="771"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="789"/>
         <source>%1 regs</source>
         <translation>%1 thanh ghi</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="862"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="880"/>
         <source>Variables</source>
         <translation>Biến</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="906"/>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramLayout.qml" line="924"/>
         <source>MQTT Publisher</source>
         <translation>MQTT Publisher</translation>
+    </message>
+</context>
+<context>
+    <name>DiagramPalette</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml" line="83"/>
+        <source>Project</source>
+        <translation>Dự Án</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml" line="185"/>
+        <source>Pro</source>
+        <translation>Pro</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram/DiagramPalette.qml" line="211"/>
+        <source>Drag onto the diagram, or click to add</source>
+        <translation>Kéo lên sơ đồ hoặc nhấp để thêm</translation>
     </message>
 </context>
 <context>
@@ -12813,6 +12849,14 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <location filename="../../qml/Dialogs/FileTransmission.qml" line="466"/>
         <source>Clear</source>
         <translation>Xóa</translation>
+    </message>
+</context>
+<context>
+    <name>FlowDiagram</name>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/FlowDiagram.qml" line="415"/>
+        <source>Palette</source>
+        <translation>Bảng Màu</translation>
     </message>
 </context>
 <context>
@@ -20139,8 +20183,8 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Không thể tạo cấu trúc thư mục bundle .app.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Trình ghi lối tắt Windows không khả dụng trên nền tảng này.</translation>
     </message>
@@ -20171,8 +20215,8 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Lưu tệp .lnk thất bại (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Trình tạo lối tắt macOS không khả dụng trên nền tảng này.</translation>
     </message>
@@ -20879,39 +20923,39 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <source>Bytes per value</source>
         <translation>Số byte trên mỗi giá trị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Số byte được kết hợp thành mỗi giá trị kênh.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Thứ Tự Byte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Thứ tự byte được sử dụng khi kết hợp các giá trị nhiều byte.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <source>Signed values</source>
         <translation>Giá trị có dấu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Diễn giải mỗi giá trị dưới dạng số có dấu bù hai.</translation>
     </message>
@@ -20926,9 +20970,9 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Các mục tag:index phân tách bằng dấu phẩy, ví dụ 1:0,2:1,3:2. Thẻ có thể là số thập phân hoặc số hex có tiền tố 0x.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Xác thực checksum</translation>
     </message>
@@ -21141,7 +21185,7 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextIniConfig.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextKeyValue.cpp" line="148"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="152"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="173"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextYamlData.cpp" line="174"/>
         <source>Keys (in channel order)</source>
         <translation>Khóa (theo thứ tự kênh)</translation>
@@ -21209,13 +21253,13 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Từ chối các câu có checksum *hh không khớp.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="153"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextUrlEncoded.cpp" line="174"/>
         <source>Comma-separated parameter names. The position of each key sets its channel index.</source>
         <translation>Tên tham số phân tách bằng dấu phẩy. Vị trí của mỗi khóa xác định chỉ số kênh của nó.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <source>Fields (in channel order)</source>
         <translation>Trường (theo thứ tự kênh)</translation>
     </message>
@@ -23263,8 +23307,8 @@ Tải lại tệp?</translation>
         <translation>Bạn có muốn xóa widget đầu ra "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Hành động này không thể hoàn tác. Bạn có muốn tiếp tục không?</translation>
     </message>
@@ -23285,23 +23329,23 @@ Tải lại tệp?</translation>
         <translation>Di Chuyển Widget Đầu Ra</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="550"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="552"/>
         <source>Rename Widget</source>
         <translation>Đổi Tên Widget</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="551"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="553"/>
         <source>Display title (empty restores the original):</source>
         <translation>Tiêu đề hiển thị (để trống sẽ khôi phục về ban đầu):</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="630"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="655"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="632"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="657"/>
         <source>Time</source>
         <translation>Thời Gian</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="631"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
         <source>Samples</source>
         <translation>Mẫu</translation>
     </message>
@@ -23311,178 +23355,178 @@ Tải lại tệp?</translation>
         <translation>Chỉnh Sửa Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="204"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="207"/>
         <source>Remove Transform</source>
         <translation>Xóa Biến Đổi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="220"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="223"/>
         <source>Edit Dataset</source>
         <translation>Chỉnh Sửa Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="263"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="266"/>
         <source>Edit Action</source>
         <translation>Chỉnh Sửa Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="284"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="287"/>
         <source>Seed Dataset Aliases</source>
         <translation>Tạo Bí Danh Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="321"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="324"/>
         <source>Toggle Group</source>
         <translation>Bật/tắt Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="344"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="347"/>
         <source>Toggle Dataset</source>
         <translation>Bật/tắt Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="376"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>Bạn có muốn xóa nhóm "%1" không?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="380"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="383"/>
         <source>Delete Group</source>
         <translation>Xóa Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="407"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="410"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>Bạn có muốn xóa hành động "%1" không?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="418"/>
         <source>Delete Action</source>
         <translation>Xóa Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="437"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>Bạn có muốn xóa dataset "%1" không?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="448"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="451"/>
         <source>Delete Dataset</source>
         <translation>Xóa Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="505"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1204"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="508"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1207"/>
         <source>Duplicate Group</source>
         <translation>Nhân Bản Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="543"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1322"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="546"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1325"/>
         <source>Duplicate Action</source>
         <translation>Nhân Bản Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="572"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1265"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="575"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1268"/>
         <source>Duplicate Dataset</source>
         <translation>Nhân Bản Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="625"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="871"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="628"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="874"/>
         <source>Add Group</source>
         <translation>Thêm Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="650"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="653"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="659"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="662"/>
         <source>Add Dataset</source>
         <translation>Thêm Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="671"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
         <source>New Dataset</source>
         <translation>Dataset Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="677"/>
         <source>New Plot</source>
         <translation>Biểu Đồ Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="678"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="681"/>
         <source>New FFT Plot</source>
         <translation>Biểu Đồ FFT Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="685"/>
         <source>New Bar</source>
         <translation>Thanh Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="689"/>
         <source>New Gauge</source>
         <translation>Đồng Hồ Đo Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="693"/>
         <source>New Compass</source>
         <translation>La Bàn Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="696"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
         <source>New Meter</source>
         <translation>Đồng Hồ Đo Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="700"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="703"/>
         <source>New Waterfall</source>
         <translation>Thác Nước Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="726"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="729"/>
         <source>Edit Canvas Datasets</source>
         <translation>Chỉnh Sửa Dataset Canvas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="747"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="750"/>
         <source>Channel %1</source>
         <translation>Kênh %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="770"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="773"/>
         <source>Change Dataset Option</source>
         <translation>Thay Đổi Tùy Chọn Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="820"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="843"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="823"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="846"/>
         <source>Add Action</source>
         <translation>Thêm Hành Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="824"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="849"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="827"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
         <source>New Action</source>
         <translation>Hành Động Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="904"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="907"/>
         <source>Change Group Widget</source>
         <translation>Thay Đổi Widget Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="953"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="956"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Xác nhận thay đổi widget cấp nhóm?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="954"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="957"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Các tập dữ liệu hiện có của nhóm này sẽ bị xóa</translation>
     </message>
@@ -23534,23 +23578,23 @@ Tải lại tệp?</translation>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1030"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1033"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="691"/>
         <source>Move Group</source>
         <translation>Di Chuyển Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1087"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1090"/>
         <source>Move Dataset</source>
         <translation>Di Chuyển Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1129"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1132"/>
         <source>Move Action</source>
         <translation>Di Chuyển Action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1349"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1352"/>
         <source>Rename Group</source>
         <translation>Đổi Tên Nhóm</translation>
     </message>
@@ -23591,17 +23635,17 @@ Tải lại tệp?</translation>
         <translation>Hồ Sơ Không Gian Làm Việc Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Tên:</translation>
     </message>
@@ -23631,12 +23675,12 @@ Tải lại tệp?</translation>
         <translation>Hiển thị các không gian làm việc của:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1371"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1374"/>
         <source>Rename Dataset</source>
         <translation>Đổi Tên Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1389"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1392"/>
         <source>Rename Action</source>
         <translation>Đổi Tên Hành Động</translation>
     </message>
@@ -23812,15 +23856,15 @@ Tải lại tệp?</translation>
         <translation>Thay Đổi Làn Luồng</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <source>New Workspace</source>
         <translation>Không Gian Làm Việc Mới</translation>
     </message>
@@ -23936,15 +23980,15 @@ Tải lại tệp?</translation>
         <translation>Di Chuyển Bảng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <source>New Variables Table</source>
         <translation>Bảng Biến Mới</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Bảng Biến</translation>
     </message>
@@ -23952,6 +23996,61 @@ Tải lại tệp?</translation>
         <location filename="../../../core/Core/DataModel/LedPanelGroup.cpp" line="50"/>
         <source>%1 LEDs</source>
         <translation>%1 LED</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="50"/>
+        <source>The project is locked.</source>
+        <translation>Dự án bị khóa.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="97"/>
+        <source>The item to move does not exist.</source>
+        <translation>Mục cần di chuyển không tồn tại.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="99"/>
+        <source>The place to move it to does not exist.</source>
+        <translation>Vị trí để di chuyển đến không tồn tại.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="101"/>
+        <source>The item is already there.</source>
+        <translation>Mục đã ở đó rồi.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="103"/>
+        <source>That place does not take this kind of item.</source>
+        <translation>Vị trí đó không chấp nhận loại mục này.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="105"/>
+        <source>A panel keeps at least one control.</source>
+        <translation>Một bảng điều khiển phải giữ ít nhất một điều khiển.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="107"/>
+        <source>This group needs that dataset.</source>
+        <translation>Nhóm này cần dataset đó.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="135"/>
+        <source>Move Group to Device</source>
+        <translation>Di Chuyển Nhóm tới Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="164"/>
+        <source>Move Action to Device</source>
+        <translation>Di Chuyển Action tới Thiết Bị</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="201"/>
+        <source>Move Dataset to Group</source>
+        <translation>Di Chuyển Dataset tới Nhóm</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectReparent.cpp" line="247"/>
+        <source>Move Control to Panel</source>
+        <translation>Di Chuyển Điều Khiển tới Bảng</translation>
     </message>
 </context>
 <context>
@@ -24078,11 +24177,6 @@ Tải lại tệp?</translation>
         <translation>Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="486"/>
-        <source>Double-click a block to edit it. Right-click anywhere to add a group, dataset, action, Variables table, or device.</source>
-        <translation>Nhấp đúp vào một khối để chỉnh sửa. Nhấp chuột phải bất kỳ đâu để thêm nhóm, tập dữ liệu, hành động, Bảng Biến hoặc thiết bị.</translation>
-    </message>
-    <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="300"/>
         <source>Channel Sounds:</source>
         <translation>Âm Thanh Kênh:</translation>
@@ -24166,6 +24260,41 @@ Tải lại tệp?</translation>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="398"/>
         <source>Actions</source>
         <translation>Hành Động</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="486"/>
+        <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
+        <translation>Kéo một khối từ bảng lệnh vào sơ đồ, hoặc nhấp chuột phải để thêm một khối. Nhấp vào khối để chỉnh sửa; nhấp đôi để mở trang của nó.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="513"/>
+        <source>Palette</source>
+        <translation>Bảng Lệnh</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="514"/>
+        <source>Show or hide the block palette</source>
+        <translation>Hiển thị hoặc ẩn bảng lệnh khối</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="515"/>
+        <source>Links</source>
+        <translation>Liên Kết</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="516"/>
+        <source>Show or hide table and computed dataset links</source>
+        <translation>Hiển thị hoặc ẩn các liên kết bảng và dataset tính toán</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="517"/>
+        <source>Inspector</source>
+        <translation>Trình Kiểm Tra</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="518"/>
+        <source>Show or hide the settings of the selected block</source>
+        <translation>Hiển thị hoặc ẩn cài đặt của khối đã chọn</translation>
     </message>
 </context>
 <context>
@@ -24494,8 +24623,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <source>Frame Parser Disabled</source>
         <translation>Bộ Phân Tích Frame Đã Tắt</translation>
     </message>
@@ -24561,8 +24690,8 @@ Serial Studio có thể viết lại các toán tử không được hỗ trợ 
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <source>Missing Parse Function</source>
         <translation>Thiếu Hàm Parse</translation>
     </message>
@@ -24578,8 +24707,8 @@ Vui lòng đảm bảo mã của bạn bao gồm:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <source>Parse Function Runtime Error</source>
         <translation>Lỗi Runtime Hàm Parse</translation>
     </message>
@@ -24905,22 +25034,22 @@ Không còn cần tham số phân tách nữa.</translation>
         <translation>Tùy Chỉnh…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="622"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="646"/>
         <source>Cannot open MDF4 file</source>
         <translation>Không thể mở tệp MDF4</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="623"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="647"/>
         <source>The file may be corrupted or in an unsupported format.</source>
         <translation>Tệp có thể bị hỏng hoặc ở định dạng không được hỗ trợ.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="628"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="652"/>
         <source>Invalid MDF4 file</source>
         <translation>Tệp MDF4 không hợp lệ</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="629"/>
+        <location filename="../../../core/Storage/MDF4/PlayerLoaderWorker.cpp" line="653"/>
         <source>Failed to read file structure. The file may be corrupted.</source>
         <translation>Không đọc được cấu trúc tệp. Tệp có thể bị hỏng.</translation>
     </message>

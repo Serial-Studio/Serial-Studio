@@ -57,6 +57,12 @@
 		<color type="primary" scheme_preference="dark">#244263</color>
 	</branding>
 	<releases>
+    <release version="4.2.4" date="2026-12-16">
+      <url>https://github.com/Serial-Studio/Serial-Studio/releases/tag/v4.2.4</url>
+		  <description>
+			  <p>Feature update: built-in dataset filters, a project overview diagram you can build projects in, and a bundled CANsub plugin for the CAN Bus driver. Fixes CAN Bus frames that were dropped when several arrived in one read, and damaged MDF4 files that could close the application.</p>
+		  </description>
+		</release>
     <release version="4.2.3" date="2026-11-29">
       <url>https://github.com/Serial-Studio/Serial-Studio/releases/tag/v4.2.3</url>
 		  <description>

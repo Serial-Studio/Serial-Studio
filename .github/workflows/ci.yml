@@ -46,7 +46,7 @@ env:
   #
   # Application information
   #
-  VERSION: "4.2.3"
+  VERSION: "4.2.4"
   PUBLISHER: "Alex Spataru"
   UNIXNAME: "serial-studio-pro"
   EXECUTABLE: "Serial-Studio-Pro"
