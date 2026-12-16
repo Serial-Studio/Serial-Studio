@@ -108,6 +108,8 @@ Reading is automatic and changes ask you. A few things (device connection, licen
 
 Destructive actions the assistant takes are backed by automatic snapshots; see [Backups & Recovery](Backup-Recovery.md) to restore one, or ask the assistant to undo the change directly.
 
+The assistant's edits change the open project, not your `.ssproj` file. Save the project to keep them. Until you do, autosave stays off for that project, so your own edits wait for the same save.
+
 You can approve a single call (**Approve**) or, when the assistant queues several mutations in a row, approve the whole batch at once (**Approve all**). Denial is logged and the assistant is told. It will usually offer an alternative or back off, not retry blindly.
 
 New commands default to **Confirm** until they're explicitly tagged, so adding an API method doesn't quietly grant the Assistant new powers. Two toggles in the wrench-icon settings menu in the top bar tune the tiers:

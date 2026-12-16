@@ -104,6 +104,13 @@ scope guard) for the span of the synchronous dispatch. A hold is not a suspensio
 lifts its suspension and flushes at its end, while `ProjectPersistence::autoSave()` honours the
 hold itself, so nothing inside the call can write.
 
+The hold ends with the call, but the edit's consequences do not: the queued workspace regen, a
+timer the user's own edit had started, or the user's next edit would each autosave the whole
+document, assistant edits included. `setModified(true)` under a hold therefore sets `m_heldEdits`
+(`ProjectPersistence::trackHeldEdits`), and `autoSave()` stays off until the document is clean
+again: an explicit save, a load, or an undo back to the save point. The user's own later edits
+wait for that save too, because the file is written whole.
+
 This is a contract the model reads, not just an implementation detail: `project.save`'s and
 `project.setTitle`'s command descriptions and `app/rcc/ai/skills/project_basics.md` all state it,
 because a model told "the runtime auto-saves after every mutating call" will never save the user's

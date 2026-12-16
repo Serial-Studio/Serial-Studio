@@ -89,6 +89,7 @@ DataModel::ProjectPersistence::ProjectPersistence(ProjectModel& model)
   , m_autoSaveTimer(new QTimer(this))
   , m_autoSaveSuspended(false)
   , m_autoSaveHeld(false)
+  , m_heldEdits(false)
   , m_runtimeDirty(false)
   , m_fileWatcher(new QFileSystemWatcher(this))
   , m_diskCheckTimer(new QTimer(this))
@@ -470,7 +471,8 @@ bool DataModel::ProjectPersistence::writeProjectFile(const QString& path)
 
 /**
  * @brief Silently writes the current project to disk; called from the debounce timer. Never
- *        writes over another program's edit: that takes an explicit save.
+ *        writes over another program's edit, nor writes an edit made under a hold: both take an
+ *        explicit save.
  */
 void DataModel::ProjectPersistence::autoSave()
 {
@@ -500,17 +502,18 @@ void DataModel::ProjectPersistence::autoSave()
 }
 
 /**
- * @brief Returns true when the autosave must leave the file alone because another program changed
- *        it. A change the watcher has not resolved yet re-arms both timers, so a write that turns
- *        out to be identical only delays the save. The live pipeline still syncs, since the
- *        autosave is what normally carries an edit to it.
+ * @brief Returns true when the autosave must leave the file alone: the document carries an edit
+ *        made under a hold, or another program changed the file. A change the watcher has not
+ *        resolved yet re-arms both timers, so a write that turns out to be identical only delays
+ *        the save. The live pipeline still syncs, since the autosave normally carries edits to it.
  */
 bool DataModel::ProjectPersistence::deferAutoSaveToDisk()
 {
-  if (!m_diskConflict && !diskFileDiverged())
+  const bool blocked = m_heldEdits || m_diskConflict;
+  if (!blocked && !diskFileDiverged())
     return false;
 
-  if (!m_diskConflict) {
+  if (!blocked) {
     m_diskCheckTimer->start();
     m_autoSaveTimer->start();
   }
@@ -579,6 +582,17 @@ void DataModel::ProjectPersistence::setAutoSaveSuspended(bool suspend)
 void DataModel::ProjectPersistence::setAutoSaveHeld(bool held) noexcept
 {
   m_autoSaveHeld = held;
+}
+
+/**
+ * @brief Remembers that an edit landed under a hold until the document is clean again (a save, a
+ *        load, or an undo back to the save point). Without it the edit reached disk once the hold
+ *        lifted, through the queued workspace regen, a timer already running, or the autosave of
+ *        the user's next edit (spec 0075 J2).
+ */
+void DataModel::ProjectPersistence::trackHeldEdits(bool modified) noexcept
+{
+  m_heldEdits = modified && (m_heldEdits || m_autoSaveHeld);
 }
 
 /**

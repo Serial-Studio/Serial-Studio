@@ -68,6 +68,7 @@ public:
   void flushAutoSave();
   void scheduleAutoSave();
   void setAutoSaveHeld(bool held) noexcept;
+  void trackHeldEdits(bool modified) noexcept;
   void setAutoSaveSuspended(bool suspend);
   void stopAutoSaveTimer();
   void syncRuntime();
@@ -96,6 +97,7 @@ private:
   QTimer* m_autoSaveTimer;
   bool m_autoSaveSuspended;
   bool m_autoSaveHeld;
+  bool m_heldEdits;
   bool m_runtimeDirty;
 
   QFileSystemWatcher* m_fileWatcher;

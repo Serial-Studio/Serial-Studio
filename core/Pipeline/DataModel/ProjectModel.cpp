@@ -1362,6 +1362,8 @@ void DataModel::ProjectModel::setModified(const bool modified)
   if (modified)
     m_history.commitPending();
 
+  m_persistence.trackHeldEdits(modified);
+
   if (modified && m_groups.empty() && m_actions.empty() && m_tables.list().empty()
       && m_workspaces.list().empty() && !m_workspaces.customizeWorkspaces() && !m_locked
       && m_workspaces.hiddenGroupIds().isEmpty()) {

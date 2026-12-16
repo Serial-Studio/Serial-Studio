@@ -2061,6 +2061,10 @@ def test_assistant_checkpoints_instead_of_writing_the_project():
     lane therefore runs under an autosave hold that autoSave() itself honours, so a batch's
     end-of-op flush cannot slip past it either.
 
+    The hold ends with the call, so the document also remembers that an edit landed under
+    one: the queued workspace regen, a timer already running and the user's next edit all
+    armed an autosave that wrote the assistant's edit once the hold was gone.
+
     tests/integration/test_assistant_autosave.py pins the other half of this contract over
     the API and names this test as the source-level owner of the no-write half: the raw
     API autosaves a file-backed project by design, so "the assistant did not write" is not
@@ -2097,6 +2101,21 @@ def test_assistant_checkpoints_instead_of_writing_the_project():
     assert "m_autoSaveHeld" in schedule.group(
         0
     ), "a held autosave must not arm the timer"
+
+    defer = re.search(
+        r"bool DataModel::ProjectPersistence::deferAutoSaveToDisk\(\)\n\{[\s\S]*?\n\}",
+        persistence,
+    )
+    assert defer is not None and "m_heldEdits" in defer.group(0)
+    body = auto_save.group(0)
+    assert (
+        0 < body.find("deferAutoSaveToDisk()") < body.find("writeProjectFile(")
+    ), "the autosave asks before it writes"
+    assert (
+        "m_heldEdits = modified && (m_heldEdits || m_autoSaveHeld);" in persistence
+    ), "an edit made under a hold stays off disk until the document is clean"
+    model = _read("core/Pipeline/DataModel/ProjectModel.cpp")
+    assert "m_persistence.trackHeldEdits(modified);" in model
 
     tiers = json.loads(_read("app/rcc/ai/command_safety.json"))
     assert (
