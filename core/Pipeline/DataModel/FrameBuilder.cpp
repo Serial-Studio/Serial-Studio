@@ -2041,6 +2041,37 @@ DataModel::Frame& DataModel::FrameBuilder::ensureSourceFrame(int sourceId)
 }
 
 /**
+ * @brief Steps the filter of a dataset whose change-driven transform was skipped and publishes
+ *        the value it moved to, or a filter stops partway to a value that stands still and the
+ *        transforms that read this dataset keep the old one. Returns true when it moved. A
+ *        reprocess pass skips a channel-fed dataset, whose frame copy can hold an old value.
+ */
+bool DataModel::FrameBuilder::repeatSkippedFilter(Dataset& dataset,
+                                                  qint64 timestampMs,
+                                                  bool reprocess)
+{
+  SS_ASSERT_HOTPATH(timestampMs >= 0);
+  SS_ASSERT_HOTPATH(dataset.uniqueId >= 0);
+
+  if (dataset.filterSlot < 0 || !dataset.isNumeric || (reprocess && !dataset.virtual_))
+    return false;
+
+  const double previous = dataset.numericValue;
+  if (reprocess)
+    m_filters.repeatReprocessed(dataset, timestampMs);
+  else
+    m_filters.repeat(dataset, timestampMs);
+
+  if (auto* expr = m_dispatch.exprEngine()) [[unlikely]]
+    expr->exprSlots->publish(dataset.uniqueId, dataset.numericValue);
+
+  if (m_captureDatasetValues)
+    m_tableStore.setDatasetFinal(dataset.uniqueId, dataset.numericValue, dataset.value, true);
+
+  return dataset.numericValue != previous;
+}
+
+/**
  * @brief Updates a single dataset from its channel and any registered transform.
  */
 void DataModel::FrameBuilder::applyDatasetValue(Dataset& dataset,
@@ -2055,7 +2086,7 @@ void DataModel::FrameBuilder::applyDatasetValue(Dataset& dataset,
     dep = &m_datasetDeps[dataset.uniqueId];
     if (!dep->readSlots.empty() && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock)) {
       if (dataset.filterSlot >= 0) [[unlikely]]
-        m_filters.repeat(dataset, info.timestampMs);
+        (void)repeatSkippedFilter(dataset, info.timestampMs, false);
 
       return;
     }
@@ -2204,7 +2235,7 @@ SS_HOT void DataModel::FrameBuilder::applyDatasetToken(Dataset& dataset,
     dep = &m_datasetDeps[dataset.uniqueId];
     if (!dep->readSlots.empty() && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock)) {
       if (dataset.filterSlot >= 0) [[unlikely]]
-        m_filters.repeat(dataset, info.timestampMs);
+        (void)repeatSkippedFilter(dataset, info.timestampMs, false);
 
       return;
     }
@@ -2347,9 +2378,10 @@ void DataModel::FrameBuilder::refreshDatasetCaptureFlag()
 
 /**
  * @brief Transform-only dataset pass for reprocessFrames(): re-applies transforms from the
- *        dataset's retained raw value so virtual datasets pick up current store contents
- *        without a device frame, honoring the live lanes' change-driven skips so a stateful
- *        transform is never double-invoked on an unchanged input. Returns true on any change.
+ *        retained raw value so virtual datasets pick up the store without a device frame. It
+ *        honors the live lanes' change-driven skips, so a stateful transform never runs twice on
+ *        one input, but a skipped dataset's filter still steps: a table-fed project has no other
+ *        lane. Returns true on any change.
  */
 bool DataModel::FrameBuilder::reprocessDatasetValues(DataModel::Frame& frame)
 {
@@ -2381,8 +2413,10 @@ bool DataModel::FrameBuilder::reprocessDatasetValues(DataModel::Frame& frame)
 
       DatasetDeps* dep = m_changeDriven ? &m_datasetDeps[dataset.uniqueId] : nullptr;
       if (dep && !dep->readSlots.empty()
-          && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock))
+          && !m_tableStore.changedSince(dep->readSlots, dep->lastRunClock)) {
+        changed = repeatSkippedFilter(dataset, info.timestampMs, true) || changed;
         continue;
+      }
 
       if (dep && !dataset.virtual_ && dep->hasRun && dep->readSlots.empty())
         continue;

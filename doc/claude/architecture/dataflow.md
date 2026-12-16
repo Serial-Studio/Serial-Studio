@@ -240,6 +240,11 @@ non-finite input through and passes everything through until a rate-tuned filter
   the value its filter last produced and is NOT stepped again; a computed dataset's recomputed
   value is a new sample and steps. Stepping a channel-fed filter there would feed it one sample
   several times a frame.
+- **A skipped change-driven transform still steps its filter**, through `repeatSkippedFilter()`,
+  which also publishes the moved value to the table store and the expression slots. A live lane
+  repeats per frame; a reprocess pass repeats computed datasets once per stamp. Without it a filter
+  stops partway to a value that stands still, and a transform reading `datasetGetFinal` keeps a
+  believable old one (2026-12-16: a loop that opened read 5.2 mA for good).
 - **Stream lane:** `StreamChannelConfig` carries `filter`/`filterParams`; `StreamProcessor` builds
   the channel in its constructor, tunes it once from the block's rate and steps the scratch
   samples after the transform and the timeout fallback.

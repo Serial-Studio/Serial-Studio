@@ -484,6 +484,7 @@ private:
                                       const QByteArrayView* SS_RESTRICT spans,
                                       qsizetype count,
                                       const TransformFrameInfo& info);
+  [[nodiscard]] bool repeatSkippedFilter(Dataset& dataset, qint64 timestampMs, bool reprocess);
   void applyDatasetValue(Dataset& dataset,
                          const QString* channelData,
                          int channelCount,

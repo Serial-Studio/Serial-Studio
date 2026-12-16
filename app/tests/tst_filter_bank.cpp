@@ -97,6 +97,8 @@ private slots:
   void reprocessHoldsChannelFedAndStepsComputed();
   void computedStepsOncePerReprocessStamp();
   void repeatStepsWithTheLastSample();
+  void reprocessRepeatStepsComputedOncePerStamp();
+  void aValueAtASteppedStampIsNotLost();
   void resetClearsStateAndKeepsSlots();
   void rateFailureIsAProblem();
 };
@@ -322,6 +324,77 @@ void TstFilterBank::repeatStepsWithTheLastSample()
   bank.repeat(dataset, 1002);
   QCOMPARE(dataset.numericValue, 4.0);
   QCOMPARE(dataset.value, QStringLiteral("4"));
+}
+
+/**
+ * @brief A computed dataset skipped by a reprocess pass keeps moving toward its last sample,
+ *        once per stamp whichever copy asks; a channel-fed one is not stepped there.
+ */
+void TstFilterBank::reprocessRepeatStepsComputedOncePerStamp()
+{
+  Dataset computed  = makeDataset(8, QStringLiteral("moving_average"), QStringLiteral("window"), 4);
+  computed.virtual_ = true;
+  Frame frame       = makeFrame(
+    {computed, makeDataset(7, QStringLiteral("moving_average"), QStringLiteral("window"), 4)});
+  DatasetFilterBank bank;
+  bank.build(frame);
+  Frame copy = frame;
+  auto& made = frame.groups.front().datasets[0];
+  auto& twin = copy.groups.front().datasets[0];
+  auto& fed  = frame.groups.front().datasets[1];
+
+  bank.repeatReprocessed(made, 999);
+  QCOMPARE(made.numericValue, 0.0);
+
+  setSample(made, 12.0, QStringLiteral("12"));
+  bank.refilter(made, 1000);
+  setSample(made, 0.0, QStringLiteral("0"));
+  bank.refilter(made, 1001);
+  QCOMPARE(made.numericValue, 6.0);
+  QCOMPARE(made.value, QStringLiteral("6"));
+
+  bank.repeatReprocessed(made, 1002);
+  bank.repeatReprocessed(twin, 1002);
+  QCOMPARE(made.numericValue, 4.0);
+  QCOMPARE(twin.numericValue, 4.0);
+
+  for (int stamp = 1003; stamp < 1010; ++stamp)
+    bank.repeatReprocessed(made, stamp);
+
+  QCOMPARE(made.numericValue, 0.0);
+  QCOMPARE(made.value, QStringLiteral("0"));
+
+  setSample(fed, 12.0, QStringLiteral("12"));
+  bank.filter(fed, 1000);
+  setSample(fed, 0.0, QStringLiteral("0"));
+  bank.filter(fed, 1001);
+  bank.repeatReprocessed(fed, 1002);
+  QCOMPARE(fed.numericValue, 6.0);
+}
+
+/**
+ * @brief A value recomputed at a stamp that was already stepped is the sample the next repeat
+ *        takes, so two refreshes within one millisecond cannot lose the newer value.
+ */
+void TstFilterBank::aValueAtASteppedStampIsNotLost()
+{
+  Dataset computed  = makeDataset(8, QStringLiteral("moving_average"), QStringLiteral("window"), 2);
+  computed.virtual_ = true;
+  Frame frame       = makeFrame({computed});
+  DatasetFilterBank bank;
+  bank.build(frame);
+  auto& made = frame.groups.front().datasets.front();
+
+  setSample(made, 2.0, QStringLiteral("2"));
+  bank.refilter(made, 1000);
+  setSample(made, 8.0, QStringLiteral("8"));
+  bank.refilter(made, 1000);
+  QCOMPARE(made.numericValue, 2.0);
+
+  bank.repeatReprocessed(made, 1001);
+  QCOMPARE(made.numericValue, 5.0);
+  bank.repeatReprocessed(made, 1002);
+  QCOMPARE(made.numericValue, 8.0);
 }
 
 /**

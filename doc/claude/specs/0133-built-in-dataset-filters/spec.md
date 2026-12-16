@@ -276,6 +276,11 @@ this lands costs about 170 lines: its class, its help page and its test vectors.
   2026-12-12 during T11, pending the maintainer's confirmation: the draft said "reset and
   re-seed", but the pass runs on every table write and, in a project with a stream source,
   on every display tick, so that would have reset filters many times a second.)
+- **Skipped transforms** (amended 2026-12-16 after 4.2.4, approved by the maintainer): a
+  dataset whose change-driven transform was skipped still steps its filter, in the reprocess
+  pass too, and the moved value is published for the transforms that read it. Measured on
+  4.2.4 with a parser that returns an empty list: a loop that dropped from 12 mA to 0 froze
+  at 5.2 mA.
 - **API:** `project.dataset.listFilters`, `getFilterSchema`, `getFilter` (read-only) and
   `setFilter` (project mutation, same class as setting a transform). The generated dataset
   fields expose both properties. No command runs code, so spec 0098's launch rules do not

@@ -63,6 +63,7 @@ public:
   void filter(Dataset& dataset, qint64 timestampMs) noexcept;
   void refilter(Dataset& dataset, qint64 timestampMs) noexcept;
   void repeat(Dataset& dataset, qint64 timestampMs) noexcept;
+  void repeatReprocessed(Dataset& dataset, qint64 timestampMs) noexcept;
 
 private:
   /**

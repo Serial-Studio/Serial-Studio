@@ -221,8 +221,9 @@ void DataModel::DatasetFilterBank::repeat(Dataset& dataset, qint64 timestampMs) 
 /**
  * @brief The reprocess pass's twin of filter(): a computed dataset's recomputed value is a
  *        new sample, but a channel-fed one is the sample the filter already saw, so it gets
- *        the value the filter last produced. A computed dataset steps once per stamp: one
- *        refresh reprocesses a source frame and the combined frame, which share the slot.
+ *        the value the filter last produced. A computed one steps once per stamp, because a
+ *        refresh visits two copies that share the slot; a value that arrives at a stamp already
+ *        stepped is kept as the sample to repeat.
  */
 void DataModel::DatasetFilterBank::refilter(Dataset& dataset, qint64 timestampMs) noexcept
 {
@@ -230,15 +231,42 @@ void DataModel::DatasetFilterBank::refilter(Dataset& dataset, qint64 timestampMs
   if (index >= m_slots.size() || !dataset.isNumeric) [[unlikely]]
     return;
 
-  if (dataset.virtual_ && timestampMs > m_slots[index].refilteredMs) {
-    m_slots[index].refilteredMs = timestampMs;
+  Slot& slot = m_slots[index];
+  if (dataset.virtual_ && timestampMs > slot.refilteredMs) {
+    slot.refilteredMs = timestampMs;
     filter(dataset, timestampMs);
     return;
   }
 
-  const double held = m_slots[index].held;
-  if (std::isnan(held))
+  if (dataset.virtual_)
+    slot.input = dataset.numericValue;
+
+  if (std::isnan(slot.held))
     return;
 
-  write(dataset, dataset.numericValue, held);
+  write(dataset, dataset.numericValue, slot.held);
+}
+
+/**
+ * @brief The reprocess pass's twin of repeat(), for a computed dataset whose change-driven
+ *        transform was skipped: it steps once per stamp, like refilter(), and a second copy of
+ *        the dataset takes the held value. A channel-fed dataset is left alone, because only
+ *        its source's frames are samples.
+ */
+void DataModel::DatasetFilterBank::repeatReprocessed(Dataset& dataset, qint64 timestampMs) noexcept
+{
+  const auto index = static_cast<std::size_t>(dataset.filterSlot);
+  if (index >= m_slots.size() || !dataset.isNumeric || !dataset.virtual_) [[unlikely]]
+    return;
+
+  Slot& slot = m_slots[index];
+  if (std::isnan(slot.input))
+    return;
+
+  if (timestampMs > slot.refilteredMs) {
+    slot.refilteredMs = timestampMs;
+    step(slot, timestampMs);
+  }
+
+  write(dataset, dataset.numericValue, slot.held);
 }

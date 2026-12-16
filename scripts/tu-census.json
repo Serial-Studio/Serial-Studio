@@ -2,16 +2,16 @@
   "rule": "cxx-tu-too-long",
   "regenerate": "python scripts/code-verify.py --tu-census --accept",
   "threshold": 1500,
-  "excess": 2520,
+  "excess": 2554,
   "files": 11,
-  "worst": 2912,
+  "worst": 2946,
   "buckets": {
     "critical": 0,
     "god": 1,
     "oversized": 10
   },
   "per_file": {
-    "core/Pipeline/DataModel/FrameBuilder.cpp": 2912,
+    "core/Pipeline/DataModel/FrameBuilder.cpp": 2946,
     "core/Ui/UI/Widgets/Terminal.cpp": 1988,
     "core/Ui/UI/Dashboard.cpp": 1786,
     "core/Devices/IO/Drivers/OpcUa.cpp": 1594,
