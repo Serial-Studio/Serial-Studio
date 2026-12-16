@@ -608,7 +608,10 @@ function(target_link_cansub_plugin TARGET)
   set(_lib_dir "${CMAKE_CURRENT_FUNCTION_LIST_DIR}")
   set(_src_dir "${_lib_dir}/qt-cansub")
   set(_sdk_dir "${_lib_dir}/c-cpp-sdk-cansub")
-  set(_bin_dir "${CMAKE_BINARY_DIR}/lib/qt-cansub-build")
+
+  # Keep this name short. Mbed TLS nests about 150 characters below it, and link.exe fails with
+  # LNK1181 on an object path over MAX_PATH (260) even though cl.exe could write the object.
+  set(_bin_dir "${CMAKE_BINARY_DIR}/csub")
   get_filename_component(_qt_prefix "${Qt6_DIR}/../../.." ABSOLUTE)
 
   set(_build_type Release)
@@ -672,7 +675,7 @@ function(target_link_cansub_plugin TARGET)
   ExternalProject_Add(ss_cansub_plugin
     SOURCE_DIR        "${_src_dir}"
     BINARY_DIR        "${_bin_dir}"
-    PREFIX            "${CMAKE_BINARY_DIR}/lib/qt-cansub-prefix"
+    PREFIX            "${_bin_dir}-prefix"
     LIST_SEPARATOR    "|"
     CMAKE_ARGS        ${_args}
     BUILD_BYPRODUCTS  "${_plugin_file}"
