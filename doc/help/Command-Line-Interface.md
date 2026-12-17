@@ -158,7 +158,7 @@ or without `--runtime`. `--actions-panel`, `--file-transmission`, `--taskbar-mod
 | `--csv-export` | | Enable CSV export on startup. |
 | `--mdf-export` | | Enable MDF4 export on startup. |
 | `--session-export` | | Enable Historian recording on startup. |
-| `--session-db` | `file` | Record this run into the given session database instead of the [project's own file](Historian.md#file-location), and enable Historian recording. Missing folders are created, and a database that exists gets another session. If the file cannot be written or is not a session database, Serial Studio prints one line to standard error and exits with a non-zero code. |
+| `--session-db` | `file` | Record this run into the given Historian database instead of the [project's own file](Historian.md#file-location), and enable Historian recording. Missing folders are created, and a database that exists gets another session. If the file cannot be written or is not a Historian database, Serial Studio prints one line to standard error and exits with a non-zero code. |
 | `--console-export` | | Enable console log export on startup. |
 | `--actions-panel` | | Show the actions panel in operator runtime mode. |
 | `--file-transmission` | | Allow the File Transmission dialog in operator runtime mode. |

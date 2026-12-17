@@ -81,7 +81,7 @@ bool Sessions::prepareSessionDbFile(const QString& argument, QString& path, QStr
     QFile::remove(file);
 
   if (hasContent && !isSessionDatabase(file)) {
-    error = QStringLiteral("the file exists and is not a session database");
+    error = QStringLiteral("the file exists and is not a Historian database");
     return false;
   }
 

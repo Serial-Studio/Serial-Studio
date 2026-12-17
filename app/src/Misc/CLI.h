@@ -198,7 +198,7 @@ struct CliOptions {
   QCommandLineOption sessionExportOpt{"session-export", "Enable historian export on startup (Pro)"};
   QCommandLineOption sessionDbOpt{
     "session-db",
-    "Record this run into the given session database instead of the project's own one; turns "
+    "Record this run into the given Historian database instead of the project's own one; turns "
     "historian export on (Pro)",
     "file"};
   QCommandLineOption consoleExportOpt{"console-export",
