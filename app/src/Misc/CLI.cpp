@@ -77,6 +77,7 @@
 #  include "Sessions/DatabaseManager.h"
 #  include "Sessions/Export.h"
 #  include "Sessions/Player.h"
+#  include "Sessions/SessionDbFile.h"
 #  include "Sessions/Verifier.h"
 #endif
 
@@ -220,6 +221,7 @@ void CLI::registerCommercialOptions()
   m_parser.addOption(m_opts.csvExportOpt);
   m_parser.addOption(m_opts.mdfExportOpt);
   m_parser.addOption(m_opts.sessionExportOpt);
+  m_parser.addOption(m_opts.sessionDbOpt);
   m_parser.addOption(m_opts.consoleExportOpt);
   m_parser.addOption(m_opts.actionsPanelOpt);
   m_parser.addOption(m_opts.fileTransmissionOpt);
@@ -388,6 +390,35 @@ bool CLI::applyDefines() const
 }
 
 //---------------------------------------------------------------------------------------------------
+// Session database of this run
+//---------------------------------------------------------------------------------------------------
+
+#ifdef BUILD_COMMERCIAL
+/**
+ * @brief Checks the --session-db file. One that cannot hold the recording writes one line straight
+ *        to stderr and returns false, so the process ends instead of starting a run that is not
+ *        recorded. Only the path is kept here: the override itself asks the session exporter,
+ *        which must not be built before its place in the pinned module order.
+ */
+bool CLI::prepareSessionDb()
+{
+  if (!m_parser.isSet(m_opts.sessionDbOpt))
+    return true;
+
+  QString error;
+  const QString argument = m_parser.value(m_opts.sessionDbOpt);
+  if (Sessions::prepareSessionDbFile(argument, m_sessionDbPath, error))
+    return true;
+
+  const QByteArray line =
+    QStringLiteral("[CLI] --session-db \"%1\": %2\n").arg(argument, error).toLocal8Bit();
+  std::fputs(line.constData(), stderr);
+  std::fflush(stderr);
+  return false;
+}
+#endif
+
+//---------------------------------------------------------------------------------------------------
 // Top-level processing
 //---------------------------------------------------------------------------------------------------
 
@@ -471,6 +502,9 @@ CLI::ProcessResult CLI::process(QApplication& app)
 
     warnIgnoredDeploymentFlags();
   }
+
+  else if (!prepareSessionDb())
+    return ProcessResult::ExitFailure;
 #endif
 
   scheduleExitAfter(app);
@@ -898,6 +932,9 @@ bool CLI::applyProjectAndAutoConnect(QApplication& app)
 #ifdef BUILD_COMMERCIAL
   if (m_deployment && !m_deployment->loadProject())
     return false;
+
+  if (!m_deployment && !m_sessionDbPath.isEmpty())
+    Sessions::DatabaseManager::setDbPathOverride(m_sessionDbPath);
 #endif
 
   const QString project = projectPath();
@@ -1184,7 +1221,7 @@ RuntimeOptions CLI::runtimeOptions() const
   options.fileTransmission = m_parser.isSet(m_opts.fileTransmissionOpt);
   options.csvExport        = m_parser.isSet(m_opts.csvExportOpt);
   options.mdfExport        = m_parser.isSet(m_opts.mdfExportOpt);
-  options.sessionExport    = m_parser.isSet(m_opts.sessionExportOpt);
+  options.sessionExport    = m_parser.isSet(m_opts.sessionExportOpt) || !m_sessionDbPath.isEmpty();
   options.consoleExport    = m_parser.isSet(m_opts.consoleExportOpt);
   options.taskbarSearch    = !m_parser.isSet(m_opts.noTaskbarSearchOpt);
   options.theme            = m_parser.value(m_opts.themeOpt).trimmed();
@@ -1207,6 +1244,7 @@ void CLI::warnIgnoredDeploymentFlags() const
                                                     &m_opts.csvExportOpt,
                                                     &m_opts.mdfExportOpt,
                                                     &m_opts.sessionExportOpt,
+                                                    &m_opts.sessionDbOpt,
                                                     &m_opts.consoleExportOpt,
                                                     &m_opts.actionsPanelOpt,
                                                     &m_opts.fileTransmissionOpt,
@@ -1309,7 +1347,7 @@ void CLI::applyExportToggles()
       mdf4Export.setExportEnabled(true);
     }
 
-    if (m_parser.isSet(m_opts.sessionExportOpt)) {
+    if (m_parser.isSet(m_opts.sessionExportOpt) || !m_sessionDbPath.isEmpty()) {
       static auto& sessionsExport = Sessions::Export::instance();
       sessionsExport.setExportEnabled(true);
     }

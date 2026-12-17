@@ -26,6 +26,8 @@ All sessions for a given project title live in a single `.db` file, grouped by p
 
 The workspace root is the folder set as the **Workspace Folder** in Settings. Project titles are sanitized so the filename is safe on every OS. Projects with no title fall back to `Untitled`. Sessions are separated inside the file by row, not by file.
 
+To keep one file per test instead, start Serial Studio with `--session-db <file>` (see the [Command-Line Interface](Command-Line-Interface.md#operator-runtime--export-pro)). Every session of that run goes into the file you name, whatever the project title, and the next normal start uses the project's own file again.
+
 ## What gets recorded
 
 A line like `25.3,1013` from `Serial.println` becomes two datasets, Temperature and Pressure, and each frame's values are stored with their time. "Final" values are what the dashboard shows, after any [dataset transform](Dataset-Transforms.md); "pre-transform" values are the same numbers before the transform ran. Both are stored, numeric and text.

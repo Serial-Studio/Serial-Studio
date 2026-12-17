@@ -196,6 +196,11 @@ struct CliOptions {
   QCommandLineOption csvExportOpt{"csv-export", "Enable CSV export immediately on startup (Pro)"};
   QCommandLineOption mdfExportOpt{"mdf-export", "Enable MDF4 export immediately on startup (Pro)"};
   QCommandLineOption sessionExportOpt{"session-export", "Enable historian export on startup (Pro)"};
+  QCommandLineOption sessionDbOpt{
+    "session-db",
+    "Record this run into the given session database instead of the project's own one; turns "
+    "historian export on (Pro)",
+    "file"};
   QCommandLineOption consoleExportOpt{"console-export",
                                       "Enable console log export on startup (Pro)"};
   QCommandLineOption actionsPanelOpt{"actions-panel",
@@ -397,6 +402,7 @@ private:
   [[nodiscard]] QString resolveDeploymentPath() const;
   void applyOperatorTaskbarSettings(const RuntimeOptions& options);
   void warnIgnoredDeploymentFlags() const;
+  [[nodiscard]] bool prepareSessionDb();
 #endif
 
   [[nodiscard]] bool applyDefines() const;
@@ -405,6 +411,7 @@ private:
   QCommandLineParser m_parser;
 
 #ifdef BUILD_COMMERCIAL
+  QString m_sessionDbPath;
   QString m_deploymentPath;
   QString m_launchedDeployment;
   RuntimeOptions m_packageOptions;

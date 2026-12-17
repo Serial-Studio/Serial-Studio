@@ -3401,6 +3401,17 @@ ss_add_unit_test(tst_sessions_export_worker
 )
 
 #
+# The --session-db file check: which path a launcher may name for one run's recording. Split out of
+# DatabaseManager so it links nothing but QtCore and QtSql.
+#
+ss_add_unit_test(tst_session_db_file
+  SOURCES tst_session_db_file.cpp
+          ${SS_CORE_SRC}/Storage/Sessions/SessionDbFile.cpp
+  LIBS    Qt6::Core
+          Qt6::Sql
+)
+
+#
 # Per-source export time (spec 0075 B1). The fix lives in FrameConsumerWorkerBase, shared by the CSV
 # and MDF4 workers, so the link set is the same one tst_frame_consumer uses; writing the rows needs
 # QFile and mdflib and is covered by the integration tier instead.

@@ -92,6 +92,7 @@ if(BUILD_COMMERCIAL)
     InfluxDB/LineProtocol.h
     InfluxDB/Export.h
     Sessions/BlockFingerprint.h
+    Sessions/SessionDbFile.h
     Sessions/DatabaseManager.h
     Sessions/DatabaseManager/DatabaseSchema.h
     Sessions/DatabaseManager/SessionExporter.h
@@ -114,6 +115,7 @@ if(BUILD_COMMERCIAL)
     Sessions/Verifier.h
     InfluxDB/Export.cpp
     Sessions/BlockFingerprint.cpp
+    Sessions/SessionDbFile.cpp
     Sessions/DatabaseManager.cpp
     Sessions/DatabaseManager/DatabaseSchema.cpp
     Sessions/DatabaseManager/SessionExporter.cpp

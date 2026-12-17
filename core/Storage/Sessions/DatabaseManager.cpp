@@ -433,14 +433,14 @@ QVariantMap Sessions::DatabaseManager::sessionMetadata(int sessionId) const
 }
 
 /**
- * @brief Redirects new historian databases to @p path (spec-0044 verifier child process only).
- *        Empty restores the canonical workspace location. The export worker reads this on its
- *        own thread, so the override may only change while no recording session is open: the
- *        worker enable/close handoff is what orders the access.
+ * @brief Redirects new historian databases to @p path, for the spec-0044 verifier child and for
+ *        --session-db. Empty restores the canonical workspace location. The export worker reads
+ *        this on its own thread, so the override may only change while no recording session is
+ *        open: the worker enable/close handoff is what orders the access.
  */
 void Sessions::DatabaseManager::setDbPathOverride(const QString& path)
 {
-  // code-verify off: the only caller overrides the path after the pinned order built Export
+  // code-verify off: both callers override the path after the pinned order built Export
   SS_ASSERT_LOG(!Sessions::Export::instance().isOpen());
   // code-verify on
   s_dbPathOverride = path;
