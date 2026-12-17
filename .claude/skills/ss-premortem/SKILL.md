@@ -69,7 +69,7 @@ every edit.
 > steps from the changed line to the visible failure, each step with a `file:line` you read.
 > If a step is a guess you could not trace, mark that step `UNTRACED`. Commit to the single
 > most likely failure; a list of possible concerns is not an answer. Do not edit or write any
-> file. Report under 400 words.
+> file. Report only the artifact and its `Mechanism`.
 
 **Lens 1, the incident report.** Six months from now a user files a bug against this change.
 Write the report: their hardware and project, the data they were receiving, what they saw, and
@@ -96,7 +96,7 @@ you think the bug is, turns three independent samples into one.
 > not evidence. Return one verdict per prediction: `REFUTED` with the `file:line` that blocks
 > it, `STANDS` with the step you tried hardest to break, or `UNDECIDED` with what you could not
 > read. Any mechanism with an `UNTRACED` step is `REFUTED` unless you can trace that step
-> yourself. Do not edit or write any file. Report under 500 words.
+> yourself. Keep each verdict to its evidence. Do not edit or write any file.
 
 ## Output format
 

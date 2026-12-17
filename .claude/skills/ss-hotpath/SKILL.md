@@ -88,11 +88,11 @@ block. Never per-sample across a thread boundary.
   `SS_ASSERT` and its release recovery. The `hotpath-assert-scope` lint pins the macro to
   the hotpath TUs.
 
-## Block publication, time rings & kernels — the newest invariants
+## Block publication, time rings & kernels
 
-- **One publication payload, one ingestion path (spec 0055).** Nothing publishes a
-  `TimestampedFrame` any more: `FrameBuilder` stages parsed rows into a pooled
-  `DataModel::DataBlock` and flushes on the display tick or a sample cap. Two caps, not one --
+- **One publication payload, one ingestion path (spec 0055).** The only payload is the
+  `DataModel::DataBlock`: `FrameBuilder` stages parsed rows into a pooled
+  block and flushes on the display tick or a sample cap. Two caps, not one --
   `kFrameBlockSampleCap` (64) because frame-lane columns carry a display string per sample,
   `kStreamBlockSampleCap` (4096) for the numeric-only dense lane. Dense sources (Audio, or
   `streamLane` on) do all per-sample work on their own `IO::StreamWorker` thread but emit
@@ -117,7 +117,8 @@ block. Never per-sample across a thread boundary.
 ## Measure, don't guess
 
 The documented "256 kHz data rate" is a CI gate, not a slogan. To check throughput after a
-change, build the app and run the in-process end-to-end benchmark:
+change, run the in-process end-to-end benchmark against a binary the maintainer has already
+built from that change. You never build it: with no current binary, hand over the command.
 
 ```
 serial-studio-pro --headless --benchmark-hotpath --min-fps 256000

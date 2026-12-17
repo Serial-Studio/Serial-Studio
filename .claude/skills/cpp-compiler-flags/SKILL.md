@@ -117,8 +117,7 @@ checking each.
 
 ## Output expectations
 
-Follow CLAUDE.md's handoff rules: one-line statement of intent before a non-trivial change,
-a one/two-sentence summary when you stop, no new doc files unless asked. Propose targeted
+Follow CLAUDE.md's handoff rules; no new doc files unless asked. Propose targeted
 `Edit`s to the cmake modules -- do not rewrite a whole module. If a change could shift hotpath
 throughput, say so and point the developer at `--benchmark-hotpath` ([[ss-hotpath]]); you do
 not run it. For style/structure on any C++ you touch alongside, defer to [[ss-verify]].

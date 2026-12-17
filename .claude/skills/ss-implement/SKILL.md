@@ -38,9 +38,10 @@ Show the task titles in chat in one short list and start; do not wait for approv
 
 ## Per-task loop
 
-1. **Read before writing.** Read the target files in full this session — hotpath files
-   (`FrameBuilder`, `CircularBuffer`, `FrameReader`, `Dashboard`) and existing signal/slot
-   wiring are mandatory full reads (CLAUDE.md). Invoke **`ss-hotpath`** on any hotpath task,
+1. **Read before writing.** Read hotpath files (`FrameBuilder`, `CircularBuffer`,
+   `FrameReader`, `Dashboard`) and existing signal/slot wiring in full this session; in any
+   other file, read every slice you will edit and what it calls. A whole-file read over 800
+   lines is refused outside the hotpath (CLAUDE.md). Invoke **`ss-hotpath`** on any hotpath task,
    **`ss-cpp-modern`** when shaping non-trivial new C++.
 2. **Name the binding invariants** before the first `Edit`: restate in chat, in your own
    words, the invariant(s) the task's Does line carries (plus any the read surfaced). A

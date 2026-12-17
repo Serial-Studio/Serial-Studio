@@ -103,8 +103,7 @@ mutex-guarded (THR-5). The JS watchdog's interrupt flag is the canonical atomic-
 
 ## Output expectations
 
-When you implement, follow CLAUDE.md's handoff rules: one-line statement of intent before
-non-trivial work, a one/two-sentence summary of what changed when you stop, no doc files unless
+When you implement, follow CLAUDE.md's handoff rules; no doc files unless
 asked. Provide the header + implementation edits; mention CMake list additions in chat if a new
 translation unit is needed (the developer wires and builds it). Do not paste whole-file
 rewrites — targeted edits only.

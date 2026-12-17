@@ -155,8 +155,8 @@ Each rule has a short ID for cross-referencing in review reports. Repo-specific 
 
 - **THR-1**: Never write `QObject` members from `QtConcurrent::run()` without sync.
 - **THR-2**: Never emit a signal from a worker with `Qt::DirectConnection` to a main-thread
-  receiver. (Serial Studio hotpath inverts this *within* the main thread — see
-  `serial-studio-rules.md`.)
+  receiver. (Serial Studio's in-pipeline hops do use `DirectConnection`, because both ends run
+  on `IO::PipelineHost`'s processing thread; see `serial-studio-rules.md`.)
 - **THR-3**: Never mutate a `QAbstractItemModel` from a background thread.
 - **THR-4**: Protect a shared container consistently across all code paths.
 - **THR-5**: `std::atomic` or mutex for shared counters across threads.

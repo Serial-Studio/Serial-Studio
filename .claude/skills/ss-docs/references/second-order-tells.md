@@ -27,10 +27,10 @@ Report each hit with file:line and a quoted example. Thresholds are per page unl
 
 3. **Uniform section shape.** Every H2 section lands at the same length with the same
    internal structure (paragraph, table, list — repeat). Real reference sections vary: UART
-   needs a page, Process I/O needs a paragraph. Flag when 4+ consecutive sections share
-   length within ±20% and identical element order.
+   needs a page, Process I/O needs a paragraph. Flag when several consecutive sections share
+   roughly the same length and the same element order.
 
-4. **Symmetric list bloat.** Every bullet in a list is the same length (word-count SD < 5)
+4. **Symmetric list bloat.** Every bullet in a list is about the same length
    with the same syntactic skeleton. Real lists vary; some items need three words, one needs
    two sentences. Also flag the bold-lead-in monotony variant: every bullet opening
    `**Term:** explanation` down an entire page.
@@ -40,15 +40,14 @@ Report each hit with file:line and a quoted example. Thresholds are per page unl
    genuinely parallel items; everything else is prose.
 
 6. **Three-clause sentence rhythm.** Most sentences shaped `[clause], [clause], [clause].`
-   in a row — the metronomic cadence. Flag when more than half the sentences in any 200-word
-   window match.
+   in a row — the metronomic cadence. Flag a stretch where most sentences match.
 
 7. **Triad tic.** Qualities always arriving in threes ("fast, reliable, and flexible").
    Flag 3+ triads per page.
 
 8. **Capsule transitions.** Paragraphs or sections opening with a bare transition word:
    "First," "Next," "Additionally," "Crucially," "Furthermore,". Real prose buries
-   transitions inside sentences. Flag when more than a third of paragraph openers do this.
+   transitions inside sentences. Flag when it is the page's habitual opener.
 
 9. **"Here's" openers.** "Here's how...", "Here's what...". Once is fine; three per page is
    a fingerprint.
@@ -64,11 +63,10 @@ Report each hit with file:line and a quoted example. Thresholds are per page unl
     model telegraphing a summary. Cut the opener; let the sentence stand.
 
 13. **Opening-word repetition.** The same first word starting a large share of sentences
-    (usually "The", "You", "This"). Flag when the top three first-words cover more than a
-    quarter of all sentence openings on the page.
+    (usually "The", "You", "This"). Flag when the same few words open sentence after sentence.
 
-14. **Sentence-length flatness.** Sentences within a paragraph all nearly the same length
-    (SD < 4 words). Technical prose still breathes: a short declarative after a long
+14. **Sentence-length flatness.** Sentences within a paragraph all nearly the same length.
+    Technical prose still breathes: a short declarative after a long
     qualified one.
 
 15. **Announced structure.** A page or section that lists what it is about to cover before
@@ -96,8 +94,9 @@ is correct.
 ## Running the pass
 
 - Read the whole page first; the tells are page-level patterns, not line-level phrases.
-- Prefer counting to impressions for the threshold-based tells (2, 3, 4, 6, 13, 14); quote
-  one representative example per tell rather than every hit.
+- Judge the rhythm tells (3, 4, 6, 8, 13, 14) by reading the page, not by counting words; a
+  threshold worth measuring belongs in `documentation-verify.py`. Quote one representative
+  example per tell rather than every hit.
 - When fixing, fix the structure, not the words — rewriting a hedge as a different hedge or
   re-shuffling a symmetric list keeps the tell. State what the code actually does, vary the
   shape, or delete.
@@ -112,5 +111,5 @@ is correct.
 | 1 | Hedge stacking | 3 | "typically may need..." (Drivers-Foo.md:42) |
 | ... | ... | ... | ... |
 
-Verdict: PASS / FAIL (fail on any hit for tells 1, 2, 10, 12, 15, 16; thresholds otherwise)
+Verdict: PASS / FAIL (fail on any hit for tells 1, 2, 10, 12, 15, 16; judgment otherwise)
 ```

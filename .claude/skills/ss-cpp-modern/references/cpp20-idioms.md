@@ -41,10 +41,10 @@ semantics matter.
 class FileHandle
 {
 public:
-  explicit FileHandle(const QString &path)
+  explicit FileHandle(const QString& path)
     : m_handle(std::fopen(path.toLocal8Bit().constData(), "rb"))
   {
-    Q_ASSERT(!path.isEmpty());
+    SS_ASSERT(!path.isEmpty(), return);
   }
 
   ~FileHandle()
@@ -53,18 +53,18 @@ public:
       std::fclose(m_handle);
   }
 
-  FileHandle(const FileHandle &) = delete;
-  FileHandle &operator=(const FileHandle &) = delete;
+  FileHandle(const FileHandle&) = delete;
+  FileHandle& operator=(const FileHandle&) = delete;
 
-  FileHandle(FileHandle &&other) noexcept
+  FileHandle(FileHandle&& other) noexcept
     : m_handle(std::exchange(other.m_handle, nullptr))
   {
   }
 
-  [[nodiscard]] std::FILE *get() const noexcept { return m_handle; }
+  [[nodiscard]] std::FILE* get() const noexcept { return m_handle; }
 
 private:
-  std::FILE *m_handle;
+  std::FILE* m_handle;
 };
 ```
 
@@ -97,9 +97,9 @@ public:
   {
   }
 
-  Buffer(Buffer &&other) noexcept { swap(other); }
+  Buffer(Buffer&& other) noexcept : m_size(0) { swap(other); }
 
-  Buffer &operator=(Buffer &&other) noexcept
+  Buffer& operator=(Buffer&& other) noexcept
   {
     if (this != &other)
       Buffer(std::move(other)).swap(*this);
@@ -107,14 +107,14 @@ public:
     return *this;
   }
 
-  void swap(Buffer &other) noexcept
+  void swap(Buffer& other) noexcept
   {
     std::swap(m_size, other.m_size);
     std::swap(m_data, other.m_data);
   }
 
 private:
-  std::size_t m_size = 0;
+  std::size_t m_size;
   std::unique_ptr<std::byte[]> m_data;
 };
 ```

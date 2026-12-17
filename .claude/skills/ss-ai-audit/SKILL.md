@@ -54,7 +54,7 @@ corpus sweep, 2026-07 skills audit), so treat drift as expected, not exceptional
 ## Known drift magnets (check these first)
 
 - **Moved implementations** — TU splits and renames leave docs pointing at the old file
-  (e.g. `ProjectEditor.cpp` → `Project/ProjectEditorShared.h` + `ProjectEditorForms.cpp`).
+  (e.g. `ProjectEditor.cpp`, now one of the `Editor*.cpp` units in `core/Ui/ProjectEditor/`).
 - **CI workflow names** — jobs get consolidated/renamed (`test.yml`/`deploy.yml` → `ci.yml`).
 <!-- claim-verify off -->
 - **Interface vs concrete attribution** — a method documented on the interface that only the

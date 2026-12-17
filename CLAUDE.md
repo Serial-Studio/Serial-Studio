@@ -19,9 +19,11 @@
   files. When asked: ONE commit per change (spec, code, tests, docs together),
   `git commit -m ... -- <your paths>` with the `Co-Authored-By` trailer, `git add` only for new
   files, never `-a`. Never push unasked.
-- **No preamble, no trailing summary** — except a one-line statement of
-  intent before non-trivial work, and one or two sentences naming what
-  changed (and what's next) when you stop. Skip both on trivial edits.
+- **Open with intent, close with the outcome.** Before non-trivial work, say in one line what
+  you are about to do. When you stop, say what changed, the rule the diff most risks breaking
+  with the evidence that it holds (J-Space, "Counterfactual check"), and what's next, in words
+  that stand on their own for someone who did not watch the tool calls. No preamble and no
+  replay of the steps. Skip both on trivial edits.
   (The Context Canary line below is exempt — it is mandatory on every response.)
 - **Plain register.** No praise, no softened findings; say "I don't know" with the check that
   would settle it, and mark a claim checked or unchecked.
@@ -252,8 +254,8 @@ Full contract, including the ctor-edge proof and the licensing consumer inventor
   `activatedChanged`.** The licensing block is the FIRST thing `instantiateCoreModules()` builds
   after Translator (spec 0042). `activatedChanged` fires only on real token-validity transitions.
   Anything baking `SerialStudio::activated()` into derived state at load time still needs a
-  `Polar::activatedChanged` hook, or late/async activation ships fallback widgets
-  (2026-07-09: Plot3D degraded to MultiPlot).
+  `Polar::activatedChanged` hook, or late/async activation ships fallback widgets (Plot3D
+  degrades to MultiPlot).
 
 ## Subsystem Contracts — Read Before Touching
 
@@ -308,7 +310,8 @@ rules. Full spec and the NASA Power of Ten live in
 - **Safety-critical (NASA Power of Ten)** — hotpath violations are blockers: no alloc/Frame-copy
   on the dashboard path; fixed loop bounds; assertion density ≥2/function; `[[nodiscard]]` + return
   checks at every system boundary; zero warnings; no `reinterpret_cast`/`dynamic_cast` on the
-  hotpath; SPDX header per file (first-party is `GPL-3.0-or-later`; `reuse lint` gates CI).
+  hotpath; SPDX header per file (`GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial`, or
+  `LicenseRef-SerialStudio-Commercial` alone on Pro-only files; `reuse lint` gates CI).
 - **Assertions are `SS_ASSERT(cond, action)`** (`core/Core/SSAssert.h`), not `Q_ASSERT`: the
   condition evaluates in **every** build; the action is one side-effect-complete statement, never
   `continue`/`break`. On per-frame/per-cell kernels use `SS_ASSERT_HOTPATH(cond)`.

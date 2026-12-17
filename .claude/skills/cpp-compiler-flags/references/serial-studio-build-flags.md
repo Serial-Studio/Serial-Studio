@@ -197,8 +197,8 @@ link:    -fsanitize=address -fsanitize=undefined
 compile: -fsanitize=thread -g -fno-omit-frame-pointer -O1
 link:    -fsanitize=thread
 ```
-TSan exists to prove the lock-free hotpath (driver thread -> main via SPSC `CircularBuffer`,
-`Qt::DirectConnection` across threads) holds under load -- it is the only tool that can. See
+TSan exists to prove the lock-free hotpath (driver thread -> `IO::PipelineHost`'s processing
+thread via the SPSC `CircularBuffer`) holds under load -- it is the only tool that can. See
 [[ss-hotpath]] for what it's guarding.
 
 ## MiMalloc.cmake

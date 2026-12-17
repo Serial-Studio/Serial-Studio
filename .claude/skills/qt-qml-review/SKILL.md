@@ -155,7 +155,7 @@ boundary.
   Do NOT flag `Cpp_*` context objects — that is the repo's established exposure mechanism
   (`serial-studio-qml-rules.md`).
 
-**Ref**: `qt-qml-review-checklist.md` § 5 (Loader), § 8 (Images), § 13 (C++ Integration) —
+**Ref**: `qt-qml-review-checklist.md` § 5 (Loader), § 8 (Images), § 14 (C++ Integration);
 § 14's "no context properties" rule is superseded.
 
 ---
@@ -229,8 +229,8 @@ Weight findings in per-tick or per-frame code higher.
 **Check for** (Serial Studio — from `serial-studio-qml-rules.md`):
 - A hardcoded `qrc:/icons/...` path (icons resolve via the icon registry only), or a
   hand-written `Menu` in the Project Editor (registry-driven menus only).
-- An unconditional per-tick `grab()` on an embedded surface (the 2026-08-17 editor
-  incident: 13% of the GUI thread).
+- An unconditional per-tick `grab()` on an embedded surface (one editor doing this cost 13% of
+  the GUI thread).
 - A **new** Canvas repainting at interactive rates outside the established dashboard-widget
   pattern; never propose rewriting the existing dashboard Canvas widgets.
 - Hardcoded colors/fonts bypassing `Cpp_ThemeManager`/`Cpp_Misc_CommonFonts` (check
@@ -238,7 +238,7 @@ Weight findings in per-tick or per-frame code higher.
 - QML wiring that would receive per-frame C++ signals (GUI traffic is chunk/command/tick
   rate only).
 
-**Ref**: `qt-qml-review-checklist.md` § 9-12; `serial-studio-qml-rules.md` § Icons,
+**Ref**: `qt-qml-review-checklist.md` § 9-13; `serial-studio-qml-rules.md` § Icons,
 § Render cadence, § Dashboard widgets.
 
 ---
