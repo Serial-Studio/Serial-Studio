@@ -17,50 +17,23 @@ never inside a bulk package.
 
 <!-- claim-verify off -->
 
-## 1. Verify the uncommitted audit edits
+## 1. Verify the audit's own edits
 
-The working tree holds 45 changed files (44 modified, 1 new) from this audit, uncommitted. The
-C++ edits were not compiled, because there was no compile database under `build/`. Before
-committing:
+The edits landed in `6ac07d69f` and its neighbours. CI run 49861747619 (2026-12-16) compiled them and
+passed their unit, path-policy, report and firmware tests. Left to do by hand:
 
-- [ ] Run `scripts/syntax-check.py` on `core/Api/API/PathPolicy.cpp`,
-  `core/Devices/IO/Drivers/BluetoothLE.cpp`, `core/Devices/IO/Drivers/CANBus/SlcanBackend.cpp`,
-  `core/Storage/Sessions/ReportData.cpp`, `core/Ui/UI/Widgets/FFTPlot.cpp`, `core/Core/Checksum.cpp`
-  and `app/tests/tst_serial_can_backend.cpp`, then the pinned clang-format and `code-verify.py
-  --check` on the same files.
-- [ ] Build, then `ctest -R "tst_serial_can_backend|tst_checksums|tst_checksum_api"` (PROTO-03 adds
-  `slcanRejectsANonHexPayload`) and `--benchmark-hotpath`. None of the edited files is on the
-  hotpath.
-- [ ] API-01 changes behaviour on a security surface (`PathPolicy.cpp`). `isPathAllowed()` now
-  judges a `file:` URL by its `QUrl::toLocalFile()` path, the same conversion
-  `OpcUaCertificateStore::localPath` applies, instead of resolving the URL text against the working
-  directory. Failure modes: a `file:` URL inside an allowed root is still accepted; one outside is
-  now refused with `PATH_NOT_ALLOWED`; a malformed `file:` URL whose local path is empty is refused;
-  non-URL paths are unchanged. Run `pytest tests/security/test_path_policy_all_commands.py -v`
-  against a running app, which includes the new `test_outside_file_urls_are_refused`.
-- [ ] DSP-05: `pytest tests/scripts/test_report_stddev_sql.py` (new; passes on the edited SQL, fails
-  on the old). The readings-table query now takes two bound session ids, and block-backed sessions
-  are unchanged.
 - [ ] PROTO-04: on a BLE device with an indicate-only characteristic, check that data arrives. A
   characteristic with both Notify and Indicate still gets the notification CCCD.
-- [ ] Workflows (BS-10..13): a CI run on master, then a firmware publish dry run. The changes are
-  top-level `permissions: contents: read`, `persist-credentials: false` on every checkout,
-  `SERIAL_STUDIO_LICENSE_KEY` mapped explicitly instead of `secrets: inherit`, and
-  `ARDUINO_MIRROR_TOKEN` scoped to the two steps that use it.
-- [ ] Firmware (FW-03/04/09): the golden tests pass for Python, C and Arduino (C and Arduino host
-  builds under ASan/UBSan). `SS_INPUT_BYTES` defaults to 72 instead of 48, which adds 24 bytes of
-  RAM on AVR. Compile `examples/MPU6050/*.ino`, `MPU6050_Declared.ino` and
-  `AcknowledgedCommands.ino` for an Uno (CI compiles only `Minimal`).
-- [ ] Examples (FW-05/06/07): MPU6050 gyro values are now converted rad/s to deg/s (`RAD_TO_DEG`).
-  The RC Plane Simulator sends attitude angles in columns 1-3; it used to send rates. Open the
-  `.ssproj` and run the simulator once to confirm the gyroscope widget follows the attitude.
-- [ ] Docs: run `documentation-verify.py`, `term-verify.py` and `claim-verify.py`. The help search
-  index needs a rebuild for the edited `doc/help` pages (DOC-01..04, 06, 07, 10..12, 16; DSP-06;
-  PROTO-09).
+- [ ] Workflows (BS-10..13): a firmware publish dry run. The publish job has been skipped so far.
+- [ ] Firmware (FW-03/04/09): compile `examples/MPU6050/*.ino`, `MPU6050_Declared.ino` and
+  `AcknowledgedCommands.ino` for an Uno (CI compiles only `Minimal`). `SS_INPUT_BYTES` now defaults
+  to 72, which adds 24 bytes of RAM on AVR.
+- [ ] Examples (FW-05/06/07): open the RC Plane Simulator project and run the simulator once, to
+  confirm the gyroscope widget follows the attitude. It used to send rates in columns 1-3.
 
 ## 2. High
 
-- [ ] **BS-01** (Build & supply, confidence high). Replace lib/mbedtls with the upstream
+- [ ] **BS-01** (**spec 0136 R14**, Build & supply, confidence high). Replace lib/mbedtls with the upstream
   mbedtls-3.6.8 release tree, keeping the repo's existing CMake integration in lib/CMakeLists.txt
   (the _ss_mbed_target -w loop) unchanged, then set lib/VERSIONS.json mbedtls version/ref to
   3.6.8/v3.6.8. Verify that lib/mbedtls/CMakeLists.txt reports VERSION 3.6.8 and that the OPC UA
@@ -70,7 +43,7 @@ committing:
   Standard: OWASP ASVS v4 V14.2.1 (components up to date); OpenSSF Scorecard 'Vulnerabilities'; Mbed
   TLS 3.6 LTS security advisories (2026-11-16)
 
-- [ ] **BS-03** (Build & supply, confidence medium). In lib/CMakeLists.txt update the expat
+- [ ] **BS-03** (**spec 0136 R14**, Build & supply, confidence medium). In lib/CMakeLists.txt update the expat
   FetchContent_Declare GIT_TAG (line 296) to the full commit SHA of tag R_2_11_0 with a '# R_2_11_0'
   comment, and add target_compile_options(expat PRIVATE -fno-strict-aliasing) for non-MSVC
   compilers. Configure a macOS or Windows build with USE_SYSTEM_EXPAT=OFF and confirm that the expat
@@ -89,7 +62,7 @@ committing:
   Standard: SLSA v1.0 Build L2/L3 (verified dependencies); OpenSSF Scorecard 'Pinned-Dependencies';
   GitHub 'Security hardening for GitHub Actions' (untrusted inputs)
 
-- [ ] **DOC-02** (Documentation, confidence high). In
+- [ ] **DOC-02** (**spec 0136 R12**, Documentation, confidence high). In
   core/Pipeline/DataModel/Importers/ModbusMapImporter.cpp buildOutputGroup(), skip entries whose
   block.registerType is 2 (Coils) or 3 (Discrete Inputs). Report the skipped count in the import
   summary, and add a unit test in app/tests asserting that a CSV with a writable coil row produces
@@ -99,7 +72,7 @@ committing:
   Standard: Modbus Application Protocol Specification V1.1b3 §6.5 (FC05 Write Single Coil,
   0xFF00/0x0000) vs §6.6 (FC06 Write Single Register) ; IEC 82079-1:2019 §5.11
 
-- [ ] **PROTO-01** (Protocols, confidence medium). In core/Devices/IO/Drivers/MQTT.cpp (and MQTT.h)
+- [ ] **PROTO-01** (**spec 0136 R13**, Protocols, confidence medium). In core/Devices/IO/Drivers/MQTT.cpp (and MQTT.h)
   and core/Storage/MQTT/BrokerOptions.cpp/.h, replace the QMap<QString,
   PeerVerifyMode/SslProtocol/ProtocolVersion> tables keyed by tr() labels with fixed-order lists.
   Keep the combo index as position in that fixed list, so index N always means the same enum
@@ -189,7 +162,7 @@ committing:
   Standard: SLSA v1.0 Build L2 (provenance); OpenSSF Scorecard 'Signed-Releases'; Microsoft
   Authenticode guidance
 
-- [ ] **BS-07** (Build & supply, confidence high). In lib/libplctag/CMakeLists.txt set
+- [ ] **BS-07** (**spec 0136 R14**, Build & supply, confidence high). In lib/libplctag/CMakeLists.txt set
   SS_LIBPLCTAG_GIT_TAG to the full 40-hex commit SHA of the chosen libplctag release (minimum
   v2.6.4, preferably latest 2.7.x) with a trailing '# vX.Y.Z' comment, and update
   SS_LIBPLCTAG_VERSION and the lib/VERSIONS.json libplctag version/ref. Reconfigure with
@@ -385,13 +358,6 @@ committing:
   flags, run `checksec --file build/app/serial-studio*` (PIE, Full RELRO, Canary, FORTIFY), and
   confirm that the hotpath benchmark gate still passes.
   Standard: OpenSSF Compiler Options Hardening Guide for C and C++ (2024/2025 edition)
-
-- [ ] **BS-17** (Build & supply, confidence high). Split the disabled step at
-  .github/workflows/ci.yml:1829 into three steps (msiexec /i with /l*v log and a timeout-minutes of
-  5; the installed exe --headless --selftest-suite qml with output redirected; msiexec /x), remove
-  `if: false`, and upload install.log and the selftest output on failure. Validate with actionlint
-  and one windows-latest run.
-  Standard: SLSA v1.0 (build integrity of published artifacts); actionlint [if-cond]
 
 - [ ] **BS-18** (Build & supply, confidence medium). In .github/workflows/ci.yml replace `runs-on:
   macos-latest` (3x), `windows-latest` and `ubuntu-latest` with explicit labels matching the images

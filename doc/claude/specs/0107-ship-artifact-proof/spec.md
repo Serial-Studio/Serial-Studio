@@ -1,7 +1,7 @@
 ---
 spec: 0107-ship-artifact-proof
 title: Ship-artifact proof
-status: in-progress  # approved 2026-10-30; plan and tasks approved 2026-10-30
+status: done         # closed 2026-12-17, AC5 and AC7 unmet by decision
 approved: 2026-10-30 # ship the self-test flags on every leg; install Rosetta when missing
 created: 2026-10-30
 author: Alex Spataru
@@ -9,6 +9,11 @@ umbrella: 0104       # child C1 of the consolidation quarter; moves the `ship` d
 ---
 
 # Spec 0107 — Ship-Artifact Proof
+
+> **Closed 2026-12-17.** The work is on master. Both gaps stay as they are (maintainer decision):
+> the Windows installer proof has been off since 2026-11-13, so AC7's count is three legs of four,
+> and the macOS proof took 367 s against a 300 s budget, so AC5 is not met. Neither moves to
+> another spec.
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until

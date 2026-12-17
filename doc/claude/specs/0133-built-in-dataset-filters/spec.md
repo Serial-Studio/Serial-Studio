@@ -1,12 +1,16 @@
 ---
 spec: 0133-built-in-dataset-filters
 title: Built-in dataset filters
-status: in-progress  # approved by the maintainer 2026-12-12, with R11 as amended that day
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-12-12
 author: Alex Spataru
 ---
 
 # Spec 0133 — Built-in dataset filters
+
+> **Closed 2026-12-17.** The work is on master, but AC2, AC5, AC8, AC9, AC11 were never fully
+> confirmed. They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md). AC1,
+> AC3, AC4, AC6, AC7, AC10 were ticked from CI run 49861747619 (`5db1fe938`).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start
@@ -109,25 +113,25 @@ and a filter has to merge both into one script.
 
 ## Acceptance Criteria
 
-- [ ] **AC1** (R1, R12) — Integration test: set a filter on a dataset over the API, save,
+- [x] **AC1** (R1, R12) — Integration test: set a filter on a dataset over the API, save,
   reload, and read it back; a project with no filter saves identically to the same project
   saved by the current release.
 - [ ] **AC2** (R2, R3, R6) — Unit test per filter against reference vectors computed
   independently (SciPy for the Butterworth, notch, median and Savitzky-Golay filters; closed
   forms for the rest), on a step, an impulse and a two-tone sine. The same vectors run through
   the frame path and the stream path and agree to 1e-9.
-- [ ] **AC3** (R3) — Unit test: a 10 Hz low-pass attenuates a 100 Hz tone as its design
+- [x] **AC3** (R3) — Unit test: a 10 Hz low-pass attenuates a 100 Hz tone as its design
   predicts (within 0.05 dB) at 1 kHz and at 48 kHz sample rates, and the two agree within
   1 dB. (Amended 2026-12-12 during T7: the draft said 0.1 dB between the rates, which no
   bilinear design can meet; frequency warping alone is 0.58 dB at 1 kHz.)
-- [ ] **AC4** (R4) — Unit test: every filter builds with its defaults at 1 kHz; each documented
+- [x] **AC4** (R4) — Unit test: every filter builds with its defaults at 1 kHz; each documented
   invalid combination is refused with a non-empty message.
 - [ ] **AC5** (R5) — Unit test: every catalog entry has a help page in the resources. The
   maintainer reads three pages in the running app in a light and a dark theme.
-- [ ] **AC6** (R7) — Unit test: fed timestamps at 500 Hz with 1 ms jitter the measured rate is
+- [x] **AC6** (R7) — Unit test: fed timestamps at 500 Hz with 1 ms jitter the measured rate is
   within 2 % after one second; a jump to 1 kHz re-tunes within two seconds; before the first
   measurement output equals input.
-- [ ] **AC7** (R8) — Unit test: a NaN between two samples leaves the output sequence identical
+- [x] **AC7** (R8) — Unit test: a NaN between two samples leaves the output sequence identical
   to the sequence without it; reset returns the filter to its initial state.
 - [ ] **AC8** (R9, R10) — `--benchmark-hotpath`: the nine existing gates pass unchanged; a new
   gated row `native(numeric)+filters` reads at least 256 kHz and 0 allocations per frame in the
@@ -138,7 +142,7 @@ and a filter has to merge both into one script.
   without a licence and with the trial off, Apply in the filter dialog opens the Pro prompt
   and changes nothing, and Connect on a project with a filter is refused with a message that
   counts the filters.
-- [ ] **AC10** (R13) — Integration test: list, schema, set and get commands; an unknown filter
+- [x] **AC10** (R13) — Integration test: list, schema, set and get commands; an unknown filter
   identifier and an out-of-range parameter are both refused.
 - [ ] **AC11** (R14, R15) — Maintainer check: the overview shows the block and opens the
   dialog; a hand-edited project with an unknown filter identifier shows one Problem Center

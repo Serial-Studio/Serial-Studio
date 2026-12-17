@@ -1,13 +1,17 @@
 ---
 spec: 0108-dataset-formats-and-labels
 title: Dataset Value Formats and Labels
-status: in-progress  # approved 2026-11-02: scale and offset free, integer label keys, number when unlisted
+status: done         # closed 2026-12-17, open checks in spec 0136
 approved: 2026-11-02
 created: 2026-11-02
 author: Alex Spataru
 ---
 
 # Spec 0108 — Dataset Value Formats and Labels
+
+> **Closed 2026-12-17.** The work is on master, but AC4, AC5, AC6, AC7 were never fully confirmed.
+> They move to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md). AC2 was ticked
+> from CI run 49861747619 (`5db1fe938`).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until
@@ -114,7 +118,7 @@ only show it by moving that meaning into a second program.
 
 - [x] **AC1** — A unit test decodes fixed-point and bit-field cases bit-exactly, including
   signed widths, the full-width field and the top bit, and refuses an out-of-range declaration.
-- [ ] **AC2** — An integration test over the API loads a project with a labelled dataset and
+- [x] **AC2** — An integration test over the API loads a project with a labelled dataset and
   reads back the numeric value and the label text for a known frame; the plot's curve list
   still includes the dataset.
 - [x] **AC3** — An integration test saves and reloads a project using every format and compares

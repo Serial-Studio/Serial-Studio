@@ -1,7 +1,7 @@
 ---
 spec: 0111-device-declaration-library
 title: Device Declarations and the Firmware Library
-status: in-progress  # approved 2026-11-02: main repo + CI publish, MIT, Quick Plot-only request, full scope incl. binary; amended 2026-11-03 (plan amendments 1-9)
+status: done         # closed 2026-12-17, open checks in spec 0136
 approved: 2026-11-02
 amended: 2026-11-03
 created: 2026-11-02
@@ -9,6 +9,9 @@ author: Alex Spataru
 ---
 
 # Spec 0111 — Device Declarations and the Firmware Library
+
+> **Closed 2026-12-17.** The work is on master, but AC4, AC5, AC6, AC8 were never fully confirmed.
+> They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until

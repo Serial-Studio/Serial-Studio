@@ -1,12 +1,17 @@
 ---
 spec: 0127-bench-tools
 title: "Bench tools: bus monitor, console automation, VOFA+ input and plot lanes"
-status: draft  # draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-21
 author: Alex Spataru
 ---
 
 # Spec 0127 — Bench tools: bus monitor, console automation, VOFA+ input and plot lanes
+
+> **Closed 2026-12-17.** The work is on master, but AC4, AC9, AC13, AC14, AC15 were never fully
+> confirmed. They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md). AC1,
+> AC2, AC3, AC5, AC6, AC7, AC8, AC10, AC11, AC12 were ticked from CI run 49861747619
+> (`5db1fe938`). The status was still `draft` although the work shipped in 4.2.3.
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start
@@ -161,36 +166,36 @@ the console and Quick Plot before they ever build a project.
 
 ## Acceptance Criteria
 
-- [ ] **AC1** (R1-R3) — Unit test: a list of three enabled pins and one disabled pin, delays 0,
+- [x] **AC1** (R1-R3) — Unit test: a list of three enabled pins and one disabled pin, delays 0,
       50 and 100 ms, sends exactly three payloads in order with each pin's own settings; loop
       mode sends the fourth payload as the first again; closing the link stops it.
-- [ ] **AC2** (R4-R6) — Unit test over a rule table: each match mode against matching and
+- [x] **AC2** (R4-R6) — Unit test over a rule table: each match mode against matching and
       non-matching messages, text and hex; two matching rules send two replies; a pattern with
       `??` and `|` matches as the Connection Sequence does; a regular expression matches
       mid-line, is refused on a hex rule, and an invalid one cannot be stored.
-- [ ] **AC3** (R3, R7) — Unit test: armed state is false after construction with stored rules;
+- [x] **AC3** (R3, R7) — Unit test: armed state is false after construction with stored rules;
       closing the link disarms; 51 replies in one second disarm and emit one console note; in a
       sealed session neither auto-reply nor a list run can be started.
 - [ ] **AC4** (R8-R9) — Unit test on the terminal buffer: an enabled rule colours every
       occurrence in appended text and leaves the stored characters unchanged; a disabled rule
       colours nothing; ANSI-coloured text takes the rule's colours.
-- [ ] **AC5** (R12-R13) — Unit test replaying the premise-check trace (20,000 exchanges, eight
+- [x] **AC5** (R12-R13) — Unit test replaying the premise-check trace (20,000 exchanges, eight
       function codes, random chunk sizes of 1 to 64 bytes): every valid frame framed, every role
       correct, every dropped response, corrupt response and exception flagged on the right row.
-- [ ] **AC6** (R13) — Unit test, one case per diagnosis in R13, including the 8-byte coil
+- [x] **AC6** (R13) — Unit test, one case per diagnosis in R13, including the 8-byte coil
       response that has the same length as its request.
-- [ ] **AC7** (R14) — Unit test: a request followed by silence is flagged after the timeout with
+- [x] **AC7** (R14) — Unit test: a request followed by silence is flagged after the timeout with
       no further bytes fed.
-- [ ] **AC8** (R11, R15-R17) — Unit test of the message store: gap splitting, the 5000-message
+- [x] **AC8** (R11, R15-R17) — Unit test of the message store: gap splitting, the 5000-message
       cap, counters that survive trimming, pause, clear, and no ingestion with no viewer.
 - [ ] **AC9** (R10, R16) — Maintainer observation in a Pro build against a USB-RS485 adapter on a
       live master and slave: table and timeline agree, unplugging the slave shows no-response
       rows in red, and the panel is absent in a GPL build.
-- [ ] **AC10** (R18) — Unit test: 1, 3 and 64 floats, with and without the end marker, a NaN
+- [x] **AC10** (R18) — Unit test: 1, 3 and 64 floats, with and without the end marker, a NaN
       payload, and a frame whose length is not a multiple of four (no values, no failure).
-- [ ] **AC11** (R19) — Three FireWater streams added to the existing Quick Plot corpus and
+- [x] **AC11** (R19) — Three FireWater streams added to the existing Quick Plot corpus and
       round-trip tests: channel count, values, and saved project equals live parse.
-- [ ] **AC12** (R20-R21) — Unit test: every type at byte-aligned and unaligned offsets in both
+- [x] **AC12** (R20-R21) — Unit test: every type at byte-aligned and unaligned offsets in both
       byte orders, sign extension at 1, 7, 31 and 63 bits, scale and offset, and a field past
       the frame end.
 - [ ] **AC13** (R22) — Maintainer observation with a loopback plug: toggling RTS and DTR lights

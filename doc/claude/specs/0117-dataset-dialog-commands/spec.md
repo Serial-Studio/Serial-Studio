@@ -1,12 +1,15 @@
 ---
 spec: 0117-dataset-dialog-commands
 title: Palette and context-menu commands for the dataset dialogs
-status: in-progress  # approved 2026-11-09 with OQ1 and OQ2 resolved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-09
 author: Alex Spataru
 ---
 
 # Spec 0117 — Palette and context-menu commands for the dataset dialogs
+
+> **Closed 2026-12-17.** The work is on master, but AC2, AC3, AC4, AC5, AC6 were never fully
+> confirmed. They move to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until

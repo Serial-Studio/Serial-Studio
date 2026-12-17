@@ -1,7 +1,7 @@
 ---
 spec: 0110-acknowledged-commands
 title: Acknowledged Commands
-status: in-progress  # approved 2026-11-02: reply datasets, per-control integer token, no notification
+status: done         # closed 2026-12-17, open checks in spec 0136
 approved: 2026-11-02
 amended: 2026-11-03
 created: 2026-11-02
@@ -9,6 +9,9 @@ author: Alex Spataru
 ---
 
 # Spec 0110 — Acknowledged Commands
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC3, AC5, AC7 were never fully confirmed.
+> They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until

@@ -1,7 +1,7 @@
 ---
 spec: 0104-consolidation-quarter
 title: 4.3.0 consolidation quarter
-status: in-progress  # draft -> approved -> in-progress -> done | shelved
+status: shelved      # superseded by 0136-release-4-3-0 (2026-12-17)
 approved: 2026-10-28 # tracks, targets, share and exit rule; open questions decided
 started: 2026-10-30  # plan and tasks approved; children are born from the tasks tracker
 created: 2026-10-27
@@ -9,6 +9,11 @@ author: Alex Spataru
 ---
 
 # Spec 0104 — 4.3.0 Consolidation Quarter
+
+> **Superseded by [spec 0136](../0136-release-4-3-0/spec.md)** (2026-12-17, maintainer decision).
+> 4.3.0 is no longer tied to these targets or to the January review. The duplicate and singleton
+> targets carry over, no other figure may get worse, and the rest is dropped or on the TODO list.
+> Spec 0136 says what happened to each item.
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Approved 2026-10-28; `/ss-plan` may

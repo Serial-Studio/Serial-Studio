@@ -1,12 +1,15 @@
 ---
 spec: 0129-polar-licensing
 title: Polar License Activation
-status: in-progress  # approved by the maintainer in chat 2026-11-28 ("write code, tests, cmake"); code complete, AC1-AC6 await a build and the store import. draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-28
 author: Alex Spataru
 ---
 
 # Spec 0129 — Polar License Activation
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC3, AC5, AC6 were never fully
+> confirmed. They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start

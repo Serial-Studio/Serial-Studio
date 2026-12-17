@@ -8,6 +8,9 @@ author: Alex Spataru
 
 # Spec 0135 — Dockable panes
 
+> **Checks outstanding (2026-12-17).** This spec was marked done with AC1, AC2, AC4, AC6, AC7,
+> AC8, AC9 unticked. They are on the blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
+
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start
 > `/ss-implement` until a human marks this `approved`. It is the only gate.

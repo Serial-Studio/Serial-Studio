@@ -1,12 +1,15 @@
 ---
 spec: 0132-can-batch-split
 title: Deliver every CAN frame of a burst to the frame parser
-status: in-progress  # draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-12-07
 author: Alex Spataru
 ---
 
 # Spec 0132 — Deliver every CAN frame of a burst to the frame parser
+
+> **Closed 2026-12-17.** The work is on master, but AC6, AC7 were never fully confirmed. They move
+> to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start

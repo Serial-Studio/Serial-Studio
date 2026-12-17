@@ -1,12 +1,16 @@
 ---
 spec: 0118-text-field-styles-and-sizes
 title: Text Field Output Control Styles and Sizes
-status: in-progress  # draft -> approved -> in-progress -> done | shelved; implementation started 2026-11-10
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-10
 author: Alex Spataru
 ---
 
 # Spec 0118 — Text Field Output Control Styles and Sizes
+
+> **Closed 2026-12-17.** The work is on master, but AC5, AC7 were never fully confirmed. They move
+> to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md). AC1 was ticked from CI
+> run 49861747619 (`5db1fe938`).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until
@@ -77,7 +81,7 @@ should use the size classes buttons already have.
 
 ## Acceptance Criteria
 
-- [ ] **AC1** (R1, R7, R9) — Every example project and test fixture loads and saves
+- [x] **AC1** (R1, R7, R9) — Every example project and test fixture loads and saves
       byte-identical before and after (the existing round-trip tests and property-registry
       baselines).
 - [x] **AC2** (R1, R6, R7, R9) — A unit test round-trips each style and each size through

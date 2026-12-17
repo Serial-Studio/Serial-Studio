@@ -1,12 +1,15 @@
 ---
 spec: 0095-structural-invariant-enforcement
 title: Structural invariant enforcement
-status: in-progress    # draft -> approved -> in-progress -> done | shelved (M4 amended 2026-10-07, re-confirmed)
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-10-07
 author: Alex Spataru
 ---
 
 # Spec 0095 — Structural invariant enforcement
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC3, AC5, AC6, AC8 were never fully
+> confirmed. They move to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until

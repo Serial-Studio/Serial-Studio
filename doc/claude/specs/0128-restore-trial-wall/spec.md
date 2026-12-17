@@ -1,12 +1,16 @@
 ---
 spec: 0128-restore-trial-wall
 title: Restore the Trial Wall
-status: in-progress  # code complete 2026-11-23; AC1-AC7 await the maintainer's build. draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-22
 author: Alex Spataru
 ---
 
 # Spec 0128 — Restore the Trial Wall
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC3, AC4, AC5, AC6, AC7, AC8 were
+> never fully confirmed. They move to the blocking list of
+> [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start

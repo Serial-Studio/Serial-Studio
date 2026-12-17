@@ -1,12 +1,17 @@
 ---
 spec: 0087-aural-alerts
 title: Aural alerts — ISA-18.1 annunciation with IEC 60601-1-8 sound signatures and a WAV sound theme
-status: in-progress  # implemented + reviewed 2026-09-27; maintainer closes after build, ctest, pytest and the AC6/7/8/12 observations
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-09-27
 author: Alex Spataru
 ---
 
 # Spec 0087 — Aural alerts
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC5, AC6, AC7, AC8, AC11, AC12 were
+> never fully confirmed. They move to the blocking list of
+> [spec 0136](../0136-release-4-3-0/spec.md). AC4, AC9 were ticked from CI run 49861747619
+> (`5db1fe938`).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until
@@ -234,7 +239,7 @@ different problem and is out of scope.
       detection: 1 for Warning (a sustained tone, maintainer choice 2026-09-28; was 10), 3 for
       Caution, 1 for Advisory, 2 for Ringback; the pulse
       fundamental measured by FFT lies in 150 Hz to 1000 Hz. Runs without the app.
-- [ ] **AC4 (R7)** — Integration test with the sounding-state timestamp exposed by the API:
+- [x] **AC4 (R7)** — Integration test with the sounding-state timestamp exposed by the API:
       a Warning point left unacknowledged shows burst starts spaced at the configured
       interval; an Advisory point shows exactly one.
 - [ ] **AC5 (R10, R12)** — Integration test through the project API: set a band override to
@@ -251,7 +256,7 @@ different problem and is out of scope.
 - [ ] **AC8 (R16, R17)** — Maintainer observation: link lost plays its sound while a Warning
       burst continues uninterrupted; Button Pressed is silent by default and audible once
       enabled.
-- [ ] **AC9 (R18, R19)** — Integration test: opening an example project with bands reports
+- [x] **AC9 (R18, R19)** — Integration test: opening an example project with bands reports
       no points and no sounding state; disconnecting during an active alert reports all
       points Normal and no ringback under sequence R.
 - [x] **AC10 (R21)** — `--benchmark-hotpath` passes every tier at the same floor as before

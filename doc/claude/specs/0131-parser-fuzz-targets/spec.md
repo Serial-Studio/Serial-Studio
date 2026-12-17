@@ -1,12 +1,15 @@
 ---
 spec: 0131-parser-fuzz-targets
 title: Parser Fuzz Targets and a Parser-Only Build
-status: in-progress   # approved by the maintainer in chat 2026-12-07: both stages, the reader fix folded in (R10), one tracking issue on a finding, 5 minutes per target. draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-12-07
 author: Alex Spataru
 ---
 
 # Spec 0131 — Parser Fuzz Targets and a Parser-Only Build
+
+> **Closed 2026-12-17.** The work is on master, but AC2, AC3, AC4, AC5, AC6, AC7 were never fully
+> confirmed. They move to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start

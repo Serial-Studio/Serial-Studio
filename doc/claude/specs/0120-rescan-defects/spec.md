@@ -1,12 +1,16 @@
 ---
 spec: 0120-rescan-defects
 title: Defects from the 2026-11-12 quality rescan
-status: in-progress  # draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-12
 author: Alex Spataru
 ---
 
 # Spec 0120 — Defects from the 2026-11-12 quality rescan
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC5, AC6, AC9, AC10 were never fully
+> confirmed. They move to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md). The
+> multi-selection icon (R17) was not delivered and is spec 0136 R4.
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase. Gate: do not start `/ss-implement` until a human marks this `approved`. It is

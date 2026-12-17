@@ -1,12 +1,17 @@
 ---
 spec: 0134-overview-project-builder
 title: Build a project from the overview diagram
-status: in-progress        # draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-12-13
 author: Alex Spataru
 ---
 
 # Spec 0134 — Build a project from the overview diagram
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC6, AC9, AC10, AC11, AC12 were
+> never fully confirmed. They move to the blocking list of
+> [spec 0136](../0136-release-4-3-0/spec.md). AC3, AC4, AC5, AC7, AC8 were ticked from CI run
+> 49861747619 (`5db1fe938`).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start
@@ -109,19 +114,19 @@ action targets, table reads, computed dataset inputs) on 2026-12-13.
 - [ ] **AC2** (R2, R3, R6, R13) — Starting from New Project, the maintainer builds a device, a
   group, three datasets with a plot, a filter and an output panel with a slider without leaving
   the overview page, and the diagram does not jump while doing it.
-- [ ] **AC3** (R4, R14) — Unit test: a dataset moved to another group keeps its identity and
+- [x] **AC3** (R4, R14) — Unit test: a dataset moved to another group keeps its identity and
   its settings, takes the new group's device, and a workspace entry and an X-axis reference
   that pointed at it still resolve.
-- [ ] **AC4** (R4, R9) — Unit test: an output panel moved to another device moves every control
+- [x] **AC4** (R4, R9) — Unit test: an output panel moved to another device moves every control
   in it to that device; an action moved to another device targets it.
-- [ ] **AC5** (R4) — Unit test: an output control moved to another panel leaves the first panel
+- [x] **AC5** (R4) — Unit test: an output control moved to another panel leaves the first panel
   and appears once in the second, at the dropped position.
 - [ ] **AC6** (R5) — Unit test: each refused move (a parent of the wrong type, same parent and
   position, unknown id, locked project) returns a refusal and leaves the project byte-identical
   with no undo step.
-- [ ] **AC7** (R8) — Unit test: after each of the four moves, one undo restores the project
+- [x] **AC7** (R8) — Unit test: after each of the four moves, one undo restores the project
   byte-identical and one redo reapplies it.
-- [ ] **AC8** (R10, R11) — Unit test: the reference scan finds a table or dataset named by a
+- [x] **AC8** (R10, R11) — Unit test: the reference scan finds a table or dataset named by a
   string literal in JavaScript and Lua, ignores names inside comments, and reports nothing for
   a name passed through a variable.
 - [ ] **AC9** (R10) — On the example projects, the diagram shows a link for each table read

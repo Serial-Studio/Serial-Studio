@@ -1,12 +1,17 @@
 ---
 spec: 0099-review-remediation
 title: Remediation of the 2026-10-13 app-level review findings
-status: in-progress  # draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-10-14
 author: Alex Spataru
 ---
 
 # Spec 0099 — Remediation of the 2026-10-13 app-level review findings
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC3, AC4, AC5, AC6, AC7, AC8, AC9
+> were never fully confirmed. They move to the non-blocking list of
+> [spec 0136](../0136-release-4-3-0/spec.md). The built-in parser's stale values (R2) are fixed by
+> spec 0136 R1. File-transfer pacing (T15) moves to the TODO list.
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no class names or signal
 > wiring (that is `plan.md`). Findings are named by their review id and by the behavior a user

@@ -1,12 +1,16 @@
 ---
 spec: 0130-bundled-cansub-plugin
 title: Bundled CANsub Plugin
-status: in-progress  # approved by the maintainer in chat 2026-12-02, with R10 added ("ensure the plugin can load"); code complete, every AC awaits a build. draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-12-02
 author: Alex Spataru
 ---
 
 # Spec 0130 — Bundled CANsub Plugin
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC3, AC4, AC9 were never fully
+> confirmed. They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md). AC8
+> waits on CSS Electronics and gates nothing.
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start

@@ -1,12 +1,16 @@
 ---
 spec: 0116-tango-public-icons
 title: Public icon set free of licensed art (Tango)
-status: in-progress
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-08
 author: Alex Spataru
 ---
 
 # Spec 0116 — Public icon set free of licensed art (Tango)
+
+> **Closed 2026-12-17.** The work is on master, but AC2, AC6, AC7, AC8, AC9, AC10, AC11, AC12,
+> AC13, AC15 were never fully confirmed. They move to the non-blocking list of
+> [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Amended 2026-11-09, after testing in the running application.** Tango, then elementary, were
 > rejected or could not ship in the proprietary build, so the free set is now **Basic**: a colorful

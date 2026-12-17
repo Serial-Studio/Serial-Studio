@@ -1,12 +1,16 @@
 ---
 spec: 0096-deployment-packages
 title: Deployment packages (sealed runtime projects)
-status: in-progress  # draft -> approved -> in-progress -> done | shelved (approved 2026-10-13)
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-10-13
 author: Alex Spataru
 ---
 
 # Spec 0096 — Deployment packages
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC5, AC7, AC8, AC9, AC10, AC11, AC13
+> were never fully confirmed. They move to the blocking list of
+> [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Phase 1 of 4 — the WHAT and the WHY.** No implementation detail; no file paths, no
 > class names, no signal wiring (that is `plan.md`). Gate: do not start `/ss-plan` until

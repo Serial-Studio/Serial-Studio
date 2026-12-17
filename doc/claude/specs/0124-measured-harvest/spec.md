@@ -1,13 +1,16 @@
 ---
 spec: 0124-measured-harvest
 title: Measured harvest (what reduction is left, and what it buys)
-status: in-progress  # draft -> approved -> in-progress -> done | shelved
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-17
 author: Alex Spataru
 umbrella: 0104       # serves R5, R8 and R13; reports on R4, R6, R7, R10
 ---
 
 # Spec 0124 — Measured harvest
+
+> **Closed 2026-12-17.** The work is on master, but AC2, AC3 were never fully confirmed. They move
+> to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase. Gate: do not start `/ss-implement` until a human marks this `approved`. It is

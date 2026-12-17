@@ -1,12 +1,15 @@
 ---
 spec: 0123-package-resources
 title: Deployment package resources and helper programs
-status: in-progress  # draft -> approved -> in-progress -> done | shelved (approved 2026-11-14, re-approved at about 1,520 lines)
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-14
 author: Alex Spataru
 ---
 
 # Spec 0123 — Deployment package resources and helper programs
+
+> **Closed 2026-12-17.** The work is on master, but AC3, AC5, AC6, AC9, AC10 were never fully
+> confirmed. They move to the blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start

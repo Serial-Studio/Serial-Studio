@@ -1,12 +1,15 @@
 ---
 spec: 0122-ai-file-attachments
 title: AI chat attachments sent to the provider
-status: in-progress  # draft -> approved -> in-progress -> done | shelved (approved 2026-11-13)
+status: done         # closed 2026-12-17, open checks in spec 0136
 created: 2026-11-13
 author: Alex Spataru
 ---
 
 # Spec 0122 — AI chat attachments sent to the provider
+
+> **Closed 2026-12-17.** The work is on master, but AC1, AC2, AC3, AC4, AC5, AC6 were never fully
+> confirmed. They move to the non-blocking list of [spec 0136](../0136-release-4-3-0/spec.md).
 
 > **Step 1 of 2 — what, why, and the design.** Everything above **Design** is readable without
 > the codebase: no file paths, no class names, no signal wiring. Gate: do not start
