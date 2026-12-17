@@ -5,8 +5,6 @@
 [![Buy Pro](https://img.shields.io/badge/Buy%20Pro-Polar-blue)](https://serial-studio.com/buy)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/4b6f3ce14a684704980fea31d8c1632e)](https://app.codacy.com/gh/Serial-Studio/Serial-Studio/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
-[![Star History Rank](https://api.star-history.com/badge?repo=Serial-Studio/Serial-Studio&type=rank)](https://www.star-history.com/serial-studio/serial-studio) [![GitHub Trending Repository of the Day](https://api.star-history.com/badge?repo=Serial-Studio/Serial-Studio&type=trending)](https://www.star-history.com/serial-studio/serial-studio)
-
 **Serial Studio** turns the numbers your hardware prints into a live dashboard.
 
 You already call `Serial.println` on an Arduino, ESP32, STM32, Teensy, or Raspberry Pi. Serial Studio reads those lines over serial and draws plots, gauges, maps, and 3D views. It also reads Bluetooth LE, network protocols, and industrial buses (Modbus, CAN bus, OPC UA, MQTT), and logs to CSV or SQLite. It runs on Windows, macOS, Linux, and Raspberry Pi.
