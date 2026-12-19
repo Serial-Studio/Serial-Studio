@@ -40,7 +40,7 @@
   throwaway Node/Python sims in the scratchpad. Launching the GUI app and compiling stay
   the user's.
 - **Sample the running app before theorizing about a GUI stall.** Never reason a freeze, stutter or ignored resize out of the source: `sample <pid>` in the
-  background while the user reproduces. Recipe, stack signatures and the 2026-08-13 incident:
+  background while the user reproduces. Recipe:
   [doc/claude/common-mistakes.md](doc/claude/common-mistakes.md) "Diagnosing a GUI Stall".
 - **Update CLAUDE.md** for any architectural change that future me would otherwise miss. Each
   rule has one home: when the maintainer reverses one, fix it there (and in memory) that turn.
@@ -63,9 +63,7 @@ What it measures and what a mutated canary means: [j-space.md](doc/claude/j-spac
 
 ## Trust Contract
 
-Predictability, not productivity — the difference between a tool the user re-audits every
-time and a collaborator they rely on. Capability without predictability gets disabled. Full
-text and the incidents behind each rule:
+Full text and the incidents behind each rule:
 [doc/claude/trust-contract.md](doc/claude/trust-contract.md).
 
 - **Never touch, revert, or restore files outside your own edits — the one rule whose
@@ -86,8 +84,7 @@ text and the incidents behind each rule:
 - **Security-sensitive surfaces are decision-visible.** `app/src/Licensing/`,
   `core/Core/Licensing/`, `MachineID`, and the API Server auth/consent files: any
   *behavioral* change there is named in chat with its failure modes BEFORE it lands, and
-  never rides inside a bulk/agent package (the 2026-09-03 stored-fingerprint inversion
-  shipped a seat-cloning hole into master for a month exactly that way). The checklist is
+  never rides inside a bulk/agent package. The checklist is
   [doc/claude/specs/0042-license-token-hardening/consumers.md](doc/claude/specs/0042-license-token-hardening/consumers.md).
 
 ## Delegation
