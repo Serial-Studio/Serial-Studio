@@ -91,6 +91,7 @@ public:
   [[nodiscard]] bool enumerate(Enumeration& probe) const;
   [[nodiscard]] bool inputSelectionPresent(const Enumeration& probe) const;
   [[nodiscard]] bool outputSelectionPresent(const Enumeration& probe) const;
+  [[nodiscard]] bool wantsDefaultInput() const;
   [[nodiscard]] bool outputDeviceSelected() const;
   [[nodiscard]] bool replaceInputDevices(const Enumeration& probe, const bool force);
   [[nodiscard]] bool replaceOutputDevices(const Enumeration& probe, const bool force);
@@ -140,6 +141,7 @@ private:
   QMap<ma_format, QString> m_sampleFormats;
   QMap<ma_channel, QString> m_knownConfigs;
   QString m_inputChannelSuffix;
+  QString m_missingInputName;
   QString m_outputChannelSuffix;
 
   int m_selectedSampleRate;

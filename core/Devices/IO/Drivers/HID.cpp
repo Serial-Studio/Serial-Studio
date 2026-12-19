@@ -529,7 +529,8 @@ QJsonObject IO::Drivers::HID::deviceIdentifier() const
 }
 
 /**
- * @brief Tries to find and select an HID device matching a previously saved VID/PID/serial.
+ * @brief Selects the HID device matching a previously saved VID/PID/serial, or no device at all
+ *        when none matches: the saved list position names another device on this machine.
  */
 bool IO::Drivers::HID::selectByIdentifier(const QJsonObject& id)
 {
@@ -569,6 +570,7 @@ bool IO::Drivers::HID::selectByIdentifier(const QJsonObject& id)
     }
   }
 
+  setDeviceIndex(0);
   return false;
 }
 

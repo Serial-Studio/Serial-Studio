@@ -1228,7 +1228,8 @@ QJsonObject IO::Drivers::USB::deviceIdentifier() const
 }
 
 /**
- * @brief Tries to find and select a USB device matching a previously saved VID/PID/serial.
+ * @brief Selects the USB device matching a previously saved VID/PID/serial, or no device at all
+ *        when none matches: the saved list position names another device on this machine.
  */
 bool IO::Drivers::USB::selectByIdentifier(const QJsonObject& id)
 {
@@ -1263,6 +1264,7 @@ bool IO::Drivers::USB::selectByIdentifier(const QJsonObject& id)
     return true;
   }
 
+  setDeviceIndex(0);
   return false;
 }
 

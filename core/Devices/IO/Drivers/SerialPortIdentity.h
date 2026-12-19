@@ -81,4 +81,31 @@ struct PortListing {
  */
 [[nodiscard]] int scoreIdentityMatch(const QJsonObject& candidate, const QJsonObject& saved);
 
+/**
+ * @brief Returns the index of the candidate that scores highest against @p saved, or -1 when none
+ *        scores at all.
+ */
+[[nodiscard]] int indexOfIdentity(const QList<QJsonObject>& candidates, const QJsonObject& saved);
+
+/**
+ * @brief Returns the index of the only label carrying the description @p saved carries, or -1 when
+ *        it carries none or more than one label shares it.
+ */
+[[nodiscard]] int indexOfDescription(const QStringList& labels, const QString& saved);
+
+/**
+ * @brief Returns the hardware identity of the visible port a label was built from; empty when no
+ *        visible port has that label.
+ */
+[[nodiscard]] QJsonObject identityOfLabel(const QString& label);
+
+/**
+ * @brief Finds among @p labels the port a saved identity means on a machine that names its ports
+ *        differently, falling back to the description @p savedLabel carries. Returns -1 on no
+ *        match.
+ */
+[[nodiscard]] int indexOfHardware(const QStringList& labels,
+                                  const QJsonObject& savedIdentity,
+                                  const QString& savedLabel);
+
 }  // namespace IO::Drivers::SerialPorts

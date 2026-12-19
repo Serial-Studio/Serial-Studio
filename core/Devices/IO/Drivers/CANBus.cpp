@@ -233,7 +233,7 @@ bool IO::Drivers::CANBus::configurationOk() const noexcept
     return false;
 
   return m_pluginIndex < m_pluginList.count() && !m_interfaceList.isEmpty()
-      && m_interfaceIndex < m_interfaceList.count();
+      && m_interfaceIndex < m_interfaceList.count() && m_wantedInterface.isEmpty();
 }
 
 /**
@@ -734,6 +734,7 @@ void IO::Drivers::CANBus::setPluginIndex(const quint8 index)
 {
   if (index < m_pluginList.count() && m_pluginIndex != index) {
     m_pluginIndex = index;
+    m_wantedInterface.clear();
     persistSetting(m_settings, "CanBusDriver/plugin", m_pluginList.at(index));
     refreshInterfaces();
     Q_EMIT pluginIndexChanged();
@@ -1160,16 +1161,16 @@ void IO::Drivers::CANBus::listCansubInterfaces()
  */
 void IO::Drivers::CANBus::onCansubScanFinished()
 {
-  const QString wanted = std::exchange(m_wantedInterface, QString());
   if (m_pluginIndex >= m_pluginList.count() || m_pluginList[m_pluginIndex] != kCansubPluginKey)
     return;
 
   listCansubInterfaces();
 
-  const int index = wanted.isEmpty() ? -1 : m_interfaceList.indexOf(wanted);
-  if (index < 0 || index == m_interfaceIndex)
+  const int index = m_wantedInterface.isEmpty() ? -1 : m_interfaceList.indexOf(m_wantedInterface);
+  if (index < 0)
     return;
 
+  m_wantedInterface.clear();
   m_interfaceIndex = static_cast<quint8>(index);
   Q_EMIT interfaceIndexChanged();
   Q_EMIT interfaceSupportsFDChanged();
@@ -1384,15 +1385,22 @@ void IO::Drivers::CANBus::setDriverProperty(const QString& key, const QVariant& 
 }
 
 /**
- * @brief Finds a saved interface among the enumerated ones, falling back to the port-name token
- *        for the serial backends: an identifier saved before their labels carried the device
- *        description holds a bare port name. Returns -1 on no match.
+ * @brief Finds a saved interface among the enumerated ones. A serial backend's label starts with
+ *        a port name another operating system spells differently, so the adapter's USB identity
+ *        is tried before the port-name token an identifier saved without a description holds.
+ *        Returns -1 on no match.
  */
-[[nodiscard]] static int matchInterface(const QStringList& interfaces, const QString& saved)
+[[nodiscard]] static int matchInterface(const QStringList& interfaces, const QJsonObject& id)
 {
-  const int exact = interfaces.indexOf(saved);
+  const auto saved = id.value(QStringLiteral("interface")).toString();
+  const int exact  = interfaces.indexOf(saved);
   if (exact >= 0)
     return exact;
+
+  const auto port    = id.value(QStringLiteral("port")).toObject();
+  const int hardware = IO::Drivers::SerialPorts::indexOfHardware(interfaces, port, saved);
+  if (hardware >= 0)
+    return hardware;
 
   return IO::Drivers::SerialPorts::indexOfPort(interfaces, saved);
 }
@@ -1414,7 +1422,8 @@ QString IO::Drivers::CANBus::exclusiveResource() const
 }
 
 /**
- * @brief Returns a JSON identifier for the currently selected plugin and interface.
+ * @brief Returns a JSON identifier for the currently selected plugin and interface, with the USB
+ *        identity of the port when the interface is one: that is what another machine matches.
  */
 QJsonObject IO::Drivers::CANBus::deviceIdentifier() const
 {
@@ -1423,8 +1432,14 @@ QJsonObject IO::Drivers::CANBus::deviceIdentifier() const
   if (m_pluginIndex < m_pluginList.size())
     id.insert(QStringLiteral("plugin"), m_pluginList.at(m_pluginIndex));
 
-  if (m_interfaceIndex < m_interfaceList.size())
-    id.insert(QStringLiteral("interface"), m_interfaceList.at(m_interfaceIndex));
+  if (m_interfaceIndex >= m_interfaceList.size())
+    return id;
+
+  id.insert(QStringLiteral("interface"), m_interfaceList.at(m_interfaceIndex));
+
+  const auto port = SerialPorts::identityOfLabel(m_interfaceList.at(m_interfaceIndex));
+  if (!port.isEmpty())
+    id.insert(QStringLiteral("port"), port);
 
   return id;
 }
@@ -1445,30 +1460,31 @@ void IO::Drivers::CANBus::applyConnectionSettings(const QJsonObject& settings)
 }
 
 /**
- * @brief Selects the plugin and interface matching a previously saved identifier.
+ * @brief Selects the plugin and interface matching a previously saved identifier. An interface
+ *        this machine does not list, or one of a plugin it lacks, stays wanted and leaves the
+ *        driver unconfigured: the saved list position names another adapter here.
  */
 bool IO::Drivers::CANBus::selectByIdentifier(const QJsonObject& id)
 {
   if (id.isEmpty())
     return false;
 
-  const int plugin = m_pluginList.indexOf(id.value(QStringLiteral("plugin")).toString());
+  const auto saved_plugin = id.value(QStringLiteral("plugin")).toString();
+  const int plugin        = m_pluginList.indexOf(saved_plugin);
   if (plugin >= 0)
     setPluginIndex(static_cast<quint8>(plugin));
 
-  bool matched = plugin >= 0;
-
   const auto saved_iface = id.value(QStringLiteral("interface")).toString();
-  if (!saved_iface.isEmpty()) {
-    const int index = matchInterface(m_interfaceList, saved_iface);
-    if (index < 0 && m_cansub.pending())
-      m_wantedInterface = saved_iface;
+  if (saved_iface.isEmpty())
+    return plugin >= 0;
 
-    if (index >= 0) {
-      setInterfaceIndex(static_cast<quint8>(index));
-      matched = true;
-    }
+  const bool listed = plugin >= 0 || saved_plugin.isEmpty();
+  const int index   = listed ? matchInterface(m_interfaceList, id) : -1;
+  if (index >= 0) {
+    setInterfaceIndex(static_cast<quint8>(index));
+    return true;
   }
 
-  return matched;
+  m_wantedInterface = saved_iface;
+  return plugin >= 0;
 }

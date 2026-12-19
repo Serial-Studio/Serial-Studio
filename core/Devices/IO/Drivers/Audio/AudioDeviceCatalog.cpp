@@ -68,7 +68,22 @@ static int deviceIndexById(const QVector<ma_device_info>& list, const ma_device_
 }
 
 /**
- * @brief Returns the index of the device with the given backend name, or -1 if absent.
+ * @brief Returns the product name inside a Windows endpoint name, "Microphone (Product)"; a name
+ *        of any other shape is its own product name.
+ */
+static QString productName(const QString& name)
+{
+  const int open = name.indexOf(QStringLiteral(" ("));
+  if (open <= 0 || !name.endsWith(QLatin1Char(')')))
+    return name;
+
+  return name.mid(open + 2, name.size() - open - 3);
+}
+
+/**
+ * @brief Returns the index of the device with the given backend name, or -1 if absent. A name
+ *        saved on another operating system matches by product name, and only when one device
+ *        carries it: Windows wraps the product in the endpoint kind, macOS and Linux do not.
  */
 static int deviceIndexByName(const QVector<ma_device_info>& list, const QString& name)
 {
@@ -76,7 +91,20 @@ static int deviceIndexByName(const QVector<ma_device_info>& list, const QString&
     if (QString::fromUtf8(list[i].name) == name)
       return i;
 
-  return -1;
+  const auto product = productName(name);
+
+  int match = -1;
+  for (int i = 0; i < list.size(); ++i) {
+    if (productName(QString::fromUtf8(list[i].name)) != product)
+      continue;
+
+    if (match >= 0)
+      return -1;
+
+    match = i;
+  }
+
+  return match;
 }
 
 /**
@@ -272,6 +300,15 @@ bool IO::Drivers::AudioDeviceCatalog::outputSelectionPresent(const Enumeration& 
 }
 
 /**
+ * @brief True when no input is selected and no project asked for one this machine lacks, which is
+ *        when a refresh may pick the first device on its own.
+ */
+bool IO::Drivers::AudioDeviceCatalog::wantsDefaultInput() const
+{
+  return m_selectedInputDevice < 0 && m_missingInputName.isEmpty();
+}
+
+/**
  * @brief True when an output device is selected at all. Kept apart from outputSelectionPresent(),
  *        which answers false for BOTH "nothing selected" and "the selection vanished" -- one
  *        meaning a capture-only session, the other a device that really is gone.
@@ -418,6 +455,7 @@ void IO::Drivers::AudioDeviceCatalog::setSelectedSampleRate(const int index)
  */
 void IO::Drivers::AudioDeviceCatalog::setSelectedInputDevice(const int index)
 {
+  m_missingInputName.clear();
   if (m_selectedInputDevice == index)
     return;
 
@@ -872,10 +910,10 @@ void IO::Drivers::AudioDeviceCatalog::restoreSelection(QSettings& settings)
 }
 
 /**
- * @brief Resolves a project's saved input selection: the device by name first and by index only
- *        as a fallback, then rate, format and channels by value before index. Returns false when
- *        no device could be resolved, in which case nothing was written and the caller must leave
- *        the live configuration alone.
+ * @brief Resolves a project's saved input selection: the device by name, by index only when no
+ *        name was saved, then rate, format and channels by value before index. A named device
+ *        this machine lacks leaves no input selected, its saved position being another microphone
+ *        here. Returns false when no device resolved: the caller leaves the capture format alone.
  */
 bool IO::Drivers::AudioDeviceCatalog::applySavedSelection(const QJsonObject& settings,
                                                           const QJsonObject& deviceId,
@@ -888,8 +926,12 @@ bool IO::Drivers::AudioDeviceCatalog::applySavedSelection(const QJsonObject& set
   if (!savedDevName.isEmpty())
     deviceIndex = indexOfInputDeviceNamed(savedDevName);
 
-  if (deviceIndex < 0 && savedDevIndex >= 0 && savedDevIndex < m_inputDevices.size())
+  if (savedDevName.isEmpty() && savedDevIndex >= 0 && savedDevIndex < m_inputDevices.size())
     deviceIndex = savedDevIndex;
+
+  m_missingInputName = deviceIndex < 0 ? savedDevName : QString();
+  if (!m_missingInputName.isEmpty())
+    m_selectedInputDevice = -1;
 
   if (deviceIndex < 0 || deviceIndex >= m_inputCapabilities.size())
     return false;

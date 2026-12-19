@@ -1177,7 +1177,7 @@ void IO::Drivers::Audio::refreshAudioDevices()
     Q_EMIT configurationChanged();
   }
 
-  if (m_catalog.selectedInputDevice() < 0 && !probe.inputs.isEmpty()) {
+  if (m_catalog.wantsDefaultInput() && !probe.inputs.isEmpty()) {
     m_catalog.setSelectedInputDevice(0);
     m_catalog.setSelectedSampleRate(-1);
     m_catalog.setSelectedInputSampleFormat(-1);
@@ -1490,15 +1490,13 @@ void IO::Drivers::Audio::applyConnectionSettings(const QJsonObject& settings)
     setNormalization(settings.value(QStringLiteral("normalization")).toBool());
 
   const auto deviceId = settings.value(QStringLiteral("deviceId")).toObject();
-  if (!m_catalog.applySavedSelection(settings, deviceId, m_normalization))
-    return;
-
-  const auto& caps = m_catalog.inputCapabilities()[m_catalog.selectedInputDevice()];
-
-  m_config.sampleRate     = caps.supportedSampleRates[m_catalog.selectedSampleRate()];
-  m_config.capture.format = caps.supportedFormats[m_catalog.selectedInputSampleFormat()];
-  m_config.capture.channels =
-    caps.supportedChannelCounts[m_catalog.selectedInputChannelConfiguration()];
+  if (m_catalog.applySavedSelection(settings, deviceId, m_normalization)) {
+    const auto& caps        = m_catalog.inputCapabilities()[m_catalog.selectedInputDevice()];
+    m_config.sampleRate     = caps.supportedSampleRates[m_catalog.selectedSampleRate()];
+    m_config.capture.format = caps.supportedFormats[m_catalog.selectedInputSampleFormat()];
+    m_config.capture.channels =
+      caps.supportedChannelCounts[m_catalog.selectedInputChannelConfiguration()];
+  }
 
   Q_EMIT inputSettingsChanged();
   Q_EMIT configurationChanged();

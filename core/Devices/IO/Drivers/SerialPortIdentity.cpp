@@ -214,3 +214,96 @@ int IO::Drivers::SerialPorts::scoreIdentityMatch(const QJsonObject& candidate,
 
   return score;
 }
+
+//--------------------------------------------------------------------------------------------------
+// Matching across machines
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Picks the best-scoring candidate, the first one on a tie, exactly as the serial pickers
+ *        resolve a saved port.
+ */
+int IO::Drivers::SerialPorts::indexOfIdentity(const QList<QJsonObject>& candidates,
+                                              const QJsonObject& saved)
+{
+  int bestScore = 0;
+  int bestIndex = -1;
+  for (int i = 0; i < candidates.count(); ++i) {
+    const int score = scoreIdentityMatch(candidates.at(i), saved);
+    if (score > bestScore) {
+      bestScore = score;
+      bestIndex = i;
+    }
+  }
+
+  return bestIndex;
+}
+
+/**
+ * @brief Matches on the description alone, which is all a label saved on another operating system
+ *        still shares with this machine's. Two ports with one description are two units of one
+ *        adapter model and nothing here tells them apart, so that case matches nothing.
+ */
+int IO::Drivers::SerialPorts::indexOfDescription(const QStringList& labels, const QString& saved)
+{
+  const int separator = saved.indexOf(kSeparator);
+  if (separator < 0)
+    return -1;
+
+  const auto description = saved.mid(separator);
+
+  int match = -1;
+  for (int i = 0; i < labels.count(); ++i) {
+    const auto& label = labels.at(i);
+    const int at      = label.indexOf(kSeparator);
+    if (at < 0 || label.mid(at) != description)
+      continue;
+
+    if (match >= 0)
+      return -1;
+
+    match = i;
+  }
+
+  return match;
+}
+
+/**
+ * @brief Looks the label up in a fresh enumeration, so the identity stored next to a label always
+ *        describes the port that label names now.
+ */
+QJsonObject IO::Drivers::SerialPorts::identityOfLabel(const QString& label)
+{
+  const auto listing = listPorts();
+  const int index    = listing.labels.indexOf(label);
+  if (index < 0)
+    return {};
+
+  return identity(listing.ports.at(index));
+}
+
+/**
+ * @brief Resolves a saved port by what the adapter reports about itself: the port name and its
+ *        place in the list differ per operating system, the USB identity does not. An identifier
+ *        saved before the identity was stored has only its label's description to go by.
+ */
+int IO::Drivers::SerialPorts::indexOfHardware(const QStringList& labels,
+                                              const QJsonObject& savedIdentity,
+                                              const QString& savedLabel)
+{
+  if (savedIdentity.isEmpty())
+    return indexOfDescription(labels, savedLabel);
+
+  const auto listing = listPorts();
+
+  QList<QJsonObject> candidates;
+  candidates.reserve(listing.ports.count());
+  for (const auto& info : std::as_const(listing.ports))
+    candidates.append(identity(info));
+
+  const int best = indexOfIdentity(candidates, savedIdentity);
+  if (best < 0)
+    return indexOfDescription(labels, savedLabel);
+
+  return labels.indexOf(listing.labels.at(best));
+}

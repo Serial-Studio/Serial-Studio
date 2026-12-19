@@ -43,6 +43,9 @@ private slots:
 
   void labelRoundTripsToPortName();
   void savedSelectionMatchesLabelledPort();
+
+  void bestIdentityWinsAcrossMachines();
+  void descriptionMatchesAcrossMachines();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -239,6 +242,66 @@ void TstSerialPortIdentity::savedSelectionMatchesLabelledPort()
   QCOMPARE(indexOfPort(labels, QStringLiteral("COM3  CH340 (COM3)")), 1);
   QCOMPARE(indexOfPort(labels, QStringLiteral("COM9")), -1);
   QCOMPARE(indexOfPort(labels, QString()), -1);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Matching across machines
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief A project saved on Windows names COM6; on macOS the same adapter is a cu.usbmodem node.
+ *        The unit's USB identity still picks it out of the ports, and a machine without the
+ *        adapter matches nothing.
+ */
+void TstSerialPortIdentity::bestIdentityWinsAcrossMachines()
+{
+  using IO::Drivers::SerialPorts::indexOfIdentity;
+
+  const auto saved = makeIdentity(QStringLiteral("16D0"),
+                                  QStringLiteral("117E"),
+                                  QStringLiteral("2087316E4D4B"),
+                                  QStringLiteral("COM6"),
+                                  QStringLiteral("USB Serial Device"));
+
+  const QList<QJsonObject> ports{
+    makeIdentity(QString(), QString(), QString(), QStringLiteral("cu.Bluetooth"), QString()),
+    makeIdentity(QStringLiteral("0403"),
+                 QStringLiteral("6001"),
+                 QStringLiteral("BG03WSFFA"),
+                 QStringLiteral("cu.usbserial-BG03WSFFA"),
+                 QStringLiteral("FT232R USB UART")),
+    makeIdentity(QStringLiteral("16D0"),
+                 QStringLiteral("117E"),
+                 QStringLiteral("2087316E4D4B"),
+                 QStringLiteral("cu.usbmodem214201"),
+                 QStringLiteral("CANable 2.5 Slcan"))};
+
+  QCOMPARE(indexOfIdentity(ports, saved), 2);
+  QCOMPARE(indexOfIdentity(ports.mid(0, 2), saved), -1);
+  QCOMPARE(indexOfIdentity(ports, QJsonObject()), -1);
+}
+
+/**
+ * @brief A label saved before the identity was stored shares only its description with another
+ *        machine's label. One port carrying it is the adapter; two are indistinguishable units,
+ *        and a bare port name carries no description to match.
+ */
+void TstSerialPortIdentity::descriptionMatchesAcrossMachines()
+{
+  using IO::Drivers::SerialPorts::indexOfDescription;
+
+  const QStringList labels{QStringLiteral("cu.Bluetooth"),
+                           QStringLiteral("cu.usbserial-BG03WSFFA  FT232R USB UART"),
+                           QStringLiteral("cu.usbmodem214201  CANable 2.5 Slcan")};
+
+  QCOMPARE(indexOfDescription(labels, QStringLiteral("COM6  CANable 2.5 Slcan")), 2);
+  QCOMPARE(indexOfDescription(labels, QStringLiteral("COM6  CANable 2.5")), -1);
+  QCOMPARE(indexOfDescription(labels, QStringLiteral("COM6")), -1);
+  QCOMPARE(indexOfDescription(labels, QString()), -1);
+
+  QStringList twins = labels;
+  twins.append(QStringLiteral("cu.usbmodem214301  CANable 2.5 Slcan"));
+  QCOMPARE(indexOfDescription(twins, QStringLiteral("COM6  CANable 2.5 Slcan")), -1);
 }
 
 QTEST_APPLESS_MAIN(TstSerialPortIdentity)

@@ -1250,7 +1250,8 @@ QString IO::Drivers::UART::exclusiveResource() const
 }
 
 /**
- * @brief Tries to find and select a serial port matching a previously saved identifier.
+ * @brief Selects the serial port matching a previously saved identifier, or no port at all when
+ *        none matches: the saved list position names another device on this machine.
  */
 bool IO::Drivers::UART::selectByIdentifier(const QJsonObject& id)
 {
@@ -1273,11 +1274,8 @@ bool IO::Drivers::UART::selectByIdentifier(const QJsonObject& id)
     }
   }
 
-  if (bestIndex < 0)
-    return false;
-
   setPortIndex(static_cast<quint8>(bestIndex + 1));
-  return true;
+  return bestIndex >= 0;
 }
 
 //--------------------------------------------------------------------------------------------------

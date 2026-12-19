@@ -1135,7 +1135,8 @@ QJsonObject IO::Drivers::BluetoothLE::deviceIdentifier() const
 }
 
 /**
- * @brief Tries to find a discovered BLE device matching a previously saved identifier.
+ * @brief Selects the discovered BLE device matching a previously saved identifier. Until discovery
+ *        finds it no device is selected: the saved list position names whatever was found first.
  */
 bool IO::Drivers::BluetoothLE::selectByIdentifier(const QJsonObject& id)
 {
@@ -1170,6 +1171,7 @@ bool IO::Drivers::BluetoothLE::selectByIdentifier(const QJsonObject& id)
     return true;
   }
 
+  selectDevice(0);
   m_pendingIdentifier = id;
   if (!s_discoveryAgent || !s_discoveryAgent->isActive())
     startDiscovery();
