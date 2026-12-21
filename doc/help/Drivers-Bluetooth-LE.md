@@ -32,7 +32,7 @@ void loop() {
 }
 ```
 
-`FFE0` is the service and `FFE1` the characteristic. They are arbitrary UUIDs the sketch chooses, and Serial Studio shows them in its dropdowns. The sketch uses the BLE library bundled with the ESP32 Arduino core. It does not restart advertising after a disconnect, so reset the board between sessions. Keep each notification at 20 bytes or fewer, the payload of the default MTU (see [MTU and throughput](#mtu-and-throughput)).
+`FFE0` is the service and `FFE1` the characteristic. Both are arbitrary UUIDs the sketch chooses, and Serial Studio shows them in its dropdowns. The sketch uses the BLE library bundled with the ESP32 Arduino core. It doesn't restart advertising after a disconnect, so reset the board between sessions. Keep each notification at 20 bytes or fewer, the payload of the default MTU (see [MTU and throughput](#mtu-and-throughput)).
 
 Then, in Serial Studio:
 
@@ -45,7 +45,7 @@ Two plots (23.4 and 51.0) start drawing, one point per second. Quick Plot splits
 
 ## What Serial Studio does
 
-On selecting a characteristic, Serial Studio turns notifications on for it by writing the CCCD (the descriptor that switches notifications on) with the Notify value `0x0001`. You do not enable anything by hand. Indicate-only characteristics are not supported, because the driver never requests indications, and a characteristic without a CCCD delivers nothing. If the characteristic already holds a value when you select it, that value arrives as the first chunk.
+When you select a characteristic, Serial Studio turns notifications on for it by writing the CCCD (the descriptor that switches notifications on) with the Notify value `0x0001`. You don't enable anything by hand. Indicate-only characteristics aren't supported, because the driver never requests indications, and a characteristic without a CCCD delivers nothing. If the characteristic already holds a value when you select it, that value arrives as the first chunk.
 
 Every notification's payload enters the incoming stream unchanged, and the configured frame detection splits it into frames. In a project, set the source's frame detection to **No Delimiters** to map one notification to one frame, and decode packed binary payloads in a [frame parser](Frame-Parser.md).
 
@@ -63,19 +63,19 @@ Data sent through the console or an [action](Actions.md) is written to the selec
 
 ### Reconnecting and saved settings
 
-A project saves the device (by name or address) and the service and characteristic (by UUID, so a firmware update that reorders the GATT table does not break it). On the next connection Serial Studio reselects them after discovery and reports the source as connected only afterwards. Anything that runs on connect, such as a [Control Loop](Control-Loop.md) or an auto-execute action runs only after the characteristic is selected, so it can write to the characteristic as soon as the source reports connected.
+A project saves the device (by name or address) and the service and characteristic (by UUID, so a firmware update that reorders the GATT table doesn't break it). On the next connection Serial Studio reselects them after discovery and reports the source as connected only afterwards. Anything that runs on connect, such as a [Control Loop](Control-Loop.md) or an auto-execute action, runs only after the characteristic is selected, so it can write to the characteristic as soon as the source reports connected.
 
 Projects saved by older versions may hold a notify characteristic but no service UUID. Serial Studio then probes the discovered services one by one to find it.
 
 ### MTU and throughput
 
-The default MTU (maximum packet size) is 23 bytes, of which 20 are payload. BLE 4.2+ devices can negotiate up to 247 bytes of payload. Serial Studio does not set the MTU or the connection interval; the operating system and the peripheral negotiate both. On paper the ceiling is roughly 260 kbps (one 247-byte packet per 7.5 ms interval); real links are lower.
+The default MTU (maximum packet size) is 23 bytes, of which 20 are payload. BLE 4.2+ devices can negotiate up to 247 bytes of payload. Serial Studio doesn't set the MTU or the connection interval. The operating system and the peripheral negotiate both. On paper the ceiling is roughly 260 kbps (one 247-byte packet per 7.5 ms interval); real links are lower.
 
 A 20-byte frame at 100 Hz is 2 kB/s, comfortable for BLE. Several channels at 1 kHz are not; use [TCP or UDP](Drivers-Network.md) for those.
 
 ## Scripting and API control
 
-The same flow is scriptable through the `io.ble.*` commands of the [JSON-RPC API](API-Reference.md). The API Server is off by default; when enabled it listens on port 7777.
+You can script the same flow through the `io.ble.*` commands of the [JSON-RPC API](API-Reference.md). The API Server is off by default; when enabled it listens on port 7777.
 
 | Command | Parameter | Selects by |
 |---------|-----------|------------|

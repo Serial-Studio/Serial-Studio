@@ -1,6 +1,6 @@
 # Extensions
 
-Your board already prints values. A color theme your whole team likes, a ready-made `.ssproj` for a common sensor, or a Python script that logs frames to a database was probably written by someone else already. Extensions are how you get it: open the **Extension Manager**, pick one, click **Install**.
+Your board already prints values. Now you want a color theme your whole team likes, a ready-made `.ssproj` for a common sensor, or a Python script that logs frames to a database, and someone else has probably written it already. Extensions are how you get it: open the **Extension Manager**, pick one, click **Install**.
 
 There are five types:
 
@@ -12,13 +12,13 @@ There are five types:
 
 Quickest test: **Extensions** > filter **Themes** > pick one > **Install** > choose it in **Preferences > General**.
 
-Extensions are downloaded from online repositories and installed locally. Browsing and installing needs an internet connection, because the catalog is fetched from the repository each time you click **Refresh**.
+Extensions are downloaded from online repositories and installed locally. You need an internet connection to browse and install, because the catalog is fetched from the repository each time you click **Refresh**.
 
 ## Opening the Extension Manager
 
 Click the **Extensions** button in the toolbar. The Extension Manager has three views:
 
-- **Grid view** lists available extensions, with a search field and a type filter. When the grid is empty, the catalog has not loaded: check your connection and click **Refresh**.
+- **Grid view** lists available extensions, with a search field and a type filter. An empty grid means the catalog has not loaded, so check your connection and click **Refresh**.
 - **Detail view** shows the README, metadata, screenshot and the install and uninstall controls.
 - **Repositories view** manages repository URLs. It opens from the **Repos** button, which exists only in the commercial (Pro) build; a trial or license does not add it to the free build (see [Managing repositories](#managing-repositories-pro)).
 
@@ -48,13 +48,13 @@ Click the **Extensions** button in the toolbar. The Extension Manager has three 
 
 ## Updating an extension
 
-When a newer version is available, the card shows an **Update** badge. Click the card and press **Install** to update.
+The card shows an **Update** badge when a newer version is available. To update, click the card and press **Install**.
 
-Serial Studio can also check for you. In **Preferences > Startup**, **Check for Extension Updates** looks for newer versions of installed extensions, and **Install Extension Updates Automatically** skips the question. Without the second option, a prompt lists the extensions and offers **Yes**, **No** and **Always update**. Choosing **Always update** turns on **Install Extension Updates Automatically**. With **Check for Extension Updates** off, nothing is checked. If you decline, Serial Studio does not ask about those extensions again until you restart it.
+Serial Studio can also check for you. In **Preferences > Startup**, **Check for Extension Updates** looks for newer versions of installed extensions, and **Install Extension Updates Automatically** skips the question. Without the second option, a prompt lists the extensions and offers **Yes**, **No** and **Always update**, where **Always update** turns on **Install Extension Updates Automatically**. With **Check for Extension Updates** off, nothing is checked. If you decline, Serial Studio does not ask about those extensions again until you restart it.
 
 ## Plugins
 
-A plugin is a separate program that talks to Serial Studio while it runs: it receives live data, computes statistics, draws its own windows. Both ways of connecting belong to the API Server, a local network port Serial Studio opens so other programs can read your data. It is off by default. Turn it on with **Preferences > General > API & Plugins > Enable API Server**, or let **Run** do it when it asks.
+A plugin is a separate program that talks to Serial Studio while it runs: it receives live data, computes statistics, draws its own windows. It can connect in two ways, and both belong to the API Server, a local network port Serial Studio opens so other programs can read your data. The API Server is off by default. Turn it on with **Preferences > General > API & Plugins > Enable API Server**, or let **Run** do it when it asks.
 
 - **gRPC (port 8888)** is high-performance binary streaming, recommended for real-time frame data. The gRPC server runs only while the API Server is enabled, and only in builds with gRPC support. See the [gRPC Server](gRPC-Server.md) docs.
 - **TCP/JSON (port 7777)** is a JSON-based protocol. See the [API Reference](API-Reference.md) for details.
@@ -68,20 +68,20 @@ A plugin is a separate program that talks to Serial Studio while it runs: it rec
 
 ### Plugin requirements
 
-- The API Server must be enabled. If it is off when you click **Run**, Serial Studio shows an **API Server Required** prompt that offers to turn it on; answering **No** cancels the launch.
+- The API Server must be enabled. If it is off when you click **Run**, Serial Studio shows an **API Server Required** prompt that offers to turn it on. Answering **No** cancels the launch.
 - Python plugins need Python installed.
 - Plugins that use gRPC need the `grpcio` Python package. Repository plugins include a launcher script that installs it into a local virtual environment on first run.
 - Running plugins are stopped when the dashboard goes away (the device disconnects or the file player closes) and when Serial Studio exits. They relaunch when the dashboard comes back, unless you stopped them by hand.
 
 ### Platform support
 
-If a plugin is not available for your platform, the **Install** button is disabled and an **Unavailable** badge is shown.
+A plugin that is not available for your platform shows an **Unavailable** badge, and its **Install** button is disabled.
 
 > Building your own plugin? See the [Plugin Development](Plugin-Development.md) guide for the full `info.json` reference, code examples, state persistence, and distribution instructions.
 
 ## Repositories
 
-A repository is a URL pointing to a `manifest.json` file that lists available extensions. Serial Studio is bundled with a default community repository, and **Refresh** downloads its catalog over the internet. Every edition can install from it; adding your own repositories is a Pro feature.
+A repository is a URL pointing to a `manifest.json` file that lists available extensions. Serial Studio is bundled with a default community repository, and **Refresh** downloads its catalog over the internet. Every edition can install from that repository. Adding your own repositories is a Pro feature.
 
 ### Managing repositories (Pro)
 
@@ -102,13 +102,13 @@ To manage repositories:
 
 Plugin state, such as open windows and settings, is saved in the project file alongside widget layout data. Different projects can have different plugin setups.
 
-A plugin has to ask for its state to be saved: Serial Studio never calls `extensions.saveState` on its own. State is restored when the plugin starts or when a new device connects. Plugins that were running when you closed Serial Studio start again the next time you connect a device or open a file, unless you stopped them yourself.
+A plugin has to ask for its state to be saved: Serial Studio never calls `extensions.saveState` on its own. State is restored when the plugin starts or when a new device connects. If plugins were running when you closed Serial Studio, they start again the next time you connect a device or open a file, unless you stopped them yourself.
 
-For details on using the state persistence API from code, see the [Plugin Development](Plugin-Development.md) guide.
+The [Plugin Development](Plugin-Development.md) guide covers the state persistence API from the code side.
 
 ## API access
 
-The Extension Manager is available over the [API Server](API-Reference.md), which is off by default; enable it in **Preferences > General > API & Plugins** first. Connect on TCP port 7777, or on [gRPC](gRPC-Server.md) port 8888 in builds with gRPC support:
+You can drive the Extension Manager over the [API Server](API-Reference.md). The server is off by default, so enable it in **Preferences > General > API & Plugins** first. Connect on TCP port 7777, or on [gRPC](gRPC-Server.md) port 8888 in builds with gRPC support:
 
 | Command                         | Description |
 |---------------------------------|-------------|
@@ -127,7 +127,7 @@ The three repository commands are not registered at all in the free build.
 
 ## Installed extension location
 
-Extensions are installed under `Extensions/` in your workspace folder, `Documents/Serial Studio` by default. Change the folder with **Workspace Folder** in **Preferences > General**. Each extension gets its own folder, `<type>/<id>/`:
+Extensions are installed under `Extensions/` in your workspace folder, which is `Documents/Serial Studio` by default. To change the folder, use **Workspace Folder** in **Preferences > General**. Each extension gets its own folder, `<type>/<id>/`:
 
 ```text
 Documents/Serial Studio/Extensions/
@@ -145,11 +145,11 @@ Documents/Serial Studio/Extensions/
 
 ## Creating extensions
 
-This part is for extension authors. Installing only? You are done here.
+This part is for extension authors. If you only install extensions, you can stop reading here.
 
 ### Repository structure
 
-Directory names are convention; the `type` field in `info.json` decides what an extension is.
+The directory names are only a convention. What an extension is gets decided by the `type` field in its `info.json`.
 
 ```text
 my-repo/
@@ -216,7 +216,7 @@ Each extension has an `info.json` with metadata:
 
 Plugins add `entry`, `runtime`, and optionally `platforms` and `grpc` fields.
 
-A plugin lists the platforms it supports in its `platforms` field; Serial Studio picks the matching entry. Matching tries the exact `os/arch` key first, then `os/*` for every architecture of one system, then a bare `*`. It reads `aarch64` as `arm64` and `amd64` as `x86_64`. Valid keys: `darwin/*` (always universal), `linux/x86_64`, `linux/arm64`, `windows/*`, `windows/x86_64`.
+A plugin lists the platforms it supports in its `platforms` field, and Serial Studio picks the matching entry. It tries the exact `os/arch` key first, then `os/*` for every architecture of one system, then a bare `*`, reading `aarch64` as `arm64` and `amd64` as `x86_64`. Valid keys: `darwin/*` (always universal), `linux/x86_64`, `linux/arm64`, `windows/*`, `windows/x86_64`.
 
 See the [Plugin Development](Plugin-Development.md) guide for the full reference and examples.
 
@@ -246,9 +246,9 @@ Widgets add a `widget` block declaring the entity scope, the QML entry file, wha
 
 ### Theme materials and lettering
 
-To use a theme rather than write one, see **Preferences > General** or the quick test at the top of this page.
+If you want to use a theme and not write one, see **Preferences > General** or the quick test at the top of this page.
 
-A Serial Studio theme extension (type `theme`) is a JSON color table: `title`, `translations`, `parameters` and `colors`. Five optional sections extend it (`fonts`, `materials`, `surfaces`, `styles`, `widgets`), and `parameters` accepts one new key, `icon-pack`. A theme without them looks exactly as it always did, and an older Serial Studio reads the same file as a color-only theme, so keep the color table complete.
+A Serial Studio theme extension (type `theme`) is a JSON color table: `title`, `translations`, `parameters` and `colors`. Five optional sections extend it (`fonts`, `materials`, `surfaces`, `styles`, `widgets`), and `parameters` accepts one new key, `icon-pack`. A theme without them looks exactly as it always did. An older Serial Studio reads the same file as a color-only theme, so keep the color table complete.
 
 ```json
 {
@@ -274,7 +274,7 @@ A Serial Studio theme extension (type `theme`) is a JSON color table: `title`, `
 | `widgets` | `"led": "lamp"` draws LED Panel indicators as panel lamps. Standard output buttons are drawn as panel push buttons; `"output": "plain"` keeps the flat button. |
 | `parameters` | Beside `code-editor-theme` and `start-icon`, an optional `"icon-pack"` names the bundled icon pack the theme looks best with (`fluent`, `glass`, `outline`). It applies while the user's pack preference is *Follow theme*; a name this build does not bundle falls back to the standard set. A theme carries no icon artwork of its own. |
 
-A theme is data. It selects recipes Serial Studio already has and cannot load a file or run anything. A name Serial Studio does not know is skipped with a warning in the log.
+A theme is data. It selects recipes Serial Studio already has and cannot load a file or run anything. If it uses a name Serial Studio does not know, that name is skipped with a warning in the log.
 
 ### Hosting
 
@@ -284,4 +284,4 @@ On GitHub, create a repository and share the raw manifest URL:
 https://raw.githubusercontent.com/your-org/extensions/main/manifest.json
 ```
 
-For a local folder, click **Repos** in the Extension Manager toolbar (Pro), then **Browse…** to pick a folder that contains `manifest.json`. Any web server also works if it serves HTTPS, and relative paths in `files` resolve against the `info.json` URL. Plain `http://` URLs are refused.
+For a local folder, click **Repos** in the Extension Manager toolbar (Pro), then **Browse…** to pick a folder that contains `manifest.json`. Any web server also works as long as it serves HTTPS (plain `http://` URLs are refused), and relative paths in `files` resolve against the `info.json` URL.

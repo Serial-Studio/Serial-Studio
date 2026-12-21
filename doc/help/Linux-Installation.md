@@ -50,7 +50,7 @@ Expected output:
 Serial-Studio-Pro-<version>-Linux-x64.rpm: digests signatures OK
 ```
 
-If it does not print `OK`, do not install: re-download the file and check again.
+If it doesn't print `OK`, don't install: re-download the file and check again.
 
 Install with your package manager so dependencies resolve automatically:
 
@@ -72,7 +72,7 @@ configured repositories. Uninstall with `sudo apt remove serial-studio-pro`.
 
 To start it, open **Serial Studio Pro** from the application menu or run `serial-studio-pro`.
 
-The `.deb` carries an embedded origin signature that `apt` and `dpkg` ignore. You do not need to do anything; the [Signing key](#signing-key) section has the detail for auditing tools.
+The `.deb` carries an embedded origin signature that `apt` and `dpkg` ignore. You don't need to do anything; the [Signing key](#signing-key) section has the detail for auditing tools.
 
 ## AppImage
 
@@ -99,7 +99,7 @@ The AppImage embeds a GPG signature from the release key. `--appimage-signature`
 
 ## Serial port permissions
 
-The adapter is plugged in, the port shows up as `/dev/ttyACM0` or `/dev/ttyUSB0`, and opening it fails with "permission denied". Linux assumes you did not mean to talk to hardware until you join the group that may: your user is not in the `dialout` group yet (`uucp` on Arch-based systems).
+The adapter is plugged in, the port shows up as `/dev/ttyACM0` or `/dev/ttyUSB0`, and opening it fails with "permission denied". Linux assumes you didn't mean to talk to hardware until you join the group that may: your user isn't in the `dialout` group yet (`uucp` on Arch-based systems).
 
 Find the port with `ls /dev/ttyACM* /dev/ttyUSB*`, then add yourself to the group:
 
@@ -113,13 +113,13 @@ Log out and back in (or reboot), then check with `groups`: `dialout` should be l
 
 Serial Studio runs on Debian 10, RHEL 8 and Rocky Linux 8 or newer, on x86_64 and ARM64. Musl-based systems such as Alpine are not supported. Every release is smoke-tested on RHEL 8 / Rocky Linux 8 and Debian 10.
 
-Each package carries its own glibc and launches Serial Studio through it, so the glibc on your system does not matter. Programs that Serial Studio starts, for example through the Process driver, still use your system's libraries.
+Each package carries its own glibc and launches Serial Studio through it, so the glibc on your system doesn't matter. Programs that Serial Studio starts, for example through the Process driver, still use your system's libraries.
 
 Error `version 'GLIBC_2.34' not found`: you have a release up to 4.0.3, which used the host glibc. Download the latest release.
 
 ## Signing key
 
-Optional: checking the key is not required to install. RPM, DEB and AppImage downloads are all signed with the Serial Studio release key. The `.deb` signature is the `debsigs` `_gpgorigin` member, which `debsig-verify` can check:
+Optional: you don't have to check the key to install. RPM, DEB and AppImage downloads are all signed with the Serial Studio release key. The `.deb` signature is the `debsigs` `_gpgorigin` member, which `debsig-verify` can check:
 
 | Field       | Value |
 |-------------|-------|

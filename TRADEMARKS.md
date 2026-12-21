@@ -12,7 +12,7 @@ modify, or redistribute the code.
 
 ## Uses that need no permission
 
-- **Nominative use.** Referring to Serial Studio by name to identify it —
+- **Nominative use.** Referring to Serial Studio by name to identify it,
   in articles, documentation, tutorials, package descriptions, comparisons,
   academic work, or statements such as "compatible with Serial Studio" or
   "based on Serial Studio source code".
@@ -34,7 +34,7 @@ modify, or redistribute the code.
 
 If you distribute a modified build (as the GPL entitles you to), you must:
 
-- Rename it — do not call the application "Serial Studio" and do not ship the
+- Rename it: do not call the application "Serial Studio" and do not ship the
   official logo or icons as its branding.
 - You may state, in text, that it is derived from Serial Studio and link to the
   official repository. This is nominative use and is welcome.

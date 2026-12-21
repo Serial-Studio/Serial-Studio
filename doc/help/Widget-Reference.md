@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your board prints `21.5,48` once a second. In the [Project Editor](Project-Editor.md) each value becomes a **dataset**, and datasets live in a **group**. A dataset shows one value and a group shows several together. To give the first dataset a gauge, select it in the Project Editor and set its **Widget** to Gauge, with a range. The project file stores that as the JSON below. You never have to edit it by hand, and the keys on this page are project-file keys.
+Your board prints `21.5,48` once a second. In the [Project Editor](Project-Editor.md) each value becomes a **dataset**, and datasets live in a **group**. A dataset shows one value and a group shows several together. To give the first dataset a gauge, select it in the Project Editor and set its **Widget** to Gauge, with a range. The project file stores that as the JSON below. You never have to edit it by hand; the keys on this page are project-file keys.
 
 ```json
 { "title": "Temperature", "units": "C", "widget": "gauge", "widgetMin": 0, "widgetMax": 100 }
@@ -190,7 +190,7 @@ Bar, Gauge, Compass and Meter each have two pages; see their sections.
 - Mouse wheel to zoom, drag to pan, hover for a frequency/time readout. Reset view from the toolbar.
 - Configurable history depth: 16 to 4096 stored rows.
 - Draws the same [frequency markers](#frequency-markers) as the FFT Plot.
-- **Y-axis source.** Defaults to elapsed time. Set `waterfallYAxis` to another dataset's `uniqueId` to drive the Y axis from that dataset's value instead. This is typically used for order-tracking plots (for example RPM vs. frequency).
+- **Y-axis source.** Defaults to elapsed time. Set `waterfallYAxis` to another dataset's `uniqueId` to drive the Y axis from that dataset's value instead, typically for order-tracking plots (for example RPM vs. frequency).
 - Best for: vibration order tracking, audio spectrograms, RF band monitoring, transient frequency events.
 - Configuration fields: `waterfall: true`, `waterfallYAxis` (0 = time; otherwise the `uniqueId` of the dataset to use as the Y axis), plus the FFT fields listed in this section.
 - Pro, with a license or during the 14-day trial; see [Pro vs Free](Pro-vs-Free.md).
@@ -233,11 +233,11 @@ An alarm band is a value range with a color and a severity. This gauge draws an 
   "alarmBands": [ { "min": 80, "max": 100, "severity": 2, "label": "Hot" } ] }
 ```
 
-Edit bands with the **Alarm Bands** button in the dataset toolbar (next to **Transform**). It opens a dialog with presets (Tachometer, Speedometer, Engine Temperature, Pressure, Battery Voltage, Fuel Level, Signal Strength, CPU / System Load, OK / Warning / Critical, Indicator (On / Off), Fault Indicator), a per-band color picker, severity selector, blink toggle, and a live preview strip.
+You edit bands with the **Alarm Bands** button in the dataset toolbar (next to **Transform**), which opens a dialog with presets (Tachometer, Speedometer, Engine Temperature, Pressure, Battery Voltage, Fuel Level, Signal Strength, CPU / System Load, OK / Warning / Critical, Indicator (On / Off), Fault Indicator), a per-band color picker, severity selector, blink toggle, and a live preview strip.
 
 Bar, Gauge, Meter, Bar Panel, and LED Panel widgets render alarm bands. Bands are always drawn in full: muted zones along the bar track (Bar / Bar Panel) or arc segments on the dial rim (Gauge / Meter). The fill or needle takes the active band's color, so a value in the normal range reads as a green signal. A value outside every band takes the nearest band's severity, so overrange data renders as critical rather than unclassified. LED Panel entries light in the active band's color. The tachometer convention (white below normal, green operating range, yellow caution, red redline) is one setup; any combination of ranges and colors is allowed.
 
-Bands take effect only on a dataset that one of these widgets shows: a dataset with a Bar, Gauge, or Meter widget, or any dataset in a Bar Panel or LED Panel group. **Hide on Dashboard** removes the first case, because a hidden dataset gets no widget of its own; Bar Panel rows and LED Panel lights are unaffected. On any other dataset (a plot-only dataset, for example) the bands are kept in the project file but are not drawn, post no notification, and raise no [alarm point](Aural-Alerts.md). Assigning one of the widgets again brings them back.
+Bands take effect only on a dataset that one of these widgets shows: a dataset with a Bar, Gauge, or Meter widget, or any dataset in a Bar Panel or LED Panel group. **Hide on Dashboard** removes the first case, because a hidden dataset gets no widget of its own; Bar Panel rows and LED Panel lights are unaffected. On any other dataset (a plot-only dataset, for example) the bands are kept in the project file but aren't drawn, post no notification, and raise no [alarm point](Aural-Alerts.md). Assigning one of the widgets again brings them back.
 
 Three dataset options in the Widget Settings control when bands alert:
 
@@ -308,7 +308,7 @@ On load, an entry whose `freq` is not above 0 is dropped, an `endFreq` not above
 
 ## Utility widgets
 
-Terminal, Clock and Stopwatch are dashboard-level utility widgets, free in every build. They are not attached to any group or dataset. Toggle them with the **Console**, **Clock** and **Stopwatch** buttons on the dashboard taskbar, or from the **Start menu**. Each remembers between sessions whether it was on; all three start off.
+Terminal, Clock and Stopwatch are dashboard-level utility widgets, free in every build, and they aren't attached to any group or dataset. Toggle them with the **Console**, **Clock** and **Stopwatch** buttons on the dashboard taskbar, or from the **Start menu**. Each remembers between sessions whether it was on; all three start off.
 
 ### Terminal
 
@@ -395,9 +395,9 @@ Every dataset in a project file supports these visualization-related fields:
 
 ## Dashboard layout
 
-Widgets are windows on the dashboard canvas. Drag the title bar to move one, resize from edges and corners, minimize to the taskbar or maximize to fill the canvas. Right-click the canvas to tile windows or set a wallpaper. Positions and sizes are saved per project via `widgetSettings`. For the Actions panel, see [Actions](Actions.md).
+Widgets are windows on the dashboard canvas. You move one by dragging its title bar and resize it from the edges and corners; it can be minimized to the taskbar or maximized to fill the canvas. Right-click the canvas to tile windows or set a wallpaper. Positions and sizes are saved per project via `widgetSettings`. For the Actions panel, see [Actions](Actions.md).
 
-Most widgets carry a small toolbar of icon buttons along their top edge that appears once the widget is large enough to fit it. Every button on every widget toolbar is listed in the [Toolbar & Button Reference](Toolbar-Reference.md#dashboard-widget-toolbars).
+Most widgets carry a small toolbar of icon buttons along their top edge, which appears once the widget is large enough to fit it. Every button on every widget toolbar is listed in the [Toolbar & Button Reference](Toolbar-Reference.md#dashboard-widget-toolbars).
 
 ## See also
 

@@ -2,7 +2,7 @@
 
 You have a CAN adapter plugged into a car, a motor controller or a pair of boards, and you want the values on a dashboard. The CAN Bus driver reads frames from the bus and hands them to Serial Studio. If you have a DBC file that names the signals, you can skip the parser entirely.
 
-This driver needs a CAN adapter (or a CAN-capable board with a transceiver) and a live bus. An Arduino or ESP32 that only calls `Serial.println` is a UART device, not a CAN one: use the [UART driver](Drivers-UART.md) for that.
+You need a CAN adapter (or a CAN-capable board with a transceiver) and a live bus for this driver. An Arduino or ESP32 that only calls `Serial.println` is a UART device, not a CAN one, so use the [UART driver](Drivers-UART.md) for that.
 
 The CAN Bus driver is a Pro feature. The official build runs it with a license or during the 14-day trial that starts at first launch; see [Pro vs Free](Pro-vs-Free.md).
 
@@ -14,7 +14,7 @@ The CAN Bus driver is a Pro feature. The official build runs it with a license o
 4. In the CAN Bus Setup panel, click **Import DBC File…** and choose your `.dbc` file. A DBC file is a text file from the vehicle or device maker that names each signal in a CAN message (see [DBC: the signal database](#dbc-the-signal-database)). Serial Studio generates a project from it (see [Auto-Generating Projects](Auto-Generating-Projects.md)).
 5. Connect.
 
-No DBC file? Skip step 4 and write a parser by hand, see [Frame parsing](#frame-parsing). No hardware yet? Pick `virtualcan` as the CAN Driver and tick **Loopback** to try the driver without an adapter.
+If you have no DBC file, skip step 4 and write a parser by hand (see [Frame parsing](#frame-parsing)). No hardware yet? Pick `virtualcan` as the CAN Driver and tick **Loopback** to try the driver without an adapter.
 
 | Your adapter | CAN Driver |
 |--------------|------------|
@@ -26,14 +26,14 @@ No DBC file? Skip step 4 and write a parser by hand, see [Frame parsing](#frame-
 | CSS Electronics CANsub (USB or Ethernet) | `CANsub` |
 | No hardware, just testing | `virtualcan` |
 
-Qt's own plugins also provide `vectorcan`, `systeccan` and `tinycan`. The three Serial Studio backends (`canable_gsusb`, `slcan`, `seeed_usbcan`) talk to the adapter directly and need no vendor SDK; the PCAN, Vector, SysTec and Tiny-CAN plugins need the vendor's driver installed. The `CANsub` plugin is included with Serial Studio on Windows, macOS and Linux and needs no driver; the first refresh of its interface list takes about two seconds while it searches the network for devices.
+Qt's own plugins also provide `vectorcan`, `systeccan` and `tinycan`. The three Serial Studio backends (`canable_gsusb`, `slcan`, `seeed_usbcan`) talk to the adapter directly and need no vendor SDK, whereas the PCAN, Vector, SysTec and Tiny-CAN plugins need the vendor's driver installed. The `CANsub` plugin is included with Serial Studio on Windows, macOS and Linux and needs no driver. Expect the first refresh of its interface list to take about two seconds while it searches the network for devices.
 
 ## CAN basics
 
 Three ideas are enough to use this driver.
 
 - **Arbitration ID.** Identifies the message, not a destination. 11 bits is "standard", 29 bits is "extended". When two nodes talk at once the lower ID wins, so a lower ID means higher priority. Your parser compares the ID to pick out the message you want.
-- **Data.** 0 to 8 bytes in classic CAN, up to 64 in CAN FD. The bytes are vendor-defined: what byte 3 of message `0x7E8` means is written in the DBC file or the OEM's spec. The frame carries the byte count in its DLC (data length code) field.
+- **Data.** 0 to 8 bytes in classic CAN, up to 64 in CAN FD. The bytes are vendor-defined, so to find out what byte 3 of message `0x7E8` means you look in the DBC file or the OEM's spec. The frame carries the byte count in its DLC (data length code) field.
 - **Bit rate.** Every node on the bus must run the same one, such as 125 kbps, 250 kbps, 500 kbps or 1 Mbps. CAN FD adds a second, faster rate for the data phase of each frame, and up to 64 bytes of payload, while the arbitration phase stays at the slower rate.
 
 ### DBC: the signal database
@@ -47,7 +47,7 @@ BO_ 256 EngineData: 8 ECU
  SG_ EngineTemp : 24|8@1+ (1,-40) [-40|215] "°C" Dashboard
 ```
 
-That declares message ID 256 (`0x100`), 8 bytes long, sent by `ECU` (the sending device) and received by `Dashboard`. It contains three signals:
+That declares message ID 256 (`0x100`), 8 bytes long, sent by `ECU` (the sending device) and received by `Dashboard`. The message has three signals:
 
 - **EngineRPM** at bit 0, 16 bits wide, little-endian, unsigned, factor 0.25, offset 0, range 0-16383, units rpm.
 - **ThrottlePosition** at bit 16, 8 bits wide, factor 0.392, offset 0, units %.
@@ -57,7 +57,7 @@ Serial Studio's importer reads the file and generates a project (see [Auto-Gener
 
 ## Setup settings (Pro)
 
-Select **CAN Bus** in the Setup panel's Connection dropdown and these fields appear. Everything except **CAN Driver** stays hidden until an interface is detected.
+These fields appear when you select **CAN Bus** in the Setup panel's Connection dropdown. Until an interface is detected, everything except **CAN Driver** stays hidden.
 
 | Setting | Controls | Default |
 |---------|----------|---------|
@@ -73,7 +73,7 @@ Select **CAN Bus** in the Setup panel's Connection dropdown and these fields app
 
 The driver runs on the main thread, with Qt's async I/O delivering frames by signal; see [Threading and Timing Guarantees](Threading-and-Timing.md).
 
-For Linux SocketCAN, the interface must be brought up from a terminal *before* Serial Studio connects:
+On Linux SocketCAN, you must bring the interface up from a terminal *before* Serial Studio connects:
 
 ```sh
 sudo ip link set can0 type can bitrate 500000
@@ -89,7 +89,7 @@ sudo ip link set up can0
 
 ### Listen-Only support
 
-Only the `canable_gsusb` backend puts the adapter in listen-only mode. The `slcan`, `seeed_usbcan` and Qt plugin backends (`socketcan`, `peakcan`, `vectorcan`, `systeccan`, `tinycan`) open the adapter in normal mode whatever the checkbox says, so it acknowledges every frame on the bus. On Linux SocketCAN, set listen-only on the interface itself: `sudo ip link set can0 type can bitrate 500000 listen-only on`. The checkbox does not block transmission either: output controls, actions and scripts still send frames.
+Only the `canable_gsusb` backend puts the adapter in listen-only mode. The `slcan`, `seeed_usbcan` and Qt plugin backends (`socketcan`, `peakcan`, `vectorcan`, `systeccan`, `tinycan`) open the adapter in normal mode whatever the checkbox says, so it acknowledges every frame on the bus. On Linux SocketCAN, set listen-only on the interface itself: `sudo ip link set can0 type can bitrate 500000 listen-only on`. Note that the checkbox does not block transmission either. Output controls, actions and scripts still send frames.
 
 > **Connecting to a bus that runs equipment.** An adapter in normal mode is a node on the bus. At the wrong bitrate it flags the traffic as errors and transmits error frames, which can push the other nodes into error-passive or bus-off and stop the machine. Confirm the bitrate first, use a backend that applies Listen-Only when you only want to watch, and treat every output control, action and script that sends frames as a command to that equipment.
 
@@ -102,7 +102,7 @@ Serial Studio publishes every received CAN frame to the frame parser as a binary
 | Standard (11-bit) | `[ID_hi, ID_lo, DLC, payload...]` | 11 bytes |
 | Extended (29-bit) | `[0x80 \| (ID >> 24 & 0x1F), ID23..16, ID15..8, ID7..0, DLC, payload...]` | 13 bytes |
 
-Bit 7 of the first byte marks an extended frame; only the low 5 bits of that byte carry ID bits, so the 29-bit ID is split 5 + 8 + 8 + 8. Transmitting uses the same layout: write the header and payload bytes and the driver assembles the CAN frame.
+Bit 7 of the first byte marks an extended frame. Only the low 5 bits of that byte carry ID bits, so the 29-bit ID is split 5 + 8 + 8 + 8. Transmitting uses the same layout: you write the header and payload bytes, and the driver assembles the CAN frame.
 
 To receive those raw bytes in `parse(frame)`, open the Project Editor and set the source's **Frame Detection** to **No Delimiters** and its **Data Conversion** to **Binary (Direct)** (`decoder: 3` in the project file). A standard frame `01 00 08 11 22 ...` is ID `0x100`, 8 data bytes, first byte `0x11`:
 
@@ -118,13 +118,13 @@ function parse(frame) {
 
 The first byte holds ID bits 10 to 8, hence the `0x07` mask. The returned array becomes dataset 1, which you add in the Project Editor.
 
-In a DBC-imported project the auto-generated parser is a Lua frame parser built from the DBC: a declarative per-message spec plus a generic decoder that dispatches by CAN ID, extracts each signal at the documented bit offset, applies factor and offset, and publishes the value into the matching dataset. The imported source starts on the Lua platform. When the project is built by hand, the dispatch logic can be written in Lua or JavaScript; see [Frame Parser Scripting](Frame-Parser.md).
+In a DBC-imported project the auto-generated parser is a Lua frame parser built from the DBC. It has a declarative per-message spec plus a generic decoder that dispatches by CAN ID, extracts each signal at the documented bit offset, applies factor and offset, and publishes the value into the matching dataset. The imported source starts on the Lua platform. If you build the project by hand, you can write the dispatch logic in Lua or JavaScript; see [Frame Parser Scripting](Frame-Parser.md).
 
 ### Multi-frame reassembly
 
-Advanced: skip this unless your messages exceed 8 bytes. A diagnostic reply is longer than 8 bytes and arrives in pieces. A classic CAN frame carries at most 8 data bytes, 64 with CAN FD, so the protocols that move longer messages split them across frames. J1939-21 announces a transfer with a `TP.CM` packet (PGN `0xEC00`) and streams the body as `TP.DT` packets (PGN `0xEB00`). ISO-TP (ISO 15765-2, the transport under UDS and OBD-II) sends a FirstFrame followed by ConsecutiveFrames. Decoding either one in a frame parser means carrying session state between frames.
+Advanced: skip this unless your messages exceed 8 bytes. A diagnostic reply is longer than 8 bytes and arrives in pieces. A classic CAN frame carries at most 8 data bytes, 64 with CAN FD, so the protocols that move longer messages split them across frames. J1939-21 announces a transfer with a `TP.CM` packet (PGN `0xEC00`) and streams the body as `TP.DT` packets (PGN `0xEB00`). ISO-TP (ISO 15765-2, the transport under UDS and OBD-II) sends a FirstFrame followed by ConsecutiveFrames. To decode either one in a frame parser, you would have to carry session state between frames.
 
-Tick **Multi-Frame Reassembly** in the Setup panel (Pro, CAN Bus driver) and the driver does it instead. It is off by default, because reading the J1939 transport parameter groups on a bus that does not speak J1939 would turn ordinary traffic into synthesized long frames. It claims only two kinds of traffic:
+Tick **Multi-Frame Reassembly** in the Setup panel (Pro, CAN Bus driver) and the driver does it instead. The option is off by default, because reading the J1939 transport parameter groups on a bus that does not speak J1939 would turn ordinary traffic into synthesized long frames. When it is on, it claims only two kinds of traffic:
 
 - **J1939**: extended (29-bit) frames whose parameter group is `TP.CM` or `TP.DT`.
 - **ISO-TP**: the ISO 15765-4 diagnostic identifiers (11-bit `0x7E0` to `0x7EF`, 29-bit
@@ -133,11 +133,11 @@ Tick **Multi-Frame Reassembly** in the Setup panel (Pro, CAN Bus driver) and the
 
 Everything else on the bus is published exactly as it was with the option off.
 
-A completed message arrives as one extended-format frame whose DLC byte is `0xFF`, the marker for a reassembled payload: `[0x80|ID28..24, ID23..16, ID15..8, ID7..0, 0xFF, payload...]`. The payload is appended whole, so a reassembled frame is longer than the 13 bytes of a raw extended frame (see [Frame parsing](#frame-parsing)) and is not capped at 64 data bytes. For J1939 the identifier is rebuilt from the transfer's priority, PGN and source address; for ISO-TP it is the identifier the session arrived on. The timestamp is the capture time of the message's **first** packet, not of the fragment that completed it. A long transfer is dated when it began.
+A completed message arrives as one extended-format frame whose DLC byte is `0xFF`, the marker for a reassembled payload: `[0x80|ID28..24, ID23..16, ID15..8, ID7..0, 0xFF, payload...]`. The payload is appended whole, so a reassembled frame is longer than the 13 bytes of a raw extended frame (see [Frame parsing](#frame-parsing)) and is not capped at 64 data bytes. For J1939 the identifier is rebuilt from the transfer's priority, PGN and source address; for ISO-TP it is the identifier the session arrived on. The timestamp is the capture time of the message's **first** packet, not of the fragment that completed it, so a long transfer is dated when it began.
 
-Reassembly is listen-only. FlowControl frames are consumed and never sent, and a J1939 session opens on the announcement without waiting for a CTS that Serial Studio will not transmit, so the feature works while tapping a bus between two other nodes.
+Reassembly is listen-only. FlowControl frames are consumed and never sent, and a J1939 session opens on the announcement without waiting for a CTS that Serial Studio will not transmit. That is why the feature works while you tap a bus between two other nodes.
 
-The limits are fixed, and a session that exceeds one is dropped whole and counted rather than truncated into a half-decoded message:
+The limits are fixed. A session that exceeds one is dropped whole and counted; it is never truncated into a half-decoded message:
 
 | Limit | Value |
 |---|---|
@@ -146,7 +146,7 @@ The limits are fixed, and a session that exceeds one is dropped whole and counte
 | ISO-TP message size | 4095 bytes |
 | Session timeout since the last fragment | 750 ms |
 
-`io.canbus.getConfig` reports the current state and the per-protocol counters (`completed`, `timeouts`, `aborted`, `malformed`, `sizeOverruns`, `sequenceErrors`, `sessionOverruns`). Unticking and re-ticking the **Multi-Frame Reassembly** checkbox clears both the counters and any half-collected session. See [API Reference](API-Reference.md).
+`io.canbus.getConfig` reports the current state and the per-protocol counters (`completed`, `timeouts`, `aborted`, `malformed`, `sizeOverruns`, `sequenceErrors`, `sessionOverruns`). To clear both the counters and any half-collected session, untick the **Multi-Frame Reassembly** checkbox and tick it again. See [API Reference](API-Reference.md).
 
 ### API control
 
@@ -162,7 +162,7 @@ The `io.canbus.*` commands work only while the API Server is enabled (off by def
 | `setLoopback` | `enabled` | Loopback on or off. |
 | `setListenOnly` | `enabled` | Listen-Only on or off. |
 
-Read-only: `getConfig`, `listPlugins`, `listInterfaces`, `listBitrates`, `getInterfaceError`. Multi-frame reassembly has no setter in the API: tick it in the Setup panel, then read `tpReassembly` and its counters back from `getConfig`. For the AI Assistant the setters are device-gated: blocked until the user ticks **Allow device control**, and each call still requires confirmation.
+Read-only: `getConfig`, `listPlugins`, `listInterfaces`, `listBitrates`, `getInterfaceError`. Multi-frame reassembly has no setter in the API, so tick it in the Setup panel, then read `tpReassembly` and its counters back from `getConfig`. For the AI Assistant the setters are device-gated: they are blocked until the user ticks **Allow device control**, and each call still requires confirmation.
 
 For step-by-step setup, see the [Protocol Setup Guides, CAN Bus section](Protocol-Setup-Guides.md).
 

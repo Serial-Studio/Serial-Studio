@@ -6,9 +6,9 @@
 
 ## Overview
 
-This project simulates the electron probability distribution of a hydrogen atom's 1s orbital using Monte Carlo sampling. Data streams over UDP for real-time visualization in Serial Studio.
+This project simulates the electron probability distribution of a hydrogen atom's 1s orbital using Monte Carlo sampling. The samples stream over UDP, and Serial Studio visualizes them in real time.
 
-It's not a classical orbit model. Instead, it shows probabilistic electron positions derived from quantum mechanics, as a dynamic 3D cloud.
+This isn't a classical orbit model: the points are probabilistic electron positions derived from quantum mechanics, shown as a dynamic 3D cloud.
 
 > This project uses features that need a paid license. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -31,9 +31,7 @@ Electron positions are computed in spherical coordinates, then converted to Cart
 
 ## Project features
 
-- Real-time 3D visualization of the electron cloud.
-- Plot of probability density along the X-axis.
-- 1 kHz data stream for smooth updates.
+The project has a real-time 3D visualization of the electron cloud and a plot of probability density along the X-axis. The data stream runs at 1 kHz for smooth updates.
 
 ## Data format
 
@@ -62,8 +60,7 @@ Connecting launches `hydrogen.py` automatically via a bundled control loop, so t
 
 ## Visualizations
 
-- **3D Plot (`3D Visualization`).** The live electron cloud in space, driven by the `X`, `Y`, and `Z` datasets.
-- **Plot (`Probability Density`).** The `ψ²` dataset plotted against `X`, showing spatial density.
+The 3D Plot (`3D Visualization`) is the live electron cloud in space, driven by the `X`, `Y`, and `Z` datasets. The Plot (`Probability Density`) draws the `ψ²` dataset against `X`, which shows spatial density.
 
 ## Files included
 

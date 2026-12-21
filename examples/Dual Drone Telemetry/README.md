@@ -4,13 +4,13 @@
 
 **Prerequisites:** Serial Studio Pro and Python 3 for the drone simulator.
 
-A multi-source drone telemetry simulator that shows Serial Studio receiving and visualizing data from two independent devices at the same time, each with its own camera feed, GPS coordinates, flight dynamics, and battery monitoring.
+This is a multi-source drone telemetry simulator. Serial Studio receives and visualizes data from two independent devices at the same time, and each device has its own camera feed, GPS coordinates, flight dynamics, and battery monitoring.
 
 ![Dual drone telemetry screenshot](doc/screenshot.png)
 
 ## Overview
 
-Two simulated drones fly different flight profiles over the Swiss Alps near Zermatt, each transmitting telemetry and synthetic camera imagery over separate TCP connections.
+Two simulated drones fly different flight profiles over the Swiss Alps near Zermatt. Each one transmits its telemetry and synthetic camera imagery over a separate TCP connection.
 
 > Connecting both drones at once, the Image View camera feeds, the output control panels, and the Canvas state visualizer need a Serial Studio Pro license. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -23,16 +23,9 @@ Two simulated drones fly different flight profiles over the Swiss Alps near Zerm
 
 Camera images are fetched from ArcGIS World Imagery satellite tiles (free, no API key required) and cached locally. Each drone's view is centered on its GPS position and rotated to match heading.
 
-**Alpha satellite.** Photorealistic satellite camera view:
+Alpha has a photorealistic satellite camera view: real satellite imagery centered on the drone position and rotated to heading, under a green military-style HUD overlay with altitude, heading, and GPS coordinates.
 
-- Real satellite imagery centered on the drone position, rotated to heading.
-- Green military-style HUD overlay with altitude, heading, and GPS coordinates.
-
-**Bravo thermal.** Thermal/IR remap of satellite imagery:
-
-- Same satellite data remapped to an iron-bow thermal palette.
-- Iron-bow palette via OpenCV `COLORMAP_INFERNO`.
-- Amber FLIR-style HUD overlay with altitude, heading, and GPS coordinates.
+Bravo's view is a thermal/IR remap of the same satellite data. The imagery is remapped to an iron-bow thermal palette via OpenCV `COLORMAP_INFERNO`, and the HUD overlay is amber and FLIR-style, also with altitude, heading, and GPS coordinates.
 
 ### Output controls
 
@@ -47,7 +40,7 @@ Each drone has an output control panel on the dashboard with six interactive wid
 | **Return to Home** | Button       |                  | `RTH\r\n`                  |
 | **Crash**          | Button       |                  | `CRASH\r\n`                |
 
-**Throttle** scales the drone's airspeed. 50% is normal cruise, 0% is idle, 100% is full speed. **Heading** applies a rotational offset to the flight path. **Camera** turns the synthetic JPEG feed on or off (telemetry keeps streaming). **Takeoff** launches from the helipad (only when grounded). **RTH** triggers return-to-home, landing, and automatic battery recharge. **Crash** drops the TCP link to simulate a catastrophic failure.
+**Throttle** scales the drone's airspeed: 50% is normal cruise, 0% is idle, 100% is full speed. **Heading** applies a rotational offset to the flight path, and **Camera** turns the synthetic JPEG feed on or off (telemetry keeps streaming). **Takeoff** launches from the helipad, but only when the drone is grounded. **RTH** triggers return-to-home, landing, and automatic battery recharge. To simulate a catastrophic failure, **Crash** drops the TCP link.
 
 ### Telemetry per drone (11 fields)
 
@@ -76,7 +69,7 @@ The project includes a control loop that launches `dual_drone_telemetry.py` (whi
 pip install opencv-python numpy   # for camera imagery
 ```
 
-The simulator also works without opencv. You just won't get camera images. To run it yourself instead of letting the control loop start it, launch `python3 dual_drone_telemetry.py` before connecting.
+The simulator also works without opencv, but then you won't get camera images. To run it yourself instead of letting the control loop start it, launch `python3 dual_drone_telemetry.py` before connecting.
 
 ## Command-line options
 
@@ -108,7 +101,7 @@ Serial Studio sends commands back to the simulator over the same TCP connection.
 | `CAM`   | `ON` or `OFF`   | Enable or disable camera image transmission |
 | `TKO`   |                 | Launch from helipad (only when grounded) |
 | `RTH`   |                 | Return to helipad, land, and recharge battery |
-| `CRASH` |                 | Simulate catastrophic failure — drops the TCP link with a RST. Useful for testing how Serial Studio behaves when one source goes dark in multi-device mode while the other keeps streaming. |
+| `CRASH` |                 | Simulate catastrophic failure: drops the TCP link with a RST. Useful for testing how Serial Studio behaves when one source goes dark in multi-device mode while the other keeps streaming. |
 
 Commands are parsed on each simulation tick. Multiple commands can arrive per tick and are applied in order.
 

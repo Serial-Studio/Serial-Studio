@@ -4,7 +4,7 @@
 
 **Prerequisites:** Python 3.6 or later. Serial Studio's free features are enough.
 
-This example exercises Serial Studio's ANSI color and VT-100 terminal emulation support.
+The test script in this folder exercises Serial Studio's ANSI color and VT-100 terminal emulation support.
 
 ![Serial Studio ANSI Color Test](doc/screenshot.png)
 
@@ -73,31 +73,27 @@ This example exercises Serial Studio's ANSI color and VT-100 terminal emulation 
 
 ### Troubleshooting
 
-- **"ANSI Colors" checkbox is greyed out.** It only becomes selectable once **"Emulate
-  VT-100"** is checked.
-- **No output in the console.** Confirm the script and Serial Studio agree on the UDP
-  port (default `9000`) and that no other process is already bound to it.
+If the **"ANSI Colors"** checkbox is greyed out, check **"Emulate VT-100"** first; it only
+becomes selectable once that option is on.
+
+If nothing appears in the console, confirm the script and Serial Studio agree on the UDP
+port (default `9000`) and that no other process is already bound to it.
 
 ## Usage
 
 ### Run Full Test Suite
 
-Run the complete test script with all color tests:
+With no arguments the script runs every color test:
 
 ```bash
 python3 test_ansi_colors.py
 ```
 
-The script sends a full suite of ANSI color and VT-100 test sequences to Serial Studio via UDP. Watch the console pane to see:
-
-- All color combinations rendered with their ANSI codes
-- Background colors behind text
-- Rainbow effects and gradients
-- VT-100 cursor movement demonstrations
+It sends the full suite of ANSI color and VT-100 test sequences to Serial Studio via UDP. In the console pane you should see all the color combinations rendered with their ANSI codes, background colors behind text, rainbow effects and gradients, and the VT-100 cursor movement demonstrations.
 
 ### Command-Line Options
 
-You can also run individual test sections:
+To run one section on its own, pass its flag:
 
 ```bash
 # Text attributes (bold, italic, underline, ...)
@@ -130,11 +126,7 @@ python3 test_ansi_colors.py --help
 
 ## How It Works
 
-The script sends formatted test sequences as UDP datagrams to `127.0.0.1:9000`. Each test section includes:
-
-1. **Visual output**: Colored text/backgrounds displayed in the terminal
-2. **ANSI codes**: The escape sequences used (e.g., `\033[38;2;255;20;147m`)
-3. **Descriptions**: What each test demonstrates
+The script sends formatted test sequences as UDP datagrams to `127.0.0.1:9000`. Each test section shows the colored text or backgrounds as the terminal renders them, prints the escape sequences it used (e.g., `\033[38;2;255;20;147m`) and says what the test demonstrates.
 
 ## Color Code Reference
 
@@ -183,7 +175,7 @@ The script sends formatted test sequences as UDP datagrams to `127.0.0.1:9000`. 
 Where R, G, B are values from 0-255.
 
 ### Combined Colors
-Multiple codes can be combined with semicolons:
+Join several codes with semicolons to combine them:
 ```
 \033[31;47m              Red text on white background
 \033[1;32m               Bold green text
@@ -198,7 +190,7 @@ Multiple codes can be combined with semicolons:
 
 ## Example Output
 
-When you run the test, you should see colorful output in the Serial Studio console like:
+A run prints colored output like this in the Serial Studio console:
 
 ```
 [2] 4-bit Colors  (16 standard ANSI colors)
@@ -211,27 +203,19 @@ When you run the test, you should see colorful output in the Serial Studio conso
 ...
 ```
 
-Each color will be rendered in its actual color, with backgrounds displaying behind text.
+Each color is rendered in its actual color, and backgrounds show behind the text.
 
 ## Customization
 
-You can modify `test_ansi_colors.py` to:
-
-- Change the UDP host/port (`HOST`/`PORT` constants, default `127.0.0.1:9000`)
-- Add custom color combinations
-- Adjust timing delays between messages
-- Create your own color effects
+You can modify `test_ansi_colors.py`. The UDP host and port are the `HOST`/`PORT` constants (default `127.0.0.1:9000`). You can also add custom color combinations, adjust the timing delays between messages, or create your own color effects.
 
 ## Technical Details
 
-Serial Studio's ANSI color implementation:
-
-- **Color accuracy**: Full 24-bit RGB support (16.7M colors)
-- **Standards compliance**: Cursor movement, line erase, and SGR color codes (4-bit,
-  8-bit, 24-bit) follow VT-100/ANSI X3.64; most text-attribute SGR codes (dim, italic,
-  underline, blink, reverse, hidden, strikethrough) are not rendered
-- **Background rendering**: Separate passes for backgrounds and text to prevent overlap
-- **Optional**: Colors are only processed when "ANSI Colors" is enabled
+Serial Studio's ANSI color implementation has full 24-bit RGB support (16.7M colors). Cursor
+movement, line erase, and SGR color codes (4-bit, 8-bit, 24-bit) follow VT-100/ANSI X3.64, but
+most text-attribute SGR codes (dim, italic, underline, blink, reverse, hidden, strikethrough)
+are not rendered. Backgrounds and text are drawn in separate passes to prevent overlap. Colors
+are only processed when "ANSI Colors" is enabled.
 
 ## See Also
 

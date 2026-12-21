@@ -27,7 +27,7 @@ The [Complete Command Reference](#complete-command-reference) is a lookup table,
 
 ### The API Server
 
-The API Server is a TCP server inside Serial Studio. It is off by default and listens on port 7777 unless you change the port. Each message is one line of JSON, and each command gets one line of JSON back. With the server on (see [Quick Start](#quick-start)), this shell command asks Serial Studio for its connection state:
+The API Server is a TCP server inside Serial Studio. It's off by default, and it listens on port 7777 unless you change the port. You send one line of JSON per message and get one line of JSON back for each command. With the server on (see [Quick Start](#quick-start)), this shell command asks Serial Studio for its connection state:
 
 ```bash
 echo '{"type":"command","id":"1","command":"io.getStatus"}' | nc localhost 7777
@@ -37,7 +37,7 @@ echo '{"type":"command","id":"1","command":"io.getStatus"}' | nc localhost 7777
 {"type":"response","id":"1","success":true,"result":{"isConnected":false,"paused":false,"busType":0,"configurationOk":false}}
 ```
 
-The reply is trimmed here to its first fields. The `id` is any string you choose, and the response echoes it so you can match answers to requests. If a device is streaming, frames also arrive on the same socket as extra lines that no command asked for (see [Server-Push Messages](#server-push-messages)). The answer is the line with `"type":"response"`.
+The reply is trimmed here to its first fields. Pick any string for the `id`; the response echoes it, which is how you match answers to requests. If a device is streaming, frames also arrive on the same socket as extra lines that no command asked for (see [Server-Push Messages](#server-push-messages)). The answer is the line with `"type":"response"`.
 
 > **Identifier conventions.** Most API commands address objects through some combination of `sourceId`, `groupId`, `datasetId`, `index`, and `uniqueId`. They look interchangeable but are not. See the [Dataset Identity Model](Identity-Model.md) for the rules of thumb (mutate by `(groupId, datasetId)`, read by `uniqueId`, position by `index`).
 
@@ -49,7 +49,7 @@ In the catalog, a green circle marks a command available in every build and a bl
 
 ### Find the Live Command List
 
-The command sections below are a structured tour. The running server is authoritative, and any of these lists its commands:
+The command sections further down go through the API area by area, but the running server is the authority on what your build has. Any of these lists its commands:
 
 - **JSON over TCP**: send `api.getCommands` (no params). It returns `{name, description}` for every registered command.
 - **MCP**: send `tools/list` over JSON-RPC 2.0 (see [MCP Client](../../examples/MCP%20Client/)) for the same surface plus the input schema of each command.
@@ -96,11 +96,11 @@ print(api.send("io.getStatus"))
 
 It prints the same response as the `nc` example, as a Python dictionary. `send` skips push lines and returns the response whose `id` matches.
 
-The repository also ships a command-line client. Clone or download [Serial-Studio on GitHub](https://github.com/Serial-Studio/Serial-Studio), open a terminal in `examples/API Test/`, and run `python test_api.py send io.getStatus`. It needs Python 3 and nothing else. That script does the same job as the client above.
+There's also a command-line client in the repository. Clone or download [Serial-Studio on GitHub](https://github.com/Serial-Studio/Serial-Studio), open a terminal in `examples/API Test/`, and run `python test_api.py send io.getStatus`. It needs Python 3 and nothing else, and it does the same job as the client above.
 
 ## Enabling the API Server
 
-The API Server settings live in Preferences, on the **General** tab, under **API & Plugins**. Each change applies at once and persists across restarts.
+You'll find the API Server settings in Preferences, on the **General** tab, under **API & Plugins**. A change applies as soon as you make it, and it persists across restarts.
 
 | Setting | What it does |
 |---------|--------------|
@@ -126,7 +126,7 @@ On Windows, use the Python client from [Quick Start](#quick-start). If you chang
 
 ### Who Can Connect
 
-The API Server accepts local connections only (127.0.0.1 and ::1) and asks for no token. Any process on the machine can control Serial Studio, including that forgotten script from last month. Turn the API Server off when you are not using it.
+The API Server accepts local connections only (127.0.0.1 and ::1) and asks for no token. Any process on the machine can control Serial Studio, including that forgotten script from last month. Turn the API Server off when you're not using it.
 
 **Allow External API Connections** opens the server to the network. Every non-loopback client must then send the access token before any command is honored (see [Authentication for External Connections](#authentication-for-external-connections)). The server has no TLS, so across an untrusted network use a VPN or an SSH tunnel, and never expose the port to the internet. Local clients never need the token. The same server and token also carry the [Remote Dashboard](Remote-Dashboard.md) mirror: a second Serial Studio instance can attach as a read-only viewer of the local dashboard.
 
@@ -314,7 +314,7 @@ Connect, disconnect and authentication events are logged. The server never close
 
 ## Automation Use Cases
 
-The same few commands cover hardware-in-the-loop tests, production-line checks, lab runs and classroom demos: configure a source, connect, switch on an export, wait, close the export. This script logs an Arduino to CSV for 30 seconds. It uses the `Api` client from [Quick Start](#quick-start).
+The same few commands cover hardware-in-the-loop tests, production-line checks, lab runs and classroom demos: configure a source, connect, switch on an export, wait, close the export. This script logs an Arduino to CSV for 30 seconds, using the `Api` client from [Quick Start](#quick-start).
 
 ```python
 import time
@@ -369,7 +369,7 @@ sequenceDiagram
 4. Read responses, one JSON line per command. Push lines may arrive between them.
 5. Keep the connection open for as many commands as you like, and close it when done. The server never closes an idle connection.
 
-The server accepts up to 32 clients at once. Command responses go only to the socket that sent the command. Push messages (frames, raw data, lifecycle events) go to every authenticated client except an MCP session. State changes made by one client are visible to all clients.
+The server accepts up to 32 clients at once. A command's response goes only to the socket that sent the command, while push messages (frames, raw data, lifecycle events) go to every authenticated client except an MCP session. State changes made by one client are visible to all clients.
 
 > **gRPC**: The same commands are available over gRPC on port 8888, with binary streaming. The gRPC server starts and stops with the API Server, which is off by default. See [gRPC Server](gRPC-Server.md).
 
@@ -521,15 +521,15 @@ A client that issues commands on a long-lived socket while a device is streaming
 
 ## Complete Command Reference
 
-The API provides **460+ commands** across the modules listed below; enumerate the live surface
-with `api.getCommands`, which is the source of truth for the build you are running.
+The API has **460+ commands** across the modules listed below. To see what the build you're
+running has, call `api.getCommands`; that list is the source of truth.
 
 Every command in this reference carries the badge of the build that registers it: 🟢 in every
 build, 🔵 in commercial builds only. A handful of 🟢 sections hold individually gated entries
 (`project.source.add`, `delete` and `update` answer `COMMERCIAL_REQUIRED` in a GPL build);
 those carry the 🔵 badge inside the section.
 
-When a command is invoked through the AI Assistant rather than a raw TCP/JSON client, it is additionally gated by a five-tier safety system (Safe, Confirm, Always confirm, Device-gated, Blocked); see [The safety tiers](AI-Assistant.md#the-safety-tiers). A batch (`project.batch`, `assistant.project.bulkApply`) takes the strictest tier among its operations: a blocked operation refuses the whole batch before anything runs, an always-confirm operation needs a click even with auto-approve on, a batch inside a batch is refused, and the approval card lists every operation.
+When a command is invoked through the AI Assistant rather than a raw TCP/JSON client, it is also gated by a five-tier safety system (Safe, Confirm, Always confirm, Device-gated, Blocked); see [The safety tiers](AI-Assistant.md#the-safety-tiers). A batch (`project.batch`, `assistant.project.bulkApply`) takes the strictest tier among its operations: a blocked operation refuses the whole batch before anything runs, an always-confirm operation needs a click even with auto-approve on, a batch inside a batch is refused, and the approval card lists every operation.
 
 **GPL Build (281 commands):**
 - API introspection: 1 command
@@ -1874,7 +1874,7 @@ python test_api.py send dashboard.getTimeRange
 #### 🟢 `project.dashboard.setWidgetTitle`
 Set (or clear) a display-title override for the dataset or group with the given `uniqueId`.
 
-Overrides come in two scopes. Without `widgetType` the override is **entity-level**: every
+An override has one of two scopes. Without `widgetType` it is **entity-level**, and every
 widget of that dataset or group displays it. With `widgetType` it is **widget-level** and
 targets only that widget kind, so a dataset shown as Plot, FFT, and Waterfall can give
 each its own name. Widget-level wins over entity-level, which wins over the canonical
@@ -2441,7 +2441,7 @@ to preview the renumbering without committing.
   "projectEpoch": 9
 }
 ```
-With `dryRun: true`, the response additionally sets `"dryRun": true` and
+With `dryRun: true`, the response also sets `"dryRun": true` and
 `"moved": false`, and nothing is written.
 
 **Errors:**
@@ -2767,7 +2767,7 @@ to preview the renumbering without committing.
   "projectEpoch": 8
 }
 ```
-With `dryRun: true`, the response additionally sets `"dryRun": true` and
+With `dryRun: true`, the response also sets `"dryRun": true` and
 `"moved": false`, and nothing is written.
 
 **Errors:**
@@ -2847,7 +2847,7 @@ Set a dataset's per-value transform code. Setting non-empty code needs a license
 - `code` (string): Transform source (Lua or JS, must match `language`). Pass an empty string to clear it.
 - `language` (int, optional): 0=JavaScript, 1=Lua. If omitted, the dataset inherits the source's `frameParserLanguage` (Built-In sources inherit Lua).
 
-If this dataset is compute-only (no slot in the parser output array), also set `virtual: true` via `project.dataset.setVirtual` or `project.dataset.update` -- otherwise the dataset reads empty channel data. A transform may read RAW values from any dataset but only FINAL values of datasets earlier in `project.dataset.getExecutionOrder`.
+If this dataset is compute-only (no slot in the parser output array), also set `virtual: true` via `project.dataset.setVirtual` or `project.dataset.update`. Otherwise the dataset reads empty channel data. A transform may read RAW values from any dataset but only FINAL values of datasets earlier in `project.dataset.getExecutionOrder`.
 
 **Returns:**
 ```json
@@ -3408,7 +3408,7 @@ Get the Canvas widget JavaScript for a group.
 ```
 
 #### 🟢 `project.painter.setCode`
-Set the Canvas widget code for a group. JavaScript only — Canvas scripts run in
+Set the Canvas widget code for a group. JavaScript only: Canvas scripts run in
 `QJSEngine`, not Lua. The entry point is `paint(ctx, w, h)`, with globals `ctx` (2D
 canvas context, QPainter-like), `w`, `h` (canvas dimensions),
 `datasetGetFinal(uid)`/`datasetGetRaw(uid)`, and an optional zero-arg `onFrame()`
@@ -3443,7 +3443,7 @@ Compile a canvas program without touching the live project or rendering to a can
   "hint": "Compile + paint() lookup succeeded. Note: dry-run does NOT actually render -- runtime errors inside paint() (out-of-bounds reads, missing moveTo before arc, etc.) only surface when the live widget mounts."
 }
 ```
-On failure, `ok` is `false` and the response carries `compileError` (and `line` when the engine reports one) instead of `hasPaint`/`hasOnFrame`/`hint` -- either because the script failed to compile, or because it compiled but did not define `paint(ctx, w, h)`.
+On failure, `ok` is `false` and the response carries `compileError` (and `line` when the engine reports one) instead of `hasPaint`/`hasOnFrame`/`hint`, either because the script failed to compile, or because it compiled but did not define `paint(ctx, w, h)`.
 
 #### 🟢 `project.frameParser.setCode`
 Set frame parser code.
@@ -3683,7 +3683,7 @@ Returns an error response if extraction, decoding, or parser compile/execution f
 Run several project mutations atomically with respect to autosave: all ops execute
 sequentially under one suspended-autosave window, and a single save is flushed at
 the end. Use this instead of more than ~5 sequential mutations (renames, retypes,
-reindexes) — N round-trips cost N times the latency and N times the autosave/tree-rebuild
+reindexes): N round-trips cost N times the latency and N times the autosave/tree-rebuild
 churn.
 
 **Parameters:**
@@ -3692,19 +3692,19 @@ churn.
   `project.batch` is rejected. `params` is the arguments object exactly as passed at
   the top level for that command.
 - `stopOnError` (bool, optional, default `false`): Abort the batch on the first op
-  failure. Default is best-effort — every op is attempted regardless of earlier
+  failure. Default is best-effort: every op is attempted regardless of earlier
   failures.
 - `dryRun` (bool, optional, default `false`): Preview every op without committing.
   Rejected when any op's command is outside the dry-run-aware set (`project.dataset.delete`,
   `project.group.delete`, `project.dataset.move`, `project.group.move`,
   `project.workspace.delete`, `project.workspace.clearAll`, `project.new`, `project.open`,
   `project.loadJson`, `project.template.apply`, `project.batch`,
-  `assistant.project.bulkApply`) — patch-style commands such as `project.dataset.update`,
+  `assistant.project.bulkApply`). Patch-style commands such as `project.dataset.update`,
   `project.group.update`, `project.action.update`, and `project.painter.setCode` are not
   in that set, so a batch mixing them with `dryRun:true` is rejected outright.
 
-**Not transactional:** already-applied ops are not rolled back if a later op fails —
-this is a save-suspend wrapper, not a database transaction.
+**Not transactional:** already-applied ops are not rolled back if a later op fails.
+This is a save-suspend wrapper, not a database transaction.
 
 **Returns:**
 ```json
@@ -3854,7 +3854,7 @@ no-op that keeps unsaved edits, reported as `reloaded: false`.
   loading it
 
 #### 🟢 `project.save`
-Write the current project to disk. Note that the AI Assistant does not write the project file
+Write the current project to disk. The AI Assistant does not write the project file
 on its own: a successful mutating tool call takes a checkpoint, not a save.
 
 **Parameters:**
@@ -4435,7 +4435,7 @@ diagnostics tick; `onDemand` runs only through `problems.run`.
 
 Connection self-checks: whether this machine is set up to connect at all. Run them when a
 connection fails, when the Connect button does nothing, or before plugging anything in.
-Checks never open a data link, never change a setting, and never run a repair — where a
+Checks never open a data link, never change a setting, and never run a repair. Where a
 remedy is a shell command, the command is printed verbatim for you to run.
 
 Checks come in two classes:
@@ -6809,13 +6809,13 @@ if (!r.ok) console.warn(r.error);
 
 Return shape: `{ ok, result?, error?, errorCode?, errorData? }`. In dry-run code, `apiCall` answers `{ ok: false, error: "dryRun" }` instead of dispatching (see [Dry Runs Have No Side Effects](#dry-runs-have-no-side-effects)). [Frame Parser Scripting -> apiCall](Frame-Parser.md) has the full signature and the focused helpers (`clearPlots`, `deviceWrite`, `actionFire`, `setActiveWorkspace`, ...) that wrap `apiCall`.
 
-`apiCall` runs synchronously and never throws. Use it as a one-shot, event-driven trigger, not on every frame.
+`apiCall` runs synchronously and never throws. Call it as a one-shot trigger when an event happens; don't call it on every frame.
 
 ## Client Tools and Libraries
 
 ### Official Python Client
 
-The `examples/API Test/test_api.py` script provides a full-featured client.
+The `examples/API Test/test_api.py` script is a ready-made client.
 
 **Location:** `examples/API Test/test_api.py`
 
@@ -6823,7 +6823,7 @@ The `examples/API Test/test_api.py` script provides a full-featured client.
 - Command-line interface for single commands
 - Interactive REPL mode
 - Batch command execution from JSON files
-- Comprehensive test suite (95+ tests)
+- Test suite (95+ tests)
 - JSON output for scripting
 - No external dependencies
 
@@ -7139,7 +7139,7 @@ Inside the container, connect to 127.0.0.1:7777.
 
 ## MCP (Model Context Protocol) Integration
 
-Serial Studio includes a built-in **MCP (Model Context Protocol) server** that exposes the API Server functionality to AI models like Claude and ChatGPT. AI assistants can control Serial Studio directly (connecting to devices, reading sensor data, sending commands, and managing exports) through natural language instructions.
+Serial Studio has a built-in **MCP (Model Context Protocol) server** that exposes the API Server functionality to AI models like Claude and ChatGPT. An AI assistant can then control Serial Studio directly from natural language instructions: connect to devices, read sensor data, send commands and manage exports.
 
 ### How It Works
 
@@ -7177,7 +7177,7 @@ Only protocol faults are JSON-RPC errors: a parse error, an invalid request, a c
 3. **Claude Desktop or another MCP host:** point the host at the bridge script `examples/MCP Client/claude_desktop_bridge.py`, as the MCP Client example README describes, or connect a TCP-capable MCP client to port 7777 directly.
 4. The model can now call any listed API command as an MCP tool. When Serial Studio is not running or the API server is off, the bridge exits within ten seconds and its last log line names the Preferences setting to enable.
 
-See the **[MCP Client example](https://github.com/Serial-Studio/Serial-Studio/tree/master/examples/MCP%20Client)** in the examples directory for a complete working client implementation.
+The **[MCP Client example](https://github.com/Serial-Studio/Serial-Studio/tree/master/examples/MCP%20Client)** in the examples directory is a complete working client.
 
 ### Related
 

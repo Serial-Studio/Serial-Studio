@@ -1,8 +1,8 @@
 # MDF4 export and playback (Pro)
 
-Switch on **MDF4 Recording**, connect your device, let it run for ten minutes, and a file called `2026-03-17_15-30-05.mf4` is waiting in `Documents/Serial Studio/MDF4/<project name>/`. MDF4 is a Pro feature. Open it later in a tool such as `asammdf`, or replay it in Serial Studio through the same data pipeline as a live connection.
+Switch on **MDF4 Recording**, connect your device, let it run for ten minutes, and a file called `2026-03-17_15-30-05.mf4` is waiting in `Documents/Serial Studio/MDF4/<project name>/`. Open it later in a tool such as `asammdf`, or replay it in Serial Studio through the same data pipeline as a live connection. MDF4 is a Pro feature.
 
-MDF4 (Measurement Data Format 4, `.mf4`) is an [ASAM](https://www.asam.net/standards/detail/mdf/) binary log format used in automotive and test tools. Each project group gets its own set of columns with its own timestamps, so a 10 kHz vibration signal and a 1 Hz GPS signal share one file without padding. Serial Studio writes it uncompressed.
+MDF4 (Measurement Data Format 4, `.mf4`) is an [ASAM](https://www.asam.net/standards/detail/mdf/) binary log format used in automotive and test tools. Each project group gets its own set of columns with its own timestamps, which lets a 10 kHz vibration signal and a 1 Hz GPS signal share one file without padding. Serial Studio writes it uncompressed.
 
 For text logging and the "which file format?" comparison, see [CSV Export & Playback](CSV-Export-Playback.md). For queryable, project-scoped session storage, see the [Historian](Historian.md).
 
@@ -33,7 +33,7 @@ For a session started at 3:30:05 PM on March 17, 2026, in a project named "Vehic
 Serial Studio/MDF4/Vehicle Test/2026-03-17_15-30-05.mf4
 ```
 
-If that name is taken, Serial Studio appends `_2`, `_3` and so on, up to 64 attempts. A pause and resume within the same second therefore gives `..._2.mf4` instead of overwriting the first file.
+If that name is taken, Serial Studio appends `_2`, `_3` and so on, up to 64 attempts. So if you pause and resume within the same second you get `..._2.mf4`, and the first file isn't overwritten.
 
 To turn a file into CSV with Python:
 
@@ -55,7 +55,7 @@ Each project group becomes a channel group and each dataset becomes a channel, e
 | Time | The timestamp channel (`Time`, the MDF4 master channel): seconds from the file's start time, one per group |
 | File header | Author (`Serial Studio`), description, subject (the project title), project (`Telemetry Data`) and start time |
 
-Serial Studio writes only these. MDF4 itself supports conversion formulas and comments, but the exporter writes none, so scaling does not travel with the file.
+Serial Studio writes only these. MDF4 itself supports conversion formulas and comments, but the exporter writes none, which means scaling doesn't travel with the file.
 
 ### File lifecycle
 
@@ -63,7 +63,7 @@ One file covers one connected, unpaused stretch. Serial Studio creates it on the
 
 ### Background writing
 
-Writing happens on a background thread so it does not slow the dashboard; the queue holds 8192 items and flushes every 1000 ms or at 1024 items. The export path never re-stamps frames, so CSV and MDF4 carry the same source timestamp (see [Threading and Timing Guarantees](Threading-and-Timing.md)).
+Writing happens on a background thread so it doesn't slow the dashboard. Its queue holds 8192 items and flushes every 1000 ms or at 1024 items. The export path never re-stamps frames, so CSV and MDF4 carry the same source timestamp (see [Threading and Timing Guarantees](Threading-and-Timing.md)).
 
 ### API and command line
 
@@ -81,7 +81,7 @@ MDF4 playback (Pro) replays a recorded file without a device connected.
 
 ### How playback works
 
-The MDF4 Player (Pro) feeds each frame through the same pipeline as a live connection: Frame Builder, then Dashboard and widgets. The player keeps the original timing between frames.
+The MDF4 Player (Pro) feeds each frame through the same pipeline as a live connection (Frame Builder, then Dashboard and widgets) and keeps the original timing between frames.
 
 File export (CSV and MDF4) is suppressed while any player is open, so replaying a file does not re-record it.
 
@@ -91,7 +91,7 @@ In the MDF4 Player dialog, Space plays or pauses, Left and Right Arrow step one 
 
 ### Playing files from other tools
 
-MDF4 playback (Pro) needs no setup for files recorded by Serial Studio: the `Time` channel is the clock and the `(raw)` channels are skipped. For files captured by other tools, the player assigns each channel group's data channels to the loaded project's datasets in file order, so the first channel feeds the first dataset. Load a project whose datasets are in the same order as the file's channels.
+MDF4 playback (Pro) needs no setup for files recorded by Serial Studio: the `Time` channel is the clock and the `(raw)` channels are skipped. Files captured by other tools are different. The player assigns each channel group's data channels to the loaded project's datasets in file order, so the first channel feeds the first dataset, and you need to load a project whose datasets are in the same order as the file's channels.
 
 ## Common pitfalls
 

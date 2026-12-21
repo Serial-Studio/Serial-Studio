@@ -33,9 +33,9 @@ Changes apply as you make them, so **Apply** and **Close** both just close the d
 | **API Server Port** | TCP port of the API server, 1024 to 65535. Needs **Enable API Server** on. | 7777 |
 | **Allow External API Connections** | Accepts connections from other computers. Needs **Enable API Server** on. | Off |
 
-With **Enable API Server** and **Allow External API Connections** both on, **API Access Token** becomes available. It is the token external clients authenticate with, and the button beside it generates a new one.
+With **Enable API Server** and **Allow External API Connections** both on, **API Access Token** becomes available. It's the token external clients authenticate with, and the button beside it generates a new one.
 
-**Export Protobuf File** writes the `.proto` file for [gRPC](gRPC-Server.md) clients. It is an action, needs **Enable API Server** on, and is shown in builds that include gRPC.
+**Export Protobuf File** writes the `.proto` file for [gRPC](gRPC-Server.md) clients. It's an action, it needs **Enable API Server** on, and it is shown in builds that include gRPC.
 
 ## Startup
 
@@ -67,7 +67,7 @@ HDR Output is free in every edition. The row exists on macOS with Metal and on W
 | Blinking alarm boxes, and the [annunciator](Aural-Alerts.md) bell in its fast flash | 1.7× |
 | Thin strokes: plot curves and [frequency marker](Widget-Reference.md#frequency-markers) lines | 2.0× on dark themes, no boost on light themes |
 
-Gauge and Meter band arcs stay at normal brightness, so they do not overpower the needle.
+Gauge and Meter band arcs stay at normal brightness, so they don't overpower the needle.
 
 Serial Studio caps each level at the headroom the display reports, so a display with no HDR headroom looks the same as with the setting off. There is no brightness knob; the display decides.
 
@@ -81,7 +81,7 @@ On the **Plotting** tab, **Time Range** sets how far back a plot reaches, **Poin
 | **Point Count** | 10 to 100000, in steps of 10 | 1000 |
 | **UI Refresh Rate (Hz)** | 1 to 240 | 60 |
 
-**Ask Devices for Their Dashboard**, off by default, is for devices running the Serial Studio [firmware library](Device-Declarations.md). On connect in Quick Plot mode (the no-project mode, see [Operation Modes](Operation-Modes.md)), it sends one request line and the device answers with its dashboard declaration.
+**Ask Devices for Their Dashboard**, off by default, is for devices running the Serial Studio [firmware library](Device-Declarations.md). When you connect in Quick Plot mode (the no-project mode, see [Operation Modes](Operation-Modes.md)), it sends one request line and the device answers with its dashboard declaration.
 
 **Time Range** and **Point Count** apply to the live dashboard. The same two fields in the Project Editor (the screen where you define a project file) are saved into the project file; [Plots](Plots.md) explains how they differ.
 
@@ -132,7 +132,7 @@ If your sketch prints with `Serial.println`, the defaults already show it as tex
 
 ## Export
 
-On the **Export** tab, **Row Interval (ms)** controls [CSV export](CSV-Export-Playback.md). Choose 0, 10, 100, or 1000, or type any whole number of milliseconds from 0. The default of 0 writes a row for every frame received. Any other value writes one row with every channel at that interval, which keeps files small for fast or multi-device projects.
+On the **Export** tab, **Row Interval (ms)** controls [CSV export](CSV-Export-Playback.md). Choose 0, 10, 100, or 1000, or type any whole number of milliseconds from 0. The default of 0 writes a row for every frame received. With any other value you get one row with every channel at that interval, which keeps files small for fast or multi-device projects.
 
 **Save Videos by Default**, Pro only and off by default, turns on video export for Image View widgets.
 

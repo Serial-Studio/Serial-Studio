@@ -1,6 +1,6 @@
 # Project Lock
 
-You built a dashboard for a machine on the shop floor, and you would rather the person running it did not rewire the frame parser. Project Lock puts a password in front of the Project Editor. The dashboard keeps running.
+You built a dashboard for a machine on the shop floor, and you'd rather the person running it didn't rewire the frame parser. Project Lock puts a password in front of the Project Editor. The dashboard keeps running.
 
 Project Lock is available in the free and Pro editions. It covers the Project Editor only; the [Historian](Historian.md) database has its own, separate password.
 
@@ -17,7 +17,7 @@ Leaving the first field empty, or clicking Cancel on it, cancels silently. An em
 
 ## What the dashboard sees
 
-Nothing changes. The lock gates the Project Editor body and nothing else: connecting, switching workspaces, widget layouts on the dashboard, frame parsing, exports, reports and the API Server still runs.
+Nothing changes. The lock gates the Project Editor body and nothing else: connecting, switching workspaces, widget layouts on the dashboard, frame parsing, exports, reports and the API Server all still run.
 
 ## Unlock a project
 
@@ -29,7 +29,7 @@ In Project File mode, a locked project shows the Project Editor's blurred screen
 
 Only **Unlock** opens this project's editor. A correct password clears the hash, restores the editor and saves the project again (validation permitting), and clears the Undo and Redo history. A wrong password shows an "Incorrect password" warning and the lock stays.
 
-Unlocking is also how you remove the lock for good or change the password. Unlock, then either leave the project unlocked or click **Lock** again with a new password.
+Unlocking is also how you remove the lock for good or change the password: unlock, then either leave the project unlocked or click **Lock** again with a new password.
 
 Loading a locked project never asks for the password. The dashboard runs, and the editor stays hidden until someone clicks **Unlock**.
 

@@ -8,7 +8,7 @@
 
 This project simulates and visualizes the Lorenz attractor, a chaotic system of differential equations, entirely inside [Serial Studio](https://serial-studio.com/). There is no external generator: a JavaScript control loop integrates the Lorenz trajectory in real time, writes the ($x$, $y$, $z$) values into a Variables table, and ticks the dashboard so the plots render. No data ever arrives from the network.
 
-The Lorenz system, introduced by Edward Lorenz in 1963, is a set of three coupled differential equations commonly used to model atmospheric convection. Its iconic butterfly-shaped attractor is a symbol of chaos theory. For more, see [this article](https://marksmath.org/visualization/LorenzExperiment/).
+The Lorenz system, introduced by Edward Lorenz in 1963, is a set of three coupled differential equations commonly used to model atmospheric convection. Its butterfly-shaped attractor has become a symbol of chaos theory. For more, see [this article](https://marksmath.org/visualization/LorenzExperiment/).
 
 ![Lorenz attractor in Serial Studio](doc/screenshot.png)
 
@@ -51,42 +51,34 @@ Because the loop free-runs (the worker re-arms it about once per millisecond), t
 
 ## Project features
 
-- **Self-contained.** No Python, no external process, no real device.
-- **Real-time visualization.** Watch the Lorenz attractor's chaotic motion as it happens.
-- **Custom X-axis.** Use Serial Studio's project editor to pick any dataset as the X-axis source.
-- **Dynamic visualization.** Plot $x$, $y$, and $z$ on 2D or 3D graphs.
+The project is self-contained: no Python, no external process, no real device. You watch the Lorenz attractor's chaotic motion as it happens, with $x$, $y$, and $z$ plotted on 2D or 3D graphs. For the custom X-axis, use Serial Studio's project editor to pick any dataset as the X-axis source.
 
 ## Requirements
 
-- **Serial Studio.** Download the latest version from [here](https://serial-studio.com/).
+You need Serial Studio. Download the latest version from [here](https://serial-studio.com/).
 
 ## Running the example
 
-Open `LorenzAttractor.ssproj` in Serial Studio and click **Connect**. That is all. The control loop starts with the connection and stops again when you disconnect, switch projects, or quit.
+Open `LorenzAttractor.ssproj` in Serial Studio and click **Connect**. The control loop starts with the connection and stops again when you disconnect, switch projects, or quit.
 
 ## Serial Studio configuration
 
 The bundled project is already set up: its device is a dummy UDP socket on local port **9000**, and it contains both visualizations, a Multi-Plot group (`2D Visualization`) and a 3D plot group (`3D Visualization`). The X/Y/Z values come from the `Lorenz` Variables table that the control loop writes; the frame parser is a Lua stub that returns `{}`.
 
-Here is how the project editor should look:
+The project editor should look like this:
 
 ![Serial Studio project setup](doc/project-setup.png)
 
 ### Custom X-axis example
 
-Serial Studio's custom X-axis feature lets you map any dataset to serve as the X-axis source for plots. If the selected X source no longer names a live dataset the axis falls back to Samples, and the cross-referenced attractor trace shown in the screenshot will not render. It is particularly useful for:
-
-- Plotting values against elapsed time or packet numbers.
-- Advanced visualizations like the Lorenz attractor.
+Serial Studio's custom X-axis feature lets you map any dataset to serve as the X-axis source for plots. It is particularly useful for plotting values against elapsed time or packet numbers, and for advanced visualizations like the Lorenz attractor. If the selected X source no longer names a live dataset the axis falls back to Samples, and the cross-referenced attractor trace shown in the screenshot will not render.
 
 In the bundled project the three datasets cross-reference each other ($x$ against $y$, $y$ against $z$, $z$ against $x$) to draw the attractor.
 
 ## Troubleshooting
 
-- **No plot appears.**
-  - Make sure you clicked **Connect**; the control loop only runs while connected.
-  - Confirm the project still contains the `Lorenz` Variables table and that the X/Y/Z datasets are marked virtual.
-- **Want a faster (or slower) trace.**
-  - Adjust `STEPS_PER_TICK` (integration steps per refresh) or `DT` (Euler step size) at the top of the Control Loop.
-- **No notifications appear.**
-  - The setup and step-rate notifications require a Pro license; on a free build the notification calls fail silently and nothing is shown.
+If no plot appears, make sure you clicked **Connect**; the control loop only runs while connected. Then confirm the project still contains the `Lorenz` Variables table and that the X/Y/Z datasets are marked virtual.
+
+For a faster (or slower) trace, adjust `STEPS_PER_TICK` (integration steps per refresh) or `DT` (Euler step size) at the top of the Control Loop.
+
+**No notifications appear.** The setup and step-rate notifications require a Pro license; on a free build the notification calls fail silently and nothing is shown.

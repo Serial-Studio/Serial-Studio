@@ -15,7 +15,7 @@
 
 ## Overview
 
-You have a tank level on dataset 3 and want a horizontal bar the built-in widgets do not offer. A
+You have a tank level on dataset 3 and want a horizontal bar the built-in widgets don't offer. A
 widget extension is how you add it without rebuilding Serial Studio: a JSON description and one QML
 file (Qt's UI language, so you need to read basic QML). If you only want to use a widget someone
 else wrote, see [Extensions](Extensions.md).
@@ -24,8 +24,8 @@ A dataset is one value from your device's frames, such as the tank level; a grou
 related datasets. You define both in the [Project Editor](Project-Editor.md).
 
 Once installed, the widget appears in the Project Editor's widget list for a dataset or a group,
-whichever the package declares, and it behaves like a built-in: you can place it in workspaces,
-freeze it, and pop it out.
+whichever the package declares. From there it behaves like a built-in: you can place it in
+workspaces, freeze it, and pop it out.
 
 **Compass** and **Data Grid** are included with Serial Studio and use this same format, so they make good
 working examples. They are bundled, so they skip the consent prompt described in
@@ -57,7 +57,7 @@ moving Serial Studio leaves them installed. With the default workspace folder, t
 - macOS and Linux: `~/Documents/Serial Studio/Extensions/widget/com.example.level-bar/`
 - Windows: `Documents\Serial Studio\Extensions\widget\com.example.level-bar\`
 
-Create the folders if they do not exist yet. The workspace folder is the one set in Serial Studio's
+Create the folders if they don't exist yet. The workspace folder is the one set in Serial Studio's
 settings. `info.json` is described in [info.json Reference](#infojson-reference); the QML file is
 the next section.
 
@@ -123,8 +123,8 @@ the widget:
 | `windowRoot` | The window the widget is inside, for dialogs and pop-ups. |
 | `widgetId` | The widget's persistence key. |
 
-You do not poll or subscribe: the `model` properties update by themselves, so any binding that
-reads them redraws.
+You don't poll or subscribe. The `model` properties update by themselves, and any binding that
+reads them redraws when they do.
 
 **Import surface.** A package may import `QtQuick`, `QtQuick.Controls`, and `SerialStudio`.
 Serial Studio's own QML components are compiled into the application and cannot be imported from a
@@ -265,7 +265,7 @@ The model emits `updated()` when a value changes, and QML property bindings pick
 ## Configuration Settings
 
 A widget extension declares user-editable settings in the `widget.config` array of its `info.json`,
-and Serial Studio renders the settings form. You write no UI:
+and Serial Studio renders the settings form, so you write no UI for it:
 
 ```json
 "config": [
@@ -298,8 +298,8 @@ Read a value with `model.config["barColor"]` and write one with
 Values are stored per project, next to the rest of the per-widget settings, and are saved with the
 project file. Users reach the form from the widget's caption menu (**Widget Settings…**) on the
 dashboard, or, for a dataset-scope widget, from the **Widget Settings** section of the dataset form in the
-Project Editor. A group-scope widget's settings are reached from the caption menu. The caption
-menu entry is hidden when a package declares no settings.
+Project Editor. For a group-scope widget the caption menu is the way in. If a package declares no
+settings, the caption menu entry is hidden.
 
 ## When a Package Fails to Load
 

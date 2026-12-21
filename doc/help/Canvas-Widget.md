@@ -4,7 +4,7 @@ A water-level sensor prints one number, and no built-in widget draws a tank. The
 
 Canvas is a Pro widget (see [Pro vs Free](Pro-vs-Free.md)), available with a license or during the 14-day trial that starts at first launch. Without either, a Canvas group falls back to a data grid. (Formerly the Painter widget; the project-file key stays `"painter"`.)
 
-A whole script, drawing one bar that follows the first value. `paint` runs on every screen refresh; `ctx` is the drawing surface, and `w` and `h` are the widget size in pixels.
+Here is a whole script. It draws one bar that follows the first value. `paint` runs on every screen refresh, `ctx` is the drawing surface, and `w` and `h` are the widget size in pixels.
 
 ```javascript
 function paint(ctx, w, h) {
@@ -25,7 +25,7 @@ function paint(ctx, w, h) {
 
 Canvas draws datasets, and datasets come from your project's frame parser. Start from a project that already shows your `Serial.println` values (see [Getting Started](Getting-Started.md) and [Frame Parser Scripting](Frame-Parser.md)). Add one dataset per value, so `Serial.println(level);` needs one and `Serial.print(a); Serial.print(','); Serial.println(b);` needs two. [Project Editor](Project-Editor.md) covers adding datasets.
 
-Fastest start: add the group, click **Template**, and pick **Dial gauge** or **Strip chart**. If the group has fewer datasets than the template expects, Serial Studio offers to add the missing ones with the template's defaults.
+The fastest way to start is to add the group, click **Template**, and pick **Dial gauge** or **Strip chart**. If the group has fewer datasets than the template expects, Serial Studio offers to add the missing ones with the template's defaults.
 
 1. Open the **Project Editor** from the main toolbar.
 2. In the Project Editor toolbar, click **Canvas**. A group titled "Canvas Widget" is added to the project.
@@ -46,19 +46,19 @@ A dashboard tick is one screen refresh: 60 per second by default, set with **UI 
 2. If new data arrived since the last tick and the script defines `onFrame()`, it runs once. Use it for history buffers, peak-hold decay and accumulated angles.
 3. `paint(ctx, w, h)` runs while the widget is visible. `ctx` is a Canvas2D-style context that uses the same drawing calls as the HTML canvas, `w` and `h` are the widget's pixel dimensions.
 
-`onFrame()` runs when new data arrives; `paint()` runs on every refresh, so the widget repaints at the refresh rate regardless of the data rate. Put history and counters in `onFrame()`, drawing in `paint()`.
+`onFrame()` runs when new data arrives, while `paint()` runs on every refresh, so the widget repaints at the refresh rate whatever the data rate is. History and counters go in `onFrame()`. Drawing goes in `paint()`.
 
 ### `paint(ctx, w, h)`
 
-Runs on every tick while the widget is visible. The bitmap is cleared to transparent before the call, and the path is empty. All other context state (`fillStyle`, `strokeStyle`, `font`, `globalAlpha`, transform, line styles) persists from the previous frame. Set every property on which the frame depends at the top of `paint()`, or wrap mid-frame changes in `save()` / `restore()` pairs. Bitmap pixels are wiped between frames; context state is not.
+Runs on every tick while the widget is visible. The bitmap is cleared to transparent before the call, and the path is empty. All other context state (`fillStyle`, `strokeStyle`, `font`, `globalAlpha`, transform, line styles) carries over from the previous frame, so set every property the frame depends on at the top of `paint()`, or wrap mid-frame changes in `save()` / `restore()` pairs.
 
 Aim for under 10 ms per call. The hard limits are in [Time limits](#time-limits).
 
 ### `onFrame()`
 
-Called once per data-bearing tick, immediately before `paint()`. Optional. It is not invoked on refresh ticks that carry no new data, so state that must advance on every refresh, such as a sweep angle, cannot live there: advance it in `paint()` from `Date.now()`. `onFrame()` runs even when the widget is hidden (for example on another workspace tab), so history buffers keep filling and `deviceWrite()` / `actionFire()` calls still fire. `paint()` runs only while the widget is visible.
+Optional. When the script defines it, it's called once per data-bearing tick, immediately before `paint()`. It isn't invoked on refresh ticks that carry no new data, so state that must advance on every refresh (a sweep angle, say) can't live there. Advance that in `paint()` from `Date.now()`. `onFrame()` runs even when the widget is hidden (for example on another workspace tab), so history buffers keep filling and `deviceWrite()` / `actionFire()` calls still fire. `paint()` runs only while the widget is visible.
 
-`onFrame()` is the place for time-domain bookkeeping: pushing samples into history buffers, decaying peak holds, integrating a phase angle. Keeping that logic out of `paint()` makes both functions easier to read and review.
+Use `onFrame()` for time-domain bookkeeping such as pushing samples into history buffers, decaying peak holds, or integrating a phase angle. With that logic out of `paint()`, both functions are easier to read and review.
 
 ```javascript
 const HISTORY = 256;
@@ -106,9 +106,9 @@ A script can react to the mouse by defining any of these optional functions. Coo
 
 ### Persistent state
 
-Variables declared at the top of the script (`const`, `let`, `var`) live for the lifetime of the widget and retain their values between calls. State is reset when the script is recompiled (after an edit in the editor), when the user switches between light and dark themes, or when the widget is destroyed (project closed, group deleted). A theme switch clears history buffers; a disconnect and reconnect keeps them.
+Variables declared at the top of the script (`const`, `let`, `var`) live as long as the widget does and keep their values between calls. State is reset when the script is recompiled (after an edit in the editor), when the user switches between light and dark themes, or when the widget is destroyed (project closed, group deleted). So a theme switch clears history buffers, but a disconnect and reconnect keeps them.
 
-A widget has one set of variables, shared by all its datasets. A top-level `let trace = []` is one buffer for every dataset. Use an array indexed by dataset index instead:
+A widget has one set of variables and all its datasets share it, which means a top-level `let trace = []` is one buffer for every dataset. Use an array indexed by dataset index instead:
 
 ```javascript
 const traces = [];
@@ -126,7 +126,7 @@ Five globals are available inside `paint()` and `onFrame()`: `datasets`, `group`
 
 ### `datasets`
 
-An array-like view of the group's datasets. `datasets.length` returns the count, `datasets[i]` returns the i-th dataset. Each dataset is a frozen object with the fields below. The fields are getters and always return the current value.
+An array-like view of the group's datasets. `datasets.length` returns the count and `datasets[i]` returns the i-th dataset. Each dataset is a frozen object with the fields below. They're getters, so they always return the current value.
 
 | Field        | Type    | Description |
 |--------------|---------|-------------|
@@ -185,11 +185,11 @@ The active color palette, refreshed automatically whenever the user switches the
 | `alarm`            | string | Alarm color. |
 | `widget_colors`    | array of string | Per-channel palette; index with `theme.widget_colors[i % theme.widget_colors.length]`. |
 
-Other palette keys exist (`text`, `window`, `mid`, `groupbox_background`, `groupbox_border`, `highlighted_text`, `pane_section_label`, ...) mirroring the palette the QML dashboard widgets draw from, but the fields above cover what a Canvas script needs. `theme` is a plain object, not frozen — avoid mutating it. A theme switch replaces the global `theme` object and recompiles the script, which resets its state (see [Persistent state](#persistent-state)).
+Other palette keys exist (`text`, `window`, `mid`, `groupbox_background`, `groupbox_border`, `highlighted_text`, `pane_section_label`, ...). They mirror the palette the QML dashboard widgets draw from, but the fields above cover what a Canvas script needs. `theme` is a plain object and isn't frozen, so avoid mutating it. A theme switch replaces the global `theme` object and recompiles the script, which resets its state (see [Persistent state](#persistent-state)).
 
 ### `console`
 
-`console.log`, `console.info`, `console.debug`, `console.warn`, and `console.error` route to the Canvas widget's console output, which is visible in the script editor. Each call has the same signature as the browser console. A `console.log` inside `paint()` emits one line per tick (60 lines per second at the default refresh rate): useful during development, remove it from shipped projects.
+`console.log`, `console.info`, `console.debug`, `console.warn`, and `console.error` route to the Canvas widget's console output, which is visible in the script editor. Each call has the same signature as the browser console. A `console.log` inside `paint()` emits one line per tick (60 lines per second at the default refresh rate). That's useful during development, but remove it from shipped projects.
 
 ## Control APIs — `deviceWrite()` and `actionFire()`
 
@@ -223,7 +223,7 @@ On a dashboard mirrored from another instance (see [Remote Dashboard](Remote-Das
 
 ## Drawing API
 
-The context exposes a Canvas2D-style API backed by Qt's QPainter, drawing into an off-screen bitmap. The sections below cover the commonly used methods and properties. Additional Canvas2D members are implemented (`roundRect`, `arcTo`, `ellipse`, `transform` / `setTransform` / `getTransform`, `setLineDash` / `getLineDash`, `isPointInPath`, `isPointInStroke`, `measureText`, `globalCompositeOperation`, `miterLimit`, `lineDashOffset`, the `shadow*` properties, and image-smoothing controls). Calling a member that does not exist throws.
+The context exposes a Canvas2D-style API backed by Qt's QPainter, and it draws into an off-screen bitmap. The commonly used methods and properties are covered below. Other Canvas2D members are implemented too (`roundRect`, `arcTo`, `ellipse`, `transform` / `setTransform` / `getTransform`, `setLineDash` / `getLineDash`, `isPointInPath`, `isPointInStroke`, `measureText`, `globalCompositeOperation`, `miterLimit`, `lineDashOffset`, the `shadow*` properties, and image-smoothing controls). Calling a member that does not exist throws.
 
 ### State
 
@@ -243,7 +243,7 @@ CSS `rgb()` and `rgba()` strings are not supported. For transparency, use the al
 
 `save()` and `restore()` push and pop the full state stack, including the current transform.
 
-Gradient and pattern objects are supported. `createLinearGradient(x0, y0, x1, y1)`, `createRadialGradient(x0, y0, r0, x1, y1, r1)`, `createConicGradient(startRad, cx, cy)`, and `createPattern(src, repetition)` each return a handle that can be assigned to `fillStyle` or `strokeStyle`; gradient handles take stops via `addColorStop(offset, color)`. A gradient needs at least two `addColorStop()` entries to show visible color, and a pattern whose `src` falls outside the image sandbox resolves to an empty tile. The bundled templates favor stacks of solid-color rectangles or arcs for a flat look, but a gradient is available when a smooth ramp is wanted.
+Gradient and pattern objects are supported. `createLinearGradient(x0, y0, x1, y1)`, `createRadialGradient(x0, y0, r0, x1, y1, r1)`, `createConicGradient(startRad, cx, cy)`, and `createPattern(src, repetition)` each return a handle that can be assigned to `fillStyle` or `strokeStyle`; gradient handles take stops via `addColorStop(offset, color)`. A gradient needs at least two `addColorStop()` entries to show visible color, and a pattern whose `src` falls outside the image sandbox resolves to an empty tile. The bundled templates favor stacks of solid-color rectangles or arcs for a flat look, but you can use a gradient when you want a smooth ramp.
 
 ### Transforms
 
@@ -253,7 +253,7 @@ Gradient and pattern objects are supported. `createLinearGradient(x0, y0, x1, y1
 
 `beginPath()`, `closePath()`, `moveTo(x, y)`, `lineTo(x, y)`, `rect(x, y, w, h)`, `arc(x, y, r, startRad, endRad, counterClockwise=false)`, `quadraticCurveTo(cpx, cpy, x, y)`, `bezierCurveTo(c1x, c1y, c2x, c2y, x, y)`. Commit with `fill()`, `stroke()`, or `clip()`.
 
-`arc()` requires a preceding `moveTo()` to the arc's start point. The implementation maps to `QPainterPath::arcTo`, which connects the path's current cursor to the arc's start with an implicit line. Without the `moveTo`, the cursor is at the origin (0, 0) and the chord becomes part of the path. A subsequent `stroke()` strokes the chord, `fill()` encloses it, and `clip()` removes a wedge from the clipping region.
+`arc()` needs a `moveTo()` to the arc's start point before it. The implementation maps to `QPainterPath::arcTo`, which connects the path's current cursor to the arc's start with an implicit line. Without the `moveTo`, the cursor is at the origin (0, 0) and the chord becomes part of the path. After that, `stroke()` strokes the chord, `fill()` encloses it, and `clip()` removes a wedge from the clipping region.
 
 ```javascript
 ctx.beginPath();
@@ -262,13 +262,13 @@ ctx.arc(cx, cy, r, startA, endA);
 ctx.stroke();
 ```
 
-For full circles, `moveTo(cx + r, cy)` is sufficient.
+For a full circle, `moveTo(cx + r, cy)` is enough.
 
 Pixel coordinates address the boundaries between pixels. A 1-pixel line at integer Y is split between two rows and rendered as a 2-pixel anti-aliased band. Offset by 0.5 (`ctx.moveTo(x, y + 0.5)`) to get a crisp line.
 
 ### Direct shapes
 
-`fillRect(x, y, w, h)`, `strokeRect(x, y, w, h)`, `clearRect(x, y, w, h)`. These bypass the path and are appropriate for backgrounds and grids.
+`fillRect(x, y, w, h)`, `strokeRect(x, y, w, h)`, `clearRect(x, y, w, h)`. These bypass the path and suit backgrounds and grids.
 
 ### Text
 
@@ -325,7 +325,7 @@ N means any number of datasets, with the template adapting to the group size. 1+
 
 ## Layout tips
 
-None of this is enforced by the engine. It keeps a custom widget looking like the built-in ones.
+The engine enforces none of this. Following it keeps a custom widget looking like the built-in ones.
 
 A card with a soft shadow and a 1-pixel border holds the content. The 0.5-pixel offset on `strokeRect` aligns the stroke to a single pixel column.
 

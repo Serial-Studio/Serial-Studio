@@ -6,17 +6,17 @@
 
 ## Overview
 
-This project shows how to use Serial Studio to visualize GPS location data from a GPS module (GY-NEO6MV2) connected to an Arduino. The Arduino reads GPS data (latitude, longitude, altitude) and sends it to Serial Studio over serial for display on a map.
+An Arduino reads location data from a GPS module (GY-NEO6MV2) and Serial Studio shows it on a map. The Arduino sends three values over serial: latitude, longitude and altitude.
 
 ![GPS data in Serial Studio](doc/screenshot.png)
 
-**Compatibility.** Works with any GPS module that outputs NMEA sentences at 9600 baud. The sketch ships configured for an Uno or Nano; switching to a Mega 2560 (or any board with a spare hardware serial port) is a two-line change in the sketch.
+Any GPS module that outputs NMEA sentences at 9600 baud works. The sketch comes configured for an Uno or Nano. Switching to a Mega 2560 (or any board with a spare hardware serial port) is a two-line change in the sketch.
 
 ## Hardware setup
 
-You need a GY-NEO6MV2 GPS module and an Arduino. As shipped, the sketch reads the GPS through `SoftwareSerial` on an Uno or Nano: connect the TX pin of the GPS module to Arduino pin 2 (the sketch's software-serial RX pin). The GPS module must run at 9600 baud, which matches the default in the Arduino sketch.
+You need a GY-NEO6MV2 GPS module and an Arduino. As shipped, the sketch reads the GPS through `SoftwareSerial` on an Uno or Nano, so connect the TX pin of the GPS module to Arduino pin 2 (the sketch's software-serial RX pin). The GPS module must run at 9600 baud, which matches the default in the Arduino sketch.
 
-On a Mega 2560 (or any board with a spare hardware serial port), use `Serial1` instead: connect the GPS module's TX pin to the Mega's `RX1` pin and swap these two lines in the sketch, uncommenting the first and removing the second:
+On a Mega 2560 (or any board with a spare hardware serial port), use `Serial1` instead. Connect the GPS module's TX pin to the Mega's `RX1` pin, then swap these two lines in the sketch: uncomment the first and remove the second.
 
 ```cpp
 //HardwareSerial &gpsSerial = Serial1;
@@ -27,17 +27,11 @@ SoftwareSerial gpsSerial(2, 3); // For Arduino UNO/Nano
 
 ### 1. Arduino sketch (`TinyGPS.ino`)
 
-Install the **TinyGPS** library:
+The sketch needs the **TinyGPS** library. In the Arduino IDE, go to **Sketch > Include Library > Manage Libraries**, search for "TinyGPS", and install it.
 
-- Open the Arduino IDE, go to **Sketch > Include Library > Manage Libraries**, search for "TinyGPS", and install it.
+Then open `TinyGPS.ino`, wire the GPS module per the hardware setup, and upload.
 
-Once installed, open `TinyGPS.ino`, wire the GPS module per the hardware setup, and upload. The GPS data is transmitted with these delimiters:
-
-- **Start delimiter (`$`).** Marks the start of a frame.
-- **End delimiter (`;`).** Marks the end of the frame.
-- **Separator (`,`).** Separates fields (latitude, longitude, altitude).
-
-The frame looks like:
+A frame starts with `$` and ends with `;`, with a `,` between the fields (latitude, longitude, altitude):
 
 ```
 $latitude,longitude,altitude;
@@ -47,12 +41,12 @@ $latitude,longitude,altitude;
 
 Serial Studio needs to be configured to parse the GPS data:
 
-1. **Download and install Serial Studio.** Visit [Serial Studio's website](https://serial-studio.com/) to download and install.
-2. **Open Serial Studio and import `TinyGPS.ssproj`.** Launch Serial Studio and load the `TinyGPS.ssproj` file from this project in the Project Editor. It has everything you need to interpret the Arduino's data.
+1. Download and install Serial Studio from [Serial Studio's website](https://serial-studio.com/), if you haven't already.
+2. Launch Serial Studio and load the `TinyGPS.ssproj` file from this project in the Project Editor. It contains everything needed to interpret the Arduino's data.
 
 #### Building from scratch
 
-If you want to configure it yourself:
+You can also configure it yourself. Set:
 
 - **Frame start sequence:** `$`.
 - **Frame end sequence:** `;`.
@@ -64,20 +58,17 @@ Then click the **GPS Map** button in Serial Studio to create a GPS map widget au
 
 ### 3. Viewing GPS data
 
-Once Serial Studio is configured:
-
-- The bundled `TinyGPS.ssproj` configures a UART source at 115200 baud (matching the Arduino sketch). Pick the Arduino's serial port and connect.
-- You'll see the real-time GPS position on the map widget. Altitude can be logged to a CSV file for later analysis.
+The bundled `TinyGPS.ssproj` configures a UART source at 115200 baud (matching the Arduino sketch). Pick the Arduino's serial port and connect. The map widget then shows the GPS position in real time. Altitude can be logged to a CSV file for later analysis.
 
 ### 4. Declared variant (`TinyGPS_Declared/TinyGPS_Declared.ino`)
 
-The `TinyGPS_Declared` sketch sends the same position without the frame delimiters and without a project file. It uses the SerialStudio library from `firmware/arduino` in this repository (see [Device Declarations](../../doc/help/Device-Declarations.md)) to declare the GPS Map group with its latitude, longitude and altitude datasets.
+The `TinyGPS_Declared` sketch sends the same position, but with no frame delimiters and no project file. The GPS Map group and its latitude, longitude and altitude datasets are declared from the sketch, through the SerialStudio library in `firmware/arduino` in this repository (see [Device Declarations](../../doc/help/Device-Declarations.md)).
 
-To use it, install the SerialStudio and TinyGPS libraries, upload the sketch, set **Operation Mode** to Quick Plot and connect at 115200 baud. The map builds itself on connect. Use **Save as Project** to keep it as a project file.
+Install the SerialStudio and TinyGPS libraries, upload the sketch, set **Operation Mode** to Quick Plot and connect at 115200 baud. The map builds itself on connect, and **Save as Project** keeps it as a project file.
 
-The sketch pins the library major version with `#if SS_LIBRARY_VERSION_MAJOR != 1`. The declaration needs a Serial Studio release that includes Device Declarations.
+A `#if SS_LIBRARY_VERSION_MAJOR != 1` check in the sketch pins the library major version. You need a Serial Studio release that includes Device Declarations.
 
 ### Troubleshooting
 
-- **No data on the map.** Make sure the GPS module has a clear view of the sky to get a satellite fix. Check that the correct port and baud rate are selected in Serial Studio.
-- **Incorrect parsing.** Double-check that the start sequence (`$`), end sequence (`;`), and separator (`,`) are set correctly in the project settings.
+- **No data on the map.** The GPS module needs a clear view of the sky to get a satellite fix. If it has one, check that the correct port and baud rate are selected in Serial Studio.
+- **Incorrect parsing.** Compare the project settings against the sketch: start sequence `$`, end sequence `;`, separator `,`.

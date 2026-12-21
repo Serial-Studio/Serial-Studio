@@ -2,9 +2,9 @@
 
 ## Overview
 
-Your board is printing numbers. By the end of this page they are a gauge, a bar, an accelerometer and five live plots, built in the Project Editor with free features only. The finished project is `examples/Project Tutorial/tutorial.ssproj` in the Serial Studio repository (or the examples folder of your install); open it at any point to compare.
+Your board is printing numbers. By the end of this page they are a gauge, a bar, an accelerometer and five live plots, built in the Project Editor with free features only. The finished project is `examples/Project Tutorial/tutorial.ssproj` in the Serial Studio repository (or the examples folder of your install), and you can open it at any point to compare.
 
-You need Serial Studio and either an Arduino-compatible board or Python 3. Terms are explained as they appear; [Concepts](Concepts.md) has the full list.
+You need Serial Studio and either an Arduino-compatible board or Python 3. Terms are explained as they appear, and [Concepts](Concepts.md) has the full list.
 
 ## The data
 
@@ -22,13 +22,13 @@ $24.31,58.02,1.204,-1.597,9.886;
 | 4 | Acceleration Y | m/s² |
 | 5 | Acceleration Z | m/s² |
 
-The frame index is the position of a value in the frame, counting from 1. The sketch builds each frame with `Serial.print` and ends it with `Serial.println(';')`; the newline after the `;` is not part of the frame.
+The frame index is the position of a value in the frame, counting from 1. The sketch builds each frame with `Serial.print` and ends it with `Serial.println(';')`. The newline that `println` adds after the `;` is not part of the frame.
 
 ## Step 1: get the data flowing
 
-Check the raw frames first. If the console shows them, any later problem is parsing; if it shows nothing, the problem is the connection.
+Check the raw frames first. If the console shows them, any later problem is parsing. If it shows nothing, the problem is the connection.
 
-With a board, flash `examples/Project Tutorial/tutorial.ino`. It synthesizes the values, so nothing needs to be wired; the board only needs a USB cable. Then, in the **Device Setup** panel on the left of the main window:
+If you have a board, flash `examples/Project Tutorial/tutorial.ino`. The sketch synthesizes the values, so you don't wire anything; the board only needs a USB cable. Then, in the **Device Setup** panel on the left of the main window:
 
 1. Set **Operation Mode** to **Console Only (No Parsing)**.
 2. Set **Connection** to **UART**.
@@ -37,7 +37,7 @@ With a board, flash `examples/Project Tutorial/tutorial.ino`. It synthesizes the
 
 The console shows frames like the one above. If you see readable text with dollar signs, the hard part is done.
 
-Without a board, the Python simulator sends the same frames over UDP. In the **Device Setup** panel:
+No board? The Python simulator sends the same frames over UDP. In the **Device Setup** panel:
 
 1. Set **Operation Mode** to **Console Only (No Parsing)**.
 2. Set **Connection** to **Network** and **Socket Type** to **UDP**.
@@ -60,7 +60,7 @@ A new project has one device, shown under **Devices** in the project tree.
 
 ## Step 3: describe the frame
 
-The board wraps every frame in `$` and `;`, so Serial Studio can find frame boundaries without relying on the newline. In the Project Editor, select the device under **Devices** in the project tree and set:
+Because the board wraps every frame in `$` and `;`, Serial Studio can find frame boundaries without relying on the newline. In the Project Editor, select the device under **Devices** in the project tree and set:
 
 | Setting | Value |
 |---------|-------|
@@ -73,15 +73,15 @@ The values arrive as text. The UART or UDP settings from Step 1 are stored with 
 
 ## Step 4: pick the frame parser
 
-In the project tree, select the **Frame Parser** node under the device. **Platform** is **Built-In** and the template is **Delimited text**; a new project starts that way. If yours differs, set both (**Select Template…** picks the template). Keep the separator at `,`.
+In the project tree, select the **Frame Parser** node under the device. A new project starts with **Platform** set to **Built-In** and the **Delimited text** template. If yours differs, set both (**Select Template…** picks the template). Keep the separator at `,`.
 
-The Built-In parser needs no code: it splits each frame on the separator and returns the values in order, so the first value is frame index 1.
+You write no code for the Built-In parser. It splits each frame on the separator and returns the values in order, so the first value is frame index 1.
 
 Click **Test With Sample Data**. In the **Test Frame Parser** dialog, paste `$24.31,58.02,1.204,-1.597,9.886;` into **Frame Data Input** and click **Evaluate**. The result shows one row with five values, `[1]` to `[5]`, where `[1]` is Temperature.
 
 ## Step 5: add the environment group
 
-A group collects related datasets; a dataset is one value from the frame, shown by one widget.
+A group collects related datasets, and a dataset is one value from the frame, shown by one widget.
 
 1. In the Project Editor, click **Add Data Grid** in the editor toolbar and name the group `Environment`.
 2. With the new group selected in the project tree, click **Gauge** in the group's toolbar to add a dataset shown as a gauge. Fill in its form from the Temperature row below.
@@ -92,11 +92,11 @@ A group collects related datasets; a dataset is one value from the frame, shown 
 | Temperature | `Temperature` | `°C` | `1` | `0` | `50` | Yes |
 | Humidity | `Humidity` | `%` | `2` | `0` | `100` | Yes |
 
-**Enable Plot Widget** adds a time-series plot tile for the value in addition to the gauge or bar. The Data Grid Group Widget is the table tile listing both values; the gauge, the bar and the plots are separate dataset tiles.
+**Enable Plot Widget** adds a time-series plot tile for the value in addition to the gauge or bar. The Data Grid Group Widget is the table tile listing both values. The gauge, the bar and the plots are separate dataset tiles.
 
 ## Step 6: add the motion group
 
-In the Project Editor, click **Add Accelerometer** in the editor toolbar and name the group `Motion`. The Accelerometer template creates three datasets tagged X, Y and Z, which the Accelerometer widget needs. If a tag is missing, the Problem Center reports **Group widget cannot use its datasets**.
+In the Project Editor, click **Add Accelerometer** in the editor toolbar and name the group `Motion`. The Accelerometer template creates three datasets tagged X, Y and Z. The Accelerometer widget needs all three: if a tag is missing, the Problem Center reports **Group widget cannot use its datasets**.
 
 | Dataset tag | Frame Index | Measurement Unit |
 |-------------|-------------|------------------|
@@ -108,9 +108,9 @@ Set **Enable Plot Widget** to Yes for each. The Accelerometer widget reads its d
 
 ## Step 7: check, save, connect
 
-1. Open the **Problem Center** from the main window toolbar ([Problem Center](Problem-Center.md)). A finished project shows no project findings. **Frames deliver fewer values than the project expects** means a frame index in a dataset form is too high; **Group widget cannot use its datasets** means the Motion group is missing a tag (Step 6).
+1. Open the **Problem Center** from the main window toolbar ([Problem Center](Problem-Center.md)). A finished project shows no project findings. If you see **Frames deliver fewer values than the project expects**, a frame index in a dataset form is too high. **Group widget cannot use its datasets** means the Motion group is missing a tag (Step 6).
 2. Click **Save** and save the project as `tutorial.ssproj`.
-3. In the **Device Setup** panel, check that **Operation Mode** reads Project File, confirm the connection from Step 1 and click **Connect**. With the simulator, start `tutorial_sim.py` again.
+3. In the **Device Setup** panel, check that **Operation Mode** reads Project File, confirm the connection from Step 1 and click **Connect**. If you are using the simulator, start `tutorial_sim.py` again.
 
 ## The result
 

@@ -1,6 +1,6 @@
 # About Serial Studio
 
-If your Arduino or ESP32 prints lines like `21.5,48,1013` with `Serial.println`, Serial Studio plots them in Quick Plot mode with no setup. To plot your first line, open [Getting Started](Getting-Started.md); [Pro vs Free](Pro-vs-Free.md) lists what each edition includes. The rest of this page is project history and an overview of the 4.x feature set.
+If your Arduino or ESP32 prints lines like `21.5,48,1013` with `Serial.println`, Serial Studio plots them in Quick Plot mode with no setup. To plot your first line, open [Getting Started](Getting-Started.md); [Pro vs Free](Pro-vs-Free.md) lists what each edition includes. This page covers where the project came from and what the 4.x feature set looks like.
 
 ## Author
 
@@ -8,9 +8,9 @@ Serial Studio is built by **Alex Spataru**. The project started as a one-person 
 
 ## The problem that started it
 
-Before Serial Studio, Alex worked on a [CanSat competition](https://cansatcompetition.com/) and later on the [NASA Human Exploration Rover Challenge](https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/) during college. The CanSat work came with its own ground-station software, custom-written for that competition's telemetry format. Every protocol tweak meant another late night in the dashboard code instead of on the hardware. The pattern repeated across teams and semesters: a microcontroller printed sensor values over a serial cable, and somebody had to build a custom GUI around them.
+Before Serial Studio, Alex worked on a [CanSat competition](https://cansatcompetition.com/) and later on the [NASA Human Exploration Rover Challenge](https://www.nasa.gov/learning-resources/nasa-human-exploration-rover-challenge/) during college. The CanSat work came with its own ground-station software, custom-written for that competition's telemetry format. Every protocol tweak meant another late night in the dashboard code and not on the hardware. Other teams and later semesters ran into the same thing: a microcontroller printed sensor values over a serial cable, and somebody had to build a custom GUI around them.
 
-The first attempt at a generic answer was a personal project called **SigLAB**. It worked. The data model was already protocol-agnostic, and the dashboard was already data-driven. It was later renamed and moved to its own GitHub organization, with room for outside contributors.
+The first attempt at a generic answer was a personal project called **SigLAB**. It worked, and by then its data model was already protocol-agnostic and its dashboard already data-driven. Later it was renamed and moved to its own GitHub organization, with room for outside contributors.
 
 On October 18, 2020 the SigLAB codebase was imported into a new repository under [github.com/Serial-Studio](https://github.com/Serial-Studio). The literal first commit message in this repo is *"Initial commit from SigLAB codebase"*, and the project took on its current name.
 
@@ -20,19 +20,19 @@ The launch blog post, *Introducing Serial Studio* (December 29, 2020), opens wit
 
 ## Philosophy
 
-Three ideas have stayed constant since 2020:
+Three ideas haven't changed since 2020:
 
-1. **One tool, many devices.** You should not have to write a new dashboard every time you swap microcontrollers. Describe the data once in a project file (a `.ssproj` you build in the Project Editor), and each comma-separated value becomes a dataset: one named number that gets a plot, gauge or bar.
-2. **The microcontroller stays simple.** The original blog post offered two modes: the device sent a self-describing JSON frame, or bare CSV with the dashboard layout living on the PC. Serial Studio kept the second idea (there is no Auto/Manual switch today). Project files configure frame parsing entirely on the PC. A frame parser is a small script that turns one line from your device into numbers, so firmware can keep printing comma-separated values.
+1. **One tool, many devices.** You shouldn't have to write a new dashboard every time you swap microcontrollers. Describe the data once in a project file (a `.ssproj` you build in the Project Editor), and each comma-separated value becomes a dataset: one named number that gets a plot, gauge or bar.
+2. **The microcontroller stays simple.** The original blog post offered two modes: the device sent a self-describing JSON frame, or bare CSV with the dashboard layout living on the PC. Serial Studio kept the second idea (there is no Auto/Manual switch today), and project files now configure frame parsing entirely on the PC. A frame parser is a small script that turns one line from your device into numbers, which means your firmware can keep printing comma-separated values.
 3. **GPL core, optional Pro.** The source is GPL-3.0. A GPL build compiled from source contains the free feature set: Serial/UART, TCP, UDP, WebSocket, HTTP, Bluetooth LE, the standard widgets (see [Widget Reference](Widget-Reference.md)), Quick Plot, the full Project Editor, CSV export, the API Server, and Lua/JavaScript frame parsers. The official binary adds the Pro features and runs with a license or during a 14-day trial that starts at first launch (registering it needs an internet connection). After the trial ends, it needs a license to connect to a device; the GPL build stays free. See [Pro vs Free](Pro-vs-Free.md).
 
 ## How the project evolved
 
-Serial Studio grew driver-by-driver as users brought new hardware to it. Most additions were not planned in advance. They came from a specific request and got generalized once they worked.
+Serial Studio grew driver-by-driver as users brought new hardware to it. Most additions weren't planned in advance: somebody asked for a specific thing, and it got generalized once it worked.
 
 ### Connectivity, in the order it landed
 
-The Edition column marks each driver Free or Pro. The table is partial; [Communication Protocols](Communication-Protocols.md) covers the rest, including free WebSocket and HTTP and Pro OPC UA.
+This table is partial. For the rest, including free WebSocket and HTTP and Pro OPC UA, see [Communication Protocols](Communication-Protocols.md). The Edition column marks each driver Free or Pro.
 
 | Driver | Landed | Edition | What prompted it |
 |--------|--------|---------|------------------|
@@ -47,7 +47,7 @@ The Edition column marks each driver Free or Pro. The table is partial; [Communi
 
 ### Visualization and analysis
 
-The widget set started with line plots, gauges, bar charts, and a GPS map in late 2020, and slowly grew into the current widget set. The bigger inflection points were:
+In late 2020 the widget set was line plots, gauges, bar charts, and a GPS map. It grew slowly into the current widget set, and these were the bigger additions along the way:
 
 - **XY plot** (November 2024, free) for arbitrary x/y mappings instead of time-on-x.
 - **3D plot** (May 2025, Pro). It renders on the CPU, not Qt3D, so it needs no discrete GPU.
@@ -57,13 +57,13 @@ The widget set started with line plots, gauges, bar charts, and a GPS map in lat
 
 ### The 1.0 to 2.0 rewrite
 
-Serial Studio 1.x was a working dashboard, but the architecture had clear ceilings. Frame parsing was hard-coded around the JSON and CSV split from the original blog post, so any new frame layout meant patching C++ and shipping a new release. The UI was assembled out of the original SigLAB widgets and didn't scale cleanly as new visualizations were added.
+Serial Studio 1.x was a working dashboard, but its architecture had clear limits. Frame parsing was hard-coded around the JSON and CSV split from the original blog post, so any new frame layout meant patching C++ and shipping a new release. The UI was assembled out of the original SigLAB widgets and didn't scale cleanly as new visualizations were added.
 
-The 2.0 release was effectively a new application sharing a name with the old one. The whole UI was rebuilt from scratch on Qt Quick. The biggest change was the **JavaScript frame parser**: every project carried a small `parse(frame)` function, so any framing convention (delimited, fixed-length, key/value, custom binary) could be handled without recompiling. It turned Serial Studio from a CSV/JSON viewer into a general-purpose telemetry tool.
+The 2.0 release was effectively a new application that shared a name with the old one, and its whole UI was rebuilt from scratch on Qt Quick. The biggest change, though, was the **JavaScript frame parser**: every project carried a small `parse(frame)` function, so any framing convention (delimited, fixed-length, key/value, custom binary) could be handled without recompiling. That turned Serial Studio from a CSV/JSON viewer into a general-purpose telemetry tool.
 
 ### The 2.0 to 3.0 rewrite
 
-Version 3.0 rebuilt the data path for speed. The frame pipeline was redesigned so the dashboard handles 256 kHz+ frame rates, and the CI benchmark gates on that figure. The visible feature set barely changed.
+Version 3.0 rebuilt the data path for speed and barely changed the visible feature set. The frame pipeline was redesigned so the dashboard handles 256 kHz+ frame rates, and the CI benchmark gates on that figure.
 
 The 3.x line that followed (v3.0.0 in October 2024 through v3.2.7 in March 2026) was additive: the connectivity and visualization growth in the sections above landed here. A taskbar and window manager arrived in mid-2025, so dashboard widgets float, snap, and tile like application windows, and the API Server (MCP over TCP, July 2025) opened the project and live data to external programs.
 
@@ -83,11 +83,11 @@ Version 4.0 (the current release line) widened the scope from showing telemetry 
 
 ### Variables: a shared data bus (Pro)
 
-Datasets are no longer islands. Every project carries an auto-generated **system table** with `raw:<id>` and `final:<id>` variables for every dataset, plus user-defined tables of `Constant` (project-time) and `Computed` (per-frame) variables. Frame parsers, value transforms, and output widgets all read and write the same variables, so a sensor calibration is written once. See [Variables](Variables.md).
+Every project carries an auto-generated **system table** with `raw:<id>` and `final:<id>` variables for every dataset, plus user-defined tables of `Constant` (project-time) and `Computed` (per-frame) variables. Frame parsers, value transforms, and output widgets all read and write the same variables, so a sensor calibration is written once. See [Variables](Variables.md).
 
 ### Per-dataset value transforms (Pro)
 
-Each dataset can carry a small Lua or JavaScript snippet that defines a `transform(value)` function returning a number. It runs every frame. Transforms compile once when the project loads. They can also derive computed datasets (no frame index, computed entirely from other variables), which is how running averages, rate-of-change, and derived KPIs become datasets of their own. See [Dataset Value Transforms](Dataset-Transforms.md).
+Each dataset can carry a small Lua or JavaScript snippet that defines a `transform(value)` function returning a number. The transform compiles once, when the project loads, and then runs every frame. Transforms can also derive computed datasets (no frame index, computed entirely from other variables), which is how running averages, rate-of-change, and derived KPIs become datasets of their own. See [Dataset Value Transforms](Dataset-Transforms.md).
 
 ### Output (control) widgets (Pro)
 
@@ -99,7 +99,7 @@ The Control Loop is a `setup()` / `loop()` script, the same model as an Arduino 
 
 ### Historian (Pro)
 
-Serial Studio Pro can record sessions into a SQLite `.db` file. Parsed frames, raw bytes, table snapshots, and project metadata all live in one file. The Historian browses, tags, and exports sessions. The SQLite Player replays a stored session through the same path as live data so dashboards and reports work identically on recorded data. Session Reports turn the same database into a styled PDF with cover, test info, summary, and per-parameter chart sections. See [Historian](Historian.md) and [Session Reports](Session-Reports.md).
+Serial Studio Pro can record sessions into a SQLite `.db` file, with parsed frames, raw bytes, table snapshots, and project metadata all in that one file. You browse, tag, and export sessions in the Historian. The SQLite Player replays a stored session through the same path as live data, so dashboards and reports work identically on recorded data. Session Reports turn the same database into a styled PDF with cover, test info, summary, and per-parameter chart sections. See [Historian](Historian.md) and [Session Reports](Session-Reports.md).
 
 ### File transmission (Pro)
 

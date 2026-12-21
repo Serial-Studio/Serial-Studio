@@ -4,9 +4,9 @@
 
 The gRPC server is in the free edition and needs no license.
 
-Your Arduino prints values and Serial Studio plots them. gRPC is for the next step: a program of your own, in Python, Go, C++ or any other language, that reads those frames (one line of values from your device, parsed into fields) or controls Serial Studio. You do not need it to build a dashboard.
+Your Arduino prints values and Serial Studio plots them. gRPC is for the next step: a program of your own, in Python, Go, C++ or any other language, that reads those frames (one line of values from your device, parsed into fields) or controls Serial Studio. You don't need it to build a dashboard.
 
-Serial Studio exposes its whole command set over gRPC, a binary protocol, on port 8888. A command is a named action such as `io.getStatus`, which reports whether a device is connected. Any command available on the [TCP/JSON API](API-Reference.md) (port 7777) also runs over gRPC.
+Serial Studio exposes its whole command set over gRPC, a binary protocol, on port 8888. A command is a named action such as `io.getStatus`, which reports whether a device is connected. Anything you can run on the [TCP/JSON API](API-Reference.md) (port 7777) you can also run over gRPC.
 
 ## Turning gRPC on
 
@@ -16,13 +16,13 @@ Port 8888 stays closed until the API Server is on, and the API Server is off by 
 2. On the **General** tab, scroll to the **API & Plugins** section.
 3. Turn on **Enable API Server**.
 
-The toggle takes effect immediately. The TCP/JSON server opens on the port set in **API Server Port** (1024-65535, default 7777), and the gRPC server opens on port 8888 with it. The gRPC port is fixed and does not follow **API Server Port**. Turning the toggle off closes both. If another program already holds port 8888, Serial Studio shows an "Unable to start gRPC server" dialog ("Failed to bind to ...") and the gRPC server stays off.
+The toggle takes effect immediately: the TCP/JSON server opens on the port set in **API Server Port** (1024-65535, default 7777), and the gRPC server opens on port 8888 with it. The gRPC port is fixed, so it doesn't follow **API Server Port**. Turn the toggle off and both close. If another program already holds port 8888, Serial Studio shows an "Unable to start gRPC server" dialog ("Failed to bind to ...") and the gRPC server stays off.
 
 > **Built from source?** gRPC is compiled in only with `-DENABLE_GRPC=ON`, and the CMake default is `OFF`. Without it, port 8888 never opens and the **Export Protobuf File** row is missing from **API & Plugins**. "Connection refused" on 8888 means the API Server toggle is off or the build lacks gRPC.
 
 ## Quick start (grpcurl)
 
-[grpcurl](https://github.com/fullstorydev/grpcurl) is a command-line gRPC client. Download [`serialstudio.proto`](https://github.com/Serial-Studio/Serial-Studio/blob/master/doc/grpc/serialstudio.proto) into the current folder first: the server does not offer reflection, so grpcurl needs the file to know the service.
+[grpcurl](https://github.com/fullstorydev/grpcurl) is a command-line gRPC client. Before you run it, download [`serialstudio.proto`](https://github.com/Serial-Studio/Serial-Studio/blob/master/doc/grpc/serialstudio.proto) into the current folder. The server doesn't offer reflection, so grpcurl needs the file to know the service.
 
 ```bash
 # List available commands
@@ -39,7 +39,7 @@ grpcurl -plaintext -import-path . -proto serialstudio.proto \
   -d '{}' localhost:8888 serialstudio.SerialStudioAPI/StreamFrames
 ```
 
-`ListCommands` returns every command name you can pass to `ExecuteCommand`. The [API Reference](API-Reference.md) describes each one. `io.getStatus` reports whether a device is connected. `StreamFrames` prints nothing until a device sends data.
+`ListCommands` returns every command name you can pass to `ExecuteCommand`, and the [API Reference](API-Reference.md) describes each one. `io.getStatus` reports whether a device is connected. `StreamFrames` prints nothing until a device sends data.
 
 ## Quick start (Python)
 
@@ -108,7 +108,7 @@ protoc -I. --csharp_out=. --grpc_out=. --plugin=protoc-gen-grpc=grpc_csharp_plug
 
 ## Frame streaming
 
-`StreamFrames` in the gRPC server (free edition) gives each client its own stream. The TCP/JSON server instead broadcasts JSON lines to every connected client. The server queues frames only while at least one client is streaming, so a client that connects late misses earlier frames, and frames sent while your stream is down are not replayed.
+`StreamFrames` in the gRPC server (free edition) gives each client its own stream, whereas the TCP/JSON server broadcasts JSON lines to every connected client. The server queues frames only while at least one client is streaming, so a client that connects late misses earlier frames, and frames sent while your stream is down are not replayed.
 
 ```python
 import time
@@ -178,6 +178,6 @@ The same schema is checked in as [`doc/grpc/serialstudio-typed.proto`](https://g
 | Browser support    | No                          | Needs a grpc-web proxy         |
 | Tooling            | `nc`, `curl`, any TCP client | gRPC tooling                  |
 
-Pick gRPC when you want generated, typed client code. Pick port 7777 for `nc`, `curl` or quick scripts, and for AI assistants through MCP (see the [API Reference](API-Reference.md)).
+Pick gRPC when you want generated, typed client code. For `nc`, `curl` or quick scripts, and for AI assistants through MCP, use port 7777 (see the [API Reference](API-Reference.md)).
 
 See the [API Reference](API-Reference.md) for the full command list.

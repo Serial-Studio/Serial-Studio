@@ -6,9 +6,9 @@
 
 ## Overview
 
-This project exercises Serial Studio's Modbus TCP/RTU support with a physics-based hydraulic test stand simulator. The simulator acts as a Modbus TCP server and produces realistic industrial telemetry, with automatic failure modes and recovery sequences.
+A physics-based simulator of a hydraulic test stand gives Serial Studio's Modbus TCP/RTU support something to read. The simulator acts as a Modbus TCP server. The telemetry it produces is realistic industrial data, and it fails and recovers by itself from time to time.
 
-It's a good demo of Serial Studio's Pro Modbus protocol support: real-time data acquisition, custom frame parsing, and an industrial dashboard.
+It's a good demo of Serial Studio's Pro Modbus protocol support, because one project covers real-time data acquisition, custom frame parsing, and an industrial dashboard.
 
 > Modbus support needs a Serial Studio Pro license. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -20,14 +20,11 @@ The simulator models a 50HP hydraulic power unit.
 
 ### Hardware model
 
-The 50HP VFD-controlled induction motor spins from 0 to 3600 RPM, driving a 45cc/rev 9-piston axial pump modeled with realistic efficiency curves.
-
-- **Control valve.** Proportional valve with first-order lag response.
-- **Sensors.** Temperature, pressure, flow, vibration, and motor load monitoring.
+The 50HP VFD-controlled induction motor spins from 0 to 3600 RPM and drives a 45cc/rev 9-piston axial pump, which is modeled with realistic efficiency curves. The control valve is a proportional valve with first-order lag response. Sensors monitor temperature, pressure, flow, vibration, and motor load.
 
 ### Physics simulation
 
-The VFD ramps RPM from 0 to 1800 along a 10-second S-curve, then a PID loop holds pressure at 1500 PSI once the ramp settles. Oil temperature follows a thermodynamic model driven by pump inefficiency and valve throttling, and vibration is scored against ISO 10816 limits. Every measurement carries Ornstein-Uhlenbeck sensor noise on top of the underlying physics.
+The VFD ramps RPM from 0 to 1800 along a 10-second S-curve. Once the ramp settles, a PID loop holds pressure at 1500 PSI. Oil temperature follows a thermodynamic model driven by pump inefficiency and valve throttling. Vibration is scored against ISO 10816 limits. On top of the physics, every measurement carries Ornstein-Uhlenbeck sensor noise.
 
 ### Operational phases
 
@@ -64,7 +61,7 @@ The simulator exposes 9 holding registers (function code 0x03) starting at addre
 pip install pymodbus
 ```
 
-The simulator supports pymodbus 3.x and 4.x automatically.
+Both pymodbus 3.x and 4.x work. The simulator handles the difference automatically.
 
 ### Serial Studio
 
@@ -75,7 +72,7 @@ The simulator supports pymodbus 3.x and 4.x automatically.
 
 ### 1. Start the PLC simulator
 
-The project's Control Loop launches `plc_simulator.py` automatically once Serial Studio connects, so this step is only needed to run a modified copy first — for example with the `FAILURE_PROBABILITY` override described in [Observing failure modes](#observing-failure-modes) — before connecting:
+The project's Control Loop launches `plc_simulator.py` automatically once Serial Studio connects. You only need this step to run a modified copy first, before connecting. One example is a copy with the `FAILURE_PROBABILITY` override described in [Observing failure modes](#observing-failure-modes):
 
 ```bash
 python3 plc_simulator.py
@@ -104,10 +101,8 @@ python3 plc_simulator.py
 
 ### 2. Configure Serial Studio
 
-1. **Load the project file:**
-   - Open Serial Studio.
-   - On the toolbar, click **Open Project**, then pick `Modbus PLC Simulator.ssproj`.
-2. **Configure the Modbus connection:**
+1. Open Serial Studio. On the toolbar, click **Open Project**, then pick `Modbus PLC Simulator.ssproj`.
+2. Configure the Modbus connection:
    - **Connection:** `Modbus`.
    - **Protocol:** `Modbus TCP`.
    - **Host:** `127.0.0.1` (or the IP address of the machine running the simulator).
@@ -117,11 +112,11 @@ python3 plc_simulator.py
    - **Start Address:** `0`.
    - **Register Count:** `9`.
    - **Poll Interval (ms):** `100` (recommended).
-3. **Connect.** Click **Connect** in Serial Studio. The dashboard starts showing live telemetry.
+3. Click **Connect** in Serial Studio. The dashboard starts showing live telemetry.
 
 ## Visualizations
 
-The included project file (`Modbus PLC Simulator.ssproj`) provides:
+The included project file (`Modbus PLC Simulator.ssproj`) has these widgets:
 
 | Widget | Shows |
 |--------|-------|
@@ -136,7 +131,7 @@ The included project file (`Modbus PLC Simulator.ssproj`) provides:
 
 ## Modbus register map CSV
 
-The included `modbus_plc_simulator.csv` file defines the register map in a format that Serial Studio's **Modbus Map Importer** can read directly. That means you can auto-generate a project file from a register map definition instead of configuring registers manually.
+The included `modbus_plc_simulator.csv` file defines the register map in a format that Serial Studio's **Modbus Map Importer** can read directly. With it you can auto-generate a project file from a register map definition and skip configuring the registers by hand.
 
 CSV columns: `address`, `name`, `type`, `dataType`, `units`, `min`, `max`, `scale`, `offset`, `description`.
 
@@ -149,12 +144,7 @@ To import:
 
 ## Frame parser
 
-Serial Studio's Modbus Map Importer auto-generates a Lua frame parser based on the register map. The parser embedded in this project:
-
-- Reads the register payload from each Modbus response (`[slaveAddr, funcCode, byteCount, ...data]`).
-- Decodes the nine 16-bit big-endian holding registers.
-- Applies scaling factors (Flow Rate and Vibration are divided by 10).
-- Keeps the last known good values when a frame is too short.
+Serial Studio's Modbus Map Importer auto-generates a Lua frame parser based on the register map. The parser embedded in this project reads the register payload from each Modbus response (`[slaveAddr, funcCode, byteCount, ...data]`) and decodes the nine 16-bit big-endian holding registers. It then applies the scaling factors: Flow Rate and Vibration are divided by 10. When a frame is too short, it keeps the last known good values.
 
 ## Files
 
@@ -166,7 +156,7 @@ Serial Studio's Modbus Map Importer auto-generates a Lua frame parser based on t
 
 ## Observing failure modes
 
-The simulator includes realistic failure sequences that happen randomly (~0.02% probability per update):
+Failures happen at random, with ~0.02% probability per update. When one starts, the simulator plays out a realistic sequence:
 
 1. **Cavitation detection.** Watch for rapid RPM oscillations (±30 to 50 RPM).
 2. **Pressure spike.** Pressure rises toward the relief valve setting (3000 PSI).
@@ -182,18 +172,15 @@ To force a failure for testing, change the `FAILURE_PROBABILITY` constant in `pl
 
 ### Update rate
 
-- Simulator runs at 20 Hz (50 ms update interval).
-- Recommended Serial Studio poll interval: 100 ms to avoid overwhelming the interface.
+The simulator runs at 20 Hz (50 ms update interval). The recommended Serial Studio poll interval is 100 ms, to avoid overwhelming the interface.
 
 ### Network configuration
 
-The server speaks Modbus TCP and binds to 0.0.0.0 (all interfaces) on port 5020 by default; change the port via the `SERVER_PORT` constant.
+The server speaks Modbus TCP and binds to 0.0.0.0 (all interfaces) on port 5020 by default. To change the port, edit the `SERVER_PORT` constant.
 
 ### Modbus compatibility
 
-- Fully compliant with the Modbus TCP specification.
-- Works with any Modbus client, not just Serial Studio.
-- Supports concurrent connections (standard Modbus TCP server).
+The server is fully compliant with the Modbus TCP specification. Any Modbus client can talk to it, Serial Studio or otherwise, and as a standard Modbus TCP server it supports concurrent connections.
 
 ## Advanced usage
 
@@ -207,7 +194,7 @@ Serial Studio can poll multiple non-contiguous register ranges through register 
 
 ### Integration with real PLCs
 
-This simulator can double as a template for connecting to real industrial PLCs:
+You can use this simulator as a template when you connect to a real industrial PLC:
 
 1. Change the register map to match your PLC's register layout.
 2. Update the frame parser scaling factors as needed.
@@ -218,19 +205,19 @@ This simulator can double as a template for connecting to real industrial PLCs:
 
 **Problem: Serial Studio shows "Connection Failed".**
 
-- Make sure the simulator is running (`python3 plc_simulator.py`).
-- Check that the firewall allows TCP port 5020.
+- Is the simulator running (`python3 plc_simulator.py`)?
+- The firewall has to allow TCP port 5020.
 - Double-check the host IP address.
 
 **Problem: No data updates in Serial Studio.**
 
-- Make sure a poll interval is set (100 ms is a good default).
-- Check that register count is 9 and start address is 0.
+- A poll interval must be set (100 ms is a good default).
+- Register count should be 9 and start address 0.
 - Look at the console for frame parser errors.
 
 **Problem: Erratic readings or NaN values.**
 
-- Make sure the decoder mode is set to Binary (Direct).
+- The decoder mode has to be Binary (Direct).
 - Check that the frame parser is embedded in the project file.
 - Look for Modbus exception responses in the simulator log.
 

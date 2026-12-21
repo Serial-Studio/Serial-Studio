@@ -6,7 +6,7 @@
 
 **Difficulty:** 🟡 Intermediate | **Time:** ~10 minutes | **License:** GPL / Pro
 
-A Python client for the Serial Studio API that lets external programs control and configure Serial Studio over a TCP connection. It provides an interactive REPL, a command-line interface, and automated testing.
+`test_api.py` is a Python client for the Serial Studio API, which lets external programs control and configure Serial Studio over a TCP connection. You can use the client as an interactive REPL or as a command-line interface, and it also does automated testing.
 
 ![Serial Studio API Client](doc/screenshot.png)
 
@@ -20,11 +20,7 @@ The Serial Studio API exposes a TCP server on port 7777 (default) that allows ex
 - Configure device drivers (UART, Network, BLE, Modbus, CAN Bus, MQTT)
 - Control export modules (CSV, MDF4)
 
-This Python client provides:
-
-1. **Interactive REPL**: Explore the API with autocomplete-like features
-2. **CLI Client**: Send single commands or batches from the terminal
-3. **Test Suite**: Automated testing to verify API functionality
+The Python client has three parts. The interactive REPL is where you explore the API, with autocomplete-like features. The CLI client sends single commands or batches from the terminal. The test suite is automated testing that verifies API functionality.
 
 ## Quick Start
 
@@ -57,7 +53,7 @@ Expected output:
 
 ## Live Monitor Mode
 
-Monitor Serial Studio in real-time with automatic status updates:
+Monitor mode shows Serial Studio's status in real time and updates it automatically:
 
 ```bash
 # Start live monitor (default 1 second updates)
@@ -72,19 +68,13 @@ python test_api.py monitor --compact
 
 ### Monitor Display
 
-The live monitor shows:
-- **Connection Status**: Real-time connection state with visual indicators
-- **Bus Configuration**: Current Connection and settings
-- **Driver Details**: Port, baud rate, IP address, etc. (based on active driver)
-- **Export Status**: CSV/MDF4 export activity
-- **Change Notifications**: Alerts when connection or pause state changes
-- **Update Statistics**: Frame count and update interval
+The live monitor shows the connection state in real time, with visual indicators, and the bus configuration (the current Connection and its settings). The driver details change with the active driver: port, baud rate, IP address, etc. You also get the CSV/MDF4 export activity, an alert whenever the connection or pause state changes, and update statistics (frame count and update interval).
 
 Press `Ctrl+C` to exit the monitor.
 
 ## Interactive Mode (REPL)
 
-The interactive mode provides an easy way to explore and experiment with the API with a full-featured shell:
+Interactive mode is a shell for exploring the API and experimenting with it:
 
 ```bash
 python test_api.py interactive
@@ -92,14 +82,11 @@ python test_api.py interactive
 
 ### Features
 
-- **Command History**: Use ↑/↓ arrow keys to navigate through previous commands (requires readline)
-- **Tab Completion**: Press Tab to autocomplete command names
-- **Colored Output**: Syntax-highlighted responses and error messages
-- **Persistent History**: Commands are saved between sessions in `~/.serial_studio_api_history`
+The ↑/↓ arrow keys step through previous commands (this requires readline), and Tab autocompletes command names. Responses and error messages are syntax-highlighted. Commands are saved between sessions in `~/.serial_studio_api_history`.
 
 ### REPL Commands
 
-Inside the REPL, you can use these special commands:
+The REPL has a few special commands of its own:
 
 | Command | Description |
 |---------|-------------|
@@ -198,7 +185,7 @@ python test_api.py --json list
 
 ### Batch Commands from File
 
-Execute multiple commands from a JSON file:
+To run several commands at once, put them in a JSON file:
 
 ```bash
 python test_api.py batch commands.json
@@ -260,8 +247,8 @@ python test_api.py --verbose test
 ```
 
 If a command vanishes from the C++ registry, the corresponding line in
-the suite reports it as `not registered` -- which is the right signal
-without needing per-handler test code that constantly drifts. For
+the suite reports it as `not registered`. That is the right signal, and
+you get it without per-handler test code that constantly drifts. For
 exhaustive end-to-end coverage of every command, see the integration
 test suite under `tests/integration/`.
 
@@ -484,9 +471,8 @@ Use `io.listBuses` to discover the bus types your build supports.
 
 ### Connection Issues
 
-**Problem:** `Connection refused` or `Connection timed out`
+If the client reports `Connection refused` or `Connection timed out`:
 
-**Solutions:**
 1. Verify Serial Studio is running
 2. Check API Server is enabled (Preferences → General → API & Plugins)
 3. Confirm port number (default: 7777)
@@ -497,9 +483,8 @@ Use `io.listBuses` to discover the bus types your build supports.
 
 ### Parameter Format Issues
 
-**Problem:** "Invalid JSON parameters" error
+An "Invalid JSON parameters" error has three fixes:
 
-**Solutions:**
 1. Use key=value format (easier on all shells):
    ```bash
    python test_api.py send io.uart.setBaudRate -p baudRate=115200
@@ -514,9 +499,8 @@ Use `io.listBuses` to discover the bus types your build supports.
 
 ### Command Not Found
 
-**Problem:** `UNKNOWN_COMMAND` error
+When a command comes back with an `UNKNOWN_COMMAND` error:
 
-**Solutions:**
 1. List all available commands:
    ```bash
    python test_api.py list
@@ -595,13 +579,9 @@ send_command("io.uart.setBaudRate", {"baudRate": 115200})
 
 ## Security Considerations
 
-1. **Localhost Only**: The API Server binds to localhost (127.0.0.1) by default and is not accessible from the network
+The API Server binds to localhost (127.0.0.1) by default and is not accessible from the network. On that default loopback-only setup the API does not require authentication, so anyone with local access can control Serial Studio. Enabling **Allow External API Connections** requires non-loopback clients to present the generated **API Access Token**.
 
-2. **No Authentication by Default**: On the default loopback-only setup, the API does not require authentication - anyone with local access can control Serial Studio. Enabling **Allow External API Connections** requires non-loopback clients to present the generated **API Access Token**
-
-3. **Firewall**: Ensure your firewall blocks external access to port 7777
-
-4. **Production Use**: Do not expose the API Server to untrusted networks
+Make sure your firewall blocks external access to port 7777. Do not expose the API Server to untrusted networks.
 
 ## Files in This Example
 
@@ -627,4 +607,4 @@ See the main LICENSE file in the repository root for details.
 
 ## Contributing
 
-Found a bug or have a suggestion? Please report it on the [GitHub issue tracker](https://github.com/Serial-Studio/Serial-Studio/issues).
+If you find a bug or have a suggestion, report it on the [GitHub issue tracker](https://github.com/Serial-Studio/Serial-Studio/issues).

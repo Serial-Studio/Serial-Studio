@@ -10,13 +10,13 @@ If your board prints numbers, start with Quick Plot. All three modes are availab
 
 ## Console Only mode
 
-Console Only is the Serial Studio mode that shows raw bytes in the terminal and builds no dashboard. To use it, set **Operation Mode** to "Console Only (No Parsing)" in the **Device Setup** panel.
+In Console Only mode, Serial Studio shows raw bytes in the terminal and builds no dashboard. Set **Operation Mode** to "Console Only (No Parsing)" in the **Device Setup** panel to use it.
 
-Bytes go straight from the device to the terminal. Nothing is split into frames, plotted, or exported to CSV, and no frame parser runs. The terminal shows the stream as ASCII or hex, you can save the transcript to a file, and the input box still sends bytes back to the device.
+Bytes go straight from the device to the terminal. Nothing is split into frames, plotted, or exported to CSV, and no frame parser runs. The terminal shows the stream as ASCII or hex and you can save the transcript to a file. The input box still sends bytes back to the device.
 
 If the console shows `ÿÿ¿¿` instead of numbers, the baud rate is wrong. Change it in **Device Setup** and reconnect.
 
-Use it to check baud rate, wiring and framing before you build a project, to see what a stream looks like when another mode parses it wrong, or to talk to a device with a text protocol such as AT commands.
+This is the mode for checking baud rate, wiring and framing before you build a project. It also shows you what a stream looks like when another mode parses it wrong, and it lets you talk to a device with a text protocol such as AT commands.
 
 ## Quick Plot mode
 
@@ -41,7 +41,7 @@ void loop() {
 }
 ```
 
-It prints `23.5,60` once per second. In Quick Plot, set 9600 baud in **Device Setup** to match `Serial.begin(9600)`. Each line is one sample (a frame), and each number becomes one plot (a channel).
+It prints `23.5,60` once per second. In Quick Plot, set 9600 baud in **Device Setup** so it matches `Serial.begin(9600)`. Each line is one sample (a frame), and each number becomes one plot (a channel).
 
 To name the plots, print a header once in `setup()` with `Serial.println("Temperature,Humidity");`. The stream then looks like this, and the text line titles the channels:
 
@@ -59,7 +59,7 @@ temp: 23.5, hum: 60
 temp: 23.6, hum: 59
 ```
 
-When the connection opens, Serial Studio reads each line, detects the format, and builds a dashboard with a Data Grid showing all current values, a Multi-Plot overlaying all channels on one time-series chart, and an individual plot per channel.
+When the connection opens, Serial Studio reads each line, detects the format, and builds a dashboard. You get a Data Grid showing all current values, a Multi-Plot overlaying all channels on one time-series chart, and an individual plot per channel.
 
 ### Accepted shapes
 
@@ -92,11 +92,11 @@ Known difference: in a saved project a missing named field repeats the previous 
 
 ### Limitations
 
-Quick Plot has no manual format override (use Save as Project for anything the detector cannot settle) and no binary or hex input: a binary stream such as VOFA+ JustFloat needs a project with the matching Built-In template. Widgets, alarms, parser scripts and multi-source are Project File features; see the [Feature comparison](#feature-comparison).
+Quick Plot has no manual format override (use Save as Project for anything the detector can't settle) and no binary or hex input: a binary stream such as VOFA+ JustFloat needs a project with the matching Built-In template. Widgets, alarms, parser scripts and multi-source are Project File features; see the [Feature comparison](#feature-comparison).
 
 ## Project File mode
 
-Project File is the Serial Studio mode where a `.ssproj` file on the host defines the dashboard. To use it, set **Operation Mode** to "Parse via Project File" in the **Device Setup** panel, then load an existing project or build one in the Project Editor (the **Project Editor** button in the toolbar).
+In Project File mode, a `.ssproj` file on the host defines the Serial Studio dashboard. Set **Operation Mode** to "Parse via Project File" in the **Device Setup** panel, then load an existing project or build one in the Project Editor (the **Project Editor** button in the toolbar).
 
 Say your device sends `23.5,60` followed by a newline. In the Project Editor:
 
@@ -104,15 +104,15 @@ Say your device sends `23.5,60` followed by a newline. In the Project Editor:
 2. Set the source's frame detection to **End Delimiter Only** and type `\n`.
 3. The decoder already defaults to **Plain Text (UTF-8)**; connect.
 
-Where each setting lives in the editor is covered in [Project Editor](Project-Editor.md).
+[Project Editor](Project-Editor.md) says where each setting lives in the editor.
 
-Beyond that, the `.ssproj` JSON file also holds the groups, widgets, alarms, FFT settings and actions. A Built-In template, or an optional `parse(frame)` function in Lua or JavaScript, turns arbitrary protocols into the array of values Serial Studio expects. A project can define several devices; see [Multi-source support](#multi-source-support) (Pro).
+The `.ssproj` JSON file also holds the groups, widgets, alarms, FFT settings and actions. A Built-In template, or an optional `parse(frame)` function in Lua or JavaScript, turns arbitrary protocols into the array of values Serial Studio expects. A project can define several devices; see [Multi-source support](#multi-source-support) (Pro).
 
-This mode gives access to every widget type and configuration option in Serial Studio, including alarms and FFT analysis.
+Every widget type and configuration option in Serial Studio is available in this mode, alarms and FFT analysis included.
 
 ### Frame detection methods
 
-Serial Studio needs to know where one reading ends and the next begins; a delimiter is the byte or bytes that mark that. A source is one connected device, and frame detection is configured per source in the Project Editor.
+Serial Studio needs to know where one reading ends and the next begins, and a delimiter is the byte or bytes that mark that. A source is one connected device. You configure frame detection per source in the Project Editor.
 
 If your device ends each line with a newline, choose **End Delimiter Only** and type `\n`; you can skip the rest of this section.
 
@@ -139,7 +139,7 @@ For example, a 5-byte frame whose first byte always has bit 7 set and whose othe
 
 ### Decoder methods
 
-The decoder determines how raw bytes are converted before being passed to the frame parser (or split as CSV).
+The decoder sets how raw bytes are converted before they go to the frame parser (or are split as CSV).
 
 | Decoder                 | API value | Description |
 |-------------------------|-----------|-------------|
@@ -150,7 +150,7 @@ The decoder determines how raw bytes are converted before being passed to the fr
 
 ### Frame parser script
 
-Most newcomers need no script. Every new source defaults to a Built-In (Native) template: a no-code parser configured through a parameter form, covering CSV, JSON, NMEA and many more formats. See [Frame Parser Reference](Frame-Parser.md) for the full template catalog.
+Most newcomers need no script. Every new source defaults to a Built-In (Native) template, a no-code parser you configure through a parameter form. The templates cover CSV, JSON, NMEA and many more formats; [Frame Parser Reference](Frame-Parser.md) has the full catalog.
 
 When no Built-In template fits, write a `parse()` function in Lua or JavaScript that turns each frame into the array of values Serial Studio expects. The examples below show both; the full Lua API is in the [Frame Parser Reference](Frame-Parser.md).
 
@@ -162,7 +162,7 @@ function parse(frame) {
 }
 ```
 
-**Key behaviors:**
+How `parse()` behaves:
 
 - The returned array is mapped to datasets by index. Datasets are numbered from 1 in the Project Editor, so element 0 goes to dataset 1, element 1 goes to dataset 2, and so on.
 - `frame` is a string with the Plain Text, Hexadecimal and Base64 decoders, and an array of integers with Binary (Direct).
@@ -201,7 +201,7 @@ function parse(frame) {
 
 Multi-source is a Pro feature of Project File mode; the free edition allows one source per project. A multi-source project defines several devices, and each source has its own ID and title, bus type (UART, Network, BLE and so on), connection settings, frame detection, decoder and frame parser.
 
-All sources feed one dashboard at the same time. For example, a weather station project might define one UART source for a ground sensor array and one TCP source for a remote wind station, both feeding one dashboard.
+All sources feed one dashboard at the same time. A weather station project, for example, might define one UART source for a ground sensor array and one TCP source for a remote wind station, both feeding one dashboard.
 
 ## Picking the right mode
 

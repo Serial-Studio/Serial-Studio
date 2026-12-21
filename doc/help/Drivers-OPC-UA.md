@@ -2,7 +2,7 @@
 
 A PLC on the bench at 192.168.1.10 publishes `Plant.Line1.Filler.Level_pct`, and you want it on a plot. OPC UA is how PLCs, SCADA servers and gateways publish named, typed values over Ethernet, and this driver is the Serial Studio client for it. If your device prints text over a serial port (an Arduino with `Serial.println`), you want the UART driver instead.
 
-The driver connects to an OPC UA server, so you need one: a PLC, a gateway such as KEPServerEX or Ignition, or the [bundled simulator](#try-it-with-the-simulator). You do not write a parser or script: Serial Studio generates the project for you.
+The driver connects to an OPC UA server, so you need one: a PLC, a gateway such as KEPServerEX or Ignition, or the [bundled simulator](#try-it-with-the-simulator). You don't write a parser or script, because Serial Studio generates the project for you.
 
 OPC UA is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
@@ -30,11 +30,11 @@ The simulator README lists the rest.
 
 An OPC UA server is a tree, a file explorer for variables. Under the **Objects** folder, vendors arrange folders (a plant, a line, a machine) and inside them **variable nodes**: the tags. Every node has a **node id** (`ns=2;s=Plant.Line1.Filler.Level_pct` or `ns=3;i=1017`), a display name, a data type and an access level. The client asks for values by node id and receives typed values with a **status code** (Good, or a Bad reason) and a **source timestamp** from the device's own clock.
 
-The efficient way to get values is a **subscription**: the client tells the server which tags it wants and the server pushes every change. The alternative is a timed **read** of all tags, which Serial Studio uses as a fallback.
+The efficient way to get values is a **subscription**, where the client tells the server which tags it wants and the server pushes every change. The alternative is a timed **read** of all tags. Serial Studio uses that as a fallback.
 
 ### Endpoints and security
 
-A server advertises one **endpoint** per security configuration. Each endpoint pairs a **security policy** (`None`, `Basic256Sha256`, ...) with a **message security mode** (None, Sign, Sign and Encrypt). A client picks one endpoint and opens a secure channel with it.
+A server advertises one **endpoint** per security configuration, and each endpoint pairs a **security policy** (`None`, `Basic256Sha256`, ...) with a **message security mode** (None, Sign, Sign and Encrypt). A client picks one endpoint and opens a secure channel with it.
 
 On a local test server leave the policy at `None`. On a real plant network use `Basic256Sha256` or newer.
 
@@ -67,11 +67,11 @@ The API command `setPublishingInterval` and the CLI flag `--opcua-interval` set 
 
 ### Selecting tags
 
-**Browse Tags...** opens a browse-only session and fetches exactly one level per expansion: one Browse plus one batched Read for the whole level. Nothing below a node is read until you expand it, so a gateway with a hundred thousand nodes stays responsive. Variables expand too, because PLC structs (UDTs) expose their members, and their `EngineeringUnits` and `EURange` (the min/max range the PLC declares) properties, as child Variables.
+**Browse Tags...** opens a browse-only session and fetches exactly one level per expansion: one Browse plus one batched Read for the whole level. Nothing below a node is read until you expand it, which keeps a gateway with a hundred thousand nodes responsive. Variables expand too, because PLC structs (UDTs) expose their members, and their `EngineeringUnits` and `EURange` (the min/max range the PLC declares) properties, as child Variables.
 
 Ticking a folder marks it: every readable supported variable under it is selected, including ones fetched later when you expand it. **Select All Readable** ticks everything fetched so far. **OK** commits the selection; **Cancel** and the window's close button discard it. Tags in branches you never expanded keep their place. An edit made while a session is connected is applied when the link closes.
 
-Up to 2048 channels can be selected; the dialog warns above 512 because a very wide frame slows the dashboard. A frame is capped at 64 KiB, so many String channels can reach the limit before 2048.
+You can select up to 2048 channels, but the dialog warns above 512 because a very wide frame slows the dashboard. A frame is capped at 64 KiB, so many String channels can reach the limit before 2048.
 
 Supported tag types: Boolean, SByte, Byte, Int16, UInt16, Int32, UInt32, Int64, UInt64, Float, Double, String, and one-dimensional arrays of those. The common namespace-0 subtypes resolve too (`Duration`, `UtcTime`, `Enumeration`, `IntegerId`, `DateTime`, `Guid`, `ByteString`, `LocalizedText`); when a vendor declares a type the table does not know, the value's own type decides, and anything printable becomes a string channel. Strings are capped at 256 bytes of UTF-8, truncated on a character boundary. Variables of any other type show in the browser but cannot be ticked.
 
@@ -87,9 +87,9 @@ On connect the driver asks the server for one monitored item (a server-side watc
 | `Subscribed N tags, polling M refused, X Hz` | The server refused M individual tags (an item cap, per-user access, a node id gone stale after a PLC download). Each is logged with its node id and moves to timed reads; the rest stay subscribed. |
 | `Polling (server refused subscriptions), N tags, X Hz` | The server refused every item (no subscription support, or its quota is exhausted), so the driver reads all tags on a timer. |
 
-Timed reads are batched to the server's `MaxNodesPerRead`, one read at a time. A tick that arrives while the previous read is still open is skipped and counted.
+Timed reads are batched to the server's `MaxNodesPerRead`, one read at a time. If a tick arrives while the previous read is still open, it is skipped and counted.
 
-A subscription can go silent without any error when a server reloads its project but leaves the session up. After silence longer than six revised publishing intervals (3 s at minimum), the driver falls back to polling instead of freezing the dashboard.
+A subscription can go silent without any error when a server reloads its project but leaves the session up. Once the silence lasts longer than six revised publishing intervals (3 s at minimum), the driver falls back to polling so the dashboard doesn't freeze.
 
 Each publishing tick, the driver publishes the tags whose value changed since the previous tick as one frame, and the generated frame parser keeps the last value of the rest. An array tag fans out into one channel per element.
 
@@ -97,7 +97,7 @@ Value quality follows the OPC UA severity bits: Good and Uncertain values (a gat
 
 ### Timestamps
 
-Values keep the PLC's own timestamp, so recordings and CSV exports follow the device clock, even a PLC without NTP. A stamp more than 5 s away from the offset sampled at connect, or a missing one, falls back to the receipt time and counts as unstamped. A frame stamp never goes backwards.
+Values keep the PLC's own timestamp. Recordings and CSV exports therefore follow the device clock, even a PLC without NTP. A stamp more than 5 s away from the offset sampled at connect, or a missing one, falls back to the receipt time and counts as unstamped. A frame stamp never goes backwards.
 
 ### Generated project
 
@@ -145,7 +145,7 @@ The Socket API exposes the driver under `io.opcua.*`.
 - **Trust:** `listTrusted`, `trustServer`, `revokeTrust`.
 - **Tags:** `startBrowse`, `browse`, `stopBrowse`, `listTags`, `setTags`, `addTag`, `removeTag`, `clearTags`, `generateProject`.
 
-Discovery and browsing are asynchronous: the command starts the request and the matching list command is polled for the result. `getStatus` returns the session state and the pulled counters: values received, bad-status count and the node ids currently bad, unstamped values, frames published, link drops, refused tags, skipped polls and the revised publishing interval. Each command, with its parameters, is listed under [OPC UA Driver Commands](API-Reference.md#opc-ua-driver-commands---pro-29).
+Discovery and browsing are asynchronous. The command starts the request, and you poll the matching list command for the result. `getStatus` returns the session state and the pulled counters: values received, bad-status count and the node ids currently bad, unstamped values, frames published, link drops, refused tags, skipped polls and the revised publishing interval. Each command, with its parameters, is listed under [OPC UA Driver Commands](API-Reference.md#opc-ua-driver-commands---pro-29).
 
 ## Secure connections
 

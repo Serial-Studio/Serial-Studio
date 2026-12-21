@@ -4,11 +4,11 @@
 
 **Prerequisites:** Serial Studio Pro and Python 3.
 
-This example turns Serial Studio into a live system dashboard, like a minimal htop, using the **Process I/O driver** (Pro) to launch a Python script and read its `stdout` directly as a telemetry stream.
+This example turns Serial Studio into a live system dashboard, like a minimal htop. The **Process I/O driver** (Pro) launches a Python script and reads its `stdout` directly as a telemetry stream.
 
 ![Screenshot](doc/screenshot.png)
 
-Serial Studio spawns `system-monitor.py` (or the platform launcher), and the script continuously writes metrics to `stdout` at about 30 Hz. Serial Studio parses each line as a frame and drives plots, multiplots, bar graphs, and data grids in real time.
+Serial Studio spawns `system-monitor.py` (or the platform launcher). The script writes metrics to `stdout` continuously, at about 30 Hz, and Serial Studio parses each line as a frame. Those frames drive plots, multiplots, bar graphs, and data grids in real time.
 
 > The Process I/O driver needs a Serial Studio Pro license. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -35,7 +35,7 @@ The script emits two types of frames to `stdout`.
 
 ### 1. Header frame (emitted once at startup)
 
-Static system information that populates the System Info data grid:
+The header carries static system information and populates the System Info data grid:
 
 ```
 $OS=Darwin 25.3.0|HOSTNAME=myhost|CPU_MODEL=Apple M2 Pro|CPU_CORES=12|CPU_THREADS=12|RAM_TOTAL=17.2 GB|DISK_TOTAL=494.4 GB
@@ -43,7 +43,7 @@ $OS=Darwin 25.3.0|HOSTNAME=myhost|CPU_MODEL=Apple M2 Pro|CPU_CORES=12|CPU_THREAD
 
 ### 2. Live frames (emitted at ~30 Hz)
 
-Real-time resource usage, per-core CPU, and top processes:
+A live frame has the current resource usage, per-core CPU, and top processes:
 
 ```
 $CPU_USAGE=9.4|RAM_USAGE=62.1|RAM_USED=8.50|DISK_USAGE=18.3|DISK_USED=12.3|CPU_TEMP=N/A|SWAP_USED=1.7|NET_SENT=0.124|NET_RECV=0.871|PROCESSES=682|CORE0=17.2|CORE1=16.0|...|CORE31=-1|PROC0=WindowServer (12.5% CPU)|PROC1=python3 (8.1% CPU)|...
@@ -53,7 +53,7 @@ All frames use `$` as `frameStart` and `\n` as `frameEnd`.
 
 #### Core sentinel value
 
-The project always declares 32 core slots (`CORE0` to `CORE31`). Slots beyond the machine's actual logical core count are emitted as `-1`. Since the group's plot range is 0-100, these curves stay visible and render as a flat line pinned at the bottom of the chart.
+The project always declares 32 core slots (`CORE0` to `CORE31`). If the machine has fewer logical cores than that, the script emits `-1` for the slots beyond the actual count. The group's plot range is 0-100, so these curves stay visible and render as a flat line pinned at the bottom of the chart.
 
 ## How to run
 
@@ -63,10 +63,9 @@ The project always declares 32 core slots (`CORE0` to `CORE31`). Slots beyond th
 pip install psutil py-cpuinfo
 ```
 
-- **`psutil`.** Cross-platform CPU, memory, disk, network, and process counters.
-- **`py-cpuinfo`.** Reliable CPU brand string on all platforms (including Apple Silicon, where `platform.processor()` returns only `"arm"`).
+`psutil` supplies the cross-platform CPU, memory, disk, network, and process counters. `py-cpuinfo` is there for a reliable CPU brand string on all platforms, including Apple Silicon, where `platform.processor()` returns only `"arm"`.
 
-The platform launchers (`system-monitor.sh` / `system-monitor.bat`) auto-install both packages via `pip` if they're missing.
+If either package is missing, the platform launchers (`system-monitor.sh` / `system-monitor.bat`) auto-install both via `pip`.
 
 ### Step 2: configure Serial Studio
 
@@ -103,7 +102,7 @@ Press `Ctrl+C` to stop.
 
 ## How the frame parser works
 
-The JavaScript parser inside `system-monitor.ssproj` uses a persistent value array declared at module scope. Keys absent from a frame keep their last value, so the static header fields (OS, hostname, CPU model, and so on) stay visible while live metric frames keep updating the rest.
+The JavaScript parser inside `system-monitor.ssproj` uses a persistent value array declared at module scope. A key that is absent from a frame keeps its last value. That's why the static header fields (OS, hostname, CPU model, and so on) stay visible while live metric frames keep updating the rest.
 
 ```javascript
 // Module-scope globals, persist across parse() calls in QJSEngine
@@ -123,7 +122,7 @@ function parse(frame) {
 }
 ```
 
-Dataset index `N` in the `.ssproj` maps to `_vals[N - 1]` (Serial Studio uses 1-based dataset indices, the JS array is 0-based).
+Dataset index `N` in the `.ssproj` maps to `_vals[N - 1]`, because Serial Studio uses 1-based dataset indices and the JS array is 0-based.
 
 ## Index layout
 
@@ -145,9 +144,9 @@ Dataset index `N` in the `.ssproj` maps to `_vals[N - 1]` (Serial Studio uses 1-
 
 ## Architecture notes
 
-- **CPU sampling** runs on a dedicated background thread using `psutil.cpu_percent(interval=1.0, percpu=True)`. That's necessary on macOS, where `interval=None` always returns `0.0` until at least one blocking measurement has completed. The main loop reads the latest snapshot non-blocking via a lock.
-- **Slow metrics** (disk, temperature, process list) are refreshed at 1 Hz regardless of frame rate, to avoid I/O overhead at 30 Hz.
-- **Fast metrics** (RAM, network) are sampled every frame.
+CPU sampling runs on a dedicated background thread using `psutil.cpu_percent(interval=1.0, percpu=True)`. That's necessary on macOS, where `interval=None` always returns `0.0` until at least one blocking measurement has completed. The main loop reads the latest snapshot non-blocking via a lock.
+
+The other metrics split by cost. Disk, temperature and the process list are slow, so they refresh at 1 Hz regardless of frame rate, which avoids the I/O overhead at 30 Hz. RAM and network are fast and are sampled every frame.
 
 ## Dependencies
 

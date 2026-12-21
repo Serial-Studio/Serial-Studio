@@ -1,8 +1,8 @@
 # Audio Driver (Pro)
 
-A vibration sensor behind a microphone preamp, or a current shunt wired to a line-in jack, looks like a microphone to your computer. The Audio driver reads any OS audio input device (microphones, line-in, audio interfaces, USB DACs, virtual loopback devices) and turns it into an analog input for the dashboard. A $3 microphone module on a laptop logs AC signals up to about 20 kHz; DC does not pass.
+A vibration sensor behind a microphone preamp, or a current shunt wired to a line-in jack, looks like a microphone to your computer. The Audio driver reads any OS audio input device (microphones, line-in, audio interfaces, USB DACs, virtual loopback devices) and turns it into an analog input for the dashboard. A $3 microphone module on a laptop logs AC signals up to about 20 kHz, but DC doesn't pass.
 
-A board that prints text with `Serial.println` is not an audio device; connect it with the [UART driver](Drivers-UART.md). The Audio driver is for signals that arrive through a sound input.
+If your board prints text with `Serial.println`, it isn't an audio device and you connect it with the [UART driver](Drivers-UART.md). Use the Audio driver for signals that arrive through a sound input.
 
 Audio is a Serial Studio Pro feature, and a GPL build does not list it. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
@@ -15,11 +15,11 @@ Audio is a Serial Studio Pro feature, and a GPL build does not list it. The offi
 
 The samples arrive as floats from -1.0 to 1.0. Tap the microphone and the waveform moves.
 
-Three numbers describe any digital audio stream: the **sample rate** (measurements per second), the **bit depth** (bits per measurement) and the **channels** (independent waveforms interleaved together, `L,R,L,R,...` for stereo). Sample at least twice the highest frequency you care about; 44100 or 48000 Hz covers everything up to about 20 kHz. Sampling slower than that causes aliasing, where high frequencies fold back as ghost signals at the wrong pitch. Audio hardware filters them out before sampling; custom hardware on a line input needs the same filter.
+Three numbers describe any digital audio stream: the **sample rate** (measurements per second), the **bit depth** (bits per measurement) and the **channels** (independent waveforms interleaved together, `L,R,L,R,...` for stereo). You have to sample at least twice the highest frequency you care about, and 44100 or 48000 Hz covers everything up to about 20 kHz. If you sample slower than that you get aliasing, where high frequencies fold back as ghost signals at the wrong pitch. Audio hardware filters them out before sampling. Custom hardware on a line input needs the same filter.
 
 ## Audio driver settings
 
-Open the **Setup Panel**, choose **Audio** as the connection, and these settings appear. None of them can change while the device is open; disconnect first.
+Open the **Setup Panel**, choose **Audio** as the connection, and these settings appear. You can't change any of them while the device is open, so disconnect first.
 
 | Setting | What it does | Default |
 |---------|--------------|---------|
@@ -30,7 +30,7 @@ Open the **Setup Panel**, choose **Audio** as the connection, and these settings
 | **Channels** | Mono, Stereo, or a multichannel layout (3.0 up to 7.1), as the device reports. | Device dependent |
 | **Output Device** | Optional playback device that plays audio out through the speakers or headphones while capturing, with its own **Sample Format** and **Channels** selectors. | None |
 
-Selections persist across sessions and are saved with the project by stable identifiers (device name, rate in Hz, format name, channel count), so they survive index changes when devices are plugged or unplugged.
+Selections persist across sessions. They are saved with the project by stable identifiers (device name, rate in Hz, format name, channel count), which is why they survive the index changes you get when devices are plugged or unplugged.
 
 When an **Output Device** is configured, the driver opens in duplex mode and data written to it plays back as audio. Each outgoing frame is a comma-separated list with one value per playback channel: `-1.0` to `1.0` under normalization, otherwise integer sample values for the integer formats and `-1.0` to `1.0` for Float 32-bit. A value captured and written straight back reproduces the same amplitude.
 
@@ -38,7 +38,7 @@ For a walk-through, see the [Protocol Setup Guides, Audio Input section](Protoco
 
 ### Scripting the settings
 
-Every setting is also available through the `io.audio.*` commands of the [JSON-RPC API](API-Reference.md). Enable the API Server first; it is off by default and listens on port 7777. Indexes are zero-based, in Setup Panel order.
+Every setting is also available through the `io.audio.*` commands of the [JSON-RPC API](API-Reference.md). You have to enable the API Server first, since it is off by default (it listens on port 7777). Indexes are zero-based, in Setup Panel order.
 
 | Command | Parameter | Notes |
 |---------|-----------|-------|
@@ -71,9 +71,9 @@ The driver converts each captured buffer to CSV text: one line per sample period
 0.0159,-0.0107
 ```
 
-Under line-delimited framing (the Quick Plot default), Serial Studio treats each line as one frame, with its own sample-clock timestamp. A 48000 Hz capture therefore produces 48000 frames per second, which is what drives CPU use and the frame counter. In a project, set the frame delimiter to newline and use a one-argument `parse(frame)` that splits on commas.
+Under line-delimited framing (the Quick Plot default), Serial Studio treats each line as one frame, with its own sample-clock timestamp. So a 48000 Hz capture produces 48000 frames per second, and that number is what drives CPU use and the frame counter. In a project, set the frame delimiter to newline and use a one-argument `parse(frame)` that splits on commas.
 
-From there the values can be plotted as time-domain waveforms, fed into an FFT widget for the spectrum, fed into a Waterfall (spectrogram) widget, or reshaped by [per-dataset transforms](Dataset-Transforms.md) for filtering, scaling or unit conversion. The FFT and Waterfall widgets share the same per-dataset settings, so one channel can drive both views.
+From there you can plot the values as time-domain waveforms, feed them into an FFT widget for the spectrum or a Waterfall (spectrogram) widget, or reshape them with [per-dataset transforms](Dataset-Transforms.md) for filtering, scaling or unit conversion. The FFT and Waterfall widgets share the same per-dataset settings, so one channel can drive both views.
 
 In [Quick Plot mode](Operation-Modes.md) the dashboard configures these for you:
 
@@ -97,7 +97,7 @@ In a project, set **FFT Sampling Rate**, **FFT Samples** and the plot and FFT ra
 
 Because amplitude no longer depends on bit depth, the driver picks the best native format itself (Float 32-bit first when the device offers it, so there is no backend conversion), and the **Sample Format** selectors disappear from the Setup Panel. Changing the device or its channel count re-picks the format.
 
-Dataset transforms get simpler too. In a [value transform](Dataset-Transforms.md), `value * 2.5` means 2.5 volts full-scale whether the interface is 16-bit or 24-bit, so a project keeps working when you swap the hardware.
+Dataset transforms get simpler too. In a [value transform](Dataset-Transforms.md), `value * 2.5` means 2.5 volts full-scale whether the interface is 16-bit or 24-bit, and a project keeps working when you swap the hardware.
 
 Turning **Normalization** off brings the **Sample Format** selectors back, and samples arrive as raw per-format integers (`-32768` to `32767` for Signed 16-bit, and so on).
 
@@ -107,10 +107,10 @@ Turning **Normalization** off brings the **Sample Format** selectors back, and s
 
 - **No audio detected.** Verify the input device in the OS audio settings first. On macOS, grant Serial Studio Microphone permission in **System Settings → Privacy & Security → Microphone**. On Linux, run `pactl list sources short` (PulseAudio or PipeWire) or `arecord -l` (ALSA) to confirm the device exists and is not muted. Raw `hw:` devices bypass the system's processing chain, so prefer the sound server's source when both are listed.
 - **Distorted signal at high amplitude.** The input is clipping. A clipped sine wave looks like a sine wave that hit a ceiling. Reduce the input gain in the OS or on the hardware preamp.
-- **FFT or waterfall frequency axis is wrong.** In a project, **FFT Sampling Rate** (`fftSamplingRate`) defaults to 100 Hz. Set it to the audio sample rate on each dataset; otherwise the frequency axis is off by the ratio of your sample rate to 100. Quick Plot sets it automatically.
-- **Required sample rate is not listed.** The hardware reports its supported rates and Serial Studio offers only those. The driver cannot fake one; use a different audio interface.
+- **FFT or waterfall frequency axis is wrong.** In a project, **FFT Sampling Rate** (`fftSamplingRate`) defaults to 100 Hz. Set it to the audio sample rate on each dataset. If you don't, the frequency axis is off by the ratio of your sample rate to 100. Quick Plot sets it automatically.
+- **Required sample rate is not listed.** The hardware reports its supported rates and Serial Studio offers only those. The driver can't fake one, so you need a different audio interface.
 - **Noisy signal.** Microphone inputs expect a millivolt-range source and amplify noise from anything else. Use a line input for line-level signals.
-- **Latency feels high.** The OS audio backend sets the capture buffer size, and Serial Studio does not expose it. That is fine for visualisation but not for closed-loop control.
+- **Latency feels high.** The OS audio backend sets the capture buffer size, and Serial Studio doesn't expose it. That is fine for visualisation but not for closed-loop control.
 - **High CPU at 192 kHz.** FFT plus waterfall at a high sample rate is expensive. Reduce **FFT Samples** or disable the waterfall in the per-dataset settings.
 
 ## See also

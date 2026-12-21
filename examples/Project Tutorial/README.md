@@ -4,7 +4,7 @@
 
 **Prerequisites:** none beyond Serial Studio. An Arduino-compatible board is optional; a Python simulator sends the same data.
 
-This is the companion example of the [Project File tutorial](../../doc/help/Project-File-Tutorial.md), which walks through building this project step by step. The project uses only free features.
+The [Project File tutorial](../../doc/help/Project-File-Tutorial.md) builds this project step by step, and this folder holds the files that go with it. The project uses only free features.
 
 ## Files
 
@@ -44,4 +44,4 @@ Without a board:
 2. In **Device Setup**, set **Connection** to **Network**, choose **UDP**, and set the local port to 9000.
 3. Press **Connect**, then run `python3 tutorial_sim.py`.
 
-The dashboard shows the Environment data grid with a temperature gauge and a humidity bar, a plot for every value, and the accelerometer widget for the Motion group.
+Either way you get the same dashboard: the Environment data grid with a temperature gauge and a humidity bar, a plot for every value, and the accelerometer widget for the Motion group.

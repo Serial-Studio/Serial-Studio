@@ -10,10 +10,7 @@ This [Serial Studio](https://github.com/Serial-Studio/Serial-Studio) project vis
 
 ## What it does
 
-- Connects to BLE devices using Serial Studio's native BLE support.
-- Reads the Battery Level characteristic (0x2A19).
-- Shows the battery percentage (0 to 100) on a live gauge.
-- Parses raw binary data with no delimiters or framing.
+The project connects to a BLE device through Serial Studio's native BLE support, reads the Battery Level characteristic (0x2A19) and shows the battery percentage (0 to 100) on a live gauge. The data is raw binary and is parsed with no delimiters or framing.
 
 The project includes a control loop that selects the service and characteristic for you on connect.
 
@@ -24,7 +21,7 @@ Bluetooth Low Energy exposes battery level through the Battery Level characteris
 - **Service UUID:** `0x180F` (Battery Service), the standard service most BLE devices expose battery data under. Exception: an iPhone under test advertises its battery characteristic under the Device Information Service, `0x180A`, instead; if you're connecting to one, change `BATTERY_SERVICE_UUID` in the control loop (and the project's stored service UUID) to `0x180A`.
 - **Characteristic UUID:** `0x2A19`. Battery Level (`uint8`, 0 to 100).
 
-The bundled control loop picks the configured service, selects its first characteristic, subscribes to notifications, and independently polls the characteristic once per second regardless of subscription status. The frame parser and project settings decode the resulting 1-byte value.
+The bundled control loop picks the configured service, selects its first characteristic and subscribes to notifications. It also polls the characteristic once per second on its own, regardless of subscription status. What arrives is a 1-byte value, which the frame parser and project settings decode.
 
 ## Project configuration
 
@@ -59,4 +56,4 @@ function parse(frame) {
 2. Select Bluetooth LE as the input source.
 3. Pick your BLE device (for example your iPhone) and click Connect.
 4. The control loop selects the service (`0x180F` as shipped) and its battery characteristic (`0x2A19`) automatically. Connecting to an iPhone? See the note above about switching to `0x180A`.
-5. Watch the gauge update in real time.
+5. The gauge starts updating in real time.

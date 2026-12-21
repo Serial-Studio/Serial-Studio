@@ -2,7 +2,7 @@
 
 You recorded a bench run last Tuesday and a customer wants it as a document, not a database. Session Reports (Pro) turns a session from the [Historian](Historian.md) into a file with a cover page, the min, max and mean of every value, and one chart per value.
 
-Official builds with the embedded browser engine export a PDF. Builds without it export a single self-contained HTML file. There is no format switch: the build decides. If the dialog in step 4 is titled **Generate PDF Report**, your build exports PDF; if it is titled **Generate Report**, it exports HTML.
+Official builds with the embedded browser engine export a PDF. Builds without it export a single self-contained HTML file. There's no format switch: the build decides. If the dialog in step 4 is titled **Generate PDF Report**, your build exports PDF; if it is titled **Generate Report**, it exports HTML.
 
 Each comma-separated value your device prints becomes a dataset in Serial Studio, and the report calls it a parameter. A session with temperature and humidity gives a cover page, a table with one row per value, and one chart page each.
 
@@ -42,7 +42,7 @@ The statistics are computed over every recorded sample, not the downsampled seri
 
 ## Options
 
-The dialog remembers its settings between runs. They are stored per user, not per project.
+The dialog remembers its settings between runs. It stores them per user, not per project.
 
 | Tab | Field | Values and default |
 |---|---|---|
@@ -59,11 +59,11 @@ At least one dataset must stay selected. Otherwise the export button is disabled
 
 ## How charts are rendered
 
-Charts use **Chart.js 4.x**, bundled inside Serial Studio, so no network access is needed. For a PDF, Serial Studio loads the report in an off-screen browser page, waits for Chart.js to finish, and prints that page to PDF. Charts are static in a PDF. An HTML report keeps hover tooltips and the overlay chart. Series colors cycle through HSL hues starting at 210°, 48° apart, at 68% saturation and 36% lightness.
+Charts use **Chart.js 4.x**, bundled inside Serial Studio, so you don't need network access. For a PDF, Serial Studio loads the report in an off-screen browser page, waits for Chart.js to finish, and prints that page to PDF. In a PDF the charts are static, while an HTML report keeps hover tooltips and the overlay chart. Series colors cycle through HSL hues starting at 210°, 48° apart, at 68% saturation and 36% lightness.
 
 ### Downsampling
 
-Each chart holds at most 10,000 points. Longer series are split into 2,500 equal-count buckets that keep the first, minimum, maximum and last sample of each, then topped up with evenly spaced samples to 10,000. Peaks and valleys survive. Shorter series are plotted whole. The limit is not configurable.
+Each chart holds at most 10,000 points. Longer series are split into 2,500 equal-count buckets that keep the first, minimum, maximum and last sample of each, then topped up with evenly spaced samples to 10,000. Peaks and valleys survive. Shorter series are plotted whole, and the limit isn't configurable.
 
 For the full-resolution data, export the session to CSV from the Historian instead (see [CSV Export & Playback](CSV-Export-Playback.md)).
 

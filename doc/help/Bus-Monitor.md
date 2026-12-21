@@ -1,10 +1,10 @@
 # Bus monitor (Pro)
 
-Your PLC polls three drives over RS-485 and one of them drops out a few times an hour. The dashboard shows a gap; it does not show why. The bus monitor lists every message on the line with its time, and in Modbus RTU mode it says which request went unanswered, which reply failed its CRC and which slave answered with an exception.
+Your PLC polls three drives over RS-485 and one of them drops out a few times an hour. All you see on the dashboard is a gap, with no hint of why. The bus monitor lists every message on the line with its time. Put it in Modbus RTU mode and it also tells you which request went unanswered, which reply failed its CRC and which slave answered with an exception.
 
 ## Overview
 
-The bus monitor is a panel in the console. It has two modes:
+The bus monitor is a panel in the console, and it has two modes:
 
 | Mode | What it shows |
 |------|---------------|
@@ -13,18 +13,18 @@ The bus monitor is a panel in the console. It has two modes:
 
 The bus monitor is a Serial Studio Pro feature. Its **Bus Monitor** button appears in the console toolbar when a license or the trial is active. See [Pro vs Free](Pro-vs-Free.md).
 
-It needs no project and works in Console Only, Quick Plot and Project File mode, on any connection the console shows. It only reads: nothing it does transmits. With several devices connected it follows the device selected in the console.
+You don't need a project for it. It works in Console Only, Quick Plot and Project File mode, on any connection the console shows, and it only reads: nothing it does transmits. If you have several devices connected, it follows whichever one is selected in the console.
 
-The monitor records only while its panel is open. Messages that pass while the panel is closed are not kept, and reopening the panel starts with empty buffers.
+The monitor records only while its panel is open. Anything that passes while the panel is closed isn't kept, so when you reopen the panel the buffers start out empty.
 
 ## Quick start: watch a Modbus RTU line
 
 1. Wire a USB to RS-485 adapter in parallel with the bus (A to A, B to B, common to common). The adapter only listens.
-2. In the **Setup** panel choose **UART**, pick the adapter's port and set the baud rate, parity and stop bits of the bus. Select **Console Only (No Parsing)** and click **Connect**. Do not use the Modbus driver for this: it is a master and would poll the line itself.
+2. In the **Setup** panel choose **UART**, pick the adapter's port and set the baud rate, parity and stop bits of the bus. Select **Console Only (No Parsing)** and click **Connect**. Don't use the Modbus driver here, because it's a master and would poll the line itself.
 3. Click **Bus Monitor** in the console toolbar. If the toolbar is narrow, the button sits under **Utilities**.
 4. Set the mode to **Modbus RTU**.
 
-Rows appear as the master polls. A healthy exchange is two rows:
+Rows show up as the master polls. When an exchange is healthy you get two of them:
 
 | Time | Role | Slave | Function | Length | Data Summary | CRC | Diagnosis |
 |------|------|-------|----------|--------|--------------|-----|-----------|
@@ -45,9 +45,9 @@ Unplug the slave and the master's row turns red: `Slave 1 did not respond`.
 | **Issues only** | Modbus RTU | Keeps only the rows with a warning or an error |
 | **U16**, **S16**, **U32**, **S32**, **F32**, **BIN** | Modbus RTU | Formats used to show register values in the Data Summary. Tick several to see them side by side |
 
-The line at the right of the controls counts messages, errors and warnings since the last clear, and shows the average interval between the listed messages. Removing old rows does not lower the counts.
+To the right of the controls, a line counts the messages, errors and warnings since the last clear and shows the average interval between the listed messages. The counts don't go down when old rows are removed.
 
-The monitor keeps the most recent 5000 messages. Its settings are saved with the application.
+Only the most recent 5000 messages are kept. The monitor's settings are saved with the application.
 
 ## Table
 
@@ -63,9 +63,9 @@ The monitor keeps the most recent 5000 messages. Its settings are saved with the
 | Diagnosis | Every finding on the row, separated by semicolons |
 | Raw Frame | The bytes in hexadecimal |
 
-A row with an error is tinted red and a row whose worst finding is a warning is tinted yellow. The table follows the newest row until you scroll up, and follows again when you scroll back to the end. In Messages mode the Modbus columns are hidden.
+A row with an error is tinted red. If the worst finding on a row is a warning, the row is yellow. The table follows the newest row until you scroll up, then picks up again once you scroll back to the end. Messages mode hides the Modbus columns.
 
-In the Data Summary, 32-bit formats read two registers per value with the high word first, so an odd last register is not shown. With no format ticked the registers are shown in hexadecimal. Coils are listed as bits, lowest bit of each byte first.
+The 32-bit formats in the Data Summary read two registers per value, high word first, which means an odd last register isn't shown. If you tick no format at all, you get the registers in hexadecimal. Coils are listed as bits, lowest bit of each byte first.
 
 ## Diagnoses
 
@@ -93,32 +93,32 @@ Warnings, shown in yellow:
 
 Information, not tinted: **Broadcast write, no response expected** for a write to address 0.
 
-The no-response diagnosis is added to the request's own row, so a silent slave does not add rows. It appears when the timeout passes even if nothing else is sent.
+A silent slave doesn't add rows, because the no-response diagnosis goes on the request's own row. You'll see it once the timeout passes, even if nothing else is sent.
 
 ## Timeline
 
-The **Timeline** tab draws the same messages as bars on a time axis. Requests and sends are in the upper lane, responses and received messages in the lower one. Bars take the color of their severity.
+On the **Timeline** tab the same messages are drawn as bars on a time axis, with requests and sends in the upper lane and responses and received messages in the lower one. Each bar takes the color of its severity.
 
 - The window is 5 seconds by default. **Zoom In** and **Zoom Out** halve and double it, between 200 ms and 10 minutes. The mouse wheel does the same.
 - The right edge follows the newest message.
 - Hover a bar to see its time, role, length, bytes and diagnosis.
 
-A slave that answers late shows as a wider gap between a bar in the upper lane and the one below it; a slave that stops answering leaves red bars in the upper lane with nothing under them.
+When a slave answers late, the gap between a bar in the upper lane and the one below it gets wider. A slave that stops answering leaves red bars in the upper lane with nothing under them.
 
 ## How frames are found
 
-On the wire, Modbus RTU frames are separated by silence. A serial adapter delivers bytes in chunks that do not preserve those silences, so the monitor does not rely on them. It reads the function code, works out the lengths a request or a response with that function can have, and accepts the one whose CRC verifies. After bytes that verify as nothing, it moves forward one byte at a time until frames verify again, and lists the skipped bytes as one failed row.
+Silence is what separates Modbus RTU frames on the wire. A serial adapter hands over bytes in chunks that don't preserve those silences, so the monitor doesn't rely on them. What it does is read the function code, work out the lengths a request or a response with that function can have, and accept the one whose CRC verifies. When bytes verify as nothing, it moves forward one byte at a time until frames verify again, and it lists the skipped bytes as one failed row.
 
-Whether a frame is a request or a response follows from its function and length. Where the two look alike (a write echo, or a coil response of the same size as its request), a request that is waiting for an answer from the same slave decides.
+The function and the length tell the monitor whether a frame is a request or a response. Sometimes the two look alike (a write echo, or a coil response of the same size as its request). In that case a request that is waiting for an answer from the same slave decides.
 
 ## Limits
 
-- Modbus RTU only. Modbus TCP and Modbus ASCII are not decoded.
-- Times are those of the chunk a frame completed in. Two frames delivered in one chunk share a time, so interval readings are as fine as the adapter's buffering, usually 1 to 16 ms. Lower the adapter's latency timer for finer readings.
+- Modbus RTU only. Modbus TCP and Modbus ASCII aren't decoded.
+- A frame gets the time of the chunk it completed in. Two frames delivered in one chunk share a time, so interval readings are as fine as the adapter's buffering, usually 1 to 16 ms. Lower the adapter's latency timer if you need finer readings.
 - A custom function code is listed as a frame only when it arrives as a chunk of its own.
-- A master that repeats a write before the slave answers can be read as the echo of the first one.
+- If a master repeats a write before the slave answers, the repeat can be read as the echo of the first one.
 - After a damaged frame, up to a few hundred bytes can be listed a moment late while the monitor finds the next valid frame.
-- Sniffed registers are not turned into dashboard values. To plot them, read them with the [Modbus driver](Drivers-Modbus.md).
+- The monitor doesn't turn sniffed registers into dashboard values. To plot them, read them with the [Modbus driver](Drivers-Modbus.md).
 
 ## See also
 

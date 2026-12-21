@@ -2,9 +2,9 @@
 
 ## Overview
 
-Your board prints `23.5,45.2,1013` once a second. The Project Editor is where you tell Serial Studio that these are Temperature, Humidity and Pressure, and which widget draws each. If you only want a quick plot with no project, [Quick Plot](Operation-Modes.md) needs no editor at all.
+Your board prints `23.5,45.2,1013` once a second. In the Project Editor you tell Serial Studio that these are Temperature, Humidity and Pressure, and which widget draws each. If all you want is a quick plot with no project, use [Quick Plot](Operation-Modes.md), which needs no editor at all.
 
-Open the editor from the Project Editor button on the main toolbar (or the wrench button in the Setup panel). Changes apply to the open project at once; **Save** writes them to a `.ssproj` file, which is JSON. A project holds the structure of your data (groups and datasets), how to cut frames out of the byte stream and parse them, and the actions (commands) the dashboard can send back to the device.
+To open the editor, click the Project Editor button on the main toolbar (or the wrench button in the Setup panel). Changes apply to the open project at once, and **Save** writes them to a `.ssproj` file, which is JSON. A project holds three things: the structure of your data (groups and datasets), how to cut frames out of the byte stream and parse them, and the actions (commands) the dashboard can send back to the device.
 
 ## Quick start: Arduino CSV
 
@@ -21,7 +21,7 @@ void loop() {
 }
 ```
 
-That line is a **frame**. Each comma-separated value is a **dataset**. Datasets live in a **group**. The **Frame Index** of a dataset is the position of its value in the line, counting from 1. A new project already expects newline-terminated, comma-separated text, so you change nothing about parsing.
+That line is a **frame**, and each comma-separated value in it is a **dataset**. Datasets live in a **group**. A dataset's **Frame Index** is the position of its value in the line, counting from 1. Since a new project already expects newline-terminated, comma-separated text, you change nothing about parsing.
 
 1. Click **New** in the toolbar, then select the project root and set the **Project Title**.
 2. Click **Group** to add a group and set its **Group Title** (for example "Environment").
@@ -29,7 +29,7 @@ That line is a **frame**. Each comma-separated value is a **dataset**. Datasets 
 4. On each dataset, set **Enable Plot Widget** (a Yes/No selector) to **Yes**.
 5. In the Setup panel, set **Operation Mode** to "Parse via Project File", choose the serial port and the same baud rate as the sketch (9600), and click **Connect** (see [UART driver](Drivers-UART.md)). The dashboard shows one Plot widget per dataset.
 
-The **Examples** button on the main toolbar opens finished projects (see [Saving and loading](#saving-and-loading)). The rest of this page is the reference for every field.
+For finished projects to look at, use the **Examples** button on the main toolbar (see [Saving and loading](#saving-and-loading)). Every field is documented in the sections that follow.
 
 ## Interface layout
 
@@ -37,7 +37,7 @@ The editor window has three areas: a toolbar across the top, a tree view on the 
 
 ### Toolbar
 
-File actions sit on the left; the rest of the toolbar is "add" buttons grouped by what they create.
+The file actions are on the left. Everything after them is an "add" button, and those are grouped by what they create.
 
 - **New / Open / Save / Save As.** File actions. **Save** (Ctrl+S / Cmd+S) writes the project to disk; **Open** loads an existing `.json` or `.ssproj` file.
 - **Protobuf.** Generate a project from a Protocol Buffers (`.proto`) schema. Available in all builds; only the Pro widgets it can generate need a license or the free trial. See [Auto-Generating Projects](Auto-Generating-Projects.md).
@@ -50,11 +50,11 @@ File actions sit on the left; the rest of the toolbar is "add" buttons grouped b
 
 Items marked Pro work with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
-Every button, with its icon, is listed in the [Toolbar & Button Reference](Toolbar-Reference.md#project-editor-toolbar).
+You'll find every button, with its icon, in the [Toolbar & Button Reference](Toolbar-Reference.md#project-editor-toolbar).
 
 ### Tree view (left panel)
 
-Shows the project's hierarchical structure:
+The tree shows the project's hierarchical structure:
 
 ```text
 Project Root
@@ -77,17 +77,17 @@ Project Root
       Dataset: "Battery"       [IDX 4]
 ```
 
-The number in brackets is the dataset's frame index: its position in the parsed data array. Click any item to edit its properties in the right panel.
+The number in brackets is the dataset's frame index, meaning its position in the parsed data array. Click any item and its properties open for editing in the right panel.
 
 #### Navigation and quick actions
 
-The caption bar above the tree carries **Back** and **Forward**, which step through the items you have visited, like a browser. Deleted items are skipped, and selecting a new item after going back drops the forward trail. They answer to the platform's standard Back and Forward keys (Alt+Left and Alt+Right on Windows and Linux; Cmd+[ and Cmd+] on macOS) and to a mouse's back and forward buttons.
+In the caption bar above the tree you have **Back** and **Forward**. They step through the items you have visited, the way a browser does. Deleted items are skipped, and if you select a new item after going back, the forward trail is dropped. Both buttons answer to the platform's standard Back and Forward keys (Alt+Left and Alt+Right on Windows and Linux; Cmd+[ and Cmd+] on macOS) and to a mouse's back and forward buttons.
 
-On the right of the caption bar are **Move Up** and **Move Down**, which reorder the current selection among its siblings. Each button is enabled only when it applies to what is selected, and produces the same result as the matching entry in the right-click menu. **New Folder** and **Move to Folder** are not on the caption bar; reach them from the right-click context menu (New Folder is also available as an **Add Folder** button in the property panel when a branch root is selected — see [Organizing with folders](#organizing-with-folders)).
+On the right of the caption bar are **Move Up** and **Move Down**, which reorder the current selection among its siblings. Each button is enabled only when it applies to what is selected, and it does the same thing as the matching entry in the right-click menu. **New Folder** and **Move to Folder** aren't on the caption bar. You reach them from the right-click context menu. (When a branch root is selected, New Folder is also available as an **Add Folder** button in the property panel; see [Organizing with folders](#organizing-with-folders).)
 
 ### Property panel (right panel)
 
-Shows a form for the selected tree item. Every change applies to the open project immediately; use **Save** to write it to disk. The form fields vary depending on whether you selected the project root, a group, a dataset, an action, or a source.
+This panel shows a form for the selected tree item. Every change applies to the open project immediately, and you use **Save** to write it to disk. Which fields you see depends on what you selected: the project root, a group, a dataset, an action, or a source.
 
 ## Creating a project step by step
 
@@ -100,9 +100,9 @@ Shows a form for the selected tree item. Every change applies to the open projec
 
 ### Step 2: configure frame parsing
 
-For `Serial.println` output you change nothing: a new project starts on End Delimiter Only with a `\n` delimiter, Plain Text (UTF8) decoding and the Built-In delimited-text parser, which splits on commas. Change these settings only if your device sends binary data or ends frames with something else.
+For `Serial.println` output you change nothing. A new project starts on End Delimiter Only with a `\n` delimiter, Plain Text (UTF8) decoding and the Built-In delimited-text parser, which splits on commas. You only need to change these settings if your device sends binary data or ends frames with something else.
 
-Every project has one source, named "Device A" by default. Select it in the tree to configure how the byte stream is sliced into frames, how each frame is decoded, and which parser turns it into values. These settings live on the source form; selecting the project root only shows the Project Title field.
+Every project has one source, named "Device A" by default. Select it in the tree to configure how the byte stream is sliced into frames, how each frame is decoded, and which parser turns it into values. All of this is on the source form. If you select the project root instead, you only get the Project Title field.
 
 #### Detection, decoding, and integrity
 
@@ -116,11 +116,11 @@ These settings run *before* the parser and apply to every parser type (Built-In,
 | Data conversion (decoder) | How the bytes inside the delimiters are decoded before the parser sees them. | *Plain Text (UTF8)* (default text mode); *Hexadecimal* (each byte pair read as a hex value); *Base64* (Base64-decoded first); *Binary (Direct)* (raw bytes passed straight to the parser as a byte array/table). |
 | Checksum algorithm | Optional integrity check appended to each frame; frames that fail are dropped. | XOR-8, MOD-256, CRC-8, CRC-16, CRC-16-MODBUS, CRC-16-CCITT, Fletcher-16, CRC-32, Adler-32. |
 
-Picking the wrong decoder/detection pair silently turns binary bytes into garbage characters or never produces a frame. The trap to remember: **Plain Text decodes bytes as UTF-8**, so any byte that is not valid UTF-8 (most binary payloads contain `0x00` or values above `0x7F`) is replaced with `U+FFFD` and the original bytes are lost. For anything non-text, pick **Binary (Direct)**.
+If you pick the wrong decoder/detection pair, binary bytes silently turn into garbage characters, or no frame is ever produced. Remember that **Plain Text decodes bytes as UTF-8**. Any byte that isn't valid UTF-8 (most binary payloads contain `0x00` or values above `0x7F`) is replaced with `U+FFFD`, and the original bytes are lost. For anything non-text, pick **Binary (Direct)**.
 
 **Checksum parameters.** The algorithm names differ in polynomial, initial value, and byte
-order; picking the wrong one for a device that expects a specific profile makes every frame
-fail validation silently.
+order. If a device expects a specific profile and you pick the wrong one, every frame
+fails validation silently.
 
 | Algorithm | Width | Polynomial | Init | Reflect in/out | Byte order | Check (`"123456789"`) |
 |-----------|-------|------------|------|-----------------|------------|------------------------|
@@ -134,7 +134,7 @@ fail validation silently.
 | CRC-32 (CRC-32/ISO-HDLC) | 32-bit | 0x04C11DB7 (reflected 0xEDB88320) | 0xFFFFFFFF | yes / yes | big-endian | `0xCBF43926` |
 | Adler-32 | 32-bit | - (modular sum) | 1 | - | big-endian | `0x091E01DE` |
 
-The check column is the checksum of the ASCII string `123456789`; use it to confirm a device speaks the same profile. **CRC-16** and **CRC-16-CCITT** share the `0x1021` polynomial but not the initial value, so they produce different bytes for the same input. **CRC-16-MODBUS** is the one exception to big-endian packing: Serial Studio writes it least-significant-byte first. CRC-32 is the only CRC here with a final XOR (XorOut 0xFFFFFFFF); every other CRC row has XorOut 0. The bare names **CRC-8** and **CRC-16** do not mean CRC-8/SMBUS (poly 0x07, check `0xF4`) or CRC-16/ARC (poly 0x8005 reflected, check `0xBB3D`), which other tools often call by those names; match the check value, not the name.
+The check column is the checksum of the ASCII string `123456789`, and you can use it to confirm a device speaks the same profile. **CRC-16** and **CRC-16-CCITT** share the `0x1021` polynomial but not the initial value, so they produce different bytes for the same input. **CRC-16-MODBUS** is the one exception to big-endian packing: Serial Studio writes it least-significant-byte first. CRC-32 is the only CRC here with a final XOR (XorOut 0xFFFFFFFF); every other CRC row has XorOut 0. Be careful with the bare names **CRC-8** and **CRC-16**. Here they don't mean CRC-8/SMBUS (poly 0x07, check `0xF4`) or CRC-16/ARC (poly 0x8005 reflected, check `0xBB3D`), which other tools often call by those names. Match the check value, not the name.
 
 #### Parser language
 
@@ -146,13 +146,13 @@ The **parser** turns a decoded frame into an array of values, one per dataset fr
 | Lua | A `parse(frame)` function (recommended scripting language). | Custom logic the templates do not cover. |
 | JavaScript | A `parse(frame)` function. | Custom logic when you prefer JavaScript or need `JSON.parse`-style ergonomics. |
 
-For Built-In, the parameter form is per template. For example, *Delimited text* exposes a separator, an optional quote character, and trim/skip-empty toggles, while *Modbus frames* exposes a channel count, register offset, and a signed-registers toggle. The full template catalog and its parameters live in [Frame Parser Scripting](Frame-Parser.md).
+With Built-In, each template has its own parameter form. *Delimited text*, for example, exposes a separator, an optional quote character, and trim/skip-empty toggles. *Modbus frames* exposes a channel count, register offset, and a signed-registers toggle. See [Frame Parser Scripting](Frame-Parser.md) for the full template catalog and its parameters.
 
-Writing a Lua or JavaScript `parse()` function is covered in [Step 7](#step-7-write-a-frame-parser-script-optional). The Built-In templates need no script: the parameter form *is* the configuration, so you can skip straight to [Step 3](#step-3-add-groups).
+[Step 7](#step-7-write-a-frame-parser-script-optional) explains how to write a Lua or JavaScript `parse()` function. The Built-In templates need no script, since the parameter form *is* the configuration, so you can skip straight to [Step 3](#step-3-add-groups).
 
 ### Step 3: add groups
 
-Groups organize related datasets and determine which group-level widget is used on the dashboard.
+A group holds related datasets, and it decides which group-level widget the dashboard uses for them.
 
 1. Click one of the group buttons in the toolbar (**Group** for a plain container, or **Table**, **Multi-Plot**, **Accelerometer**, **Gyroscope**, **GPS Map**, and so on for a pre-configured one).
 2. Select the new group in the tree to configure it.
@@ -176,7 +176,7 @@ Groups organize related datasets and determine which group-level widget is used 
 
 ### Step 4: add datasets
 
-Datasets map to individual data fields in your device's output. To plot a value you need three fields: **Dataset Title**, **Frame Index** and **Enable Plot Widget** set to Yes. Everything else below is optional.
+Each dataset maps to one data field in your device's output. To plot a value you need three fields: **Dataset Title**, **Frame Index** and **Enable Plot Widget** set to Yes. Everything else below is optional.
 
 1. Select a group in the tree.
 2. Click **Dataset** in the toolbar (or one of the dataset widget buttons next to it: **Plot**, **FFT Plot**, **Gauge**, **Bar**, **Compass**).
@@ -187,7 +187,7 @@ Datasets map to individual data fields in your device's output. To plot a value 
 - **Dataset Title.** Display label (for example "Temperature").
 - **Measurement Unit.** Measurement suffix (for example "deg C", "hPa", "%").
 - **Frame Index.** 1-based position in the parsed data array. If your device sends `23.5,1013,45.2`, then Temperature = 1, Pressure = 2, Humidity = 3. Reorder the values in the sketch and the indices change with them.
-- **Widget.** Per-dataset visualization: Bar, Gauge, Compass, Meter, or None. All four render on the dashboard as a two-page swipe view — the first page is the analog visualization and the second is a large monospace digital readout. The active page is saved per widget in the project file.
+- **Widget.** Per-dataset visualization: Bar, Gauge, Compass, Meter, or None. All four render on the dashboard as a two-page swipe view: the first page is the analog visualization and the second is a large monospace digital readout. The active page is saved per widget in the project file.
 - **Minimum Value / Maximum Value.** The dataset's base value range. Both default to 0. Widgets and FFT fall back to this range when their own min/max is left unset.
 
 **Value Format**
@@ -239,7 +239,7 @@ Datasets map to individual data fields in your device's output. To plot a value 
 
 ### Step 5: add actions (optional)
 
-Actions place buttons on the dashboard that send commands to the connected device.
+An action puts a button on the dashboard that sends a command to the connected device.
 
 1. Click **Action** in the toolbar.
 2. Configure the action:
@@ -263,11 +263,11 @@ Actions place buttons on the dashboard that send commands to the connected devic
 - **Interval (ms).** Repeat interval in milliseconds (default 100 ms). Disabled when the mode is Off.
 - **Repeat Count.** Number of sends in Repeat N Times mode (default 3).
 
-The full action reference, including multi-source targeting and worked examples, is on the [Actions](Actions.md) page.
+For the full action reference, including multi-source targeting and worked examples, go to the [Actions](Actions.md) page.
 
 ### Step 6: add sources (multi-device projects)
 
-Sources define where data comes from. Every project has one source, Device A, selected in the tree; **Add Device** (Pro) adds more for multi-device projects. A free build is capped to one source.
+A source defines where data comes from. Every project has one source, Device A, which you select in the tree. **Add Device** (Pro) adds more for multi-device projects. A free build is capped to one source.
 
 To configure a source, select it in the tree, or click **Add Device** in the toolbar to create another:
 
@@ -280,9 +280,9 @@ Each source has its own Frame Parser tab for a per-source parser script.
 
 ### Step 7: write a frame parser script (optional)
 
-This step applies to the **Lua** and **JavaScript** parsers. A new project starts on **Built-In**, whose parameter form is the parser (there is no script to write), so skip ahead unless you need custom logic.
+This step applies to the **Lua** and **JavaScript** parsers. A new project starts on **Built-In**, whose parameter form is the parser (there is no script to write). Unless you need custom logic, skip ahead.
 
-When no Built-In template fits, write a `parse()` function to transform each frame into an array of values. Lua is the recommended scripting language; JavaScript works the same way. Pick the language from the Platform dropdown in the parser editor toolbar.
+If no Built-In template fits, you write a `parse()` function that transforms each frame into an array of values. Lua is the recommended scripting language, and JavaScript works the same way. Pick the language from the Platform dropdown in the parser editor toolbar.
 
 1. Select the source in the tree, then its **Frame Parser** node.
 2. Open the Frame Parser view.
@@ -313,13 +313,13 @@ function parse(frame) {
 }
 ```
 
-5. The parser code is stored in the project automatically as you type. Use the **Validate** button to check the script (syntax, and a runtime probe for the first source — see [Testing a parser with sample data](#testing-a-parser-with-sample-data)), and **Test With Sample Data** to run it against a sample frame.
+5. The parser code is stored in the project automatically as you type. Use the **Validate** button to check the script (syntax, and a runtime probe for the first source; see [Testing a parser with sample data](#testing-a-parser-with-sample-data)), and **Test With Sample Data** to run it against a sample frame.
 
 **Rules:**
 
-- The function has to be named `parse` and has to accept **at least one parameter** (the frame payload). JavaScript rejects the deprecated two-parameter `parse(frame, separator)` form specifically, but declaring extra unused parameters is otherwise allowed; Lua performs no arity check at all.
+- The function has to be named `parse` and has to accept **at least one parameter** (the frame payload). JavaScript rejects the deprecated two-parameter `parse(frame, separator)` form specifically, but otherwise lets you declare extra unused parameters. Lua performs no arity check at all.
 - It has to return a table (Lua) or array (JavaScript). Each element maps to a dataset frame index.
-- Global variables declared outside `parse()` persist between calls. Useful for stateful protocols.
+- Global variables declared outside `parse()` persist between calls, which is useful for stateful protocols.
 - Use `console.log()` (both languages) or `print()` (Lua shorthand) to print debug messages to the Serial Studio terminal. The full `console` table (`log`, `debug`, `info`, `warn`, `error`) is available in JavaScript and Lua alike; `error` also raises an application notification, and `warn` does too when **Route Warnings to Notifications** is enabled in Settings (off by default).
 
 **Example: binary protocol (Lua).**
@@ -335,20 +335,20 @@ end
 
 ### Testing a parser with sample data
 
-The **Test With Sample Data** button on the parser toolbar opens the **Test Frame Parser** dialog. It runs the same byte-to-channels pipeline the live dashboard uses, so what you see here is what the dashboard would see for the same input. (The separate **Validate** button in the code-editor toolbar does more than check syntax: it compiles the script and then calls `parse()` with a runtime probe frame — trying `"0"`, a one-byte array, and `""` in turn — to catch errors that only surface when the function runs. The probe only fires for the first source in a multi-source project; additional sources are syntax-checked only.)
+The **Test With Sample Data** button on the parser toolbar opens the **Test Frame Parser** dialog. The dialog runs the same byte-to-channels pipeline the live dashboard uses, so for the same input you see what the dashboard would see. (The separate **Validate** button in the code-editor toolbar does more than check syntax. It compiles the script and then calls `parse()` with a runtime probe frame, trying `"0"`, a one-byte array, and `""` in turn, to catch errors that only surface when the function runs. The probe only fires for the first source in a multi-source project; additional sources are syntax-checked only.)
 
 The dialog has three sections:
 
-1. **Pipeline configuration.** Detection mode, start / end delimiter, hex-delimiter toggle, decoder method, and checksum algorithm. These are wired to the active source: editing them in the dialog rewrites the project source immediately, and the live frame reader picks up the change. There is no separate "Apply" step.
-2. **Frame data input.** A line edit for the raw stream bytes you want to test. Tick **Hex** to type bytes as space-separated hex pairs (`01 A2 FF 3C`) - the safe way to feed binary protocols. Plain text mode reads the field as UTF-8. Press **Return** in the field, or click **Evaluate** at the bottom of the dialog, to run the pipeline and populate the results below.
+1. **Pipeline configuration.** Detection mode, start / end delimiter, hex-delimiter toggle, decoder method, and checksum algorithm. These are wired to the active source. If you edit them in the dialog, the project source is rewritten immediately and the live frame reader picks up the change. There is no separate "Apply" step.
+2. **Frame data input.** A line edit for the raw stream bytes you want to test. Tick **Hex** to type bytes as space-separated hex pairs (`01 A2 FF 3C`), which is the safe way to feed binary protocols. Plain text mode reads the field as UTF-8. Press **Return** in the field, or click **Evaluate** at the bottom of the dialog, to run the pipeline and populate the results below.
 3. **Pipeline results.** A stats line shows `frames extracted | bytes consumed | bytes buffered | dropped`. Below it, a tree expands each extracted frame into its raw bytes (hex), its decoder output (what the parser receives), and the parsed rows with one node per channel.
 
-Reading the tree top-down tells you exactly which stage failed:
+Read the tree from the top down to find the stage that failed:
 
-- **Zero frames extracted.** The delimiters / detection mode did not match the input. Re-check the start / end fields.
+- **Zero frames extracted.** The delimiters / detection mode didn't match the input. Re-check the start / end fields.
 - **Frames extracted but empty rows.** The parser ran but returned no array: `parse()` returned `nil`, `undefined`, or a non-array value.
-- **Rows present but the wrong count.** Index mapping in `parse()` is off; compare row indices to the **Frame Index** field on each dataset.
-- **Rows present and correct in the dialog but missing on the dashboard.** A transform on the dataset is rejecting the value (returns `nil` / `NaN`) or a widget min/max is clipping it.
+- **Rows present but the wrong count.** Index mapping in `parse()` is off. Compare the row indices to the **Frame Index** field on each dataset.
+- **Rows present and correct in the dialog but missing on the dashboard.** Either a transform on the dataset is rejecting the value (returns `nil` / `NaN`), or a widget min/max is clipping it.
 
 ### How the decoder + detection settings reach the parser
 
@@ -356,7 +356,7 @@ The decoder from [Detection, decoding, and integrity](#detection-decoding-and-in
 
 ## Frame index mapping
 
-Your device sends a sequence of values. The frame parser (or the default comma splitter) produces an array. Each dataset's **Frame Index** tells Serial Studio which array position to read:
+Your device sends a sequence of values, and the frame parser (or the default comma splitter) turns them into an array. Each dataset's **Frame Index** tells Serial Studio which array position to read:
 
 ```text
 Device sends:  23.5,45.2,1013
@@ -366,20 +366,20 @@ Parser returns: ["23.5", "45.2", "1013"]
 ```
 
 - Frame indices are 1-based. Index 1 corresponds to array element 0.
-- Each index is used once, except by Bit field datasets, which cut different fields out of one word and share its index. A sketch that prints humidity before temperature gets its humidity plotted as temperature, and the dashboard does not object.
-- The Project Editor assigns one past the highest index currently in use when you add a dataset; it does not refill a gap left by a deleted dataset.
+- Each index is used once, except by Bit field datasets, which cut different fields out of one word and share its index. If a sketch prints humidity before temperature, its humidity gets plotted as temperature, and the dashboard doesn't object.
+- When you add a dataset, the Project Editor assigns one past the highest index currently in use. It doesn't refill a gap left by a deleted dataset.
 
 ## Dataset value transforms
 
-Each dataset can optionally define a `transform(value)` function that converts the raw parsed value into an engineering value before it reaches the dashboard. Use transforms for calibration, unit conversion, filtering, and signal conditioning.
+A dataset can define a `transform(value)` function, which is optional. The function converts the raw parsed value into an engineering value before it reaches the dashboard. Transforms are what you use for calibration, unit conversion, filtering, and signal conditioning.
 
-To add a transform, select a dataset and click the **Transform** button in the toolbar. That opens a dedicated editor with syntax highlighting, built-in templates, and a live test area.
+To add one, select a dataset and click the **Transform** button in the toolbar. A dedicated editor opens, with syntax highlighting, built-in templates, and a live test area.
 
-For the full documentation, see [Dataset Value Transforms](Dataset-Transforms.md).
+[Dataset Value Transforms](Dataset-Transforms.md) has the full documentation.
 
 ## Project hierarchy
 
-The diagram below shows the tree structure of a Serial Studio project file and how each element maps to the dashboard.
+A Serial Studio project file has this tree structure, and each element maps to the dashboard as shown:
 
 ```mermaid
 flowchart TD
@@ -398,69 +398,69 @@ flowchart TD
     DW --> G["Group → Datasets"]
 ```
 
-The scripts, Data Export and Control Loop nodes are optional and not needed for a first project. Actions and sources sit directly under the project root; there is no "Actions" or "Sources" node. Three nodes hold the rest: Project Scripts (Control Loop, Lua Library, JavaScript Library), Data Export (MQTT Publisher and InfluxDB Sink; Pro) and Dashboard Widgets (all groups). How values map to datasets is covered in [Frame index mapping](#frame-index-mapping).
+The scripts, Data Export and Control Loop nodes are optional, and a first project doesn't need them. Actions and sources sit directly under the project root, so you won't find an "Actions" or "Sources" node. Three nodes hold the rest: Project Scripts (Control Loop, Lua Library, JavaScript Library), Data Export (MQTT Publisher and InfluxDB Sink; Pro) and Dashboard Widgets (all groups). For how values map to datasets, see [Frame index mapping](#frame-index-mapping).
 
 ## Project Overview diagram
 
-Select the project root in the tree and the right panel shows the **Project Summary** pane: the **Project Title** field in a bar at the top, and below it the **Project Overview**, a diagram of the entire project configuration that you can also build the project in, laid out left-to-right in four columns:
+Select the project root in the tree and the right panel shows the **Project Summary** pane. The **Project Title** field is in a bar at the top. Below it is the **Project Overview**, a diagram of the entire project configuration that you can also build the project in. It is laid out left-to-right in four columns:
 
 1. **Sources** (devices). One card per device, with its bus type, frame detection, and decoder.
 2. **Frame parsers and actions**. The parser script attached to each source, plus any global action buttons.
 3. **Groups**. The dataset containers and group-level widgets (Multi-Plot, GPS, Accelerometer, etc.).
 4. **Datasets**. Per-dataset pills, with their transform block (if any) drawn between the group and the dataset pill.
 
-Variables tables, output widgets, and workspaces are drawn alongside as their own cards. Arrows show how parsed bytes flow into datasets and how transforms feed downstream consumers.
+Variables tables, output widgets, and workspaces get cards of their own, drawn alongside. The arrows show how parsed bytes flow into datasets and how transforms feed downstream consumers.
 
-The diagram is interactive:
+You can interact with the diagram:
 
 - **Double-click any block** to jump into the matching configuration form. Double-clicking a source card opens that source's settings; a group card opens the group form; a dataset pill opens the dataset form; a frame-parser card opens the script editor; an action card opens the action form; a shared-table card opens the table editor; an output-widget card opens the output editor.
-- **Right-click any block** for a context menu tailored to that node: add a sibling group, add a dataset to that group, rename, move up or down, duplicate, delete, edit the frame parser or canvas code, and open a dataset's transform, alarm bands, value labels or frequency markers. Right-clicking empty background opens the "add source / add table / add action" shortcuts. This lets you grow a project once the high-level shape is in place without walking back through the tree on the left.
-- **Ctrl+scroll wheel** zooms the diagram in and out; plain scrolling pans it (Shift+scroll pans horizontally). The toolbar has a reset-zoom button.
+- **Right-click any block** for a context menu tailored to that node: add a sibling group, add a dataset to that group, rename, move up or down, duplicate, delete, edit the frame parser or canvas code, and open a dataset's transform, alarm bands, value labels or frequency markers. Right-clicking empty background opens the "add source / add table / add action" shortcuts. Once the high-level shape of a project is in place, you can keep growing it from here without walking back through the tree on the left.
+- **Ctrl+scroll wheel** zooms the diagram in and out, and plain scrolling pans it (Shift+scroll pans horizontally). The toolbar has a reset-zoom button.
 
 ### Building a project in the diagram
 
-The Project Overview has a block palette on its left and an inspector on its right, so a whole project can be assembled without leaving the diagram. Three switches in the bar above it, **Palette**, **Links** and **Inspector**, show or hide each part; the project file remembers them.
+The Project Overview has a block palette on its left and an inspector on its right, so you can assemble a whole project without leaving the diagram. Three switches in the bar above it, **Palette**, **Links** and **Inspector**, show or hide each part, and the project file remembers them.
 
 A typical first project goes like this:
 
 1. Drag **Group** from the palette onto the device card. A new group appears, wired to that device.
-2. Drag **Dataset** onto the group. Drop it on an existing dataset instead and the new one lands in that dataset's group.
-3. Click the new dataset. Its settings open in the inspector, the same form the dataset page shows. Set the title, the frame index and the widgets there.
+2. Drag **Dataset** onto the group. If you drop it on an existing dataset instead, the new one lands in that dataset's group.
+3. Click the new dataset. Its settings open in the inspector, in the same form the dataset page shows. Set the title, the frame index and the widgets there.
 4. Repeat for the rest of the channels, then save.
 
 What the diagram accepts:
 
 - **Add from the palette.** Drag a palette entry onto the block that will own it, or click the entry to add it to the selected block. The palette lists the same items as the right-click menu, in the same order. An entry that needs Serial Studio Pro carries a **Pro** tag in the GPL build.
 - **Move by dragging.** Drag a dataset onto another group to move it there; it keeps its title, frame index, widgets and every dashboard reference, and takes the new group's device. Drag a group, an output panel or an action onto a device card to point it at that device. Drag an output control onto another output panel to move it; a panel keeps at least one control. A group with a fixed set of datasets (GPS, accelerometer and the like) keeps them, and a Multi-Plot, Data Grid, Bar or LED group keeps its last one. Dragging onto a sibling reorders, and dragging a group or a table onto a folder files it there.
-- **A drop that cannot work says why.** The block under the pointer lights up only when the drop is valid. Drop anywhere else and a short notice at the bottom of the diagram names the reason; the project is left as it was.
+- **A drop that cannot work says why.** The block under the pointer lights up only when the drop is valid. If you drop anywhere else, a short notice at the bottom of the diagram names the reason and the project is left as it was.
 - **Edit in the inspector.** A single click selects a device, group, dataset, output control or action and shows its form; a double-click still opens the block's own page. A frame parser, a Variables table, the Control Loop and the MQTT publisher are edited on their own pages, so a single click only marks them. Click the empty background to deselect.
 - **Keyboard.** **Delete** removes the selected block (with the usual confirmation), **Ctrl+D** (Cmd+D on macOS) duplicates it, and **Esc** cancels a drag in progress.
-- **Links.** With **Links** on, dashed lines show what the solid arrows leave out: a transform, the frame parser or the Control Loop that reads or writes a Variables table by name, and a transform that reads another dataset with `datasetGetRaw` or `datasetGetFinal`. Only names and ids written as plain literals in the script are found; a name built at run time draws no line.
+- **Links.** With **Links** on, dashed lines show what the solid arrows leave out: a transform, the frame parser or the Control Loop that reads or writes a Variables table by name, and a transform that reads another dataset with `datasetGetRaw` or `datasetGetFinal`. Only names and ids written as plain literals in the script are found, so a name built at run time draws no line.
 
-Every change made here goes through the same undo history as the tree, so **Ctrl+Z** (Cmd+Z on macOS) takes back a drop. A locked project shows the diagram but accepts no drags.
+Every change you make here goes through the same undo history as the tree, which means **Ctrl+Z** (Cmd+Z on macOS) takes back a drop. A locked project shows the diagram but accepts no drags.
 
 ### Arranging the palette and inspector
 
-The palette and the inspector are panes that dock around the diagram. Arrange them to suit the window:
+The palette and the inspector are panes that dock around the diagram, and you can arrange them to suit the window:
 
 - **Resize.** Drag the border between a pane and the diagram. A pane stops at the width its contents need, and the diagram keeps at least 240 pixels.
 - **Move.** Drag a pane by its caption. Highlighted areas appear on the left, the right and the bottom of the diagram; release over one to dock the pane there. Releasing anywhere else leaves the pane where it was.
 - **Stack.** Drop a pane onto the other one and the two share that place as tabs. Click a tab to bring its pane forward, or drag a tab to another highlighted area to separate the panes again.
 - **Small windows.** When the window is too narrow for the side panes and the diagram, the panes fold into a strip of buttons on their edge and the diagram takes the space. Click a button to open its pane over the diagram; click it again, click the diagram or press **Esc** to close it. Widening the window brings the panes back at their previous sizes.
 
-Serial Studio remembers the arrangement on this computer and uses it for every project. The **Palette** and **Inspector** switches still show or hide each pane, and a pane that is switched back on returns to the place it left.
+Serial Studio remembers the arrangement on this computer and uses it for every project. The **Palette** and **Inspector** switches still show or hide each pane. When you switch a pane back on, it returns to the place it left.
 
 ## Organizing with folders
 
-Once a project grows past a handful of groups, the flat tree gets long. Folders let you file items under named, collapsible containers so the tree stays readable. Folders are available in every edition (free and Pro); they are purely organizational and never change how data is parsed.
+Once a project grows past a handful of groups, the flat tree gets long. With folders you can file items under named, collapsible containers and keep the tree readable. Folders are available in every edition (free and Pro). They are purely organizational and never change how data is parsed.
 
-Three independent folder trees exist, one per branch:
+There are three independent folder trees, one per branch:
 
 - **Group folders** organize groups.
 - **Table folders** organize [Variables tables](Variables.md).
 - **Workspace folders** organize [workspaces](Toolbar-Reference.md#a-note-on-workspaces).
 
-A folder in one branch cannot hold an item from another (a group folder holds groups, not tables). Items left outside any folder stay at the top level of their branch.
+A folder in one branch can't hold an item from another (a group folder holds groups, not tables). Any item you leave outside a folder stays at the top level of its branch.
 
 ```text
 Groups
@@ -481,7 +481,7 @@ Groups
 
 ### Workspace profiles
 
-A workspace profile is a named subset of the workspace folders: the workspaces one operator, bench or machine variant should see. A project that serves several engine variants keeps every group and every workspace in one file and declares one profile per variant.
+A workspace profile is a named subset of the workspace folders: the workspaces one operator, bench or machine variant should see. Take a project that serves several engine variants. It keeps every group and every workspace in one file and declares one profile per variant.
 
 - **Define them** in the Workspaces view (customised workspaces only): **Add Profile**, then tick the folders it shows. A ticked folder shows its whole subtree; a profile with nothing ticked shows everything. Profiles are saved with the project.
 - **Pick one at load.** A project with two or more profiles asks which one to show when it opens, and remembers the answer for that file. Start the application with `--profile <name>` to skip the question, or select one at runtime with `project.workspace.profile.select`.
@@ -489,7 +489,7 @@ A workspace profile is a named subset of the workspace folders: the workspaces o
 
 ### Renaming and deleting
 
-Select a folder and use **Rename** to change its title. **Delete** removes the folder but never its contents: the folder's items and sub-folders are promoted to the deleted folder's parent (or to the top level if the folder was already there). The confirmation dialog states this explicitly, for example "The folder is removed; its groups and sub-folders move up to the parent." For table folders it also notes that the accessor path of the moved tables changes accordingly.
+To change a folder's title, select it and use **Rename**. **Delete** removes the folder but never its contents. The folder's items and sub-folders are promoted to the deleted folder's parent (or to the top level if the folder was already there). The confirmation dialog says so, for example "The folder is removed; its groups and sub-folders move up to the parent." For table folders it also notes that the accessor path of the moved tables changes accordingly.
 
 ### How group folders shape the dashboard
 
@@ -498,15 +498,15 @@ In the automatic dashboard layout, the workspace tree on the taskbar's Start men
 - A **leaf** group folder (one with no sub-folders) collapses into a **single workspace** that aggregates every widget of every group inside it. The workspace takes the folder's name.
 - A group in a **container** folder (one that has sub-folders) or at the **top level** gets **its own workspace**, named after the group.
 
-This lets you group several small groups into one dashboard screen by dropping them in a leaf folder, while keeping larger groups on their own screens. Table and workspace folders are organizational only and have no dashboard side effect.
+So to put several small groups on one dashboard screen, drop them in a leaf folder; larger groups can stay on their own screens. Table and workspace folders are organizational only and have no dashboard side effect.
 
 ### Persistence and compatibility
 
-Folders are saved additively in the `.ssproj` file as `groupFolders`, `tableFolders`, and `workspaceFolders` arrays, and each group, table, and workspace carries a `parentFolderId` (omitted when it sits at the top level). Older projects that predate folders load unchanged: with no folder arrays present, every item is treated as top-level. A project that uses folders still opens in older builds, which ignore the unknown keys and show a flat tree.
+Folders are saved additively in the `.ssproj` file as `groupFolders`, `tableFolders`, and `workspaceFolders` arrays, and each group, table, and workspace carries a `parentFolderId` (omitted when it sits at the top level). Older projects that predate folders load unchanged. They have no folder arrays, so every item is treated as top-level. It works the other way too: a project that uses folders still opens in older builds, which ignore the unknown keys and show a flat tree.
 
 ## Multi-source architecture
 
-When a project has multiple sources, each source represents a separate physical device with its own connection, bus type, frame detection, and parser (Built-In, Lua, or JavaScript).
+In a project with multiple sources, each source is a separate physical device. It has its own connection, bus type, frame detection, and parser (Built-In, Lua, or JavaScript).
 
 1. Add one source per device in the tree.
 2. Assign groups to sources via the **Input Device** dropdown in the group or dataset properties.
@@ -522,12 +522,12 @@ When a project has multiple sources, each source represents a separate physical 
 
 ### If the project file changes on disk
 
-Serial Studio watches the open project file. The check compares file content rather than timestamps, so the app's own saves never trigger it; only an external change does.
+Serial Studio watches the open project file. It compares file content, not timestamps, so the app's own saves never trigger the check. Only an external change does.
 
 - **Modified by another program** (a text editor, a git checkout, a sync tool): a "Project file changed on disk" prompt asks whether to reload it. When you have unsaved changes, the prompt warns that reloading discards them. Answering **No** keeps the in-memory project and marks it modified, so the next save overwrites the external edit.
 - **Deleted or renamed**: a warning notification posts and the project is marked modified. Save the project to recreate the file at its original path.
 
-Reloading replaces the in-memory project. The **Restore** dialog still lists the snapshots taken before the reload, so an unwanted reload can be undone from [Backups & Recovery](Backup-Recovery.md).
+Reloading replaces the in-memory project. The **Restore** dialog still lists the snapshots taken before the reload, so you can undo an unwanted reload from [Backups & Recovery](Backup-Recovery.md).
 
 ## Common mistakes
 
@@ -541,15 +541,15 @@ Reloading replaces the in-memory project. The **Restore** dialog still lists the
 
 ## Tips
 
-- Use **Duplicate** (right-click) to quickly create similar groups or datasets.
+- **Duplicate** (right-click) is the quick way to create similar groups or datasets.
 - Test your configuration with the Console view before switching to the Dashboard.
-- Record a session to CSV, then use the CSV Player to iterate on your dashboard layout without hardware connected.
+- Record a session to CSV. You can then iterate on your dashboard layout in the CSV Player, with no hardware connected.
 
 ## File format notes
 
-These matter only for hand-edited or very old project files. When a project's `sources` array is absent entirely (legacy single-source format), the frame detection method defaults to **Start + End Delimiter**; when an individual entry inside a `sources` array omits the key, it defaults to **End Delimiter Only**. The editor always writes the key, so the two defaults surface only on hand-crafted or pre-multi-source files.
+These matter only for hand-edited or very old project files. When a project's `sources` array is absent entirely (legacy single-source format), the frame detection method defaults to **Start + End Delimiter**. When an individual entry inside a `sources` array omits the key, it defaults to **End Delimiter Only**. The editor always writes the key, so you only run into the two defaults on hand-crafted or pre-multi-source files.
 
-Every saved source writes both the short JSON alias (`checksum`, `decoder`) and the long name (`checksumAlgorithm`, `decoderMethod`); on load the long name wins if both are present. The short aliases are legacy, load-only fields: never target them when hand-editing a project file.
+Every saved source writes both the short JSON alias (`checksum`, `decoder`) and the long name (`checksumAlgorithm`, `decoderMethod`). On load the long name wins if both are present. The short aliases are legacy, load-only fields, so never target them when hand-editing a project file.
 
 ## See also
 

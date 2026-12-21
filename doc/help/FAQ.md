@@ -175,13 +175,13 @@ If you don't see your device, check drivers (FTDI, CH340, CP2102) and permission
 
 ### Can I connect multiple devices at once?
 
-Yes (Pro). Multi-device projects let you define several devices in a single project file, each with its own protocol, connection settings, and frame detection. For example, all at the same time you can connect:
+Yes (Pro). Multi-device projects let you define several devices in a single project file, each with its own protocol, connection settings, and frame detection. For example, you can connect all of these at the same time:
 
 - An Arduino over UART at 115200 baud.
 - An ESP32 over Bluetooth LE.
 - A PLC over Modbus TCP.
 
-All devices feed into the same dashboard. Each source's data is routed to its own groups and widgets. CSV and MDF4 export captures every source in one file.
+All devices feed into the same dashboard, where each source's data is routed to its own groups and widgets. CSV and MDF4 export captures every source in one file.
 
 To set this up, open the Project Editor and add sources under the "Sources" section. Each source defines a bus type, connection parameters, and frame parsing rules.
 
@@ -260,7 +260,7 @@ Serial Studio writes the received data to a timestamped MDF4 file. See [MDF4](MD
 
 1. Set **Connection** to **Network**, then set the socket type to TCP or UDP.
 2. Enter the **Remote Address** (the device's IP address or hostname) and **Remote Port** (the device's listening port for TCP, or the port it sends to for UDP).
-3. For UDP, also set the **Local Port** field — the port Serial Studio binds to receive datagrams. Set it to the port the device sends to (8080 in the example below). With `0` the OS picks a random port and nothing reaches Serial Studio.
+3. For UDP, also set the **Local Port** field, which is the port Serial Studio binds to receive datagrams. Set it to the port the device sends to (8080 in the example below). With `0` the OS picks a random port and nothing reaches Serial Studio.
 4. Click **Connect**.
 
 Example: a Python script sending UDP to Serial Studio:
@@ -366,7 +366,7 @@ Yes. Click **Preferences → Theme** and pick one. [Preferences](Preferences.md)
 Yes. **Preferences → Icon Pack** lists the bundled packs.
 *Follow theme* (the default) uses the pack the theme names, or the standard set when it names none.
 *Office* pins that standard set under every theme.
-The colour icons of the toolbar, the Project Editor, the dashboard and the dialogs change; the button glyphs and window controls do not.
+The colour icons of the toolbar, the Project Editor, the dashboard and the dialogs change; the button glyphs and window controls don't.
 A mono pack is drawn in the theme's text colour.
 The change applies immediately, without a restart.
 
@@ -374,7 +374,7 @@ The change applies immediately, without a restart.
 
 Yes. Enable **Preferences → Startup → System → Reduce Motion**. Menus, dialogs, and buttons stop scaling, sliding, and bouncing; short fades remain. The change applies immediately, without a restart.
 
-Reduce Motion is on by default when the rendering backend is **Software (Fallback)**, where every animated frame is drawn by the CPU. Dashboard widgets are not affected: gauge needles, bars, and compasses keep following the data.
+Reduce Motion is on by default when the rendering backend is **Software (Fallback)**, where every animated frame is drawn by the CPU. Dashboard widgets aren't affected: gauge needles, bars, and compasses keep following the data.
 
 ### Does Serial Studio support HDR displays?
 
@@ -421,7 +421,7 @@ See [Dataset Value Transforms](Dataset-Transforms.md) for the full guide.
 
 **Data bits, parity, stop bits.** Default: 8N1 (8 data bits, no parity, 1 stop bit). Change **Data Bits**, **Parity** and **Stop Bits** in the UART section of the **Device Setup** panel; see [UART](Drivers-UART.md).
 
-**Frame delimiters.** A frame is one line of data, and Serial Studio ends it at a newline (`\n`) by default. In Quick Plot mode, end lines with `\n` or `\r`; there is no setting to change. In Parse via Project File mode, set the source's **Frame Detection Method** and delimiters in the Project Editor.
+**Frame delimiters.** A frame is one line of data, and Serial Studio ends it at a newline (`\n`) by default. In Quick Plot mode, end lines with `\n` or `\r`; there's no setting to change. In Parse via Project File mode, set the source's **Frame Detection Method** and delimiters in the Project Editor.
 
 ### My plots look wrong or don't update
 
@@ -627,7 +627,7 @@ void loop() {
 }
 ```
 
-A JavaScript frame parser then splits on the last comma, recomputes the CRC and returns `[]` on a mismatch, which drops the frame. The checksum here is decimal text, so Serial Studio's built-in per-source checksum check cannot verify it: that feature expects raw check bytes at the end of the same frame. See [Frame Parser Scripting](Frame-Parser.md).
+A JavaScript frame parser then splits on the last comma, recomputes the CRC and returns `[]` on a mismatch, which drops the frame. The checksum here is decimal text, so Serial Studio's built-in per-source checksum check can't verify it: that feature expects raw check bytes at the end of the same frame. See [Frame Parser Scripting](Frame-Parser.md).
 
 ### Can Serial Studio control my Arduino (send data back)?
 
@@ -644,12 +644,10 @@ Yes. The Console panel has a send line: type text (or hex), pick a line ending, 
 
 ### Can I integrate Serial Studio with my CI/CD pipeline?
 
-Yes. Serial Studio accepts command-line options, including a `--headless` flag that runs without a GUI (server mode) and `--api-server` to expose the API server on startup. You can pass a project file, a connection (UART, TCP, UDP, Modbus, CAN Bus), and export options (CSV, MDF4) from the command line. For CI/CD:
+Yes. Serial Studio accepts command-line options, including a `--headless` flag that runs without a GUI (server mode) and `--api-server` to expose the API server on startup. You can pass a project file, a connection (UART, TCP, UDP, Modbus, CAN Bus), and export options (CSV, MDF4) from the command line. For hardware-in-the-loop testing in CI/CD, use either approach:
 
 - Drive a headless session from the command line, or
 - Export CSV in real time, then run a script that watches the CSV file and validates the data.
-
-Use either approach in CI/CD for hardware-in-the-loop testing.
 
 ### How do I contribute to Serial Studio?
 
@@ -704,7 +702,7 @@ Yes, if you have:
 
 Performance depends on the Pi model and the connected display. Raspberry Pi 4 or 5 with 4 GB+ of RAM is a good starting point.
 
-Alternatively, use the Pi as a data aggregator: collect sensor data and forward it to Serial Studio running on a desktop.
+You can also use the Pi as a data aggregator: collect sensor data and forward it to Serial Studio running on a desktop.
 
 ### Can I use Serial Studio for audio signal analysis?
 

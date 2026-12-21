@@ -1,8 +1,8 @@
 # Serial Studio examples
 
-Example projects for [Serial Studio](https://serial-studio.com). Each folder has source code, a project file (`*.ssproj`), a README with setup instructions, and screenshots where applicable.
+These are the example projects for [Serial Studio](https://serial-studio.com). Each folder has source code, a project file (`*.ssproj`) and a README with setup instructions, plus screenshots where applicable.
 
-You can also browse and download examples directly from Serial Studio via the **Examples** button in the toolbar.
+The **Examples** button in Serial Studio's toolbar also lets you browse and download them from inside the app.
 
 ## Examples
 
@@ -100,17 +100,14 @@ You can also browse and download examples directly from Serial Studio via the **
 2. Upload the firmware (if applicable) or run the companion script.
 3. Open Serial Studio, load the `.ssproj` project file (if provided), and connect.
 
-Several examples (e.g. RC Plane Simulator, Modbus PLC Simulator, CAN Bus Example) auto-launch
-their companion Python script from the project's Control Loop as soon as the connection opens,
-so step 2 is a no-op for those — make sure Python 3 and any extra libraries are installed
-first. If a required package (e.g. `pymodbus` for Modbus PLC Simulator, `opencv-python` for
-Camera Telemetry) is missing, the auto-launched script can fail silently in the background with
-no dashboard data and no obvious error in Serial Studio itself; check the example's README for
-its exact dependencies if nothing shows up after connecting.
+Step 2 is a no-op for several examples (e.g. RC Plane Simulator, Modbus PLC Simulator, CAN Bus
+Example), because the project's Control Loop auto-launches the companion Python script as soon
+as the connection opens. Make sure Python 3 and any extra libraries are installed first. When a
+required package is missing (e.g. `pymodbus` for Modbus PLC Simulator, `opencv-python` for
+Camera Telemetry), the auto-launched script can fail silently in the background: no dashboard
+data, and no obvious error in Serial Studio itself. If nothing shows up after connecting, check
+the example's README for its exact dependencies.
 
 ## Requirements
 
-- **Serial Studio.** Download from [serial-studio.com](https://serial-studio.com).
-- **Arduino IDE** for examples that use Arduino sketches.
-- **Python 3** for examples that use Python scripts.
-- Check each example's README for extra libraries or hardware.
+You need Serial Studio itself, which you can download from [serial-studio.com](https://serial-studio.com). Examples built on Arduino sketches also need the Arduino IDE, and the ones with Python scripts need Python 3. Extra libraries or hardware are listed in each example's README.

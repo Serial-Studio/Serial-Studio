@@ -14,8 +14,8 @@ release also carries the Quick Plot line formats the declaration line relies on.
 4.2.1 rebuild the dashboard on any text line and cannot use it.
 
 The app sends one `#ss?` request line when it connects in Quick Plot. The library answers it, so
-a device that declared at boot before the app was listening is still discovered. The request can
-be turned off in the Setup panel.
+a device that declared at boot before the app was listening is still discovered. You can turn
+the request off in the Setup panel.
 
 ## Install
 

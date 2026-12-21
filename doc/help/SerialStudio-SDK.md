@@ -120,7 +120,7 @@ Every other `io.*` command (audio, CAN, Modbus, network, process, USB, HID confi
 
 `deviceWrite(data, sourceId?)` is the data-first form of `io.writeData`. It exists in the frame parser, transforms and Output widgets, but **not in the Control Loop**, which uses `io.writeData` instead (see [Where each surface lives](#where-each-surface-lives)). `sourceId` defaults to the first source.
 
-`deviceWriteAndWait(data, timeoutMs, until, source?)` (Control Loop and [Macros](Macros.md); elsewhere it returns `{ ok: false, error: "unsupported here" }`) writes, then **blocks the worker thread** (never the GUI) until a reply satisfies `until` or `timeoutMs` elapses. `timeoutMs` is clamped to 0..30000. `source` defaults to `0`. `until` is a terminator string, an expected byte count (number), or `undefined` for the first non-empty reply. It returns `{ ok, data, bytesRead, timedOut }`, or `{ ok: false, error }` when the write fails. It is the clean way to drive a request/response instrument without juggling `newFrame()` state.
+`deviceWriteAndWait(data, timeoutMs, until, source?)` (Control Loop and [Macros](Macros.md); elsewhere it returns `{ ok: false, error: "unsupported here" }`) writes, then **blocks the worker thread** (never the GUI) until a reply satisfies `until` or `timeoutMs` elapses. `timeoutMs` is clamped to 0..30000. `source` defaults to `0`. `until` is a terminator string, an expected byte count (number), or `undefined` for the first non-empty reply. It returns `{ ok, data, bytesRead, timedOut }`, or `{ ok: false, error }` when the write fails. Use it to drive a request/response instrument without juggling `newFrame()` state.
 
 ```javascript
 var reply = deviceWriteAndWait("*IDN?\n", 1000, "\n");   // SCPI query
@@ -138,7 +138,7 @@ The Variables tables are the cross-script blackboard (see [Variables](Variables.
 | `tableSet(table, variable, value)` | none | Stages the new value into the live runtime. An undefined/nil value is ignored. |
 To read another dataset, `datasetGetRaw(uniqueId | alias)` and `datasetGetFinal(uniqueId | alias)` return its pre- and post-transform value. A number argument is a uniqueId; a string argument is the dataset's alias. They are not available in the Control Loop.
 
-In a Control Loop these calls marshal to the GUI thread, so each costs a round-trip: read once per `loop()` pass, not in a tight inner loop.
+In a Control Loop these calls marshal to the GUI thread, so each one costs a round-trip. Read once per `loop()` pass, not in a tight inner loop.
 
 ### Dashboard control
 
@@ -156,7 +156,7 @@ The JavaScript-only [See/Decide/Act helpers](#seedecideact-helpers) are availabl
 
 ### Actions
 
-`actionFire(actionId)` triggers a configured [Action](Actions.md) (a saved one-shot command) by id. Use it to reuse a command you already defined in the UI instead of re-encoding the bytes in script. It is not available in the Control Loop; there, call `apiCall` with the method name from the [API Reference](API-Reference.md).
+`actionFire(actionId)` triggers a configured [Action](Actions.md) (a saved one-shot command) by id. That lets you reuse a command you already defined in the UI instead of re-encoding the bytes in script. It isn't available in the Control Loop, where you call `apiCall` with the method name from the [API Reference](API-Reference.md) instead.
 
 ### Notifications (Pro)
 
@@ -179,7 +179,7 @@ notifyClear("Watchdog");   // clears the Watchdog title on the Dashboard channel
 
 ### Protocol encoders (pure helpers)
 
-These build a wire-format byte string and **return it directly** (no envelope). They are how Output widgets and parsers craft Modbus/CAN frames without bit-twiddling. Pair them with `deviceWrite()` / `io.writeData(..., SerialStudio.Base64)` to send, or `return` them from an Output widget's `transmit()`.
+These build a wire-format byte string and **return it directly** (no envelope). Output widgets and parsers use them to build Modbus/CAN frames without bit-twiddling. Pair them with `deviceWrite()` / `io.writeData(..., SerialStudio.Base64)` to send, or `return` them from an Output widget's `transmit()`.
 
 | Function | Produces |
 |---|---|
@@ -301,7 +301,7 @@ function loop() {
 
 ### 3. Frame parser: close the loop from inside parse()
 
-This goes in the frame parser. A parser is not write-only: after decoding the frame it can command the device. Here it parses two channels and, if temperature crosses a limit, fires a pre-configured cooling Action and trips a critical notification, exactly once per crossing.
+This goes in the frame parser. A parser isn't write-only, and after decoding the frame it can command the device. Here it parses two channels and, if temperature crosses a limit, fires a pre-configured cooling Action and trips a critical notification, exactly once per crossing.
 
 ```javascript
 var hot = false;
@@ -340,7 +340,7 @@ function transform(value) {
 
 ### 5. Output widget: a knob that drives a Modbus register
 
-Needs Pro: Output widgets are a Pro feature (see [Output Controls](Output-Controls.md)). `transmit(value)` returns the wire bytes; the protocol encoder builds them. No `io.*` needed, since Serial Studio sends whatever you return.
+Needs Pro: Output widgets are a Pro feature (see [Output Controls](Output-Controls.md)). `transmit(value)` returns the wire bytes, which the protocol encoder builds. You don't need `io.*` here, because Serial Studio sends whatever you return.
 
 ```javascript
 var SETPOINT_REGISTER = 0x0040;
@@ -366,7 +366,7 @@ function transmit(value) {
 
 ### 7. Calling a command with no dedicated wrapper
 
-When a helper does not exist for what you need, drop to `apiCall` with the raw method name and params. `apiCallList()` enumerates everything reachable in the current engine.
+If no helper exists for what you need, drop to `apiCall` with the raw method name and params. `apiCallList()` lists everything reachable in the current engine.
 
 ```javascript
 var fps = apiCall("dashboard.getFps", {});
@@ -419,7 +419,7 @@ If a handle is `-1` at the top level, the table store was not built yet when the
 
 ## How the SDK is built
 
-`SerialStudio.js` and `SerialStudio.lua` are generated from the live command registry by `scripts/generate-sdk.py`, with the hand-written helpers in `app/rcc/api/prelude.js` and `prelude.lua` prepended. Add a command to the registry and regenerate; scripts see it as a wrapper.
+`SerialStudio.js` and `SerialStudio.lua` are generated from the live command registry by `scripts/generate-sdk.py`, with the hand-written helpers in `app/rcc/api/prelude.js` and `prelude.lua` prepended. Add a command to the registry, regenerate, and scripts see it as a wrapper.
 
 ## Related
 

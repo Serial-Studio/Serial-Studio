@@ -6,33 +6,25 @@
 
 ## Overview
 
-This project shows how to use the **UDP function generator** program to generate and transmit multiple real-time waveforms (sine, triangle, sawtooth, and square) over UDP. The program feeds CSV-formatted data to Serial Studio, so you can visualize the waveforms in real time.
+The **UDP function generator** program generates multiple real-time waveforms (sine, triangle, sawtooth, and square) and transmits them over UDP. Its output is CSV-formatted, so Serial Studio can plot the waveforms as they arrive.
 
-With Serial Studio, you can use Quick Plot to visualize data coming in over UDP. It's a handy way to test and analyze waveform generation.
+Quick Plot is enough to visualize data coming in over UDP, which makes this a handy way to test and analyze waveform generation.
 
 ![Serial Studio with UDP function generator](doc/screenshot.png)
 
 ### Function generator background
 
-A function generator produces electrical waveforms for testing circuits, analyzing systems, and generating real-time signals. This program simulates one but transmits its output over a UDP socket instead of generating physical signals.
+A function generator produces electrical waveforms for testing circuits, analyzing systems, and generating real-time signals. This program simulates one. No physical signal comes out of it: the output goes over a UDP socket.
 
-The waveforms are useful for:
-
-- Testing UDP-based communication.
-- Stress-testing Serial Studio to find bugs.
-- Visualizing signal behavior in applications.
-- Learning and experimenting with waveform generation and signal processing.
+You can use the waveforms to test UDP-based communication, or to stress-test Serial Studio and find bugs. They also help when you want to visualize signal behavior in an application, or learn and experiment with waveform generation and signal processing.
 
 ## Program features
 
-- **Waveform types.** Sine, triangular, sawtooth, and square.
-- **Customizable settings:**
-  - Number of waveforms to generate.
-  - Frequency, phase, and type of each waveform.
-  - Adjustable transmission interval.
-- **Verbose output.** Print real-time data to the console (optional).
-- **Aliasing protection.** Warns if the frequency is too high for smooth reconstruction.
-- **Source code.** See `udp_function_generator.c` for the full list of customizable options.
+- Four waveform types: sine, triangular, sawtooth, and square.
+- You choose the number of waveforms to generate, the frequency, phase, and type of each one, and the transmission interval.
+- Optional verbose output prints the real-time data to the console.
+- Aliasing protection: the program warns if the frequency is too high for smooth reconstruction.
+- `udp_function_generator.c` has the full list of customizable options.
 
 ## Getting started
 
@@ -77,36 +69,36 @@ gcc -o udp_function_generator.exe udp_function_generator.c -lws2_32 -lm
 
 ### 3. Visualize data in Serial Studio
 
-1. **Download and install Serial Studio.** Visit the [official site](https://serial-studio.com/) to download and install.
-2. **Configure Serial Studio.**
+1. Download and install Serial Studio from the [official site](https://serial-studio.com/), if you haven't already.
+2. Configure the connection:
    - Set **Connection** to **Network Socket**.
    - Pick **UDP** as the socket type.
    - Set **Remote Address** to `localhost`.
    - Set both the local and remote ports to match the program's `-p` option (default `9000`).
-3. **Select Quick Plot.** In the Setup pane, select the **Quick Plot** option. It plots numeric values transmitted via UDP in real time.
-4. **Run the program.** Waveforms will show up in Serial Studio's real-time plot.
+3. In the Setup pane, select the **Quick Plot** option. It plots numeric values transmitted via UDP in real time.
+4. Run the program. The waveforms show up in Serial Studio's real-time plot.
 
 ## Step by step
 
 ### Waveform configuration
 
-When you run the program, it prompts you to configure the waveforms:
+The program prompts you to configure the waveforms when it starts:
 
 1. Enter the waveform type (`sine`, `triangle`, `saw`, or `square`).
 2. Enter the frequency in Hertz.
 3. Enter the phase in radians.
 
-The program validates your input and warns about aliasing or distortion if the frequency is too high relative to the sampling rate.
+It validates your input. If a frequency is too high relative to the sampling rate, it warns about aliasing or distortion.
 
 ### Data transmission
 
-The program formats the waveform data as a comma-separated string and transmits it over UDP at the interval you specified. You can view this data in Serial Studio or analyze it with any UDP client.
+Waveform data goes out as a comma-separated string over UDP, at the interval you specified. Serial Studio can display it, and so can any UDP client if you'd rather analyze it elsewhere.
 
 ### Troubleshooting
 
-- **No waveforms in Serial Studio.** Make sure the UDP port matches between the program and Serial Studio, and that the host is set to `localhost`.
+- **No waveforms in Serial Studio.** The UDP port has to match between the program and Serial Studio, and the host has to be `localhost`.
 - **Distorted waveforms.** Lower the frequency if it's approaching the Nyquist limit. The program issues warnings for frequencies near this threshold. If the frequencies look fine, please open a [bug report](https://github.com/Serial-Studio/Serial-Studio/issues/new?assignees=alex-spataru&labels=bug&projects=&template=bug_report.yml).
-- **No data output.** Make sure the program is running and the network configuration is correct.
+- **No data output.** Check that the program is running and that the network configuration is correct.
 
 ## Examples
 
@@ -138,7 +130,7 @@ Configuration:
 2. Waveform 2: `saw`, `20 Hz`, `1.5 radians`.
 3. Waveform 3: `square`, `50 Hz`, `0 radians`.
 
-Visualization: Serial Studio shows all three waveforms in real time, with a 5 ms sampling interval.
+Serial Studio shows all three waveforms in real time, with a 5 ms sampling interval.
 
 ### Example 3: high-frequency warning
 

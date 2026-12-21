@@ -6,9 +6,9 @@
 
 ## Overview
 
-This project is a utility for converting audio data recorded via Serial Studio's Audio driver into playable WAV files. It's for developers testing Serial Studio's data pipeline integrity using audio signals like voice, tones, or music. If the reconstructed `.wav` file sounds like the original, the I/O pipeline works.
+`csv2wav.py` converts audio data recorded via Serial Studio's Audio driver into playable WAV files. It's for developers who test Serial Studio's data pipeline integrity with audio signals like voice, tones, or music: if the reconstructed `.wav` file sounds like the original, the I/O pipeline works.
 
-No extra hardware needed. Just Serial Studio, a microphone or audio source, and this Python script.
+You don't need extra hardware. Serial Studio, a microphone or audio source, and this Python script are enough.
 
 > The Audio driver needs a Serial Studio Pro license (a free trial unlocks it too). See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -23,21 +23,17 @@ Elapsed (s),Audio Input/Channel 1,Audio Input/Channel 2,...
 0.000000,0.000000,0.002541,...
 ```
 
-- **First column.** `Elapsed (s)` relative timestamp, used to auto-detect the sample rate.
-- **Remaining columns.** Audio samples for each channel; any header ending in `Channel <n>` counts.
-- **Channel count.** Mono, stereo, surround, and so on, depending on how many channels are logged.
+The first column, `Elapsed (s)`, is a relative timestamp that the script uses to auto-detect the sample rate. The remaining columns are the audio samples for each channel, and any header ending in `Channel <n>` counts. How many there are (mono, stereo, surround, and so on) depends on how many channels are logged.
 
 ## Features
 
-- Converts any Serial Studio CSV into a valid `.wav` file.
-- Supports mono, stereo, and multichannel audio.
-- Auto-detects the sample rate from the `Elapsed (s)` column (fallback 44,100 Hz).
-- CLI options for:
-  - Sample rate override (`--rate`).
-  - Input sample format (`--in_format`: `float32`, `int16`, `int24`, `int32`, `uint8`).
-  - TPDF dither before quantization (`--dither`).
-- Removes DC offset and normalizes each channel automatically.
-- Helps debug Serial Studio pipelines by letting you listen to the reconstructed audio.
+The script converts any Serial Studio CSV into a valid `.wav` file, whether the audio is mono, stereo, or multichannel. It auto-detects the sample rate from the `Elapsed (s)` column (fallback 44,100 Hz), and it removes DC offset and normalizes each channel automatically. Listening to the reconstructed audio is a way to debug Serial Studio pipelines.
+
+There are CLI options for:
+
+- Sample rate override (`--rate`).
+- Input sample format (`--in_format`: `float32`, `int16`, `int24`, `int32`, `uint8`).
+- TPDF dither before quantization (`--dither`).
 
 ## How to use
 
@@ -54,7 +50,7 @@ Elapsed (s),Audio Input/Channel 1,Audio Input/Channel 2,...
 python3 csv2wav.py path/to/audio.csv
 ```
 
-You can optionally specify an output path, sample rate, and format:
+The output path, sample rate, and format are optional:
 
 ```bash
 python3 csv2wav.py path/to/audio.csv output.wav --rate 48000 --in_format int16
@@ -62,9 +58,7 @@ python3 csv2wav.py path/to/audio.csv output.wav --rate 48000 --in_format int16
 
 ### 3. Listen to the result
 
-- Open the generated WAV file in any media player.
-- Compare it to your original source (mic recording, test tone, and so on).
-- Clean, accurate playback means the data path works end to end.
+Open the generated WAV file in any media player and compare it to your original source (mic recording, test tone, and so on). Clean, accurate playback means the data path works end to end.
 
 ## Supported input sample formats
 
@@ -80,14 +74,9 @@ Default is `float32`. The format describes the values stored in the CSV; the out
 
 ## Example use case
 
-As a developer or tester:
+As a developer or tester, you inject an audio signal into Serial Studio using a virtual mic or file playback, and Serial Studio logs the raw data into a CSV file. You then run `csv2wav.py` to convert it back into a WAV and listen to check whether it matches the original audio.
 
-- Inject an audio signal into Serial Studio using a virtual mic or file playback.
-- Serial Studio logs the raw data into a CSV file.
-- Run `csv2wav.py` to convert it back into a WAV.
-- Listen to check whether the WAV matches the original audio.
-
-If it sounds correct, the pipeline works. If it's clipped, noisy, or silent, check device config, sample rate, or formatting.
+If it sounds correct, the pipeline works. A WAV that's clipped, noisy, or silent means you should check device config, sample rate, or formatting.
 
 ## Files
 
@@ -120,6 +109,6 @@ python3 csv2wav.py input.csv [output.wav] [--rate <hz>] [--in_format <type>] [--
 
 ## Troubleshooting
 
-- **WAV plays silence.** Check whether your CSV has audio values, or just zeros.
-- **Distortion.** Input values may exceed [-1, 1]. Normalize or rescale properly.
-- **Wrong channel order.** Check that your audio source is mapped correctly in Serial Studio.
+- If the WAV plays silence, check whether your CSV has audio values or only zeros.
+- Distortion: the input values may exceed [-1, 1]. Normalize or rescale them properly.
+- When the channels come out in the wrong order, check that your audio source is mapped correctly in Serial Studio.

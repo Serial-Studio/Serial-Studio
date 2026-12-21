@@ -35,7 +35,7 @@ The `ts/` folder holds source `.ts` files; `qm/` holds the compiled `.qm` files 
 
 ## `translation_manager.py`
 
-The script exposes three operations: create a new `.ts` file, run `lupdate`, run `lrelease`.
+The script does three things: it creates a new `.ts` file, runs `lupdate`, and runs `lrelease`.
 
 ### Create a new translation file
 
@@ -116,7 +116,7 @@ python3 llm_translate.py --reuse-only
 python3 llm_translate.py --reuse-only --lang fr_FR
 ```
 
-Qt keys `.ts` entries by (context, source), and `lupdate` only carries a translation forward inside the same context. A `tr()` string that a refactor moves to another class therefore comes back `unfinished` while the finished translation still sits under the old context. This pass matches unfinished entries against finished ones by exact source text plus the `<comment>` disambiguator — ignoring context and location — and copies the translation when every donor for that key agrees. Entries whose donors disagree are left for the LLM or a human. Plural entries reuse only from a plural donor whose forms all agree.
+Qt keys `.ts` entries by (context, source), and `lupdate` only carries a translation forward inside the same context. A `tr()` string that a refactor moves to another class therefore comes back `unfinished` while the finished translation still sits under the old context. This pass matches unfinished entries against finished ones by exact source text plus the `<comment>` disambiguator (ignoring context and location) and copies the translation when every donor for that key agrees. Entries whose donors disagree are left for the LLM or a human. Plural entries reuse only from a plural donor whose forms all agree.
 
 The same pass runs automatically at the start of every normal translation run, before batches are formed, so moved strings never reach a paid call.
 

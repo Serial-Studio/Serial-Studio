@@ -4,7 +4,7 @@
 
 **Prerequisites:** Python 3 for the simulator script. Serial Studio's free features are enough.
 
-This example shows off Serial Studio's **multi-frame parsing** feature, which automatically expands batched sensor data into individual frames for smooth visualization.
+This example is about Serial Studio's **multi-frame parsing** feature. It expands batched sensor data into individual frames automatically, so the visualization stays smooth.
 
 ![IMU batched data simulator](doc/screenshot.png)
 
@@ -73,7 +73,7 @@ The scalars (battery, temperature) are repeated automatically, and the vectors a
 
 ### 1. Start the simulator
 
-The project includes a control loop that launches `imu_simulator.py` automatically when you connect, so you normally just open the project and click **Connect**. Run it by hand only if you want custom options:
+The project includes a control loop that launches `imu_simulator.py` automatically when you connect, so in the normal case you open the project and click **Connect**. Run it by hand only if you want custom options:
 
 ```bash
 python3 imu_simulator.py
@@ -104,10 +104,7 @@ python3 imu_simulator.py --sample-rate 240 --packet-rate 2.0
 
 ### 3. Observe
 
-- 1 packet per second generates 120 frames per second automatically.
-- Battery and temperature values are constant within each batch.
-- Accelerometer plots show smooth high-frequency motion.
-- The dashboard reports 120 frames received per second from 1 packet.
+1 packet per second generates 120 frames per second automatically, and the dashboard reports 120 frames received per second from 1 packet. Within each batch the battery and temperature values are constant, while the accelerometer plots show smooth high-frequency motion.
 
 ## Key features
 

@@ -6,21 +6,19 @@
 
 ## Overview
 
-This project shows how to combine binary data parsing, custom serial actions, timed execution, and checksum validation in a Serial Studio workflow with Arduino. It's a full example of a command-driven interface for sensor data acquisition, ready for real-time plotting and FFT analysis.
+This project combines binary data parsing, custom serial actions, timed execution, and checksum validation in one Serial Studio workflow with Arduino. It's a full example of a command-driven interface for sensor data acquisition, ready for real-time plotting and FFT analysis.
 
-The Arduino reads analog values from six input channels (A0 to A5), processes them, wraps the result in a binary protocol frame with a CRC-16-CCITT checksum, and only sends data when asked via a custom `poll-data` command. Serial Studio triggers the command manually or on a timer; this project's `Data Polling` action toggles a 5 ms timer and starts automatically on connect.
+The Arduino reads analog values from six input channels (A0 to A5), processes them, and wraps the result in a binary protocol frame with a CRC-16-CCITT checksum. It only sends data when asked via a custom `poll-data` command. Serial Studio triggers the command manually or on a timer; this project's `Data Polling` action toggles a 5 ms timer and starts automatically on connect.
 
 ## Key features
 
-- **Binary data parsing.** Efficient, low-overhead serial communication.
-- **CRC-16 checksums.** Integrity check on each frame.
-- **Actions.** Dashboard buttons that send predefined commands.
-- **Timer modes.** AutoStart, Toggle, and Triggered transmission.
-- **FFT visualization.** Analyze analog noise or sensor signals in the frequency domain.
+Binary data parsing keeps the serial communication efficient and low-overhead, and a CRC-16 checksum is the integrity check on each frame. Actions are dashboard buttons that send predefined commands. The timer modes are AutoStart, Toggle, and Triggered transmission.
+
+With FFT visualization you can analyze analog noise or sensor signals in the frequency domain.
 
 ### Compatibility
 
-Works with any Arduino board that has analog input pins. No external components needed: floating analog pins produce natural noise, which is ideal for FFT demos.
+The sketch works with any Arduino board that has analog input pins. You don't need external components, because floating analog pins produce natural noise, which is ideal for FFT demos.
 
 ![Serial Studio FFT](doc/screenshot.png)
 
@@ -28,8 +26,7 @@ Works with any Arduino board that has analog input pins. No external components 
 
 ### Connections
 
-- Leave A0 to A5 unconnected to capture environmental noise.
-- Or attach sensors or a function generator for signal injection.
+Leave A0 to A5 unconnected to capture environmental noise, or attach sensors or a function generator for signal injection.
 
 ## Step by step
 
@@ -102,7 +99,7 @@ For help on the parser function, see the [Serial Studio documentation](https://g
 
 ## Troubleshooting
 
-- **No output.** Confirm the `Data Polling` action is running (it toggles on each click).
-- **Noisy values.** Normal for floating pins. Connect sensors for more control.
-- **Invalid frames.** Check CRC settings and delimiters.
-- **Slow updates.** Increase the timer rate or switch to manual polling.
+- No output: confirm the `Data Polling` action is running (it toggles on each click).
+- Noisy values are normal for floating pins. Connect sensors for more control.
+- If frames come back invalid, check CRC settings and delimiters.
+- For slow updates, increase the timer rate or switch to manual polling.

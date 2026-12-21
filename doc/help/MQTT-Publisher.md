@@ -1,6 +1,6 @@
 # MQTT Publisher (Pro)
 
-Your ESP32 prints `21.4,43` over USB, and a Node-RED flow on another machine needs those numbers. The MQTT Publisher sends your device's data to an MQTT broker, a small server that relays messages to anything subscribed to a topic, so the second machine never talks to the device. It is the outbound side of Serial Studio's MQTT support; the [MQTT subscriber driver](Drivers-MQTT.md) is the inbound side. New to MQTT? [MQTT Topics & Semantics](MQTT-Topics.md) explains topics, QoS and retained messages in one page.
+Your ESP32 prints `21.4,43` over USB, and a Node-RED flow on another machine needs those numbers. The MQTT Publisher sends your device's data to an MQTT broker, a small server that relays messages to anything subscribed to a topic, so the second machine never talks to the device. It's the outbound side of Serial Studio's MQTT support, and the [MQTT subscriber driver](Drivers-MQTT.md) is the inbound side. If MQTT is new to you, [MQTT Topics & Semantics](MQTT-Topics.md) explains topics, QoS and retained messages in one page.
 
 MQTT Publisher is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. Without a license or an active trial, nothing is published and **Test Connection** reports that a commercial license is required. After a trial expires, the prompt offers activation or purchase. See [Pro vs Free Features](Pro-vs-Free.md).
 
@@ -34,13 +34,13 @@ In the Project Editor, the **MQTT Publisher** node sits in the left tree under *
 
 The header bar above the form shows the live connection state (green LED + "Connected to broker" when up, red LED + "Not connected" otherwise) and five actions, all disabled until **Enable Publishing** is on:
 
-- **Test Connection.** Opens a throwaway connection with the current settings, waits up to five seconds, and reports the outcome in a message box ("MQTT broker reachable", "MQTT broker unreachable", or "MQTT publisher unavailable" without a license). It checks CONNECT only, publishes nothing, and does not test publish rights. It is independent of the live connection, so it is safe to run while the Publisher is connected. The probe forces **Clean Session** on and **Keep Alive** to 5 s, keeps your **Protocol Version**, and uses the Client ID with a `-probe` suffix. The live connection allows 15 s per attempt.
+- **Test Connection.** Opens a throwaway connection with the current settings, waits up to five seconds, and reports the outcome in a message box ("MQTT broker reachable", "MQTT broker unreachable", or "MQTT publisher unavailable" without a license). It checks CONNECT only, publishes nothing, and does not test publish rights. It's independent of the live connection, so you can safely run it while the Publisher is connected. The probe forces **Clean Session** on and **Keep Alive** to 5 s, keeps your **Protocol Version**, and uses the Client ID with a `-probe` suffix. The live connection allows 15 s per attempt.
 - **Edit Script.** Visible only when **Payload** is `Custom Script`. Opens the script editor dialog (see [Custom Script mode](#custom-script)).
 - **Load CA Certs.** Enabled only when **Use SSL/TLS** is on. Adds PEM certificates from a folder to the in-memory trust store; the certificates are not saved with the project.
 - **Client Certificate.** Enabled only when **Use SSL/TLS** is on. Picks the PEM certificate for mutual TLS.
 - **Private Key.** Enabled only when **Use SSL/TLS** is on. Picks the matching PEM key; it defaults to the certificate file.
 
-The Publisher connects automatically whenever **Enable Publishing** is on and hostname and port are set. Changing any broker setting while connected triggers a disconnect-and-reconnect with the new values.
+The Publisher connects automatically whenever **Enable Publishing** is on and hostname and port are set. If you change any broker setting while connected, it disconnects and reconnects with the new values.
 
 The same configuration is scriptable through the [API](API-Reference.md) commands `project.mqtt.publisher.getConfig`, `project.mqtt.publisher.setConfig`, and `project.mqtt.publisher.getStatus`. `setConfig` patches only the keys you pass.
 
@@ -112,7 +112,7 @@ The **Payload** dropdown picks one of four modes. Start with `Dashboard Data (JS
 
 In the MQTT Publisher (Pro), with **Payload** set to `Raw RX Data`, every chunk of bytes received from any active driver is republished to **Topic Base** unchanged. All chunks that arrived during one publish-rate tick are concatenated into a single publish.
 
-Use this when the consumer wants to apply its own decoding, when you are tee-ing a serial device into existing MQTT infrastructure, or when the downstream tool is another Serial Studio instance subscribing to the topic.
+This mode fits a consumer that wants to apply its own decoding. It also fits when you're tee-ing a serial device into existing MQTT infrastructure, or when the downstream tool is another Serial Studio instance subscribing to the topic.
 
 ### Custom Script
 
@@ -138,7 +138,7 @@ end
 
 Both examples publish the same JSON line.
 
-Every frame that arrives during a publish-rate tick is run through the script; the returned payloads are concatenated end-to-end into a single MQTT publish on **Script Topic** (or **Topic Base** if Script Topic is blank). No separator is inserted; end each payload with a newline if the consumer expects lines.
+Every frame that arrives during a publish-rate tick is run through the script, and the returned payloads are concatenated end-to-end into a single MQTT publish on **Script Topic** (or **Topic Base** if Script Topic is blank). No separator is inserted, so end each payload with a newline if the consumer expects lines.
 
 Click **Edit Script** in the header to open the editor dialog. It has the same layout as the dataset-transform editor:
 
@@ -188,11 +188,11 @@ In the MQTT Publisher (Pro), with **Payload** set to `Dashboard Data (JSON)`, yo
 }
 ```
 
-Use this when the consumer is another dashboard, a Node-RED flow, or a time-series store that already knows the project's dataset layout. The shape mirrors the [API Reference](API-Reference.md) `frame_now` payload but with array-valued samples for batch ingestion.
+Pick this mode when the consumer is another dashboard, a Node-RED flow, or a time-series store that already knows the project's dataset layout. The shape mirrors the [API Reference](API-Reference.md) `frame_now` payload but with array-valued samples for batch ingestion.
 
 ### Notifications
 
-In the MQTT Publisher (Pro), when **Publish Notifications** is on, every event posted to the [Notification Center](Notifications.md) (alarm transitions, action confirmations, error messages) is also serialized to JSON and published to **Notification Topic** (or **Topic Base** if Notification Topic is blank). This is the fan-out point for alerting integrations and is independent of the **Payload** mode.
+In the MQTT Publisher (Pro), when **Publish Notifications** is on, every event posted to the [Notification Center](Notifications.md) (alarm transitions, action confirmations, error messages) is also serialized to JSON and published to **Notification Topic** (or **Topic Base** if Notification Topic is blank). Alerting integrations fan out from this topic, and notification publishing is independent of the **Payload** mode.
 
 ## Publishing from frame parsers
 
@@ -207,9 +207,9 @@ function parse(frame) {
 
 Typical uses are derived metrics (a rolling average) on their own topics, a thinned copy of high-rate data for cheap remote dashboards, and a retained "current state" value (`retain = true`, so the broker hands the last reading to new subscribers).
 
-The call returns `1` once the publish is queued for the worker, or `-1` if the Publisher is not connected or has no valid license. The actual broker send happens asynchronously on the worker thread, so the returned value is not the broker message ID. QoS is clamped to `0..2`.
+The call returns `1` once the publish is queued for the worker, or `-1` if the Publisher is not connected or has no valid license. The actual broker send happens asynchronously on the worker thread, so don't read the returned value as the broker message ID. QoS is clamped to `0..2`.
 
-Use **Custom Script** mode when the script's main job is shaping the publish payload; use `mqttPublish()` from a frame parser when the script's main job is parsing the frame and the publish is a side-effect.
+Choose **Custom Script** mode when the script's main job is shaping the publish payload. When its main job is parsing the frame and the publish is a side-effect, call `mqttPublish()` from a frame parser.
 
 ## Common pitfalls
 

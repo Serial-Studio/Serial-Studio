@@ -2,14 +2,14 @@
 
 You want your sensor readings on a Grafana panel that keeps updating while the capture runs, and keeps existing after you close Serial Studio. The InfluxDB sink sends every parsed sample to an InfluxDB 2.x server as it arrives. It does not work with InfluxDB 1.x. If the server is slow or down, the sink drops points; parsing and the dashboard carry on.
 
-Typical uses: a Grafana dashboard for people away from the bench, or one shared history fed by several benches. To keep samples in a local file instead, see [CSV Export](CSV-Export-Playback.md), [MDF4](MDF4.md) or the [Historian](Historian.md).
+It's typically used for a Grafana dashboard that people watch away from the bench, or for one shared history fed by several benches. To keep samples in a local file instead, see [CSV Export](CSV-Export-Playback.md), [MDF4](MDF4.md) or the [Historian](Historian.md).
 
 ## Quick setup
 
 The sink writes the datasets of your project, so build the project first (see [Project Editor](Project-Editor.md)). A device printing `21.5,43,OK` with datasets titled Temperature, Humidity and Status produces the example line under [What gets written](#what-gets-written).
 
 1. Install InfluxDB 2.x; it serves a web UI at `http://localhost:8086`. The first-start form asks for an organization name and a first bucket name. A bucket is where the points are stored.
-2. Under API Tokens in the InfluxDB UI, create a token with write access to that bucket. Copy it then; InfluxDB shows it once.
+2. Under API Tokens in the InfluxDB UI, create a token with write access to that bucket. Copy it right then, because InfluxDB shows it once.
 3. In Serial Studio, open the Project Editor and select **Data Export** > **InfluxDB Sink** in the left tree.
 4. Fill in **Server URL**, **Organization** and **Bucket**, then paste the token into **API Token**.
 5. Switch **Enabled** on, then connect your device. The sink writes only while a device is connected.
@@ -59,7 +59,7 @@ A bearer token must not ride a cleartext connection to a remote host, so the sin
 - `https` to any host.
 - `http` only to `127.0.0.1`, `localhost` or `::1`.
 
-Anything else is refused when the field is committed, and the header bar reports `Refused an insecure InfluxDB URL: use https, or http only for a loopback host`. The typed value is not kept. A LAN address on plain `http` is refused, even if it is your own desk; put TLS in front of it.
+Anything else is refused when the field is committed, and the header bar reports `Refused an insecure InfluxDB URL: use https, or http only for a loopback host`. The typed value is not kept. A LAN address on plain `http` is refused even if it's your own desk, so put TLS in front of it.
 
 ## What gets written
 
@@ -69,7 +69,7 @@ Each sample becomes one point, written as one line of InfluxDB line protocol:
 serial_studio,source=0 Temperature=21.5,Humidity=43,Status="OK" 1757001600123456789
 ```
 
-`Temperature`, `Humidity` and `Status` are dataset titles from the project, and the trailing number is the timestamp in nanoseconds.
+`Temperature`, `Humidity` and `Status` are dataset titles from the project. The trailing number is the timestamp in nanoseconds.
 
 - The measurement is the **Measurement** field, and `source` is the only tag. It carries the numeric source id, so several devices in one project stay separable inside a single measurement.
 - **Field keys** are dataset titles. An empty title, or a title shared by two datasets, is qualified with the dataset's unique id (`Temperature_7`), so two datasets can never collapse onto one field key and overwrite each other.
@@ -93,7 +93,7 @@ The header counters and the API values are pulled on the one-second tick rather 
 
 ## API commands
 
-Three [API](API-Reference.md) commands cover the sink. They need the API Server turned on (it is off by default, port 7777).
+Three [API](API-Reference.md) commands cover the sink, and they need the API Server turned on (it's off by default, port 7777).
 
 - `influx.setConfig` patches the endpoint with `url`, `org`, `bucket`, `measurement` and `token`. Every field is optional, so a call changes only what it names. The token goes to the same per-machine store as the form field; no command reads it back. A field of the wrong type, or an insecure URL, is rejected wholesale rather than coerced.
 - `influx.setEnabled` takes `enabled` (boolean) and toggles the sink. Without a license or trial it reports `enabled=false`.

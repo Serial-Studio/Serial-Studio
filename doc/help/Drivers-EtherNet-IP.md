@@ -2,7 +2,7 @@
 
 A CompactLogix runs a conveyor, and its program has a tag called `MotorSpeed`. Give Serial Studio Pro that name and the value plots. EtherNet/IP carries CIP (Common Industrial Protocol) over ordinary Ethernet; the driver is a client that polls a list of tag names and streams their values into the dashboard.
 
-The driver is for Rockwell/Allen-Bradley and Omron controllers on a network, not for boards that print over USB serial; for those use the [UART driver](Drivers-UART.md). It is read-only: it cannot change the machine, so connecting to a running line is safe.
+The driver is for Rockwell/Allen-Bradley and Omron controllers on a network. A board that prints over USB serial needs the [UART driver](Drivers-UART.md) instead. The driver is read-only: it cannot change the machine, so connecting to a running line is safe.
 
 The EtherNet/IP driver is a Pro feature. The official build runs it with a license or during the 14-day [trial](Pro-vs-Free.md) that starts at first launch. GPL builds, and builds configured with `SS_ENABLE_EIP=OFF`, contain no EtherNet/IP client.
 
@@ -21,7 +21,7 @@ SerialStudio --ethernetip 192.168.0.10 --ethernetip-plc controllogix --etherneti
 
 ## Addressing
 
-You tell Serial Studio each tag's type, because the driver does not read it from the controller. Pick it to match the controller: a `DINT` is `i32`, a `REAL` is `f32`, a `BOOL` is `bool`, a `STRING` is `str`. A wrong type gives a wrong number, not an error, so check each one against the data type column of the controller's tag list in its programming software.
+The driver doesn't read a tag's type from the controller, so you have to tell Serial Studio what it is. Pick it to match the controller: a `DINT` is `i32`, a `REAL` is `f32`, a `BOOL` is `bool`, a `STRING` is `str`. A wrong type gives a wrong number, not an error, so check each one against the data type column of the controller's tag list in its programming software.
 
 A tag is named exactly as the controller names it:
 
@@ -32,7 +32,7 @@ A tag is named exactly as the controller names it:
 | `Tank.Level` | A member of a tag whose type is a UDT (user-defined structure) |
 | `Temperatures`, element `3` | One element of an array tag; leave **Element** empty for a scalar |
 
-The declarable types are `bool`, `i8`, `u8`, `i16`, `u16`, `i32`, `u32`, `i64`, `u64`, `f32`, `f64` and `str`. A tag name is limited to 256 characters and cannot contain `&`, `=` or whitespace; Serial Studio refuses such a name before connecting. A `str` value is truncated to 255 bytes. Gateway and CIP Path cannot contain `&` or `=` either; **Connect** then fails with "The connection is not configured: check the host and the tag list".
+The declarable types are `bool`, `i8`, `u8`, `i16`, `u16`, `i32`, `u32`, `i64`, `u64`, `f32`, `f64` and `str`. A tag name is limited to 256 characters and can't contain `&`, `=` or whitespace; Serial Studio refuses such a name before connecting. A `str` value is truncated to 255 bytes. Gateway and CIP Path can't contain `&` or `=` either, and if they do, **Connect** fails with "The connection is not configured: check the host and the tag list".
 
 ## Connection settings
 
@@ -62,13 +62,13 @@ Pick the line printed on the controller's label. The **Controller** picker names
 
 Reads run on a thread the driver owns, never on the UI thread, so a controller that stops answering slows the poll rate instead of freezing the window.
 
-Opening the session creates one libplctag handle per configured tag. A tag the controller does not recognise fails the connection attempt with the name it refused, so a typo is reported at connect time rather than as a channel that never updates.
+Opening the session creates one libplctag handle per configured tag. If the controller doesn't recognise a tag, the connection attempt fails with the name it refused, so a typo is reported at connect time rather than as a channel that never updates.
 
-Every tick reads each tag in list order and compares it with the value the previous tick stored. Only what changed is encoded into one binary frame; unchanged tags are not resent and the dashboard keeps showing their last value.
+Every tick reads each tag in list order and compares it with the value the previous tick stored. Only what changed is encoded into one binary frame. Unchanged tags aren't resent, and the dashboard keeps showing their last value.
 
 Reads that time out are counted and the channels keep their last value, because libplctag reconnects on its own. After three consecutive ticks in which no tag answered, the link is declared lost and Serial Studio disconnects.
 
-Every frame is stamped on the poll thread when the tick starts, so recordings and CSV exports carry the poll's own time, and a stamp never goes backwards.
+Each frame is stamped on the poll thread when the tick starts. Recordings and CSV exports therefore carry the poll's own time, and a stamp never goes backwards.
 
 ### Generated project
 
@@ -79,11 +79,11 @@ Every frame is stamped on the poll thread when the tick starts, so recordings an
 - One dataset per tag: the channel name as the title, booleans become lights in a separate LED Panel group, numeric types are plotted, and strings go to the data grid.
 - A Built-In frame parser using the **EtherNet/IP tags** template. Its schema parameter is regenerated with the project; edit the tag list and generate again rather than editing the schema by hand.
 
-The project opens in the Project Editor for customization. The headless API command `io.eip.generateProject` performs the same generation without a save dialog.
+The project opens in the Project Editor, where you can customize it. The headless API command `io.eip.generateProject` does the same generation without a save dialog.
 
 ### Connection lifecycle
 
-Pressing **Connect** starts the session on the poll thread, and the verdict is reported once when the controller answers. A failed attempt names the tag that was refused and the reason. A session that drops after it was established ends as a normal disconnect; press **Connect** again to poll the same tags.
+Pressing **Connect** starts the session on the poll thread, and the verdict is reported once when the controller answers. A failed attempt names the tag that was refused and the reason. If a session drops after it was established, it ends as a normal disconnect, and pressing **Connect** again polls the same tags.
 
 ## Command line
 
@@ -97,7 +97,7 @@ SerialStudio --ethernetip 192.168.0.10 --ethernetip-path 1,0 \
   --ethernetip-interval 250
 ```
 
-`--ethernetip-tag` takes `tag[:type[:element]]` and repeats; the type code defaults to `f32` and the element index is omitted for scalar tags. Without `--project`, Serial Studio generates a project from the tag list so the frames decode.
+`--ethernetip-tag` takes `tag[:type[:element]]` and can be repeated. The type code defaults to `f32`, and you leave the element index out for scalar tags. Without `--project`, Serial Studio generates a project from the tag list so the frames decode.
 
 ## API
 

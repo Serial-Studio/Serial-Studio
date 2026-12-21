@@ -1,6 +1,6 @@
 # Communication protocols
 
-Your Arduino prints `Serial.println(temperature)` at 115200 baud. In the **Setup Panel**, pick **UART/COM** from the **Connection** dropdown, choose the port, set **Baud Rate** to the number in your `Serial.begin()` call and click **Connect**. The default is 9600, so a 115200 sketch shows garbage until you change it. The other protocols on this page are for devices that talk another way. Click-by-click steps are in [Protocol Setup Guides](Protocol-Setup-Guides.md); your first dashboard is in [Getting Started](Getting-Started.md).
+Your Arduino prints `Serial.println(temperature)` at 115200 baud. In the **Setup Panel**, pick **UART/COM** from the **Connection** dropdown, choose the port, set **Baud Rate** to the number in your `Serial.begin()` call and click **Connect**. The default is 9600, so a 115200 sketch shows garbage until you change it. If your device talks some other way, one of the other protocols here is the one you want. For click-by-click steps see [Protocol Setup Guides](Protocol-Setup-Guides.md), and for your first dashboard see [Getting Started](Getting-Started.md).
 
 ## Which protocol fits
 
@@ -21,13 +21,13 @@ Your Arduino prints `Serial.println(temperature)` at 115200 baud. In the **Setup
 | Gamepad, joystick or HID-class sensor | HID Device | Pro | [Drivers: HID](Drivers-HID.md) |
 | Script or simulator writing to stdout or a pipe (Process I/O) | Process | Pro | [Drivers: Process I/O](Drivers-Process-IO.md) |
 
-Serial Studio has 14 drivers in total. The Pro ones are built into the official binary and unlock with a license or the trial; a GPL build from source (without `BUILD_COMMERCIAL`) lists only UART/COM, Network and Bluetooth LE in the dropdown. You pick the protocol with the **Connection** dropdown in the **Setup Panel**, and the options for that protocol appear under it. See [Pro vs Free Features](Pro-vs-Free.md) for the edition split.
+Serial Studio has 14 drivers in total. The Pro ones are built into the official binary and unlock with a license or the trial. A GPL build from source (without `BUILD_COMMERCIAL`) lists only UART/COM, Network and Bluetooth LE in the dropdown. To pick a protocol, use the **Connection** dropdown in the **Setup Panel**; the options for that protocol appear under it. [Pro vs Free Features](Pro-vs-Free.md) has the edition split.
 
 ## Free protocols
 
 ### Serial/UART
 
-An Arduino running `Serial.begin(115200); Serial.println(temperature);` already speaks UART. Choose **UART/COM** in the **Connection** dropdown, pick the port, set 115200 and connect. The same driver covers USB-to-serial adapters (CH340, FTDI, CP210x, PL2303), native hardware UARTs and RS-232/RS-485 transceivers. Full reference: [Drivers: UART](Drivers-UART.md). Only the baud rate usually needs changing; leave the rest at their defaults.
+An Arduino running `Serial.begin(115200); Serial.println(temperature);` already speaks UART. Choose **UART/COM** in the **Connection** dropdown, pick the port, set 115200 and connect. You use the same driver for USB-to-serial adapters (CH340, FTDI, CP210x, PL2303), native hardware UARTs and RS-232/RS-485 transceivers. Full reference: [Drivers: UART](Drivers-UART.md). The baud rate is usually the only thing you need to change, and the rest can stay at their defaults.
 
 | Parameter      | Description |
 |----------------|-------------|
@@ -40,11 +40,11 @@ An Arduino running `Serial.begin(115200); Serial.println(temperature);` already 
 | Auto Reconnect | Off by default. When on, Serial Studio reconnects after the device is unplugged and replugged. |
 
 - **Linux:** Reading `/dev/ttyUSBx` and `/dev/ttyACMx` without root depends on group membership; see [Serial port permissions](Linux-Installation.md#serial-port-permissions).
-- **Windows and macOS:** If the port does not appear, install the adapter vendor's driver (CH340, PL2303, CP210x and FTDI each have one).
+- **Windows and macOS:** If the port doesn't appear, install the adapter vendor's driver (CH340, PL2303, CP210x and FTDI each have one).
 
 ### Network (TCP, UDP, WebSocket, HTTP)
 
-The Network driver connects to devices over TCP or UDP sockets, a WebSocket, or an HTTP endpoint that Serial Studio polls. All four are client connections; Serial Studio does not listen for incoming TCP connections. Choose **Network** in the **Connection** dropdown (free). If your ESP32 or ESP8266 sketch opens a `WiFiServer`, choose TCP. TCP delivers every byte in order; UDP is faster but can drop or reorder packets, so use it for multicast or low-latency datagrams. Full reference: [Drivers: Network](Drivers-Network.md).
+The Network driver connects to devices over TCP or UDP sockets, a WebSocket, or an HTTP endpoint that Serial Studio polls. All four are client connections, and Serial Studio doesn't listen for incoming TCP connections. Choose **Network** in the **Connection** dropdown (free). If your ESP32 or ESP8266 sketch opens a `WiFiServer`, choose TCP, which delivers every byte in order. UDP is faster but can drop or reorder packets, so use it for multicast or low-latency datagrams. Full reference: [Drivers: Network](Drivers-Network.md).
 
 | Parameter       | Description |
 |-----------------|-------------|
@@ -55,13 +55,13 @@ The Network driver connects to devices over TCP or UDP sockets, a WebSocket, or 
 | UDP local port  | Port Serial Studio binds to for receiving. Default: 0, which lets the OS pick a random port, so nothing reaches you; set it to the port the device sends to. |
 | UDP multicast   | Join a multicast group given by the remote address. |
 
-WebSocket and HTTP have their own URL fields, and HTTP has a polling interval (default 1000 ms); see [Drivers: Network](Drivers-Network.md).
+WebSocket and HTTP each have a URL field of their own, and HTTP also has a polling interval (default 1000 ms); see [Drivers: Network](Drivers-Network.md).
 
-If connections fail, check that your firewall allows Serial Studio through. On macOS, the first network connection can show a system permission dialog; allow it.
+When a connection fails, check that your firewall lets Serial Studio through. macOS can show a system permission dialog on the first network connection. Allow it.
 
 ### Bluetooth Low Energy
 
-A BLE module such as an HM-10, nRF52 or ESP32 BLE that advertises sensor data appears under the **Bluetooth LE** entry of the **Connection** dropdown (free): pick the device, then the characteristic that sends notifications. The driver discovers advertising devices, lists their GATT services and characteristics (GATT is the BLE data profile), and streams notification data into the pipeline. Full reference: [Drivers: Bluetooth LE](Drivers-Bluetooth-LE.md).
+A BLE module such as an HM-10, nRF52 or ESP32 BLE that advertises sensor data appears under the **Bluetooth LE** entry of the **Connection** dropdown (free). Pick the device, then the characteristic that sends notifications. The driver finds the devices that are advertising and lists their GATT services and characteristics (GATT is the BLE data profile). Notification data is then streamed into the pipeline. Full reference: [Drivers: Bluetooth LE](Drivers-Bluetooth-LE.md).
 
 | Parameter      | Description |
 |----------------|-------------|
@@ -71,7 +71,7 @@ A BLE module such as an HM-10, nRF52 or ESP32 BLE that advertises sensor data ap
 
 - **Windows:** Windows 10 version 1803 or later and a Bluetooth 4.0+ adapter.
 - **macOS:** macOS 14 or later. The first scan shows a Bluetooth permission prompt; allow it.
-- **Linux:** BlueZ 5.44 or later and a Bluetooth 4.0+ adapter. If the device does not appear, add yourself to the `bluetooth` group and check that `bluetoothd` is running.
+- **Linux:** BlueZ 5.44 or later and a Bluetooth 4.0+ adapter. If the device doesn't appear, add yourself to the `bluetooth` group and check that `bluetoothd` is running.
 - **All platforms:** The device must be advertising and not connected to another host.
 
 ## Pro protocols
@@ -80,7 +80,7 @@ These drivers are Pro features and exist only in the official binary. They work 
 
 ### MQTT
 
-The MQTT driver (Pro; dropdown entry **MQTT Subscriber**) subscribes to a broker and feeds the messages into the pipeline. The subscriber is a per-source bus type; the publisher, which forwards frames to a broker, is a project-level export configured separately.
+The MQTT driver (Pro; dropdown entry **MQTT Subscriber**) subscribes to a broker and feeds the messages into the pipeline. The subscriber is a per-source bus type. The publisher, which forwards frames to a broker, is a project-level export that you configure separately.
 
 | Parameter            | Description |
 |----------------------|-------------|
@@ -93,13 +93,13 @@ The MQTT driver (Pro; dropdown entry **MQTT Subscriber**) subscribes to a broker
 | TLS/SSL              | Off by default. When on: protocol version, peer verification mode, verification depth and CA certificates. |
 | Keep alive           | Seconds between PING packets. Default: 60. Automatic keep-alive is on by default. |
 
-Subscriptions use QoS 0, and Last Will is not exposed. TLS connections need valid CA certificates, either the system store or a custom bundle.
+Subscriptions use QoS 0, and Last Will isn't exposed. A TLS connection needs valid CA certificates, from either the system store or a custom bundle.
 
-See [MQTT Topics & Semantics](MQTT-Topics.md) for the vocabulary, [MQTT Subscriber](Drivers-MQTT.md) for the inbound side and [MQTT Publisher](MQTT-Publisher.md) for the outbound side.
+[MQTT Topics & Semantics](MQTT-Topics.md) explains the vocabulary. The inbound side is covered in [MQTT Subscriber](Drivers-MQTT.md) and the outbound side in [MQTT Publisher](MQTT-Publisher.md).
 
 ### Modbus
 
-The Modbus driver (Pro; dropdown entry **Modbus**) reads registers from PLCs, power meters and other industrial equipment over Modbus RTU (RS-485 serial) or Modbus TCP. It needs a device with a documented register map. Full reference: [Drivers: Modbus](Drivers-Modbus.md).
+The Modbus driver (Pro; dropdown entry **Modbus**) reads registers from PLCs, power meters and other industrial equipment over Modbus RTU (RS-485 serial) or Modbus TCP. Your device has to come with a documented register map. Full reference: [Drivers: Modbus](Drivers-Modbus.md).
 
 | Parameter       | Description |
 |-----------------|-------------|
@@ -117,7 +117,7 @@ The Modbus driver (Pro; dropdown entry **Modbus**) reads registers from PLCs, po
 | Holding register  | 03                 | Read/Write  | 16 bits |
 | Input register    | 04                 | Read-only   | 16 bits |
 
-Modbus RTU needs an RS-485-to-USB adapter, correct A/B polarity and a 120-ohm termination resistor at each end of the bus. Modbus TCP needs only network access. On Linux, make sure you can access `/dev/ttyUSBx`.
+For Modbus RTU you need an RS-485-to-USB adapter, correct A/B polarity and a 120-ohm termination resistor at each end of the bus. Modbus TCP needs only network access. On Linux, make sure you can access `/dev/ttyUSBx`.
 
 ### CAN Bus
 
@@ -130,21 +130,21 @@ The CAN Bus driver (Pro; dropdown entry **CAN Bus**) reads and writes CAN frames
 | Bitrate   | Must match the network exactly. Common: 125, 250, 500 kbps, 1 Mbps. |
 | CAN FD    | Enable for Flexible Data-rate frames (up to 64 data bytes per frame). |
 
-Each received frame reaches your frame parser as a byte array, zero-padded to a fixed size. The DLC byte holds the real payload length, so read it rather than the array length.
+Your frame parser gets each received frame as a byte array, zero-padded to a fixed size. The real payload length is in the DLC byte, so read that and not the array length.
 
 | Frame type | Layout | Padded size |
 |---|---|---|
 | Standard (11-bit identifier) | `[ID_high, ID_low, DLC, data_0, data_1, ...]` | 11 bytes |
 | Extended (29-bit identifier) | 4 identifier bytes (the first has its top bit set to mark an extended frame), then `DLC, data_0, ...` | 13 bytes |
 
-FD frames longer than the padded size and the reassembly rules are in [Drivers: CAN Bus](Drivers-CAN-Bus.md).
+For FD frames longer than the padded size, and for the reassembly rules, see [Drivers: CAN Bus](Drivers-CAN-Bus.md).
 
 - **Linux:** SocketCAN is built into the kernel. Bring an interface up with `ip link set can0 type can bitrate 500000 && ip link set up can0`.
 - **Windows:** Install the vendor driver (PEAK, Vector, Systec) before connecting the adapter.
 
 ### OPC UA, S7comm, EtherNet/IP and IEC 60870-5-104
 
-These four Pro drivers (dropdown entries **OPC UA**, **Siemens S7**, **EtherNet/IP** and **IEC 60870-5-104**) are clients that read from industrial controllers over Ethernet. None of them writes to the machine.
+All four of these Pro drivers (dropdown entries **OPC UA**, **Siemens S7**, **EtherNet/IP** and **IEC 60870-5-104**) are clients that read from industrial controllers over Ethernet. None of them writes to the machine.
 
 - **OPC UA** browses a server's tags and subscribes to the ones you pick, so any controller or gateway that ships an OPC UA server works. See [Drivers: OPC UA](Drivers-OPC-UA.md).
 - **S7comm** polls absolute addresses on Siemens S7-300, S7-400, S7-1200 and S7-1500 controllers (port 102); use it when the controller has no OPC UA server. See [Drivers: S7](Drivers-S7.md).
@@ -169,7 +169,7 @@ The Audio input driver (Pro; dropdown entry **Audio**) captures raw PCM audio fr
 
 ### Raw USB
 
-The Raw USB driver (Pro; dropdown entry **USB Device**) reads USB device endpoints directly through libusb, bypassing the operating system's serial and HID drivers. It suits custom firmware with bulk endpoints (STM32, TinyUSB, PIC) and isochronous streaming devices. Full reference: [Drivers: USB](Drivers-USB.md).
+The Raw USB driver (Pro; dropdown entry **USB Device**) reads USB device endpoints directly through libusb, so the operating system's serial and HID drivers are bypassed. Use it for custom firmware with bulk endpoints (STM32, TinyUSB, PIC) and for isochronous streaming devices. Full reference: [Drivers: USB](Drivers-USB.md).
 
 | Parameter        | Description |
 |------------------|-------------|
@@ -187,14 +187,14 @@ The Raw USB driver (Pro; dropdown entry **USB Device**) reads USB device endpoin
 
 The HID driver (Pro; dropdown entry **HID Device**) reads interrupt reports from gamepads, joysticks, custom USB HID firmware and HID-class sensors using the hidapi library, with no custom OS driver. Full reference: [Drivers: HID](Drivers-HID.md).
 
-Pick a device from the list, shown as `Product Name (VID:PID)`, or just `VID:PID` when the device has no product string. After you select it, Serial Studio shows its Usage Page and Usage. The list refreshes every 2 seconds, so plugged and unplugged devices appear on their own. Each report is 65 bytes (1 report ID byte plus 64 data bytes), and the driver forwards all of it.
+Pick a device from the list. Each one is shown as `Product Name (VID:PID)`, or as `VID:PID` alone when the device has no product string. Once you select it, Serial Studio shows its Usage Page and Usage. Because the list refreshes every 2 seconds, plugged and unplugged devices appear on their own. A report is 65 bytes (1 report ID byte plus 64 data bytes), and the driver forwards all of it.
 
 - **Windows and macOS:** No extra drivers.
 - **Linux:** Uses the `hidraw` interface. Add `udev` rules for `/dev/hidrawX` to avoid running as root.
 
 ### Process I/O
 
-A Python script that prints CSV can pose as a sensor. The Process I/O driver (Pro; dropdown entry **Process**) reads data from a child process or a named pipe, which also suits simulators and synthetic data generators for testing dashboards. Full reference: [Drivers: Process I/O](Drivers-Process-IO.md).
+A Python script that prints CSV can pose as a sensor. The Process I/O driver (Pro; dropdown entry **Process**) reads data from a child process or a named pipe. That also makes it a good fit for simulators and synthetic data generators when you're testing dashboards. Full reference: [Drivers: Process I/O](Drivers-Process-IO.md).
 
 | Mode       | Description |
 |------------|-------------|
@@ -207,7 +207,7 @@ A Python script that prints CSV can pose as a sensor. The Process I/O driver (Pr
 | Arguments         | Command-line arguments. |
 | Working directory | The directory the process runs in. |
 
-Because stdout and stderr are merged, write only data frames to stdout if you want clean parsing. If the child process exits unexpectedly, Serial Studio shows a warning and disconnects.
+stdout and stderr are merged, so if you want clean parsing, write only data frames to stdout. Serial Studio shows a warning and disconnects if the child process exits unexpectedly.
 
 ## See also
 

@@ -13,7 +13,7 @@ Serial.println(pressure);
 delay(1000);
 ```
 
-The serial port carries `21.5,48.2,1012.3`, then `21.6,48.1,1012.3`, and so on. In Serial Studio, set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Setup** panel, pick the serial port and the baud rate from `Serial.begin()` (9600 here), and click **Connect**. Each value gets its own plot, a Multi-Plot overlays them, and a Data Grid shows the latest numbers. No project file, no script. The same dropdown has Console Only and **Parse via Project File**, which is where the Project Editor and your own dashboard layout live. The exact steps are in [Operation Modes](Operation-Modes.md).
+The serial port carries `21.5,48.2,1012.3`, then `21.6,48.1,1012.3`, and so on. In Serial Studio, set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Setup** panel, pick the serial port and the baud rate from `Serial.begin()` (9600 here), and click **Connect**. Each value gets its own plot, a Multi-Plot overlays them, and a Data Grid shows the latest numbers. None of that needs a project file or a script. The same dropdown has Console Only and **Parse via Project File**, which is where the Project Editor and your own dashboard layout live. The exact steps are in [Operation Modes](Operation-Modes.md).
 
 The setups below start from that same line and show what changes when the link, the data or the dashboard gets bigger. Each one names its edition. They are sketches of working configurations, not validated or certified designs, and Serial Studio is not a medical device.
 
@@ -31,7 +31,7 @@ Edition: Free (UART, Quick Plot, Parse via Project File).
 
 ### Classroom weather station
 
-Fifteen groups build an Arduino Uno with a DHT22 and a BMP180 and print temperature, humidity and pressure as comma-separated values. Everyone starts in Quick Plot. A group that wants gauges and labels switches to "Parse via Project File" and builds a project in the Project Editor; one project file serves every lab station. CSV export gives the data to Python or a spreadsheet for the write-up.
+Fifteen groups build an Arduino Uno with a DHT22 and a BMP180 and print temperature, humidity and pressure as comma-separated values. Everyone starts in Quick Plot. A group that wants gauges and labels switches to "Parse via Project File" and builds a project in the Project Editor, and that one project file serves every lab station. CSV export gives the data to Python or a spreadsheet for the write-up.
 
 Edition: Free.
 
@@ -65,7 +65,7 @@ Edition: Free (Bluetooth LE).
 
 ### Race car and competition robot
 
-A Raspberry Pi with a CAN hat reads the car's bus and forwards a text line per sample, over a Wi-Fi hotspot, to the pit-lane laptop. A competition robot's RoboRIO or Jetson sends JSON the same way. In the **Device Setup** panel, choose the Network driver; Serial Studio listens on a TCP or UDP socket; a frame parser maps each JSON field to a dataset, and the dashboard shows tire temperatures, brake pressure, PID terms or battery current beside each other.
+A Raspberry Pi with a CAN hat reads the car's bus and forwards a text line per sample, over a Wi-Fi hotspot, to the pit-lane laptop. A competition robot's RoboRIO or Jetson sends JSON the same way. In the **Device Setup** panel, choose the Network driver, and Serial Studio listens on a TCP or UDP socket. A frame parser maps each JSON field to a dataset, and the dashboard shows tire temperatures, brake pressure, PID terms or battery current beside each other.
 
 Edition: Free (TCP or UDP, frame parser). The Pi does the CAN decoding; to decode CAN in Serial Studio itself, see [ECU signals from a DBC file](#ecu-signals-from-a-dbc-file).
 
@@ -79,7 +79,7 @@ Edition: Free (UDP) for the FFT Plot; Pro for Waterfall.
 
 ### Twenty sensors in a forest
 
-Each ESP32 with a BME280 publishes a reading to an MQTT broker over Wi-Fi or 4G. In the **Device Setup** panel, choose the MQTT driver; Serial Studio subscribes with a topic filter such as `sensors/+/data` through the [MQTT subscriber](Drivers-MQTT.md). The bytes do not say which node sent them, so each node includes its own id in the payload. A frame parser reads the id and fills that node's dataset group; with 20 nodes the project holds 20 groups. GPS Map widgets mark the node positions, and CSV export feeds the seasonal analysis.
+Each ESP32 with a BME280 publishes a reading to an MQTT broker over Wi-Fi or 4G. In the **Device Setup** panel, choose the MQTT driver, and Serial Studio subscribes with a topic filter such as `sensors/+/data` through the [MQTT subscriber](Drivers-MQTT.md). The bytes don't say which node sent them, so each node includes its own id in the payload. A frame parser reads the id and fills that node's dataset group; with 20 nodes the project holds 20 groups. GPS Map widgets mark the node positions, and CSV export feeds the seasonal analysis.
 
 The same pattern covers a home energy monitor: an ESP32 with current sensors publishes to a Mosquitto broker on a Raspberry Pi, and a power figure (volts times amps) is a computed dataset. An accumulated kWh needs a Variables table that remembers the running total between frames, or the firmware can send it.
 
@@ -177,7 +177,7 @@ A flat attitude indicator is simpler than the 3D Gyroscope widget. The `Artifici
 
 ### Lab-equipment mimic
 
-When the dashboard replaces an analog meter, operators should not relearn the panel. Start from the `Dial gauge` template, set the green, amber and red zone thresholds, and replace the face colors and tick marks. A smoothing filter in `onFrame()` makes the needle sweep instead of snapping to each new value.
+When the dashboard replaces an analog meter, operators shouldn't have to relearn the panel. Start from the `Dial gauge` template, set the green, amber and red zone thresholds, and replace the face colors and tick marks. A smoothing filter in `onFrame()` makes the needle sweep instead of snapping to each new value.
 
 ### Audio VU meter and bargraphs
 
@@ -189,6 +189,6 @@ The `Polar plot` template draws (angle, magnitude) pairs as rays on a polar grid
 
 ## Starting your own
 
-Print one line of numbers, run Quick Plot, and check that the values arrive. Then save the stream as a project, and add widgets, a frame parser or a different driver as the data needs them. The toolbar's **Examples** button downloads example projects from GitHub the first time you open it, so it needs an internet connection.
+Print one line of numbers, run Quick Plot, and check that the values arrive. After that you can save the stream as a project and add widgets, a frame parser or a different driver as the data needs them. The toolbar's **Examples** button downloads example projects from GitHub the first time you open it, so it needs an internet connection.
 
 To add a use case to this page, open a GitHub issue or send a pull request. For help with a setup, see the [FAQ](FAQ.md), [Troubleshooting](Troubleshooting.md) or [GitHub Discussions](https://github.com/Serial-Studio/Serial-Studio/discussions).

@@ -4,7 +4,7 @@
 
 **Prerequisites:** Python 3, the API server enabled in Serial Studio's preferences, and optionally Claude Desktop for the bridge script.
 
-This example demonstrates how to use the **Model Context Protocol (MCP)** with Serial Studio, enabling AI models like Claude to interact with telemetry data and control Serial Studio remotely.
+Serial Studio speaks the **Model Context Protocol (MCP)**. With it, AI models like Claude can interact with telemetry data and control Serial Studio remotely.
 
 ![Model Context Protocol Diagram](doc/diagram.jpg)
 
@@ -12,10 +12,10 @@ This example demonstrates how to use the **Model Context Protocol (MCP)** with S
 
 ### 1. Enable the API Server
 
-1. Launch **Serial Studio**
-2. Open **Preferences** (⚙️ icon in the toolbar, or `Cmd+,` on macOS)
-3. Enable **"Enable API Server (Port 7777)"** switch
-4. Close Preferences - server is now running on `localhost:7777`
+1. Launch **Serial Studio**.
+2. Open **Preferences** (⚙️ icon in the toolbar, or `Cmd+,` on macOS).
+3. Turn on the **"Enable API Server (Port 7777)"** switch.
+4. Close Preferences. The server is now running on `localhost:7777`.
 
 ### 2. Run the Example Client
 
@@ -57,19 +57,15 @@ python3 client.py
 
 ## What is MCP?
 
-**Model Context Protocol (MCP)** is Anthropic's open standard for connecting AI models to external tools and information. Serial Studio implements MCP to allow AI assistants like Claude to:
+**Model Context Protocol (MCP)** is Anthropic's open standard for connecting AI models to external tools and information. Serial Studio implements it so that an AI assistant like Claude can do three things:
 
-- **Execute commands** - Control Serial Studio (connect devices, start exports, etc.)
-- **Read telemetry data** - Access the current real-time sensor frame
-- **Analyze data** - Use AI to find patterns, anomalies, or insights
+- Execute commands that control Serial Studio (connect devices, start exports, etc.).
+- Read telemetry data, meaning the current real-time sensor frame.
+- Analyze that data to find patterns, anomalies, or insights.
 
 ## Architecture
 
-Serial Studio uses a **hybrid protocol** approach:
-
-- **Same TCP server** (port 7777) handles both legacy API and MCP
-- **Automatic detection** - Protocol auto-detected based on message format
-- **Shared commands** - All API commands automatically become MCP tools
+Serial Studio uses a **hybrid protocol** approach. One TCP server (port 7777) handles both the legacy API and MCP, and it detects which protocol a client speaks from the message format. The commands are shared too: all API commands automatically become MCP tools.
 
 ### Protocol Detection
 
@@ -97,11 +93,11 @@ Serial Studio uses a **hybrid protocol** approach:
 
 Every Serial Studio API command is exposed as an MCP tool, except the licensing
 mutations and the process launcher, which the tool list omits. Each tool carries a
-`title` and the MCP annotations derived from the in-app assistant's safety tiers:
-`readOnlyHint` on reads and queries, `destructiveHint` on the delete, clear,
-open-replace, credential and device-control families, and neither on reversible
-settings. A hint describes the tool; every call still passes the remote gate and
-the consent prompts of the TCP API.
+`title` and the MCP annotations derived from the in-app assistant's safety tiers.
+Reads and queries get `readOnlyHint`. The delete, clear, open-replace, credential and
+device-control families get `destructiveHint`, and reversible settings get neither.
+A hint only describes the tool: every call still passes the remote gate and the
+consent prompts of the TCP API.
 
 ```json
 {
@@ -156,42 +152,37 @@ the consent prompts of the TCP API.
 | `csvExport.close` | Close the current CSV file |
 | `mdf4Export.setEnabled` (Pro) | Toggle MDF4 export |
 
-**...and many more!** Send `tools/list` over MCP (or
-`{"command": "api.getCommands"}` over the legacy JSON protocol) to
-enumerate the complete surface.
+These tables are a sample. To enumerate the complete surface, send `tools/list`
+over MCP (or `{"command": "api.getCommands"}` over the legacy JSON protocol).
 
 ### 2. Resources
 
-**Available resources:**
+There are two resources:
 
-- **`serialstudio://frame/current`** - Latest telemetry frame (JSON)
-  - Real-time sensor data
-  - Updated whenever new frame arrives
+- `serialstudio://frame/current` is the latest telemetry frame (JSON). It holds the
+  real-time sensor data and is updated whenever a new frame arrives.
+- `serialstudio://frame/history` is the latest telemetry frame, as a JSON array. It is
+  the same frame as `serialstudio://frame/current`, wrapped in a single-element array.
+  There is no rolling buffer: the array holds 0 or 1 frames.
 
-- **`serialstudio://frame/history`** - Latest telemetry frame, as a JSON array
-  - Same frame as `serialstudio://frame/current`, wrapped in a single-element array
-  - No rolling buffer: the array holds 0 or 1 frames
-
-An MCP connection receives replies only: no frame broadcasts, raw device data or lifecycle
-events. Telemetry is read on request with `resources/read`, or by polling `dashboard.getData` and
+An MCP connection receives replies only. It gets no frame broadcasts, raw device data or lifecycle
+events. To read telemetry, ask for it with `resources/read`, or poll `dashboard.getData` and
 `dashboard.tailFrames`. Resources cannot be subscribed to, and the connection-scoped push commands
 (`mirror.subscribe`, `stream.subscribe`) are refused.
 
-Tool failures arrive as a successful `tools/call` result with `isError: true`. Its text blocks name
+A tool failure arrives as a successful `tools/call` result with `isError: true`. Its text blocks name
 the tool, the arguments sent and the reason, so a model can correct the call. Only protocol faults
 (an unknown tool, a missing tool name, non-object `arguments`) are JSON-RPC errors.
 
 ### 3. Prompts
 
-**Available prompts:**
-
-- `analyze_telemetry` - Analyze current telemetry data
+There is one prompt, `analyze_telemetry`, which analyzes the current telemetry data.
 
 ## Example Usage
 
 ### Python Client
 
-See `client.py` for a complete example. Key methods:
+`client.py` is a complete example. Its main methods:
 
 ```python
 from client import MCPClient
@@ -236,46 +227,42 @@ nc localhost 7777
 
 **Claude Code and Cowork: the directory plugin.** Install the **Serial Studio**
 plugin (`serial-studio`) from the Claude directory. It runs this bridge from the
-plugin folder, lists the tools and bundles a skill that states the prerequisite,
-the read-first workflow and the consent prompts, so no configuration file is
-edited. Source: https://github.com/Serial-Studio/claude-plugin. Claude Desktop's
-chat does not load plugin servers; the manual configuration below is the route
-for it and for any other MCP host.
+plugin folder and lists the tools. It also bundles a skill that states the
+prerequisite, the read-first workflow and the consent prompts. No configuration
+file is edited. Source: https://github.com/Serial-Studio/claude-plugin. Claude
+Desktop's chat does not load plugin servers. For it, and for any other MCP host, the
+manual configuration below is the route.
 
 **Complete Step-by-Step Guide to Connect Claude Desktop with Serial Studio**
 
 #### Step 1: Enable Serial Studio API Server
 
-1. Launch **Serial Studio**
-2. Open **Preferences** (⚙️ icon in the toolbar, or `Cmd+,` on macOS)
-3. Enable **"Enable API Server (Port 7777)"**
-4. Keep Serial Studio running in the background
+1. Launch **Serial Studio**.
+2. Open **Preferences** (⚙️ icon in the toolbar, or `Cmd+,` on macOS).
+3. Enable **"Enable API Server (Port 7777)"**.
+4. Keep Serial Studio running in the background.
 
 #### Step 2: Locate the Bridge Script
 
-A ready-to-use MCP bridge script is included: `claude_desktop_bridge.py`
-
-The bridge is located at:
+The example includes a ready-to-use MCP bridge script, `claude_desktop_bridge.py`, at:
 ```
 examples/MCP Client/claude_desktop_bridge.py
 ```
 
-This script connects Claude Desktop (stdio) to Serial Studio's TCP API (port 7777).
+It connects Claude Desktop (stdio) to Serial Studio's TCP API (port 7777).
 
-**Features:**
-- Stays up while Serial Studio is away and reconnects by itself, at startup and
-  mid-session; until then it lists one status tool, fails every other call with the
-  fix, and names the fix on its last log line
-- Proper error handling and logging
-- Graceful shutdown
-- Detailed status messages in Claude Desktop logs
+The bridge stays up while Serial Studio is away and reconnects by itself, at startup
+and mid-session. Until then it lists one status tool, fails every other call with the
+fix, and names the fix on its last log line. It also has proper error handling and
+logging, shuts down gracefully, and writes detailed status messages to the Claude
+Desktop logs.
 
 **Make it executable (Linux/macOS):**
 ```bash
 chmod +x claude_desktop_bridge.py
 ```
 
-**No installation needed** - uses Python standard library only.
+There is nothing to install. The script uses the Python standard library only.
 
 #### Step 3: Configure Claude Desktop
 
@@ -309,7 +296,7 @@ Edit (or create) the file and add the Serial Studio MCP server:
 }
 ```
 
-**Important:** Replace `/absolute/path/to/Serial-Studio` with the actual path to your Serial Studio repository/installation.
+Replace `/absolute/path/to/Serial-Studio` with the actual path to your Serial Studio repository/installation.
 
 **Example (macOS/Linux):**
 ```json
@@ -335,7 +322,7 @@ Edit (or create) the file and add the Serial Studio MCP server:
 }
 ```
 
-**Tip:** Use the full absolute path to avoid issues. You can get it with:
+Use the full absolute path to avoid issues. You can get it with:
 ```bash
 # macOS/Linux:
 cd examples/MCP\ Client && pwd
@@ -348,28 +335,24 @@ cd "examples\MCP Client"; (Get-Location).Path
 
 #### Step 4: Restart Claude Desktop
 
-1. **Quit Claude Desktop completely** (not just close window)
-2. **Start Serial Studio** (if not already running)
-3. **Enable API Server** in Serial Studio Preferences
-4. **Launch Claude Desktop**
+1. Quit Claude Desktop completely. Closing the window is not enough.
+2. Start Serial Studio, if it is not already running.
+3. Enable the API Server in Serial Studio Preferences.
+4. Launch Claude Desktop.
 
 #### Step 5: Verify Integration
 
-In Claude Desktop, try asking:
+In Claude Desktop, ask:
 
 ```
 "Can you list all available Serial Studio tools?"
 ```
 
-Claude should respond with a list of tools like:
-- `io.connect`
-- `io.uart.setBaudRate`
-- `project.open`
-- etc.
+Claude should answer with a list of tools such as `io.connect`, `io.uart.setBaudRate` and `project.open`.
 
 #### Step 6: Use It!
 
-You can now ask Claude to:
+Some things you can now ask Claude to do:
 
 **Connect to a device:**
 ```
@@ -400,20 +383,19 @@ You can now ask Claude to:
 
 #### Claude says "I don't have access to Serial Studio tools"
 
-**Fix:**
-1. Check Claude Desktop logs:
+1. Check the Claude Desktop logs:
    - macOS: `~/Library/Logs/Claude/mcp*.log`
    - Windows: `%APPDATA%\Claude\logs\mcp*.log`
    - Linux: `~/.config/Claude/logs/mcp*.log`
-2. Look for errors like "Failed to start" or "Connection refused"
-3. Verify the bridge script path in config is absolute (not relative)
+2. Look for errors like "Failed to start" or "Connection refused".
+3. Verify that the bridge script path in the config is absolute (not relative).
 4. Test the bridge manually:
    ```bash
    python3 claude_desktop_bridge.py
    # Should show: "✓ Connected to Serial Studio"
    # Press Ctrl+C to stop
    ```
-5. Check the path is correct:
+5. Check that the path is correct:
    ```bash
    # Verify file exists
    ls -l /path/to/claude_desktop_bridge.py
@@ -421,37 +403,35 @@ You can now ask Claude to:
 
 #### Bridge starts but Claude can't connect
 
-**Fix:**
-1. Ensure Serial Studio is running (the tools appear once it answers, in either start order)
-2. Enable API server in Serial Studio Preferences
-3. Check port 7777 is not blocked: `lsof -i :7777` (macOS/Linux) or `netstat -ano | findstr :7777` (Windows)
-4. Try connecting manually: `nc localhost 7777` (should connect immediately)
+1. Make sure Serial Studio is running. The tools appear once it answers, in either start order.
+2. Enable the API server in Serial Studio Preferences.
+3. Check that port 7777 is not blocked: `lsof -i :7777` (macOS/Linux) or `netstat -ano | findstr :7777` (Windows).
+4. Try connecting manually with `nc localhost 7777`. It should connect immediately.
 
 #### "Connection refused" in logs
 
-**Fix:**
-1. Serial Studio is not running → Start Serial Studio
-2. API server not enabled → Enable in Preferences
-3. Port already in use → Kill process using port 7777 or restart Serial Studio
+Possible causes, each with its fix:
+
+1. Serial Studio is not running. Start it.
+2. The API server is not enabled. Enable it in Preferences.
+3. The port is already in use. Kill the process using port 7777, or restart Serial Studio.
 
 #### Bridge works but no telemetry data
 
-**Fix:**
-1. Connect a device or load a CSV/MDF4 file in Serial Studio
-2. Verify data is flowing (you should see frames in Serial Studio UI)
+1. Connect a device or load a CSV/MDF4 file in Serial Studio.
+2. Verify that data is flowing. You should see frames in the Serial Studio UI.
 3. Ask Claude: `"Read serialstudio://frame/current resource"`
-4. If empty, no data is being received by Serial Studio
+4. If the result is empty, Serial Studio is not receiving any data.
 
 #### Python not found
 
-**Fix:**
-- macOS/Linux: Use `python3` in config (not `python`)
-- Windows: Use `python` in config and verify Python is in PATH
-- Specify full path: `"command": "/usr/bin/python3"` or `"command": "C:\\Python39\\python.exe"`
+- On macOS/Linux, use `python3` in the config (not `python`).
+- On Windows, use `python` in the config and verify that Python is in PATH.
+- Or specify the full path: `"command": "/usr/bin/python3"` or `"command": "C:\\Python39\\python.exe"`.
 
 ### Advanced: Custom Bridge Configuration
 
-You can modify the bridge script to:
+You can modify the bridge script. For example:
 
 **Change host/port:**
 ```python
@@ -482,48 +462,44 @@ if b'"method":"tools/call"' in line:
 
 ### Connection Refused
 
-- ✓ Check API server is enabled in Serial Studio Preferences
-- ✓ Verify Serial Studio is running
-- ✓ Confirm port 7777 is free: `lsof -i :7777`
+Check that the API server is enabled in Serial Studio Preferences and that Serial Studio is running. Then confirm port 7777 is free with `lsof -i :7777`.
 
 ### No Tools Listed
 
-- ✓ Make sure you called `initialize` first
-- ✓ Check Serial Studio console for errors
-- ✓ Verify you're using the correct protocol format
+- Make sure you called `initialize` first.
+- Check the Serial Studio console for errors.
+- Verify you're using the correct protocol format.
 
 ### Empty Frame Data
 
-- ✓ Connect a device or load CSV/MDF4 file
-- ✓ Start receiving data in Serial Studio
-- ✓ Frames only available when data is flowing
+Frames are only available when data is flowing. Connect a device or load a CSV/MDF4 file, and start receiving data in Serial Studio.
 
 ## Security
 
 MCP connections use the same security as the legacy API:
 
-- **Localhost only by default** - Server binds to 127.0.0.1; the "Allow External API
+- **Localhost only by default.** The server binds to 127.0.0.1. The "Allow External API
   Connections" setting opts into binding all interfaces, gated behind a confirmation
-  warning and a required auth token
-- **Rate limiting** - 200 messages/second per client
-- **Buffer limits** - 4MB max buffer, 1MB max message
-- **JSON depth** - Max 64 nesting levels
-- **Client limit** - Max 32 concurrent connections
+  warning and a required auth token.
+- **Rate limiting.** 200 messages/second per client.
+- **Buffer limits.** 4MB max buffer, 1MB max message.
+- **JSON depth.** Max 64 nesting levels.
+- **Client limit.** Max 32 concurrent connections.
 
 ## Specification Compliance
 
 Serial Studio answers protocol revisions **2024-11-05**, **2025-03-26** and
-**2025-06-18**: `initialize` echoes the revision the client offers when it is one
-of these and answers 2025-06-18 to any other. Supported methods:
+**2025-06-18**. When the client offers one of these, `initialize` echoes it. To any
+other revision it answers 2025-06-18. Supported methods:
 
-- ✅ JSON-RPC 2.0 protocol
-- ✅ `initialize` handshake
-- ✅ `tools/list` and `tools/call`
-- ✅ Tool `title` and `annotations` (`readOnlyHint`, `destructiveHint`, `openWorldHint`)
-- ✅ `resources/list`, `resources/read`
-- ✅ `prompts/list`, `prompts/get`
-- ✅ `ping` health check
-- ✅ Notification support
+- JSON-RPC 2.0 protocol
+- `initialize` handshake
+- `tools/list` and `tools/call`
+- Tool `title` and `annotations` (`readOnlyHint`, `destructiveHint`, `openWorldHint`)
+- `resources/list`, `resources/read`
+- `prompts/list`, `prompts/get`
+- `ping` health check
+- Notification support
 
 ## Example Use Cases
 
@@ -563,9 +539,9 @@ client.call_tool("io.connect")
 
 ## Learn More
 
-- **MCP Specification**: https://spec.modelcontextprotocol.io/
-- **Serial Studio API**: See `app/src/API/` for implementation
-- **Claude Desktop**: https://claude.ai/download
+- MCP Specification: https://spec.modelcontextprotocol.io/
+- Serial Studio API: see `app/src/API/` for the implementation.
+- Claude Desktop: https://claude.ai/download
 
 ## License
 

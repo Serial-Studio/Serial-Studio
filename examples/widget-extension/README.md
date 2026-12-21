@@ -4,8 +4,9 @@
 
 **Prerequisites:** none beyond Serial Studio and a text editor.
 
-A complete widget extension package: a horizontal level bar for one numeric dataset, with a
-colour choice and an optional numeric readout. Copy this folder, rename it, and edit two files.
+This folder is a complete widget extension package. It draws a horizontal level bar for one
+numeric dataset, with a colour choice and an optional numeric readout. To start your own, copy
+the folder, rename it, and edit two files.
 
 | File | Purpose |
 |------|---------|
@@ -23,14 +24,15 @@ colour choice and an optional numeric readout. Copy this folder, rename it, and 
 
 ## What the widget receives
 
-`model` is an `ExtensionDataModel`: `title`, `value`, `text`, `units`, `minValue`, `maxValue`,
-`decimalPoints`, `alarmSeverity`, the `datasets` list model for group-scope packages, and
-`config`, which holds the values declared under `widget.config` in `info.json`. Write a setting
-back with `model.setConfigValue("barColor", "amber")`; it is stored in the project file.
+`model` is an `ExtensionDataModel`. It has `title`, `value`, `text`, `units`, `minValue`,
+`maxValue`, `decimalPoints` and `alarmSeverity`, plus the `datasets` list model for group-scope
+packages. Its `config` holds the values declared under `widget.config` in `info.json`. To write
+a setting back, call `model.setConfigValue("barColor", "amber")`. The value is stored in the
+project file.
 
 ## What it does not receive
 
-An extension runs inside Serial Studio with the application's own privileges — it is not
+An extension runs inside Serial Studio with the application's own privileges. It is not
 contained, and this package is trusted code you chose to run. What it cannot do is import the
 application's internal QML components: `QtQuick`, `QtQuick.Controls`, and `SerialStudio` are the
 import surface, and anything else has to ship inside the package.

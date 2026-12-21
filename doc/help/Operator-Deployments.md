@@ -1,6 +1,6 @@
 # Operator Deployments (Pro)
 
-You built a dashboard on your bench. The person at the test rig should see it with one double-click: project loaded, device connected, no toolbar to wander into. That is a **deployment**, and Serial Studio writes it for you.
+You built a dashboard on your bench, and now the person at the test rig should get it with one double-click: project loaded, device connected, no toolbar to wander into. That is a **deployment**, and Serial Studio writes it for you.
 
 To make one:
 
@@ -9,7 +9,7 @@ To make one:
 3. Keep the defaults and press **Save**.
 4. Give the `.ssdeploy` file to the operator, who double-clicks it.
 
-An *operator* is whoever runs the dashboard without editing it. A deployment is either a **deployment package** (`.ssdeploy`, the default **Format**), which carries the project inside it, or a **shortcut** (`.lnk`, `.app` or `.desktop`), which launches a project file on the same machine. Both open Serial Studio in [runtime mode](#runtime-mode): toolbar hidden, device connected on its own.
+An *operator* is whoever runs the dashboard without editing it. A deployment comes in two forms. A **deployment package** (`.ssdeploy`, the default **Format**) carries the project inside it, while a **shortcut** (`.lnk`, `.app` or `.desktop`) launches a project file on the same machine. Both open Serial Studio in [runtime mode](#runtime-mode): toolbar hidden, device connected on its own.
 
 > **Deploy is a Pro feature.** The target machine needs the official Serial Studio binary; a build compiled from source under the GPL cannot launch a deployment. See [Licensing](#licensing).
 
@@ -17,7 +17,7 @@ An *operator* is whoever runs the dashboard without editing it. A deployment is 
 
 ## Shortcut files
 
-With **Format** set to **Shortcut to the project file**, Serial Studio writes a native launcher for your platform. Fill in a name, optionally swap the icon, and choose where to save:
+With **Format** set to **Shortcut to the project file**, Serial Studio writes a native launcher for your platform. You fill in a name, swap the icon if you want to, and choose where to save:
 
 | Platform | File written          | Where it goes by default |
 |----------|------------------------|--------------------------|
@@ -25,9 +25,9 @@ With **Format** set to **Shortcut to the project file**, Serial Studio writes a 
 | macOS    | `.app` bundle (Bash-launched, with custom `.icns`) | Desktop, opens via Finder/Dock |
 | Linux    | `.desktop` (freedesktop.org Desktop Entry) | Desktop; move to `~/.local/share/applications/` to surface it in the launcher |
 
-A shortcut hard-codes a single project file path plus the runtime flags you picked in the dialog. Double-clicking it relaunches Serial Studio with those exact arguments. A package opens with `--deployment` and needs no project path; **Desktop Shortcut** writes a launcher for it that is saved the same way.
+A shortcut hard-codes a single project file path plus the runtime flags you picked in the dialog, and double-clicking it relaunches Serial Studio with those exact arguments. A package opens with `--deployment` and needs no project path. **Desktop Shortcut** writes a launcher for it that is saved the same way.
 
-The shortcut launch path:
+This is the path a shortcut launch takes:
 
 ```mermaid
 flowchart LR
@@ -37,11 +37,11 @@ flowchart LR
     D --> E["Dashboard launches<br/>(toolbar hidden, auto-connect)"]
 ```
 
-The path and flags are captured when the shortcut is created. Editing the project later does not re-stamp the shortcut; it keeps pointing at the same file.
+The path and flags are captured when the shortcut is created. If you edit the project later, the shortcut is not re-stamped and keeps pointing at the same file.
 
 ## The dialog
 
-**New Deployment** has three tabs, plus **Contents** when exporting a package. Open it with **Deploy** in the toolbar; the button is hidden once a project is running in runtime mode.
+**New Deployment** has three tabs, plus **Contents** when exporting a package. You open it with **Deploy** in the toolbar, a button that is hidden once a project is running in runtime mode.
 
 ### General
 
@@ -57,7 +57,7 @@ In the **New Deployment** dialog (Pro), the General tab holds:
 - **Actions Panel.** On by default. Shows the dashboard's actions panel.
 - **File Transmission.** Off by default. Lets the operator open the File Transmission dialog in runtime mode.
 
-Pinning a theme suits kiosks that should always look the same, or paired light/dark deployments of one project. An unknown theme name on the target machine falls back to the host's saved preference with a warning. The [CLI reference](#cli-reference) maps each switch to its flag.
+Pin a theme for kiosks that should always look the same, or for paired light/dark deployments of one project. If the target machine does not know the theme name, it falls back to the host's saved preference with a warning. The [CLI reference](#cli-reference) maps each switch to its flag.
 
 ### Taskbar
 
@@ -69,7 +69,7 @@ In the **New Deployment** dialog (Pro), the Taskbar tab controls the dashboard t
 
 ### Logging
 
-In the **New Deployment** dialog (Pro), the Logging tab has a **Recorders** section of switches that pre-arm the export modules at startup. Each one enables the matching export, so recording starts the moment the device connects, with no extra clicks.
+In the **New Deployment** dialog (Pro), the Logging tab has a **Recorders** section of switches that pre-arm the export modules at startup. Each one enables the matching export, so recording starts the moment the device connects and the operator clicks nothing extra.
 
 | Switch              | CLI flag              | What it does on launch |
 |---------------------|-----------------------|------------------------|
@@ -82,13 +82,13 @@ The tab notes that recordings are saved in the Serial Studio workspace folder.
 
 ### Save
 
-Press **Save**. A native Save dialog opens with the right file filter for your OS. Pick a location, and Serial Studio writes the file and reveals it in your file manager so you can move it onto a desktop, share it, or include it in an installer payload.
+Press **Save**. A native Save dialog opens with the right file filter for your OS. Once you pick a location, Serial Studio writes the file and reveals it in your file manager so you can move it onto a desktop, share it, or include it in an installer payload.
 
-If anything goes wrong while writing the file, an inline error banner shows the OS error in the dialog. The dialog stays open so you can retry without losing your selections.
+If anything goes wrong while writing the file, an inline error banner shows the OS error in the dialog, which stays open so you can retry without losing your selections.
 
 ## Deployment packages
 
-In **New Deployment**, **Format** set to **Deployment package (.ssdeploy)** (the default) exports a **deployment package**: one `.ssdeploy` file holding the open project and the files it uses. These are alarm sounds, Canvas images, the widget extensions it uses, and any credentials and private keys you choose to include. The package also carries the runtime options from the dialog, its title, and its icon. Copy the file to any machine with a commercial (Pro) build of Serial Studio installed and double-click it. No paths from your machine are needed, and the project file can stay where it is.
+In **New Deployment**, **Format** set to **Deployment package (.ssdeploy)** (the default) exports a **deployment package**: one `.ssdeploy` file holding the open project and the files it uses. These are alarm sounds, Canvas images, the widget extensions it uses, and any credentials and private keys you choose to include. The package also carries the runtime options from the dialog, its title, and its icon. To use it, copy the file to any machine with a commercial (Pro) build of Serial Studio installed and double-click it. It needs no paths from your machine, and the project file can stay where it is.
 
 | Shortcut to project file | Deployment package |
 |--------------------------|--------------------|
@@ -97,7 +97,7 @@ In **New Deployment**, **Format** set to **Deployment package (.ssdeploy)** (the
 | The project stays readable JSON | The package is binary and does not show its content in a text editor |
 | Editing the project updates every operator | Re-export the package after editing |
 
-Use packages to hand a dashboard to someone else, such as a customer, a test lab or a demo laptop. Keep project shortcuts for in-house benches that share one centrally edited project.
+Packages are the better fit when you hand a dashboard to someone else, such as a customer, a test lab or a demo laptop. Keep project shortcuts for in-house benches that share one centrally edited project.
 
 > **Encoded, not encrypted.** A package is binary, so its content does not appear in a text editor. It is not encrypted: anyone who studies the file format can decode it. Do not treat a package as a way to keep secrets from a determined person.
 
@@ -111,7 +111,7 @@ In package mode the dialog adds a **Contents** tab:
 - **Missing Files.** Referenced files that no longer exist. Export stays blocked until they are back.
 - **Credentials and Private Keys.** Each password and private key the project uses, all excluded by default. Tick an item to carry it inside the package; the dialog then reminds you that anyone with the file can recover it. Excluded items are entered by the operator on first connect, through the same recovery dialog runtime mode always shows, and stay on that machine as usual.
 
-Exporting a package needs a Pro license, the same as generating a shortcut; see [Licensing](#licensing). Turn on **Desktop Shortcut** on the General tab to get a launcher for the package as well. After the package is saved the dialog stays open and offers **Open Package**, so you can try the result right away.
+Exporting a package needs a Pro license, the same as generating a shortcut; see [Licensing](#licensing). If you also want a launcher for the package, turn on **Desktop Shortcut** on the General tab. After the package is saved the dialog stays open and offers **Open Package**, so you can try the result right away.
 
 ### Opening a package
 
@@ -123,11 +123,11 @@ There are three ways to open a `.ssdeploy` file:
 
 A package always opens in a new window, so the window you are working in is left as it was. The dashboard opens in runtime mode with the package's options, title and icon.
 
-A damaged package, or one changed after export, is refused with a message, and so is a package larger than 64 MiB. A package made by a newer version of Serial Studio names the version it needs.
+Serial Studio refuses a damaged package, or one changed after export, with a message. It does the same for a package larger than 64 MiB. A package made by a newer version of Serial Studio names the version it needs.
 
 ### Helper programs
 
-A project's Control Loop can start a helper program with `system.exec`, for example a Python simulator that feeds the dashboard. A package refuses this unless you turn on **Helper Programs** in the Contents tab before exporting.
+A project's Control Loop can start a helper program with `system.exec`, for example a Python simulator that feeds the dashboard. Inside a package this is refused, unless you turn on **Helper Programs** in the Contents tab before exporting.
 
 With the option on:
 
@@ -157,11 +157,11 @@ In Serial Studio Pro, a session opened from a `.ssdeploy` package is **sealed**:
 
 Generating a shortcut or exporting a package needs a Pro license or the running 14-day trial. Once the trial has expired, **Save** fails with "A Pro license is required to generate shortcuts."
 
-Opening a deployment is a separate matter: any official (Pro) build launches it, and the license matters only at connect time. A package without Pro content connects without a license. A package that uses Pro features asks for a license (or an accepted trial) when it connects. A GPL build cannot open either kind. Compare [Pro vs Free Features](Pro-vs-Free.md#operator-deployment-generation).
+Opening a deployment is a separate matter: any official (Pro) build launches it, and the license matters only at connect time. A package without Pro content connects without a license, whereas a package that uses Pro features asks for a license (or an accepted trial) when it connects. A GPL build cannot open either kind. Compare [Pro vs Free Features](Pro-vs-Free.md#operator-deployment-generation).
 
 ## Runtime mode
 
-Shortcuts and packages both run in runtime mode: every shortcut adds `--runtime`, and a package reaches the same mode through `--deployment`. Runtime mode adjusts the dashboard for unattended, operator use:
+Shortcuts and packages both run in runtime mode. Every shortcut adds `--runtime`, and a package reaches the same mode through `--deployment`. Runtime mode adjusts the dashboard for unattended, operator use:
 
 | Behaviour                             | Effect |
 |---------------------------------------|--------|
@@ -177,14 +177,14 @@ Runtime mode changes only the chrome. The data pipeline, frame parsers and expor
 
 ### The recovery dialog
 
-In Pro runtime mode, the recovery dialog is the only part of the setup UI an operator sees, and only while there is no connection. When the first connection fails, the **Device Unavailable** dialog opens. When an active connection drops, the **Connection Lost** dialog opens. Both have two pages:
+In Pro runtime mode, the recovery dialog is the only part of the setup UI an operator sees, and only while there is no connection. It has two names: **Device Unavailable** opens when the first connection fails, and **Connection Lost** opens when an active connection drops. Both have two pages:
 
 1. **The first page** shows a warning icon, a one-line headline ("The connection to your device was lost." or "Serial Studio couldn't reach your device."), and three buttons: **Quit**, **Pick Different Device**, and **Reconnect** after a drop or **Try Again** after a failed first connect. The dialog closes itself when a connection is re-established, so the operator can leave it open and come back.
 2. **The second page**, opened by **Pick Different Device**, has a bus-type combo plus the Hardware setup pane. It lets the operator choose a different port or device without exposing the rest of the toolbar. Press **Connect** when ready.
 
 ## CLI reference
 
-A shortcut is a saved invocation of `serial-studio` with these flags. The same command can be run by hand, dropped into a service unit, or scripted in CI (the full flag list lives in [Command-Line Interface](Command-Line-Interface.md)):
+A shortcut is a saved invocation of `serial-studio` with these flags. You can run the same command by hand, drop it into a service unit, or script it in CI (the full flag list lives in [Command-Line Interface](Command-Line-Interface.md)):
 
 ```sh
 serial-studio \
@@ -225,11 +225,11 @@ Flags marked (Pro) exist only in commercial builds; a GPL build rejects the whol
 | `--shortcut-path <p>` | Identifies which shortcut file launched this process (Pro). Lets the runtime offer to delete a broken shortcut when its project file goes missing. The flag is named `--shortcut-path` for backwards compatibility with deployments generated by earlier versions. |
 | `--theme <name>`    | Override the application theme for this deployment only (Pro). The name matches one of the entries in the **Theme** dropdown of the Deploy dialog. Unknown names log a warning and fall back to the host's saved preference. |
 
-The generator passes `--shortcut-path` automatically; you only need it when crafting flags by hand and want the broken-shortcut self-cleanup.
+The generator passes `--shortcut-path` automatically. You only need it when you craft the flags by hand and want the broken-shortcut self-cleanup.
 
 ## When the project file goes missing
 
-If a project file is moved or deleted after a shortcut was generated, the runtime detects this **before** any window appears and offers to clean up:
+Suppose a project file is moved or deleted after a shortcut was generated. The runtime detects this **before** any window appears and offers to clean up:
 
 ```mermaid
 flowchart TD
@@ -245,15 +245,15 @@ The cleanup treats macOS `.app` bundles as directories (recursive remove) and Wi
 
 ## Tips for kiosk-style setups
 
-Pair the deployment with a project lock: a locked `.ssproj` plus runtime mode limits the editor surface available at the workstation. See [Project Lock](Project-Lock.md). When one `.ssproj` serves several machine variants, declare a [workspace profile](Project-Editor.md#workspace-profiles) per variant and start each bench with `--profile <name>`, so the operator only sees that variant's workspaces and you keep a single project file. On a dedicated display, combine **Fullscreen** with the OS's autostart hook to bring the dashboard up on boot.
+Pair the deployment with a project lock: a locked `.ssproj` plus runtime mode limits the editor surface available at the workstation. See [Project Lock](Project-Lock.md). When one `.ssproj` serves several machine variants, declare a [workspace profile](Project-Editor.md#workspace-profiles) per variant and start each bench with `--profile <name>`. The operator then only sees that variant's workspaces, and you keep a single project file. On a dedicated display, combine **Fullscreen** with the OS's autostart hook to bring the dashboard up on boot.
 
-A deployment shortcut on Linux (`.desktop`) appears in the application menu once you save it to `~/.local/share/applications/`. If the entry does not show up, run `update-desktop-database ~/.local/share/applications`.
+On Linux, a deployment shortcut (`.desktop`) appears in the application menu once you save it to `~/.local/share/applications/`. If the entry does not show up, run `update-desktop-database ~/.local/share/applications`.
 
-A deployment `.lnk` on Windows that keeps showing the previous icon after you regenerate it is the icon cache: sign out and back in, or rebuild it with `ie4uinit.exe -show`.
+On Windows, if a deployment `.lnk` keeps showing the previous icon after you regenerate it, the icon cache is the cause: sign out and back in, or rebuild it with `ie4uinit.exe -show`.
 
-A deployment `.app` on macOS may ask for confirmation on first launch because it is unsigned. Right-click it and choose **Open**.
+On macOS, a deployment `.app` may ask for confirmation on first launch because it is unsigned. Right-click it and choose **Open**.
 
-An update that overwrites the Serial Studio executable in place keeps shortcuts working; one that moves it means regenerating them.
+Shortcuts keep working after an update that overwrites the Serial Studio executable in place. If the update moves the executable, you have to regenerate them.
 
 ## Frequently asked
 
@@ -273,7 +273,7 @@ A shortcut, yes. Windows `.lnk` exposes Properties → Target. The macOS `.app` 
 It launches on any official (Pro) build without a license. Connecting needs a license, or an accepted trial, only if the project uses Pro features. A build compiled from source under the GPL cannot launch it. See [Licensing](#licensing).
 
 **What if the machine has several devices and the deployment points at one of them?**
-The **Pick Different Device** page of the recovery dialog lets the operator switch without leaving runtime mode. Auto-connect is a starting point, not a hard wire.
+The operator can switch on the **Pick Different Device** page of the recovery dialog, without leaving runtime mode. Auto-connect is only a starting point.
 
 ## See also
 

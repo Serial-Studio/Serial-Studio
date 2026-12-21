@@ -6,9 +6,9 @@
 
 ## Overview
 
-This project subscribes to Helsinki Regional Transport's (HSL) public MQTT feed and visualizes the live position of a single vehicle (bus, tram, or commuter train) in Serial Studio. Around 1,500 vehicles publish position updates roughly once per second, so the JS parser filters the stream down to one target vehicle and converts each `VP` payload into a dashboard row.
+Helsinki Regional Transport (HSL) publishes the position of its vehicles on a public MQTT feed. This project subscribes to that feed and follows one vehicle (a bus, tram, or commuter train) in Serial Studio. Around 1,500 vehicles publish position updates roughly once per second, so the JS parser filters the stream down to one target vehicle and converts each `VP` payload into a dashboard row.
 
-Live, real-world telemetry with no extra hardware. You only need Serial Studio and an internet connection.
+There's no hardware to set up. You need Serial Studio and an internet connection.
 
 > The MQTT driver is a Pro feature and requires a Serial Studio Pro license (trial or paid). The free/GPL build does not include it. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -16,7 +16,7 @@ Live, real-world telemetry with no extra hardware. You only need Serial Studio a
 
 ## Telemetry source
 
-HSL exposes its high-frequency positioning feed at `mqtt.hsl.fi:1883` under the [HFP v2 specification](https://digitransit.fi/en/developers/apis/4-realtime-api/vehicle-positions/). Anonymous access is allowed; the project connects without credentials.
+HSL exposes its high-frequency positioning feed at `mqtt.hsl.fi:1883` under the [HFP v2 specification](https://digitransit.fi/en/developers/apis/4-realtime-api/vehicle-positions/). The broker allows anonymous access, so the project connects without credentials.
 
 | Setting        | Value                              |
 |----------------|------------------------------------|
@@ -46,22 +46,22 @@ Each MQTT message wraps a Vehicle Position object under the `VP` key:
 
 ## Project features
 
-- Live map widget tracking the chosen vehicle by latitude and longitude.
-- Speed meter with an in-project value transform that converts m/s to km/h.
-- Data grid showing vehicle ID, route designation, direction, timestamp, speed, and heading.
-- Pure JavaScript MQTT stream parser, no native code required.
+- A live map widget that tracks the chosen vehicle by latitude and longitude.
+- A speed meter. An in-project value transform converts the feed's m/s to km/h.
+- A data grid with vehicle ID, route designation, direction, timestamp, speed, and heading.
+- The MQTT stream parser is plain JavaScript, with no native code required.
 
 ## How the parser works
 
-The MQTT driver delivers a byte stream, not pre-split JSON objects. The parser keeps an internal buffer, locates `{` ... `}` boundaries while respecting string escapes and nested braces, and emits one dashboard row per complete `VP` message. A `TARGET_VEHICLE` constant filters the firehose down to a single vehicle:
+The MQTT driver delivers a byte stream, not pre-split JSON objects, so the parser has to find the message boundaries itself. It keeps an internal buffer and locates `{` ... `}` pairs while respecting string escapes and nested braces. Each complete `VP` message becomes one dashboard row. A `TARGET_VEHICLE` constant filters the firehose down to a single vehicle:
 
 ```js
 const TARGET_VEHICLE = "6314";
 ```
 
-Change this string to track a different bus, tram, or train. The vehicle ID format is `NNNN` where the first digit roughly corresponds to the operator (HSL's published [Vehicle Identifiers documentation](https://digitransit.fi/en/developers/apis/4-realtime-api/vehicle-positions/) has the full mapping).
+Change this string to track a different bus, tram, or train. Vehicle IDs have the form `NNNN`, and the first digit roughly corresponds to the operator. HSL's published [Vehicle Identifiers documentation](https://digitransit.fi/en/developers/apis/4-realtime-api/vehicle-positions/) has the full mapping.
 
-The speed dataset additionally carries a per-dataset transform that converts the native m/s reading to km/h:
+The speed dataset also has a per-dataset transform that converts the native m/s reading to km/h:
 
 ```js
 function transform(value) {
@@ -76,13 +76,11 @@ function transform(value) {
 2. On the toolbar, click **Open Project**, then pick `HSL Helsinki Public Transit.ssproj`.
 3. The MQTT source is preconfigured. Hit **Connect**.
 
-After the first matching message arrives (a second or two while the broker pushes the next position update for your target vehicle), the dashboard opens with the map zoomed to the vehicle's current location.
+The dashboard opens when the first matching message arrives, with the map zoomed to the vehicle's current location. Expect a wait of a second or two while the broker pushes the next position update for your target vehicle.
 
 ## Visualizations
 
-- **Map widget.** Live position of the target vehicle by latitude and longitude.
-- **Speed meter.** Instantaneous velocity in km/h.
-- **Data grid.** Vehicle ID, route designation, direction, timestamp, speed, and heading.
+The map widget shows the live position of the target vehicle by latitude and longitude, and the speed meter its instantaneous velocity in km/h. The data grid lists vehicle ID, route designation, direction, timestamp, speed, and heading.
 
 ## Files
 
@@ -92,6 +90,6 @@ After the first matching message arrives (a second or two while the broker pushe
 
 ## Notes
 
-- HSL's broker is a public best-effort service and may rate-limit or drop noisy clients. The project file carries a pregenerated `clientId`; if two machines run the same project at once, give one of them a different ID.
-- If the dashboard stays empty for more than a few seconds, the target vehicle is probably out of service. Pick another vehicle ID and re-open the project.
-- The transit feed is timestamped in UTC. Helsinki is UTC+2 (UTC+3 with summer time).
+- HSL's broker is a public best-effort service and may rate-limit or drop noisy clients. The project file carries a pregenerated `clientId`, so if two machines run the same project at once, give one of them a different ID.
+- A dashboard that stays empty for more than a few seconds probably means the target vehicle is out of service. Pick another vehicle ID and re-open the project.
+- Timestamps in the transit feed are UTC. Helsinki is UTC+2 (UTC+3 with summer time).

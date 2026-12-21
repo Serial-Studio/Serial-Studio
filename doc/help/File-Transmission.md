@@ -2,7 +2,7 @@
 
 Your board has a bootloader that waits for a firmware image on the serial port, or a sketch that reads configuration lines. File Transmission sends that file from Serial Studio over the connection that is already open. Typical jobs: flashing an image through a bootloader, loading a script onto a controller, replaying a list of AT commands.
 
-The device has to be listening for the file. Serial Studio cannot make a board accept one: a sketch that only calls `Serial.println` ignores an XMODEM transfer.
+The device has to be listening for the file. Serial Studio can't make a board accept one: a sketch that only calls `Serial.println` ignores an XMODEM transfer.
 
 The lowest-risk first transfer needs no handshake. Flash this sketch, which echoes each line it receives:
 
@@ -38,7 +38,7 @@ After you click **Begin Transmission**, the same button does the rest. In Plain 
 
 A CRC is a checksum the receiver uses to detect corrupted blocks. EOT is the end-of-transmission byte that closes an XMODEM-family transfer.
 
-If your bootloader names a protocol, use that one. If you do not know, look for "XMODEM", "YMODEM" or "ZMODEM" in the bootloader's manual; if none is mentioned, use Plain Text for lines of text or Raw Binary for bytes the device parses itself.
+If your bootloader names a protocol, use that one. If you don't know, look for "XMODEM", "YMODEM" or "ZMODEM" in the bootloader's manual. When none is mentioned, use Plain Text for lines of text or Raw Binary for bytes the device parses itself.
 
 | Mode        | Error detection  | Block size                | Pause/resume     | Best for |
 |-------------|------------------|---------------------------|------------------|----------|
@@ -59,19 +59,19 @@ In a runtime-mode deployment the dialog opens only when the build was packaged w
 
 ### Plain text
 
-In **Plain Text** mode (File Transmission, Pro), Serial Studio sends the file line by line as text, one line every **Transmission Interval**. A line that does not end with a newline gets `\n` appended; a line that already ends in `\r\n` keeps it. A device that needs a bare `\r` is not served by this mode.
+In **Plain Text** mode (File Transmission, Pro), Serial Studio sends the file line by line as text, one line every **Transmission Interval**. A line that doesn't end with a newline gets `\n` appended, and a line that already ends in `\r\n` keeps it. This mode can't serve a device that needs a bare `\r`.
 
 Raise **Transmission Interval** if the device needs time to process each line before accepting the next (default 100 ms, range 0-10,000 ms). Pause and resume continue from where the transfer left off.
 
 ### Raw binary
 
-In **Raw Binary** mode (File Transmission, Pro), Serial Studio sends the file in fixed-size blocks with no framing or error checking, for receivers that expect raw bytes and check integrity themselves.
+**Raw Binary** mode (File Transmission, Pro) sends the file in fixed-size blocks with no framing or error checking. It is meant for receivers that expect raw bytes and check integrity themselves.
 
 **Block Size** (default 1,024 bytes, range 64-8,192) and **Transmission Interval** (default 100 ms, range 0-10,000 ms) set the pace. Throughput is block size divided by interval, so the defaults give about 10 KB/s; lower the interval for large files. The last block may be smaller than the configured size. Pause and resume work as in Plain Text.
 
 ### XMODEM
 
-In **XMODEM** mode (File Transmission, Pro), Serial Studio uses a byte-oriented protocol older than most of the devices it talks to. It sends 128-byte blocks with CRC-16 error detection. The receiver starts the transfer by sending a `C` character to request CRC mode, so start the receiver first.
+**XMODEM** mode (File Transmission, Pro) uses a byte-oriented protocol older than most of the devices it talks to. Serial Studio sends 128-byte blocks with CRC-16 error detection. The receiver starts the transfer by sending a `C` character to request CRC mode, so start the receiver first.
 
 **Timeout** (default 10,000 ms, range 1,000-60,000) bounds each wait for the receiver, including the wait for that first `C`. **Max Retries** (default 10, range 1-100) is how many timeouts or NAKs a transfer tolerates before it gives up.
 
@@ -80,11 +80,11 @@ In **XMODEM** mode (File Transmission, Pro), Serial Studio uses a byte-oriented 
 3. The receiver answers ACK (success) or NAK (retransmit).
 4. After the last block, Serial Studio sends EOT.
 
-The last block is padded with `0x1A` (Ctrl-Z) up to the block size. XMODEM carries no file size, so the receiver cannot strip the padding; use YMODEM or ZMODEM when the exact size matters. Only CRC-16 mode is supported, not the legacy checksum mode.
+The last block is padded with `0x1A` (Ctrl-Z) up to the block size. XMODEM carries no file size, so the receiver can't strip the padding. Use YMODEM or ZMODEM when the exact size matters. Only CRC-16 mode is supported, not the legacy checksum mode.
 
 ### XMODEM-1K
 
-In **XMODEM-1K** mode (File Transmission, Pro), Serial Studio uses XMODEM with 1,024-byte blocks, which cuts protocol overhead for larger files. It uses **Timeout** (default 10,000 ms) and **Max Retries** (default 10), waits for the receiver's `C` and pads the last block like XMODEM.
+**XMODEM-1K** mode (File Transmission, Pro) is XMODEM with 1,024-byte blocks, which cuts protocol overhead for larger files. Like XMODEM, it uses **Timeout** (default 10,000 ms) and **Max Retries** (default 10), waits for the receiver's `C` and pads the last block.
 
 ### YMODEM
 
@@ -99,7 +99,7 @@ The receiver can use the file size from block 0 to strip the padding from the la
 
 ### ZMODEM
 
-In **ZMODEM** mode (File Transmission, Pro), Serial Studio uses a streaming protocol: it does not wait for an acknowledgment after each block, so link latency does not cap throughput. It uses CRC-32 and supports crash recovery.
+**ZMODEM** mode (File Transmission, Pro) uses a streaming protocol. Serial Studio doesn't wait for an acknowledgment after each block, so link latency doesn't cap throughput. ZMODEM uses CRC-32 and supports crash recovery.
 
 Start the receiver first (for example, the bootloader's ZMODEM receive command), then click **Begin Transmission**.
 
@@ -111,7 +111,7 @@ Start the receiver first (for example, the bootloader's ZMODEM receive command),
 
 ## If nothing happens
 
-The usual cause is a receiver that is not waiting yet. Start the receiver on the device first, then click **Begin Transmission**. In the four protocol modes, Serial Studio waits up to **Timeout** for the receiver to start the transfer (a `C` in the XMODEM family), retries up to **Max Retries** times, then the status text shows "Transfer failed: Timeout: no response from receiver". Plain Text and Raw Binary have no handshake, so a device that is not listening misses the data. Clicking **Begin Transmission** at a sketch that only calls `Serial.println` is like handing a book to someone who is not in the room.
+The usual cause is a receiver that isn't waiting yet. Start the receiver on the device first, then click **Begin Transmission**. In the four protocol modes, Serial Studio waits up to **Timeout** for the receiver to start the transfer (a `C` in the XMODEM family), retries up to **Max Retries** times, then the status text shows "Transfer failed: Timeout: no response from receiver". Plain Text and Raw Binary have no handshake, so a device that isn't listening misses the data. Clicking **Begin Transmission** at a sketch that only calls `Serial.println` is like handing a book to someone who isn't in the room.
 
 ## Progress and log
 
@@ -127,7 +127,7 @@ The **Activity Log** at the bottom of the dialog lists timestamped events: block
 
 ## Settings reference
 
-The dialog does not persist these settings; they return to the defaults below each time Serial Studio starts, and the dialog disables the controls while a transfer is active.
+The dialog doesn't persist these settings: they return to the defaults below each time Serial Studio starts. While a transfer is active, the dialog disables the controls.
 
 | Setting                | Applies to                              | Range             | Default    |
 |------------------------|-----------------------------------------|-------------------|------------|

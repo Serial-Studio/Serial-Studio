@@ -27,7 +27,7 @@ function transmit(value) {
 }
 ```
 
-A Button passes `1` to `transmit()`, so a click sends `LED 1` followed by a carriage return and a newline. That turns the LED on and never off again; enable **Toggle Button** on the button and it latches, sending `1` when switched on and `0` when released. A Slider passes its number, a Text Field passes what you typed. To make one:
+A Button passes `1` to `transmit()`, so a click sends `LED 1` followed by a carriage return and a newline. That turns the LED on and never off again. Enable **Toggle Button** on the button and it latches instead, so it sends `1` when switched on and `0` when released. A Slider passes its number, a Text Field passes what you typed. To make one:
 
 1. Connect your device. Output controls appear in an Output Panel on the dashboard only while a device is connected or a replay is open.
 2. Open the Project Editor (wrench icon in the main toolbar) and click **Button** in its toolbar. An **Output Panel** group is created for it if the project has none.
@@ -109,7 +109,7 @@ Sends a numeric value from a draggable slider.
 | Units | (empty) | Suffix shown after the value, such as `%` or `rpm` |
 | Initial Value | 0 | Starting position |
 
-The value passed to `transmit()` is a number inside [Min, Max]. Transmissions occur continuously while dragging, at the rate in [How Output Controls Work](#how-output-controls-work). Keyboard and wheel behavior is in [Limits](#limits).
+The value passed to `transmit()` is a number inside [Min, Max]. While you drag, the slider transmits continuously at the rate given in [How Output Controls Work](#how-output-controls-work). Keyboard and wheel behavior is in [Limits](#limits).
 
 ### Toggle
 
@@ -232,7 +232,7 @@ The return value must be a string. Returning an empty string sends nothing. For 
 
 ### Built-in Templates
 
-The code editor includes a set of ready-to-use templates: Simple command, JSON command, Serial Studio library command, Binary packet, PWM control, PID setpoint, Relay toggle, AT command, Modbus write, CAN Bus frame, G-Code command, GRBL command, NMEA sentence, SCPI command, SLCAN command, and Default template. Select one from the template dropdown and customize it for your device. Full code is shown below for the four most common; the others are summarized in a table.
+The code editor includes these templates: Simple command, JSON command, Serial Studio library command, Binary packet, PWM control, PID setpoint, Relay toggle, AT command, Modbus write, CAN Bus frame, G-Code command, GRBL command, NMEA sentence, SCPI command, SLCAN command, and Default template. Pick one from the template dropdown and change it to suit your device. The four most common are shown in full below, and a table summarizes the others.
 
 #### Simple Command
 
@@ -316,7 +316,7 @@ The rest of the dropdown follows the same pattern: pick one, read it in the edit
 
 ### Importing from File
 
-Click **Import** in the transmit function window's header to load a `.js` file from disk. This is useful for sharing transmit functions across projects or version-controlling them separately.
+Click **Import** in the transmit function window's header to load a `.js` file from disk. That way you can share a transmit function across projects, or keep it under version control separately.
 
 ## Examples
 
@@ -450,7 +450,7 @@ function transmit(value) {
 
 ## Protocol Helper Functions
 
-Every output widget's JavaScript engine includes built-in helper functions for Modbus and CAN Bus protocols. These handle binary byte-packing so you don't have to construct raw bytes manually. The checksum helpers (`checksum`, `checksumHex`, `checksumAlgorithms`) are available too, so a protocol that trails its payload with a CRC appends `checksum('CRC-16-MODBUS', payload)` instead of carrying its own table; see [Checksum Helpers](Frame-Parser.md#checksum-helpers).
+Every output widget's JavaScript engine has built-in helper functions for the Modbus and CAN Bus protocols. They do the binary byte-packing, so you don't have to build raw bytes by hand. The checksum helpers (`checksum`, `checksumHex`, `checksumAlgorithms`) are available too, so a protocol that trails its payload with a CRC appends `checksum('CRC-16-MODBUS', payload)` instead of carrying its own table; see [Checksum Helpers](Frame-Parser.md#checksum-helpers).
 
 ### Modbus Helpers
 
@@ -474,7 +474,7 @@ function transmit(value) {
 
 #### `modbusWriteCoil(address, on, unit)`
 
-Writes the ON/OFF convention (ON = 0xFF00, OFF = 0x0000) to a holding register. This helper is presently an alias for `modbusWriteRegister()`: it packs the same 4-byte holding-register write and does not issue a native Modbus coil write (function code 5/15) — the driver always targets holding registers (function code 6/16). Use it when a downstream PLC program maps that holding register to a physical relay or coil; it will not work against a device that expects an actual coil write.
+Writes the ON/OFF convention (ON = 0xFF00, OFF = 0x0000) to a holding register. This helper is presently an alias for `modbusWriteRegister()`. It packs the same 4-byte holding-register write and does not issue a native Modbus coil write (function code 5/15); the driver always targets holding registers (function code 6/16). Use it when a downstream PLC program maps that holding register to a physical relay or coil. It will not work against a device that expects an actual coil write.
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
@@ -589,7 +589,7 @@ function transmit(value) {
 
 ## Output Panel Layout
 
-Output controls are displayed in an Output Panel widget on the dashboard. The panel uses an adaptive layout engine:
+The dashboard shows output controls in an Output Panel widget, and the panel lays them out adaptively:
 
 - Controls are packed automatically into as many columns as fit the available width, derived from each control's minimum width.
 - Larger Button Sizes and tall controls such as the Knob get proportionally larger cells.
@@ -597,7 +597,7 @@ Output controls are displayed in an Output Panel widget on the dashboard. The pa
 
 ## Multi-Source Projects
 
-In projects with multiple devices, the target device is determined by the source of the Output Panel group a control belongs to, not by a per-control property. Every control in a group transmits to that group's source. To send to a different device, place the control in an Output Panel group assigned to that source.
+In projects with multiple devices, the target device comes from the source of the Output Panel group a control belongs to, not from a per-control property. Every control in a group transmits to that group's source. To send to a different device, place the control in an Output Panel group assigned to that source.
 
 ## Output Controls vs. Actions
 
@@ -622,19 +622,19 @@ The limits are part of the project, and `project.outputWidget.get` reports them 
 
 ## State Feedback
 
-In Serial Studio Pro, an output control can show the equipment's reported state. In the Project Editor, select the control, open **State Feedback** and set **State Source**. By default an output control shows the state **you** last set it to. The equipment can change on its own: an interlock trips, someone uses a local panel, a command is refused. The control keeps showing your last click and quietly says something untrue about the machine.
+In Serial Studio Pro, an output control can show the equipment's reported state. In the Project Editor, select the control, open **State Feedback** and set **State Source**. By default an output control shows the state **you** last set it to. The equipment can change on its own: an interlock trips, someone uses a local panel, a command is refused. When that happens the control keeps showing your last click, and what it says about the machine is no longer true.
 
 Bind a control to a **state source** and it shows what the equipment reports instead. Set **State Source** to a dataset (one named value from your device's frame) or a table variable, then pick the source itself.
 
-A load bank makes the case. Stopping the bank also stops its cooling fan, because the two are interlocked in the equipment rather than in Serial Studio. Bind the fan's control to the dataset carrying fan status and it stops claiming the fan is running the moment the bank goes down.
+Take a load bank as an example. Stopping the bank also stops its cooling fan, because the two are interlocked in the equipment rather than in Serial Studio. Bind the fan's control to the dataset carrying fan status and it stops claiming the fan is running the moment the bank goes down.
 
 ### On Value
 
 For a toggle or a latching button, **On Value** decides which readings mean on.
 
-Leave it empty and any non-zero number means on. That works for a dataset reporting `1` and `0`, but a device reporting text like `RUN` and `STOP` carries no number at all, so it would read as off even while running — fill in `RUN` and the control matches it exactly, comparing as text or as a number automatically.
+Leave it empty and any non-zero number means on. That works for a dataset reporting `1` and `0`, but a device reporting text like `RUN` and `STOP` carries no number at all, so it would read as off even while running. Fill in `RUN` and the control matches it exactly, comparing as text or as a number automatically.
 
-Anything more involved (a bit within a status word, a threshold, hysteresis) belongs in the dataset's own [transform](Dataset-Transforms.md), which already exists for exactly this. Produce a clean `0` or `1` there and leave **On Value** empty.
+Anything more involved (a bit within a status word, a threshold, hysteresis) belongs in the dataset's own [transform](Dataset-Transforms.md), which exists for that job. Produce a clean `0` or `1` there and leave **On Value** empty.
 
 ### Waiting and No Data
 
@@ -648,7 +648,7 @@ A bound control shows three states rather than two.
 
 Feedback never transmits. Reflecting equipment state is not an operator action, so a bound control cannot command itself in a loop. Dragging a bound slider is also never interrupted: feedback is held until you let go.
 
-If you delete the dataset or variable a control was bound to, the project still loads and the control still works — it stops correcting itself, and the Problems list reports it.
+If you delete the dataset or variable a control was bound to, the project still loads and the control still works, but it stops correcting itself, and the Problems list reports it.
 
 ## Acknowledged Commands
 

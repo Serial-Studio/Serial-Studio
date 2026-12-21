@@ -4,18 +4,18 @@
 
 **Prerequisites:** an NI DAQmx-compatible device with its drivers, and Python 3.8 or later with `numpy` and `nidaqmx`. Serial Studio's free features are enough.
 
-A Python bridge that streams real-time data from NI DAQ devices to Serial Studio (or any UDP listener) in CSV format. Works with any NI DAQ hardware that supports analog input.
+DAQBridge is a Python bridge that streams real-time data from NI DAQ devices to Serial Studio (or any UDP listener) in CSV format. It works with any NI DAQ hardware that supports analog input.
 
 ![DAQBridge with Serial Studio](doc/screenshot.png)
 
 ## Features
 
-- **Universal NI DAQ support.** Works with USB-600x, USB-621x, PCIe-6xxx, and other DAQmx-compatible devices.
-- **Voltage and current** measurement (current via a shunt resistor).
-- **Real-time UDP streaming** in CSV format (one packet per sample).
-- **Configurable** sample rates, voltage ranges, and terminal configurations.
-- **Custom processing** function for user-defined calculations.
-- **Low latency** single-sample acquisition mode.
+- Works with USB-600x, USB-621x, PCIe-6xxx, and other DAQmx-compatible devices.
+- Measures voltage and current. Current is read through a shunt resistor.
+- Streams over UDP in real time, in CSV format, one packet per sample.
+- Sample rates, voltage ranges, and terminal configurations are configurable.
+- A custom processing function is there for your own calculations.
+- Single-sample acquisition mode for low latency.
 
 ## Requirements
 
@@ -30,7 +30,7 @@ pip install numpy nidaqmx
 
 ## Serial Studio setup
 
-1. **Configure the connection:**
+1. Configure the connection:
    - In the **Setup** pane, under **Operation Mode**, select **Quick Plot (Auto-Detected Format)**.
    - Go to **Setup** → **Connection** → **Network Socket**.
    - Set **Socket Type** to `UDP`.
@@ -43,7 +43,7 @@ pip install numpy nidaqmx
 
 ## Configuration
 
-Edit the top of `daqbridge.py`.
+The settings are at the top of `daqbridge.py`. Edit them there.
 
 ### Device settings
 
@@ -57,7 +57,7 @@ SAMPLES_PER_READ = 1          # 1 = lowest latency
 
 ### Channel configuration
 
-The default configuration declares six channels (four voltage, two current). One of each:
+The default configuration declares six channels: four voltage and two current. This excerpt shows one of each:
 
 ```python
 CHANNEL_CONFIG = [
@@ -86,7 +86,7 @@ UDP_PORT = 9000
 
 ## Sample rate guidelines
 
-Sample rate limits vary by device. Check your device specs in NI MAX.
+Sample rate limits vary by device, so check your device specs in NI MAX.
 
 **Example: USB-6001** (20 kS/s aggregate):
 
@@ -106,7 +106,7 @@ Sample rate limits vary by device. Check your device specs in NI MAX.
 
 ## Custom processing
 
-Edit `process_readings()` in `daqbridge.py` to add your own calculations:
+To add your own calculations, edit `process_readings()` in `daqbridge.py`:
 
 ```python
 def process_readings(raw_data: np.ndarray, channel_config: list) -> np.ndarray:

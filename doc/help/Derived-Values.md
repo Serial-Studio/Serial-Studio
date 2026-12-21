@@ -1,12 +1,12 @@
 # Deriving values
 
-Your sensor sends hundredths of a degree Celsius, such as `2531` for 25.31 C, and the dashboard should show kelvin. A dataset is one channel of the device's output, such as one comma-separated value on a `Serial.println` line. Select the dataset in the Project Editor, open its transform, pick **Expression** in the language dropdown, and type:
+Your sensor sends hundredths of a degree Celsius, such as `2531` for 25.31 C, and you want the dashboard to show kelvin. A dataset is one channel of the device's output, such as one comma-separated value on a `Serial.println` line. Select the dataset in the Project Editor, open its transform, pick **Expression** in the language dropdown, and type:
 
 ```text
 v * 0.01 + 273.15
 ```
 
-`v` is the dataset's value. When one line is not enough, the table below picks the next mechanism.
+`v` is the dataset's value. If one line isn't enough, pick the next mechanism from this table.
 
 | Mechanism | Use it for | Runs | Edition |
 |-----------|-----------|------|---------|
@@ -16,7 +16,7 @@ v * 0.01 + 273.15
 | [Control Loop](#control-loop) | Driving the device and reacting to data over time, outside the frame cycle | On its own thread, paced by `delay()`; JavaScript | Free; reading or writing Variables from it needs Pro |
 | [`dashboardTick()`](#dashboardtick) | Values a script owns, with no device frame, that must also be recorded | When the Control Loop or a JavaScript macro calls it | Free; the Variables it reads need Pro |
 
-If the value comes from one dataset, use a transform. If it comes from several, use a computed dataset. If it must be remembered between frames or shared, use Variables. If it depends on time, or the device has to be asked first, use the Control Loop. 
+A value that comes from one dataset calls for a transform, and one that comes from several calls for a computed dataset. Use Variables when the value must be remembered between frames or shared. The Control Loop is for a value that depends on time, or for a device that has to be asked first.
 
 A project that contains a transform or a Variables table needs a license or an active trial to connect. The 14-day trial starts at first launch of the official build. See [Pro vs Free](Pro-vs-Free.md).
 
@@ -24,7 +24,7 @@ A project that contains a transform or a Variables table needs a license or an a
 
 Value transforms are a Pro feature. In the Project Editor, select a dataset and use the transform editor's language dropdown: **Lua**, **JavaScript** or **Expression**. A transform rewrites that dataset's value after parsing and before display and export. An Expression is one arithmetic line with no script engine, and `v` is the dataset's value, as in the example at the top of this page.
 
-Lua and JavaScript transforms define `transform(value)` instead, and can keep state between frames:
+A Lua or JavaScript transform defines `transform(value)` instead, and it can keep state between frames:
 
 ```lua
 local avg = nil
@@ -62,11 +62,11 @@ function transform(value)
 end
 ```
 
-Use them for calibration constants that change per deployment, and for state that more than one dataset reads. See [Variables](Variables.md).
+Variables fit calibration constants that change per deployment, and state that more than one dataset reads. See [Variables](Variables.md).
 
 ## Control Loop
 
-The Control Loop is a free feature: one `setup()` / `loop()` JavaScript script per project, found under **Project Scripts** in the Project Editor tree. `setup()` runs once and `loop()` repeats until you disconnect. It runs beside the frame pipeline and suits work that is not tied to a single frame: the handshake that makes a silent device start sending, polling, watchdogs, and values that depend on time. The example below only writes a Variable and does not touch the device; to send a command to the device, see [Control Loop](Control-Loop.md).
+The Control Loop is a free feature: one `setup()` / `loop()` JavaScript script per project, found under **Project Scripts** in the Project Editor tree. `setup()` runs once and `loop()` repeats until you disconnect. It runs beside the frame pipeline, which makes it the place for work that isn't tied to a single frame: the handshake that makes a silent device start sending, polling, watchdogs, and values that depend on time. The example below only writes a Variable and does not touch the device; to send a command to the device, see [Control Loop](Control-Loop.md).
 
 ```javascript
 function loop() {
@@ -76,7 +76,7 @@ function loop() {
 }
 ```
 
-Transforms only re-run when a frame arrives. `refreshDashboard()` re-runs them from the last received values and repaints the dashboard only, so it does nothing until the device has sent at least one frame, and nothing reaches CSV, MDF4, Historian or MQTT. For a device that has never sent a frame, use `dashboardTick()`. `delay(100)` waits 100 ms. `refreshDashboard()` and `dashboardTick()` have no Lua equivalent. See [Control Loop](Control-Loop.md).
+Transforms only re-run when a frame arrives. `refreshDashboard()` re-runs them from the last received values and repaints the dashboard only. That means it does nothing until the device has sent at least one frame, and nothing reaches CSV, MDF4, Historian or MQTT. If the device has never sent a frame, use `dashboardTick()`. `delay(100)` waits 100 ms. `refreshDashboard()` and `dashboardTick()` have no Lua equivalent. See [Control Loop](Control-Loop.md).
 
 ## dashboardTick()
 
@@ -90,7 +90,7 @@ function loop() {
 }
 ```
 
-It re-runs the transforms, publishes the result to the dashboard, and sends the frame to every enabled export sink (CSV, MDF4, Historian, MQTT, InfluxDB, the API stream), so the script's values are recorded like device data. A sink that is off records nothing. `dashboardTick()` is JavaScript only and is available in the Control Loop and in JavaScript macros. It publishes only in a project-file session with at least one group; in Quick Plot or Console mode, or when no dataset value changed since the last tick, it returns `published: false` and records nothing.
+It re-runs the transforms, publishes the result to the dashboard, and sends the frame to every enabled export sink (CSV, MDF4, Historian, MQTT, InfluxDB, the API stream), so the script's values get recorded the same way device data is. A sink that is off records nothing. `dashboardTick()` is JavaScript only and is available in the Control Loop and in JavaScript macros. It publishes only in a project-file session with at least one group; in Quick Plot or Console mode, or when no dataset value changed since the last tick, it returns `published: false` and records nothing.
 
 In this setup, make the frame parser (the Frame Parser script in the Project Editor) return an empty list `[]` or `{}`, or the device's frames and the ticks are both exported. See [Reading data: See, Decide, Act](Control-Loop.md#reading-data-see-decide-act) and [Frame Parser Reference](Frame-Parser.md).
 

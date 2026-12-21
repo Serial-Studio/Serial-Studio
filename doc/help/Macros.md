@@ -4,9 +4,9 @@ You want to send the same command to your board at the start of every session, o
 
 ## Overview
 
-Every action in Serial Studio is a named command, such as `io.connect` or `project.dataset.add`. The Macros window runs them inside the app; no API server needs to be on.
+Every action in Serial Studio is a named command, such as `io.connect` or `project.dataset.add`. The Macros window runs them inside the app, and no API server needs to be on.
 
-Macros are available in every edition, GPL builds included. The window opens only in author mode: in a runtime-mode (operator) deployment the Macros command does nothing. The command catalog is whatever the running build registers; a command from a driver the build does not ship is not listed, and calling it returns the unknown-command error.
+Macros are available in every edition, GPL builds included. The window opens only in author mode: in a runtime-mode (operator) deployment the Macros command does nothing. The command catalog is whatever the running build registers; a command from a driver the build doesn't ship isn't listed, and calling it returns the unknown-command error.
 
 Press **Ctrl+K** (**Cmd+K** on macOS) to open the [command palette](Command-Palette.md), type `Macros`, and press Enter. The **Macros** entry is in the **Tools** category and appears in the palette from both the main window and the dashboard. The main toolbar also has a **Macros** button, next to the Remote Attach and Problems buttons.
 
@@ -17,7 +17,7 @@ A macro acts immediately: it can change your project and write to the connected 
 ## Quick start
 
 1. Press **Ctrl+K**, type `Macros`, and press Enter.
-2. Open the **Script** tab. It is pre-filled with a JavaScript starter macro that calls `api.getCommands` and prints the first five command names (abbreviated here to one).
+2. Open the **Script** tab. It's pre-filled with a JavaScript starter macro that calls `api.getCommands` and prints the first five command names (abbreviated here to one).
 3. Click the **Run macro** button (the play icon). The window switches to the **Terminal** tab and prints output like this; `N` is the number of commands in your build. The starter ends each line with `\n`, so blank lines appear between entries:
 
 ```text
@@ -54,7 +54,7 @@ The first two lines only read state. The third adds a group titled `Sensors` to 
 
 Whitespace after the name starts the parameters. The parameters must parse as a JSON object; a malformed object or a JSON array is refused with `Invalid parameter JSON` or `Parameters must be a JSON object` before anything is dispatched. Press Enter or click the **Run command** button to run the line. The scrollback echoes the line with a `>` prefix, then prints the reply as indented JSON in the same shape the API server sends over the wire, including the error object for an unknown command.
 
-While the first token is being typed, a completion popup opens above the input row. It lists every catalog name that starts with the token, then every name that contains it. **Up** and **Down** move through the popup, **Tab** or **Enter** accepts the highlighted name, and **Esc** closes the popup. Accepting a completion inserts the name together with a parameter skeleton: one key per parameter, prefilled with `""`, `0`, `false`, `[]`, or `{}` according to the parameter's type. Double-clicking a command in the catalog inserts the same skeleton.
+While you type the first token, a completion popup opens above the input row. It lists every catalog name that starts with the token, then every name that contains it. **Up** and **Down** move through the popup, **Tab** or **Enter** accepts the highlighted name, and **Esc** closes the popup. Accepting a completion inserts the name together with a parameter skeleton: one key per parameter, prefilled with `""`, `0`, `false`, `[]`, or `{}` according to the parameter's type. Double-clicking a command in the catalog inserts the same skeleton.
 
 With the popup closed, **Up** and **Down** recall earlier lines. History lives only for the current session. The **Clear output** button empties the scrollback, and the right-click menu offers **Copy**, **Select All**, and **Clear**.
 
@@ -76,7 +76,7 @@ The Script tab holds the macro editor, a code editor with syntax highlighting fo
 | **Stop macro** | Interrupts a running JavaScript macro. Disabled for Lua and while nothing is running. |
 | **Clear editor** | Empties the editor and its undo history. |
 
-**Load macro** and **Clear editor** ask `Discard changes?` when the editor holds edits that have not been saved. Closing the window keeps the editor text and language for the rest of the session, so the draft is still there when the window is opened again; quitting the application discards it.
+**Load macro** and **Clear editor** ask `Discard changes?` when the editor holds edits that haven't been saved. Closing the window keeps the editor text and language for the rest of the session, so the draft is still there when you open the window again. Quitting the application discards it.
 
 ### What a run prints
 
@@ -108,13 +108,13 @@ Use JavaScript unless the macro needs `actionFire()` or a dashboard setter. A Lu
 | Output | `console.log()`, `console.info()`, `console.warn()`, `console.error()`, and `print()` each write one line to the scrollback, arguments joined by a space. | `print()` writes one line, arguments joined by a tab. |
 | Engine | A fresh engine per run; no variable survives into the next run. | A fresh state per run. The `ffi` and `jit` modules are removed and the JIT compiler is off. |
 
-A JavaScript macro that loops forever with no host call is interrupted by the 5 s budget on its own. A Lua macro in the same loop freezes the interface until the 30 s deadline ends the run, and host calls do not extend it. Split long work into several runs, or write it in JavaScript.
+A JavaScript macro that loops forever with no host call is interrupted by the 5 s budget on its own. A Lua macro in the same loop freezes the interface until the 30 s deadline ends the run, and host calls don't extend it. Split long work into several runs, or write it in JavaScript.
 
 ### SDK helpers inside a macro
 
 Both languages preload `apiCall(method, params)`, `apiCallList()`, and the generated wrappers (`api.getCommands()`, `io.getStatus()`, `project.dataset.add(...)`, and the rest of the [SDK call surface](SerialStudio-SDK.md)). `apiCall` returns the same envelope in both: `{ ok: true, result: ... }` or `{ ok: false, error: "..." }`.
 
-The direct host helpers are not installed uniformly:
+Not every direct host helper is installed in both languages:
 
 | Helper group | JavaScript macro | Lua macro |
 |---|---|---|
@@ -163,7 +163,7 @@ end
 
 ## Macro files
 
-A macro is a plain text file with a `.js` or `.lua` suffix. The Macros window's **Load macro** and **Save macro** dialogs open in the `Macros` folder of the application data directory (created on first use); any other folder can be chosen from the dialog. Loading picks the language from the suffix: `.lua` selects Lua, anything else selects JavaScript. Saving writes the file atomically and prints `[macro] saved <name>`; loading prints `[macro] loaded <name>`.
+A macro is a plain text file with a `.js` or `.lua` suffix. The Macros window's **Load macro** and **Save macro** dialogs open in the `Macros` folder of the application data directory (created on first use), and you can choose any other folder from the dialog. Loading picks the language from the suffix: `.lua` selects Lua, anything else selects JavaScript. Saving writes the file atomically and prints `[macro] saved <name>`; loading prints `[macro] loaded <name>`.
 
 ## Limits
 

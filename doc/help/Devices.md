@@ -24,7 +24,7 @@ There are fourteen driver types: three free (UART, Network, Bluetooth LE) and el
 
 Each driver has a primer with the protocol background: [UART](Drivers-UART.md), [Network](Drivers-Network.md), [Bluetooth LE](Drivers-Bluetooth-LE.md), [Modbus](Drivers-Modbus.md), [CAN Bus](Drivers-CAN-Bus.md), [Audio](Drivers-Audio.md), [Raw USB](Drivers-USB.md), [HID](Drivers-HID.md), [Process I/O](Drivers-Process-IO.md) and [MQTT Subscriber](Drivers-MQTT.md). The topics, wildcards and QoS levels the MQTT driver assumes are in [MQTT Topics & Semantics](MQTT-Topics.md); the outbound side is the per-project [MQTT Publisher](MQTT-Publisher.md).
 
-A project with several devices picks each device's driver in the Project Editor instead; see [Multi-device mode](#multi-device-mode).
+If a project has several devices, you pick each device's driver in the Project Editor instead; see [Multi-device mode](#multi-device-mode).
 
 ## Free drivers
 
@@ -72,7 +72,7 @@ Port 23 is the telnet default, which almost nobody's firmware uses; 53 is DNS. S
 
 Serial Studio is always the client for TCP and never listens. If your ESP32 runs a WiFi server sketch, use TCP with its IP address (the Arduino serial monitor prints it) and the port from the sketch. If it sends UDP packets to your computer, use UDP and set **Local Port** to the destination port in the sketch.
 
-**TCP** keeps a persistent, reliable connection: data arrives in order and lost packets are retransmitted. Hostname resolution runs asynchronously before the connection opens. **UDP** is connectionless, with lower latency and no delivery guarantee, and it can receive from a multicast group.
+**TCP** keeps a persistent, reliable connection, so data arrives in order and lost packets are retransmitted. Hostname resolution runs asynchronously before the connection opens. **UDP** is connectionless. It has lower latency and no delivery guarantee, and it can receive from a multicast group.
 
 **Quick start (TCP):**
 
@@ -112,7 +112,7 @@ Supported on macOS (CoreBluetooth), Windows 10+ (WinRT), and Linux (BlueZ 5+). A
 
 ## Pro drivers
 
-The drivers in this section, and the industrial protocol clients after them, need a Serial Studio Pro license. Each one is picked in the same place as the free ones: Setup panel > **Connection**.
+The drivers in this section, and the industrial protocol clients after them, need a Serial Studio Pro license. You pick each one in the same place as the free ones: Setup panel > **Connection**.
 
 ### Audio input
 
@@ -197,7 +197,7 @@ DLC is the data length code, the number of payload bytes.
 
 ### Raw USB
 
-Raw USB (Pro) opens a USB device directly through libusb, bypassing the OS serial and HID layers. It suits custom USB firmware and high-bandwidth sensors. The entry in the Connection dropdown is **USB Device**.
+Raw USB (Pro) opens a USB device directly through libusb, bypassing the OS serial and HID layers. Use it for custom USB firmware and high-bandwidth sensors. The entry in the Connection dropdown is **USB Device**.
 
 **Configuration** (Setup panel > Connection > USB Device):
 
@@ -265,7 +265,7 @@ Named pipe mode takes one parameter, **Pipe path**, such as `/tmp/mydata` or `\\
 
 **Quick start (Named pipe mode):** Pick Named pipe mode, enter the pipe path, and click **Connect**.
 
-The child process must print data Serial Studio can parse, such as CSV lines or delimited frames. Python buffers stdout when it isn't a terminal, so a script that looks silent is usually just waiting: run it with `-u` or call `flush()` after each `print()`. If the child process crashes, Serial Studio prints a warning and disconnects.
+The child process must print data Serial Studio can parse, such as CSV lines or delimited frames. Python buffers stdout when it isn't a terminal, so a script that looks silent is usually waiting to flush: run it with `-u` or call `flush()` after each `print()`. If the child process crashes, Serial Studio prints a warning and disconnects.
 
 ### MQTT subscriber
 
@@ -310,7 +310,7 @@ Each of these Pro drivers is listed in the Connection dropdown under the name sh
 
 Multi-device mode (Pro) runs several devices at once. It starts when a project file defines more than one device (the Project Editor calls each one a source and lists them under Devices). Each device sets its own bus type, connection settings, frame delimiters, and optionally a frame parser in Lua or JavaScript.
 
-All configured devices connect together when you click **Connect**, and each device's data goes to its own groups and datasets in the dashboard. Add devices, each with its own connection, in the Project Editor. In this mode the Setup panel shows a "Multi-Device Project" notice with an **Open Project Editor** button instead of a single driver's settings, because each source carries its own.
+When you click **Connect**, all configured devices connect together, and each device's data goes to its own groups and datasets in the dashboard. You add devices, each with its own connection, in the Project Editor. In this mode the Setup panel shows a "Multi-Device Project" notice with an **Open Project Editor** button instead of a single driver's settings, because each source carries its own.
 
 ## Troubleshooting
 

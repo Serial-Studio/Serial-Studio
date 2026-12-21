@@ -6,7 +6,7 @@ Your board prints `23.5,1013` followed by a newline. Serial Studio reads those b
 
 ## The pipeline
 
-The diagram below shows the data flow from hardware to dashboard widgets, with the optional export path. Transforms and Variables run inside the frame builder (Stage 4).
+The diagram below shows how data moves from the hardware to the dashboard widgets, with the optional export path. Transforms and Variables run inside the frame builder (Stage 4).
 
 ```mermaid
 flowchart TD
@@ -23,7 +23,7 @@ flowchart TD
 
 For an Arduino or ESP32 you pick UART (the serial port) in the Setup panel and set the baud rate to match `Serial.begin()`. UART, TCP, UDP, WebSocket, HTTP and Bluetooth LE are free. Audio input, Modbus RTU/TCP, CAN Bus, MQTT, USB, HID, Process I/O and the industrial clients (OPC UA, Siemens S7, EtherNet/IP, IEC 60870-5-104) need [Serial Studio Pro](Pro-vs-Free.md). See [Devices](Devices.md) for the full list.
 
-The selected driver receives bytes from the operating system and hands them to the input buffer. It does no parsing; its only job is raw byte transport.
+The selected driver receives bytes from the operating system and hands them to the input buffer. It doesn't parse anything. Its only job is to move raw bytes.
 
 ## Stage 2: input buffer
 
@@ -31,7 +31,7 @@ Each source has a 1 MB input buffer between its driver and the frame reader. It 
 
 ## Stage 3: frame reader
 
-The frame reader scans the input buffer for frame boundaries and extracts complete frames. Quick Plot needs no setup and expects one newline-terminated line per frame. In Project File mode you choose the detection mode and delimiters in the [Project Editor](Project-Editor.md). Five detection modes are available:
+The frame reader scans the input buffer for frame boundaries and extracts complete frames. Quick Plot needs no setup and expects one newline-terminated line per frame. In Project File mode you choose the detection mode and delimiters in the [Project Editor](Project-Editor.md). There are five detection modes:
 
 | Mode | Finds frames by |
 |------|-----------------|
@@ -41,7 +41,7 @@ The frame reader scans the input buffer for frame boundaries and extracts comple
 | No Delimiters | Nothing. All data passes through, for a frame parser script that handles length-prefixed or self-delimiting protocols. |
 | Fixed Length | Counting N bytes. Optional Header and Body rules re-align the reader after a lost byte; see the [Project Editor](Project-Editor.md). |
 
-The frame reader can also validate a checksum, chosen per source in the Project Editor. The default is none. Algorithms: `XOR-8`, `MOD-256`, `CRC-8`, `CRC-16`, `CRC-16-MODBUS`, `CRC-16-CCITT`, `Fletcher-16`, `CRC-32`, and `Adler-32`. Frames that pass move to the frame builder; frames that fail are dropped.
+The frame reader can also validate a checksum, which you choose per source in the Project Editor (the default is none). The algorithms are `XOR-8`, `MOD-256`, `CRC-8`, `CRC-16`, `CRC-16-MODBUS`, `CRC-16-CCITT`, `Fletcher-16`, `CRC-32`, and `Adler-32`. A frame that passes moves on to the frame builder. One that fails is dropped.
 
 ## Stage 4: frame builder
 
@@ -49,7 +49,7 @@ The frame builder turns each complete frame into a structured record of groups a
 
 ### Quick Plot mode
 
-Set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Setup** panel. No project file is needed. Start here with an Arduino printing comma-separated values: select this mode, connect, and the values appear as plots. The frame builder does this:
+Set **Operation Mode** to "Quick Plot (Auto-Detected Format)" in the **Device Setup** panel. You don't need a project file. If you have an Arduino printing comma-separated values, start here: select this mode, connect, and the values appear as plots. The frame builder does this:
 
 1. Split the line under the detected format (comma, semicolon, tab, space, name:value or JSON).
 2. If the first row is all text and has the same number of fields as the data rows, use it as column titles.
@@ -77,7 +77,7 @@ Frames reach the dashboard and the exports in small batches, flushed on every di
 
 ### Multi-source projects (Pro)
 
-Serial Studio Pro supports multi-device projects: each device (source) is parsed independently, with its own frame reader and its own isolated script engine. Source frames are published to the dashboard independently. See [Threading and Timing Guarantees](Threading-and-Timing.md).
+Serial Studio Pro supports multi-device projects. Each device (source) is parsed independently, with its own frame reader and its own isolated script engine, and source frames are published to the dashboard independently. See [Threading and Timing Guarantees](Threading-and-Timing.md).
 
 ## Stage 5: dashboard
 
@@ -96,7 +96,7 @@ When CSV export, MDF4 export, the Historian or InfluxDB export is on, every fram
 | Historian | Pro | Every frame, raw byte and table snapshot in a per-project SQLite file that you can browse, tag and replay. See [Historian](Historian.md). |
 | InfluxDB 2.x | Pro | Live samples written to a bucket. See [InfluxDB](InfluxDB.md). |
 
-The API Server is a separate path. It is off by default; enable it with **Enable API Server** in Preferences. It then serializes each frame to JSON on TCP port 7777 for connected clients. The gRPC server on port 8888 runs only while the API Server is enabled. See the [API Reference](API-Reference.md).
+The API Server is a separate path. It's off by default, and you enable it with **Enable API Server** in Preferences. Once enabled, it serializes each frame to JSON on TCP port 7777 for connected clients. The gRPC server on port 8888 runs only while the API Server is enabled. See the [API Reference](API-Reference.md).
 
 ## Troubleshooting data flow
 

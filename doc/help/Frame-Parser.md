@@ -2,7 +2,7 @@
 
 Your Arduino prints `Serial.println("23.5,1013,45.2")`. That line is one frame, and its three comma-separated values become three datasets on the dashboard. A new project already parses this with the Built-In *Delimited text* template, so for this device you write no code.
 
-When a device sends something the templates do not cover, you write a `parse()` function. For the same line, in Lua:
+When a device sends something the templates don't cover, you write a `parse()` function. For the same line, in Lua:
 
 ```lua
 function parse(frame)
@@ -16,7 +16,7 @@ To run it, set **Operation Mode** to "Parse via Project File" in the **Device Se
 
 A frame is one complete message from the device, and a dataset is one value on the dashboard. The frame parser turns each frame into the array of values Serial Studio maps to your datasets. It applies in Project File mode; Quick Plot mode splits lines itself and needs no parser. You edit it in the Project Editor, on the source's **Frame Parser** tab. The frame parser, on all three platforms, is available in the free edition; Pro features are noted where they apply (see [Pro vs Free](Pro-vs-Free.md)).
 
-**Built-In** templates are compiled C++ parsers for common formats (delimited text, key=value, JSON, NMEA, Modbus, TLV and more). You pick a template, adjust its parameters in a form, and read the bundled documentation page for the wire format and channel mapping. No code is involved, and it is the fastest option. New projects start with the Built-In *Delimited text* template configured for comma-separated values.
+**Built-In** templates are compiled C++ parsers for common formats (delimited text, key=value, JSON, NMEA, Modbus, TLV and more). You pick a template, adjust its parameters in a form, and read the bundled documentation page for the wire format and channel mapping. There's no code involved, and it's the fastest option. New projects start with the Built-In *Delimited text* template configured for comma-separated values.
 
 **Lua** is the recommended scripting language. It runs faster than JavaScript and holds up better at high data rates. **JavaScript** stays supported for existing projects. Scripting is the most flexible way to handle custom protocols: you write a `parse()` function with full control over the frame.
 
@@ -137,7 +137,7 @@ function parse(frame) {
 
 ### Save-time validation probe
 
-The editor rejects your parser with *"parse function contains an error"* even though the code is fine? When you save, it test-runs `parse()` with a tiny or empty frame, and a function that reads fixed offsets without checking the frame length fails with a runtime error such as `index out of range`. Return `{}` (Lua) or `[]` (JavaScript) when the frame is too short; the length guards in the examples above do exactly this. The same guard matters on a live link, where a truncated frame will eventually arrive.
+The editor can reject your parser with *"parse function contains an error"* even though the code is fine. When you save, it test-runs `parse()` with a tiny or empty frame, and a function that reads fixed offsets without checking the frame length fails with a runtime error such as `index out of range`. Return `{}` (Lua) or `[]` (JavaScript) when the frame is too short; the length guards in the examples above do exactly this. The same guard matters on a live link, where a truncated frame will eventually arrive.
 
 The probe inputs are `"0"` then `""` in Lua, falling back to the one-element table `{0}` if both fail, and `"0"`, a one-byte array, then `""` in JavaScript. Only source 0 is probed. A broken parser on another source is caught only by a live frame or **Test With Sample Data**.
 
@@ -254,7 +254,7 @@ Both languages provide `console.log`, `console.debug`, `console.info`, `console.
 
 ### Lua Standard Libraries
 
-The Lua engine loads a safe subset of the standard library. The following modules are available:
+The Lua engine loads a safe subset of the standard library, with these modules:
 
 | Module | Key Functions |
 |--------|--------------|
@@ -278,7 +278,7 @@ The Lua engine loads a safe subset of the standard library. The following module
 
 ### Safe and Fast Execution Modes
 
-Lua only. Each project has one Lua execution mode, set with the **Fast Lua Execution** toggle in the Project Editor's project view. It is off by default (Safe mode).
+Lua only. Each project has one Lua execution mode, set with the **Fast Lua Execution** toggle in the Project Editor's project view. It's off by default (Safe mode).
 
 **Safe mode (default):** the Lua state runs interpreted, with a debug hook that enforces these limits:
 
@@ -308,7 +308,7 @@ The JavaScript engine provides standard ECMAScript built-ins. No browser DOM, no
 
 ### Global State
 
-Variables declared outside `parse()` persist between calls within the same engine session. Use for frame counters, state machines, moving averages, and protocol state tracking.
+Variables declared outside `parse()` persist between calls within the same engine session. Use them for frame counters, state machines, moving averages, and protocol state tracking.
 
 **Lua:**
 ```lua
@@ -332,7 +332,7 @@ function parse(frame) {
 }
 ```
 
-Globals are reset when: the project is reloaded, parser code is edited and reapplied, or Serial Studio is restarted. A disconnect and reconnect on the source keeps them, so a stale counter or state machine carries over unless one of those three events fires.
+Globals are reset when the project is reloaded, when parser code is edited and reapplied, or when Serial Studio is restarted. A disconnect and reconnect on the source keeps them, so a stale counter or state machine carries over unless one of those three events fires.
 
 ### Fast table access with handles
 
@@ -349,7 +349,7 @@ function parse(frame) {
 }
 ```
 
-`tableHandle(table, variable)` resolves one variable (returns `-1` if it does not exist); `tableHandleMany` resolves several of one table at once; `tableGetH(handle)` / `tableSetH(handle, value)` read and write by handle. A stale handle (after a table-definition edit) is a safe no-op, and the script re-resolves on the next load. Full reference: [SDK Reference](SerialStudio-SDK.md#handles-the-fast-path-for-table-heavy-parsers).
+`tableHandle(table, variable)` resolves one variable (returns `-1` if it doesn't exist); `tableHandleMany` resolves several of one table at once; `tableGetH(handle)` / `tableSetH(handle, value)` read and write by handle. A stale handle (after a table-definition edit) is a safe no-op, and the script re-resolves on the next load. Full reference: [SDK Reference](SerialStudio-SDK.md#handles-the-fast-path-for-table-heavy-parsers).
 
 ## Script Templates (Lua and JavaScript)
 
@@ -512,7 +512,7 @@ end
 
 ## Per-Source Parsers
 
-A project with several sources gives each source its own **Frame Parser** tab in the Project Editor and its own engine, so globals in one source do not affect another.
+A project with several sources gives each source its own **Frame Parser** tab in the Project Editor and its own engine, so globals in one source don't affect another.
 
 A source with no parser code of its own uses source 0's parser, but only if both sources use the same Platform (Lua, JavaScript or Built-In). With different platforms its frames are dropped. A source that falls back runs in source 0's engine and shares its globals.
 
@@ -521,7 +521,7 @@ A source with no parser code of its own uses source 0's parser, but only if both
 1. The function **must** be named `parse` (case-sensitive).
 2. `parse` takes one parameter, the frame.
 3. It must return a table (Lua) or array (JavaScript), not a string, number or nil; return an empty one for invalid or incomplete frames.
-4. **Synchronous only.** The engine never yields to the host, so the result must be ready when `parse()` returns. Lua's coroutine functions exist but cannot make `parse()` asynchronous; the same goes for JavaScript Promises/async.
+4. **Synchronous only.** The engine never yields to the host, so the result must be ready when `parse()` returns. Lua's coroutine functions exist but can't make `parse()` asynchronous; the same goes for JavaScript Promises/async.
 5. **500 ms execution timeout** per parse call: JavaScript always, Lua in Safe mode only (see [Safe and Fast Execution Modes](#safe-and-fast-execution-modes)). A call that runs longer is interrupted and the frame is dropped. Three consecutive timeouts on the same source disable that source's parser.
 6. No direct file system or network access and no module imports from the script itself; `deviceWrite` and `apiCall` are the only ways out. The excluded libraries are listed under [Lua Standard Libraries](#lua-standard-libraries); JavaScript has no DOM, `window` or `require`.
 7. Global tables/arrays that grow without bound will leak memory. Always cap history buffers.
@@ -529,7 +529,7 @@ A source with no parser code of its own uses source 0's parser, but only if both
 
 ## Migrating from JavaScript to Lua
 
-If you have an existing JavaScript parser and want to switch to Lua for better performance:
+If you have an existing JavaScript parser and want to switch to Lua for better performance, these are the equivalents:
 
 | JavaScript | Lua |
 |---|---|
@@ -567,7 +567,7 @@ deviceWrite(data, sourceId?)
             { ok = false, error = "..." }  on failure
 ```
 
-`deviceWrite` is **synchronous and fire-and-forget**: it pushes bytes to the driver and returns immediately. It does not wait for a reply, it does not retry, and it does not block parsing.
+`deviceWrite` is **synchronous and fire-and-forget**: it pushes bytes to the driver and returns immediately. It doesn't wait for a reply or retry, and it doesn't block parsing.
 
 Every call is logged to the application log as `[deviceWrite] source=<id> bytes=<n> written=<n>` for debugging.
 
@@ -610,7 +610,7 @@ function parse(frame) {
 
 #### Targeting a specific source with deviceWrite()
 
-In multi-source projects, omit `sourceId` to write back to the same source the parser owns. Pass an explicit `sourceId` to write to a different one. This is useful when one source is the command channel and another is the telemetry channel:
+In multi-source projects, omit `sourceId` to write back to the same source the parser owns. Pass an explicit `sourceId` to write to a different one, for example when one source is the command channel and another is the telemetry channel:
 
 ```lua
 function parse(frame)
@@ -634,7 +634,7 @@ end
 
 For one-shot user-triggered commands (button press, slider drag), use an **Output Widget** instead: output widgets carry UI, validation, and protocol helpers (CRC, Modbus, NMEA, ...). `deviceWrite` is the right tool when the *parser itself* needs to react to incoming data.
 
-Do not loop on `deviceWrite` inside a single `parse()` call, because the parser stage runs on every frame and runaway writes saturate the link.
+Don't loop on `deviceWrite` inside a single `parse()` call, because the parser stage runs on every frame and runaway writes saturate the link.
 
 ### Firing actions: `actionFire()`
 
@@ -774,11 +774,11 @@ function parse(frame) {
 
 These are coarse UI commands, so gate every call behind a state transition (`hadValidFix`, `lastMode`) and let it fire once per event: `clearPlots` on every frame produces an empty graph, and `setActiveWorkspace` on every frame yanks the user's view away.
 
-Script-driven changes are ephemeral. The user's toolbar toggles, **Points** spinner and active workspace are persisted to QSettings or the project file, and a script reacts to the data without overwriting that choice. The helpers affect the active dashboard window only; in a multi-window setup a script cannot address a specific window.
+Script-driven changes are ephemeral. The user's toolbar toggles, **Points** spinner and active workspace are persisted to QSettings or the project file, and a script reacts to the data without overwriting that choice. The helpers affect the active dashboard window only; in a multi-window setup a script can't address a specific window.
 
 ### Calling any API command: `apiCall()`
 
-Use `apiCall` when none of the dedicated helpers (`deviceWrite`, `actionFire`, the [dashboard helpers](#controlling-the-dashboard-clearplots-and-friends)) covers what you need. It is the same command surface exposed on TCP port 7777 for external clients. Frame parsers (free and Pro) can call it; calls from dataset transforms and Canvas widgets need a Pro license (see [Pro vs Free](Pro-vs-Free.md)); the control loop can call it too.
+Use `apiCall` when none of the dedicated helpers (`deviceWrite`, `actionFire`, the [dashboard helpers](#controlling-the-dashboard-clearplots-and-friends)) covers what you need. It's the same command surface exposed on TCP port 7777 for external clients. Frame parsers (free and Pro) can call it; calls from dataset transforms and Canvas widgets need a Pro license (see [Pro vs Free](Pro-vs-Free.md)); the control loop can call it too.
 
 The project's own scripts are first-party, so the gateway is ungated for them: the full command catalog is callable with no allow-list, no rate limit and no payload cap. The consent gates live on the network side. A remote TCP client still clears the user-consent prompts before any device write and before installing or replacing project scripts.
 
@@ -817,7 +817,7 @@ A script that checks `ok` behaves in a dry run as it does with no device attache
 
 #### apiCall() examples
 
-**Lua -- bring up the right workspace when a fault flag goes high:**
+**Lua (bring up the right workspace when a fault flag goes high):**
 
 ```lua
 local lastFaultBit = 0
@@ -836,7 +836,7 @@ function parse(frame)
 end
 ```
 
-**JavaScript -- check the dashboard state when an alert arrives:**
+**JavaScript (check the dashboard state when an alert arrives):**
 
 ```javascript
 function parse(frame) {
@@ -850,7 +850,7 @@ function parse(frame) {
 }
 ```
 
-**Lua -- discover what's available:**
+**Lua (discover what's available):**
 
 ```lua
 function parse(frame)
@@ -870,7 +870,7 @@ end
 
 `apiCall` runs synchronously inside the parser call: on the pipeline thread it blocks until the command finishes on the GUI thread. Heavy work (mass mutations, project save, MDF4 export) stalls frame processing, so gate every call on an event transition and never call it on every frame.
 
-For clearing plots, toggling panes or switching the workspace, the dedicated `clearPlots()`, `setPlotPoints()` and `setActiveWorkspace()` shortcuts are clearer and cheaper. Commands that mutate the project (`project.save`, `project.batch`, `groups.delete`) are fine from a one-time setup hook but should not fire from the streaming pipeline.
+For clearing plots, toggling panes or switching the workspace, the dedicated `clearPlots()`, `setPlotPoints()` and `setActiveWorkspace()` shortcuts are clearer and cheaper. Commands that mutate the project (`project.save`, `project.batch`, `groups.delete`) are fine from a one-time setup hook but shouldn't fire from the streaming pipeline.
 
 In a build without the commercial features (see [Pro vs Free](Pro-vs-Free.md)) the commercial-tier handlers (Modbus, CAN, sessions, MDF4, MQTT...) are not registered, so `apiCall` returns `{ ok = false, errorCode = "UNKNOWN_COMMAND" }`. Check `ok` before assuming success.
 

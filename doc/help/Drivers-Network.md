@@ -42,7 +42,7 @@ The driver speaks four protocols, all of them clients, all available in the Free
 | **WebSocket** | A gateway, a broker, or a cloud service that pushes messages. |
 | **HTTP** | A REST endpoint that returns a reading per request. |
 
-Whichever one you select, the frame parser, dashboard, recording and export behave identically.
+Whichever one you select, the frame parser, dashboard, recording and export behave the same.
 
 ## Network settings
 
@@ -75,7 +75,7 @@ Clicking **Connect** dials in the background, so a refused or unreachable endpoi
 | **Local Port** | Port to bind for receiving. Set it to the port the device sends to; with `0` the OS picks a random port and nothing reaches you | 0 |
 | **Multicast** | Treats **Remote Address** as a multicast group (for example `239.1.1.1`) and joins it on connect | off |
 
-UDP opens immediately because there is no remote endpoint to dial. UDP uses a single socket; there is no separate Receiver / Sender / Multicast mode. Incoming datagrams are read one at a time, so on the receive side UDP preserves the message boundaries that TCP discards. Outbound data (actions, output controls, the console send line) is sent as datagrams to **Remote Address** / **Remote Port**.
+UDP opens immediately because there's no remote endpoint to dial. It uses a single socket, and there is no separate Receiver / Sender / Multicast mode. Incoming datagrams are read one at a time, so on the receive side UDP preserves the message boundaries that TCP discards. Outbound data (actions, output controls, the console send line) is sent as datagrams to **Remote Address** / **Remote Port**.
 
 For multicast, Serial Studio binds **Local Port** and then joins the group, so set **Local Port** to the group's port. An invalid group address fails the connect. The steps are in [Multicast](#multicast).
 
@@ -104,11 +104,11 @@ A **URL** whose scheme does not match the selected transport is refused with a m
 
 ## TCP basics
 
-TCP provides a reliable, ordered stream of bytes between two endpoints, hides packet loss and retransmits what is missing ([RFC 9293](https://www.rfc-editor.org/rfc/rfc9293)).
+TCP provides a reliable, ordered stream of bytes between two endpoints. It hides packet loss and retransmits what is missing ([RFC 9293](https://www.rfc-editor.org/rfc/rfc9293)).
 
 ### Stream, not message
 
-TCP is a stream of bytes, not a stream of messages. If a device writes 100 bytes followed by 100 bytes, the receiver may see one read of 200 bytes, or two of 100, or 200 of 1. The boundaries are not preserved.
+TCP is a stream of bytes, not a stream of messages. If a device writes 100 bytes followed by 100 bytes, the receiver may see one read of 200 bytes, or two of 100, or 200 of 1. The boundaries aren't preserved.
 
 Frame detection works on the stream, so "one TCP packet = one frame" never holds. With a delimiter (newline, custom byte sequence) Serial Studio finds frames regardless of how the OS chunked the stream; with fixed-length frames it counts bytes. Each extracted frame reaches the project's [frame parser](Frame-Parser.md) as a single `parse(frame)` call.
 
@@ -134,7 +134,7 @@ WebSocket ([RFC 6455](https://www.rfc-editor.org/rfc/rfc6455)) starts as an ordi
 
 ### WebSocket messages, not a byte stream
 
-In the **WebSocket** socket type, message boundaries are preserved. If the server sends 100 bytes and then 100 bytes, you receive exactly two messages. Serial Studio publishes each one separately, so with **No Delimiters** frame detection you get exactly one frame per message, the same way one UDP datagram becomes one frame. If your project uses a delimiter instead, that still works: the delimiter is applied to the message contents just as it would be to a TCP stream.
+In the **WebSocket** socket type, message boundaries are preserved. If the server sends 100 bytes and then 100 bytes, you receive exactly two messages. Serial Studio publishes each one separately, so with **No Delimiters** frame detection you get exactly one frame per message, the same way one UDP datagram becomes one frame. If your project uses a delimiter instead, that still works: the delimiter is applied to the message contents as it would be to a TCP stream.
 
 Messages come in two flavours, text (UTF-8) and binary. Serial Studio receives both and passes the raw bytes to the parser either way; a text message reaches it as its UTF-8 encoding.
 
@@ -142,7 +142,7 @@ Messages come in two flavours, text (UTF-8) and binary. Serial Studio receives b
 
 Choose it when the device or service already exposes one, as gateways, cloud brokers and anything with a browser dashboard do. You get message framing without inventing a delimiter, the server pushes data as it happens so nothing is polled, and the link passes proxies and firewalls that only permit HTTP ports.
 
-`wss://` is WebSocket over TLS, and is the right default over any network you do not control. WebSocket connects in the background; the connect settles on the handshake.
+`wss://` is WebSocket over TLS, and is the right default over any network you don't control. WebSocket connects in the background; the connect settles on the handshake.
 
 ## HTTP basics
 
@@ -163,11 +163,11 @@ In the **HTTP** socket type, **Poll Interval (ms)** decides the cadence:
 - A value in milliseconds repeats the request forever at that rate. Be considerate with public APIs, which frequently rate-limit.
 - **Zero** turns polling off entirely. Serial Studio connects, sends one request, and then stays quiet until *you* send something. This is the mode for a command/response API driven from the console, an [action widget](Actions.md), or an output widget: each send issues one request and its response comes back as a frame.
 
-Only one request is ever in flight. If a response has not arrived by the time the next interval elapses, that tick is skipped rather than queued, because a backlog of requests behind a slow endpoint reports data older than the dashboard already displayed. A request that takes longer than 30 seconds is aborted. Skipped ticks are counted and readable through the API.
+Only one request is ever in flight. If a response hasn't arrived by the time the next interval elapses, that tick is skipped rather than queued, because a backlog of requests behind a slow endpoint reports data older than the dashboard already displayed. A request that takes longer than 30 seconds is aborted. Skipped ticks are counted and readable through the API.
 
 ### HTTP failed polls
 
-In the **HTTP** socket type, a failed poll does **not** disconnect. A transport error, a TLS failure, or any non-2xx status leaves the link up and the timer running; the first failure of a run is written to the console, the rest are counted silently, and a recovery is announced once. A 503 during a deploy should not end a recording that has been running for an hour.
+In the **HTTP** socket type, a failed poll does **not** disconnect. A transport error, a TLS failure, or any non-2xx status leaves the link up and the timer running; the first failure of a run is written to the console, the rest are counted silently, and a recovery is announced once. A 503 during a deploy shouldn't end a recording that has been running for an hour.
 
 The connect attempt is stricter. Clicking **Connect** issues the configured request once and that request *is* the verdict, so an unreachable host or a 404 is caught immediately instead of surfacing quietly at the first poll. Its response body is published like any other, giving you an initial reading straight away.
 
@@ -181,7 +181,7 @@ X-Api-Key: 4f9a2c...
 Accept: application/json
 ```
 
-Serial Studio sends `Content-Type: application/octet-stream` unless you supply a `Content-Type` header yourself, in which case yours wins. Redirects are followed for `GET` only: replaying a request body against a redirect target would be a second side effect you did not ask for.
+Serial Studio sends `Content-Type: application/octet-stream` unless you supply a `Content-Type` header yourself, in which case yours wins. Redirects are followed for `GET` only: replaying a request body against a redirect target would be a second side effect you didn't ask for.
 
 ## TLS
 

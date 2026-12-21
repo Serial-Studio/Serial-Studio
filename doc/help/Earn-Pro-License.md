@@ -6,7 +6,7 @@ To try Pro first, install the official build and click **Start Trial** in the we
 
 ## What you get
 
-A contribution earns a time-limited Pro license key, not a perpetual one. The maintainer picks the duration within the range in the table below, based on the size, quality and reach of the work. Contributions must be your own work and checkable by the maintainer: send links, files, screenshots or a pull request. Durations are not guaranteed; the maintainer confirms yours in the Discussion reply.
+A contribution earns a time-limited Pro license key, not a perpetual one. The maintainer picks the duration within the range in the table below, based on the size, quality and reach of the work. Contributions must be your own work and checkable by the maintainer: send links, files, screenshots or a pull request. Durations aren't guaranteed. The maintainer confirms yours in the Discussion reply.
 
 | Contribution type              | Examples                                                                   | Typical duration |
 |--------------------------------|----------------------------------------------------------------------------|------------------|

@@ -20,7 +20,7 @@ BLINK 17
 SP 42 18
 ```
 
-Every frame the device sends ends in the reply to the latest command: the token it saw, a result code and a short message. The device repeats the reply in every frame until the next command arrives.
+Every frame the device sends ends in the reply to the latest command (the token it saw, a result code and a short message), and it keeps repeating that reply in every frame until the next command arrives.
 
 ```
 42,18,0,OK
@@ -37,7 +37,7 @@ The three reply fields are hidden datasets in the Device group. Both controls na
 
 ## The two limits of the setpoint
 
-The Setpoint field refuses a value outside 0 to 100 before anything is sent; that limit belongs to the control. The sketch refuses a value above 80 with code 2 and the message `above limit`; that limit belongs to the device. Typing 90 therefore sends the command and shows "refused: above limit".
+The first limit belongs to the control: the Setpoint field refuses a value outside 0 to 100 before anything is sent. The second belongs to the device. The sketch refuses a value above 80 with code 2 and the message `above limit`, so when you type 90 the command is sent and the control shows "refused: above limit".
 
 ## Running it
 

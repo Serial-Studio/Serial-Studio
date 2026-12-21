@@ -7,7 +7,7 @@ Process I/O is a Pro feature. Without an active license or trial the driver is u
 In the Setup pane, choose the Process I/O driver, then set **Mode**:
 
 - **Launch Process** (Launch mode). Serial Studio starts a program and reads what it prints to standard output (stdout), the same stream `Serial.println` feeds on an Arduino. A shell script or a Python program works.
-- **Named Pipe** (Named pipe mode). A named pipe is a file-like channel that one program writes into and another reads from. Serial Studio reads from it and creates it when it does not exist. The producer is whatever process opens the same path for writing.
+- **Named Pipe** (Named pipe mode). A named pipe is a file-like channel that one program writes into and another reads from. Serial Studio reads from it and creates it when it doesn't exist. The producer is whatever process opens the same path for writing.
 
 ## Example: piping a Python data generator
 
@@ -31,7 +31,7 @@ Two lines, a sine and a cosine, start plotting. If the plot stays flat, the scri
 
 ## How Process I/O works
 
-Serial Studio treats whatever the program writes to stdout as incoming bytes. Data you send from the console goes to the program's standard input (stdin). In Launch mode, stderr is shown in the console only and is never parsed as frames, so a program that logs diagnostics to stderr does not corrupt your data.
+Serial Studio treats whatever the program writes to stdout as incoming bytes. Data you send from the console goes to the program's standard input (stdin). In Launch mode, stderr is shown in the console only and is never parsed as frames, so a program that logs diagnostics to stderr doesn't corrupt your data.
 
 ```mermaid
 flowchart LR
@@ -46,7 +46,7 @@ flowchart LR
     end
 ```
 
-Use Launch mode when a fresh process should start with each connection. Use Named pipe mode when the producer is already running. Serial Studio timestamps each chunk when it reads it, so a slow producer does not distort the time axis; see [Threading and Timing Guarantees](Threading-and-Timing.md).
+Use Launch mode when a fresh process should start with each connection, and Named pipe mode when the producer is already running. Serial Studio timestamps each chunk when it reads it, so a slow producer doesn't distort the time axis; see [Threading and Timing Guarantees](Threading-and-Timing.md).
 
 ### Launch mode configuration
 
@@ -81,13 +81,13 @@ In the Setup pane, with the Process I/O driver selected, set **Mode** to **Named
 
 Named pipe mode is read-only; the write path (console send) only exists in Launch mode.
 
-For Linux/macOS, if the path does not already exist Serial Studio creates the FIFO for you (with `0600` permissions) when you connect. If the path exists but is not a FIFO, the connection fails with a **Pipe Error** dialog. You can also create the FIFO yourself beforehand:
+On Linux/macOS, if the path doesn't already exist, Serial Studio creates the FIFO for you (with `0600` permissions) when you connect. If the path exists but is not a FIFO, the connection fails with a **Pipe Error** dialog. You can also create the FIFO yourself beforehand:
 
 ```sh
 mkfifo /tmp/serialstudio_in
 ```
 
-For Windows, name the pipe with the standard prefix: `\\.\pipe\serialstudio_in`. A Unix-style path makes pipe creation fail with a **Pipe Error** dialog. On Windows the pipe accepts one writer, and on Linux/macOS several writers can share one FIFO, but only Serial Studio should read it because a second reader steals bytes. On Windows Serial Studio acts as the pipe server and always creates the named pipe (byte mode, inbound only), then waits for a writer to connect. The connection stays in the connecting state until a writer opens the pipe. On Linux/macOS it reports connected as soon as the FIFO is open for reading.
+On Windows, name the pipe with the standard prefix: `\\.\pipe\serialstudio_in`. A Unix-style path makes pipe creation fail with a **Pipe Error** dialog. On Windows the pipe accepts one writer, and on Linux/macOS several writers can share one FIFO, but only Serial Studio should read it because a second reader steals bytes. On Windows Serial Studio acts as the pipe server and always creates the named pipe (byte mode, inbound only), then waits for a writer to connect. The connection stays in the connecting state until a writer opens the pipe. On Linux/macOS it reports connected as soon as the FIFO is open for reading.
 
 In Named Pipe mode, **Pick Running Process…** lists running processes and fills **Pipe Path** with `/tmp/ss-<name>.fifo` (Windows: `\\.\pipe\ss-<name>`), where `<name>` is the process name lowercased with characters other than letters, digits, `_` and `-` replaced by `_`. The producer still has to open that path itself.
 
@@ -111,7 +111,7 @@ Transport details are in the [API Reference](API-Reference.md); command safety t
 
 ## Common pitfalls
 
-- **Nothing plots and the child is running.** The child is buffering its own output. Most runtimes (C stdio, Python `print`) block-buffer stdout when it is a pipe instead of a terminal, so nothing arrives until the buffer fills. Force a flush after each line: in Python use `print(..., flush=True)`; in C use `fflush(stdout)`; for programs you cannot modify, `stdbuf -oL my_program` (Linux coreutils) forces line-buffered output.
+- **Nothing plots and the child is running.** The child is buffering its own output. Most runtimes (C stdio, Python `print`) block-buffer stdout when it is a pipe instead of a terminal, so nothing arrives until the buffer fills. Force a flush after each line: in Python use `print(..., flush=True)`; in C use `fflush(stdout)`; for programs you can't modify, `stdbuf -oL my_program` (Linux coreutils) forces line-buffered output.
 - **"Waiting for permission to launch" or "was denied for this project".** The [launch consent](#launch-consent) prompt is open, or it was answered no. Answer the prompt (a yes retries the connect), or reopen the project to be asked again after a no.
 - **"Failed to start process" or `Executable "X" not found in PATH.`** The name did not resolve. Give the full path to the executable.
 - **Child process exits immediately.** Serial Studio drains any remaining output, shows a dialog titled `Process "<name>" stopped`, with the exit code, and disconnects. Run the child from a normal terminal first to confirm it starts.

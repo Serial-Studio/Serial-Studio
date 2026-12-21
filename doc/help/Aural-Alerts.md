@@ -1,20 +1,20 @@
 # Aural Alerts
 
-A temperature crosses 80 while you are looking at another window. With **Enable Sounds** on, Serial Studio plays a tone every 5 seconds until you press **Ctrl+Shift+A**.
+Say a temperature crosses 80 while you're looking at another window. If **Enable Sounds** is on, Serial Studio plays a tone every 5 seconds and keeps going until you press **Ctrl+Shift+A**.
 
 To hear that alarm:
 
-1. Turn on **Preferences > Sounds > Enable Sounds**. It is off by default, so nothing plays until you do.
-2. In the Project Editor, select a temperature dataset, click **Alarm Bands** in the ribbon and add a Critical band above 80 (see [Alarm bands](Widget-Reference.md#alarm-bands)). Show the dataset in a Bar, Gauge or Meter widget. Other eligible widgets are listed in [If an alarm stays silent](#if-an-alarm-stays-silent).
+1. Turn on **Preferences > Sounds > Enable Sounds**. It's off by default, and nothing plays until you switch it on.
+2. In the Project Editor, select a temperature dataset, click **Alarm Bands** in the ribbon and add a Critical band above 80 (see [Alarm bands](Widget-Reference.md#alarm-bands)). Then show the dataset in a Bar, Gauge or Meter widget; [If an alarm stays silent](#if-an-alarm-stays-silent) lists the other eligible widgets.
 3. Drive the value past 80. The Warning tone plays every 5 s until you acknowledge it.
 
-To check the volume and output device first, press **Test** in **Preferences > Sounds**. Test creates no alarm point, so it does not prove a band works; only a value crossing the band does.
+If you want to check the volume and output device first, press **Test** in **Preferences > Sounds**. Test creates no alarm point, though, so it doesn't prove a band works. Only a value crossing the band does that.
 
 Sounds for alarm bands need no Pro license. Notifications posted from scripts or the API are a Pro feature, so their alarm points need Pro or an active trial (see [Notifications](Notifications.md) and [Pro vs Free](Pro-vs-Free.md)).
 
 ## Priorities
 
-A dataset that crosses into a Warning or Critical band, or a Warning or Critical notification, becomes an **alarm point**: one entry in the alarm list. Bands are named Info, OK, Warning and Critical. Sounds are named by priority, which is one step lower: a Critical band raises a Warning priority point, and a Warning band raises a Caution priority point.
+A dataset that crosses into a Warning or Critical band, or a Warning or Critical notification, becomes an **alarm point**: one entry in the alarm list. Bands are named Info, OK, Warning and Critical, but sounds are named by priority, and the priority sits one step lower than the band. So a Critical band raises a Warning priority point, and a Warning band raises a Caution priority point.
 
 | Priority | Fed by | Bundled sound | Repeats |
 |----------|--------|---------------|---------|
@@ -33,7 +33,7 @@ A band raises an alarm point only when all of these hold:
 
 See [Alarm bands](Widget-Reference.md#alarm-bands) for the dataset settings.
 
-An **Alarm Deadband** on the dataset (default 0, in the dataset's units) holds the active band until the value has left it by that margin, so a reading hovering on a threshold raises one point rather than one per frame. A step into a more severe band is never held back.
+An **Alarm Deadband** on the dataset (default 0, in the dataset's units) holds the active band until the value has left it by that margin, so a reading that hovers on a threshold raises one point instead of one per frame. A step into a more severe band is never held back.
 
 Info and OK alarm bands never alert. The `Problems` and `System` notification channels never raise alarm points.
 
@@ -41,7 +41,7 @@ Info and OK alarm bands never alert. The `Problems` and `System` notification ch
 
 The sequences are the ISA-18.1 annunciator sequences, and the priority names and tone patterns are modelled on IEC 60601-1-8. Serial Studio is not certified to either standard.
 
-The default, **A-4**, suits most projects: a point appears when the value enters a band, sounds until you acknowledge it, and disappears when the value leaves. Read on only if you need alarms to wait for a manual Reset. The sequence is set in **Preferences > Sounds > Sequence (ISA-18.1)**, and a project may override it.
+Most projects can stay on the default, **A-4**. With it, a point appears when the value enters a band, sounds until you acknowledge it, and disappears when the value leaves. Read on only if you need alarms to wait for a manual Reset. You set the sequence in **Preferences > Sounds > Sequence (ISA-18.1)**, and a project may override it.
 
 An alarm point is one dataset's alarm-band state, or one notification identified by its channel and title. Each point is in one of four states:
 
@@ -52,7 +52,7 @@ An alarm point is one dataset's alarm-band state, or one notification identified
 | **Acknowledged** | Active, steady. | Steady | Silent |
 | **Return-to-normal** | The condition cleared but the point waits for Reset. | Steady | Silent, or ringback in sequence R |
 
-The point table holds at most 512 points; a new point raised past that limit is not added.
+The point table holds at most 512 points. A new point raised past that limit isn't added.
 
 A sequence has a letter (A, M or R: what happens after Acknowledge) and an optional **-4** suffix (no lock-in: what happens if the condition clears before Acknowledge). The letter decides what happens when a condition returns to normal after Acknowledge:
 
@@ -77,9 +77,9 @@ A project overrides the app preference in **Project Editor > Project Summary > S
 
 ## The master annunciator
 
-The bell at the right end of the dashboard taskbar tray is the master annunciator. Clicking the bell opens the alarm panel: the active points, newest first (click one to jump to its widget), and the Acknowledge, Silence, Reset, Clear, Test and Mute actions. Right-clicking the bell acknowledges.
+The master annunciator is the bell at the right end of the dashboard taskbar tray. Click it to open the alarm panel, which lists the active points newest first (click one to jump to its widget) and has the Acknowledge, Silence, Reset, Clear, Test and Mute actions. A right-click on the bell acknowledges.
 
-While any point is active the icon takes the colour of the highest active priority and shows the number of unacknowledged points. It flashes fast while anything is unacknowledged and slowly while a ringback is pending. With **Preferences > Startup > Reduce Motion** on, it holds a steady colour instead.
+While any point is active the icon takes the colour of the highest active priority and shows the number of unacknowledged points. It flashes fast while anything is unacknowledged and slowly while a ringback is pending. Turn on **Preferences > Startup > Reduce Motion** and it holds a steady colour instead.
 
 | Action | What it does | Shortcut |
 |--------|--------------|----------|
@@ -90,11 +90,11 @@ While any point is active the icon takes the colour of the highest active priori
 | Test | Plays Advisory, Caution, Warning and Ringback in turn and walks the annunciator through each priority. No point is created. | Ctrl+Shift+T |
 | Mute | Silences every alarm and event sound without touching the point table. Persists across restarts and shows on the bell. Toggled from the alarm panel or with the shortcut; it is not in Preferences, and it is separate from **Enable Sounds**. | Ctrl+Shift+U |
 
-At most one alarm sound plays at a time: the highest priority among unsilenced alerting points. When that priority is fully acknowledged or silenced, the next lower alerting priority takes over. Ringback plays only when nothing is in Alert.
+At most one alarm sound plays at a time, and it's the one for the highest priority among unsilenced alerting points. Once that priority is fully acknowledged or silenced, the next lower alerting priority takes over. Ringback plays only when nothing is in Alert.
 
-Disconnecting on purpose returns every point to Normal without ringback, and the Disconnected event sound plays instead.
+If you disconnect on purpose, every point returns to Normal without ringback and the Disconnected event sound plays instead.
 
-An **unrequested** link drop stops the audible for the outage but holds the point table. Acknowledged points stay acknowledged. When the link recovers, a dataset still in the same alarm band picks its point back up: an unacknowledged one resumes sounding, an acknowledged one stays quiet. Unacknowledged notification points are dropped at the loss, since the script that raised them cannot clear them across the outage.
+An **unrequested** link drop is treated differently: the audible stops for the outage, but the point table is held and acknowledged points stay acknowledged. When the link recovers, a dataset still in the same alarm band picks its point back up: an unacknowledged one resumes sounding, an acknowledged one stays quiet. Unacknowledged notification points are dropped at the loss, because the script that raised them can't clear them across the outage.
 
 Opening a project or starting the application never sounds.
 
@@ -112,7 +112,7 @@ Opening a project or starting the application never sounds.
 
 ### Missing output device
 
-If the selected output device disappears, sounds continue on the system default, the Problem Center reports the lost device, and output returns to it when it comes back.
+If the selected output device disappears, sounds carry on through the system default and the Problem Center reports the lost device. Output returns to the selected device when it comes back.
 
 ### Silent alarms hint
 
@@ -126,7 +126,7 @@ Each alarm signal (Warning, Caution, Advisory, Ringback) has a row with its WAV 
 
 **Reset to Bundled Sounds** discards every saved sound preference (files, intervals, volume, switches) and returns the output device to the system default.
 
-Any PCM WAV file works: 8, 16, 24 or 32-bit integer or 32-bit float, mono or stereo, 8 kHz to 96 kHz, at most 10 s. A file that fails to decode is refused with the reason and the slot keeps its previous value. Every configured sound is decoded when it is picked or when the application starts.
+Any PCM WAV file works: 8, 16, 24 or 32-bit integer or 32-bit float, mono or stereo, 8 kHz to 96 kHz, at most 10 s. If a file fails to decode, it's refused with the reason and the slot keeps its previous value. Every configured sound is decoded when you pick it or when the application starts.
 
 ### Event sounds
 
@@ -138,8 +138,8 @@ Event sounds play on their own lane, are lowered by 12 dB while an alarm sounds,
 
 Two overrides travel with the project file:
 
-- **Per alarm band.** In the Project Editor, select the dataset and click **Alarm Bands**; the editor has a **Sound** column: pick a WAV to play instead of the priority default when the value enters that band. In the project file this is the band's `sound` key (see [Alarm bands](Widget-Reference.md#alarm-bands)).
-- **Per notification channel.** **Project Summary > Settings > Channel Sounds** maps a channel name to up to three files, one per priority. Stored under the project's `sounds` object together with the sequence override:
+- **Per alarm band.** In the Project Editor, select the dataset and click **Alarm Bands**. The editor has a **Sound** column where you pick a WAV to play instead of the priority default when the value enters that band. In the project file this is the band's `sound` key (see [Alarm bands](Widget-Reference.md#alarm-bands)).
+- **Per notification channel.** **Project Summary > Settings > Channel Sounds** maps a channel name to up to three files, one per priority. The mapping is stored under the project's `sounds` object together with the sequence override:
 
 ```json
 "sounds": {
@@ -150,7 +150,7 @@ Two overrides travel with the project file:
 }
 ```
 
-A relative path resolves against the project file's folder, so a project folder can be shared with its sounds. A file that no longer exists falls back to the bundled sound and raises a Problem Center warning naming the path.
+Relative paths resolve against the project file's folder, so you can share a project folder with its sounds inside. When a file no longer exists, the bundled sound plays in its place and a Problem Center warning names the path.
 
 ## API
 

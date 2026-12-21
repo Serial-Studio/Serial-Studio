@@ -10,7 +10,7 @@ This example configures Serial Studio's EtherNet/IP client against an Allen-Brad
 controller: four tags, two scopes, and the dashboard the tag list generates. It is the one example
 in this folder that ships **no simulator**.
 
-That is a limit of the protocol, not an omission. EtherNet/IP is not small: reading a single tag means an encapsulation
+The reason is the protocol. EtherNet/IP is not small: reading a single tag means an encapsulation
 session, a forward-open on an unconnected message manager, a CIP path through the backplane, and
 the vendor's symbolic-segment tag addressing on top. A hundred-line Python stub could accept a
 socket and answer plausible-looking bytes, but it would exercise none of the parts that go wrong in

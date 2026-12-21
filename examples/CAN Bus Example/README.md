@@ -4,7 +4,7 @@
 
 **Prerequisites:** Serial Studio Pro, Python 3 for the ECU simulator, and the widget-extension example installed first.
 
-This example shows how to use CAN bus with Serial Studio. It includes a car simulator that sends realistic vehicle data.
+This example connects Serial Studio to a CAN bus. It includes a car simulator that sends realistic vehicle data.
 
 > CAN Bus support needs a Serial Studio Pro license. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -29,13 +29,11 @@ python3 ecu_simulator.py --virtual
 ```
 
 ### 3. See Live CAN Data
-You will see CAN messages in Serial Studio's Console view (shown automatically until a frame is parsed, or toggle it from the Tools menu).
-
-Switch Console to **Hexadecimal** mode to see the raw data.
+CAN messages show up in Serial Studio's Console view (shown automatically until a frame is parsed, or toggle it from the Tools menu). To see the raw data, switch Console to **Hexadecimal** mode.
 
 ## Importing the DBC File
 
-To create a dashboard with gauges, plots, and organized data:
+Import the DBC file when you want a dashboard with gauges, plots, and organized data:
 
 ### Step 1: Connect to CAN Bus
 Make sure Serial Studio is connected (Virtual CAN or hardware).
@@ -47,11 +45,7 @@ Make sure Serial Studio is connected (Virtual CAN or hardware).
 4. Click **Open**
 
 ### Step 3: Review the Preview
-A window appears showing:
-- All CAN messages from the DBC file
-- Message IDs (0x100, 0x101, etc.)
-- How many signals each message has
-- Total number of signals
+A window appears that lists all the CAN messages from the DBC file with their message IDs (0x100, 0x101, etc.) and how many signals each message has. It also gives the total number of signals.
 
 Look at the summary, then click **Create Project**.
 
@@ -76,11 +70,7 @@ Look at the summary, then click **Create Project**.
    - And many more widgets for all signals
 
 ### Step 6: Customize (Optional)
-Reopen the project editor to:
-- Rearrange widget layout
-- Change widget types
-- Adjust min/max ranges
-- Modify titles and units
+Reopen the project editor if you want to rearrange the widget layout, change widget types, adjust min/max ranges, or modify titles and units.
 
 ## What's in This Example
 
@@ -125,7 +115,7 @@ The ECU simulator sends realistic automotive data:
 
 ### Virtual CAN (Recommended for Testing)
 
-**Works on macOS/Windows/Linux without hardware!**
+Virtual CAN works on macOS/Windows/Linux without hardware.
 
 ```bash
 # Simple - just run it
@@ -197,10 +187,10 @@ python ecu_simulator.py -i pcan -c PCAN_USBBUS1
 
 ### macOS
 
-1. **Buy CAN Hardware**: PEAK PCAN-USB adapter (~$150-200)
-2. **Install Drivers**: [PEAK macOS Drivers](https://www.mac-can.com/)
-3. **Restart** your Mac
-4. **Verify**: Check that Serial Studio detects the interface
+1. Buy the CAN hardware: a PEAK PCAN-USB adapter (~$150-200)
+2. Install the [PEAK macOS Drivers](https://www.mac-can.com/)
+3. Restart your Mac
+4. Check that Serial Studio detects the interface
 
 ### Linux
 
@@ -220,24 +210,22 @@ sudo ip link set up can0
 
 ### Windows
 
-1. **Install CAN Hardware Drivers**:
+1. Install the drivers for your CAN hardware:
    - [PEAK PCAN](https://www.peak-system.com/Drivers.523.0.html?&L=1)
    - [Vector CAN](https://www.vector.com/us/en/products/products-a-z/libraries-drivers/)
    - [SysTec CAN](https://www.systec-electronic.com/en/company/support/driver)
 
-2. **Connect Hardware** and verify in Device Manager
+2. Connect the hardware and verify it in Device Manager
 
-3. **Launch Serial Studio** and check driver dropdown
+3. Launch Serial Studio and check the driver dropdown
 
 ## Troubleshooting
 
 ### "No CAN Drivers Found"
 
-**Virtual CAN**: Should always be available. If not, Qt installation may be incomplete.
+Virtual CAN should always be available. If it isn't, the Qt installation may be incomplete.
 
-**Physical Hardware**:
-- **macOS/Windows**: Install CAN hardware drivers first
-- **Linux**: Load kernel modules: `sudo modprobe vcan` or `sudo modprobe can`
+For physical hardware: on macOS/Windows, install the CAN hardware drivers first. On Linux, load the kernel modules: `sudo modprobe vcan` or `sudo modprobe can`.
 
 ### Python Simulator Won't Connect
 
@@ -260,16 +248,14 @@ python3 -c "import can; print(can.detect_available_configs())"
 
 ### No Data in Serial Studio
 
-1. **Check Console**: open the Console view (shown automatically, or toggle it from the Tools menu), switch to **Hexadecimal** mode
-2. **Verify Connection**: Status bar should show "Connected"
-3. **Check Bitrate**: Must match on both sides (500000)
-4. **Verify Interface**: Both must use same interface name
+1. Open the Console view (shown automatically, or toggle it from the Tools menu) and switch to **Hexadecimal** mode
+2. Look at the status bar, which should show "Connected"
+3. Compare the bitrate: it must match on both sides (500000)
+4. Make sure both sides use the same interface name
 
 ### Data Shows as Dots/Garbage
 
-The raw CAN frames are binary data. To see meaningful information:
-1. **Import the DBC file** (see "Importing the DBC File" section above)
-2. Or switch Console to **Hexadecimal** mode to see raw hex values
+The raw CAN frames are binary data. To see meaningful information, import the DBC file (see "Importing the DBC File" section above). If you only want the raw hex values, switch Console to **Hexadecimal** mode instead.
 
 ## Advanced Customization
 
@@ -311,7 +297,7 @@ cansend vcan0 100#1122334455    # Send test frame
 **Serial Studio Console**:
 - Open the Console view (shown automatically, or toggle it from the Tools menu)
 - Set Display Mode to **Hexadecimal**
-- All CAN frames shown in format: `[ID_H ID_L DLC DATA...]`
+- Every CAN frame is shown in the format `[ID_H ID_L DLC DATA...]`
 
 ## See Also
 

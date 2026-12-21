@@ -10,24 +10,25 @@ serial-studio -p MyProject.ssproj --uart /dev/ttyUSB0
 serial-studio --headless --api-server -p plant.ssproj --exit-after 60
 ```
 
-The first plots whatever `Serial.println` prints. The second opens a project and points its
-device at a serial port, replacing the port the project names. The third runs with no window,
+The first line plots whatever `Serial.println` prints. The second opens a project and points its
+device at a serial port, replacing the port the project names. The third runs with no window and
 with the [API Server](API-Reference.md) on (it lets other programs read and control the running
-app over TCP), and quits after a minute. Pass `--help` to print the options your build accepts.
+app over TCP), then quits after a minute. To see which options your build accepts, pass `--help`.
 
 `--quick-plot` expects lines of comma-separated numbers, such as `Serial.println("12,3.5,7")`.
 `--baud` defaults to 9600 and must equal the value in your sketch's `Serial.begin()`. For a first
 run you need only the [Devices](#devices) options and `-p` or `-q`.
 
-Sections marked **(Pro)** or **(commercial builds)** exist only in commercial builds; a build
+Sections marked **(Pro)** or **(commercial builds)** exist only in commercial builds, and a build
 compiled from source rejects those options as unknown. Every other section works in every build.
 The official build needs a license or the 14-day trial, which starts from the welcome dialog at
 first launch; without either it does not connect to a device. See [Pro vs Free](Pro-vs-Free.md).
 
 ## General
 
-Options apply to the current run only and are not written to your saved settings. Two exceptions:
-`--api-token` stores the API token on this machine, and `--reset` deletes the saved settings.
+Options apply to the current run only and are not written to your saved settings. There are two
+exceptions: `--api-token` stores the API token on this machine, and `--reset` deletes the saved
+settings.
 
 | Option | Argument | Description |
 |--------|----------|-------------|
@@ -47,8 +48,9 @@ Options apply to the current run only and are not written to your saved settings
 
 ### Launch defines
 
-`--define KEY=VALUE` hands a value to the project's scripts without editing the project file. A
-launcher uses it for facts that belong to one run, such as which unit is on the test stand:
+`--define KEY=VALUE` hands a value to the project's scripts without editing the project file.
+It's meant for facts that belong to one run, such as which unit is on the test stand, which a
+launcher can pass like this:
 
 ```
 serial-studio --project cell.ssproj --define engine=2 --define "note=two words"
@@ -61,24 +63,25 @@ serial-studio --project cell.ssproj --define engine=2 --define "note=two words"
 - A define with no `=`, an invalid key or a value that is too long stops the launch: Serial
   Studio prints one line to standard error and exits with a non-zero code.
 
-Defines exist only in memory, for as long as the process runs. They are not saved to the
-project file or to your settings, so the next launch sees only what its own command line gives.
+Defines exist only in memory, for as long as the process runs. Nothing is saved to the project
+file or to your settings, so the next launch sees only what its own command line gives.
 
-A script reads a value with `system.getDefine`, which always answers with text:
+A script reads a value with `system.getDefine`. The answer is always text:
 
 ```javascript
 var r = system.getDefine("engine");
 var engine = r.ok && r.result.defined ? parseInt(r.result.value, 10) : -1;
 ```
 
-`system.listDefines` returns all of them. Both commands are also open to API clients, so do not
-pass passwords or tokens as defines. See [API Reference](API-Reference.md#system-commands-6).
+To get all of them at once, call `system.listDefines`. Both commands are also open to API
+clients, so do not pass passwords or tokens as defines. See
+[API Reference](API-Reference.md#system-commands-6).
 
 ## API Server
 
-The API Server is off by default. `--api-server` turns it on at startup, and the gRPC server
-(port 8888) starts with it; see [API Reference](API-Reference.md) and [gRPC Server](gRPC-Server.md).
-Without `--api-external` it accepts connections from this machine only.
+The API Server is off by default. Pass `--api-server` to turn it on at startup; the gRPC server
+(port 8888) starts with it (see [API Reference](API-Reference.md) and [gRPC Server](gRPC-Server.md)).
+Unless you also pass `--api-external`, it accepts connections from this machine only.
 
 | Option | Argument | Description |
 |--------|----------|-------------|
@@ -90,8 +93,8 @@ Without `--api-external` it accepts connections from this machine only.
 
 ## Devices
 
-These options choose the device at launch and connect to it right away, so they pair with
-`-p` or `-q`. Pick one bus per run, across all the bus sections on this page. Commercial builds add
+These options choose the device at launch and connect to it right away, which is why you pair
+them with `-p` or `-q`. Pick one bus per run, across all the bus sections on this page. Commercial builds add
 [Modbus](#modbus-pro), [CAN Bus](#can-bus-pro), [OPC UA](#opc-ua-pro), [Siemens S7](#siemens-s7-pro),
 [EtherNet/IP](#ethernetip-pro) and [IEC 60870-5-104](#iec-60870-5-104-pro).
 
@@ -125,25 +128,27 @@ serial-studio --benchmark-hotpath --min-fps 256000 --benchmark-output report.txt
 | `--benchmark-output` | `file` | File the benchmark report is written to (default: stdout only, no file). |
 | `--benchmark-channels` | `count` | Numeric channels in the synthetic benchmark project (default 8, max 4096). |
 
-- Any of `--min-fps`, `--benchmark-frames`, `--benchmark-seconds` or `--benchmark-channels` also
-  starts the benchmark; `--benchmark-hotpath` alone uses the defaults in the table.
-- At a width other than 8 channels, the throughput targets are printed for reference and cannot
-  fail the run, because they were calibrated at 8.
+- Any of `--min-fps`, `--benchmark-frames`,
+  `--benchmark-seconds` or `--benchmark-channels` also starts the benchmark. `--benchmark-hotpath`
+  alone uses the defaults in the table.
+- The throughput targets were calibrated at 8 channels. At any other width they are printed for
+  reference and cannot fail the run.
 - The process exits with a non-zero code when the run fails, so CI can gate on it.
 - A non-numeric or out-of-range value falls back to the default without an error. A
   `--benchmark-channels` above 4096 is clamped to 4096.
 
-The benchmark uses a synthetic project, so no device is needed. For the interactive version with a
-per-phase results table, use **About > Benchmark**; see the [Benchmark Dialog](Benchmark.md).
+The benchmark uses a synthetic project, so you don't need a device. There is also an interactive
+version with a per-phase results table under **About > Benchmark**; see the
+[Benchmark Dialog](Benchmark.md).
 
 ## Operator Runtime & Export (Pro)
 
-Operator mode is a locked-down session for people who run a dashboard without editing it; see
-[Operator Deployments](Operator-Deployments.md).
+Operator mode is a locked-down session for people who run a dashboard without editing it. The
+full description is in [Operator Deployments](Operator-Deployments.md).
 
 `--csv-export`, `--mdf-export`, `--session-export`, `--session-db` and `--console-export` work with
-or without `--runtime`. `--actions-panel`, `--file-transmission`, `--taskbar-mode`, `--taskbar-buttons` and
-`--no-taskbar-search` affect only `--runtime`.
+or without `--runtime`. Five others affect only `--runtime`: `--actions-panel`,
+`--file-transmission`, `--taskbar-mode`, `--taskbar-buttons` and `--no-taskbar-search`.
 
 | Option | Argument | Description |
 |--------|----------|-------------|
@@ -169,18 +174,18 @@ or without `--runtime`. `--actions-panel`, `--file-transmission`, `--taskbar-mod
 
 ### Kiosk control channel
 
-`--kiosk-control <server-name>` is for a launcher that manages several full-screen programs on one machine. The launcher runs a local server (a `QLocalServer`, which is a Unix domain socket on macOS and Linux and a named pipe on Windows) and Serial Studio connects to it once the main window is shown. If the server is absent or goes away, Serial Studio keeps running and tries again every 2 seconds.
+`--kiosk-control <server-name>` is for a launcher that manages several full-screen programs on one machine. The launcher runs a local server (a `QLocalServer`, which is a Unix domain socket on macOS and Linux and a named pipe on Windows), and Serial Studio connects to it once the main window is shown. If the server is absent or goes away, Serial Studio keeps running and tries again every 2 seconds.
 
-Both directions carry UTF-8 text, one JSON object per line. Unknown keys and unknown commands are ignored. A line longer than 64 KiB closes the connection.
+Both directions carry UTF-8 text, one JSON object per line. Unknown keys and unknown commands are ignored, but a line longer than 64 KiB closes the connection.
 
-Serial Studio sends a greeting after every connect, followed by a state event. It sends another state event whenever the main window changes screen or the application becomes active or inactive:
+After every connect Serial Studio sends a greeting, followed by a state event. Another state event goes out whenever the main window changes screen or the application becomes active or inactive:
 
 ```json
 {"hello": 1, "id": "dashboard", "title": "Serial Studio", "pid": 1234, "screen": "DELL U2723QE", "can": ["raise", "screen", "close"]}
 {"event": "state", "screen": "DELL U2723QE", "active": true}
 ```
 
-`hello` is the protocol version, `title` what the window shows (its active workspace, else the window title) and `screen` the name of the screen the main window is on. A state event carries `title` as well, and one is sent when the window changes workspace, so a launcher can label the window with it.
+`hello` is the protocol version, `title` is what the window shows (its active workspace, else the window title), and `screen` is the name of the screen the main window is on. A state event carries `title` as well, and one is sent when the window changes workspace, so a launcher can label the window with it.
 
 The launcher can send three commands:
 
@@ -190,9 +195,9 @@ The launcher can send three commands:
 | `{"cmd": "screen", "name": "LG HDR 4K", "reserve_left": 64}` | Move the kiosk to the named screen, as `--kiosk-screen` would have placed it. `reserve_left` replaces the `--kiosk-reserve-left` value; leave it out to keep the current one. The kiosk stays confined to one screen for the rest of the run. An unknown name does nothing; a known one is answered with a state event. |
 | `{"cmd": "close"}` | Quit, as when the operator disconnects in runtime mode. Recordings and exports are finalized first. |
 
-Each external dashboard window opens a connection of its own to the same server and greets as `dashboard-1`, `dashboard-2` and so on, with the window's title; the number is the one in the window's title and is kept in the project. On that connection `raise`, `screen` and `close` act on that window alone, and its state events report its own screen and whether it holds the focus. Closing the window drops the connection. A launcher that keeps one entry per `id` therefore lists every dashboard window by itself.
+Each external dashboard window opens a connection of its own to the same server and greets as `dashboard-1`, `dashboard-2` and so on, with the window's title. The number is the one in the window's title and is kept in the project. On that connection `raise`, `screen` and `close` act on that window alone, and its state events report its own screen and whether it holds the focus. Closing the window drops the connection. If your launcher keeps one entry per `id`, it therefore lists every dashboard window by itself.
 
-The reserved width is one value for all kiosk windows of the process, applied on the leftmost screen only. Send the width of the launcher's strip in every `screen` command, also for a window that goes to another screen.
+The reserved width is one value for all kiosk windows of the process, applied on the leftmost screen only. Send the width of the launcher's strip in every `screen` command, including for a window that goes to another screen.
 
 A run started with `--kiosk-screen`, or moved by a `screen` command, does not change the window position a plain `--kiosk` run opens at.
 
@@ -211,9 +216,9 @@ Neither option needs a license to be active first.
 
 ## Session Verification (Pro)
 
-Check that a saved [Historian](Historian.md) session still produces the same data. Both options
-print a JSON verdict, so a deployment can gate on the result without a GUI. Pair either
-with `--headless` for offscreen operation. The same work is available from the API through
+These options check that a saved [Historian](Historian.md) session still produces the same data.
+Both print a JSON verdict, so a deployment can gate on the result without a GUI, and you can pair
+either with `--headless` for offscreen operation. The same work is available from the API through
 `sessions.verify` and `sessions.regress`.
 
 | Option | Argument | Description |

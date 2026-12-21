@@ -14,9 +14,9 @@ The dashboard shows a plot titled `Level` (inside a group titled `DB5`). The dri
 
 ## When to use it instead of OPC UA
 
-Use the [OPC UA driver](Drivers-OPC-UA.md) when the controller ships an OPC UA server. It is typed, browsable, and the server tells you what exists.
+Use the [OPC UA driver](Drivers-OPC-UA.md) when the controller ships an OPC UA server. It's typed and browsable, and the server tells you what exists.
 
-Use S7comm when it does not. That means an S7-300 or S7-400 with no OPC UA option, or a locked-down S7-1200 where the OPC UA licence was never bought. It also suits a commissioning session where you already have the symbol table in TIA Portal and want values in seconds. The trade is that you supply the addresses. Nothing on the wire can tell you whether `DB5.DBD20` is a REAL or four bytes of something else; you are the symbol table.
+Use S7comm when it doesn't. That means an S7-300 or S7-400 with no OPC UA option, or a locked-down S7-1200 where the OPC UA licence was never bought. It also suits a commissioning session where you already have the symbol table in TIA Portal and want values in seconds. The trade is that you supply the addresses. Nothing on the wire can tell you whether `DB5.DBD20` is a REAL or four bytes of something else; you are the symbol table.
 
 ## Addressing
 
@@ -48,11 +48,11 @@ Declared types are `BOOL`, `BYTE`, `WORD`, `DWORD`, `INT`, `DINT`, `REAL` and `S
 
 In the second form, the German letters `E` (Eingang, input) and `A` (Ausgang, output) work as synonyms of `I` and `Q`.
 
-Addresses are validated as you type them: the variable dialog shows the reason an address is refused, and the API returns the same reason instead of adding the variable.
+Addresses are validated as you type them. The variable dialog shows why an address is refused, and the API returns the same reason instead of adding the variable.
 
 ## Configuration
 
-The S7comm driver (Pro) is configured in the Setup panel with **Siemens S7** selected as the bus type. Connecting, sending and reading run on a thread the driver owns, so an unresponsive controller does not freeze the window.
+You configure the S7comm driver (Pro) in the Setup panel with **Siemens S7** selected as the bus type. Connecting, sending and reading run on a thread the driver owns, so an unresponsive controller doesn't freeze the window.
 
 ### Controller-side prerequisites
 
@@ -76,20 +76,20 @@ With **Siemens S7** selected in the Setup panel:
 
 Every poll of the S7comm driver (Pro) reads each variable in list order and compares it with the value the previous poll stored. Only variables whose value changed are sent on to the dashboard; the others keep their last value. If nothing changed, no frame is published.
 
-Variables are read in batches of up to 20 items, further limited by the message length the controller agreed to when the session opened. A hundred addresses therefore cost at least five exchanges rather than a hundred. Each frame carries the time the poll started, so recordings and CSV exports show when the controller was read, not when the frame was drawn.
+Variables are read in batches of up to 20 items, further limited by the message length the controller agreed to when the session opened. So a hundred addresses cost at least five exchanges, not a hundred. Each frame carries the time the poll started, so recordings and CSV exports show when the controller was read, not when the frame was drawn.
 
-A read that the controller refuses (a data block that does not exist, an offset past its end) is counted and named in the status, and the channel keeps its last value; the session stays up, because a bad address is a configuration error, not a dropped link. The link is declared lost only when an exchange fails outright; Serial Studio then disconnects.
+A read that the controller refuses (a data block that does not exist, an offset past its end) is counted and named in the status, and the channel keeps its last value. The session stays up, because a bad address is a configuration error, not a dropped link. The link is declared lost only when an exchange fails outright, and Serial Studio then disconnects.
 
 ### Generated project
 
-**Create Project from Variables** builds the dashboard for you, so you do not write a frame parser. The generated project (titled `Siemens S7 Project`) has:
+**Create Project from Variables** builds the dashboard for you, so you don't write a frame parser. The generated project (titled `Siemens S7 Project`) has:
 
 - One source of type Siemens S7 carrying the host, rack, slot, interval and the variable list, so reopening the project reconnects without retyping the addresses.
 - One group per data block, titled `DB<n>` (`DB5`), plus one group titled `Memory` for the `I`, `Q` and `M` areas. Each group uses the data grid widget.
 - One dataset per variable: the variable's name as the title, plotting enabled for numeric types. Bit variables also appear as LEDs in an extra LED Panel group created after their group.
 - A Built-In frame parser using the **Siemens S7 variables** template. Its schema is regenerated with the project; edit the variable list and generate again rather than editing the schema by hand.
 
-The project opens in the Project Editor for customization. The headless API command `io.s7.generateProject` performs the same generation without a save dialog.
+The project opens in the Project Editor, where you can customize it. The headless API command `io.s7.generateProject` does the same generation without a save dialog.
 
 ### Connection lifecycle
 
@@ -107,7 +107,7 @@ The variable list is locked while a session is open, because the wire layout is 
 
 ## Command line
 
-The S7comm driver (Pro) can be started from the command line:
+You can start the S7comm driver (Pro) from the command line:
 
 ```bash
 SerialStudio --s7 192.168.0.1 --s7-rack 0 --s7-slot 1 \

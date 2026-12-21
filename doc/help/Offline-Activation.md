@@ -8,8 +8,8 @@ here, because registering a trial needs the internet.
 
 Offline activation works only with lifetime and Test Stand licenses. Monthly and
 yearly subscriptions use [online activation](Pro-vs-Free.md#upgrading-from-free-to-pro),
-which tolerates up to 30 days offline. A machine that connects now and then does
-not need this page. The Test Stand tier includes 20 offline device activations.
+which tolerates up to 30 days offline. A machine that connects now and then
+does not need this page. The Test Stand tier includes 20 offline device activations.
 
 > **Warning:** activating an offline device permanently consumes one license
 > seat. An air-gapped machine cannot report a deactivation, so the seat is never
@@ -28,9 +28,9 @@ not need this page. The Test Stand tier includes 20 offline device activations.
 
 ## Steps
 
-Two files cross the gap: a device file goes out, a license file comes back. The
-app and its error messages call the license file a certificate; it is the same
-`.sslic` file.
+Two files cross the gap: a device file goes out, and a license file comes back.
+You will see the app and its error messages call the license file a certificate.
+It is the same `.sslic` file.
 
 | File | Extension | Made by | Contents |
 |------|-----------|---------|----------|
@@ -48,7 +48,7 @@ On the offline machine:
 
 The device file is a small JSON file with the Device ID, the application name
 and version, and the time it was generated. It carries no personal information.
-The Licensing dialog shows the same Device ID.
+You can see the same Device ID in the Licensing dialog.
 
 ### 2. Get the license file
 
@@ -56,8 +56,8 @@ On a computer with internet access:
 
 1. Go to
    [serial-studio.com/offline-activation](https://serial-studio.com/offline-activation).
-   The wizard shows this address too, so you can type it on the other machine;
-   ignore its **Open in Browser** button on the offline machine.
+   The wizard shows this address too, so you can type it on the other machine.
+   Ignore its **Open in Browser** button on the offline machine.
 2. Upload the `.ssmachine` device file.
 3. Enter the email address and license key from your purchase.
 4. Download the `.sslic` license file the site returns.
@@ -76,10 +76,11 @@ Licensing dialog now shows **Serial Studio Pro (Offline)** (the name follows
 your license variant), the Device ID, and **Expires** as a date with the days
 left, for example "(30 days left)".
 
-With the API Server enabled (it is off by default), the `licensing.activateOffline`
-command imports the same file from its `path` parameter. `licensing.getStatus`
-reports `offlineActivated`, `offlineDaysRemaining` and `offlineExpiresAt`. The AI
-Assistant cannot call `licensing.activateOffline`; it is in the Blocked tier.
+If the API Server is enabled (it is off by default), you can import the same file
+with the `licensing.activateOffline` command, which takes it from its `path`
+parameter. `licensing.getStatus` reports `offlineActivated`, `offlineDaysRemaining`
+and `offlineExpiresAt`. The AI Assistant cannot call `licensing.activateOffline`,
+because that command is in the Blocked tier.
 
 ## How the license behaves
 
@@ -107,8 +108,8 @@ an online activation does free its seat.) Copy the Device ID from the Licensing
 dialog before you deactivate, or read it from the `.ssmachine` file (field
 `machineId`).
 
-To restore Pro on the same machine, import the same `.sslic` file again. Keep it
-somewhere safe. If an offline machine is destroyed or decommissioned, email
+To restore Pro on the same machine, import the same `.sslic` file again, so keep
+that file somewhere safe. If an offline machine is destroyed or decommissioned, email
 alex@serial-studio.com with your license key and the Device ID.
 
 ## Troubleshooting

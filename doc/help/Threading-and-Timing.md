@@ -52,7 +52,7 @@ You don't need this section to use Serial Studio; it explains why a slow parser 
 OPC UA (Pro) and IEC-104 (Pro) are not in the table; see [Devices](Devices.md) for where they sit. The built-in gs_usb CAN backend is an exception to its row: it reads on its own thread. In every case the data crosses to the pipeline thread by a queued connection, once per received chunk, not once per frame. One read or socket notification can carry many frames, and splitting it is `FrameReader`'s job on the pipeline thread.
 ### FrameReader and FrameBuilder run on a dedicated pipeline thread
 
-Delimiter scanning, decoding, `parse()`, transforms and staging values into a block all run as plain function calls on that one thread, so none of it pays a cross-thread cost per frame. Only two rates cross a thread boundary on the frame path: the chunk rate coming in from the driver, and the display-tick rate going out to the GUI. A slow transform stalls the pipeline thread, never paint and input handling.
+Delimiter scanning, decoding, `parse()`, transforms and staging values into a block all run as plain function calls on that one thread, so none of it pays a cross-thread cost per frame. On the frame path, two rates cross a thread boundary and no others: the chunk rate coming in from the driver, and the display-tick rate going out to the GUI. A slow transform stalls the pipeline thread, never paint and input handling.
 
 ### Consumers run on worker threads
 
@@ -70,15 +70,15 @@ The pipeline thread flushes a shared, trimmed copy of the current block into eac
 
 ### Dashboard runs on the GUI thread
 
-The dashboard drains finished blocks on each UI refresh tick and renders whatever has accumulated since the last tick. At the 256 kHz benchmark rate and the default 60 Hz tick, one redraw covers about 4,300 frames, delivered as several blocks because each flushes at 64 samples (frame mode) or 4096 (stream mode). Consumers drain their own queues independently of the dashboard.
+The dashboard drains finished blocks on each UI refresh tick and renders whatever has accumulated since the last tick. At the 256 kHz benchmark rate and the default 60 Hz tick, that comes to about 4,300 frames per redraw, and they arrive as several blocks because each block flushes at 64 samples (frame mode) or 4096 (stream mode). Consumers drain their own queues independently of the dashboard.
 
 ## Timestamp ownership
 
-A frame's timestamp is set once, at the driver boundary, and never overwritten. Each chunk is stamped when the driver receives it, and the dashboard, CSV, MDF4, the Historian, MQTT, the API and gRPC all use that stamp.
+A frame's timestamp is set once, at the driver boundary, and never overwritten. Each chunk is stamped when the driver receives it. The dashboard, CSV, MDF4, the Historian, MQTT, the API and gRPC all use that one stamp.
 
-- **One chunk, many frames.** The spacing between frames inside one chunk (`frameStep`) defaults to 1 ns. N frames extracted from one UART or network read therefore carry timestamps within nanoseconds of each other; the driver never measured their real spacing. Only Audio (from the device sample rate) and CAN Bus (from the span of each batched burst) set a real `frameStep`.
+- **One chunk, many frames.** The spacing between frames inside one chunk (`frameStep`) defaults to 1 ns. So N frames extracted from one UART or network read carry timestamps within nanoseconds of each other, and the driver never measured their real spacing. Only Audio (from the device sample rate) and CAN Bus (from the span of each batched burst) set a real `frameStep`.
 - **Audio back-dates.** When miniaudio hands over a buffer of N samples at sample rate `sr`, the first sample carries its true acquisition time rather than the time the OS called the audio callback.
-- **Tie-breaking.** Export workers don't re-stamp. When two frames share a timestamp they add a minimal offset so exported times strictly increase (`monotonicFrameNs`). This is a tie-breaker, not a clock.
+- **Tie-breaking.** Export workers don't re-stamp. When two frames share a timestamp they add a minimal offset so exported times strictly increase (`monotonicFrameNs`). The offset only breaks the tie; it isn't a clock reading.
 
 ## See also
 

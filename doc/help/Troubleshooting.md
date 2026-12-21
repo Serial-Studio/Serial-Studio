@@ -38,7 +38,7 @@ For "unidentified developer", open **System Settings > Privacy & Security** and 
 
 ### Linux: AppImage won't run ("Permission denied")
 
-The downloaded file is not marked executable. Mark it and run it:
+The downloaded file isn't marked executable yet. Mark it and run it:
 
 ```bash
 chmod +x Serial-Studio-*.AppImage
@@ -72,7 +72,7 @@ Run **Connection Diagnostics** first (**Ctrl+K**, then `Connection Diagnostics`)
 
 #### Port not visible in dropdown
 
-In the **Setup Panel**, select **UART/COM** as the connection first; the port list belongs to that driver. If the board is still missing, the operating system does not see it either:
+In the **Setup Panel**, select **UART/COM** as the connection first; the port list belongs to that driver. If the board is still missing, the operating system doesn't see it either:
 
 - **Windows:** open Device Manager (Win+X, then Device Manager) and look under "Ports (COM & LPT)". A yellow warning icon means the driver is missing. Common ones: [CH340/CH341](https://www.wch-ic.com/downloads/CH341SER_EXE.html), [FTDI](https://ftdichip.com/drivers/vcp-drivers/), and [CP210x](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
 - **Linux:** run `ls /dev/tty* | grep -E 'ttyUSB|ttyACM'`. If the port is listed but cannot be opened, see [Serial port permission denied](#linux-serial-port-permission-denied).
@@ -82,7 +82,7 @@ Also try another cable and another USB port. A charge-only cable powers the boar
 
 #### "Failed to open port" error
 
-Another program holds the port until you close it. Close the Arduino IDE Serial Monitor, PuTTY, Screen, Minicom, Tera Term, and any second Serial Studio instance. If nothing else is running, unplug the device, wait a few seconds, plug it back in, and reselect the port. On Linux, check [the permission fix](#linux-serial-port-permission-denied).
+Another program has the port and holds it until you close that program: the Arduino IDE Serial Monitor, PuTTY, Screen, Minicom, Tera Term, or a second Serial Studio instance. Close all of them. If nothing else is running, unplug the device, wait a few seconds, plug it back in, and reselect the port. On Linux, check [the permission fix](#linux-serial-port-permission-denied).
 
 #### Connected but no data appearing
 
@@ -98,7 +98,7 @@ Check these in order:
 
 Data arrives, but the Console shows nonsense instead of readable text. Random accented characters, or a scatter of `?` and diamond symbols, mean the UART clock and the device disagree on bit timing: match **Baud Rate** to the device.
 
-If the text is readable except for the same few characters, wrong in the same places every time (a degree symbol that always shows as two odd characters), the bytes arrive intact and the device sends non-ASCII characters. Changing the baud rate does not help. Run **Hex Display** from **Ctrl+K** to see the raw bytes.
+If the text is readable except for the same few characters, wrong in the same places every time (a degree symbol that always shows as two odd characters), the bytes arrive intact and the device sends non-ASCII characters, so changing the baud rate doesn't help. Run **Hex Display** from **Ctrl+K** to see the raw bytes.
 
 ### Network Socket (TCP/UDP)
 
@@ -131,7 +131,7 @@ Many BLE peripherals stop advertising once a phone or another app connects to th
 
 #### Connected to BLE but no data
 
-Select the **Service**, then the **Characteristic** that carries the telemetry, the one with the Notify property. Serial Studio enables notifications on a characteristic when you select it (it writes the CCCD descriptor), so there is nothing to switch on by hand. A characteristic that is Indicate-only, or has no CCCD, delivers nothing. Serial Studio does not show characteristic properties, so check them in the firmware.
+Select the **Service**, then the **Characteristic** that carries the telemetry, the one with the Notify property. Serial Studio enables notifications on a characteristic when you select it (it writes the CCCD descriptor), so there is nothing to switch on by hand. A characteristic that is Indicate-only, or has no CCCD, delivers nothing. Serial Studio doesn't show characteristic properties, which means you have to check them in the firmware.
 
 ## Dashboard & Visualization Issues
 
@@ -141,7 +141,7 @@ The [Problem Center](Problem-Center.md) lists the project mistakes behind most e
 
 A dataset shows 0 or NaN when its frame index points past the parser's output or at the wrong value. The first value your parser returns feeds the dataset with frame index 1, the second feeds index 2, and so on. [Parser returns the wrong number of values](#parser-returns-the-wrong-number-of-values) shows how to find the mismatch.
 
-If the indices are right, the parser itself is failing: errors appear in the Console, and [Parser function not working](#parser-function-not-working) shows how to log what it receives. Also check that the raw frames in the Console match the format the parser expects.
+If the indices are right, the parser itself is failing. Its errors appear in the Console, and [Parser function not working](#parser-function-not-working) shows how to log what it receives. Also check that the raw frames in the Console match the format the parser expects.
 
 ### Widgets not displaying or showing errors
 
@@ -158,7 +158,7 @@ While connected, the [Problem Center](Problem-Center.md) tells the two failure s
 
 ### Frames not being detected
 
-The Console shows bytes arriving, but the dashboard receives no frames. The delimiters in the project do not match what the device sends.
+The Console shows bytes arriving, but the dashboard receives no frames. That happens when the delimiters in the project don't match what the device sends.
 
 1. Open the Console and look at the bytes. Delimiters are case-sensitive and a stray space counts; the Console's **Hex Display** command (**Ctrl+K**) shows hidden characters.
 2. A plain `Serial.println` ends each line with `\r\n`, and the project's default end delimiter `\n` covers it. A device that ends lines with a bare `\r` needs its end delimiter changed in the Project Editor.
@@ -247,9 +247,9 @@ The source uses the **Binary (Direct)** decoder, which hands `parse()` the frame
 
 1. **Check the function is named `transform`.** It has to be exactly `function transform(value)` (Lua) or `function transform(value) {` (JavaScript). The name is case-sensitive.
 
-2. **Click Apply in the transform editor.** Changes are only saved when you click Apply. Closing the dialog without Apply discards changes.
+2. **Click Apply in the transform editor.** Changes are saved only when you click Apply; if you close the dialog without it, they are discarded.
 
-3. **Test with the built-in Test area.** Enter a raw value in the Input field and click Test. If you see an error, fix the function before applying.
+3. **Test with the built-in Test area.** Enter a raw value in the Input field and click Test. An error there has to be fixed in the function before you apply.
 
 4. **Handle non-numeric datasets.** The transform receives the raw value as a number when it parses as numeric, otherwise as a string. A non-numeric value like "N/A" is passed to `transform()` as a string, not skipped, so make sure your function handles the string case.
 
@@ -284,7 +284,7 @@ Serial Studio's own exports always open, so record a short session and compare y
 
 ### Playback is choppy
 
-The CSV Player replays at the original capture speed; there is no playback-speed control. For very large or high-rate files, split the file into smaller segments or keep only the columns you need.
+The CSV Player replays at the original capture speed, and it has no playback-speed control. For very large or high-rate files, split the file into smaller segments or keep only the columns you need.
 
 ## Pro Feature Issues
 
@@ -328,7 +328,7 @@ This applies to Serial Studio Pro in the official binary. The 14-day trial start
 
 ### High CPU usage
 
-The usual causes are a high data rate, a heavy parser, many widgets, and 3D widgets on a slow CPU. Use fewer plots, replace 3D widgets where a flat one does the job, and keep the parser to simple operations such as `split(",")`. A lower point count on the plots also helps; it is a setting on the Settings dialog's plotting page.
+The usual causes are a high data rate, a heavy parser, many widgets, and 3D widgets on a slow CPU. Use fewer plots, replace 3D widgets where a flat one does the job, and keep the parser to simple operations such as `split(",")`. A lower point count on the plots also helps (the setting is on the Settings dialog's plotting page).
 
 ### Memory usage growing over time
 
@@ -348,9 +348,9 @@ Without the `shift()` cap, `history` grows forever. Long sessions with a long pl
 
 ### Slow frame rate / laggy dashboard
 
-3D Plot is the only widget that renders a real 3D scene; swap it for a Plot or a Gauge where a full 3D view is not needed.
+3D Plot is the only widget that renders a real 3D scene, so swap it for a Plot or a Gauge where you don't need a full 3D view.
 
-The dashboard redraws at 60 Hz by default. **UI Refresh Rate (Hz)** on the Settings dialog's plotting page accepts 1 to 240. A very high data rate still adds CPU load parsing and updating datasets between redraws.
+The dashboard redraws at 60 Hz by default, and **UI Refresh Rate (Hz)** on the Settings dialog's plotting page accepts 1 to 240. A very high data rate still adds CPU load parsing and updating datasets between redraws.
 
 ## Getting More Help
 

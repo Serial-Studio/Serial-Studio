@@ -1,8 +1,8 @@
 # Auto-Generating Projects
 
-If your board prints comma-separated values with `Serial.println`, you do not need this page: Serial Studio plots those without a project file. This page is for devices that sit on a CAN bus, expose Modbus registers (the numbered memory slots a PLC or sensor publishes) or send Protocol Buffers, and that come with a vendor file describing them. A PLC with 80 holding registers is a long afternoon of typing. The CSV the vendor already sent is not.
+If your board prints comma-separated values with `Serial.println`, you don't need this page, because Serial Studio plots those without a project file. It's for devices that sit on a CAN bus, expose Modbus registers (the numbered memory slots a PLC or sensor publishes) or send Protocol Buffers, and that come with a vendor file describing them. Typing in a PLC's 80 holding registers by hand is a long afternoon. Importing the CSV the vendor already sent isn't.
 
-Pick the file, check the preview, click **Create Project**, and Serial Studio writes a `.ssproj` with groups, datasets, dashboard widgets and a working frame parser. Modbus and Protobuf import need no hardware. DBC import needs a CAN interface to be listed, and a virtual backend counts.
+Pick the file, check the preview, click **Create Project**, and Serial Studio writes a `.ssproj` with groups, datasets, dashboard widgets and a working frame parser. You need no hardware for Modbus and Protobuf import. DBC import does need a CAN interface to be listed, though a virtual backend counts.
 
 | Source file | Where | Edition |
 |-------------|-------|---------|
@@ -22,13 +22,13 @@ The DBC, Modbus and Protobuf importers each produce:
 
 Modbus only: the register groups are also pushed into the live Modbus driver, so it polls the right addresses as soon as you connect.
 
-Every importer shows a preview first; click **Create Project** and the `.ssproj` opens in the Project Editor. The OPC UA driver also generates projects, but it writes a Built-In (not Lua) parser; see [Generating from a live server](#generating-from-a-live-server).
+Every importer shows a preview first. When you click **Create Project**, the `.ssproj` opens in the Project Editor. The OPC UA driver generates projects too, but it writes a Built-In (not Lua) parser; see [Generating from a live server](#generating-from-a-live-server).
 
 ## DBC import (CAN Bus)
 
-DBC import is a Pro feature (the CAN Bus driver is Pro). Path: Setup Panel > CAN Bus > **Import DBC File…**. The button appears once the CAN backend lists an interface, so without an adapter you need a virtual one.
+DBC import is a Pro feature (the CAN Bus driver is Pro). Path: Setup Panel > CAN Bus > **Import DBC File…**. The button appears once the CAN backend lists an interface, so if you have no adapter you need a virtual one.
 
-A DBC (CAN Database) file describes every message and signal on a CAN network: message IDs, signal bit positions, byte order, scaling, units and value tables. Most automotive and industrial CAN networks come with one. Serial Studio parses it and turns each message into a group.
+A DBC (CAN Database) file describes every message and signal on a CAN network: message IDs, signal bit positions, byte order, scaling, units and value tables. Most automotive and industrial CAN networks come with one, and Serial Studio parses it and turns each message into a group.
 
 ### How to run it
 
@@ -51,7 +51,7 @@ For each CAN message:
 
 ### Widget inference
 
-The DBC importer (Pro) gives most signals a sensible widget; change any of them in the Project Editor. The generated parser does not care which widget renders a value. The rules, from signal names, units and message shape:
+The DBC importer (Pro) gives most signals a sensible widget. You can change any of them in the Project Editor. The generated parser doesn't care which widget renders a value. The importer goes by signal names, units and message shape, with these rules:
 
 - **GPS Map**: the message has two or more signals, with names containing `lat` and `lon` (or `lng`).
 - **Accelerometer** or **Gyroscope**: the message has exactly three signals, and all three match. Accelerometer: name contains `accel`, or unit contains `m/s` or `g`. Gyroscope: name contains `gyro`, `roll`, `pitch` or `yaw`, or unit contains `deg/s` or `rad/s`.
@@ -75,7 +75,7 @@ Extended multiplexing (`SG_MUL_VAL_`) is supported: a signal gated by a parent s
 
 Modbus map import is a Pro feature (the Modbus driver is Pro). Path: Setup Panel > Modbus > **Import Register Map…**.
 
-Register maps come in many ad-hoc layouts. Serial Studio accepts CSV, XML and JSON, picks the format from the file extension, and groups adjacent registers of the same type into one **register group** for efficient polling.
+Register maps come in many ad-hoc layouts. Serial Studio accepts CSV, XML and JSON. It picks the format from the file extension and groups adjacent registers of the same type into one **register group** for efficient polling.
 
 ### How to run it
 
@@ -86,7 +86,7 @@ Register maps come in many ad-hoc layouts. Serial Studio accepts CSV, XML and JS
 5. Click **Create Project** (you are asked where to save the `.ssproj`), or **Add to Project** (see [Add to Project](#add-to-project)).
 6. Set the Modbus connection (host or serial port, unit ID) as usual and press Connect. The register groups are already in the driver, so polling starts immediately.
 
-A tiny map is enough to try it. Save this as `plc.csv`:
+To try it, a tiny map is enough. Save this as `plc.csv`:
 
 ```csv
 address,name,units
@@ -131,7 +131,7 @@ Protobuf import is available in all builds. Path: Project Editor toolbar > **Pro
 4. Review the parsed messages in the preview. The picker lists every top-level message; selecting one shows its fields with their tag, type, name and `repeated` flag.
 5. Click **Create Project**, or **Add to Project** (see [Add to Project](#add-to-project)).
 
-The importer does not choose a connection. In the Setup Panel, pick the driver that delivers the serialized bytes (UART, TCP, MQTT, BLE) and make sure each frame holds one complete message.
+The importer doesn't choose a connection for you. In the Setup Panel, pick the driver that delivers the serialized bytes (UART, TCP, MQTT, BLE) and make sure each frame holds one complete message.
 
 ### What it generates
 
@@ -158,7 +158,7 @@ The button is enabled when the preview holds at least one message and the open p
 
 ## Generating from a live server
 
-Some drivers generate projects from the device itself rather than from a vendor file. The [OPC UA driver](Drivers-OPC-UA.md) (Pro) is the one that differs in output: **Browse Tags…** in the Setup Panel walks the server's address space, and **Generate Project** turns the ticked variables into one group per folder and one dataset per tag, typed after the server's data types, with a Built-In frame parser whose schema is written for you. Reopening the generated project reconnects and resubscribes without browsing again.
+Some drivers generate projects from the device itself, with no vendor file involved. The [OPC UA driver](Drivers-OPC-UA.md) (Pro) is the one whose output differs: **Browse Tags…** in the Setup Panel walks the server's address space, and **Generate Project** turns the ticked variables into one group per folder and one dataset per tag, typed after the server's data types, with a Built-In frame parser whose schema is written for you. Reopening the generated project reconnects and resubscribes without browsing again.
 
 Other drivers carry similar buttons in their Setup Panel; see each driver page for edition and path: **Create Project from Variables** ([S7](Drivers-S7.md)), **Create Project from Tags** ([EtherNet/IP](Drivers-EtherNet-IP.md)), **Create Project from Births** ([MQTT](Drivers-MQTT.md)) and **Create Project from Points** ([IEC 104](Drivers-IEC-104.md)). The Modbus register-groups dialog has its own **Generate Project** button too.
 
@@ -168,7 +168,7 @@ Build the project by hand when you only need a few signals out of a 200-signal D
 
 ## Editing after import
 
-The generated project is a project like any other: rename datasets, regroup them, swap widgets, attach datasets to workspaces. The importer produces a starting layout, not a fixed one. To change how frames are decoded, edit the Lua directly or switch the source's parser to JavaScript (see [Frame Parser Scripting](Frame-Parser.md)).
+The generated project is a project like any other, and the layout the importer produces is only a starting point: rename datasets, regroup them, swap widgets, attach datasets to workspaces. To change how frames are decoded, edit the Lua directly or switch the source's parser to JavaScript (see [Frame Parser Scripting](Frame-Parser.md)).
 
 If the vendor publishes a new DBC, the register map gains a register or the schema gains a field, import again as a new project and copy your dashboard customizations over rather than merging by hand. To bring a second device into an existing dashboard, use **Add to Project** instead.
 
@@ -177,5 +177,5 @@ If the vendor publishes a new DBC, the register map gains a register or the sche
 - [Protocol Setup Guides](Protocol-Setup-Guides.md): full format reference for Modbus register maps, plus connection setup.
 - [Project Editor](Project-Editor.md): where the generated project lands after import.
 - [Frame Parser Scripting](Frame-Parser.md): editing the generated parser by hand.
-- [Drivers — Modbus](Drivers-Modbus.md): the function-code and register-table model the importer maps onto.
-- [Drivers — CAN Bus](Drivers-CAN-Bus.md): the DBC signal model.
+- [Drivers: Modbus](Drivers-Modbus.md): the function-code and register-table model the importer maps onto.
+- [Drivers: CAN Bus](Drivers-CAN-Bus.md): the DBC signal model.

@@ -1,13 +1,13 @@
 # Benchmark Dialog
 
-You do not need this dialog to use Serial Studio. It answers one question: how many frames per
-second can this computer process? A frame is one line of your `Serial.println()` output. A board
-printing at 115200 baud sends at most a few hundred to about a thousand lines per second. This
-dialog checks a machine that can swallow hundreds of thousands, so a Pass leaves you plenty of
-headroom.
+You don't need this dialog to use Serial Studio. It answers one question: how many frames per
+second can this computer process? A frame is one line of your `Serial.println()` output, and a
+board printing at 115200 baud sends at most a few hundred to about a thousand lines per second.
+This dialog checks a machine that can swallow hundreds of thousands, so a Pass leaves you plenty
+of headroom.
 
-The dialog matters for sources in the hundreds of thousands of frames per second, for comparing
-machines, and after you change a parser or transform.
+It matters when a source runs in the hundreds of thousands of frames per second, when you're
+comparing machines, and after you change a parser or transform.
 
 The Benchmark dialog is in the free and Pro builds. It pushes synthetic frames through the real
 pipeline with no device attached, and reports frames per second for each phase. "256 kHz" in
@@ -22,8 +22,8 @@ Serial Studio means 256,000 frames per second.
    (numeric + text)**, so only **Numeric only** stays checked.
 4. Click **Run Benchmark** and wait for the table.
 
-The window stops responding while the run is going. That is the benchmark working, not the app
-crashing.
+The window stops responding while the run is going. The app hasn't crashed; that's the benchmark
+working.
 
 | Pipeline | Throughput | Time | Result |
 |---|---|---|---|
@@ -32,15 +32,15 @@ crashing.
 | Lua parser (numeric) | 1,300,000 frames/s | 1.00 s | Pass |
 | JavaScript parser (numeric) | 410,000 frames/s | 1.00 s | Pass |
 
-The numbers above are illustrative. Yours depend on the machine.
+The numbers above are illustrative; yours depend on the machine.
 
 A parser is the code that turns one line of text into numbers. Built-In is the default; Lua and
 JavaScript are scripts you write yourself (see [Frame Parser Scripting](Frame-Parser.md)).
 
 ## Opening the dialog
 
-Open the **About** window (the **About** toolbar button), then click **Benchmark**. The button is
-hidden in runtime (deployment) mode and appears only in authoring mode; see
+Open the **About** window (the **About** toolbar button), then click **Benchmark**. The button
+appears only in authoring mode; runtime (deployment) mode hides it. See
 [Operation Modes](Operation-Modes.md). The dialog runs entirely on the local machine; nothing is
 uploaded.
 
@@ -83,9 +83,9 @@ dashboard phases are informational and show `n/a` in the Result column.
 | **Built-In / Lua / JavaScript + data export** | Each engine with every export/output consumer enabled (CSV, API, plus MDF4 / Sessions / gRPC where built). | informational |
 | **Built-In / Lua / JavaScript + dashboard** | Each engine feeding a full dashboard of widgets. | informational |
 
-The dialog uses fixed gates. They equal what `--benchmark-hotpath` uses at its default `--min-fps`
-of 256000, scaled per phase. Built-In is fastest, then Lua, then JavaScript, and mixed data is
-slower than numeric. The per-language ranking is also in
+The dialog's gates are fixed. They equal what `--benchmark-hotpath` uses at its default
+`--min-fps` of 256000, scaled per phase. Built-In is fastest, then Lua, then JavaScript, and mixed
+data is slower than numeric. The per-language ranking is also in
 [Frame Parser Scripting: Performance Tips](Frame-Parser.md#performance-tips).
 
 The dialog gates seven phases. The headless CI form gates two more, for nine: **Lua + data
@@ -98,8 +98,8 @@ form also fails if the Built-In parser allocates per frame; other builds report 
 
 The Benchmark dialog stops responding while it runs, and a warning in the dialog says so. For a
 quick check, pick 100 K frames and a 1-second floor; the defaults (250 K frames, 2 seconds) take
-longer. Every phase runs at least the minimum duration, so the default run (seven phases of 2
-seconds or more) takes 14 seconds or longer. Wait for the table to appear.
+longer. Every phase runs at least the minimum duration, which puts the default run (seven phases
+of 2 seconds or more) at 14 seconds or longer. Wait for the table to appear.
 
 Normally `FrameReader` and `FrameBuilder` live on a dedicated pipeline thread, away from the GUI.
 To drive them with plain synchronous calls against your live session, the dialog relocates them
@@ -108,9 +108,9 @@ blocks that thread's event loop, so it cannot repaint until the loop returns. Se
 [Threading and Timing Guarantees](Threading-and-Timing.md#framereader-and-framebuilder-run-on-a-dedicated-pipeline-thread)
 for where frame parsing normally lives and why.
 
-Each phase yields to the event loop about every 16 ms so the spinner and progress bar repaint.
-The time spent on each of those pumps is discounted from the measurement, so a repaint never
-deflates throughput.
+About every 16 ms each phase yields to the event loop so the spinner and progress bar can
+repaint. The time spent on each of those pumps is discounted from the measurement, so a repaint
+never deflates throughput.
 
 ## What it does to your session
 
@@ -119,8 +119,7 @@ data folders. While the benchmark runs, the runner snapshots your session, switc
 test project, and loads the selected parser language. It redirects every exporter into a
 throwaway temporary workspace, so CSV, MDF4, and Session files generated during the run are
 deleted afterward. When the run ends, it restores your settings and reloads your original
-project. If no project was open, it returns to the prior mode
-with a clean dashboard.
+project, or, if no project was open, returns to the prior mode with a clean dashboard.
 
 ## Reading the results
 
@@ -138,8 +137,8 @@ MiB. It is included when you copy the results.
 
 A Fail means the machine is too slow for that phase, other heavy programs are competing for the
 CPU, or the build is unoptimized (a debug build, or one without the shipped PGO profile). Close
-other heavy programs and run again. If you built from source, use a Release build. A Fail on a
-slow laptop does not affect normal Arduino-rate use. After you edit a parser, a Fail on its
+other heavy programs and run again, and if you built from source, use a Release build. A Fail on
+a slow laptop doesn't affect normal Arduino-rate use. After you edit a parser, a Fail on its
 phase means the change made it slower.
 
 **Copy** places a Markdown report on the clipboard: a header with the version, OS, CPU, workload

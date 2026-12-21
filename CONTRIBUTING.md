@@ -5,7 +5,7 @@ fixes are all welcome.
 
 ## Reporting bugs
 
-Open an issue with the bug report template. The report is most useful when it includes:
+Open an issue with the bug report template. A report is most useful when it has:
 
 - Operating system and version
 - Serial Studio version and edition (GPL build, Trial, or Pro)
@@ -17,8 +17,8 @@ Open an issue with the bug report template. The report is most useful when it in
 
 Open an issue with the feature request template, or start a thread in
 [Discussions](https://github.com/Serial-Studio/Serial-Studio/discussions) if the idea is
-still taking shape. For larger changes, talk it through in an issue before writing code so
-the approach is agreed on first.
+still taking shape. If the change is a large one, talk it through in an issue before you write
+any code, so the approach is agreed on first.
 
 ## Contributing code
 
@@ -27,11 +27,11 @@ the approach is agreed on first.
   before you start so you know which terms apply. Contributions to Pro modules are
   accepted under the Contributor License Agreement described below.
 - Follow the project's clang-format config (LLVM base style, 100 columns, 2-space indent).
-- Run `scripts/code-verify.py --check` before opening a pull request; it enforces the
-  structural and style rules that CI checks. `scripts/sanitize-commit.py` runs the full
-  pipeline (formatting, verification, documentation checks) in one step.
-- Style details live in [doc/claude/code-style.md](doc/claude/code-style.md); repo-wide
-  rules live in [CLAUDE.md](CLAUDE.md).
+- Run `scripts/code-verify.py --check` before you open a pull request. It enforces the
+  structural and style rules that CI checks. If you want the full pipeline (formatting,
+  verification, documentation checks) in one step, `scripts/sanitize-commit.py` runs it.
+- Style details are in [doc/claude/code-style.md](doc/claude/code-style.md), and the
+  repo-wide rules are in [CLAUDE.md](CLAUDE.md).
 - Add Doxygen comments for new public APIs. Avoid inline end-of-line comments.
 
 ### Submitting changes
@@ -80,14 +80,13 @@ these terms.
 
 ## Contributing documentation
 
-Help pages live in `doc/help/` and example write-ups in `examples/`. Run
-`scripts/documentation-verify.py` before submitting; it lints the Markdown that ships with
-the app.
+Help pages are in `doc/help/` and example write-ups in `examples/`. Before you submit, run
+`scripts/documentation-verify.py`, which lints the Markdown that is bundled with the app.
 
 ## Tests
 
-The Python test suite lives in `tests/` (see [tests/README.md](tests/README.md)).
-Integration tests drive a running instance over the TCP API and need
+The Python test suite is in `tests/` (see [tests/README.md](tests/README.md)).
+Integration tests drive a running instance over the TCP API, so they need
 **Preferences > General > API & Plugins > Enable API Server** turned on. The JS parser unit tests in
 `tests/scripts/` only need Node.js.
 
@@ -99,5 +98,5 @@ pytest tests/integration/ -v      # needs a running instance with the API server
 
 ## Questions
 
-Use [Discussions](https://github.com/Serial-Studio/Serial-Studio/discussions) for questions
-and the [help center](https://serial-studio.com/help) for usage documentation.
+Ask questions in [Discussions](https://github.com/Serial-Studio/Serial-Studio/discussions).
+Usage documentation is in the [help center](https://serial-studio.com/help).

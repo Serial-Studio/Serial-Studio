@@ -6,9 +6,9 @@
 
 ## Overview
 
-This project exercises Serial Studio's OPC UA client with a simulated bottling line served over OPC UA. The simulator is a small `asyncua` server: a filler with PID level control, a capper with torque feedback and jam counting, a six-zone pasteuriser tunnel, plant utilities, and a diagnostics folder with one sensor that periodically reports a bad status.
+A small `asyncua` server simulates a bottling line and serves it over OPC UA, which gives Serial Studio's OPC UA client something to exercise. The line has a filler with PID level control, a capper with torque feedback and jam counting, and a six-zone pasteuriser tunnel. There are also plant utilities, plus a diagnostics folder where one sensor periodically reports a bad status.
 
-The same script doubles as the fixture for the driver's integration tests, so every flag below is exercised in CI.
+The driver's integration tests use the same script as their fixture, so CI exercises every flag below.
 
 > OPC UA support needs a Serial Studio Pro license. See [serial-studio.com](https://serial-studio.com/) for details.
 
@@ -48,11 +48,13 @@ The server listens on `opc.tcp://127.0.0.1:4840/serialstudio/` with security pol
 python opcua_plc_simulator.py --security all
 ```
 
-Then in Serial Studio: pick a **Policy** other than `None`, leave **Mode** on `Sign & Encrypt`, and
-press Connect. The first attempt is refused because the simulator's self-signed certificate is
-unknown, and the trust prompt shows its fingerprint; accepting records the decision and the next
-Connect succeeds. `Basic128Rsa15` and `Basic256` are advertised too, but both are deprecated by the
-OPC Foundation and Serial Studio labels them as such.
+In Serial Studio, pick a **Policy** other than `None`, leave **Mode** on `Sign & Encrypt`, and
+press Connect. The first attempt is refused, because the simulator's self-signed certificate is
+unknown. A trust prompt shows the certificate's fingerprint. Accept it and Serial Studio records
+the decision, so the next Connect succeeds.
+
+`Basic128Rsa15` and `Basic256` are advertised too. The OPC Foundation has deprecated both, and
+Serial Studio labels them as such.
 
 ## Address space
 
@@ -85,7 +87,7 @@ Every value carries a source timestamp from the simulator's clock.
 
 1. Start the simulator.
 2. Open `OPC UA PLC Simulator.ssproj` in Serial Studio, or select the **OPC UA** device, enter the endpoint URL, press **Discover** and **Browse Tags...**, tick the `Plant` folder and press **Generate Project**.
-3. Connect. Numeric tags plot, booleans drive LEDs, strings show in the data grid, and `FaultySensor` keeps its last good value while the simulator reports the bad status.
+3. Connect. Numeric tags plot, booleans drive LEDs and strings show in the data grid. While the simulator reports the bad status, `FaultySensor` keeps its last good value.
 
 From the command line:
 

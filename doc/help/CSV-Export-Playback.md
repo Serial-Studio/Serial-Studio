@@ -1,6 +1,6 @@
 # CSV export and playback
 
-Your board prints values with `Serial.println` and you want them in a spreadsheet, or you logged a bench test last week and want it back on the dashboard. Serial Studio writes incoming frames to CSV and replays CSV files through the same pipeline as a live device. CSV export and playback are in both the free edition and Pro. For high-rate binary logging with per-channel sample rates and metadata, see [MDF4 Export & Playback](MDF4.md) (Pro).
+Your board prints values with `Serial.println` and you want them in a spreadsheet, or you logged a bench test last week and want it back on the dashboard. Serial Studio can do both: it writes incoming frames to CSV, and it replays CSV files through the same pipeline as a live device. You get CSV export and playback in both the free edition and Pro. For high-rate binary logging with per-channel sample rates and metadata, see [MDF4 Export & Playback](MDF4.md) (Pro).
 
 ## Quickstart
 
@@ -13,17 +13,17 @@ Your board prints values with `Serial.println` and you want them in a spreadshee
 
 ### Turning export on
 
-A frame is one line your board prints, for example `21.4,48`. CSV export is a switch in the Setup panel of the main window. Under **Data Export**, turn on **CSV Spreadsheet**, before or during a live connection. Serial Studio then writes every incoming frame to a CSV file on a background thread. The setting is remembered across launches.
+A frame is one line your board prints, for example `21.4,48`. CSV export is a switch in the Setup panel of the main window: under **Data Export**, turn on **CSV Spreadsheet**. You can do that before or during a live connection. From then on Serial Studio writes every incoming frame to a CSV file on a background thread, and it remembers the setting across launches.
 
 The writer queues up to 8192 frames and flushes at 1024 rows or every second, so the display thread never blocks on disk.
 
-The switch is greyed out in Console Only mode, which has no frame structure to export, and switching to Console Only turns export off. Pick Quick Plot or Project File first ([Operation Modes](Operation-Modes.md)).
+In Console Only mode the switch is greyed out, since that mode has no frame structure to export. Switching to Console Only also turns export off. Pick Quick Plot or Project File first ([Operation Modes](Operation-Modes.md)).
 
-In Quick Plot mode each channel is exported twice, because it feeds both the data grid and the plot. Three channels give six value columns.
+Quick Plot mode exports each channel twice, because the channel feeds both the data grid and the plot. With three channels you get six value columns.
 
 ### File location
 
-Exported files land under your workspace folder (Documents/Serial Studio by default; configurable in Settings):
+Exported files go under your workspace folder (Documents/Serial Studio by default; configurable in Settings):
 
 ```text
 <Workspace>/CSV/<Project Name>/<YYYY-MM-DD_HH-MM-SS>.csv
@@ -35,7 +35,7 @@ A session started at 3:30:05 PM on March 17, 2026 for a project named "Weather S
 Documents/Serial Studio/CSV/Weather Station/2026-03-17_15-30-05.csv
 ```
 
-A project with no title exports to a folder named `Untitled`.
+If the project has no title, the folder is named `Untitled`.
 
 ### File format
 
@@ -47,20 +47,20 @@ Elapsed (s),Weather Station/Temp/Celsius,Weather Station/Temp/Humidity
 0.016384512,21.5,48
 ```
 
-The header row is `Elapsed (s)` followed by `GroupName/DatasetName` for each dataset, in dataset order. `Elapsed (s)` is seconds since the session started, with nanosecond precision. A `SourceName/` prefix is added whenever the owning source has a non-empty title, including in a single-source project. In the sample, `Weather Station` is the source title, `Temp` the group and `Celsius` the dataset.
+The header row is `Elapsed (s)` followed by `GroupName/DatasetName` for each dataset, in dataset order. `Elapsed (s)` is seconds since the session started, with nanosecond precision. Whenever the owning source has a non-empty title, a `SourceName/` prefix is added too, and that includes single-source projects. In the sample, `Weather Station` is the source title, `Temp` the group and `Celsius` the dataset.
 
-The file opens with a UTF-8 byte-order mark. Most tools handle it; pandas needs `encoding="utf-8-sig"` or the first header cell keeps a BOM character. Any cell starting with `=`, `+`, `-`, `@`, a tab or a carriage return gets an apostrophe prefix (unless it is purely numeric), so spreadsheets do not evaluate it as a formula.
+The file opens with a UTF-8 byte-order mark. Most tools handle it. pandas needs `encoding="utf-8-sig"`, or the first header cell keeps a BOM character. Any cell starting with `=`, `+`, `-`, `@`, a tab or a carriage return gets an apostrophe prefix (unless it is purely numeric), so that spreadsheets don't evaluate it as a formula.
 
-For a single-source project, each row is one complete frame. If your project has several devices, rows are sparse: one row per distinct sample instant, with a source's columns left empty where that source produced no sample. Rows are merged inside a 250 ms reorder window, so a file you tail during recording lags the live data by up to 250 ms; closing the file flushes the rest.
+In a single-source project each row is one complete frame. With several devices the rows are sparse: there is one row per distinct sample instant, and a source's columns are left empty where that source produced no sample. Rows are merged inside a 250 ms reorder window, so a file you tail during recording lags the live data by up to 250 ms. Closing the file flushes the rest.
 
 ### Row interval
 
-**Row Interval (ms)** is in [Preferences](Preferences.md) (the **Preferences** button on the main toolbar), **Export** tab, under CSV Export. The field accepts any integer of 0 or more, with presets 0, 10, 100 and 1000. The value is remembered across launches.
+You'll find **Row Interval (ms)** in [Preferences](Preferences.md) (the **Preferences** button on the main toolbar), on the **Export** tab, under CSV Export. The field accepts any integer of 0 or more and has presets for 0, 10, 100 and 1000. The value is remembered across launches.
 
 - `0` (default): one row per received frame.
 - `N` above 0: one row every N milliseconds, each a snapshot of the latest value of every dataset. It applies live, so a change takes effect on the next snapshot.
 
-A 10 ms interval on a sensor that updates once a second writes 100 near-identical rows for every distinct value.
+Set a 10 ms interval on a sensor that updates once a second and you get 100 near-identical rows for every distinct value.
 
 ### File lifecycle
 
@@ -68,7 +68,7 @@ A 10 ms interval on a sensor that updates once a second writes 100 near-identica
 - Disconnecting, turning export off, or pausing the dashboard closes the file.
 - Reconnecting, resuming or re-enabling export opens a new file with a new timestamp.
 
-Names have one-second resolution. If the name exists, Serial Studio appends `_2`, `_3` and so on, up to 64 tries, and never overwrites a file.
+File names have one-second resolution. When a name is already taken, Serial Studio appends `_2`, `_3` and so on, up to 64 tries. It never overwrites a file.
 
 ## CSV playback
 
@@ -80,11 +80,11 @@ Names have one-second resolution. If the name exists, Serial Studio appends `_2`
 
 The CSV Player dialog opens and the dashboard shows the first row. Press Space to play.
 
-Opening a file while a device is connected shows **Device Connection Active**; disconnect first. A file with no data row is rejected with **Insufficient Data in CSV File**. Playback indexes up to 2,000,000,000 rows, then shows **CSV Row Limit Reached**.
+If you open a file while a device is connected, you get **Device Connection Active**, so disconnect first. A file with no data row is rejected with **Insufficient Data in CSV File**. Playback indexes up to 2,000,000,000 rows, then shows **CSV Row Limit Reached**.
 
 ### Timestamp handling
 
-Files exported by Serial Studio need no prompt. For any other CSV, Serial Studio reads the first column to work out the timestamp format, and a file from a spreadsheet or another tool usually lands in one of the prompt cases.
+A file that Serial Studio exported needs no prompt. With any other CSV, Serial Studio reads the first column to work out the timestamp format. Files from a spreadsheet or another tool usually end up in one of the prompt cases.
 
 | First column | What happens |
 |--------------|--------------|
@@ -102,11 +102,11 @@ Files exported by Serial Studio need no prompt. For any other CSV, Serial Studio
 | Next frame       | Step forward one frame           | Right or Up Arrow, media Next |
 | Progress slider  | Seek to any position in the file | Drag or click  |
 
-The current timestamp shows next to the slider as `HH:MM:SS.mmm`.
+Next to the slider you can read the current timestamp as `HH:MM:SS.mmm`.
 
 ### How playback works
 
-The CSV Player feeds each row through the same Frame Builder and Dashboard path as a live connection, so widgets, plots and gauges render as they would with a device.
+Each row goes from the CSV Player through the same Frame Builder and Dashboard path as a live connection. Widgets, plots and gauges render as they would with a device.
 
 ```mermaid
 flowchart LR
@@ -115,15 +115,15 @@ flowchart LR
     C --> D["Dashboard"]
 ```
 
-Playback runs in real time, using the gaps between timestamps. There is no speed multiplier; drag the progress slider to skip ahead.
+Playback runs in real time and uses the gaps between timestamps. There's no speed multiplier, so to skip ahead, drag the progress slider.
 
 ### Multi-source CSV files
 
-Load the project that produced the file before opening a multi-source CSV. The header carries labels, not machine-readable IDs, so the player maps columns positionally: it builds the export schema of the loaded project in unique-ID order and matches it against the file's data columns in that order. A project with an identical dataset and unique-ID layout works as well. Reconstructed per-source frames go back into the pipeline at the right routing.
+Before you open a multi-source CSV, load the project that produced the file. The header carries labels, not machine-readable IDs, so the player has to map columns by position. It builds the export schema of the loaded project in unique-ID order and matches that against the file's data columns in the same order. Any project with an identical dataset and unique-ID layout works as well. The player reconstructs the per-source frames and sends them back into the pipeline at the right routing.
 
 ## Analyzing exported data
 
-CSV opens in every common analysis tool:
+Every common analysis tool opens CSV:
 
 - Excel / LibreOffice Calc: open directly.
 - Python: `df = pandas.read_csv('file.csv', encoding='utf-8-sig')`.
@@ -133,7 +133,7 @@ CSV opens in every common analysis tool:
 
 The [API](API-Reference.md) exposes `csvExport.getStatus`, `csvExport.setEnabled`, `csvExport.setInterval` and `csvExport.close` for export, and the `csvPlayer.*` family (`open`, `setPaused`, `setProgress`, `getStatus`, and `csvPlayer.step` for frame stepping) for playback. The API Server is off by default and listens on port 7777 once enabled.
 
-The `--csv-export` flag in the [Command-Line Interface](Command-Line-Interface.md) turns export on at startup. The flag exists only in Pro builds; the Setup switch works in the free edition.
+To turn export on at startup, use the `--csv-export` flag in the [Command-Line Interface](Command-Line-Interface.md). The flag exists only in Pro builds; the Setup switch works in the free edition.
 
 ## See also
 

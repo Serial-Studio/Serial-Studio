@@ -14,11 +14,11 @@ function parse(frame) {
 }
 ```
 
-Most projects never need to look at this page. If you use **Quick Plot (Auto-Detected Format)** in
-the **Device Setup** panel, you write no parser at all: a built-in line tokenizer splits on
+Most projects never need this page. If you use **Quick Plot (Auto-Detected Format)** in the
+**Device Setup** panel, you don't write a parser at all: a built-in line tokenizer splits on
 commas, spaces or tabs. See [Operation Modes](Operation-Modes.md).
 
-A chunk is the bytes one read from the device returns, which can hold half a frame or many. A
+A chunk is the bytes one read from the device returns, and it can hold half a frame or many. A
 frame is one complete message. The driver talks to the transport (UART, TCP/UDP, BLE and so on),
 and a sink is any export or server that consumes frames besides the dashboard.
 
@@ -50,8 +50,8 @@ out to the dashboard. See [Threading and Timing Guarantees](Threading-and-Timing
 
 ### Stage 1: driver
 
-Each driver wraps one transport. Every chunk it publishes carries its bytes, its arrival time and,
-when the driver knows them, the frame spacing and the frame count.
+Each driver wraps one transport. A chunk it publishes carries the bytes and their arrival time,
+plus the frame spacing and the frame count when the driver knows them.
 
 ### Stage 2: frame reader
 
@@ -66,7 +66,7 @@ when the driver knows them, the frame spacing and the frame count.
 
 Each completed frame goes into a lock-free queue with 65536 slots. When the queue is full, the
 frame is dropped and the log gets `[FrameReader] Frame queue full -- frame dropped (total N)`,
-where `N` is the cumulative drop count. A full queue means a stage downstream is not keeping up.
+where `N` is the cumulative drop count. A full queue means a stage downstream isn't keeping up.
 Changing the delimiters, decoder or checksum creates a new reader.
 
 ### Stage 3: pipeline routing
@@ -101,13 +101,14 @@ separator and field names once per connection. In **Console Only (No Parsing)** 
 When one chunk holds several frames, they are timestamped as described in
 [Timestamp ownership](#timestamp-ownership).
 
-The parser and transforms are the only places where your code runs. A thrown error or a
-non-finite return falls back to the raw value (transform) or an empty frame (parser), and the data
-stream keeps going. A JavaScript transform that runs too long for one frame is stopped by a
-watchdog and the raw values are used. The parser runs once per frame, and transforms run once per
-frame for each dataset that defines one, so heavy work in a transform at 10 kHz across 50 datasets
-adds up quickly. Transforms that don't declare an `info` parameter (`function transform(value)`)
-pay no cost for it.
+Your code runs in two places only, the parser and the transforms. A thrown error or a non-finite
+return falls back to the raw value (transform) or an empty frame (parser), and the data stream
+keeps going. If a JavaScript transform runs too long for one frame, a watchdog stops it and the
+raw values are used.
+
+The parser runs once per frame, and transforms run once per frame for each dataset that defines
+one, so heavy work in a transform at 10 kHz across 50 datasets adds up quickly. Transforms that
+don't declare an `info` parameter (`function transform(value)`) pay no cost for it.
 
 Computed variables hold their last written value indefinitely, so other transforms can read them
 in the same frame or any later one. For state private to one dataset, transform-local upvalues
@@ -143,10 +144,10 @@ has moved since the last flush, whichever comes first:
   - The gRPC server (port 8888; runs only while the API Server is enabled and only in builds with
     gRPC).
 
-The pipeline thread is the single producer for every consumer. The trimmed copy exists so a slow
-export backlog can't pin the pool slot the dashboard is reading. Export workers run on dedicated
-threads and consume from lock-free queues, so writing to disk or the network never blocks the
-dashboard or the pipeline.
+The pipeline thread is the single producer for every consumer. The sinks get a trimmed copy so
+that a slow export backlog can't pin the pool slot the dashboard is reading. Export workers run
+on dedicated threads and consume from lock-free queues, so writing to disk or the network never
+blocks the dashboard or the pipeline.
 
 ## Timestamp ownership
 
@@ -154,21 +155,21 @@ Each chunk is stamped with the time it arrived, at the driver. Nothing downstrea
 `steady_clock::now()` to stamp a frame after the fact.
 
 When one read returns several frames, as UART does at high rates, they all get nearly the same
-timestamp. `frameStep` defaults to 1 ns and is clamped to at least 1 ns. Only drivers that know
-their cadence set a real value. Audio does: it spaces the frames of a buffer by the sample rate
-and backdates the chunk start so each sample lines up with when it was captured. On UART,
+timestamp. `frameStep` defaults to 1 ns and is clamped to at least 1 ns, and only drivers that
+know their cadence set a real value. Audio does: it spaces the frames of a buffer by the sample
+rate and backdates the chunk start so each sample lines up with when it was captured. On UART,
 network, BLE, CAN, Modbus and MQTT, all frames from one chunk land within nanoseconds of the
 arrival instant.
 
-If timestamps look wrong in a chart or an export, check how the driver stamps the chunk first. The
-parser and transforms never change time.
+If timestamps look wrong in a chart or an export, look first at how the driver stamps the chunk,
+because the parser and transforms never change time.
 
 ## Performance characteristics
 
 Steady-state frames allocate nothing, and the dashboard reads the pooled block without copying it.
 
-The cost per frame is dominated by your code: the parser call, plus one transform call per
-dataset that defines one. The dashboard widget update path is rate-capped by the UI refresh rate
+Most of the cost per frame is your code: the parser call, plus one transform call per dataset
+that defines one. The dashboard widget update path is rate-capped by the UI refresh rate
 (**Preferences > Plotting > UI Refresh Rate (Hz)**, default 60, range 1 to 240). Every frame is
 still parsed and exported; only the visual refresh is throttled.
 
@@ -187,12 +188,12 @@ and runs the widest one.
 
 **Preferences > Startup > System > SIMD Instruction Set** overrides that choice. The list holds
 `Auto`, labelled with the level it currently resolves to, plus every level this machine supports.
-Selecting one applies it immediately and persists it, with no restart. A level the machine cannot
+Selecting one applies it immediately and persists it, with no restart. A level the machine can't
 run is never offered, and a preference carried over from another machine falls back to `Auto`
 without rewriting the setting.
 
-`--simd <level>` pins the level for one run without touching the saved preference, which is the
-way to compare lanes or to rule the kernels out while diagnosing a numeric difference. See
+`--simd <level>` pins the level for one run without touching the saved preference. Use it to
+compare lanes, or to rule the kernels out while diagnosing a numeric difference. See
 [Command-Line Interface](Command-Line-Interface.md#general).
 
 ## See also

@@ -1,8 +1,8 @@
 # Toolbar & button reference
 
-Your board prints `23.5,48.1` once a second and you want to see it. In the Setup panel on the right, pick **UART** in the **Connection** selector, choose the port and the baud rate from your sketch's `Serial.begin()`, select **Quick Plot (Auto-Detected Format)**, then click **Connect** in the top toolbar. A plot appears as soon as the first line parses. If **Connect** is greyed out, the port or baud rate is not set yet. For the long version, see [Getting Started](Getting-Started.md).
+Your board prints `23.5,48.1` once a second and you want to see it. In the Setup panel on the right, pick **UART** in the **Connection** selector, choose the port and the baud rate from your sketch's `Serial.begin()`, select **Quick Plot (Auto-Detected Format)**, then click **Connect** in the top toolbar. A plot appears as soon as the first line parses. If **Connect** is greyed out, you haven't set the port or baud rate yet. [Getting Started](Getting-Started.md) has the long version.
 
-Quick Plot is free and needs no project. Hover any button to see its tooltip. On macOS, Ctrl in the shortcuts below is Cmd.
+Quick Plot is free and needs no project. Every button has a tooltip, which you see when you hover it. On macOS, read Ctrl in the shortcuts below as Cmd.
 
 Buttons marked **(Pro)** need a Serial Studio Pro license or an active trial.
 
@@ -11,7 +11,7 @@ Buttons marked **(Pro)** need a Serial Studio Pro license or an active trial.
 
 ## The main window at a glance
 
-When Serial Studio is running, the window is built from a few fixed surfaces:
+While Serial Studio is running, its window is made of a few fixed surfaces:
 
 | Surface | Where | Covered in |
 |---------|-------|------------|
@@ -21,11 +21,11 @@ When Serial Studio is running, the window is built from a few fixed surfaces:
 | **Taskbar** | Bottom of the dashboard | [Dashboard taskbar](#dashboard-taskbar) |
 | **Start menu** | Opens from the taskbar | [Dashboard Start menu](#dashboard-start-menu) |
 
-The center view starts on the **Console** and switches to the **Dashboard** automatically once the first valid frame (one complete message from your device) is parsed. See [Operation Modes](Operation-Modes.md) for how that transition is decided.
+The center view starts on the **Console**. Once the first valid frame (one complete message from your device) is parsed, it switches to the **Dashboard** automatically. [Operation Modes](Operation-Modes.md) explains how that transition is decided.
 
 ## Main toolbar
 
-The toolbar runs along the top of the window, left to right, in the sections below. In an [operator app](Operator-Deployments.md) (a locked-down runtime that only shows the dashboard) the whole toolbar is hidden.
+The toolbar runs along the top of the window. Its sections are listed below in left-to-right order. An [operator app](Operator-Deployments.md) (a locked-down runtime that only shows the dashboard) hides the whole toolbar.
 
 ### Project section
 
@@ -45,7 +45,7 @@ The toolbar runs along the top of the window, left to right, in the sections bel
 | **Historian** **(Pro)** | <img src="cmd:app.sessions" alt="Historian" width="16" height="16"> | Opens the [Historian](Historian.md) to browse, replay, and export recorded sessions. | |
 | **Extensions** | <img src="cmd:app.extensions" alt="Extensions" width="16" height="16"> | Browse and install [extensions](Extensions.md). | In every build. |
 
-In a GPL build this section holds only **Extensions**, in the first slot. Everywhere else it holds Assistant, Deploy, Historian and Extensions.
+A GPL build has only **Extensions** in this section, in the first slot. Everywhere else the section holds Assistant, Deploy, Historian and Extensions.
 
 ### Preferences and tools
 
@@ -58,7 +58,7 @@ In a GPL build this section holds only **Extensions**, in the first slot. Everyw
 
 ### Driver selection
 
-The main toolbar has no driver buttons. Choose the driver with the **Connection** selector at the top of the [Setup panel](#connection). Each driver is also a toggle command in the [Command Palette](Command-Palette.md) (press **Ctrl+K**).
+The main toolbar has no driver buttons. To choose the driver, use the **Connection** selector at the top of the [Setup panel](#connection). Each driver is also a toggle command in the [Command Palette](Command-Palette.md) (press **Ctrl+K**).
 
 | Driver | Needs Pro | Page |
 |--------|-----------|------|
@@ -76,7 +76,7 @@ The main toolbar has no driver buttons. Choose the driver with the **Connection*
 | EtherNet/IP | Yes | [EtherNet/IP](Drivers-EtherNet-IP.md) |
 | IEC 60870-5-104 | Yes | [IEC 104](Drivers-IEC-104.md) |
 
-The driver choice is locked while a connection is live, while a file player is open, and for projects with more than one device (the project fixes the source list). See [Devices](Devices.md).
+You can't change the driver while a connection is live or while a file player is open. It is also locked for projects with more than one device (the project fixes the source list). See [Devices](Devices.md).
 
 ### Help and about
 
@@ -95,11 +95,11 @@ The driver choice is locked while a connection is live, while a file player is o
 
 ## Setup panel
 
-The Setup panel docks on the right edge of the window. It is where you choose how data is parsed, which driver to use, and what gets recorded. Drag its left edge to resize it and give the Dashboard more space.
+The Setup panel docks on the right edge of the window. Here you choose how data is parsed, which driver to use, and what gets recorded. If the Dashboard needs more space, drag the panel's left edge to resize it.
 
 ### Operation Mode
 
-The Operation Mode group picks the [operation mode](Operation-Modes.md):
+You pick the [operation mode](Operation-Modes.md) in the Operation Mode group:
 
 | Option | What it does |
 |--------|--------------|
@@ -110,13 +110,13 @@ The Operation Mode group picks the [operation mode](Operation-Modes.md):
 ### Connection
 
 - **Connection** selector: chooses the active driver, one entry per driver in the [driver table](#driver-selection). Each choice swaps in a driver-specific settings panel below it (port and baud rate for UART, host and port for Network, and so on). See [Communication Protocols](Communication-Protocols.md) and the per-driver pages under [Drivers](Drivers-UART.md).
-- An **API Server** status indicator appears in the panel header when the [TCP API](API-Reference.md) is enabled, showing whether clients are connected.
+- When the [TCP API](API-Reference.md) is enabled, an **API Server** status indicator appears in the panel header and shows whether clients are connected.
 
-For a project with two or more devices, the panel replaces the single-driver controls with an **Open Project Editor** button, because the project defines the source list. See [Devices](Devices.md).
+If the project has two or more devices, the single-driver controls give way to an **Open Project Editor** button, because the project defines the source list. See [Devices](Devices.md).
 
 ### Data export
 
-Switches that arm recording for the session. Each writes to a separate file or store and can be toggled independently. CSV Spreadsheet, Historian Database, and MDF4 Recording are disabled in Console Only mode; the Console Log switch stays available:
+These switches arm recording for the session. Each one writes to a separate file or store, and you can toggle them independently. In Console Only mode, CSV Spreadsheet, Historian Database, and MDF4 Recording are disabled, while the Console Log switch stays available:
 
 | Switch | What it records | Reference |
 |--------|-----------------|-----------|
@@ -125,15 +125,15 @@ Switches that arm recording for the session. Each writes to a separate file or s
 | **MDF4 Recording** **(Pro)** | An ASAM MDF4 measurement file. | [MDF4](MDF4.md) |
 | **Console Log** **(Pro)** | A transcript of the raw console stream. | [Console Log file location](#console-log-file-location) |
 
-The Start menu's Export submenu mirrors these switches. It calls the Console Log switch **Console Transcript**; they are the same recorder.
+The Start menu's Export submenu mirrors these switches. There the Console Log switch is called **Console Transcript**, but it is the same recorder.
 
 ### Console Log file location
 
-Console Log is a Pro feature. Each transcript is written under the workspace's `Console/<subfolder>/` directory, where `<subfolder>` is the project title (Project File mode), `Quick Plot`, or `Console` (Console Only mode). The file is named `yyyy_MMM_dd HH_mm_ss.txt`, with `_deviceN` appended for a multi-device Console Only session. ANSI escape sequences are stripped before writing, and the file is UTF-8 with a byte-order mark.
+Console Log is a Pro feature. Each transcript goes under the workspace's `Console/<subfolder>/` directory, where `<subfolder>` is the project title (Project File mode), `Quick Plot`, or `Console` (Console Only mode). The file is named `yyyy_MMM_dd HH_mm_ss.txt`. A multi-device Console Only session appends `_deviceN` to that. ANSI escape sequences are stripped before writing, and the file is UTF-8 with a byte-order mark.
 
 ## Console toolbar
 
-The console toolbar is free, except that **Attach** opens file transmission (Pro). The [console](Operation-Modes.md#console-only-mode) is the first screen you see. It has a ribbon toolbar above the output and a send row below it.
+The console toolbar is free, except that **Attach** opens file transmission (Pro). The [console](Operation-Modes.md#console-only-mode) is the first screen you see, with a ribbon toolbar above the output and a send row below it.
 
 ### Ribbon
 
@@ -152,7 +152,7 @@ The console toolbar is free, except that **Attach** opens file transmission (Pro
 
 The **Settings** popup holds the **Show Timestamp**, **Echo**, **Emulate VT-100** and **ANSI Colors** checkboxes (ANSI Colors is enabled only while VT-100 emulation is on), a **Scrollback Lines** field (default 1000, range 100 to 100000) and a **Cyclic Send Interval (ms)** field.
 
-With **Emulate VT-100** on, keystrokes typed into the console view are translated to VT-100 escape sequences (the terminal protocol used by shells and menu-driven firmware) and sent to the connected device, turning the console into an interactive terminal.
+With **Emulate VT-100** on, the console becomes an interactive terminal. Keystrokes you type into the console view are translated to VT-100 escape sequences (the terminal protocol used by shells and menu-driven firmware) and sent to the connected device.
 
 ### Send row
 
@@ -166,11 +166,11 @@ With **Emulate VT-100** on, keystrokes typed into the console view are translate
 | Command library | History, pinned commands and actions. Ticked pins can be sent in order as a [command list](Console-Automation.md#command-list) with **Run List** or **Loop**. |
 | Cyclic send | Repeats the current command every Cyclic Send Interval milliseconds. |
 
-On a multi-device project a device selector picks the target. Right-click the terminal for **Copy**, **Select all**, and **Clear**.
+In a multi-device project you pick the target with a device selector. Right-clicking the terminal gets you **Copy**, **Select all**, and **Clear**.
 
 ## Dashboard Start menu
 
-Click the leftmost **Menu** button on the dashboard taskbar to open the Start menu. It is the dashboard's main menu: workspaces, actions, plugins, tools, and the session controls.
+To open the Start menu, click the leftmost **Menu** button on the dashboard taskbar. This is the dashboard's main menu, and it holds workspaces, actions, plugins, tools, and the session controls.
 
 | Entry | Icon | What it does | Notes |
 |-------|------|--------------|-------|
@@ -209,15 +209,15 @@ The taskbar runs along the bottom of the dashboard.
 
 ### A note on workspaces
 
-Custom workspaces (Pro, Project File mode): a **workspace** is a saved arrangement of dashboard windows. Each project includes a default workspace. Add your own to keep different views of the same data (an overview screen, a diagnostics screen) and switch between them from the Start menu or the taskbar's workspace switcher. Only user-created workspaces can be renamed or deleted.
+Custom workspaces (Pro, Project File mode): a **workspace** is a saved arrangement of dashboard windows. Each project includes a default workspace. You can add your own to keep different views of the same data (an overview screen, a diagnostics screen), then switch between them from the Start menu or the taskbar's workspace switcher. Only user-created workspaces can be renamed or deleted.
 
 Free builds use the auto-generated workspaces.
 
-**Ctrl+K** opens the [Command Palette](Command-Palette.md), a searchable grid of every workspace alongside the dashboard's tools and open widgets. Type to filter, move with the arrow keys, press Enter to switch, or Escape to close.
+**Ctrl+K** opens the [Command Palette](Command-Palette.md), a searchable grid of every workspace alongside the dashboard's tools and open widgets. Type to filter and move with the arrow keys. Enter switches, and Escape closes the palette.
 
 ## Project Editor toolbar
 
-The [Project Editor](Project-Editor.md) has its own toolbar for building the project tree: file actions on the left, then a series of "add" buttons grouped by what they create. The large button in a group adds its common item, and the small buttons next to it add the specific variants.
+The [Project Editor](Project-Editor.md) has its own toolbar for building the project tree. File actions are on the left, followed by a series of "add" buttons grouped by what they create. In each group the large button adds the common item and the small buttons next to it add the specific variants.
 
 ### File
 
@@ -283,15 +283,15 @@ The [Project Editor](Project-Editor.md) has its own toolbar for building the pro
 | **Assistant** **(Pro)** | <img src="cmd:app.ai" alt="AI Assistant" width="16" height="16"> | Opens the [AI Assistant](AI-Assistant.md). | |
 | **Help Center** | <img src="cmd:editor.helpCenter" alt="Help Center" width="16" height="16"> | Opens the Project Editor documentation. | |
 
-The full set of dataset and widget configuration fields is described in the [Widget Reference](Widget-Reference.md) and [Project Editor](Project-Editor.md) pages.
+For the full set of dataset and widget configuration fields, see the [Widget Reference](Widget-Reference.md) and [Project Editor](Project-Editor.md) pages.
 
 ## Dashboard widget toolbars
 
-Most visualization widgets carry a small toolbar of icon buttons along their top edge. It appears only when the widget tile is large enough to fit it; shrink the tile and the toolbar hides to leave room for the data. Each tile saves its own toggle settings in the project file, so it remembers its state.
+Most visualization widgets have a small toolbar of icon buttons along their top edge. You only see it when the widget tile is large enough to fit it. Shrink the tile and the toolbar hides to leave room for the data. Each tile saves its own toggle settings in the project file, so it remembers its state.
 
-Shared by the plot-style widgets:
+The plot-style widgets share these buttons:
 
-- **Pause / Resume** stops the widget from ingesting new samples into its own buffer. Samples that arrive while paused are dropped, not shown after Resume. Other widgets and the device are unaffected. The icon swaps between a pause and a play glyph.
+- **Pause / Resume** stops the widget from ingesting new samples into its own buffer. Samples that arrive while paused are dropped, not shown after Resume. Other widgets and the device aren't affected. The icon swaps between a pause and a play glyph.
 - **Show Crosshair** overlays a tracking crosshair that follows the cursor.
 - **Reset View** returns pan and zoom to the default. It is disabled until you have zoomed or panned.
 - **Axis Range Settings** (gear icon) opens the **Axis Range Configuration** dialog, where you pin a minimum and maximum for the X and Y axes. Its **Reset** button returns the axes to auto-scaling.
@@ -315,11 +315,11 @@ The Plot toolbar runs along the top edge of each Plot tile and is free, except t
 
 ### Multi-Plot
 
-The Multi-Plot toolbar is free, except the Sweep and Trigger buttons (Pro). Buttons: Interpolation, Show X Axis Label, Show Y Axis Label, Show Crosshair, Pause / Resume, Sweep / Trigger Mode, Trigger Settings, Reset View, Axis Range Settings. They match [Plot](#plot), except there is no **Show Area Under Plot** (it does not apply to overlaid curves). In the Trigger Settings dialog, a **Source** option picks which curve the trigger watches. A per-curve legend with show / hide switches sits beside the chart. These buttons and Sweep / Trigger mode are documented in full on the [Plots](Plots.md) page.
+The Multi-Plot toolbar is free, except the Sweep and Trigger buttons (Pro). Buttons: Interpolation, Show X Axis Label, Show Y Axis Label, Show Crosshair, Pause / Resume, Sweep / Trigger Mode, Trigger Settings, Reset View, Axis Range Settings. They match [Plot](#plot), except there is no **Show Area Under Plot** (it doesn't apply to overlaid curves). The Trigger Settings dialog has a **Source** option that picks which curve the trigger watches. Beside the chart you get a per-curve legend with show / hide switches. The [Plots](Plots.md) page documents these buttons and Sweep / Trigger mode in full.
 
 ### FFT Plot
 
-The FFT Plot toolbar is free. Buttons: Interpolation, Show Area Under Plot, Show X Axis Label, Show Y Axis Label, Show Crosshair, Pause / Resume, Reset View, Axis Range Settings (the [Plot](#plot) set, minus Sweep / Trigger Mode and Trigger Settings). **Interpolation** switches the spectrum between raw points and interpolated curves, and the axis labels are the frequency (X) and magnitude (Y) labels. See the [FFT Plot](Widget-Reference.md#fft-plot) entry for window size and sampling-rate configuration.
+The FFT Plot toolbar is free. Buttons: Interpolation, Show Area Under Plot, Show X Axis Label, Show Y Axis Label, Show Crosshair, Pause / Resume, Reset View, Axis Range Settings (the [Plot](#plot) set, minus Sweep / Trigger Mode and Trigger Settings). **Interpolation** switches the spectrum between raw points and interpolated curves. The axis labels here are the frequency (X) and magnitude (Y) labels. For window size and sampling-rate configuration, see the [FFT Plot](Widget-Reference.md#fft-plot) entry.
 
 ### Waterfall (Pro)
 
@@ -391,7 +391,7 @@ Image View toolbar: along the top edge of each Image View tile.
 
 ### Widgets without a toolbar
 
-These widgets have no toolbar; their interaction is direct:
+These widgets have no toolbar, and you interact with them directly:
 
 - **Bar, Gauge, Meter, Compass, Clock** are two-page swipe views with no menu to hide a setting in. Swipe horizontally, or click the page-indicator dots at the bottom, to flip between the analog face and the large digital readout. The active page is saved per widget.
 - **Gyroscope** and **LED Panel** are display-only: nothing to click, they only report.
@@ -401,7 +401,7 @@ These widgets have no toolbar; their interaction is direct:
 
 ## Notification log
 
-Open the [notification](Notifications.md) log from **Start menu > Tools > Notifications** (Pro). It has a **Filter by channel** field, an unread-count badge, and a **Clear all notifications** button.
+You open the [notification](Notifications.md) log from **Start menu > Tools > Notifications** (Pro). In it you'll find a **Filter by channel** field, an unread-count badge, and a **Clear all notifications** button.
 
 ## See also
 

@@ -41,9 +41,9 @@ Any caller posts an event, and the Notification Log widget lists events in time 
 | `title`    | string | Short headline, shown in bold in the log. |
 | `subtitle` | string | Optional detail line under the title, word-wrapped. |
 
-[Alarm bands](Widget-Reference.md#alarm-bands) on a dataset post notifications automatically (channel `Alarms`); you do not call anything. A band-sourced row does not create a second annunciator point, because the band already drives it.
+[Alarm bands](Widget-Reference.md#alarm-bands) on a dataset post notifications automatically (channel `Alarms`); you don't call anything. A band-sourced row doesn't create a second annunciator point, because the band already drives it.
 
-Channels are not declared up front; they exist once something posts to them. Channel names are case-sensitive.
+You don't declare channels up front. A channel exists once something posts to it. Channel names are case-sensitive.
 
 ## Where notifications come from
 
@@ -81,7 +81,7 @@ Paste these into the **Transform** field of a dataset (pick Lua or JavaScript in
 
 ### Critical alarm with latch and resolve
 
-A transform runs on every frame. Without a latch, a value stuck above 900 would post a row on every frame. A 10 kHz transform would otherwise fill the log with the same row ten thousand times a second. Latch the state, post once on entry, then post a `Resolved` event when the condition clears:
+A transform runs on every frame, so without a latch a value stuck above 900 would post a row every time. A 10 kHz transform would otherwise fill the log with the same row ten thousand times a second. Latch the state, post once on entry, then post a `Resolved` event when the condition clears:
 
 ```lua
 local latched = false
@@ -176,23 +176,23 @@ The Notification Log is a Pro dashboard widget. Turn it on from **Start menu > T
 | **Filter by channel** | Case-sensitive substring match on the channel name, live as you type. |
 | **Clear all notifications** | Wipes the in-memory history and the dedup window. |
 
-There is one log per dashboard. It is not tied to any dataset group, and its position and size are saved with the project layout. With no events, it shows "No notifications yet".
+There's one log per dashboard. It isn't tied to any dataset group, and its position and size are saved with the project layout. With no events, it shows "No notifications yet".
 
-The history is wiped on every dashboard reset: disconnect, project reload and playback stop. Events from the previous session do not bleed into the new one.
+The history is wiped on every dashboard reset: disconnect, project reload and playback stop. Events from the previous session don't bleed into the new one.
 
 ## OS desktop notifications
 
-OS desktop notifications are a Pro feature. Open **Preferences**, select the **Notifications** tab (hidden in the free build) and turn on **System Notifications**. It is off by default.
+OS desktop notifications are a Pro feature. Open **Preferences**, select the **Notifications** tab (hidden in the free build) and turn on **System Notifications**. It's off by default.
 
-With it on, Warning and Critical events raise a tray toast even when Serial Studio is not the foreground window. The toast shows the channel and title on one line and the subtitle on a second. Info events never produce a toast.
+With it on, Warning and Critical events raise a tray toast even when Serial Studio isn't the foreground window. The toast shows the channel and title on one line and the subtitle on a second. Info events never produce a toast.
 
-It needs a system tray; the condition is that the platform reports one. Where it reports none, no toast appears and the log still records the event. Some Linux desktops, stock GNOME for one, hide tray icons without an extension.
+It needs a system tray, and the condition is that the platform reports one. Where it reports none, no toast appears, but the log still records the event. Some Linux desktops, stock GNOME for one, hide tray icons without an extension.
 
 ## Routing Qt log messages
 
-Serial Studio's own critical errors appear in the log on a `System` channel, with the title `Critical` and the message as the subtitle. To see its warnings there too, turn on **Route Warnings to Notifications** on the same **Notifications** tab (title `Warning`). This setting is on the Pro-only **Notifications** tab. It is off by default because Qt and QML emit warnings often during normal operation. With **System Notifications** also on, routed events raise tray toasts like any Warning or Critical.
+Serial Studio's own critical errors appear in the log on a `System` channel, with the title `Critical` and the message as the subtitle. To see its warnings there too, turn on **Route Warnings to Notifications** on the same **Notifications** tab (title `Warning`). This setting is on the Pro-only **Notifications** tab. It's off by default because Qt and QML emit warnings often during normal operation. With **System Notifications** also on, routed events raise tray toasts like any Warning or Critical.
 
-Events on the `System` and `Problems` channels never become alarm points on the annunciator, so a routed warning does not sound a siren.
+Events on the `System` and `Problems` channels never become alarm points on the annunciator, so a routed warning doesn't sound a siren.
 
 ## Rules and limits
 

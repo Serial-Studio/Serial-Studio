@@ -2,7 +2,7 @@
 
 An Arduino or ESP32 printing values with `Serial.println` over USB works fully in the GPL build you compile yourself, and in the official binary during the 14-day trial or with a license: connection, plots, dashboard, CSV export. Pro adds the other protocols (MQTT, Modbus, CAN, OPC UA and more), a handful of widgets and authoring features, and the official binary after its trial.
 
-An Arduino or ESP32 on a USB cable shows up as a serial port and uses the free **Serial/UART** driver. Raw USB and HID are for devices that do not present a serial port. Pick the bus type in the **Setup Panel**.
+An Arduino or ESP32 on a USB cable shows up as a serial port and uses the free **Serial/UART** driver. Raw USB and HID are for devices that don't present a serial port. Pick the bus type in the **Setup Panel**.
 
 ## Editions
 
@@ -161,13 +161,13 @@ See [Audio Driver](Drivers-Audio.md) | [Protocol Setup Guide](Protocol-Setup-Gui
 
 ### 3D Plot Widget
 
-The 3D Plot (Pro) draws X, Y, Z coordinates as a real-time scatter or line plot. It draws through the Qt Quick scene graph, so the GPU renders it with the Rendering Backend chosen in Preferences.
+The 3D Plot (Pro) draws X, Y, Z coordinates as a real-time scatter or line plot. Drawing goes through the Qt Quick scene graph, so the GPU renders it with the Rendering Backend chosen in Preferences.
 
 See [Widget Reference - 3D Plot](Widget-Reference.md#3d-plot-pro)
 
 ### Waterfall Widget
 
-The Waterfall (Pro) is a scrolling time-frequency plot (spectrogram) per dataset. Each row is one FFT magnitude spectrum, with the newest at the top. It reuses the dataset's FFT settings and offers fifteen color maps; the Y axis can follow another dataset for order tracking, such as RPM against frequency.
+The Waterfall (Pro) is a scrolling time-frequency plot (spectrogram) per dataset. Each row is one FFT magnitude spectrum, with the newest at the top. It reuses the dataset's FFT settings and offers fifteen color maps. For order tracking, such as RPM against frequency, the Y axis can follow another dataset.
 
 See [Widget Reference - Waterfall](Widget-Reference.md#waterfall-pro)
 
@@ -193,7 +193,7 @@ See [Devices - HID Devices](Devices.md#hid-device)
 
 ### Process I/O
 
-Process I/O (Pro) spawns a child process and reads its stdout, or connects to a named pipe/FIFO from an external process. A Python script or a synthetic data generator can feed a dashboard with no hardware attached.
+Process I/O (Pro) spawns a child process and reads its stdout, or connects to a named pipe/FIFO from an external process. That lets a Python script or a synthetic data generator feed a dashboard with no hardware attached.
 
 See [Devices - Process I/O](Devices.md#process-io)
 
@@ -240,7 +240,7 @@ The Notification Log (Pro) is the dashboard tool window that lists [notification
 
 ### Historian
 
-The Historian (Pro) records complete sessions (parsed frames, raw bytes, table snapshots, and project metadata) into a single SQLite `.db` file. It browses, tags, and exports stored sessions. The SQLite Player replays a recorded session through the live pipeline, so dashboards behave identically on recorded data. Session Reports turn the same database into a PDF with charts.
+The Historian (Pro) records complete sessions (parsed frames, raw bytes, table snapshots, and project metadata) into a single SQLite `.db` file. You can browse, tag, and export stored sessions from it. The SQLite Player replays a recorded session through the live pipeline, so dashboards behave identically on recorded data. Session Reports turn the same database into a PDF with charts.
 
 See [Historian](Historian.md) | [Session Reports](Session-Reports.md)
 

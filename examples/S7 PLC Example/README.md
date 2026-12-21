@@ -7,38 +7,38 @@
 ## Overview
 
 This project exercises Serial Studio's Siemens S7 client against a simulated CPU. The companion
-script is an ISO-on-TCP server that speaks just enough S7comm for a real session: it answers the
-class-0 connect request with a connect confirm, negotiates the message budget, and serves read
-requests out of one data block whose four values drift over time.
+script is an ISO-on-TCP server that speaks enough S7comm for a real session and no more. It
+answers the class-0 connect request with a connect confirm and negotiates the message budget.
+After that it serves read requests out of one data block whose four values drift over time.
 
-Nothing about the client is stubbed. The same handshake, the same PDU length negotiation and the
-same read service run against the simulator as against an S7-1500 in a cabinet.
+Nothing about the client is stubbed. The handshake, the PDU length negotiation and the read
+service that run against the simulator are the same ones that run against an S7-1500 in a cabinet.
 
 > S7 support needs a Serial Studio Pro license. See [serial-studio.com](https://serial-studio.com/)
 > for details.
 
 ## Requirements
 
-Python 3 standard library only. No `snap7`, no vendor DLL.
+The simulator uses the Python 3 standard library only. You don't need `snap7` or a vendor DLL.
 
 ## Running the simulator
 
 The bundled `S7 PLC Simulator.ssproj` starts the simulator for you. Its Control Loop launches
 `s7_plc_simulator.py` on `127.0.0.1` the moment you press **Connect**, and Serial Studio stops the
-helper again when you disconnect, change project, or quit. Open the project and connect; there is
+helper again when you disconnect, change project, or quit. Open the project and connect. There is
 nothing to run by hand.
 
-One caveat comes from the protocol itself. The ISO-TSAP port is fixed at 102, and ports below 1024
-are privileged on macOS and Linux, so unless Serial Studio is running with elevated privileges the
-auto-started helper cannot bind port 102 and the connection reports no CPU. Start the simulator by
-hand once before connecting when that happens:
+On macOS and Linux there is a catch. The ISO-TSAP port is fixed at 102, and ports below 1024 are
+privileged on both systems. Unless Serial Studio is running with elevated privileges, the
+auto-started helper cannot bind port 102 and the connection reports no CPU. When that happens,
+start the simulator by hand once before connecting:
 
 ```bash
 sudo python3 s7_plc_simulator.py
 ```
 
-Windows does not reserve low ports, so the auto-start binds 102 from an ordinary session; run it by
-hand from an Administrator prompt only if you prefer to:
+Windows does not reserve low ports, so the auto-start binds 102 from an ordinary session. Run it
+by hand from an Administrator prompt only if you prefer to:
 
 ```bash
 python s7_plc_simulator.py
@@ -64,7 +64,8 @@ The simulator serves one data block, `DB1`, eight bytes wide:
 | `DB1.DBB7` | BYTE | Cycle_Counter | Wraps every 256 simulation steps |
 
 Everything else is refused with the return code a real CPU sends for an address that does not
-exist, so a typo in the variable list shows up in the pane rather than as a plausible-looking zero.
+exist. A typo in the variable list therefore shows up in the pane, where otherwise you would get
+a plausible-looking zero.
 
 ## Address syntax
 
@@ -96,13 +97,13 @@ An optional `:TYPE` suffix overrides how the bytes are rendered, as long as it f
 | `DB1.DBW4:INT` | INT, signed 16-bit |
 | `DB1.DBB0:STRING[32]` | S7 STRING, 32 characters |
 
-This matters for the bundled project: `DB1.DBD0` alone would read the level as a 32-bit unsigned
+The bundled project depends on this. `DB1.DBD0` alone would read the level as a 32-bit unsigned
 integer full of float bits, which is why the variable is spelled `DB1.DBD0:REAL`.
 
 ## Rack and slot
 
-The rack and slot select the CPU inside the rack; a wrong pair is refused by the CPU at the ISO
-connect step, not later.
+The rack and slot select the CPU inside the rack. If the pair is wrong, the CPU refuses it at the
+ISO connect step, not later.
 
 | Family | Rack | Slot |
 |--------|------|------|
@@ -110,8 +111,8 @@ connect step, not later.
 | S7-1200, S7-1500 | 0 | 1 |
 | LOGO!, S7-200 SMART | 0 | 0 |
 
-The simulator accepts any rack and slot and prints what it was asked for, so both settings can be
-tried without hardware.
+The simulator accepts any rack and slot and prints what it was asked for, so you can try both
+settings without hardware.
 
 ## Real hardware
 
@@ -141,17 +142,17 @@ non-optimized, and PUT/GET is allowed by default.
    | `Motor_Speed` | `DB1.DBW4:INT` |
    | `Pump_Running` | `DB1.DBX6.0` |
 
-   The dialog validates each address as you type and refuses one that does not parse, so a bad
+   The dialog validates each address as you type. One that does not parse is refused, so a bad
    spelling never reaches the CPU.
 5. Press **Create Project from Variables**. The Project Editor opens with one group per memory
    area (here just `DB1`), a plot for each numeric variable and an LED for the bit.
 6. Save it, close the editor, and press **Connect**.
 
-Or open the bundled `S7 PLC Simulator.ssproj`, which is that generated project with units filled
-in.
+The bundled `S7 PLC Simulator.ssproj` is that generated project with units filled in, so you can
+open it and skip these steps.
 
-The variable list is frozen while a session is live: the wire layout is sized when the poll worker
-is configured, so adding a variable means disconnecting first.
+The variable list is frozen while a session is live. The wire layout is sized when the poll worker
+is configured, so to add a variable you have to disconnect first.
 
 ## Command line
 
@@ -174,12 +175,12 @@ the name.
 
 ## Notes
 
-- The driver polls; it never writes. Writing controller memory is out of scope for this driver, so
+- The driver polls and never writes. Writing controller memory is out of scope for this driver, so
   a read-only user account on the CPU is enough.
-- Values are latched: only variables whose value moved are published on a tick, so a
-  stalled process produces no frames rather than a stream of identical rows.
+- Values are latched. On each tick only the variables whose value moved are published, so a
+  stalled process produces no frames at all (you won't see a stream of identical rows).
 - If the connection is refused with "the controller refused the ISO connection", the rack or slot
   is wrong. If it opens but every variable reports "access denied", it is PUT/GET or optimized
   block access.
-- Add `DB1.DBB7` as a fourth variable to watch the simulator's cycle counter; the simulator serves
-  it already.
+- To watch the simulator's cycle counter, add `DB1.DBB7` as a fourth variable. The simulator
+  serves it already.

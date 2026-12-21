@@ -4,17 +4,17 @@
 
 **Prerequisites:** Serial Studio Pro and Python 3 for the simulator.
 
-A Python script that simulates a small electric motor on a test bench: a single accelerometer channel sees rotational imbalance, misalignment, a non-integer bearing-defect harmonic, and broadband noise; a stereo microphone in the enclosure picks up the airborne sound. The script sweeps the motor's RPM up and down so the **Waterfall** widget renders an order-tracking spectrogram, and two **Canvas** widgets draw an audio VU meter and a live system schematic, all from the same UDP stream.
+A Python script simulates a small electric motor on a test bench. A single accelerometer channel sees rotational imbalance, misalignment, a non-integer bearing-defect harmonic, and broadband noise, while a stereo microphone in the enclosure picks up the airborne sound. The script sweeps the motor's RPM up and down so the **Waterfall** widget renders an order-tracking spectrogram. Two **Canvas** widgets draw an audio VU meter and a live system schematic from the same UDP stream.
 
 ## Overview
 
 This example exercises both Pro widgets, Waterfall and Canvas:
 
-- **Waterfall (Campbell mode).** The vibration channel feeds a 512-sample FFT at 1 kHz. The waterfall's Y axis is bound to the RPM dataset, so the spectrogram becomes a Campbell diagram (frequency on X, RPM on Y, amplitude as color). Order lines (1×, 2×, 3×) appear as straight rays through the origin; the bearing harmonic at 5.43× shows up as a diagonal line at a different slope.
-- **Canvas (audio VU meter).** Broadcast-style stereo VU with green/yellow/red zones, peak-hold markers that hold for 1.4 s before falling away, and dB-scale tick labels. All drawn in ~200 lines of JavaScript inside the project file.
-- **Canvas (system schematic).** Live diagram of the rig: motor, bracket with accelerometer, and stereo microphones, each stage animated from its own dataset. The motor spins with RPM, the trace follows the vibration channel, and the mics pulse with level. ~380 lines of JavaScript.
+- **Waterfall (Campbell mode).** The vibration channel feeds a 512-sample FFT at 1 kHz. The waterfall's Y axis is bound to the RPM dataset, which turns the spectrogram into a Campbell diagram (frequency on X, RPM on Y, amplitude as color). Order lines (1×, 2×, 3×) appear as straight rays through the origin. The bearing harmonic at 5.43× shows up as a diagonal line at a different slope.
+- **Canvas (audio VU meter).** A broadcast-style stereo VU with green/yellow/red zones and dB-scale tick labels. Its peak-hold markers hold for 1.4 s before falling away. The whole meter is ~200 lines of JavaScript inside the project file.
+- **Canvas (system schematic).** A live diagram of the rig: motor, bracket with accelerometer, and stereo microphones, each stage animated from its own dataset. The motor spins with RPM, the trace follows the vibration channel, and the mics pulse with level. This one takes ~380 lines of JavaScript.
 
-Gauges for motor RPM and RMS vibration (computed by a rolling-RMS Lua transform on the vibration dataset) round out the dashboard so you can correlate spectrogram features with the sweep position.
+The dashboard also has gauges for motor RPM and RMS vibration, so you can correlate spectrogram features with the sweep position. A rolling-RMS Lua transform on the vibration dataset computes the RMS value.
 
 ## Widgets exercised
 
@@ -46,7 +46,7 @@ vibration,rpm,mic_left,mic_right\n
 
 ### 1. Start the simulator
 
-The project includes a control loop that launches `vibration_test_rig.py` with its defaults automatically when you connect, so for a quick look you can skip this step and jump to **2. Configure Serial Studio**. To explore the optional arguments below, run the simulator yourself before connecting (so the two don't run at once):
+For a quick look you can skip this step and jump to **2. Configure Serial Studio**: the project includes a control loop that launches `vibration_test_rig.py` with its defaults automatically when you connect. To explore the optional arguments below, run the simulator yourself before connecting, so the two don't run at once:
 
 ```bash
 python3 vibration_test_rig.py
@@ -77,7 +77,7 @@ python3 vibration_test_rig.py --bearing-amp 1.2 --sweep-period 8
 python3 vibration_test_rig.py --imbalance 0.4 --noise 0.02
 ```
 
-The script logs frame count and current RPM/vibration every two seconds.
+Every two seconds the script logs the frame count and the current RPM/vibration.
 
 ### 2. Configure Serial Studio
 
@@ -87,18 +87,18 @@ The script logs frame count and current RPM/vibration every two seconds.
 
 You should see:
 
-- The **Vibration (Campbell)** group rendering the Campbell diagram. Order lines from the imbalance harmonics will trace out as the RPM sweeps.
-- The **VU Meter** group with two horizontal bars rising and falling, with peak-hold markers that linger for ~1.4 s.
-- The **System Schematic** group animating the motor, bracket, and microphones in step with the live data.
-- The **Vibration Gauge** and **RPM trend** gauges tracking the rolling RMS level and the cosine sweep.
+- The **Vibration (Campbell)** group renders the Campbell diagram. Order lines from the imbalance harmonics trace out as the RPM sweeps.
+- In the **VU Meter** group, two horizontal bars rise and fall. Their peak-hold markers linger for ~1.4 s.
+- The **System Schematic** group animates the motor, bracket, and microphones in step with the live data.
+- The **Vibration Gauge** and **RPM trend** gauges track the rolling RMS level and the cosine sweep.
 
 ## What to play with
 
-- Open the **Project Editor** and pick either Canvas group — the JS source is right there in the editor. Tweak the color zones, the peak-hold time, the motor animation, then close the editor window — the code commits automatically and the widget recompiles.
-- Disable the bearing harmonic (`--bearing-amp 0`) and watch the diagonal line in the waterfall disappear, leaving only the rays from the integer harmonics.
-- Lower `--rate` to 250 Hz and notice how the waterfall still renders cleanly because the FFT sampling rate is fixed at 1 kHz inside the project. The Canvas widgets' `onFrame()` runs on the dashboard's UI refresh rate (default 60 Hz), so it ticks at the same rate at both 1000 Hz and 250 Hz; only dropping `--rate` below 60 Hz would slow it down.
+- Open the **Project Editor** and pick either Canvas group. The JS source is right there in the editor. Tweak the color zones, the peak-hold time or the motor animation, then close the editor window: the code commits automatically and the widget recompiles.
+- Disable the bearing harmonic (`--bearing-amp 0`). The diagonal line in the waterfall disappears and only the rays from the integer harmonics are left.
+- Lower `--rate` to 250 Hz. The waterfall still renders cleanly, because the FFT sampling rate is fixed at 1 kHz inside the project. The Canvas widgets' `onFrame()` runs on the dashboard's UI refresh rate (default 60 Hz), so it ticks at the same rate at both 1000 Hz and 250 Hz. Only dropping `--rate` below 60 Hz would slow it down.
 
 ## Files
 
-- `vibration_test_rig.py` — the UDP emitter.
-- `VibrationTestRig.ssproj` — Serial Studio project: 5 groups, two Canvas scripts, Waterfall in Campbell mode, Lua CSV parser.
+- `vibration_test_rig.py`: the UDP emitter.
+- `VibrationTestRig.ssproj`: Serial Studio project with 5 groups, two Canvas scripts, Waterfall in Campbell mode and a Lua CSV parser.

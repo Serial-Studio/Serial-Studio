@@ -2,7 +2,7 @@
 
 You ran a test bench for a week and now want to look at Tuesday's run again. The Historian keeps every connected session, from connect to disconnect, in one SQLite file (a single-file database most languages can read) per project. A year of test flights is one file, not 400 CSVs.
 
-You can browse, tag, annotate, export to CSV and replay any session through the dashboard. After a run, open **Historian**, pick the session and press **Replay**.
+You can browse, tag, annotate, export to CSV and replay any session through the dashboard. To see one again after a run, open **Historian**, pick the session and press **Replay**.
 
 The Historian is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. After a license or trial ends, Serial Studio stops opening the database. The file stays a standard SQLite database that any SQLite tool can read.
 
@@ -14,7 +14,7 @@ The Historian is a Pro feature. The official build runs Pro features with a lice
 4. Connect your device. Recording starts on connect, and each connection adds a new session to the project's database.
 5. Disconnect. Recording stops and the session's end timestamp is written.
 
-The session then appears in the Historian window. Serial Studio picks the path and creates the schema on first use. A background thread writes in batched transactions, so disk I/O does not block the data path.
+The session then appears in the Historian window. Serial Studio picks the path and creates the schema on first use. Writing happens on a background thread, in batched transactions, so disk I/O does not block the data path.
 
 ### File location
 
@@ -24,21 +24,21 @@ All sessions for a given project title live in a single `.db` file, grouped by p
 <Workspace>/Session Databases/<Project Title>/<Project Title>.db
 ```
 
-The workspace root is the folder set as the **Workspace Folder** in Settings. Project titles are sanitized so the filename is safe on every OS. Projects with no title fall back to `Untitled`. Sessions are separated inside the file by row, not by file.
+The workspace root is the folder set as the **Workspace Folder** in Settings. Project titles are sanitized so the filename is safe on every OS, and a project with no title falls back to `Untitled`. Sessions are separated inside the file by row, not by file.
 
-To keep one file per test instead, start Serial Studio with `--session-db <file>` (see the [Command-Line Interface](Command-Line-Interface.md#operator-runtime--export-pro)). Every session of that run goes into the file you name, whatever the project title, and the next normal start uses the project's own file again.
+If you'd rather keep one file per test, start Serial Studio with `--session-db <file>` (see the [Command-Line Interface](Command-Line-Interface.md#operator-runtime--export-pro)). Every session of that run goes into the file you name, whatever the project title. The next normal start uses the project's own file again.
 
 ## What gets recorded
 
-A line like `25.3,1013` from `Serial.println` becomes two datasets, Temperature and Pressure, and each frame's values are stored with their time. "Final" values are what the dashboard shows, after any [dataset transform](Dataset-Transforms.md); "pre-transform" values are the same numbers before the transform ran. Both are stored, numeric and text.
+A line like `25.3,1013` from `Serial.println` becomes two datasets, Temperature and Pressure, and each frame's values are stored with their time. "Final" values are what the dashboard shows, after any [dataset transform](Dataset-Transforms.md), and "pre-transform" values are the same numbers before the transform ran. Both are stored, numeric and text.
 
-Each session also stores every raw byte that arrived on the driver exactly as received, and your [Variables](Variables.md), polled once a second with only the changed ones written. It keeps a snapshot of the project JSON as it was when recording started. That is how a session recorded with one version of the project replays faithfully later, even if the live project has changed.
+Each session also stores every raw byte that arrived on the driver exactly as received, and your [Variables](Variables.md), polled once a second with only the changed ones written. On top of that it keeps a snapshot of the project JSON as it was when recording started, which is how a session recorded with one version of the project replays faithfully later, even if the live project has changed.
 
 Replay re-renders widgets from the stored final values. The raw byte stream is archived for inspection, CSV, or external analysis, but it is not re-parsed during replay.
 
 ## The Historian window
 
-Open the Historian from the **Historian** button on the toolbar. Without an active Pro license or trial, the button shows the trial/activation prompt instead of the window. The window opens one project's database and lists every session recorded in that file, newest first.
+The **Historian** button on the toolbar opens the Historian. Without an active Pro license or trial, the button shows the trial/activation prompt instead of the window. The window opens one project's database and lists every session recorded in that file, newest first.
 
 In operator mode (see [Operator Deployments](Operator-Deployments.md)) the Historian opens only while Historian Database is on, and it shows only the current project's database.
 
@@ -50,21 +50,21 @@ Select a session, then use the toolbar buttons (**Replay**, **Export CSV**, **Ex
 - Tag it with freeform labels such as `flight-test` or `anomaly`, and add notes. Tags are shared across every session in the project database, so one label can group sessions from different runs. In operator mode only the session being recorded accepts notes; completed sessions are read-only.
 - Delete it, with its blocks, raw bytes, tags and table snapshots, in a single transaction.
 
-**Restore Project** extracts the project JSON embedded in the session into a standalone `.ssproj` file and opens it in the editor. **Lock** sets a password on the database that blocks session deletion until you unlock it with the same password. There is no password recovery, so store it somewhere safe.
+**Restore Project** extracts the project JSON embedded in the session into a standalone `.ssproj` file and opens it in the editor. **Lock** sets a password on the database, and session deletion is blocked until you unlock it with the same password. There is no password recovery, so store it somewhere safe.
 
 ## Replay
 
-To replay a Historian session, select it in the Historian window and press **Replay**. Replay (Pro) plays the session back through the dashboard as if the device were connected, and drives MQTT and the API like a live connection. CSV, MDF4 and Historian recording are suppressed while any player (CSV, MDF4 or Historian replay) is open, so replaying a session writes no new export files.
+To replay a Historian session, select it in the Historian window and press **Replay**. Replay (Pro) plays the session back through the dashboard as if the device were connected, and drives MQTT and the API like a live connection. While any player (CSV, MDF4 or Historian replay) is open, CSV, MDF4 and Historian recording are suppressed, so replaying a session writes no new export files.
 
-Play/Pause, previous/next frame and a progress slider work as in the [CSV player](CSV-Export-Playback.md).
+The controls are the ones from the [CSV player](CSV-Export-Playback.md): Play/Pause, previous/next frame and a progress slider.
 
-When replay starts, Serial Studio saves the current operation mode and project path, and the session's embedded project is restored for the run. When replay ends, it restores the saved operation mode and project path. You can replay a session while your live project differs.
+When replay starts, Serial Studio saves the current operation mode and project path, and the session's embedded project is restored for the run. When replay ends, it restores the saved operation mode and project path. This means you can replay a session while your live project differs.
 
-Replay is read-only. It does not modify the recorded session.
+Replay is read-only and does not modify the recorded session.
 
 ## Performance notes
 
-Sessions are written in Write-Ahead-Logging (WAL) mode with `synchronous=NORMAL`. WAL lets the Historian and external tools read the database while a recording is running.
+Sessions are written in Write-Ahead-Logging (WAL) mode with `synchronous=NORMAL`. Because of WAL, the Historian and external tools can read the database while a recording is running.
 
 | Setting                          | Value |
 |----------------------------------|-------|
@@ -74,9 +74,9 @@ Sessions are written in Write-Ahead-Logging (WAL) mode with `synchronous=NORMAL`
 | Table-snapshot queue             | 1,024 entries |
 | Table-snapshot rows per transaction | up to 1,000 |
 
-When the disk falls behind and the block queue fills, the dropped blocks are counted in `sessions.frames_dropped`.
+If the disk falls behind and the block queue fills, blocks are dropped, and the dropped ones are counted in `sessions.frames_dropped`.
 
-Databases grow linearly with data rate and session length. As a floor, each stored numeric value takes 8 bytes (float64), twice that with its pre-transform twin, plus the raw bytes. No retention policy exists: delete sessions in the Historian window or with the `sessions.*` API commands.
+Databases grow linearly with data rate and session length. As a floor, each stored numeric value takes 8 bytes (float64), twice that with its pre-transform twin, plus the raw bytes. There is no retention policy: delete sessions in the Historian window or with the `sessions.*` API commands.
 
 ## Choosing between CSV, MDF4, Historian and reports
 
@@ -91,11 +91,11 @@ Session reports are rendered on demand from the database.
 
 ## Database format (for developers)
 
-The Historian file is a standard SQLite 3 database: no custom container, no compression, no encryption. Any SQLite client can open it directly, so recorded sessions are usable from your own software without going through Serial Studio at all. The schema is created with `PRAGMA user_version = 4` and evolves additively (new columns and tables are added, existing ones are never renamed or reordered), so queries that name their columns keep working across application upgrades.
+The Historian file is a standard SQLite 3 database: no custom container, no compression, no encryption. Any SQLite client can open it directly, so you can use recorded sessions from your own software without going through Serial Studio at all. The schema is created with `PRAGMA user_version = 4` and evolves additively (new columns and tables are added, existing ones are never renamed or reordered). Queries that name their columns therefore keep working across application upgrades.
 
-The database runs in WAL mode (see [Performance notes](#performance-notes)), so reading it while Serial Studio is recording is safe. Open it read-only from external tools (`file:...?mode=ro` in SQLite URI syntax): a second writer makes the recorder's transactions wait on the lock or fail with `SQLITE_BUSY`.
+The database runs in WAL mode (see [Performance notes](#performance-notes)), so reading it while Serial Studio is recording is safe. From external tools, open it read-only (`file:...?mode=ro` in SQLite URI syntax), because a second writer makes the recorder's transactions wait on the lock or fail with `SQLITE_BUSY`.
 
-The recording and the Historian can also be driven programmatically. The [API](API-Reference.md) exposes the `sessions.*` commands, such as `sessions.setExportEnabled`, `sessions.list` and `sessions.replay`, and the `--session-export` flag in the [Command-Line Interface](Command-Line-Interface.md) turns recording on at startup.
+You can also drive the recording and the Historian from code. The [API](API-Reference.md) exposes the `sessions.*` commands, such as `sessions.setExportEnabled`, `sessions.list` and `sessions.replay`, and the `--session-export` flag in the [Command-Line Interface](Command-Line-Interface.md) turns recording on at startup.
 
 ### Tables
 
@@ -107,15 +107,15 @@ The recording and the Historian can also be driven programmatically. The [API](A
 | `sessions`        | Project title, start and end time, embedded project JSON (`project_json`), notes |
 | `columns`         | Dataset title, group, units, widget type, virtual flag |
 
-Databases recorded by older versions store per-frame rows in `readings` (one row per dataset per frame, `raw_*` and `final_*` value pairs) and `stream_blocks` (float64 sample blobs encoded like `values_blob`) instead of `blocks`. Current builds still read those tables for replay and CSV export, but no longer write them; `sessions.capture_format` records which format a session uses (`2` for the block format, `1` or NULL for the legacy per-frame format).
+Databases recorded by older versions store per-frame rows in `readings` (one row per dataset per frame, `raw_*` and `final_*` value pairs) and `stream_blocks` (float64 sample blobs encoded like `values_blob`) instead of `blocks`. Current builds still read those tables for replay and CSV export, but no longer write them. To tell which format a session uses, read `sessions.capture_format` (`2` for the block format, `1` or NULL for the legacy per-frame format).
 
 ### Timestamps
 
-Every `*_ns` column is a 64-bit signed integer counting nanoseconds from the session's first recorded sample, not from the Unix epoch. The wall-clock anchor is `sessions.started_at`, an ISO 8601 local timestamp such as `2026-08-20T14:03:11`; add a `timestamp_ns` value to it to place a sample in calendar time. `sessions.ended_at` uses the same format. Within `raw_bytes`, timestamps are strictly increasing: entries that arrive in the same nanosecond are stepped forward by 1 ns so ordering is unambiguous.
+Every `*_ns` column is a 64-bit signed integer counting nanoseconds from the session's first recorded sample, not from the Unix epoch. The wall-clock anchor is `sessions.started_at`, an ISO 8601 local timestamp such as `2026-08-20T14:03:11`. To place a sample in calendar time, add a `timestamp_ns` value to it. `sessions.ended_at` uses the same format. Within `raw_bytes`, timestamps are strictly increasing: entries that arrive in the same nanosecond are stepped forward by 1 ns so ordering is unambiguous.
 
 ### Sample data: the `blocks` table
 
-One row per dataset per published block, for frame-driven and stream-driven sources alike. Join `blocks` to `columns` on `(session_id, unique_id)` to resolve the dataset's title, group, units, and widget type.
+There is one row per dataset per published block, for frame-driven and stream-driven sources alike. To resolve the dataset's title, group, units, and widget type, join `blocks` to `columns` on `(session_id, unique_id)`.
 
 | Column | Meaning |
 |--------|---------|
@@ -137,7 +137,7 @@ The sample payloads are binary blobs, all little-endian regardless of the record
 | `raw_texts` | Same encoding as `texts`, the pre-transform text; NULL unless the dataset has both |
 | `times` | `frames` int64 values: per-sample nanosecond offsets from `t0_ns`; present only when `dt_ns` is 0 |
 
-A blob whose length does not match `frames` (times 8 for the fixed-width blobs) is truncated or foreign; reject it rather than decoding past its end.
+A blob whose length does not match `frames` (times 8 for the fixed-width blobs) is truncated or foreign. Reject it; do not decode past its end.
 
 ### Metadata tables
 
@@ -151,7 +151,7 @@ A blob whose length does not match `frames` (times 8 for the fixed-width blobs) 
 
 ### Reading a session from Python
 
-To pull a dataset into your own tooling, decode the blobs directly. This reads the `Temperature` dataset of session 1.
+You can pull a dataset into your own tooling by decoding the blobs directly. This script reads the `Temperature` dataset of session 1.
 
 ```python
 import sqlite3
@@ -177,7 +177,7 @@ for t0, dt, frames, blob, times in db.execute(query, (1,)):
         stamps = [t0 + off for off in struct.unpack(f"<{frames}q", times)]
 ```
 
-Each iteration yields one block: `values` holds the final values and `stamps` their session-relative timestamps in nanoseconds. The same pattern with `raw_values` recovers pre-transform values, and `texts` decodes by walking uint32 length prefixes.
+Each iteration yields one block: `values` holds the final values and `stamps` their session-relative timestamps in nanoseconds. Use the same pattern with `raw_values` to recover pre-transform values. For `texts`, walk the uint32 length prefixes.
 
 ## See also
 

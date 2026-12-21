@@ -1,6 +1,6 @@
 # Remote Dashboard
 
-The hardware is on a test stand in another room, and you want its dashboard on your desk. Remote Dashboard does that: the Serial Studio next to the hardware is the *publisher*, the one on your desk is the *viewer*, and the viewer shows the same groups, datasets, and live values. Remote Dashboard is in both the free and Pro editions; no license is needed on either side.
+The hardware is on a test stand in another room, and you want its dashboard on your desk. That's what Remote Dashboard is for. The Serial Studio next to the hardware is the *publisher*, the one on your desk is the *viewer*, and the viewer shows the same groups, datasets, and live values. Remote Dashboard is in both the free and Pro editions; no license is needed on either side.
 
 The view is read-only. Nothing you do on the viewer reaches the device, and the viewer's own project on disk is never modified. The device stays plugged into the publisher; the viewer only needs a network route to it. The link uses Serial Studio's API Server (a network port, 7777 by default), which is off until you turn it on.
 
@@ -11,7 +11,7 @@ The view is read-only. Nothing you do on the viewer reaches the device, and the 
 3. Run the **Remote Dashboard** command from the [command palette](Command-Palette.md) (**Ctrl+K**, **Cmd+K** on macOS).
 4. Leave Host `127.0.0.1`, Port `7777`, Token empty, and press **Attach**.
 
-Local connections need no token. With no device connected, expect the status line "connected, the remote is not producing data": a one-machine test shows the layout, not live values. For live values, run the viewer on a second machine and follow the next two sections.
+Local connections need no token. With no device connected, expect the status line "connected, the remote is not producing data". A one-machine test shows the layout, not live values. To see live values, run the viewer on a second machine and follow the next two sections.
 
 ## Publisher: allow incoming viewers
 
@@ -44,7 +44,7 @@ Before attaching, the publisher must have **Enable API Server** on, plus **Allow
 
 3. Press **Attach**.
 
-A viewer cannot attach while its own device connection or a recording is active. The dialog shows "Disconnect the local device or close the open recording first." and **Attach** stays disabled.
+A viewer can't attach while its own device connection or a recording is active. The dialog shows "Disconnect the local device or close the open recording first." and **Attach** stays disabled.
 
 The status line shows the link state:
 
@@ -59,13 +59,13 @@ If an attach fails, the status line shows the failure reason instead.
 
 While attached, the toolbar's **Connect** button is replaced by a **Remote Dashboard** button. Click it to reopen the dialog and press **Detach**. Detach restores whatever the viewer was doing before: its own project, operation mode, and connection state.
 
-The viewer asks for 60 Hz; the publisher grants the lower of that and its own dashboard refresh rate, between 1 and 60 Hz. The status line shows the negotiated rate.
+The viewer asks for 60 Hz, and the publisher grants the lower of that and its own dashboard refresh rate, between 1 and 60 Hz. The status line shows the negotiated rate.
 
 Endpoints and their tokens are remembered in the viewer's application settings, and the dialog reopens with the last used publisher filled in.
 
 ## Headless publisher
 
-Only needed for a machine with no screen, such as an embedded PC. `serial-studio` is the installed application executable (see [Command Line Interface](Command-Line-Interface.md)). Provision the publisher from the command line:
+You only need this for a machine with no screen, such as an embedded PC. `serial-studio` is the installed application executable (see [Command Line Interface](Command-Line-Interface.md)). Provision the publisher from the command line:
 
 ```bash
 serial-studio --headless --api-server --api-external --api-token-file /etc/serial-studio/token
@@ -87,7 +87,7 @@ The project is sent whole, but the viewer strips the publisher's logic when it l
 
 On a home or lab network this is fine; across the internet, tunnel it. The link is not encrypted, so use Remote Dashboard on a trusted network, or through an SSH tunnel or a VPN when it must cross an untrusted one. Keep **Allow External API Connections** off when no remote viewer is expected.
 
-A viewer only displays. A spoofed publisher can make it show a wrong number. It cannot make it run anything. Before the viewer loads the publisher's project it removes the frame parsers, dataset transforms and transform libraries, the Control Loop, the output widgets' transmit functions, every source's connection settings, and the MQTT publisher and InfluxDB blocks. The viewer parses nothing, writes to no device, and opens no connection of its own.
+A viewer only displays. A spoofed publisher can make it show a wrong number, but it cannot make it run anything. Before the viewer loads the publisher's project it removes the frame parsers, dataset transforms and transform libraries, the Control Loop, the output widgets' transmit functions, every source's connection settings, and the MQTT publisher and InfluxDB blocks. The viewer parses nothing, writes to no device, and opens no connection of its own.
 
 Canvas widgets (user-written drawing scripts) still draw, but their script runs on a draw-only surface that cannot call the API or reach devices, files, or processes. See [Canvas widget](Canvas-Widget.md#canvas-code-on-a-remote-dashboard).
 
@@ -99,6 +99,6 @@ Known exposures:
 
 ## See also
 
-- [API Reference](API-Reference.md) — the API server, token handling, and external access.
-- [Command Line Interface](Command-Line-Interface.md) — headless and provisioning flags.
-- [Operator Deployments](Operator-Deployments.md) — locking down the watching station.
+- [API Reference](API-Reference.md): the API server, token handling, and external access.
+- [Command Line Interface](Command-Line-Interface.md): headless and provisioning flags.
+- [Operator Deployments](Operator-Deployments.md): locking down the watching station.

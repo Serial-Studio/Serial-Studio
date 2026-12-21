@@ -1,12 +1,12 @@
 # Modbus Driver (Pro)
 
-Your PLC, power meter or simulator answers on port 502 and you want its registers on a dashboard. Serial Studio polls the device as a Modbus master over **Modbus TCP** (Ethernet) or **Modbus RTU** (serial) and turns each reply into a binary frame for the frame parser. A [register-map importer](Auto-Generating-Projects.md) builds the whole project from a vendor CSV/XML/JSON file. Modbus is how PLCs and meters expose numbered registers; if your board just prints text lines, use [Drivers: UART](Drivers-UART.md) instead.
+Your PLC, power meter or simulator answers on port 502 and you want its registers on a dashboard. Serial Studio polls the device as a Modbus master over **Modbus TCP** (Ethernet) or **Modbus RTU** (serial) and turns each reply into a binary frame for the frame parser. A [register-map importer](Auto-Generating-Projects.md) builds the whole project from a vendor CSV/XML/JSON file. Modbus is how PLCs and meters expose numbered registers. If your board only prints text lines, use [Drivers: UART](Drivers-UART.md) instead.
 
 Modbus is a Serial Studio Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free](Pro-vs-Free.md).
 
 ## Quick start
 
-This reads four holding registers from a Modbus TCP server. With no device yet, run any Modbus TCP simulator on your machine (most bind port 5020).
+This reads four holding registers from a Modbus TCP server. If you don't have a device yet, run any Modbus TCP simulator on your machine (most bind port 5020).
 
 1. In the **Setup** panel, open the **Connection** dropdown and choose **Modbus**.
 2. Leave **Protocol** on Modbus TCP, **Host** on `127.0.0.1` and **Port** on `5020`. A real device usually listens on 502.
@@ -30,7 +30,7 @@ To skip the hand-written parser, use **Generate Project** in the register-groups
 
 To watch a Modbus RTU line that another master is polling, without polling it yourself, connect with the UART driver and open the [bus monitor](Bus-Monitor.md). It lists each request and response and flags the ones that failed.
 
-Serial Studio acts as the master (Modbus client). Each connection has a slave address (called Unit ID on TCP) that its register groups follow by default, and any group may name a slave of its own, so one connection can read several devices sharing a bus.
+Serial Studio acts as the master (Modbus client). Each connection has a slave address (called Unit ID on TCP) that its register groups follow by default. Any group may name a slave of its own, which is how one connection reads several devices sharing a bus.
 
 Writes from [Output Controls](Output-Controls.md) target holding registers on the connection's own slave. A write payload is a big-endian start address followed by one 16-bit value per register, so it covers anything from a single register up to the 123 a Write Multiple Registers request can carry. The `modbusWriteRegister` and `modbusWriteRegisters` helpers (see the [SDK](SerialStudio-SDK.md)) build it for you.
 
@@ -51,19 +51,21 @@ Setup is a hierarchy, all under **Connection: Modbus** in the **Setup** panel:
    - **Slave Address**, optional. Leave it empty and the group is read from the connection's own slave; set 1 to 247 to read that block from another device on the same bus. This is how one RS-485 pair carrying, say, a PLC on address 1 and a power meter on address 2 becomes a single connection. Every reply names the device that sent it in the first byte of the frame, so a frame parser tells them apart by that byte rather than by counting frames.
 4. **Poll Interval (ms).** How often Serial Studio restarts the read cycle. Default 100 ms, clamped to 50-60000 ms. `io.modbus.setPollInterval` accepts 10 and up, but the driver raises anything under 50 to 50. Serial lines are slower: a 60-register read takes about 140 ms of wire time alone at 9600 baud (a ~133-byte round trip), plus device processing time.
 
-On each poll tick, Serial Studio reads the groups sequentially: it sends the request for the first group, waits for the reply, then moves to the next. Each reply is published to the frame parser as its own binary frame in RTU layout, `[slave address, function code, byte count, data...]`, with no CRC appended; the same layout is used on TCP connections. Register data arrives big-endian (high byte first); coil and discrete-input data arrives as packed bits, least-significant bit first. A reply that reports an error produces no frame. If a reply is still outstanding when the timer fires again, that cycle is skipped, so a slow slave lowers the effective poll rate instead of queueing requests. Requests time out after 1000 ms with 3 retries. Polling and reply handling are event-driven; [Threading and Timing Guarantees](Threading-and-Timing.md) says which thread processes replies.
+On each poll tick, Serial Studio reads the groups one after another: it sends the request for the first group, waits for the reply, then moves to the next. Each reply is published to the frame parser as its own binary frame in RTU layout, `[slave address, function code, byte count, data...]`, with no CRC appended; the same layout is used on TCP connections. Register data arrives big-endian (high byte first), while coil and discrete-input data arrives as packed bits, least-significant bit first. A reply that reports an error produces no frame.
 
-Use the **Binary (Direct)** decoder with no frame delimiters. Because the groups arrive as separate frames, a hand-written parser must tell them apart by the first byte (slave address) and the function code; the auto-generated parser routes each reply by the unit, function code and byte count it carries. See [Frame Parser Scripting](Frame-Parser.md).
+If a reply is still outstanding when the timer fires again, that cycle is skipped, so a slow slave lowers the effective poll rate instead of queueing requests. Requests time out after 1000 ms with 3 retries. Polling and reply handling are event-driven; [Threading and Timing Guarantees](Threading-and-Timing.md) says which thread processes replies.
+
+Use the **Binary (Direct)** decoder with no frame delimiters. The groups arrive as separate frames, so a hand-written parser must tell them apart by the first byte (slave address) and the function code. The auto-generated parser routes each reply by the unit, function code and byte count it carries. See [Frame Parser Scripting](Frame-Parser.md).
 
 ### Auto-generation
 
-For devices with documented register maps, the [Modbus map importer](Auto-Generating-Projects.md) reads vendor CSV/XML/JSON files and generates the register groups, datasets, and a complete Lua frame parser. It is the recommended starting point:
+If your device has a documented register map, start with the [Modbus map importer](Auto-Generating-Projects.md). It reads vendor CSV/XML/JSON files and generates the register groups, datasets, and a complete Lua frame parser:
 
 1. With **Connection: Modbus** selected in the **Setup** panel, click **Import Register Map…**.
 2. Choose the CSV, XML or JSON file.
 3. Review the registers in the preview dialog and confirm. The groups load into the driver.
 
-Without a vendor file, the **Generate Project** button in the register-groups dialog builds an equivalent project from the groups configured by hand.
+If you have no vendor file, the **Generate Project** button in the register-groups dialog builds an equivalent project from the groups you configured by hand.
 
 A map can describe a whole bus: a `slave` column puts each register on its unit, so one connection polls several devices and the generated parser routes every reply by the unit, function code and byte count the reply carries rather than by polling order (a dropped reply no longer shifts the ones after it). `bit` rows expose one bit of a register as a light in an LED Panel group, `rw` rows become output controls, and `order` fixes a device's word order. The full column reference is in [Protocol Setup Guides](Protocol-Setup-Guides.md#modbus-register-map-import-pro).
 
@@ -92,7 +94,7 @@ For step-by-step setup, see the [Protocol Setup Guides, Modbus section](Protocol
 
 ## Common pitfalls
 
-Modbus driver symptoms in Serial Studio Pro:
+What usually goes wrong with the Modbus driver in Serial Studio Pro, and how to fix it:
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
@@ -106,7 +108,7 @@ Modbus driver symptoms in Serial Studio Pro:
 
 ## Modbus overview
 
-Modbus is a request/response, master/slave protocol for reading and writing memory locations on a remote device. The master polls; the slave answers. There is no streaming and no push, so continuous data needs continuous polling.
+Modbus is a request/response, master/slave protocol for reading and writing memory locations on a remote device. The master polls and the slave answers. Nothing is streamed or pushed, so if you want continuous data you have to poll continuously.
 
 ### The four register tables
 
@@ -126,7 +128,7 @@ Addresses inside each table go from 0 to 65535. Vendors document them in two way
 - **PLC numbering** (1-based, table-prefixed): `40001`-`49999` for holding registers, `30001`-`39999` for input registers, and so on.
 - **Protocol numbering** (0-based, no prefix): `0`-`65535` per table.
 
-Modbus on the wire uses protocol numbering, and so does Serial Studio. Holding register `40100` in PLC numbering is *address 99* in protocol numbering. Off-by-one is the most common Modbus debugging story.
+Modbus on the wire uses protocol numbering, and so does Serial Studio. Holding register `40100` in PLC numbering is *address 99* in protocol numbering, and getting that off by one is the most common Modbus debugging story.
 
 ### Function codes
 
@@ -161,7 +163,7 @@ Byte and word order are device-specific:
 | Byte swap inside each register | `badc` | `0x3412` | `0x7856` |
 | Fully reversed | `dcba` | `0x7856` | `0x3412` |
 
-The table shows how `0x12345678` lands in two registers. Vendor documentation specifies the order. The register-map importer assumes big-endian (an empty `order` cell); a register map can state another order per entry with an `order` column, and the generated parser undoes it before decoding.
+The table shows how `0x12345678` lands in two registers; the vendor documentation says which order your device uses. The register-map importer assumes big-endian (an empty `order` cell). A register map can state another order per entry with an `order` column, and the generated parser undoes it before decoding.
 
 ### RTU vs TCP
 

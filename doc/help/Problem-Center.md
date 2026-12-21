@@ -1,6 +1,6 @@
 # Problem Center
 
-You press **Connect**, bytes scroll through the console, and the dashboard stays empty. The Problem Center names the reason. It is a standing list of what is wrong with the current session: project mistakes that leave a widget empty, link conditions that corrupt or drop frames, script errors that stop parsing, and extension packages that failed to load. The Problem Center is available in every edition; a few audio and MQTT broker diagnostics exist only in Pro.
+You press **Connect**, bytes scroll through the console, and the dashboard stays empty. The Problem Center names the reason. It's a standing list of what is wrong with the current session: project mistakes that leave a widget empty, link conditions that corrupt or drop frames, script errors that stop parsing, and extension packages that failed to load. The Problem Center is available in every edition; a few audio and MQTT broker diagnostics exist only in Pro.
 
 ## Overview
 
@@ -24,7 +24,7 @@ A frame is one message from your device, such as `1,2,3` followed by a newline. 
 - **Cause**: the link has received a number of bytes over the last few seconds without completing a single frame.
 - **Remedy**: check the frame detection mode and the start/end delimiters of the source; they must match what the device sends.
 
-**Go To** opens the source in the Project Editor. Fix the delimiter and the row is gone on the next check. You do not need to dismiss the row; the next check removes it.
+**Go To** opens the source in the Project Editor. Fix the delimiter and the row is gone on the next check. You don't need to dismiss the row, because the next check removes it.
 
 ## The window
 
@@ -41,7 +41,7 @@ Each row shows the severity icon, the title, the checker that produced it, the e
 ## Reading the list when the dashboard is blank
 
 1. Open the Problem Center. An error-severity finding from `link.statistics` or `script.parser` names the stage where data stops. A dashboard that stays empty while the console scrolls is almost always a delimiter mismatch.
-   - `link.statistics` with **Data is arriving but no frames are extracted**: the delimiters do not match what the device sends.
+   - `link.statistics` with **Data is arriving but no frames are extracted**: the delimiters don't match what the device sends.
    - A frames-without-values finding: the frame parser returns nothing.
    - `script.parser`: the parser was switched off after running too long.
 2. With no link findings, look for `project.*` errors: a dangling axis or a dataset with no frame position renders an empty widget with no message anywhere else.
@@ -110,7 +110,7 @@ Checks come in two classes:
 | Instant | Serial port presence and device-node permissions, Bluetooth adapter power and permission, audio backend and input devices, host and port configuration | Complete before the window opens |
 | Probing | Host name resolution and a bounded TCP connect to the configured network or MQTT endpoint | Run in the background, 2 s for the lookup and 3 s for the connect per endpoint, 15 s for the whole run |
 
-Runs also start automatically when a connection attempt fails: the instant checks run at once, and the probes run at most once per 30 s per bus so a retry loop cannot flood a broker. Connecting successfully clears that bus's findings.
+Runs also start automatically when a connection attempt fails: the instant checks run at once, and the probes run at most once per 30 s per bus so a retry loop can't flood a broker. Connecting successfully clears that bus's findings.
 
 Results appear in the Problem Center under the checkers `diagnostics.serial`, `diagnostics.bluetooth`, `diagnostics.network`, `diagnostics.broker` (Pro), and `diagnostics.audio` (Pro). The MQTT broker probe and the audio checks are Pro; the other findings are in every edition. A failed check shows as **Error** in the window.
 

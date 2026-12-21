@@ -1,8 +1,8 @@
 # Discover Serial Studio
 
-Serial Studio is a cross-platform dashboard tool for visualizing data from embedded and industrial devices in real time. It works with serial ports, Bluetooth LE, MQTT, Modbus, CAN Bus, OPC UA, Siemens S7comm, EtherNet/IP, IEC 60870-5-104, TCP/UDP, and more.
+Serial Studio is a cross-platform dashboard tool that shows data from embedded and industrial devices in real time. It works with serial ports, Bluetooth LE, MQTT, Modbus, CAN Bus, OPC UA, Siemens S7comm, EtherNet/IP, IEC 60870-5-104, TCP/UDP, and more.
 
-Hobbyists, educators, and professional engineers can all use it to go from raw data to a live dashboard without writing code.
+Hobbyists, educators, and professional engineers can all use it to get from raw data to a live dashboard without writing code.
 
 ## What people use it for
 
@@ -15,17 +15,17 @@ Hobbyists, educators, and professional engineers can all use it to go from raw d
 - An FFT spectrum and waterfall display for audio and vibration analysis
 - A ground station style interface for student and research projects
 
-See the [use case catalog](doc/help/Use-Cases.md) for detailed setups grouped by connection type, and the
-[comparison guide](doc/help/Comparison.md) for how Serial Studio differs from the Arduino
-Serial Plotter, Processing, MATLAB, LabVIEW, and Grafana.
+The [use case catalog](doc/help/Use-Cases.md) has detailed setups grouped by connection type. If you are
+weighing it against the Arduino Serial Plotter, Processing, MATLAB, LabVIEW, or Grafana, the
+[comparison guide](doc/help/Comparison.md) covers how Serial Studio differs from each.
 
 ## Get started
 
-The full documentation and help center lives here:
+The full documentation and help center is at:
 
 **<https://serial-studio.com/help>**
 
-You'll find getting-started guides, protocol setup instructions, widget references, use cases, troubleshooting tips, and FAQs.
+It has getting-started guides, protocol setup instructions, widget references, use cases, troubleshooting tips, and FAQs.
 
 ## Quick links
 

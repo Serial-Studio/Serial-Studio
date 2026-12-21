@@ -2,9 +2,9 @@
 
 ## Overview
 
-Your device prints readings, and you want every frame in a database, or an FFT window Serial Studio does not draw. A plugin is that script: a small program (Python is the easiest) that Serial Studio launches and that talks to it over localhost.
+Your device prints readings, and you want every frame in a database, or an FFT window Serial Studio doesn't draw. A plugin is that script: a small program (Python is the easiest) that Serial Studio launches and that talks to it over localhost.
 
-Plugins can be written in any language (Python, C++, Go, Rust, Node.js) and are installed and started from the [Extension Manager](Extensions.md), which you open with the **Extensions** toolbar button. This page is for writing one; to install one, see [Extensions](Extensions.md).
+You can write a plugin in any language (Python, C++, Go, Rust, Node.js). You install and start it from the [Extension Manager](Extensions.md), which you open with the **Extensions** toolbar button. This page is for writing one; to install one, see [Extensions](Extensions.md).
 
 Plugins and the default repository work in the free edition. Adding, listing or removing other repositories (Repository Settings and the `extensions.*Repository` commands) requires Serial Studio Pro, see [Pro vs Free](Pro-vs-Free.md).
 
@@ -22,9 +22,9 @@ flowchart LR
 4. The plugin connects to Serial Studio and starts sending commands or reading data.
 5. You click **Stop** (or quit Serial Studio) to end the plugin.
 
-Serial Studio also stops running plugins when the device disconnects and relaunches them when a device connects again, except plugins you stopped yourself or that exited on their own. Plugins do not run in a deployment package session, see [Operator Deployments](Operator-Deployments.md).
+Serial Studio also stops running plugins when the device disconnects and relaunches them when a device connects again, except plugins you stopped yourself or that exited on their own. Plugins don't run in a deployment package session, see [Operator Deployments](Operator-Deployments.md).
 
-The API Server is the local server Serial Studio exposes for scripts. It is off by default and listens on port 7777. The gRPC server (port 8888, a faster streaming protocol you only need at high frame rates) runs only while the API Server is on. If you start your script yourself, or test with `nc`, turn on **Preferences > General > API & Plugins > Enable API Server** first. The port is the **API Server Port** field below it.
+The API Server is the local server Serial Studio exposes for scripts. It's off by default and listens on port 7777. The gRPC server (port 8888, a faster streaming protocol you only need at high frame rates) runs only while the API Server is on. If you start your script yourself, or test with `nc`, turn on **Preferences > General > API & Plugins > Enable API Server** first. The port is the **API Server Port** field below it.
 
 ## Getting Started
 
@@ -77,7 +77,7 @@ while True:
 
 While a device is streaming, the server also pushes frame batches, raw data and lifecycle events on the same socket. Reading line by line and matching responses by `id`, as above, keeps them apart. See [Server-Push Messages](API-Reference.md#server-push-messages).
 
-To try it in two minutes, turn on the API Server (**Preferences > General > API & Plugins > Enable API Server**), save `plugin.py` and run `python3 plugin.py`. It prints `Connected: False` once a second until a device connects, then `True`. It is not much, but it is a plugin.
+To try it in two minutes, turn on the API Server (**Preferences > General > API & Plugins > Enable API Server**), save `plugin.py` and run `python3 plugin.py`. It prints `Connected: False` once a second until a device connects, then `True`. It isn't much, but it's a plugin.
 
 To run it from the Extension Manager instead, the folder needs a `manifest.json` and a SHA-256 digest for `plugin.py`, and installing a local folder needs Serial Studio Pro. The `info.json` above lists `plugin.py` without a digest, so add one first (see [File Digests](#file-digests) and [Testing Your Plugin](#testing-your-plugin)). Started from the Extension Manager, a terminal window opens and the plugin runs only while a device is connected, so it prints `Connected: True`.
 
@@ -191,7 +191,7 @@ fi
 | `dependencies` | No | Array of `{name, executables, url, pip}`. Serial Studio checks `executables` on `PATH` before launch. |
 | `icon` | No | Relative path to an image, shown next to the plugin in the Extension Manager's installed-plugins list. |
 
-Before launch, Serial Studio looks for each `executables` entry on `PATH` and shows a "Missing Dependency" dialog with a link to `url` if none is found (**Yes** opens the page, and the launch is cancelled either way). An entry with a `pip` key skips that check; Serial Studio does not run `pip` itself, it only logs "[Setup] Installing required packages" when no `venv` folder exists, so install the packages from your launcher script:
+Before launch, Serial Studio looks for each `executables` entry on `PATH` and shows a "Missing Dependency" dialog with a link to `url` if none is found (**Yes** opens the page, and the launch is cancelled either way). An entry with a `pip` key skips that check; Serial Studio doesn't run `pip` itself, it only logs "[Setup] Installing required packages" when no `venv` folder exists, so install the packages from your launcher script:
 
 ```json
 "dependencies": [
@@ -234,7 +234,7 @@ Before launch, Serial Studio looks for each `executables` entry on `PATH` and sh
 
 ## Platform-Specific Builds
 
-Plugins can provide different entry points for each operating system and architecture with the `platforms` field in `info.json`:
+A plugin can have a different entry point for each operating system and architecture. You set them in the `platforms` field in `info.json`:
 
 ```json
 "platforms": {
@@ -287,7 +287,7 @@ Plugins that were running when the device disconnected are relaunched at the nex
 
 ## Lifecycle Events
 
-The API Server broadcasts events to all connected TCP/JSON clients as standalone JSON lines. gRPC clients do not receive them; they can poll `io.getStatus` or watch stream activity instead.
+The API Server broadcasts events to all connected TCP/JSON clients as standalone JSON lines. gRPC clients don't receive them; they can poll `io.getStatus` or watch stream activity instead.
 
 | Event | When | Typical Plugin Action |
 |-------|------|----------------------|
@@ -333,7 +333,7 @@ In the free edition, turn on the API Server and run `python3 plugin.py` yourself
 3. Click **Run** in the Extension Manager detail view.
 4. Read the plugin's output and errors in the log on the Extension Manager detail view, or set `"terminal": true` to read them in the terminal window that opens.
 
-Copying files into the Extensions folder by hand does not work: Run refuses a plugin Serial Studio has not installed.
+Copying files into the Extensions folder by hand doesn't work: Run refuses a plugin Serial Studio hasn't installed.
 
 ### Testing the API Connection
 

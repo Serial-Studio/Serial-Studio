@@ -6,23 +6,23 @@
 
 ## Overview
 
-This project shows how to use Serial Studio to visualize data from a heart pulse sensor connected to an Arduino. The Arduino sketch reads raw data from the pulse sensor, applies a low-pass filter to remove high-frequency noise, and uses a moving average filter to smooth the signal further. The filtered signal is sent over serial for real-time visualization.
+A heart pulse sensor is connected to an Arduino, and Serial Studio plots what it reads. The sketch takes raw data from the sensor and runs it through a low-pass filter to remove high-frequency noise, then through a moving average filter to smooth the signal further. The filtered signal goes out over serial for real-time visualization.
 
-With Serial Studio you can use the **Quick Plot** feature to visualize the data, the same way you would with the Arduino IDE's Serial Plotter, and you can also export the data to a playable CSV for later analysis.
+In Serial Studio, **Quick Plot** draws the data the same way the Arduino IDE's Serial Plotter would. You can also export the data to a playable CSV for later analysis.
 
 ![Pulse sensor data in Serial Studio](doc/screenshot.png)
 
-**Compatibility.** Works with any pulse sensor module connected to an analog pin on an Arduino. The program uses A0.
+Any pulse sensor module connected to an analog pin on an Arduino works. The program uses A0.
 
 ### Photoplethysmogram (PPG) background
 
-A photoplethysmogram (PPG) is a signal that measures changes in blood volume in small blood vessels of the skin. It uses a light source (typically an LED) to shine light on the skin, and a phototransistor to measure how much light is reflected or passed through. When the heart beats, the amount of blood in the skin changes, which changes how much light is absorbed. The result is a waveform that shows each heartbeat as a peak.
+A photoplethysmogram (PPG) is a signal that measures changes in blood volume in small blood vessels of the skin. A light source (typically an LED) shines on the skin, and a phototransistor measures how much of that light is reflected or passed through. Each heartbeat changes the amount of blood in the skin, and with it how much light is absorbed. On the waveform, every beat shows up as a peak.
 
-PPG sensors are often used in pulse oximeters to measure heart rate and estimate blood oxygen. They can also provide info about breathing patterns and blood flow. The exact shape of the PPG waveform depends on where the sensor sits on the body, since tissue composition and vascular structure affect the signal.
+Pulse oximeters often use PPG sensors to measure heart rate and estimate blood oxygen. The signal can also tell you about breathing patterns and blood flow. Its exact shape depends on where the sensor sits on the body, since tissue composition and vascular structure affect it.
 
 ## Hardware setup
 
-You need a [pulse sensor](https://pulsesensor.com/) and an Arduino. Connect the sensor's signal output to A0.
+You need a [pulse sensor](https://pulsesensor.com/) and an Arduino. The sensor's signal output goes to A0.
 
 ### Connections
 
@@ -33,44 +33,29 @@ the sensor to 5V and GND on the Arduino.
 
 ### 1. Arduino sketch (`PulseSensor.ino`)
 
-The sketch reads the analog value from the pulse sensor, applies filtering, and sends the filtered data over the serial port.
+The sketch reads the raw analog value from the sensor on A0 and passes it through two filtering stages:
 
-**What it does:**
+1. Low-pass filter to reduce high-frequency noise in the raw readings.
+2. Moving-average filter to smooth the filtered signal further.
 
-- **Low-pass filter.** Smooths out high-frequency noise from the raw readings.
-- **Moving-average filter.** Further smooths the filtered signal.
-- **Serial output.** The final filtered value is printed to serial at 115200 baud for Serial Studio.
-
-**Code structure.** The sketch reads raw data from the sensor on A0, then processes it through two filtering stages:
-
-1. Low-pass filter to reduce high-frequency noise.
-2. Moving-average filter to smooth further.
-
-The filtered signal is printed to serial so Serial Studio can visualize it.
+It prints the final filtered value to serial at 115200 baud, where Serial Studio picks it up.
 
 ### 2. Serial Studio configuration
 
 **Using Quick Plot:**
 
-1. **Download and install Serial Studio.** Visit [Serial Studio's website](https://serial-studio.com/) to download and install.
-2. **Open Serial Studio.**
-   - Connect your Arduino to the computer.
-   - Launch Serial Studio and pick the right serial port.
-   - Set the baud rate to 115200 to match the sketch.
-3. **Enable Quick Plot.** In the Setup pane, set **Operation Mode** to Quick Plot. It plots all numeric values it receives, line by line, like the Arduino IDE's Serial Plotter.
-4. **CSV export.** Serial Studio can export a playable CSV file even if you haven't created a project. Good for offline analysis or sharing.
+1. If you don't have Serial Studio yet, download and install it from [Serial Studio's website](https://serial-studio.com/).
+2. Connect your Arduino to the computer, launch Serial Studio and pick the right serial port. Set the baud rate to 115200 to match the sketch.
+3. In the Setup pane, set **Operation Mode** to Quick Plot. It plots all numeric values it receives, line by line, like the Arduino IDE's Serial Plotter.
+4. Export a CSV if you want one. Serial Studio can write a playable CSV file even if you haven't created a project, which is handy for offline analysis or sharing.
 
 ![Serial Studio Quick Plot](doc/csv.png)
 
 ### 3. Viewing filtered pulse data
 
-Once Serial Studio is set up:
-
-- Pick the correct serial port and set the baud rate to 115200.
-- The filtered pulse signal plots in real time.
-- Save the data straight from Serial Studio for offline analysis.
+With the correct serial port picked and the baud rate at 115200, the filtered pulse signal plots in real time. You can save the data straight from Serial Studio for offline analysis.
 
 ### Troubleshooting
 
-- **No data in Quick Plot.** Make sure the pulse sensor is wired correctly and the serial port and baud rate match.
-- **Noise in the plot.** If the signal looks noisy, adjust the low-pass filter coefficient (`lowPassAlpha`) in the sketch.
+- **No data in Quick Plot.** Check the pulse sensor's wiring, then check that the serial port and baud rate match.
+- **Noise in the plot.** Adjust the low-pass filter coefficient (`lowPassAlpha`) in the sketch.

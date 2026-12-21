@@ -4,7 +4,7 @@ Your ESP32 publishes a reading to an MQTT broker and you want it on a dashboard.
 
 MQTT Subscriber is a Pro feature. The official build runs Pro features with a license or during the 14-day trial that starts at first launch. See [Pro vs Free Features](Pro-vs-Free.md). Without an active license or trial, Connect fails with the dialog "MQTT Feature Requires a Commercial License" and the source does not open. If the license lapses while connected, received messages are dropped and logged.
 
-New to MQTT? [MQTT Topics & Semantics](MQTT-Topics.md) explains brokers, topics and wildcards in five minutes.
+If MQTT is new to you, [MQTT Topics & Semantics](MQTT-Topics.md) explains brokers, topics and wildcards in five minutes.
 
 ## Quick start
 
@@ -30,7 +30,7 @@ client.publish("yourname/sensor", "23.5,48.2");
 
 ## What an MQTT subscriber sees
 
-The broker keeps a routing table. When a publisher posts to a topic, the broker forwards a copy of the payload to every client whose **topic filter** matches. The driver subscribes at QoS 0 and passes each matching payload to the [frame parser](Frame-Parser.md), the same one a UART source uses. Empty payloads and messages that do not match the filter are dropped.
+The broker keeps a routing table. When a publisher posts to a topic, the broker forwards a copy of the payload to every client whose **topic filter** matches. The driver subscribes at QoS 0 and passes each matching payload to the [frame parser](Frame-Parser.md), the same one a UART source uses. Empty payloads are dropped, and so are messages that don't match the filter.
 
 ```mermaid
 flowchart LR
@@ -42,11 +42,11 @@ flowchart LR
 
 The broker keeps message boundaries: a 200-byte publish arrives as one 200-byte read. In Project File mode, set **Frame Detection Method** to **No Delimiters** on the source (Project Editor, source settings) and each message is one frame, which suits most MQTT payloads. If the payload carries start or end delimiters, set them there instead.
 
-A filter like `sensors/+/temp` accepts many publishers on one source, and Serial Studio cannot tell them apart from the bytes alone. If the dashboard has to distinguish them, put the publisher's identity in the payload (an ID column in CSV, a `device` field in JSON) or use one source per publisher.
+A filter like `sensors/+/temp` accepts many publishers on one source, and Serial Studio can't tell them apart from the bytes alone. When the dashboard has to distinguish them, put the publisher's identity in the payload (an ID column in CSV, a `device` field in JSON) or use one source per publisher.
 
 ### Payload expectations
 
-The driver does not decode the payload. It hands the bytes to the frame parser of the source's [operation mode](Operation-Modes.md):
+The driver doesn't decode the payload itself; it hands the bytes to the frame parser of the source's [operation mode](Operation-Modes.md):
 
 - **Quick Plot (Auto-Detected Format)** plots comma-separated numbers: publish `23.5,48.2,1013.25` and each value becomes a plot.
 - **Parse via Project File** uses whatever the project's parser accepts: JSON (with a parser that calls `JSON.parse(frame)`), CSV, fixed-byte structs, binary.
@@ -54,7 +54,7 @@ The driver does not decode the payload. It hands the bytes to the frame parser o
 
 ## Fields
 
-The same settings appear in two places: the Project Editor (the source's **Connection Settings**) and the main window's **Setup** pane. The tables use the Project Editor labels. Port and Topic Filter are enough for a first connection.
+You'll find the same settings in two places, the Project Editor (the source's **Connection Settings**) and the main window's **Setup** pane. The tables use the Project Editor labels. Port and Topic Filter are enough for a first connection.
 
 | Field | Controls |
 |-------|----------|
@@ -82,7 +82,7 @@ The TLS fields:
 | **ALPN (MQTT over port 443)** | Offer an ALPN protocol during the TLS handshake, which is how a broker multiplexes MQTT onto port 443. Off by default. |
 | **ALPN Protocol** | The protocol name to offer, shown only while ALPN is on. Default `x-amzn-mqtt-ca`, the name AWS IoT Core expects on port 443; other brokers document their own. |
 
-ALPN applies to the handshake only. Offering the wrong protocol name is refused during the handshake, so a failure here reads as a TLS error, not an MQTT one.
+ALPN applies to the handshake only. If you offer the wrong protocol name, it's refused during the handshake, so a failure here reads as a TLS error, not an MQTT one.
 
 The Setup pane adds a **Regenerate** button beside **Client ID**, a **CA Certificates** row whose **Load From Folder…** button imports PEM certificates for self-signed brokers, and **Browse…** buttons beside **Client Certificate** and **Private Key** (both hidden unless **Use SSL/TLS** is on). It omits **Auto Keep Alive** and shortens four labels: **Version**, **Use SSL/TLS**, **Peer Verify** and **Verify Depth**.
 
@@ -102,7 +102,7 @@ Each MQTT source has its own broker session, TLS settings and subscription, so a
 
 Each source has its own frame parser, and its datasets stay tied to their source.
 
-Two sources on one broker work as they are: each gets its own random **Client ID**, so there is no clash unless you copy an ID from one source to another. Two clients sharing an ID is a hallway with one name tag: the broker keeps the newer connection and throws out the older, and with auto-reconnect they can keep kicking each other. In the Project Editor, type a different **Client ID** by hand; the Setup pane also has a **Regenerate** button beside it.
+Two sources on one broker work as they are: each gets its own random **Client ID**, so there's no clash unless you copy an ID from one source to another. Two clients sharing an ID is a hallway with one name tag: the broker keeps the newer connection and throws out the older, and with auto-reconnect they can keep kicking each other. In the Project Editor, type a different **Client ID** by hand; the Setup pane also has a **Regenerate** button beside it.
 
 ## TLS
 
@@ -140,7 +140,7 @@ Tick **Sparkplug** in the Setup pane's MQTT section; the Project Editor does not
 | **Group ID** | Restricts the subscription to one group. Empty means every group on the broker. Wildcards and `/` are refused, because a group id is a single topic element. |
 | **Create Project from Births** | A button in the **Sparkplug Project** row. Generates a project from the metrics discovered so far. Enabled once the source is connected. |
 
-Decoding is driven by birth certificates. A node's birth certificate names its metrics and hands out the numeric aliases its later data messages carry. A data message with no birth yet, or with an alias the birth never declared, is held until the birth arrives and counted if it cannot be resolved. Every edge node also gets a synthetic `Online` metric carrying its birth and death state, so a node that dies reads as offline instead of merely going stale. Sequence numbers are checked per node, and a gap is counted rather than interpolated over.
+Birth certificates drive the decoding. A node's birth certificate names its metrics and hands out the numeric aliases its later data messages carry. A data message with no birth yet, or with an alias the birth never declared, is held until the birth arrives and counted if it cannot be resolved. Every edge node also gets a synthetic `Online` metric carrying its birth and death state, so a node that dies reads as offline instead of merely going stale. Sequence numbers are checked per node, and a gap is counted rather than interpolated over.
 
 Traffic past these ceilings is refused and counted.
 
@@ -157,7 +157,7 @@ Traffic past these ceilings is refused and counted.
 
 Connect first, let the birth certificates arrive, then click **Create Project from Births**. The button builds a project with one MQTT Subscriber source carrying the broker settings and the group id, one group per publishing scope (an edge node, or a device when the node publishes devices), one dataset per discovered metric, and a Built-In frame parser using the **Sparkplug** template. The template's schema parameter is machine-managed: connect again to discover more metrics and generate again rather than editing it by hand. Generating before any birth has arrived reports that nothing was discovered instead of writing an empty project.
 
-The project opens in the Project Editor for customization.
+The project then opens in the Project Editor, where you can customize it.
 
 ### Publishing as an edge node
 

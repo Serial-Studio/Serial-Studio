@@ -10,7 +10,7 @@ If you have no project yet, follow [Getting Started](Getting-Started.md) first. 
 
 ## Plot and Multi-Plot
 
-A **Plot** shows one dataset (enable it with `graph: true`). A **Multi-Plot** overlays several signals from one group on a shared axis with a color legend, which suits comparing channels such as the three axes of an accelerometer (set the group's widget to Multi-Plot). Both are configured in the Project Editor.
+A **Plot** shows one dataset (enable it with `graph: true`). A **Multi-Plot** overlays several signals from one group on a shared axis with a color legend, which suits comparing channels such as the three axes of an accelerometer (set the group's widget to Multi-Plot). You configure both in the Project Editor.
 
 | You want to                           | Use                                                            |
 |---------------------------------------|----------------------------------------------------------------|
@@ -22,7 +22,7 @@ A **Plot** shows one dataset (enable it with `graph: true`). A **Multi-Plot** ov
 
 ## How the X axis works
 
-Time is the default. Change it with the **X-Axis Source** field in the Project Editor (`xAxis` in the project file): on a dataset it offers Time, Samples, or another dataset; on a Multi-Plot group it offers Time or Samples.
+Time is the default. To change it, use the **X-Axis Source** field in the Project Editor (`xAxis` in the project file). On a dataset it offers Time, Samples, or another dataset, and on a Multi-Plot group it offers Time or Samples.
 
 | X axis      | Set by X-Axis Source                              | Reads as                                  |
 |-------------|---------------------------------------------------|-------------------------------------------|
@@ -30,7 +30,7 @@ Time is the default. Change it with the **X-Axis Source** field in the Project E
 | **Samples** | Samples                                           | Sample index, 0 to N, newest at the right |
 | **Custom**  | Another dataset (Plot only)                       | That dataset's value (XY / scatter)       |
 
-A **time** plot scrolls: it shows the most recent window of data, as wide as the dashboard time range, with the newest reading pinned at the right edge. A **custom X axis** plots one dataset against another instead of against time, which gives XY traces such as a phase plot or an I-V curve.
+A **time** plot scrolls: it shows the most recent window of data, as wide as the dashboard time range, with the newest reading pinned at the right edge. With a **custom X axis**, one dataset is plotted against another and not against time, and the result is an XY trace such as a phase plot or an I-V curve.
 
 Two settings control how much history a plot keeps:
 
@@ -39,9 +39,9 @@ Two settings control how much history a plot keeps:
 | **Time Range**  | Width of the scrolling time window              | Presets: 1, 2, 5, 10, 20, 50, 100, 200, 500 ms; 1, 2, 5, 10, 20, 30, 60, 120, 300 s. Typed values snap to the nearest. Default 10 s.  | Project Editor toolbar (saved as `plotTimeRange`) and Preferences, Plotting tab       |
 | **Point Count** | Samples kept per signal (window width on a Samples plot) | 10 to 100000 in steps of 10. Default 1000.                           | Project Editor toolbar (saved as `pointCount`) and Preferences, Plotting tab          |
 
-The Project Editor values are saved into the project file; the Preferences dialog applies them to the live dashboard.
+The Project Editor values are saved into the project file, while the Preferences dialog applies them to the live dashboard.
 
-The Y axis auto-scales to the data by default. Pin it with `plotMin` / `plotMax` in the project file (the Y-axis minimum and maximum fields in the Project Editor), or from the **Axis Range** dialog on the toolbar. **Logarithmic Y Axis** scales it in decades, and values at or below zero are drawn at the bottom. **Logarithmic X Axis** (Project Editor, dataset form) is available when X-Axis Source is Samples or another dataset, not Time.
+By default the Y axis auto-scales to the data. You can pin it with `plotMin` / `plotMax` in the project file (the Y-axis minimum and maximum fields in the Project Editor), or from the **Axis Range** dialog on the toolbar. **Logarithmic Y Axis** scales it in decades, and values at or below zero are drawn at the bottom. **Logarithmic X Axis** (Project Editor, dataset form) is available when X-Axis Source is Samples or another dataset, not Time.
 
 ## Toolbar controls
 
@@ -65,14 +65,14 @@ Drag inside the plot to pan and scroll to zoom; **Reset View** undoes both. Thes
 
 ## Lanes
 
-A Multi-Plot draws every channel against one Y axis, so a 0 to 1 flag is a flat line next to a 0 to 4000 count. Press **Lanes** in the toolbar to split the plot into one band per visible channel. The bands share the X axis and have equal height. Each band scales to its own channel and shows the channel's name and Y range in its top-left corner.
+A Multi-Plot draws every channel against one Y axis, so a 0 to 1 flag is a flat line next to a 0 to 4000 count. Press **Lanes** in the toolbar to split the plot into one band per visible channel. The bands share the X axis and have equal height, but each one scales to its own channel and shows the channel's name and Y range in its top-left corner.
 
 - A channel you hide in the legend gives up its band, and the others grow to fill the space.
 - Pause, the X cursors, and pan and zoom along X work as in the overlaid view.
 - A channel with a fixed plot range in the Project Editor uses that range. Other channels scale to the visible data.
 - The **Lanes** setting is saved with the widget.
 
-Lanes are not available on a Multi-Plot with a logarithmic Y axis or a single channel. Trigger settings cannot be edited while Lanes is on, because a trigger level belongs to the shared axis. The *none* line style draws connected lines in lane mode.
+Lanes aren't available on a Multi-Plot with a logarithmic Y axis or a single channel. You also can't edit trigger settings while Lanes is on, because a trigger level belongs to the shared axis. The *none* line style draws connected lines in lane mode.
 
 ## Sweep / Trigger mode (Pro)
 
@@ -84,7 +84,7 @@ Turn it on with the **Sweep** button, then open **Trigger Settings**. For a firs
 
 ### Trigger: what starts each sweep
 
-In Sweep / Trigger mode (Pro), the Trigger Settings dialog sets the **trigger**, the event that begins a new sweep. You choose the value the signal must cross (the **Level**) and the direction of the crossing (the **Slope**, Rising or Falling). Each time the signal crosses that level in that direction, a fresh sweep starts there, which keeps successive sweeps aligned. While the dialog is open, a horizontal line on the plot marks the Level; drag it to change Level and the dialog field follows.
+In Sweep / Trigger mode (Pro), the Trigger Settings dialog sets the **trigger**, the event that begins a new sweep. You choose the value the signal must cross (the **Level**) and the direction of the crossing (the **Slope**, Rising or Falling). Each time the signal crosses that level in that direction, a fresh sweep starts there, which keeps successive sweeps aligned. While the dialog is open, a horizontal line on the plot marks the Level. Drag that line to change Level and the dialog field follows.
 
 There are three **modes**:
 

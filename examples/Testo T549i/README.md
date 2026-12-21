@@ -4,16 +4,16 @@
 
 **Prerequisites:** a Testo T549i pressure probe and a Bluetooth adapter. Serial Studio's free features are enough.
 
-This [Serial Studio](https://github.com/Serial-Studio/Serial-Studio) project turns a [Testo T549i](https://www.testo.com/en/testo-549i/p/0560-2549-02) high-pressure smart probe into a live dashboard over [Bluetooth Low Energy](https://en.wikipedia.org/wiki/Bluetooth_Low_Energy). It is a complete tour of Serial Studio's automation stack in one small project: a Control Loop wakes the probe, a binary frame parser decodes the raw stream, and per-dataset Lua transforms derive the engineering units.
+This [Serial Studio](https://github.com/Serial-Studio/Serial-Studio) project turns a [Testo T549i](https://www.testo.com/en/testo-549i/p/0560-2549-02) high-pressure smart probe into a live dashboard over [Bluetooth Low Energy](https://en.wikipedia.org/wiki/Bluetooth_Low_Energy). The project is small, but it uses every layer of Serial Studio's automation stack. A Control Loop wakes the probe and a binary frame parser decodes the raw stream. Per-dataset Lua transforms then derive the engineering units.
 
 <div align="center"><img src="doc/testo-t549i.jpg" height=220px/></div>
 
 ## What it does
 
-- Restores the probe's GATT configuration from the project: service `0xFFF0`, notify characteristic `0xFFF2`, both saved by UUID.
-- Sends the vendor "enable measurement" handshake to write characteristic `0xFFF1` from the project's Control Loop, so the probe starts streaming without any phone app.
-- Decodes the probe's binary notifications with a JavaScript frame parser that emits raw device units only: differential pressure in pascal and battery level in percent.
-- Converts pascal into psi with a one-line Lua transform, and shows the result on a plot, a meter, and a battery bar.
+- The project restores the probe's GATT configuration: service `0xFFF0` and notify characteristic `0xFFF2`, both saved by UUID.
+- Its Control Loop sends the vendor "enable measurement" handshake to write characteristic `0xFFF1`, so the probe starts streaming without any phone app.
+- A JavaScript frame parser decodes the probe's binary notifications. It emits raw device units only: differential pressure in pascal and battery level in percent.
+- A one-line Lua transform converts pascal into psi. The result shows on a plot, a meter, and a battery bar.
 
 ## The BLE protocol
 
@@ -25,7 +25,7 @@ The probe exposes a vendor GATT service with a split read/write pair:
 | Write characteristic  | `0xFFF1` |
 | Notify characteristic | `0xFFF2` |
 
-The probe only streams after a three-command enable sequence is written to `0xFFF1`:
+The probe stays silent until a three-command enable sequence is written to `0xFFF1`:
 
 ```text
 56 00 03 00 00 00 0C 69 02 3E 81
@@ -45,7 +45,7 @@ Battery level arrives the same way, with the field name `BatteryLevel`.
 
 ## Control Loop: the wake-up handshake
 
-The Control Loop runs `setup()` once when the device connects and `loop()` while it stays connected, like an Arduino sketch. Serial Studio reports the source as connected only after the saved service and notify characteristic are wired, so the script can write immediately. The handshake, condensed from the project's script:
+Like an Arduino sketch, the Control Loop runs `setup()` once when the device connects and `loop()` while it stays connected. The script can write immediately, because Serial Studio reports the source as connected only after the saved service and notify characteristic are wired. This is the handshake, condensed from the project's script:
 
 ```js
 const WRITE_UUID  = "fff1";
@@ -66,13 +66,13 @@ The full script in the project keeps a sent flag and retries from `loop()` if a 
 
 ## Frame parser: minimal raw decode
 
-The parser does one job: find the field name in each notification and read the IEEE-754 float that follows it. It emits raw device units and nothing else; notifications without a marker just re-emit the held values, so every dataset updates on a steady timeline.
+The parser finds the field name in each notification and reads the IEEE-754 float that follows it. That is all it does, and what it emits is in raw device units. A notification without a marker re-emits the held values, so every dataset updates on a steady timeline.
 
 ```text
 parse(frame) -> [ pressure in Pa, battery in % ]
 ```
 
-No unit conversion happens in the parser. That keeps it a pure description of the wire format, and it never needs to change when you want another unit on the dashboard.
+No unit conversion happens in the parser, so it stays a pure description of the wire format. When you want another unit on the dashboard, the parser doesn't need to change.
 
 ## Engineering units with transforms
 
@@ -83,7 +83,9 @@ The pressure dataset reads parser channel 1 and converts pascal to psi in its Lu
 | Pressure       | 1     | `return math.max(0, value / 6894.757)` | psi   | Meter + plot |
 | Battery Level  | 2     | none                                    | %     | Bar          |
 
-Adding another unit (bar, kPa, inHg) is one more dataset with a one-line transform that reads the same channel; the parser stays untouched. The meter spans 0 to 1000 psi, and the `math.max` clamp pins negative sensor drift to zero.
+To add another unit (bar, kPa, inHg), create one more dataset with a one-line transform that reads the same channel. The parser stays untouched.
+
+The meter spans 0 to 1000 psi, and the `math.max` clamp pins negative sensor drift to zero.
 
 ## Project configuration
 

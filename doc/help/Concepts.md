@@ -4,7 +4,7 @@
 
 Your Arduino prints `Serial.println("21.5,48");` once a second. Serial Studio reads each line as a frame, the frame parser splits it into the values 21.5 and 48, and a dataset picks each value by position and shows it as a plot, a gauge, or whatever widget you choose.
 
-If your device prints numbers separated by commas (name:value pairs and one-line JSON also work), set Operation Mode to **Quick Plot (Auto-Detected Format)** in the Device Setup panel and you are done. **Parse via Project File** lets you change each step below; see [Operation Modes](Operation-Modes.md).
+If your device prints numbers separated by commas (name:value pairs and one-line JSON also work), set Operation Mode to **Quick Plot (Auto-Detected Format)** in the Device Setup panel and you're done. With **Parse via Project File** you can change each step below; see [Operation Modes](Operation-Modes.md).
 
 ## A worked example
 
@@ -17,7 +17,7 @@ The device sends this line, ending in a newline:
 - The frame is `21.5,48`. `println` ends the line with a newline, and the default frame detection, End Delimiter Only, ends a frame at the end delimiter, which defaults to `
 ` (a newline).
 - The default decoder, Plain Text (UTF8), turns the bytes into text, and the frame parser splits it on commas and returns the list `[21.5, 48]`. In Quick Plot the splitter is fixed; in Project File mode you pick the Built-In, JavaScript or Lua parser.
-- You create datasets in the Project Editor. The dataset Temperature reads frame index 1 and gets 21.5. The dataset Humidity reads frame index 2 and gets 48.
+- You create datasets in the Project Editor. The dataset Temperature reads frame index 1 and gets 21.5; Humidity reads frame index 2 and gets 48.
 - A second dataset may read index 1 as well, so one value can appear as a Plot and as a Gauge.
 
 To build this two-dataset project step by step, follow the [Project File tutorial](Project-File-Tutorial.md).
@@ -56,7 +56,7 @@ The **Operation Mode** selector in the Device Setup panel decides how much of th
 
 ## Rules that follow from the chain
 
-A value the parser does not return never arrives. If your Arduino prints three values and a dataset reads frame index 4, that dataset keeps its last value: the gauge looks fine and the number never moves. Nothing errors at once. Once the shortfall has lasted about three seconds, the [Problem Center](Problem-Center.md) (**Ctrl+K**, or Cmd+K on macOS, opens the [Command Palette](Command-Palette.md); type `Problem Center`) raises a warning titled "Frames deliver fewer values than the project expects" (id `short-frames`). See also [Troubleshooting](Troubleshooting.md).
+A value the parser doesn't return never arrives. If your Arduino prints three values and a dataset reads frame index 4, that dataset keeps its last value, so the gauge looks fine and the number never moves. Nothing errors at once. Once the shortfall has lasted about three seconds, the [Problem Center](Problem-Center.md) (**Ctrl+K**, or Cmd+K on macOS, opens the [Command Palette](Command-Palette.md); type `Problem Center`) raises a warning titled "Frames deliver fewer values than the project expects" (id `short-frames`). See also [Troubleshooting](Troubleshooting.md).
 
 Group Widgets bind datasets by tag, and each widget has its own count rule:
 
@@ -70,11 +70,11 @@ Group Widgets bind datasets by tag, and each widget has its own count rule:
 
 See [Widget Reference](Widget-Reference.md).
 
-A computed dataset (Pro) has no frame index. A transform that never reads `value` makes its dataset computed when the project loads, and the editor greys out the Frame Index field. See [Deriving values](Derived-Values.md), which also compares the ways to compute a value the device does not send.
+A computed dataset (Pro) has no frame index. If a transform never reads `value`, its dataset becomes computed when the project loads, and the editor greys out the Frame Index field. See [Deriving values](Derived-Values.md), which also compares the ways to compute a value the device does not send.
 
 ## Optional layers
 
-None of these is needed for a first dashboard. Two reshape values after parsing: [Value transforms](Dataset-Transforms.md) calibrate or convert one dataset (Pro), and [Variables](Variables.md) are named tables that parsers, transforms and scripts share (Pro). The rest talk to the device or run logic beside the project: [Actions](Actions.md) are free dashboard buttons that send commands, [Output widgets](Output-Controls.md) (sliders, knobs) are their Pro cousins for continuous values, and a [Control Loop](Control-Loop.md) is an optional `setup()` / `loop()` script.
+You don't need any of these for a first dashboard. Two reshape values after parsing: [Value transforms](Dataset-Transforms.md) calibrate or convert one dataset (Pro), and [Variables](Variables.md) are named tables that parsers, transforms and scripts share (Pro). The rest talk to the device or run logic beside the project: [Actions](Actions.md) are free dashboard buttons that send commands, [Output widgets](Output-Controls.md) (sliders, knobs) are their Pro cousins for continuous values, and a [Control Loop](Control-Loop.md) is an optional `setup()` / `loop()` script.
 
 ## Next steps
 

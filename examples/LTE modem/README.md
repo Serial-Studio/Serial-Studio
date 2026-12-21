@@ -6,11 +6,11 @@
 
 ## Overview
 
-This project shows how to use Serial Studio to visualize signal quality data from a HUAWEI K5161H LTE modem.
+This project uses Serial Studio to visualize signal quality data from a HUAWEI K5161H LTE modem.
 
 ![Serial Studio](doc/screenshot.png)
 
-Three methods of sending data are described:
+You can send the data in three ways:
 
 - [Virtual Serial Port](#method_1)
 - [MQTT](#method_2)
@@ -27,7 +27,7 @@ The examples were built on [Arch Linux](https://archlinux.org/), where you can:
 
 - Build it with [cmake](/#building-serial-studio).
 
-Data from the HUAWEI K5161H is pulled from the URL API `http://192.168.9.1/api/device/signal`. Python is used to receive, process, and generate data frames. All three scripts read the API with the **requests** library:
+Data from the HUAWEI K5161H is pulled from the URL API `http://192.168.9.1/api/device/signal`. Python scripts receive it, process it, and generate the data frames. All three of them read the API with the **requests** library:
 
 ```
 sudo pacman -S python-requests

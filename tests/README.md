@@ -72,7 +72,7 @@ The `gui` tier (`test_ui_automation.py`) drives the live window through the `ui.
 | `test_project_save.py`               | File save and reload, widget settings persistence, layout storage |
 | `test_api_surfaces.py`               | Spec 0037 generated surfaces: MCP `tools/list` typed properties + enum domains on `project.dataset.update`, `tools/list` payload size, SDK options-bag field sweep, typed-proto parity (set `SS_EXPORTED_PROTO`; needs a commercial build with `ENABLE_GRPC=ON`) |
 | `test_problem_center.py`             | `problems.*` diagnostics: project findings, link counters, failing transforms |
-| `test_widget_extensions.py`          | Spec 0038 widget extensions: `extension.widget` findings for uninstalled, malformed, incompatible, dependency-less and reserved-id packages, scope acceptance, no Pro bypass. Two tiers -- the seeded tier writes packages under `<workspace>/Extensions/widget` and skips until Serial Studio is restarted once (set `SS_WORKSPACE` for a non-default workspace, `SS_CLEAN_TEST_PACKAGES=1` to remove them) |
+| `test_widget_extensions.py`          | Spec 0038 widget extensions: `extension.widget` findings for uninstalled, malformed, incompatible, dependency-less and reserved-id packages, scope acceptance, no Pro bypass. Two tiers: the seeded tier writes packages under `<workspace>/Extensions/widget` and skips until Serial Studio is restarted once (set `SS_WORKSPACE` for a non-default workspace, `SS_CLEAN_TEST_PACKAGES=1` to remove them) |
 | `test_connection_diagnostics.py`     | `diagnostics.*` connection self-checks: the three reachability verdicts, byte-free probe, ack-and-poll, bus scoping |
 | `test_console_configuration.py`      | Echo, timestamps, display and data modes, font, send, line endings |
 | `test_source_mirror.py` | Setup-pane → project mirror (single-source): a bus-type switch replaces source 0's connection settings with the new driver's; a driver option edit lands in source 0. |
@@ -247,7 +247,7 @@ and links in seconds. As of spec 0076, a suite covering a unit that moved into `
 exercises the exact object the application links too.
 
 The targets exist only when the build is configured with `-DSS_BUILD_TESTS=ON`. There are no
-CMake presets — configure by hand. Sanitizer builds (`-DDEBUG_SANITIZER=ON` for ASan+UBSan, or
+CMake presets, so configure by hand. Sanitizer builds (`-DDEBUG_SANITIZER=ON` for ASan+UBSan, or
 `-DENABLE_TSAN=ON`; mutually exclusive) must also pass `-DSS_USE_MIMALLOC=OFF`. The CI `unit`
 job (x86_64 + arm64 for the `DSPSimd` lanes) inlines its lean flags in `ci.yml`: GRPC/WebEngine
 off, never builds the app.
@@ -363,7 +363,7 @@ Conventions and the fuzzing command line: [`app/tests/fuzz/README.md`](../app/te
 **Linter coverage.** `sanitize-commit.py` clang-formats `app/tests/` like the rest of `app/`, so the
 100-column, 2-space, pointer-binds-to-type formatting applies. `code-verify.py`'s structural,
 comment-style, and semantic rules do **not**: its first-party check matches `app/src`, `core/`,
-and `app/qml` only. Test code is held to the formatting contract, not the structural one — do not add
+and `app/qml` only. Test code is held to the formatting contract, not the structural one, so do not add
 `// code-verify off` fences there on the assumption that the rules fire.
 
 ## Sanitizer tier (CI `sanitize` job)
@@ -374,7 +374,7 @@ both own malloc):
 
 - **ASan + UBSan** (`-DDEBUG_SANITIZER=ON -DENABLE_FUZZERS=ON -DSS_INAPP_TESTS=ON`) runs the whole
   ctest tier, then replays every fuzz corpus (`ctest -R '^fuzz_'`), then drives the real parse
-  pipeline instrumented (`--benchmark-hotpath --min-fps 1` — the number is meaningless under
+  pipeline instrumented (`--benchmark-hotpath --min-fps 1`; the number is meaningless under
   instrumentation, the code path is the point), then the GPL leg of the QML instantiation suite.
   `ASAN_OPTIONS=detect_leaks=0`, because Qt's plugin and QML machinery leaks by design at exit;
   the memory-error half is what the job is for.
@@ -382,8 +382,8 @@ both own malloc):
   DirectConnection invariants it proves live in the suites, not in the GUI. `TSAN_OPTIONS` points
   at `app/tests/tsan.supp`, which suppresses one blind spot and nothing else: Qt's queued slot
   handover and glib's event-loop wakeup fd sit in uninstrumented libraries whose happens-before
-  edges TSan cannot see. The handover reports at three depths -- on the queued-event symbols, on
-  `operator new`/`delete`, and on the libc allocator underneath `QArrayData` -- and the last two
+  edges TSan cannot see. The handover reports at three depths (on the queued-event symbols, on
+  `operator new`/`delete`, and on the libc allocator underneath `QArrayData`), and the last two
   are matched with `race_top`, so only an allocation or a free is ever suppressed. A race between
   two first-party objects carries none of those frames and reports.
 
@@ -478,8 +478,8 @@ tracking reference: a spec finding id (`"spec 0075 I1: ..."`), a GitHub issue (`
 upstream bug (`QTBUG-12345`), or a URL. `scripts/tests/test_ci_workflow.py` enforces it and the
 `lint` job runs that test.
 
-"By design, not a finding" is not a reason to xfail — it means the test asserts a guarantee the
-product deliberately does not make, so **delete the test**. Three security tests carried exactly
+"By design, not a finding" is not a reason to xfail. It means the test asserts a guarantee the
+product, by design, does not make, so **delete the test**. Three security tests carried exactly
 that reason until spec 0075 (they asserted that a localhost-only, unauthenticated-by-design API
 authenticates); they are gone. When the fix for a tracked xfail lands, the same commit turns the
 marker into a plain assertion.
@@ -771,21 +771,21 @@ C++ ctest tier, the `--selftest` in-app tier) lives in [tests/README.md](README.
 before writing a test. What binds you:
 
 - **You don't build or launch the app, but you may drive a running one.** Integration,
-  security, and performance tests drive a running Serial Studio over TCP — they need the app
+  security, and performance tests drive a running Serial Studio over TCP: they need the app
   up with **Preferences → API & Plugins → Enable API Server** (`localhost:7777`). The user
   launches it; once up, you may run those tests and poke the API directly
   (`tests/utils/api_client.py`) to test hypotheses. Probe first: `nc -z 127.0.0.1 7777`.
-- **`tests/scripts/` is the exception you *can* run** — pure JS frame-parser unit tests, fresh
+- **`tests/scripts/` is the exception you *can* run**: pure JS frame-parser unit tests, fresh
   Node.js subprocess per case, no Qt, no app. `pip install -r tests/requirements.txt` once;
   `pytest.ini` registers all markers and a 30 s per-test timeout.
 - **`scripts/tests/` is the tooling tier**, also yours: linter fixtures, census gates, the CI
   shape, the hooks on fixture transcripts.
-- **C++ units under `app/tests/`** (spec 0032) run via `ctest` (no CMake presets — the repo
-  uses hand-written `cmake -B ... -D...` configures; CI inlines the unit-tier flags) — the
+- **C++ units under `app/tests/`** (spec 0032) run via `ctest` (no CMake presets: the repo
+  uses hand-written `cmake -B ... -D...` configures; CI inlines the unit-tier flags). The
   maintainer builds; you may run `ctest` against an existing build dir (never configure or
   compile). **`--selftest`** suites run inside
   `CLI::process()` **before** the composition root: never touch an application singleton there.
-- The C++ hotpath has no pytest path — throughput is the user-run `--benchmark-hotpath` gate
+- The C++ hotpath has no pytest path: throughput is the user-run `--benchmark-hotpath` gate
   (see Threading & Hotpath), piece correctness the ctest tier; `ci.yml` runs both.
 
 ```bash

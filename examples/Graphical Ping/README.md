@@ -12,10 +12,9 @@ The helper starts on its own: a Control Loop in the project launches it when you
 
 ## Project features
 
-- Live plot of the round-trip time, in milliseconds.
-- Data grid with the host, its resolved address, and the last, minimum, maximum, average, jitter, and 95th percentile values.
-- LED that lights when a request gets no reply, plus a running timeout count.
-- Works on Windows, macOS, and Linux with the Python standard library only.
+The dashboard has a live plot of the round-trip time, in milliseconds, and a data grid with the host, its resolved address, and the last, minimum, maximum, average, jitter, and 95th percentile values. An LED lights when a request gets no reply, and there's a running timeout count.
+
+The project works on Windows, macOS, and Linux with the Python standard library only.
 
 ## Data format
 
@@ -64,7 +63,7 @@ Other options: `--timeout` (seconds to wait for a reply, default `1.0`), `--wind
 
 ## How it works
 
-The helper launches one `ping` process per sample, each sending a single echo request. That avoids raw sockets, which need administrator rights on most systems. The flags differ per platform:
+The helper launches one `ping` process per sample, and each process sends a single echo request. Doing it this way avoids raw sockets, which need administrator rights on most systems. The flags differ per platform:
 
 | Platform | Command |
 |----------|---------|

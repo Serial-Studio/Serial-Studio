@@ -20,14 +20,14 @@ Sections marked Pro need a Pro license or the 14-day trial that starts at first 
 2. Select the COM port (Windows), `/dev/ttyUSBx` / `/dev/ttyACMx` (Linux), or `/dev/cu.usbserial-*` (macOS) from the **COM Port** dropdown.
 3. Set the **Baud Rate** to match your device. Default: 9600. Common values: 9600, 115200, 921600. The field is editable, so rates not in the list can be typed directly.
 4. **Data Bits** defaults to 8, **Parity** to None, **Stop Bits** to 1, and **Flow Control** to None; change any of these to match your device.
-5. Leave **Send DTR Signal** enabled (the default) if your device uses DTR, the line Arduino boards use to reset on connect, for reset signaling; disable it if a DTR pulse resets your device unexpectedly.
+5. Leave **Send DTR Signal** enabled (the default) if your device uses DTR for reset signaling (it's the line Arduino boards use to reset on connect). Disable it if a DTR pulse resets your device unexpectedly.
 6. Optionally enable **Auto Reconnect** (off by default) to reconnect when the device is unplugged and re-plugged.
 7. Click **Connect**.
 
 ### Troubleshooting
 
-- **Port not listed:** On Linux, see [Serial port permissions](Linux-Installation.md#serial-port-permissions). On Windows, install the appropriate USB-serial driver. On all platforms, try a different USB cable or port.
-- **No data after connecting:** Confirm the baud rate matches `Serial.begin()` on the device. If text shows in the console but nothing plots, Serial Studio did not see a newline-terminated line of comma-separated values; see [Frame Parser](Frame-Parser.md). Try toggling **Send DTR Signal**.
+- **Port not listed:** On Linux, see [Serial port permissions](Linux-Installation.md#serial-port-permissions). On Windows, install the appropriate USB-serial driver. On any platform, a different USB cable or port is worth a try.
+- **No data after connecting:** First confirm that the baud rate matches `Serial.begin()` on the device. If text shows in the console but nothing plots, Serial Studio didn't see a newline-terminated line of comma-separated values; see [Frame Parser](Frame-Parser.md). Try toggling **Send DTR Signal** as well.
 - **Garbled data:** Garbled characters are the sound of two devices speaking at different speeds. Double-check the baud rate in the device documentation.
 
 Full driver reference: [UART](Drivers-UART.md).
@@ -52,8 +52,8 @@ Serial Studio is a TCP client only: it dials out to a listening server and never
 
 ### Troubleshooting
 
-- **Connection refused:** Verify the device is listening on the specified port. Ping the device to confirm network reachability. Check firewall rules on both ends.
-- **Connection times out:** The device may be on a different subnet or behind a NAT. Verify the IP address.
+- **Connection refused:** Check that the device is listening on the port you entered, ping it to confirm it's reachable over the network, and look at the firewall rules on both ends.
+- **Connection times out:** Verify the IP address. The device may also be on a different subnet or behind a NAT.
 
 Full driver reference: [Network](Drivers-Network.md).
 
@@ -75,8 +75,8 @@ Full driver reference: [Network](Drivers-Network.md).
 
 ### Troubleshooting
 
-- **No data received:** Check that the device is sending to your computer's IP and the correct local port. Check firewall rules: UDP is often blocked by default. If you're using multicast, verify the device and this computer are on the same multicast-capable network segment.
-- **Data from wrong source:** UDP is connectionless. Any device sending to your bound port will be received. Use firewall rules or application-level filtering if needed.
+- **No data received:** Check that the device is sending to your computer's IP and the correct local port, then look at the firewall rules, because UDP is often blocked by default. If you're using multicast, verify the device and this computer are on the same multicast-capable network segment.
+- **Data from wrong source:** UDP is connectionless, so data from any device that sends to your bound port is received. Use firewall rules or application-level filtering if needed.
 
 Full driver reference: [Network](Drivers-Network.md).
 
@@ -89,7 +89,7 @@ Full driver reference: [Network](Drivers-Network.md).
 ### Steps
 
 1. In the **Setup Panel**, select **Bluetooth LE** from the Connection dropdown.
-2. Ensure Bluetooth is enabled on your computer. Serial Studio starts scanning for BLE devices as soon as the driver is selected.
+2. Make sure Bluetooth is enabled on your computer. Serial Studio starts scanning for BLE devices as soon as the driver is selected.
 3. Your device appears in the **Device** dropdown within a few seconds; if it does not, see Troubleshooting below.
 4. Select your device from the dropdown.
 5. If the device exposes multiple GATT services, select the appropriate **Service** from the dropdown.
@@ -98,9 +98,9 @@ Full driver reference: [Network](Drivers-Network.md).
 
 ### Troubleshooting
 
-- **Device not found:** Ensure the device is advertising and not already paired with another host. Move the device closer. Restart Bluetooth on your computer. On macOS, grant Bluetooth permission to Serial Studio in System Settings.
-- **Connected but no data:** Verify you selected the correct service and characteristic. The characteristic must support notifications or indications. Check that the device is actively sending data.
-- **Adapter not available:** On Linux, ensure `bluetoothd` is running and the user is in the `bluetooth` group.
+- **Device not found:** Make sure the device is advertising and isn't already paired with another host, then try moving it closer and restarting Bluetooth on your computer. On macOS, grant Bluetooth permission to Serial Studio in System Settings.
+- **Connected but no data:** Check that you selected the correct service and characteristic; the characteristic must support notifications or indications. After that, check that the device is actively sending data.
+- **Adapter not available:** On Linux, make sure `bluetoothd` is running and the user is in the `bluetooth` group.
 
 Full driver reference: [Bluetooth LE](Drivers-Bluetooth-LE.md).
 
@@ -110,10 +110,10 @@ Full driver reference: [Bluetooth LE](Drivers-Bluetooth-LE.md).
 
 **Prerequisites:** Access to an MQTT broker. Broker hostname, port, and credentials (if any). Topic filter (subscriber) or base topic (publisher).
 
-Your sensors already publish to a broker, or you want Serial Studio to publish to one. MQTT has two surfaces in Serial Studio; both can run in the same project.
+Either your sensors already publish to a broker, or you want Serial Studio to publish to one. MQTT has two surfaces in Serial Studio, one for each case, and both can run in the same project.
 
-- **Subscriber (per-source driver).** Treats a broker topic as if it were a serial or network device. Configured under **Devices** in the Project Editor, exactly like UART or Network. Use this when the data already lives on a broker.
-- **Publisher (per-project).** Pushes parsed frames, raw bytes, or notifications out to a broker. Configured under the **MQTT Publisher** node in the Project Editor (directly below Devices). Use this when Serial Studio is the producer and downstream tools subscribe.
+- **Subscriber (per-source driver).** Treats a broker topic as if it were a serial or network device. You configure it under **Devices** in the Project Editor, exactly like UART or Network. Use this when the data already lives on a broker.
+- **Publisher (per-project).** Pushes parsed frames, raw bytes, or notifications out to a broker. It has its own **MQTT Publisher** node in the Project Editor (directly below Devices), and it's the one to use when Serial Studio is the producer and downstream tools subscribe.
 
 ### Subscriber: add an MQTT source
 
@@ -157,9 +157,9 @@ See [MQTT Publisher](MQTT-Publisher.md) for the full reference, including the `m
 
 ### Troubleshooting
 
-- **Connection fails:** Verify broker address and port. Test with a standalone MQTT client (e.g., MQTT Explorer, `mosquitto_sub`) to confirm the broker is reachable. On the Publisher form, **Test Connection** does the same probe inside Serial Studio.
-- **Subscribed but no messages:** Topic names are case-sensitive. Verify the topic filter matches what the device publishes to. Use `#` as the topic filter to receive all messages for debugging.
-- **TLS handshake failure:** Verify the CA certificate matches the broker's certificate chain. After loading a new CA, disconnect and reconnect (or run **Test Connection**) to apply it.
+- **Connection fails:** Check the broker address and port, then test with a standalone MQTT client (e.g., MQTT Explorer, `mosquitto_sub`) to confirm the broker is reachable. On the Publisher form, **Test Connection** does the same probe inside Serial Studio.
+- **Subscribed but no messages:** Topic names are case-sensitive, so check that the topic filter matches what the device publishes to. For debugging, use `#` as the topic filter to receive all messages.
+- **TLS handshake failure:** The CA certificate has to match the broker's certificate chain, so verify that first. After loading a new CA, disconnect and reconnect (or run **Test Connection**) to apply it.
 - **Publisher and a subscriber loop on the same topic:** Publishing to a topic the project also subscribes to creates an echo. Use different base topics, or disable one side.
 
 ## Modbus RTU Setup (Pro)
@@ -186,7 +186,7 @@ See [MQTT Publisher](MQTT-Publisher.md) for the full reference, including the `m
 
 ### Generate Project from Register Groups
 
-Once you have configured your register groups, you can auto-generate a Serial Studio project file instead of building one by hand:
+Once your register groups are configured, Serial Studio can generate a project file from them, which saves you building one by hand:
 
 1. In the Setup Panel with **Modbus** selected, click **Configure Register Groups…** and add your groups.
 2. Click **Generate Project** in the **Modbus Register Groups** dialog.
@@ -197,8 +197,8 @@ The generated project includes one group per register block, one dataset per reg
 
 ### Troubleshooting
 
-- **No response:** Verify the slave address matches the device. Check RS-485 wiring polarity. Confirm the baud rate and parity match the device settings. Ensure termination resistors are in place.
-- **Timeout errors:** Increase the poll interval. Reduce the number of registers per group. Check the physical bus for noise or excessive cable length.
+- **No response:** Check that the slave address matches the device and that the baud rate and parity match the device settings. On the wiring side, check the RS-485 polarity and make sure the termination resistors are in place.
+- **Timeout errors:** Increase the poll interval or reduce the number of registers per group. Also check the physical bus for noise or excessive cable length.
 - **CRC errors:** Almost always a wiring issue: swapped A/B lines, missing termination, or ground loop.
 
 Full driver reference: [Modbus](Drivers-Modbus.md).
@@ -222,7 +222,7 @@ Full driver reference: [Modbus](Drivers-Modbus.md).
 
 ### Troubleshooting
 
-- **Connection refused:** Verify the device is listening on the specified port. Check firewall rules. Confirm the IP address is correct.
+- **Connection refused:** Confirm the IP address is correct and that the device is listening on the port you entered, then check firewall rules.
 - **Connection times out:** The dial gives up after 5 seconds; check the IP address and routing.
 - **No data:** Verify the slave address, register type, start address, and count match the device's register map documentation.
 
@@ -230,7 +230,7 @@ Full driver reference: [Modbus](Drivers-Modbus.md).
 
 **License:** Pro
 
-A register map file describes every register of a device. Serial Studio reads it and generates a project with register groups, datasets, a Lua frame parser and dashboard widgets.
+A register map file describes every register of a device. From it, Serial Studio generates a project with register groups, datasets, a Lua frame parser and dashboard widgets.
 
 ### Supported Formats
 
@@ -403,7 +403,7 @@ The Modbus frame parser matches each reply to a register block by its function c
 
 ### Practical Considerations
 
-- **Customization:** The generated Modbus parser is editable Lua. Each register is one line in the `BLOCKS` spec (`name`, `offset`, `type`, optional `scale`/`shift`); to add a register, add a line there plus a matching table variable and a dataset that reads it back with `tableGet()`. For larger changes, adjust the register groups and regenerate the project.
+The generated Modbus parser is editable Lua, and each register is one line in the `BLOCKS` spec (`name`, `offset`, `type`, optional `scale`/`shift`). To add a register, add a line there plus a matching table variable and a dataset that reads it back with `tableGet()`. For larger changes, adjust the register groups and regenerate the project.
 
 ## CAN Bus Setup (Pro)
 
@@ -440,8 +440,8 @@ sudo ip link set up can0
 
 ### Troubleshooting
 
-- **No messages received:** Verify the bitrate matches the network exactly. Even a slight mismatch causes all frames to be rejected. Check CAN-H/CAN-L wiring and termination (120 ohm at each bus endpoint; measure approximately 60 ohm between CAN-H and CAN-L).
-- **Interface not listed:** Ensure the adapter driver is installed. On Linux, verify the interface is up with `ip link show can0`. On Windows, check Device Manager for the CAN adapter.
+- **No messages received:** The bitrate has to match the network exactly, because even a slight mismatch causes all frames to be rejected. Also check CAN-H/CAN-L wiring and termination (120 ohm at each bus endpoint; measure approximately 60 ohm between CAN-H and CAN-L).
+- **Interface not listed:** Make sure the adapter driver is installed. On Linux, verify the interface is up with `ip link show can0`. On Windows, check Device Manager for the CAN adapter.
 - **Error frames only:** Bitrate mismatch, missing termination, or bus contention. Check all physical connections.
 
 Full driver reference: [CAN Bus](Drivers-CAN-Bus.md).
@@ -462,13 +462,13 @@ Full driver reference: [CAN Bus](Drivers-CAN-Bus.md).
 6. Select the **Channels** layout (Mono, Stereo, or a multichannel layout, depending on the device).
 7. Click **Connect**.
 
-Audio data flows into the pipeline as PCM samples, which can be visualized with Plot, FFT Plot, and Waterfall widgets.
+Audio data flows into the pipeline as PCM samples, and you can view them with Plot, FFT Plot, and Waterfall widgets.
 
 ### Troubleshooting
 
-- **No audio detected:** Verify the input device is selected correctly in the dropdown. Check the OS audio settings to confirm the input is not muted and the level is adequate. On macOS, grant Microphone permission.
+- **No audio detected:** Check that the right input device is selected in the dropdown, then open the OS audio settings and confirm the input isn't muted and the level is adequate. On macOS, grant Microphone permission.
 - **Distorted signal:** Reduce the input gain in OS audio settings. Use a line-in input instead of a microphone input when connecting sensors.
-- **Wrong sample rate options:** The available sample rates are reported by the hardware. If the rate you need is not listed, try a different audio interface.
+- **Wrong sample rate options:** The hardware reports the available sample rates, so if the rate you need isn't listed, try a different audio interface.
 
 Full driver reference: [Audio](Drivers-Audio.md).
 
@@ -495,7 +495,7 @@ Full driver reference: [Audio](Drivers-Audio.md).
 
 - **Device not listed:** On Linux, add a `udev` rule granting your user access to the device's VID/PID, then run `sudo udevadm control --reload-rules && sudo udevadm trigger`. On Windows, use Zadig to install a WinUSB driver for the device. On macOS, the device should appear if no kernel driver has claimed it.
 - **Permission denied:** On Linux, verify the `udev` rule is correct and the user is in the appropriate group. Running as root is a quick test but not recommended for production.
-- **No data:** Verify the correct IN endpoint is selected. Check that the device firmware is sending data on that endpoint.
+- **No data:** Check that the correct IN endpoint is selected and that the device firmware is sending data on it.
 
 Full driver reference: [USB](Drivers-USB.md).
 
@@ -516,7 +516,7 @@ Full driver reference: [USB](Drivers-USB.md).
 ### Troubleshooting
 
 - **Device not listed:** On Linux, add a `udev` rule for `hidraw` access: create a file in `/etc/udev/rules.d/` with `KERNEL=="hidraw*", SUBSYSTEM=="hidraw", MODE="0666"` (or a more restrictive rule targeting your VID/PID). On Windows and macOS, HID devices are generally accessible without additional configuration.
-- **No data:** Verify the device is actively sending HID reports. Some HID devices only send reports when there is a state change (e.g., button press on a gamepad).
+- **No data:** Check that the device is actively sending HID reports. Some HID devices send one only when there is a state change (e.g., button press on a gamepad).
 
 Full driver reference: [HID](Drivers-HID.md).
 
@@ -539,9 +539,9 @@ Serial Studio spawns the process, reads its merged stdout and stderr, and feeds 
 
 ### Troubleshooting
 
-- **Process not found:** Verify the executable path is correct. On Linux/macOS, ensure the script has execute permission (`chmod +x script.py`). For Python scripts, you may need to specify `python3` as the executable and the script path as an argument.
-- **No data:** Ensure the script flushes its stdout (Python: use `flush=True` in `print()` or run with `python3 -u`). Buffered output will not appear until the buffer fills.
-- **Process crashes immediately:** Check the working directory and arguments. Review the console output for error messages from the process.
+- **Process not found:** Check the executable path. On Linux/macOS the script also needs execute permission (`chmod +x script.py`). For Python scripts, you may need to specify `python3` as the executable and the script path as an argument.
+- **No data:** Make sure the script flushes its stdout (Python: use `flush=True` in `print()` or run with `python3 -u`), because buffered output doesn't appear until the buffer fills.
+- **Process crashes immediately:** Check the working directory and arguments, and read the console output for error messages from the process.
 
 Full driver reference: [Process I/O](Drivers-Process-IO.md).
 
@@ -566,7 +566,7 @@ Serial Studio opens the named pipe for reading and streams data into the pipelin
 ### Troubleshooting
 
 - **Cannot open pipe:** On Windows, the pipe must be created by the writing process before Serial Studio connects. On Linux/macOS, Serial Studio creates the FIFO itself if it's missing; if opening still fails, check that the path is writable and not already claimed by another process.
-- **No data:** Ensure the external process is actively writing to the pipe. A pipe delivers nothing until a writer has it open.
+- **No data:** Make sure the external process is actively writing to the pipe. A pipe delivers nothing until a writer has it open.
 
 Full driver reference: [Process I/O](Drivers-Process-IO.md).
 

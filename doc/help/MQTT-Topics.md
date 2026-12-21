@@ -12,13 +12,13 @@ The broker is the server in the middle, and `mosquitto_pub` is Mosquitto's comma
 
 To try it, install [Eclipse Mosquitto](https://mosquitto.org/) on your PC. In the main window's **Setup** pane, set the bus type to **MQTT Subscriber**, **Hostname** to `localhost`, **Port** to `1883` and **Topic Filter** to `home/esp32-001/#`, pick **Quick Plot** and connect, then run the `mosquitto_pub` line. The payload `23.5` is one number, so it becomes one plot.
 
-The Pro [MQTT subscriber driver](Drivers-MQTT.md) takes data from a broker into Serial Studio. The Pro [MQTT Publisher](MQTT-Publisher.md) sends data from Serial Studio to a broker. This page defines the MQTT terms both use.
+The Pro [MQTT subscriber driver](Drivers-MQTT.md) takes data from a broker into Serial Studio, and the Pro [MQTT Publisher](MQTT-Publisher.md) sends data the other way, from Serial Studio to a broker. This page defines the MQTT terms both use.
 
 ## MQTT overview
 
 MQTT is a publish/subscribe protocol. The current version is 5.0; 3.1.1 is still common. Serial Studio supports 3.1, 3.1.1, and 5.0 on both of its MQTT surfaces and defaults to 5.0.
 
-Publishers and subscribers do not connect to each other. They connect to a **broker**, a server that both Serial Studio and your device reach over the network, and the broker handles routing.
+Publishers and subscribers don't connect to each other. Each one connects to a **broker**, a server that both Serial Studio and your device reach over the network, and the broker handles routing.
 
 ```mermaid
 flowchart LR
@@ -42,9 +42,9 @@ home/livingroom/sensors/humidity
 serial-studio/devices/esp32-001/data
 ```
 
-The broker does not enforce a schema; topics are just strings. Put the general scope first and the specific last, so one wildcard can select a whole branch.
+The broker doesn't enforce a schema, and to it a topic is only a string. Put the general scope first and the specific last, so one wildcard can select a whole branch.
 
-Topic names are case-sensitive. `Sensors/Temperature` and `sensors/temperature` are two different topics; the broker will not route between them.
+Topic names are case-sensitive. `Sensors/Temperature` and `sensors/temperature` are two different topics, and the broker won't route between them.
 
 ### Wildcards
 
@@ -66,9 +66,9 @@ Serial Studio does not create the subtopics below. The Publisher writes to the *
 <project>/<device>/notify
 ```
 
-Putting the project at the top makes it easy to scope subscribers and ACLs (per-user permission rules on the broker) per project. Putting the device next lets a single subscriber follow one device with `myproject/esp32-001/#` or watch the whole fleet with `myproject/+/data`.
+With the project at the top, it's easy to scope subscribers and ACLs (per-user permission rules on the broker) per project. The device comes next so that a single subscriber can follow one device with `myproject/esp32-001/#` or watch the whole fleet with `myproject/+/data`.
 
-Give each MQTT source in a project its own topic filter. If one filter matches several devices, Serial Studio cannot tell them apart unless the device identifies itself in the payload.
+Give each MQTT source in a project its own topic filter. If one filter matches several devices, Serial Studio can't tell them apart unless the device identifies itself in the payload.
 
 ## Quality of Service (QoS)
 
@@ -105,7 +105,7 @@ sequenceDiagram
 
 ## Retained messages
 
-A publisher can mark a message as **retained**. The broker remembers the last retained message on each topic and delivers it immediately to any new subscriber. This is the way to signal "current state" rather than "events":
+A publisher can mark a message as **retained**. The broker then remembers the last retained message on each topic and delivers it immediately to any new subscriber. This is the way to signal "current state" rather than "events":
 
 - `home/heating/setpoint` retained: the current setpoint, available to anyone who subscribes.
 - `home/heating/events/setpoint-changed` non-retained: the change events, only seen by clients listening at the time.
@@ -114,7 +114,7 @@ Retained messages do not expire unless MQTT 5 message expiry is set. Publishing 
 
 Serial Studio's Publisher uses a retained message for the CSV header on `<TopicBase>/header`, so a subscriber that joins late still receives the column schema (see [MQTT Publisher](MQTT-Publisher.md)).
 
-A retained message is delivered first on subscribe and looks like live data until the next publish arrives. The subscriber does not flag retained messages, so a stale value right after connecting is a retained one. Clear it by publishing an empty retained payload to that topic.
+A retained message is delivered first on subscribe and looks like live data until the next publish arrives. The subscriber doesn't flag retained messages, so a stale value right after connecting is a retained one. To clear it, publish an empty retained payload to that topic.
 
 ## Last Will and Testament
 
