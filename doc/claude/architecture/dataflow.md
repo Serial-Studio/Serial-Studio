@@ -40,6 +40,7 @@ BlockPublisher::publish  (FrameBuilder's m_publisher)
 
 Dense sources (audio, or streamLane=on) — spec 0055 D8
   Driver SampleBlock ──> StreamWorker thread (transforms, FFT ring, latest values)
+    │ a block arriving while one is in flight is held and drained after it (spec 0139)
     │ blockReady(DataBlockPtr)   QUEUED to FrameBuilder::ingestStreamBlock
     ▼ (pipeline thread)
   the SAME BlockPublisher::publish tail as above

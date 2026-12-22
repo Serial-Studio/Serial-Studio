@@ -27,6 +27,7 @@ extern "C" {
 }
 // clang-format on
 
+#include <array>
 #include <atomic>
 #include <chrono>
 #include <memory>
@@ -62,10 +63,30 @@ namespace IO {
 inline constexpr qsizetype kStreamBlockSampleCap = 4096;
 
 /**
- * @brief Pooled blocks a stream processor keeps in flight. Bounded low on purpose: the consumers
- *        that queue blocks take a trimmed copy, so only the dashboard ring holds a pool slot.
+ * @brief Most pooled blocks a stream processor keeps in flight (spec 0139). A consumer that
+ *        stalls pins slots instead of costing blocks; a slot's storage is bound on its first
+ *        claim and the lowest free slot is claimed first, so a session that never stalls
+ *        touches only a few.
  */
-inline constexpr std::size_t kBlockPoolSlots = 8;
+inline constexpr std::size_t kBlockPoolSlots = 256;
+
+/**
+ * @brief Fewest pooled blocks whatever a slot costs: above the 32-block dashboard ring, so a
+ *        dashboard that stops draining can never pin the whole pool.
+ */
+inline constexpr std::size_t kBlockPoolFloor = 40;
+
+/**
+ * @brief Memory one source's pooled blocks may reach before its pool stops at fewer slots. The
+ *        floor wins over it: a very wide source keeps 40 slots even past this figure.
+ */
+inline constexpr std::size_t kBlockPoolBudgetBytes = 32ULL * 1024ULL * 1024ULL;
+
+/**
+ * @brief Blocks held while an earlier block of the same source is still in flight (spec 0139),
+ *        2.5 s at a 10 ms block. Past it the newest arrival is discarded and counted.
+ */
+inline constexpr std::size_t kDeferredBlockSlots = 256;
 
 /**
  * @brief Worker-thread half of a stream source (spec 0051 M4): consumes typed SampleBlocks at
@@ -107,7 +128,10 @@ public:
     return m_filterFailures.load(std::memory_order_relaxed);
   }
 
-  [[nodiscard]] quint64 displayDropCount() const noexcept { return m_displayDrops; }
+  [[nodiscard]] quint64 lostBlockCount() const noexcept
+  {
+    return m_lostBlocks.load(std::memory_order_relaxed);
+  }
 
   [[nodiscard]] quint64 transformTimeoutCount() const noexcept
   {
@@ -115,11 +139,21 @@ public:
   }
 
   [[nodiscard]] bool transformsReferenceTableApi(int language) const;
+  [[nodiscard]] static std::size_t blockPoolSlotsFor(const StreamConfig& config) noexcept;
+
+  /**
+   * @brief Tells the processor its link is closing, from any thread: blocks held behind the one
+   *        in flight are discarded instead of drained, so a join never waits on a backlog.
+   */
+  void requestStop() noexcept { m_stopRequested.store(true, std::memory_order_relaxed); }
 
 public slots:
   void onSampleBlock(const IO::SampleBlockPtr& block);
   void compileEngines();
   void teardownEngines();
+
+private slots:
+  void resumeHeldBlocks();
 
 private:
   struct ChannelState {
@@ -140,6 +174,17 @@ private:
     bool filterTuned = false;
     std::optional<DataModel::FilterChannel> filter;
   };
+
+  void processBlock(const IO::SampleBlock& block);
+  void holdBlock(const IO::SampleBlockPtr& block);
+  void drainHeldBlocks();
+  void clearHeldBlocks();
+  void finishDeferredTeardown();
+
+  [[nodiscard]] bool closing() const noexcept
+  {
+    return m_teardownPending || m_stopRequested.load(std::memory_order_relaxed);
+  }
 
   void processChannel(ChannelState& state,
                       const IO::SampleBlock& block,
@@ -191,15 +236,16 @@ private:
   quint64 m_blocksProcessed;
 
   // code-verify off
-  // Worker-written on failing blocks only, GUI-sampled by the 1 Hz problem poll (spec 0033).
-  // Single writer: cross-core write contention between the adjacent atomics cannot occur, so
-  // no interference padding is needed.
+  // Worker-written on failing or lost blocks only, GUI-sampled by the 1 Hz problem poll (spec
+  // 0033). Single writer: cross-core write contention between the adjacent atomics cannot
+  // occur, so no interference padding is needed. The stop flag is written once, by the facade's
+  // stop() before it quits the thread, and read on the hold and drain paths only.
   std::atomic<quint64> m_transformErrors;
   std::atomic<quint64> m_transformTimeouts;
   std::atomic<quint64> m_filterFailures;
+  std::atomic<quint64> m_lostBlocks;
+  std::atomic<bool> m_stopRequested;
   // code-verify on
-
-  quint64 m_displayDrops;
 
   std::vector<double> m_scratch;
   std::vector<ChannelState> m_channels;
@@ -207,7 +253,11 @@ private:
   bool m_hasExpressions;
 
   std::vector<std::shared_ptr<DataModel::DataBlock>> m_updatePool;
-  std::size_t m_updatePoolHint;
+
+  // Hold ring (spec 0139): worker-thread only, re-entrant but never concurrent, so no lock
+  std::array<IO::SampleBlockPtr, kDeferredBlockSlots> m_held;
+  std::size_t m_heldHead;
+  std::size_t m_heldCount;
 };
 
 /**

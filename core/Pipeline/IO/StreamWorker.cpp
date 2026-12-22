@@ -123,10 +123,13 @@ IO::StreamProcessor::StreamProcessor(const StreamConfig& config,
   , m_transformErrors(0)
   , m_transformTimeouts(0)
   , m_filterFailures(0)
-  , m_displayDrops(0)
+  , m_lostBlocks(0)
+  , m_stopRequested(false)
   , m_exprSlots()
   , m_hasExpressions(false)
-  , m_updatePoolHint(0)
+  , m_held()
+  , m_heldHead(0)
+  , m_heldCount(0)
 {
   SS_ASSERT_LOG(!m_config.datasets.empty());
 
@@ -150,9 +153,32 @@ IO::StreamProcessor::StreamProcessor(const StreamConfig& config,
     m_channels.push_back(std::move(state));
   }
 
-  m_updatePool.reserve(kBlockPoolSlots);
-  for (std::size_t i = 0; i < kBlockPoolSlots; ++i)
+  const std::size_t slots = blockPoolSlotsFor(m_config);
+  m_updatePool.reserve(slots);
+  for (std::size_t i = 0; i < slots; ++i)
     m_updatePool.push_back(std::make_shared<DataModel::DataBlock>());
+}
+
+/**
+ * @brief Pool slots for @p config (spec 0139): as many as the per-source budget pays for at a
+ *        slot's full column and FFT storage, never below the floor and never above the cap. Only
+ *        the empty shells are built up front; a slot's storage is bound on its first claim.
+ */
+std::size_t IO::StreamProcessor::blockPoolSlotsFor(const StreamConfig& config) noexcept
+{
+  static_assert(kBlockPoolFloor <= kBlockPoolSlots);
+
+  std::size_t slotBytes = 0;
+  for (const auto& dataset : config.datasets) {
+    slotBytes += static_cast<std::size_t>(kStreamBlockSampleCap) * sizeof(double);
+    if (dataset.fft && dataset.fftSamples > 0)
+      slotBytes += static_cast<std::size_t>(dataset.fftSamples) * sizeof(double);
+  }
+
+  if (slotBytes == 0)
+    return kBlockPoolFloor;
+
+  return std::clamp(kBlockPoolBudgetBytes / slotBytes, kBlockPoolFloor, kBlockPoolSlots);
 }
 
 /**
@@ -470,6 +496,7 @@ void IO::StreamProcessor::compileJsEntry(ChannelState& state)
  * @brief Destroys the script engines on their owning worker thread. Defers while a block is in
  *        flight: a transform's table-API read spins a nested loop here, so tearing the engine
  *        down mid-call would crash (spec 0099 f3); the onSampleBlock guard reruns it on unwind.
+ *        Held blocks go first, so none is processed after its engines (spec 0139).
  */
 void IO::StreamProcessor::teardownEngines()
 {
@@ -477,6 +504,8 @@ void IO::StreamProcessor::teardownEngines()
     m_teardownPending = true;
     return;
   }
+
+  clearHeldBlocks();
 
   for (auto& state : m_channels) {
     if (m_lua) {
@@ -553,10 +582,10 @@ static void decodeSamples(const DataModel::ValueDecoderSpec& spec, std::vector<d
 }
 
 /**
- * @brief Consumes one typed sample block: extract each channel into the reused scratch, transform,
- *        then publish samples + FFT + latest as one update. A re-entrant block is dropped and
- *        counted, and samples is clamped to the shortest column so a channel the source does not
- *        carry cannot be read past its end.
+ * @brief Gate for one typed sample block. A paused session takes nothing. A block that arrives
+ *        while another is in flight (a transform's table call spins the event loop here) is held
+ *        and processed after it, in arrival order, never inside it (spec 0139); only a full hold
+ *        or a closing link discards it. The guard stays set for the whole drain.
  */
 void IO::StreamProcessor::onSampleBlock(const IO::SampleBlockPtr& block)
 {
@@ -570,23 +599,38 @@ void IO::StreamProcessor::onSampleBlock(const IO::SampleBlockPtr& block)
     return;
 
   if (m_inBlock) [[unlikely]] {
-    ++m_displayDrops;
+    holdBlock(block);
     return;
   }
 
-  const auto flushPendingTeardown = qScopeGuard([this] {
-    if (m_teardownPending) {
-      m_teardownPending = false;
-      teardownEngines();
-    }
-  });
+  const auto flushPendingTeardown = qScopeGuard([this] { finishDeferredTeardown(); });
   const QScopedValueRollback<bool> reentry_guard(m_inBlock, true);
+  if (m_heldCount > 0) [[unlikely]]
+    holdBlock(block);
+  else
+    processBlock(*block);
+
+  if (m_heldCount > 0) [[unlikely]]
+    drainHeldBlocks();
+}
+
+/**
+ * @brief Processes one block: extract each channel into the reused scratch, transform, then
+ *        publish samples + FFT + latest as one update. Samples is clamped to the shortest column
+ *        so a channel the source does not carry cannot be read past its end, and a block that
+ *        finds every pool slot pinned is counted lost.
+ */
+void IO::StreamProcessor::processBlock(const IO::SampleBlock& block)
+{
+  SS_ASSERT(m_inBlock, return);
+  SS_ASSERT(block.frames > 0, return);
+
   const quint64 blockNumber = ++m_blocksProcessed;
-  m_observedChannels        = block->channels;
+  m_observedChannels        = block.channels;
 
   const auto slot = claimBlockSlot();
   if (!slot) [[unlikely]] {
-    ++m_displayDrops;
+    m_lostBlocks.fetch_add(1, std::memory_order_relaxed);
     return;
   }
 
@@ -594,9 +638,9 @@ void IO::StreamProcessor::onSampleBlock(const IO::SampleBlockPtr& block)
   out.sourceId            = m_config.sourceId;
   out.blockNumber         = blockNumber;
   out.structureGeneration = 0;
-  out.t0                  = block->t0;
-  out.dt                  = block->dt;
-  out.samples             = block->frames;
+  out.t0                  = block.t0;
+  out.dt                  = block.dt;
+  out.samples             = block.frames;
   out.times.clear();
 
   if (out.columns.size() != m_channels.size()) [[unlikely]]
@@ -604,10 +648,10 @@ void IO::StreamProcessor::onSampleBlock(const IO::SampleBlockPtr& block)
 
   for (std::size_t i = 0; i < m_channels.size(); ++i)
     if (!m_channels[i].exprValid)
-      processChannel(m_channels[i], *block, blockNumber, &out.columns[i]);
+      processChannel(m_channels[i], block, blockNumber, &out.columns[i]);
 
   if (m_hasExpressions) [[unlikely]]
-    processExpressionChannels(*block, out);
+    processExpressionChannels(block, out);
 
   for (const auto& column : out.columns)
     out.samples = std::min(out.samples, static_cast<qsizetype>(column.values.size()));
@@ -622,6 +666,95 @@ void IO::StreamProcessor::onSampleBlock(const IO::SampleBlockPtr& block)
     latest.append({state.config.uniqueId, state.latest});
 
   Q_EMIT latestValuesReady(m_config.sourceId, latest);
+}
+
+/**
+ * @brief Holds @p block behind the one in flight. A full ring discards the newest arrival and
+ *        counts it; a closing link (teardown pending or stop requested) discards it uncounted.
+ */
+void IO::StreamProcessor::holdBlock(const IO::SampleBlockPtr& block)
+{
+  SS_ASSERT(m_inBlock, return);
+  SS_ASSERT(m_heldCount <= kDeferredBlockSlots, return);
+
+  if (closing()) [[unlikely]]
+    return;
+
+  if (m_heldCount == kDeferredBlockSlots) [[unlikely]] {
+    m_lostBlocks.fetch_add(1, std::memory_order_relaxed);
+    return;
+  }
+
+  m_held[(m_heldHead + m_heldCount) % kDeferredBlockSlots] = block;
+  ++m_heldCount;
+}
+
+/**
+ * @brief Processes the held blocks in arrival order, at most one ring's worth per pass. What a
+ *        sustained overload leaves is continued from the event loop, where a later arrival still
+ *        queues behind it. A closing link ends the drain and discards the rest: stop() must
+ *        not wait on a backlog, and a table call made after the thread quit is never served.
+ */
+void IO::StreamProcessor::drainHeldBlocks()
+{
+  SS_ASSERT(m_inBlock, return);
+  SS_ASSERT(m_heldCount <= kDeferredBlockSlots, return);
+
+  for (std::size_t pass = 0; pass < kDeferredBlockSlots; ++pass) {
+    if (m_heldCount == 0 || closing())
+      break;
+
+    const IO::SampleBlockPtr next = std::move(m_held[m_heldHead]);
+    m_heldHead                    = (m_heldHead + 1) % kDeferredBlockSlots;
+    --m_heldCount;
+    if (next)
+      processBlock(*next);
+  }
+
+  if (closing()) [[unlikely]] {
+    clearHeldBlocks();
+    return;
+  }
+
+  if (m_heldCount > 0)
+    QMetaObject::invokeMethod(this, &IO::StreamProcessor::resumeHeldBlocks, Qt::QueuedConnection);
+}
+
+/**
+ * @brief Continues a drain that hit its per-pass bound, under the same guard as a block.
+ */
+void IO::StreamProcessor::resumeHeldBlocks()
+{
+  if (m_inBlock || m_heldCount == 0)
+    return;
+
+  const auto flushPendingTeardown = qScopeGuard([this] { finishDeferredTeardown(); });
+  const QScopedValueRollback<bool> reentry_guard(m_inBlock, true);
+  drainHeldBlocks();
+}
+
+/**
+ * @brief Empties the hold ring without processing or counting what it held.
+ */
+void IO::StreamProcessor::clearHeldBlocks()
+{
+  for (auto& held : m_held)
+    held.reset();
+
+  m_heldHead  = 0;
+  m_heldCount = 0;
+}
+
+/**
+ * @brief Runs the teardown a block in flight deferred, once the re-entry guard is released.
+ */
+void IO::StreamProcessor::finishDeferredTeardown()
+{
+  if (!m_teardownPending)
+    return;
+
+  m_teardownPending = false;
+  teardownEngines();
 }
 
 /**
@@ -985,8 +1118,8 @@ SS_COLD void IO::StreamProcessor::noteTransformTimeout(const ChannelState& state
 /**
  * @brief Copies the transformed block into the channel's column: the samples exactly as the source
  *        produced them, on the block's own uniform grid. Nothing is reduced here -- the widget
- *        decimates the visible window at screen resolution when it draws, and a GUI that cannot
- *        keep up drops whole blocks through the pool, which is counted.
+ *        decimates the visible window at screen resolution when it draws, and a dashboard that
+ *        cannot keep up drops whole blocks at its own ring, which counts them.
  */
 void IO::StreamProcessor::publishChannel(ChannelState& state, DataModel::BlockColumn& column)
 {
@@ -1139,24 +1272,22 @@ void IO::StreamProcessor::appendFftRing(ChannelState& state,
 }
 
 /**
- * @brief Claims a free pooled display update, or null when every slot is in flight (the caller
- *        drops and counts, the same coalescing contract as a full ring). The use_count probe is
- *        an atomic read and the acquire fence pairs with the GUI's release of its last alias, so
- *        slot reuse happens-after every consumer read of the slot's buffers.
+ * @brief Claims the lowest free pooled block, or null when every slot is pinned (the caller
+ *        counts the block lost); lowest first keeps a session that never stalls on the slots it
+ *        has bound. The use_count probe is an atomic read and the acquire fence pairs with the
+ *        consumer's release of its last alias, so reuse happens-after every read of the slot.
  */
 std::shared_ptr<DataModel::DataBlock> IO::StreamProcessor::claimBlockSlot()
 {
   SS_ASSERT(!m_updatePool.empty(), return nullptr);
+  SS_ASSERT(m_updatePool.size() <= kBlockPoolSlots, return nullptr);
 
-  const std::size_t n = m_updatePool.size();
-  for (std::size_t k = 0; k < n; ++k) {
-    const std::size_t idx = (m_updatePoolHint + k) % n;
-    if (m_updatePool[idx].use_count() != 1)
+  for (const auto& slot : m_updatePool) {
+    if (slot.use_count() != 1)
       continue;
 
     std::atomic_thread_fence(std::memory_order_acquire);
-    m_updatePoolHint = (idx + 1) % n;
-    return m_updatePool[idx];
+    return slot;
   }
 
   return nullptr;
@@ -1282,9 +1413,11 @@ void IO::StreamWorker::stop()
   if (m_feed)
     disconnect(m_feed);
 
-  if (m_processor)
+  if (m_processor) {
+    m_processor->requestStop();
     QMetaObject::invokeMethod(
       m_processor, &IO::StreamProcessor::teardownEngines, Qt::QueuedConnection);
+  }
 
   m_thread->quit();
   if (!m_thread->wait(kJoinTimeoutMs)) [[unlikely]] {

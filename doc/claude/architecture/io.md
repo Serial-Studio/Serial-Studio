@@ -60,15 +60,26 @@ legacy CSV text path, so the branch inside `Audio::processInputBuffer` is delibe
   columns. Safe/Fast mode is the project's `luaFastMode` (interpreter + count hook + 100 ms deadline
   / JIT + no hook); `ffi` and `jit` are never opened. A failed or aborted transform counts an error
   and the block falls back to raw. Stream transforms get the shared data-table API routed through
-  the `readTableView`/`writeTableStore` marshal; a re-entrant block delivered mid-wait is dropped
-  and counted, never processed concurrently.
+  the `readTableView`/`writeTableStore` marshal, whose wait spins the worker's event loop. A block
+  delivered mid-wait is never processed inside the one in flight and never discarded (spec 0139):
+  `onSampleBlock` is the gate, `holdBlock` puts the arrival in a fixed ring of
+  `kDeferredBlockSlots` (256) and `drainHeldBlocks` runs it afterwards in arrival order, with the
+  re-entry guard set for the whole drain. A full ring discards the newest arrival and counts it.
+  A closing link discards held blocks uncounted: a teardown deferred by the block in flight, or
+  `requestStop()`, which `StreamWorker::stop()` sets before it quits the thread, because a queued
+  teardown may never be delivered once the thread is quitting and the join must not wait on a
+  backlog.
 - **Everything leaving the worker is per block, and goes to ONE place (spec 0055 D8):**
   `blockReady(DataBlockPtr)` queued to `FrameBuilder::ingestStreamBlock`, plus `latestValuesReady`
   queued to `FrameBuilder::ingestStreamValues` for the data-table store's single writer. The worker
   owns no display ring and fans out to no sink: routing dense blocks straight to the sinks from the
   GUI would give each sink's SPSC queue a second producer, which is exactly why two sinks per format
-  used to exist. Blocks are pooled (`kBlockPoolSlots`); pool or ring exhaustion drops a whole block
-  and counts it, which is the only backpressure -- the worker never strides or caps a source's rate.
+  used to exist. Blocks are pooled: `blockPoolSlotsFor()` gives a source between `kBlockPoolFloor`
+  (40) and `kBlockPoolSlots` (256) slots under `kBlockPoolBudgetBytes` (32 MB) at a slot's full
+  column and FFT storage, bound on first claim, lowest free slot first. A stalled dashboard or
+  pipeline therefore pins slots instead of costing blocks. Only a full hold ring or a fully pinned
+  pool drops a whole block; `lostBlockCount()` counts both (the API's `displayDrops`, the Problem
+  Center's `stream-blocks-lost`) -- the worker never strides or caps a source's rate.
 
 ## Opening a Link — One Synchronous Call, Several Async Dials Behind It
 

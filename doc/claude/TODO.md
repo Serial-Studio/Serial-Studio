@@ -47,6 +47,14 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   is not one (proposed: regeneration follows the archive and ignores the override); a reader
   that refuses a row skips it and still reports success; the long-row fallback of
   `decodeBlockRowAt()` has no test.
+- [ ] [Spec 0139](specs/0139-stream-block-loss/spec.md) (stream sources stop losing whole
+  blocks) was written on a machine with no compile database, so CI is its first build. What
+  settles it: `ctest -R tst_stream_worker`, the 256 kHz gate, then on the APU cell a 60 s
+  recording with no hole that is a whole number of blocks and `stream.getSources` reporting
+  zero `displayDrops` (AC7), and a transform that sleeps past the hold showing
+  `stream-blocks-lost` in the Problem Center (AC8). Then tick AC1 to AC10 there and set it
+  `done`. Its two open questions (a lost-block count in the session file, the 32 MB budget)
+  are the maintainer's.
 - [ ] Spec 0137 left three decisions open, listed in its amendment: a modal prompt during the
   launch counts as startup time, the "Problems" finding texts are not extracted by `lupdate`
   (all four checker families), and `doc/help/Problem-Center.md` lacks the two new checker ids.

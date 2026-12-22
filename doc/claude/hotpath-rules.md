@@ -27,7 +27,9 @@ including the spec-0055 block caps, the time-ring/plot-clock rules, and the kern
   code-verify:pipeline-queued-hop.
 - **No allocation on the publish path.** Blocks come from a pool (`use_count()==1` probe,
   aliasing shared_ptr) with columns sized once at bind — `DataModel::BlockStager` owns it on the
-  frame lane, `StreamProcessor::claimBlockSlot()` on the stream lane. The one copy is
+  frame lane, `StreamProcessor::claimBlockSlot()` on the stream lane (40 to 256 slots under a
+  32 MB budget per source, spec 0139; a stream block is never processed re-entrantly and never
+  discarded on re-entry, it is held and drained in order). The one copy is
   `clone_block_trimmed`, made by `DataModel::BlockPublisher` for the async sinks — deliberate and
   gated on a sink being on.
 - **One publication payload, one ingestion path (spec 0055).** Nothing publishes a

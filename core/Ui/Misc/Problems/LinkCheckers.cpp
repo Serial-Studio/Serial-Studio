@@ -33,6 +33,8 @@
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
 #include "IO/ConnectionManager.h"
+#include "IO/PipelineHost.h"
+#include "IO/StreamWorker.h"
 #include "Misc/ProblemCenter.h"
 #include "Replay/PlayerState.h"
 
@@ -438,6 +440,49 @@ static void reportDroppedFrames(QList<Finding>& out)
 }
 
 /**
+ * @brief Returns the project title for @p sourceId from the GUI-owned project model, with no hop
+ *        to the pipeline thread. A finding that stays for the life of a link resolves its label
+ *        on every sample, and a marshal there spins a nested loop while the caller walks the
+ *        live stream-worker list, which a disconnect served in that loop would destroy.
+ */
+[[nodiscard]] static QString projectSourceLabel(int sourceId)
+{
+  const auto& sources = DataModel::pipelineModules().projectModel.sources();
+  for (const auto& source : sources)
+    if (source.sourceId == sourceId && !source.title.isEmpty())
+      return source.title;
+
+  return trLinkProblem("Source %1").arg(sourceId);
+}
+
+/**
+ * @brief Reports every stream source that has lost whole blocks since its link opened (spec
+ *        0139): the hold behind a waiting transform filled up, or every pooled block was pinned
+ *        by a stalled consumer. The counter is a worker-written atomic sampled here at 1 Hz; it
+ *        lives in the worker, so the finding goes away when the link closes.
+ */
+static void reportStreamBlocksLost(QList<Finding>& out)
+{
+  const auto& workers = DataModel::pipelineModules().pipelineHost.streamWorkers();
+  for (const auto& worker : workers) {
+    const auto* processor = worker ? worker->processor() : nullptr;
+    const quint64 lost    = processor ? processor->lostBlockCount() : 0;
+    if (lost == 0)
+      continue;
+
+    out.append(makeLinkFinding(
+      Misc::ProblemCenter::Warning,
+      "stream-blocks-lost",
+      trLinkProblem("A stream source is losing data"),
+      trLinkProblem("\"%1\" has discarded %2 blocks of samples before they reached the "
+                    "dashboard or the recorder.")
+        .arg(projectSourceLabel(worker->sourceId()), bucketLabel(lost)),
+      trLinkProblem("Move data-table calls out of this source's per-block transforms, simplify "
+                    "the transforms, or lower the block rate.")));
+  }
+}
+
+/**
  * @brief Reports every source the fair-share parse governor is currently thinning (spec 0051):
  *        one finding per offender, banded so the text stays stable while the condition holds.
  */
@@ -614,6 +659,7 @@ static void checkLinkStatistics(QList<Finding>& out)
   reportChecksumFailures(out);
   reportDroppedFrames(out);
   reportBufferOverflow(out);
+  reportStreamBlocksLost(out);
   reportParseThinning(out);
 }
 

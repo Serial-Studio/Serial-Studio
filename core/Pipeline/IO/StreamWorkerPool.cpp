@@ -26,6 +26,8 @@
 #include "Core/SSAssert.h"
 #include "DataModel/FrameBuilder.h"
 
+static_assert(IO::kBlockPoolFloor > static_cast<std::size_t>(IO::PipelineHost::kBlockRingSize));
+
 //--------------------------------------------------------------------------------------------------
 // Constructor & destructor
 //--------------------------------------------------------------------------------------------------

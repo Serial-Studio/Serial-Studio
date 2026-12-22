@@ -141,7 +141,7 @@ API::CommandResponse API::Handlers::StreamHandler::getSources(const QString& id,
       source.insert(QStringLiteral("transformErrors"),
                     static_cast<double>(processor->transformErrorCount()));
       source.insert(QStringLiteral("displayDrops"),
-                    static_cast<double>(processor->displayDropCount()));
+                    static_cast<double>(processor->lostBlockCount()));
     }
 
     source.insert(QStringLiteral("channels"), channels);
