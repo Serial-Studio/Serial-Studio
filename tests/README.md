@@ -105,6 +105,7 @@ The `gui` tier (`test_ui_automation.py`) drives the live window through the `ui.
 | `test_assistant_autosave.py`         | The assistant takes checkpoints, not saves: the file hash never moves across edits, only `project.save` writes |
 | `test_extension_install.py`          | A v1 catalog never installs, a corrupt update keeps the installed version, an http repository is refused |
 | `test_cli_licensing.py`              | Fast non-zero exit on a bad key, clean no-op deactivate, `--reset` (needs `SS_BINARY`) |
+| `test_startup_report.py`             | Spec 0137: a start past the threshold is listed once by `problems.list`, the report it names holds the finished start and its stages, and macOS saves a stack sample beside it (needs the app started with `SS_STARTUP_STALL_MS=1`, and `SS_EXPECT_SLOW_START=1`) |
 | `test_api_ipv6.py`                   | `::1` is served, whatever `localhost` resolves to is served, IPv4 still works |
 | `test_grpc_lifecycle.py`             | gRPC port follows the API state, garbage is survivable, churn does not wedge the JSON API (skips without a gRPC build) |
 | `test_ui_automation.py`              | **`gui` marker, desk only.** Spec 0101 AC1 to AC4: window inventory, the element catalog of the real main window (ids by command id, stable across a language switch driven through Preferences), connect by clicking the toolbar button, typing into the console field, a disabled control refused, screenshot size and crop; skips when `listWindows` is empty |
@@ -463,6 +464,7 @@ Some tests need a launch the main headless instance cannot give them, and skip a
 |-----|--------|-------|
 | Widget extensions | `--headless --api-server`, started after `python tests/integration/test_widget_extensions.py` wrote the packages | `test_widget_extensions.py` with `SS_CLEAN_TEST_PACKAGES=1` |
 | No auto-consent | `--headless --api-server --define engine=2`, without `SERIAL_STUDIO_API_AUTO_CONSENT` | `test_process_launch_consent.py`, `test_project_load_consent.py` (`SS_TEST_HEADLESS_NO_CONSENT=1`), `test_launch_defines.py` (`SS_EXPECT_DEFINES=1`) |
+| Slow start | `--headless --api-server` with `SS_STARTUP_STALL_MS=1` in the app's environment, so the start passes the threshold | `test_startup_report.py` (`SS_EXPECT_SLOW_START=1`) |
 | Windowed (Linux) | `--api-server` on an Xvfb display, because `--headless` loads no QML and so has no dashboard session | `test_window_layout.py`, `test_layout_patterns.py`, `test_aural_alerts.py`, `test_silent_failure_hardening.py`, `test_device_declaration.py` |
 | Sealed (Linux) | `--deployment tests/fixtures/deploy/marker.ssdeploy --api-server` on Xvfb; a package refuses `--headless` | `test_sealed_session.py` |
 | CLI licensing (Linux, macOS) | no app; runs after the license is deactivated, since `--deactivate` and `--reset` act on the real license store | `test_cli_licensing.py` (`SS_BINARY`) |
