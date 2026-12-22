@@ -82,6 +82,13 @@ Item {
                                          : root.color
 
   //
+  // Face severity (ValueFormat.js): the active band, or Warning for a received sample that is no
+  // finite number on a dataset with bands. The value box tints from it.
+  //
+  readonly property bool faceAlarm: root.faceSeverity >= 2
+  readonly property int faceSeverity: ValueFormat.faceSeverity(model)
+
+  //
   // A received sample that is no finite number ("No data", NaN): the model keeps the last good
   // value, so the fill hides instead of resting on it and the caption shows the sample's text.
   //
@@ -584,7 +591,7 @@ Item {
                 width: Math.min(parent.width, valueBoxMetrics.width + 18)
                 border.color: Qt.darker(Cpp_ThemeManager.colors["widget_border"], 1.35)
                 color: valueFlash.filled
-                       ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+                       ? Cpp_ThemeManager.alarmColorForSeverity(root.faceSeverity)
                        : Cpp_ThemeManager.colors["console_base"]
 
                 Behavior on color { ColorAnimation { duration: 280; easing.type: Easing.InOutQuad } }
@@ -592,9 +599,9 @@ Item {
                 AlarmFlash {
                   id: valueFlash
 
+                  triggered: root.faceAlarm
+                  severity: root.faceSeverity
                   hasData: root.model.hasData
-                  triggered: root.model.alarmTriggered
-                  severity: root.model.activeBandSeverity
                 }
 
                 TextMetrics {
@@ -620,8 +627,8 @@ Item {
                   font.family: Cpp_Misc_CommonFonts.widgetFontFamily
                   color: valueFlash.filled
                          ? valueFlash.ink
-                         : (model.alarmTriggered
-                            ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+                         : (root.faceAlarm
+                            ? Cpp_ThemeManager.alarmColorForSeverity(root.faceSeverity)
                             : Cpp_ThemeManager.colors["console_text"])
                   text: root.getPaddedFormattedText(model.value)
 

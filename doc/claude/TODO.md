@@ -38,8 +38,10 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 - [ ] Spec 0137 left three decisions open, listed in its amendment: a modal prompt during the
   launch counts as startup time, the "Problems" finding texts are not extracted by `lupdate`
   (all four checker families), and `doc/help/Problem-Center.md` lacks the two new checker ids.
-- [ ] The parked needle of `Gauge.qml` and `Meter.qml` (2026-12-22) has not been seen running:
-  check the rest angle (`restOffsetDeg`, 12 and 4) and the half opacity on a real dashboard.
+- [ ] The parked needle of `Meter.qml` (2026-12-22) has not been seen running: check the rest
+  angle (`restOffsetDeg` 4) on a real dashboard. The Warning tint for an invalid sample
+  (`faceSeverity()` in `ValueFormat.js`) is unseen on the bar, the gauge, the meter and their
+  digital pages.
 - [ ] Standards audit of 2026-12-01: 67 open items, by severity, each with a ready prompt, in
   [TODO-standards-audit.md](TODO-standards-audit.md). Five of them are in spec 0136 (R12 to R14).
 - [ ] Real Modbus coil writes: `IO::Drivers::Modbus::write` only writes holding registers, so

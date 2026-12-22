@@ -62,21 +62,26 @@ InstrumentBase {
   }
 
   //
+  // Face severity (ValueFormat.js): the active band, or Warning for a received sample that is no
+  // finite number on a dataset with bands. Needle and value box tint from it.
+  //
+  readonly property bool faceAlarm: root.faceSeverity >= 2
+  readonly property int faceSeverity: ValueFormat.faceSeverity(model)
+
+  //
   // Severity-first needle color (spec 0052): the active band's color when bands exist, the
   // accent otherwise. alarmColorForSeverity(-1) resolves to WARNING, so the gate is explicit.
   //
-  readonly property color needleBaseColor: model.activeBandSeverity >= 0
-                                           ? Cpp_ThemeManager.alarmColorForSeverity(model.activeBandSeverity)
+  readonly property color needleBaseColor: root.faceSeverity >= 0
+                                           ? Cpp_ThemeManager.alarmColorForSeverity(root.faceSeverity)
                                            : root.color
 
   //
-  // No valid reading (nothing received yet, or a sample such as "No data" or NaN) parks the
-  // needle like a car gauge with the ignition off: below the zero mark, dimmed, HDR glow out.
+  // No valid reading (nothing received yet, "No data", NaN) parks the needle like a car gauge
+  // with the ignition off: below the zero mark, HDR glow out, never dimmed (the color says it).
   //
   readonly property real restOffsetDeg: 4
   readonly property bool needleParked: !model.validData
-  property real needleOpacity: root.needleParked ? 0.5 : 1.0
-  Behavior on needleOpacity { NumberAnimation { duration: 150 } }
 
   readonly property real endAngleDeg: 85
   readonly property real startAngleDeg: -85
@@ -669,7 +674,7 @@ InstrumentBase {
                 width: Math.min(parent.width, valueBoxMetrics.width + 18)
                 border.color: Qt.darker(Cpp_ThemeManager.colors["widget_border"], 1.35)
                 color: valueFlash.filled
-                       ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+                       ? Cpp_ThemeManager.alarmColorForSeverity(root.faceSeverity)
                        : Cpp_ThemeManager.colors["console_base"]
 
                 Behavior on color { ColorAnimation { duration: 280; easing.type: Easing.InOutQuad } }
@@ -677,9 +682,9 @@ InstrumentBase {
                 AlarmFlash {
                   id: valueFlash
 
+                  triggered: root.faceAlarm
+                  severity: root.faceSeverity
                   hasData: root.model.hasData
-                  triggered: root.model.alarmTriggered
-                  severity: root.model.activeBandSeverity
                 }
 
                 TextMetrics {
@@ -699,9 +704,9 @@ InstrumentBase {
                   font.pixelSize: digitalFontSize * 1.05
                   font.family: Cpp_Misc_CommonFonts.widgetFontFamily
                   color: valueFlash.filled
-                         ? "#ffffff"
-                         : (model.alarmTriggered
-                            ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+                         ? valueFlash.ink
+                         : (root.faceAlarm
+                            ? Cpp_ThemeManager.alarmColorForSeverity(root.faceSeverity)
                             : Cpp_ThemeManager.colors["console_text"])
                   text: root.getPaddedFormattedText(root.model.value)
 
@@ -727,7 +732,6 @@ InstrumentBase {
         Item {
           width: meterArea.faceR * 2
           height: meterArea.faceR * 2
-          opacity: root.needleOpacity
           x: meterArea.faceCx - width / 2
           rotation: startAngleDeg + root.normalizedValue * angleRangeDeg
           y: meterArea.faceCy - height / 2 + Math.max(1, meterArea.faceR * 0.008)
@@ -760,7 +764,6 @@ InstrumentBase {
         Item {
           width: meterArea.faceR * 2
           height: meterArea.faceR * 2
-          opacity: root.needleOpacity
           x: meterArea.faceCx - width / 2
           y: meterArea.faceCy - height / 2
           rotation: startAngleDeg + root.normalizedValue * angleRangeDeg

@@ -33,6 +33,12 @@ Item {
   required property string title
   required property bool titleFrozenOut
 
+  //
+  // Severity the page tints with: the face severity its Bar, Gauge or Meter also uses
+  //
+  readonly property bool alarm: root.severity >= 2
+  readonly property int severity: ValueFormat.faceSeverity(root.model)
+
   clip: true
   visible: opacity > 0
   Behavior on opacity { NumberAnimation { duration: 150 } }
@@ -67,8 +73,8 @@ Item {
     antialiasing: true
     anchors.centerIn: parent
     border.width: 1
-    border.color: root.model.alarmTriggered
-                  ? Qt.darker(Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity), 1.20)
+    border.color: root.alarm
+                  ? Qt.darker(Cpp_ThemeManager.alarmColorForSeverity(root.severity), 1.20)
                   : Qt.darker(root.accent, 1.30)
     width: Math.min(parent.width - 16, digitalColumn.implicitWidth + 32)
     height: Math.min(parent.height - 16, digitalColumn.implicitHeight + 24)
@@ -77,15 +83,15 @@ Item {
     Behavior on color { ColorAnimation { duration: 280; easing.type: Easing.InOutQuad } }
 
     readonly property color targetColor: digitalFlash.filled
-                                         ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+                                         ? Cpp_ThemeManager.alarmColorForSeverity(root.severity)
                                          : Cpp_ThemeManager.colors["console_base"]
 
     AlarmFlash {
       id: digitalFlash
 
+      triggered: root.alarm
+      severity: root.severity
       hasData: root.model.hasData
-      triggered: root.model.alarmTriggered
-      severity: root.model.activeBandSeverity
     }
 
     Column {
@@ -107,8 +113,8 @@ Item {
         font.pixelSize: root.bigValueFontPx
         color: digitalFlash.filled
                ? digitalFlash.ink
-               : (root.model.alarmTriggered
-                  ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+               : (root.alarm
+                  ? Cpp_ThemeManager.alarmColorForSeverity(root.severity)
                   : root.accent)
         Behavior on color { ColorAnimation { duration: 280; easing.type: Easing.InOutQuad } }
       }
@@ -125,8 +131,8 @@ Item {
         font.pixelSize: bigValueText.font.pixelSize * 0.30
         color: digitalFlash.filled
                ? digitalFlash.ink
-               : (root.model.alarmTriggered
-                  ? Cpp_ThemeManager.alarmColorForSeverity(root.model.activeBandSeverity)
+               : (root.alarm
+                  ? Cpp_ThemeManager.alarmColorForSeverity(root.severity)
                   : root.accent)
         Behavior on color { ColorAnimation { duration: 280; easing.type: Easing.InOutQuad } }
       }

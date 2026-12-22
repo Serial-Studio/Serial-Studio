@@ -160,7 +160,8 @@ so cached pointers would dangle. Consequences:
   — the nearest-band clamp above it is right for overrange data and wrong for the placeholder
   0.0 a widget shows before its first byte, which used to alarm forever on any project whose
   bands sit above zero. QML gates on the pair: both infinite blink animations and the digital
-  box's `targetColor` read `alarmTriggered && hasData` in `Bar.qml`, `Gauge.qml` and `Meter.qml`.
+  box's `targetColor` read the face severity (next bullet) with `hasData` in `Bar.qml`,
+  `Gauge.qml`, `Meter.qml` and `DigitalPage.qml`.
   `applySample()` counts the first sample as a change on `!hasData` alone, because it only emits
   when the reading *moved* and a first sample numerically equal to 0.0 would otherwise never
   publish the transition. Finiteness rides separately on `validData()`. `UI::AlarmMonitor` is unchanged and stays dataset-level.
@@ -172,9 +173,15 @@ so cached pointers would dangle. Consequences:
   fill on `hasData && !validData` (`invalidReading`), while `Gauge.qml` and `Meter.qml` never
   hide the needle. On `!validData` (`needleParked`, which also covers a face that has received
   nothing yet) it parks like a car gauge with the ignition off: `restOffsetDeg` below the zero
-  mark (12 on the gauge, 4 on the meter, whose face ends at 90 degrees), half opacity, HDR boost
-  off. A new needle face parks the same way; a new fill face gates on `invalidReading`. The test
-  pins the text; nothing tests the faces.
+  mark (12 on the gauge, 4 on the meter, whose face ends at 90 degrees), HDR boost off, opacity
+  untouched (the maintainer rejected a dimmed needle on 2026-12-22). The colour carries the
+  state instead: `faceSeverity(model)` in `ValueFormat.js` reads a received invalid sample on a
+  dataset with bands as Warning, the rule of `BarPanel::refreshRow()`, and returns
+  `activeBandSeverity` otherwise. The three faces and `DigitalPage.qml` tint their needle, value
+  box and caption from it, never from the model's `activeBandSeverity` or `alarmTriggered`,
+  which still report -1 and false for that sample. A new needle face parks the same way, a new
+  fill face gates on `invalidReading`, and both take their severity from `faceSeverity()`. The
+  test pins the text; nothing tests the faces.
   Enforced: ctest:tst_value_format.
 - The value is clamped to the dataset's widget range before band lookup (mirrors analog-widget
   semantics); 3 s per-dataset, per-severity-tier cooldown.

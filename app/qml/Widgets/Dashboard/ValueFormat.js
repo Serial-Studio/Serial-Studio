@@ -50,6 +50,18 @@ function formatTickValue(model, val) {
 }
 
 //
+// Severity a face tints with: the model's active band, except that a received sample which is
+// no finite number ("No data", NaN) reads as Warning on a dataset with bands, as the bar panel
+// rows do (BarPanel::refreshRow). The model itself keeps reporting -1 for that sample.
+//
+function faceSeverity(model) {
+  if (model.hasData && !model.validData && model.alarmBands.length > 0)
+    return 2
+
+  return model.activeBandSeverity
+}
+
+//
 // Padding reference cache: the widths of the formatted range ends depend on the range alone,
 // so they are resolved once per range instead of twice per sample. Not a `.pragma library`,
 // so each importing component owns its own table; the cap keeps a range animated by a script
