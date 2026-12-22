@@ -422,7 +422,7 @@ def test_the_api_schema_snapshot_is_checked_against_a_built_binary(ci):
     ]
     assert len(checks) == 1, "build-linux compares the API schema exactly once"
     run = checks[0]["run"]
-    assert "--dump-api-schema \"$RUNNER_TEMP/" in run
+    assert '--dump-api-schema "$RUNNER_TEMP/' in run
     assert "diff -u app/rcc/api/api-schema.json" in run
     assert "exit 1" in run
     assert "continue-on-error" not in checks[0]

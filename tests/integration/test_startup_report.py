@@ -29,7 +29,9 @@ SAMPLE_WAIT_S = 40
 def slow_start_findings(api_client):
     """Poll the list the user sees, without asking for a run: the app requests it by itself."""
     if not EXPECT_SLOW_START:
-        pytest.skip("start the app with SS_STARTUP_STALL_MS=1 and set SS_EXPECT_SLOW_START=1")
+        pytest.skip(
+            "start the app with SS_STARTUP_STALL_MS=1 and set SS_EXPECT_SLOW_START=1"
+        )
 
     findings = []
     deadline = time.monotonic() + FINDING_WAIT_S
