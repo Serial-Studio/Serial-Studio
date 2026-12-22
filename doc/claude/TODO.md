@@ -67,8 +67,8 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   light plot ink (axes, labels, grid) for plot, FFT and multiplot under a glass surface.
 - [ ] `ui.window.showMessageBox`: its `icon` parameter description (`WindowHandler.cpp`, and
   `api-schema.json` after it) still says `none` shows the application logo; since spec 0120 it
-  shows no icon, as the help page says. Fixing it regenerates the schema surfaces, which needs a
-  built binary, so spec 0120 left it.
+  shows no icon, as the help page says. The fix is the C++ string plus the same edit in the
+  snapshot; the schema step of `build-linux` in `ci.yml` proves the two agree.
 - [ ] Spec 0120 open question: any project script can open another trusted project, change its
   scripts and save it with a bare `project.save` in one `project.batch` call (ops `project.open`,
   `controlScript.set`, `project.save`), because "own file" is read at dispatch time; a JS macro
@@ -86,11 +86,6 @@ This section holds only what CI cannot do.
   `test_reconnect_request` (no API setter
   for Ask Devices for Their Dashboard), the audio capture cases (`snd-aloop` enumerates but does
   not stream) and the `test_new_driver_api.py` dialog case.
-
-With a current build:
-
-- [ ] Run `--dump-api-schema` and confirm `app/rcc/api/api-schema.json` shows no diff: the spec 0126
-  entries and the `busType` entry on `project.frameParser.dryRun` (spec 0132) were added by hand.
 
 Observations by hand:
 

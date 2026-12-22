@@ -409,6 +409,25 @@ def test_every_build_job_runs_the_throughput_gate_as_a_hard_step(ci, job):
         assert "continue-on-error" not in step
 
 
+def test_the_api_schema_snapshot_is_checked_against_a_built_binary(ci):
+    """
+    app/rcc/api/api-schema.json is committed and the generators read it, but only a binary can
+    write it. One Pro build dumps the registry and compares, as a hard step, and writes the dump
+    outside the tree so the packaged sources are never the ones it just produced.
+    """
+    checks = [
+        step
+        for step in _steps(ci["build-linux"])
+        if "--dump-api-schema" in str(step.get("run", ""))
+    ]
+    assert len(checks) == 1, "build-linux compares the API schema exactly once"
+    run = checks[0]["run"]
+    assert "--dump-api-schema \"$RUNNER_TEMP/" in run
+    assert "diff -u app/rcc/api/api-schema.json" in run
+    assert "exit 1" in run
+    assert "continue-on-error" not in checks[0]
+
+
 def test_the_x86_64_slice_is_deployed_before_the_merge(ci):
     """
     lipo merges each slice's load commands untouched, so a slice lifted straight out of the

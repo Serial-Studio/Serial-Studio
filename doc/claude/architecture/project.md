@@ -260,7 +260,9 @@ and row, validator, enablement predicate, and API field name plus typed schema.
 Everything downstream of the 0036 manifest is either *generated* from it or *checked*
 against it — never retyped. `API::CommandDefinition::inputSchema` is the runtime hub; MCP
 `tools/list` copies it verbatim, `--dump-api-schema` flattens it into
-`app/rcc/api/api-schema.json`, and the SDK and proto emitters read that snapshot.
+`app/rcc/api/api-schema.json`, and the SDK and proto emitters read that snapshot. Only a built
+binary can write the snapshot, so the `build-linux` job of `ci.yml` dumps the registry and fails
+on any difference: a hand edit is either what the code registers or it does not land.
 
 - **One shared projection.** `schema_props_for(prop, manifest)` in
   `scripts/generate-property-registry.py` is the single definition of "what schema does this

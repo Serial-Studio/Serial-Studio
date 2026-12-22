@@ -426,6 +426,25 @@ jobs:
       run: ./build/app/${{env.UNIXNAME}} --headless --selftest-suite qml
 
     #
+    # app/rcc/api/api-schema.json is committed, and the SDK, the property registry and the
+    # assistant's tool list are generated from it. Only a built binary can write it, so a
+    # command added in C++ with a hand-edited snapshot went unchecked. The registry is the same
+    # on every platform of a Pro build, so one leg decides. The dump goes outside the tree
+    #
+    - name: '🧾 API schema matches the committed snapshot'
+      env:
+        QT_QPA_PLATFORM: offscreen
+        LD_LIBRARY_PATH: >-
+          ${{github.workspace}}/Qt-${{env.QT_VERSION_LINUX}}-${{runner.os}}-x64/${{env.QT_VERSION_LINUX}}/gcc_64/lib
+      run: |
+        ./build/app/${{env.UNIXNAME}} --dump-api-schema "$RUNNER_TEMP/api-schema.json"
+        if ! diff -u app/rcc/api/api-schema.json "$RUNNER_TEMP/api-schema.json" > "$RUNNER_TEMP/api-schema.diff"; then
+          head -n 200 "$RUNNER_TEMP/api-schema.diff"
+          echo "::error title=API schema::app/rcc/api/api-schema.json differs from what this binary registers; run --dump-api-schema and commit the result"
+          exit 1
+        fi
+
+    #
     # The CI throughput gate: nine tiers scaled off --min-fps. A miss fails the build
     #
     - name: '🚦 Hotpath throughput gate (256 kHz)'
