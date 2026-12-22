@@ -36,6 +36,7 @@
 #include "DataModel/DataTable.h"
 #include "DataModel/ExportStructure.h"
 #include "IO/PipelineHost.h"
+#include "Sessions/BlockCompactor.h"
 #include "Sessions/BlockFingerprint.h"
 
 class AppState;
@@ -124,7 +125,8 @@ private:
   void insertBlockRow(const DataModel::DataBlock& block,
                       const DataModel::BlockColumn& column,
                       qint64 t0Ns,
-                      qint64 dtNs);
+                      qint64 dtNs,
+                      const QByteArray& timesBlob);
   void finalizeSession();
   SS_COLD void noteWriteFailure(qint64 droppedBlocks, const QString& what);
 
@@ -141,6 +143,8 @@ private:
   qint64 m_lastRawBytesNs;
   QCryptographicHash m_rawHash;
   QCryptographicHash m_blocksHash;
+  StorageOptions m_storage;
+  BlockCompactor m_compactor;
 
   std::optional<QSqlQuery> m_blockQuery;
   std::optional<QSqlQuery> m_rawBytesQuery;
@@ -235,6 +239,7 @@ private slots:
 
 private:
   void wireViewState();
+  void wireProjectSnapshot();
   void refreshProjectSnapshot();
   void refreshTemplateFrame();
   void resetSessionHealthBaseline();

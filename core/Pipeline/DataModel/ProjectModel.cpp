@@ -72,6 +72,8 @@ DataModel::ProjectModel::ProjectModel(Core::Bus::MessageBus& bus)
   , m_frozen(false)
   , m_changeDrivenTransforms(false)
   , m_luaFastMode(false)
+  , m_sessionFoldRepeats(false)
+  , m_sessionFloat32Samples(false)
   , m_nextUniqueId(1)
   , m_modified(false)
   , m_silentReload(false)
@@ -880,9 +882,11 @@ void DataModel::ProjectModel::newJsonFile()
   m_plotTimeRange           = 10.0;
   m_frozen                  = false;
   m_changeDrivenTransforms.store(false, std::memory_order_relaxed);
-  m_luaFastMode       = false;
-  m_nextUniqueId      = 1;
-  m_controlScriptCode = "";
+  m_luaFastMode           = false;
+  m_sessionFoldRepeats    = false;
+  m_sessionFloat32Samples = false;
+  m_nextUniqueId          = 1;
+  m_controlScriptCode     = "";
   m_transformLibrary.clear();
   m_transformLibraryJs.clear();
   static auto& controlScript = DataModel::ControlScript::instance();
@@ -924,6 +928,7 @@ void DataModel::ProjectModel::newJsonFile()
   Q_EMIT frozenChanged();
   Q_EMIT changeDrivenTransformsChanged();
   Q_EMIT luaFastModeChanged();
+  Q_EMIT sessionStorageChanged();
 
   if (wasLocked)
     Q_EMIT lockedChanged();
@@ -1193,6 +1198,49 @@ void DataModel::ProjectModel::setLuaFastMode(const bool enabled)
   m_luaFastMode = enabled;
   setModified(true);
   Q_EMIT luaFastModeChanged();
+}
+
+/**
+ * @brief Toggles compact storage of repeated values in session recordings (spec 0138). The
+ *        recorder reads it from its project snapshot when the next session starts.
+ */
+void DataModel::ProjectModel::setSessionFoldRepeats(const bool enabled)
+{
+  if (m_sessionFoldRepeats == enabled)
+    return;
+
+  const ProjectUndoScope undo_scope{*this, tr("Toggle Compact Session Storage")};
+
+  m_sessionFoldRepeats = enabled;
+  setModified(true);
+  Q_EMIT sessionStorageChanged();
+}
+
+/**
+ * @brief Toggles 32-bit storage of dense samples in session recordings (spec 0138); lossy by
+ *        design, so it applies to the next session only and never rewrites a recorded one.
+ */
+void DataModel::ProjectModel::setSessionFloat32Samples(const bool enabled)
+{
+  if (m_sessionFloat32Samples == enabled)
+    return;
+
+  const ProjectUndoScope undo_scope{*this, tr("Toggle 32-Bit Session Samples")};
+
+  m_sessionFloat32Samples = enabled;
+  setModified(true);
+  Q_EMIT sessionStorageChanged();
+}
+
+/**
+ * @brief Loader half of the session storage options: a missing key reads as off, so every project
+ *        saved before spec 0138 keeps recording in the plain layout. No signal here; the loader
+ *        emits sessionStorageChanged with its other post-load signals.
+ */
+void DataModel::ProjectModel::loadSessionStorage(const QJsonObject& json)
+{
+  m_sessionFoldRepeats    = json.value(Keys::SessionFoldRepeats).toBool(false);
+  m_sessionFloat32Samples = json.value(Keys::SessionFloat32Samples).toBool(false);
 }
 
 /**

@@ -13,6 +13,7 @@
 
 #include <cmath>
 #include <limits>
+#include <QtEndian>
 #include <QTest>
 
 #include "Sessions/BlockFingerprint.h"
@@ -51,11 +52,22 @@ namespace {
                                      qint64 frames,
                                      const QByteArray& values,
                                      const QByteArray& rawValues,
-                                     const QByteArray& texts)
+                                     const QByteArray& texts,
+                                     int encoding = 0)
 {
   QCryptographicHash hash(QCryptographicHash::Sha256);
-  hashBlockRow(hash, uniqueId, t0Ns, dtNs, frames, values, rawValues, texts);
+  hashBlockRow(hash, uniqueId, t0Ns, dtNs, frames, values, rawValues, texts, encoding);
   return hash.result();
+}
+
+/**
+ * @brief Feeds one little-endian 64-bit field, as the canonical layout writes every integer.
+ */
+void addLe64(QCryptographicHash& hash, quint64 value)
+{
+  char buffer[sizeof(quint64)];
+  qToLittleEndian(value, buffer);
+  hash.addData(QByteArrayView(buffer, sizeof(buffer)));
 }
 
 /**
@@ -86,6 +98,8 @@ private slots:
   void identicalRowsHashIdentically();
   void everyRawFieldParticipatesInTheDigest();
   void everyBlockFieldParticipatesInTheDigest();
+  void aPlainRowHashesAsItDidBeforeRowLayouts();
+  void aRowLayoutParticipatesOnlyWhenNotPlain();
   void blobBoundariesCannotShiftBetweenFields();
   void stringBoundariesCannotShiftBetweenFields();
   void notANumberFoldsToZeroAsSqliteRoundTripsIt();
@@ -135,6 +149,49 @@ void TstSessionsExportWorker::everyBlockFieldParticipatesInTheDigest()
   QVERIFY(blockDigest(7, 100, 0, 2, values, raws, texts) != base);
   QVERIFY(blockDigest(7, 100, 0, 1, raws, values, texts) != base);
   QVERIFY(blockDigest(7, 100, 0, 1, values, raws, QByteArray("t", 1)) != base);
+}
+
+/**
+ * @brief A plain row feeds exactly the fields it fed before rows had a layout (spec 0138), written
+ *        out here field by field: a session recorded without compact storage keeps the digest an
+ *        older build stored for it, and an older archive still verifies.
+ */
+void TstSessionsExportWorker::aPlainRowHashesAsItDidBeforeRowLayouts()
+{
+  const QByteArray values("vvvvvvvv", 8);
+  const QByteArray raws("rrrrrrrr", 8);
+  const QByteArray texts("tt", 2);
+
+  QCryptographicHash reference(QCryptographicHash::Sha256);
+  addLe64(reference, 7);
+  addLe64(reference, 100);
+  addLe64(reference, 0);
+  addLe64(reference, 1);
+  addLe64(reference, 8);
+  reference.addData(values);
+  addLe64(reference, 8);
+  reference.addData(raws);
+  addLe64(reference, 2);
+  reference.addData(texts);
+
+  QCOMPARE(blockDigest(7, 100, 0, 1, values, raws, texts, 0), reference.result());
+}
+
+/**
+ * @brief A folded or float32 row declares its layout in the digest, so the same bytes read under
+ *        another layout are a different recording and an archive whose layout tag was altered does
+ *        not verify.
+ */
+void TstSessionsExportWorker::aRowLayoutParticipatesOnlyWhenNotPlain()
+{
+  const QByteArray values("vvvvvvvv", 8);
+  const QByteArray plain   = blockDigest(7, 100, 0, 2, values, {}, {}, 0);
+  const QByteArray folded  = blockDigest(7, 100, 0, 2, values, {}, {}, 1);
+  const QByteArray float32 = blockDigest(7, 100, 0, 2, values, {}, {}, 2);
+
+  QVERIFY(folded != plain);
+  QVERIFY(float32 != plain);
+  QVERIFY(folded != float32);
 }
 
 /**

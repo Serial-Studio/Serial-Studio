@@ -16,7 +16,6 @@
 #  include "Sessions/Export.h"
 
 #  include <bit>
-#  include <cmath>
 #  include <cstring>
 #  include <QDateTime>
 #  include <QDir>
@@ -57,6 +56,8 @@
 // View-state pushes coalesce on the autosave debounce (spec 0062 R3)
 static constexpr int kViewStateDebounceMs = 1500;
 
+static_assert(Sessions::kMergedBlockSampleCap <= DataModel::BlockStager::kFrameBlockSampleCap);
+
 //--------------------------------------------------------------------------------------------------
 // ExportWorker implementation
 //--------------------------------------------------------------------------------------------------
@@ -85,6 +86,8 @@ Sessions::ExportWorker::ExportWorker(
   , m_lastRawBytesNs(-1)
   , m_rawHash(QCryptographicHash::Sha256)
   , m_blocksHash(QCryptographicHash::Sha256)
+  , m_storage()
+  , m_compactor()
   , m_rawQueue(rawQueue)
   , m_snapshotQueue(snapshotQueue)
   , m_projectSnapshotMutex(projectSnapshotMutex)
@@ -190,93 +193,71 @@ void Sessions::ExportWorker::writeBlocks(const DataModel::DataBlockPtr& block)
     std::chrono::duration_cast<std::chrono::nanoseconds>(block->t0 - m_steadyBaseline).count();
   const qint64 dtNs = uniform ? block->dt.count() : 0;
 
+  QByteArray timesBlob;
+  if (!uniform)
+    timesBlob = packStreamTimes({block->times.data(), static_cast<std::size_t>(block->samples)});
+
   for (const auto& column : block->columns)
-    insertBlockRow(*block, column, t0Ns, dtNs);
+    insertBlockRow(*block, column, t0Ns, dtNs, timesBlob);
 }
 
 /**
- * @brief Binds and executes one block row, feeding the fingerprint only after a successful insert
- *        so the digest never covers rows the archive does not contain.
+ * @brief Binds and executes one block row in the layout the session's storage options pick (spec
+ *        0138), feeding the fingerprint only after a successful insert so the digest never covers
+ *        rows the archive does not contain. A plain row binds a NULL layout, as every row did
+ *        before the column existed.
  */
 void Sessions::ExportWorker::insertBlockRow(const DataModel::DataBlock& block,
                                             const DataModel::BlockColumn& column,
                                             qint64 t0Ns,
-                                            qint64 dtNs)
+                                            qint64 dtNs,
+                                            const QByteArray& timesBlob)
 {
   if (!m_blockQuery) [[unlikely]]
     return;
 
-  const auto used = static_cast<std::size_t>(block.samples);
-
-  const QByteArray valueBlob = packStreamSamples({column.values.data(), used});
-
-  QByteArray rawBlob;
-  if (column.hasRaw)
-    rawBlob = packStreamSamples({column.rawValues.data(), used});
-
-  QByteArray textBlob;
-  QByteArray rawTextBlob;
-  bool numeric = true;
-  if (column.hasText) {
-    textBlob = packStreamText({column.text.data(), used});
-
-    for (qsizetype i = 0; i < block.samples && numeric; ++i)
-      numeric = DataModel::sample_is_numeric(column, i);
-
-    if (column.hasRaw)
-      rawTextBlob = packStreamText({column.rawText.data(), used});
-  }
-
-  QByteArray timesBlob;
-  if (dtNs == 0)
-    timesBlob = packStreamTimes({block.times.data(), used});
-
-  m_blockQuery->bindValue(0, m_sessionId);
-  m_blockQuery->bindValue(1, block.sourceId);
-  m_blockQuery->bindValue(2, column.uniqueId);
-  m_blockQuery->bindValue(3, static_cast<qint64>(block.blockNumber));
+  const EncodedRow row  = encodeBlockRow(block, column, m_storage);
+  const bool finite     = row.finiteCount > 0;
+  const bool hasRawText = column.hasRaw && column.hasText;
   const qint64 lastOffset =
     dtNs != 0
       ? dtNs * (block.samples - 1)
       : (block.times.empty() ? 0 : block.times[static_cast<std::size_t>(block.samples - 1)]);
 
+  m_blockQuery->bindValue(0, m_sessionId);
+  m_blockQuery->bindValue(1, block.sourceId);
+  m_blockQuery->bindValue(2, column.uniqueId);
+  m_blockQuery->bindValue(3, static_cast<qint64>(block.blockNumber));
   m_blockQuery->bindValue(4, t0Ns);
   m_blockQuery->bindValue(5, t0Ns + lastOffset);
   m_blockQuery->bindValue(6, dtNs);
   m_blockQuery->bindValue(7, static_cast<qint64>(block.samples));
-  double minValue    = 0.0;
-  double maxValue    = 0.0;
-  double sumValue    = 0.0;
-  qint64 finiteCount = 0;
-  for (std::size_t i = 0; i < used; ++i) {
-    const double value = column.values[i];
-    if (!std::isfinite(value))
-      continue;
-
-    minValue  = finiteCount == 0 ? value : std::min(minValue, value);
-    maxValue  = finiteCount == 0 ? value : std::max(maxValue, value);
-    sumValue += value;
-    ++finiteCount;
-  }
-
-  m_blockQuery->bindValue(8, numeric ? 1 : 0);
-  m_blockQuery->bindValue(9, finiteCount > 0 ? QVariant(minValue) : QVariant());
-  m_blockQuery->bindValue(10, finiteCount > 0 ? QVariant(maxValue) : QVariant());
-  m_blockQuery->bindValue(11, finiteCount > 0 ? QVariant(sumValue) : QVariant());
-  m_blockQuery->bindValue(12, finiteCount);
-  m_blockQuery->bindValue(13, valueBlob);
-  m_blockQuery->bindValue(14, column.hasRaw ? rawBlob : QVariant());
-  m_blockQuery->bindValue(15, column.hasText ? textBlob : QVariant());
-  m_blockQuery->bindValue(16, column.hasRaw && column.hasText ? rawTextBlob : QVariant());
-  m_blockQuery->bindValue(17, dtNs == 0 ? timesBlob : QVariant());
+  m_blockQuery->bindValue(8, row.numeric ? 1 : 0);
+  m_blockQuery->bindValue(9, finite ? QVariant(row.minValue) : QVariant());
+  m_blockQuery->bindValue(10, finite ? QVariant(row.maxValue) : QVariant());
+  m_blockQuery->bindValue(11, finite ? QVariant(row.sumValue) : QVariant());
+  m_blockQuery->bindValue(12, row.finiteCount);
+  m_blockQuery->bindValue(13, row.values);
+  m_blockQuery->bindValue(14, column.hasRaw ? QVariant(row.rawValues) : QVariant());
+  m_blockQuery->bindValue(15, column.hasText ? QVariant(row.texts) : QVariant());
+  m_blockQuery->bindValue(16, hasRawText ? QVariant(row.rawTexts) : QVariant());
+  m_blockQuery->bindValue(17, dtNs == 0 ? QVariant(timesBlob) : QVariant());
+  m_blockQuery->bindValue(18, row.encoding != kEncodingPlain ? QVariant(row.encoding) : QVariant());
 
   if (!m_blockQuery->exec()) [[unlikely]] {
     noteWriteFailure(1, QStringLiteral("insert block: %1").arg(m_blockQuery->lastError().text()));
     return;
   }
 
-  hashBlockRow(
-    m_blocksHash, column.uniqueId, t0Ns, dtNs, block.samples, valueBlob, rawBlob, textBlob);
+  hashBlockRow(m_blocksHash,
+               column.uniqueId,
+               t0Ns,
+               dtNs,
+               block.samples,
+               row.values,
+               row.rawValues,
+               row.texts,
+               row.encoding);
 }
 
 /**
@@ -315,7 +296,9 @@ void Sessions::ExportWorker::processItems(const std::vector<DataModel::DataBlock
     return;
   }
 
-  for (const auto& block : items)
+  const bool merge  = m_storage.foldRepeats;
+  const auto merged = merge ? m_compactor.compact(items) : std::vector<DataModel::DataBlockPtr>();
+  for (const auto& block : merge ? merged : items)
     if (block && block->samples > 0)
       writeBlocks(block);
 
@@ -396,7 +379,14 @@ void Sessions::ExportWorker::createDatabase(const DataModel::Frame& frame)
 
   prepareHotpathQueries();
 
-  m_dbOpen = true;
+  QByteArray snapshot;
+  {
+    QMutexLocker locker(m_projectSnapshotMutex);
+    snapshot = *m_projectSnapshot;
+  }
+
+  m_storage = resolveStorageOptions(snapshot);
+  m_dbOpen  = true;
   Q_EMIT resourceOpenChanged();
 }
 
@@ -621,8 +611,8 @@ void Sessions::ExportWorker::prepareHotpathQueries()
     "INSERT INTO blocks "
     "(session_id, source_id, unique_id, block_number, t0_ns, t_end_ns, dt_ns, frames, "
     " is_numeric, min_value, max_value, sum_value, finite_count, "
-    " values_blob, raw_values, texts, raw_texts, times) "
-    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
+    " values_blob, raw_values, texts, raw_texts, times, encoding) "
+    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
 
   m_rawBytesQuery.emplace(*m_db);
   m_rawBytesQuery->prepare("INSERT INTO raw_bytes (session_id, timestamp_ns, device_id, data) "
@@ -764,7 +754,9 @@ void Sessions::ExportWorker::finalizeSession()
                        : QVariant(QString::fromLatin1(m_blocksHash.result().toHex())));
   q.bindValue(3, QVariant(QMetaType(QMetaType::QString)));
   q.bindValue(4, QStringLiteral(APP_VERSION));
-  q.bindValue(5, DatabaseManager::kCaptureFormatVersion);
+  q.bindValue(5,
+              m_storage.isCompact() ? DatabaseManager::kCompactCaptureFormatVersion
+                                    : DatabaseManager::kCaptureFormatVersion);
   q.bindValue(6, buildReproClassJson());
   q.bindValue(7, static_cast<qint64>(m_linkDroppedFrames->load(std::memory_order_relaxed)));
   q.bindValue(8, static_cast<qint64>(m_linkOverflowBytes->load(std::memory_order_relaxed)));
@@ -1063,6 +1055,33 @@ void Sessions::Export::setupExternalConnections()
       closeFile();
   });
 
+  wireProjectSnapshot();
+
+  m_snapshotOnModeChange = m_bus->subscribe<Core::Bus::OperationModeChanged>(
+    this, [this](const std::shared_ptr<const Core::Bus::OperationModeChanged>&) {
+      refreshProjectSnapshot();
+    });
+
+  connect(&Core::services().timerEvents,
+          &Misc::TimerEvents::timeout1Hz,
+          this,
+          &Sessions::Export::captureTableSnapshots);
+
+  wireViewState();
+  refreshProjectSnapshot();
+
+  const bool persisted = m_settings.value("SQLiteExport/Enabled", false).toBool();
+  const QScopedValueRollback<bool> replay(m_licenseReplay, true);
+  setExportEnabled(persisted);
+}
+
+/**
+ * @brief Refreshes the project snapshot on every project signal that changes what a session
+ *        records. The storage options are on the list because the worker reads them from the
+ *        snapshot: without their signal a toggle left unsaved is ignored by the next session.
+ */
+void Sessions::Export::wireProjectSnapshot()
+{
   auto& pm = DataModel::pipelineModules().projectModel;
   connect(&pm,
           &DataModel::ProjectModel::jsonFileChanged,
@@ -1078,6 +1097,10 @@ void Sessions::Export::setupExternalConnections()
     &pm, &DataModel::ProjectModel::tablesChanged, this, &Sessions::Export::refreshProjectSnapshot);
   connect(&pm,
           &DataModel::ProjectModel::editorWorkspacesChanged,
+          this,
+          &Sessions::Export::refreshProjectSnapshot);
+  connect(&pm,
+          &DataModel::ProjectModel::sessionStorageChanged,
           this,
           &Sessions::Export::refreshProjectSnapshot);
 
@@ -1097,23 +1120,6 @@ void Sessions::Export::setupExternalConnections()
           &DataModel::ProjectModel::sourceFrameParserParamsChanged,
           this,
           &Sessions::Export::refreshProjectSnapshot);
-
-  m_snapshotOnModeChange = m_bus->subscribe<Core::Bus::OperationModeChanged>(
-    this, [this](const std::shared_ptr<const Core::Bus::OperationModeChanged>&) {
-      refreshProjectSnapshot();
-    });
-
-  connect(&Core::services().timerEvents,
-          &Misc::TimerEvents::timeout1Hz,
-          this,
-          &Sessions::Export::captureTableSnapshots);
-
-  wireViewState();
-  refreshProjectSnapshot();
-
-  const bool persisted = m_settings.value("SQLiteExport/Enabled", false).toBool();
-  const QScopedValueRollback<bool> replay(m_licenseReplay, true);
-  setExportEnabled(persisted);
 }
 
 /**

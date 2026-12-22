@@ -146,8 +146,8 @@ version with a per-phase results table under **About > Benchmark**; see the
 Operator mode is a locked-down session for people who run a dashboard without editing it. The
 full description is in [Operator Deployments](Operator-Deployments.md).
 
-`--csv-export`, `--mdf-export`, `--session-export`, `--session-db` and `--console-export` work with
-or without `--runtime`. Five others affect only `--runtime`: `--actions-panel`,
+`--csv-export`, `--mdf-export`, `--session-export`, `--session-db`, `--session-storage` and
+`--console-export` work with or without `--runtime`. Five others affect only `--runtime`: `--actions-panel`,
 `--file-transmission`, `--taskbar-mode`, `--taskbar-buttons` and `--no-taskbar-search`.
 
 | Option | Argument | Description |
@@ -158,12 +158,13 @@ or without `--runtime`. Five others affect only `--runtime`: `--actions-panel`,
 | `--kiosk-screen` | `name` | Only with `--kiosk`. Confine the kiosk to the screen with this name: the main window fills it and nothing of Serial Studio appears on another screen. Without `--kiosk-control`, external dashboard windows saved in the project stay docked in the main window; with it they stay windows, each filling a screen (see [Kiosk control channel](#kiosk-control-channel)). Widget windows float inside that screen. An unknown name falls back to the primary screen with a warning. When two screens report the same name, the first one in system order is used. |
 | `--kiosk-reserve-left` | `pixels` | Only with `--kiosk`. Leave this many pixels free at the left edge of the leftmost screen, for a launcher's own dock. Kiosk windows on any other screen use the whole screen. Default 0; capped at half the screen width. |
 | `--kiosk-control` | `server-name` | Only with `--kiosk`. Connect to the local server of this name so a launcher can raise, move and close the kiosk. See [Kiosk control channel](#kiosk-control-channel). |
-| `--deployment` | `file` | Open a deployment package (`.ssdeploy`) in a sealed runtime session. Passing a `.ssdeploy` file as the first positional argument does the same. The package's runtime options replace `--fullscreen`, `--no-toolbar`, the four export flags, `--session-db`, `--actions-panel`, `--file-transmission`, the `--taskbar-*` flags, `--no-taskbar-search` and `--theme`, which are ignored with a warning; bus flags (`--uart`, `--tcp`, ...) and `--api-*` still apply. Cannot be combined with `--headless`. See [Operator Deployments](Operator-Deployments.md#deployment-packages). |
+| `--deployment` | `file` | Open a deployment package (`.ssdeploy`) in a sealed runtime session. Passing a `.ssdeploy` file as the first positional argument does the same. The package's runtime options replace `--fullscreen`, `--no-toolbar`, the four export flags, `--session-db`, `--session-storage`, `--actions-panel`, `--file-transmission`, the `--taskbar-*` flags, `--no-taskbar-search` and `--theme`, which are ignored with a warning; bus flags (`--uart`, `--tcp`, ...) and `--api-*` still apply. Cannot be combined with `--headless`. See [Operator Deployments](Operator-Deployments.md#deployment-packages). |
 | `--shortcut-path` | `path` | Path of the shortcut that launched the process. Set by launchers Serial Studio creates; you rarely pass it by hand. |
 | `--csv-export` | | Enable CSV export on startup. |
 | `--mdf-export` | | Enable MDF4 export on startup. |
 | `--session-export` | | Enable Historian recording on startup. |
 | `--session-db` | `file` | Record this run into the given Historian database instead of the [project's own file](Historian.md#file-location), and enable Historian recording. Missing folders are created, and a database that exists gets another session. If the file cannot be written or is not a Historian database, Serial Studio prints one line to standard error and exits with a non-zero code. |
+| `--session-storage` | `list` | Set the Historian's [compact storage](Historian.md#compact-storage) layout for this run, replacing the project's two options: `plain` turns both off, and `fold`, `float32` or `fold,float32` turns on the ones named. It does not enable recording by itself; combine it with `--session-export` or `--session-db`. For any other value, Serial Studio prints one line to standard error and exits with a non-zero code. |
 | `--console-export` | | Enable console log export on startup. |
 | `--actions-panel` | | Show the actions panel in operator runtime mode. |
 | `--file-transmission` | | Allow the File Transmission dialog in operator runtime mode. |

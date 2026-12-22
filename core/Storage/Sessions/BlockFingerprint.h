@@ -44,7 +44,9 @@ void hashReadingRow(QCryptographicHash& hash,
 
 /**
  * @brief Feeds one `blocks` row into a fingerprint hash (spec 0055). Both blobs are already
- *        canonical little-endian, so the digest is machine-independent.
+ *        canonical little-endian, so the digest is machine-independent. @p encoding is the row's
+ *        spec-0138 layout: it joins the digest only when it is not the plain layout, so every
+ *        session recorded before it existed hashes exactly as it did.
  */
 void hashBlockRow(QCryptographicHash& hash,
                   qint64 uniqueId,
@@ -53,6 +55,7 @@ void hashBlockRow(QCryptographicHash& hash,
                   qint64 frames,
                   const QByteArray& values,
                   const QByteArray& rawValues,
-                  const QByteArray& texts);
+                  const QByteArray& texts,
+                  int encoding);
 
 }  // namespace Sessions

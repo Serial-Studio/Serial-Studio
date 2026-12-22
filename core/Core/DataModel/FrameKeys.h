@@ -239,6 +239,10 @@ inline constexpr KeyView PlotTimeRange("plotTimeRange");
 // Transform execution
 inline constexpr KeyView ChangeDrivenTransforms("changeDrivenTransforms");
 inline constexpr KeyView LuaFastMode("luaFastMode");
+
+// Session storage (spec 0138); written only when true
+inline constexpr KeyView SessionFoldRepeats("sessionFoldRepeats");
+inline constexpr KeyView SessionFloat32Samples("sessionFloat32Samples");
 inline constexpr KeyView kActiveGroupSubKey("activeGroup");
 inline constexpr KeyView kDashboardWindowsSubKey("dashboardWindows");
 inline constexpr KeyView HiddenGroups("hiddenGroups");

@@ -201,6 +201,11 @@ struct CliOptions {
     "Record this run into the given Historian database instead of the project's own one; turns "
     "historian export on (Pro)",
     "file"};
+  QCommandLineOption sessionStorageOpt{
+    "session-storage",
+    "Historian row layout for this run, overriding the project: plain, or fold and float32 "
+    "separated by commas (Pro)",
+    "list"};
   QCommandLineOption consoleExportOpt{"console-export",
                                       "Enable console log export on startup (Pro)"};
   QCommandLineOption actionsPanelOpt{"actions-panel",
@@ -403,6 +408,7 @@ private:
   void applyOperatorTaskbarSettings(const RuntimeOptions& options);
   void warnIgnoredDeploymentFlags() const;
   [[nodiscard]] bool prepareSessionDb();
+  [[nodiscard]] bool prepareSessionStorage();
 #endif
 
   [[nodiscard]] bool applyDefines() const;

@@ -264,6 +264,51 @@ Widgets.Pane {
                 }
 
                 //
+                // Historian storage (spec 0138): both apply to the next recorded session
+                //
+                Label {
+                  visible: Cpp_CommercialBuild
+                  Layout.alignment: Qt.AlignVCenter
+                  text: qsTr("Compact Session Storage:")
+                }
+
+                Widgets.Toggle {
+                  Layout.leftMargin: -9
+                  visible: Cpp_CommercialBuild
+                  Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
+                  checked: Cpp_JSON_ProjectModel.sessionFoldRepeats
+
+                  ToolTip.delay: 700
+                  ToolTip.visible: hovered
+                  ToolTip.text: qsTr("Stores a value that repeats once per block of samples in the "
+                                     + "Historian. Much smaller recordings for projects with many "
+                                     + "slow datasets. Applies to the next session. Off by default.")
+
+                  onToggled: Cpp_JSON_ProjectModel.sessionFoldRepeats = checked
+                }
+
+                Label {
+                  visible: Cpp_CommercialBuild
+                  Layout.alignment: Qt.AlignVCenter
+                  text: qsTr("32-Bit Session Samples:")
+                }
+
+                Widgets.Toggle {
+                  Layout.leftMargin: -9
+                  visible: Cpp_CommercialBuild
+                  Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
+                  checked: Cpp_JSON_ProjectModel.sessionFloat32Samples
+
+                  ToolTip.delay: 700
+                  ToolTip.visible: hovered
+                  ToolTip.text: qsTr("Stores audio and other dense samples as 32-bit numbers in the "
+                                     + "Historian, halving their size. Keeps about seven significant "
+                                     + "digits. Applies to the next session. Off by default.")
+
+                  onToggled: Cpp_JSON_ProjectModel.sessionFloat32Samples = checked
+                }
+
+                //
                 // Aural alerts (spec 0087): the ISA-18.1 sequence override and the channel map
                 //
                 Label {

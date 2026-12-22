@@ -35,6 +35,7 @@ void createStreamTables(QSqlQuery& q);
 void createSessionTables(QSqlQuery& q);
 void createVerifications(QSqlQuery& q);
 void createProjectMetadata(QSqlQuery& q);
+void migrateBlocksTable(QSqlQuery& q);
 void migrateColumnsTable(QSqlQuery& q);
 void migrateSessionsTable(QSqlQuery& q);
 

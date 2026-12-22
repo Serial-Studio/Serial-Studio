@@ -85,7 +85,7 @@
     arrays (one timestamp vector per group plus one value vector per channel, appended in
     `OnSample` order) and merges them k-way by key, so the memory bound is samples x
     channels-in-group rather than the old dense per-instant map.
-- **Sessions store one unified `blocks` table (spec 0055, introduced at schema `user_version` 3; `kUserVersion` is now 4)**: one row per
+- **Sessions store one unified `blocks` table (spec 0055, introduced at schema `user_version` 3; `kUserVersion` is now 5)**: one row per
   dataset per published block, for both lanes. `values_blob` + `raw_values` are little-endian
   float64, `texts`/`raw_texts` length-prefixed UTF-8 (a recorded value may contain commas, quotes
   or NULs, so delimiting would corrupt exactly the values worth recording), `times` present only
@@ -102,6 +102,32 @@
     build migrates its schema, so the version says nothing about where an already-recorded
     session's samples sit. `tests/fixtures/sessions/` holds frozen 4.0.3 captures of both legacy
     storages; `tst_sessions_legacy_archive` pins the probe against them.
+  - **Compact storage is two per-project options, off by default (spec 0138).** `sessionFoldRepeats`
+    and `sessionFloat32Samples` (`ProjectModel`, one notify signal `sessionStorageChanged`, keys
+    written only when true) are latched once per session in `ExportWorker::createDatabase` by
+    `Sessions::resolveStorageOptions()`: the `--session-storage` override
+    (`Sessions::setStorageOverride`) wins in both directions, else the two keys of the recorder's
+    project snapshot. **That snapshot is refreshed by signal**, so `sessionStorageChanged` is on
+    `Export::wireProjectSnapshot()`'s list; an option stored anywhere the snapshot does not see is
+    ignored by the next session. With fold on, `processItems` passes each drain through
+    `Sessions::BlockCompactor::compact()`: irregular blocks of one source join into rows of at
+    most `kMergedBlockSampleCap` (64) samples, and a merge splits on a structure-generation
+    change, a column whose numeric flag changes (a row stores ONE `is_numeric`) and a block
+    stamped earlier than the open row's last sample (readers scan a row's offsets forward).
+    Nothing is held across drains, so a row never spans two transactions. `encodeBlockRow()` picks
+    the row layout into the nullable `blocks.encoding` column: NULL/0 plain, 1 folded (one value
+    and one text for a run compared bit for bit, text included), 2 float32 (uniform, numeric-only
+    columns whose finite samples fit; aggregates are taken from the narrowed values). A plain row
+    binds NULL and hashes exactly as before; `hashBlockRow` feeds the layout only when it is not
+    plain, and a compact session is stamped `kCompactCaptureFormatVersion` (3). **Every reader
+    probes for the column** (`blockColumns(db)` / `blockEncodingColumn(db)` in `BlockReader.h`)
+    instead of assuming it, because a read-only legacy archive is never migrated; a new SELECT
+    over `blocks` that names `encoding` directly fails on those. Decoding goes through
+    `unpackBlockValues`/`unpackBlockText` (whole row) or `decodeBlockRowAt` (one sample, what the
+    player uses so a 64-sample row costs one decode per displayed frame), and a blob that does not
+    match its declared layout is refused, never read as another one. Pinned by
+    `tst_block_compactor`, `tst_stream_block_codec` and
+    `tests/integration/test_session_compact_storage.py`.
   - **Replay re-enters through the unified tail.** The session player builds `DataBlock`s straight
     from its stored blobs and calls `FrameBuilder::replayBlock`, which publishes with the recording
     sinks masked. The spec-0054 `ReplayStreamSource` stand-in driver and its replay `StreamWorker`
@@ -201,7 +227,7 @@
   capture whose reader split CAN batches, so the verifier splits on replay only then: spec 0132), and the link-loss counters sampled
   at 1 Hz on the main thread (`Export::sampleSessionHealth`, delta-accumulated,
   decrease = reader reset). All new `sessions` columns are nullable; NULL means legacy
-  capture. The schema `PRAGMA user_version` is `kUserVersion` (4); migration is `migrateSessionsTable` (additive ALTERs,
+  capture. The schema `PRAGMA user_version` is `kUserVersion` (5); migration is `migrateSessionsTable` (additive ALTERs,
   same pattern as `migrateColumnsTable`).
 - **Verification is a child process** (`--verify-session <db> [--verify-session-id N]
   [--verify-keep-regen]`, pair with `--headless`): `CLI::runSessionVerification()` builds

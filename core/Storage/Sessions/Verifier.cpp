@@ -389,8 +389,9 @@ bool Sessions::Verifier::hashSampleStream(QCryptographicHash& hash)
     QSqlQuery blocks(m_db);
     blocks.setForwardOnly(true);
     blocks.prepare(QStringLiteral("SELECT unique_id, t0_ns, dt_ns, frames, values_blob, "
-                                  "raw_values, texts FROM blocks WHERE session_id = ? "
-                                  "ORDER BY block_id"));
+                                  "raw_values, texts, %1 FROM blocks WHERE session_id = ? "
+                                  "ORDER BY block_id")
+                     .arg(Sessions::blockEncodingColumn(m_db)));
     blocks.bindValue(0, m_sessionId);
     if (!blocks.exec())
       return false;
@@ -403,7 +404,8 @@ bool Sessions::Verifier::hashSampleStream(QCryptographicHash& hash)
                    blocks.value(3).toLongLong(),
                    blocks.value(4).toByteArray(),
                    blocks.value(5).toByteArray(),
-                   blocks.value(6).toByteArray());
+                   blocks.value(6).toByteArray(),
+                   Sessions::blockEncodingFromCell(blocks.value(7)));
 
     return true;
   }

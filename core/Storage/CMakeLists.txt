@@ -91,6 +91,7 @@ if(BUILD_COMMERCIAL)
     MQTT/SparkplugPublisher.cpp
     InfluxDB/LineProtocol.h
     InfluxDB/Export.h
+    Sessions/BlockCompactor.h
     Sessions/BlockFingerprint.h
     Sessions/SessionDbFile.h
     Sessions/DatabaseManager.h
@@ -114,6 +115,7 @@ if(BUILD_COMMERCIAL)
     Sessions/StreamBlockCodec.h
     Sessions/Verifier.h
     InfluxDB/Export.cpp
+    Sessions/BlockCompactor.cpp
     Sessions/BlockFingerprint.cpp
     Sessions/SessionDbFile.cpp
     Sessions/DatabaseManager.cpp

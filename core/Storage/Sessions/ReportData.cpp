@@ -211,7 +211,7 @@ static void loadEdgeValuesFromBlocks(QSqlDatabase& db,
   q.prepare(QStringLiteral("SELECT %1 FROM blocks WHERE block_id IN ("
                            "  SELECT %2(block_id) FROM blocks "
                            "  WHERE session_id = ? AND is_numeric = 1 GROUP BY unique_id)")
-              .arg(QLatin1String(Sessions::kBlockColumns), aggregator));
+              .arg(Sessions::blockColumns(db), aggregator));
   q.bindValue(0, sessionId);
   if (!q.exec())
     return;
@@ -379,7 +379,7 @@ static std::size_t readAxisDataFromBlocks(QSqlDatabase& db,
   q.setForwardOnly(true);
   q.prepare(QStringLiteral("SELECT %1 FROM blocks WHERE session_id = ? AND unique_id = ? "
                            "AND is_numeric = 1 ORDER BY t0_ns, block_id")
-              .arg(QLatin1String(Sessions::kBlockColumns)));
+              .arg(Sessions::blockColumns(db)));
   q.bindValue(0, sessionId);
   q.bindValue(1, uniqueId);
   if (!q.exec()) {

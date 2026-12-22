@@ -125,6 +125,14 @@ class ProjectModel : public QObject {
              READ luaFastMode
              WRITE setLuaFastMode
              NOTIFY luaFastModeChanged)
+  Q_PROPERTY(bool sessionFoldRepeats
+             READ sessionFoldRepeats
+             WRITE setSessionFoldRepeats
+             NOTIFY sessionStorageChanged)
+  Q_PROPERTY(bool sessionFloat32Samples
+             READ sessionFloat32Samples
+             WRITE setSessionFloat32Samples
+             NOTIFY sessionStorageChanged)
   Q_PROPERTY(int frameParserLanguage
              READ  frameParserLanguage
              WRITE setFrameParserLanguage
@@ -203,6 +211,7 @@ signals:
   void frozenChanged();
   void changeDrivenTransformsChanged();
   void luaFastModeChanged();
+  void sessionStorageChanged();
   void jsonFileChanged();
   void projectFileChangedOnDisk();
   void modifiedChanged();
@@ -395,6 +404,10 @@ public:
   }
 
   [[nodiscard]] bool luaFastMode() const noexcept { return m_luaFastMode; }
+
+  [[nodiscard]] bool sessionFoldRepeats() const noexcept { return m_sessionFoldRepeats; }
+
+  [[nodiscard]] bool sessionFloat32Samples() const noexcept { return m_sessionFloat32Samples; }
 
   [[nodiscard]] int groupCount() const noexcept { return static_cast<int>(m_groups.size()); }
 
@@ -726,6 +739,8 @@ public slots:
   void setFrozen(const bool frozen);
   void setChangeDrivenTransforms(const bool enabled);
   void setLuaFastMode(const bool enabled);
+  void setSessionFoldRepeats(const bool enabled);
+  void setSessionFloat32Samples(const bool enabled);
   void requestLuaFastMode(const bool enabled);
   void clearJsonFilePath();
 
@@ -1383,6 +1398,7 @@ private:
   void flushWorkspaceRegen();
   void emitSinkConfigResets(bool hadMqttPublisher, bool hadInfluxSink, bool hadSounds);
   void wireStructureSnapshot();
+  void loadSessionStorage(const QJsonObject& json);
   void publishStructureSnapshot(int change, int sourceId = -1);
 
   [[nodiscard]] int nextDatasetIndex();
@@ -1411,6 +1427,8 @@ private:
   bool m_frozen;
   std::atomic<bool> m_changeDrivenTransforms;
   bool m_luaFastMode;
+  bool m_sessionFoldRepeats;
+  bool m_sessionFloat32Samples;
   int m_nextUniqueId;
   bool m_modified;
   bool m_silentReload;

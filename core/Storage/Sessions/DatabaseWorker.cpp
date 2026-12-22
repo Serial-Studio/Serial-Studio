@@ -764,7 +764,7 @@ bool Sessions::DatabaseWorker::streamCsvRowsFromBlocks(int sessionId,
   QSqlQuery q(m_db);
   q.setForwardOnly(true);
   q.prepare(QStringLiteral("SELECT %1 FROM blocks WHERE session_id = ? ORDER BY t0_ns, block_id")
-              .arg(QLatin1String(Sessions::kBlockColumns)));
+              .arg(Sessions::blockColumns(m_db)));
   q.bindValue(0, sessionId);
   if (!q.exec()) {
     Q_EMIT csvExportFinished(outputPath, false, q.lastError().text());

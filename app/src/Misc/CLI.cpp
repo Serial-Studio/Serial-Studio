@@ -74,6 +74,7 @@
 #  include "Misc/DeploymentSession.h"
 #  include "Misc/ShortcutGenerator.h"
 #  include "Misc/ThemeManager.h"
+#  include "Sessions/BlockCompactor.h"
 #  include "Sessions/DatabaseManager.h"
 #  include "Sessions/Export.h"
 #  include "Sessions/Player.h"
@@ -222,6 +223,7 @@ void CLI::registerCommercialOptions()
   m_parser.addOption(m_opts.mdfExportOpt);
   m_parser.addOption(m_opts.sessionExportOpt);
   m_parser.addOption(m_opts.sessionDbOpt);
+  m_parser.addOption(m_opts.sessionStorageOpt);
   m_parser.addOption(m_opts.consoleExportOpt);
   m_parser.addOption(m_opts.actionsPanelOpt);
   m_parser.addOption(m_opts.fileTransmissionOpt);
@@ -416,6 +418,33 @@ bool CLI::prepareSessionDb()
   std::fflush(stderr);
   return false;
 }
+
+/**
+ * @brief Applies --session-storage for this run: the recorder then ignores the project's own
+ *        storage options (spec 0138). A value it does not know writes one line to stderr and
+ *        returns false, so the process ends instead of recording in a layout nobody asked for.
+ */
+bool CLI::prepareSessionStorage()
+{
+  if (!m_parser.isSet(m_opts.sessionStorageOpt))
+    return true;
+
+  const QString argument = m_parser.value(m_opts.sessionStorageOpt);
+  const auto options     = Sessions::parseStorageOptions(argument);
+  if (options) {
+    Sessions::setStorageOverride(options);
+    return true;
+  }
+
+  const QByteArray line =
+    QStringLiteral("[CLI] --session-storage \"%1\": expected plain, or fold and float32 "
+                   "separated by commas\n")
+      .arg(argument)
+      .toLocal8Bit();
+  std::fputs(line.constData(), stderr);
+  std::fflush(stderr);
+  return false;
+}
 #endif
 
 //---------------------------------------------------------------------------------------------------
@@ -503,7 +532,7 @@ CLI::ProcessResult CLI::process(QApplication& app)
     warnIgnoredDeploymentFlags();
   }
 
-  else if (!prepareSessionDb())
+  else if (!prepareSessionDb() || !prepareSessionStorage())
     return ProcessResult::ExitFailure;
 #endif
 
@@ -1245,6 +1274,7 @@ void CLI::warnIgnoredDeploymentFlags() const
                                                     &m_opts.mdfExportOpt,
                                                     &m_opts.sessionExportOpt,
                                                     &m_opts.sessionDbOpt,
+                                                    &m_opts.sessionStorageOpt,
                                                     &m_opts.consoleExportOpt,
                                                     &m_opts.actionsPanelOpt,
                                                     &m_opts.fileTransmissionOpt,

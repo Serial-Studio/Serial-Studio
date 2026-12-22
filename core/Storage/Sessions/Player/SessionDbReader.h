@@ -75,7 +75,9 @@ private:
   bool m_hasFinalValues;
   bool m_seekQueryPrepared;
   bool m_frameQueryPrepared;
+  QString m_blockColumns;
   QString m_connectionName;
+  QString m_blockEncodingColumn;
   std::optional<QSqlDatabase> m_db;
   std::optional<QSqlQuery> m_seekQuery;
   std::optional<QSqlQuery> m_frameQuery;

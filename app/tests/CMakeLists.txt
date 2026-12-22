@@ -3421,6 +3421,18 @@ ss_add_unit_test(tst_sessions_export_worker
 )
 
 #
+# Compact session storage (spec 0138): the per-drain merge and the folded and float32 row layouts.
+# BlockCompactor.{h,cpp} sits beside the exporter for the same reason BlockFingerprint does, so the
+# rules that decide what a recording holds run without a database; DataBlock.h sets the link set.
+#
+ss_add_unit_test(tst_block_compactor
+  SOURCES tst_block_compactor.cpp
+          ${SS_CORE_SRC}/Storage/Sessions/BlockCompactor.cpp
+  LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+#
 # The --session-db file check: which path a launcher may name for one run's recording. Split out of
 # DatabaseManager so it links nothing but QtCore and QtSql.
 #

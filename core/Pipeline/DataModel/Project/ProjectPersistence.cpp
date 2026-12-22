@@ -140,6 +140,12 @@ void DataModel::ProjectPersistence::serializeDocumentScalars(QJsonObject& json) 
   json.insert(Keys::LuaFastMode, m_model.m_luaFastMode);
   json.insert(Keys::HexadecimalDelimiters, m_model.m_hexadecimalDelimiters);
 
+  if (m_model.m_sessionFoldRepeats)
+    json.insert(Keys::SessionFoldRepeats, true);
+
+  if (m_model.m_sessionFloat32Samples)
+    json.insert(Keys::SessionFloat32Samples, true);
+
   const QString writer = DataModel::current_writer_version();
   const QString creator =
     m_model.m_writerVersionAtCreation.isEmpty() ? writer : m_model.m_writerVersionAtCreation;

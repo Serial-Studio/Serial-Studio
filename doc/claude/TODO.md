@@ -35,6 +35,18 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   (`tests/integration/test_startup_report.py`: the report, the Problem Center entry, and on
   macOS the `.sample.txt` against the signed bundle). Then tick AC1 to AC7 there and set it
   `done`. Only the first-frame path of a windowed launch stays unobserved.
+- [ ] [Spec 0138](specs/0138-session-compact-storage/spec.md) (compact session storage) was
+  written on a machine with no compile database, so CI is its first build. What settles it: the
+  `ctest` suites `tst_block_compactor`, `tst_stream_block_codec`, `tst_sessions_export_worker`
+  and `tst_sessions_legacy_archive`, then `tests/integration/test_session_compact_storage.py`
+  against a running app with `SS_BINARY` set, then by hand the two Project Editor toggles
+  (toggle, undo, save, reload), playback of a compact session, and one APU engine test with
+  both options on. Then tick AC1 to AC13 there and set it `done`.
+- [ ] Spec 0138, found in review and left open: a session recorded or verified under a
+  `--session-storage` override that differs in its 32-bit setting can report a divergence that
+  is not one (proposed: regeneration follows the archive and ignores the override); a reader
+  that refuses a row skips it and still reports success; the long-row fallback of
+  `decodeBlockRowAt()` has no test.
 - [ ] Spec 0137 left three decisions open, listed in its amendment: a modal prompt during the
   launch counts as startup time, the "Problems" finding texts are not extracted by `lupdate`
   (all four checker families), and `doc/help/Problem-Center.md` lacks the two new checker ids.

@@ -17,6 +17,8 @@
 #include <cmath>
 #include <QtEndian>
 
+#include "Sessions/StreamBlockCodec.h"
+
 //--------------------------------------------------------------------------------------------------
 // Fingerprint canonical serialization (spec 0044, shared with Sessions::Verifier)
 //--------------------------------------------------------------------------------------------------
@@ -89,7 +91,9 @@ void Sessions::hashReadingRow(QCryptographicHash& hash,
 
 /**
  * @brief Feeds one `blocks` row into a fingerprint hash (spec 0055). Both blobs are canonical
- *        little-endian already, so the digest is machine-independent.
+ *        little-endian already, so the digest is machine-independent. A non-plain layout (spec
+ *        0138) is appended after the blobs; a plain row feeds nothing more, which is what keeps
+ *        the digest of every earlier session unchanged.
  */
 void Sessions::hashBlockRow(QCryptographicHash& hash,
                             qint64 uniqueId,
@@ -98,7 +102,8 @@ void Sessions::hashBlockRow(QCryptographicHash& hash,
                             qint64 frames,
                             const QByteArray& values,
                             const QByteArray& rawValues,
-                            const QByteArray& texts)
+                            const QByteArray& texts,
+                            int encoding)
 {
   hashLe64(hash, static_cast<quint64>(uniqueId));
   hashLe64(hash, static_cast<quint64>(t0Ns));
@@ -110,4 +115,7 @@ void Sessions::hashBlockRow(QCryptographicHash& hash,
   hash.addData(rawValues);
   hashLe64(hash, static_cast<quint64>(texts.size()));
   hash.addData(texts);
+
+  if (encoding != kEncodingPlain)
+    hashLe64(hash, static_cast<quint64>(encoding));
 }

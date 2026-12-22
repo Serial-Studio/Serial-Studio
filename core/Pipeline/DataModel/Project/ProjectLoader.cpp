@@ -852,6 +852,7 @@ DataModel::ProjectLoader::DocumentLoadFlags DataModel::ProjectLoader::applyJsonD
   m_model.m_changeDrivenTransforms.store(json.value(Keys::ChangeDrivenTransforms).toBool(false),
                                          std::memory_order_relaxed);
   m_model.m_luaFastMode = json.value(Keys::LuaFastMode).toBool(false);
+  m_model.loadSessionStorage(json);
   migrateLegacyLayoutKeys();
   migrateLegacyDashboardLayout(json);
   (void)m_model.m_workspaces.rebindWidgetRefs();
@@ -1486,6 +1487,7 @@ void DataModel::ProjectLoader::emitProjectLoadedSignals(const bool includeJsonFi
   Q_EMIT m_model.frozenChanged();
   Q_EMIT m_model.changeDrivenTransformsChanged();
   Q_EMIT m_model.luaFastModeChanged();
+  Q_EMIT m_model.sessionStorageChanged();
 
   if (!m_model.m_silentReload)
     Q_EMIT m_model.sourceStructureChanged();

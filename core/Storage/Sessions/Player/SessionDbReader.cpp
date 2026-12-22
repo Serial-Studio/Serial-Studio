@@ -125,6 +125,8 @@ void Sessions::SessionDbReader::close()
     QSqlDatabase::removeDatabase(conn);
 
   m_connectionName.clear();
+  m_blockColumns.clear();
+  m_blockEncodingColumn.clear();
   m_sessionId      = -1;
   m_usesBlocks     = false;
   m_hasFinalValues = false;
@@ -140,7 +142,9 @@ void Sessions::SessionDbReader::detectFinalValueColumns()
 
   m_usesBlocks = Sessions::sessionUsesBlocks(*m_db, m_sessionId);
   if (m_usesBlocks) {
-    m_hasFinalValues = true;
+    m_hasFinalValues      = true;
+    m_blockEncodingColumn = Sessions::blockEncodingColumn(*m_db);
+    m_blockColumns        = Sessions::blockColumns(*m_db);
     return;
   }
 
@@ -240,7 +244,7 @@ Sessions::ReplayRowValues Sessions::SessionDbReader::readRowFromBlocks(qint64 ti
   q.setForwardOnly(true);
   q.prepare(QStringLiteral("SELECT %1 FROM blocks WHERE session_id = ? AND dt_ns = 0 "
                            "AND t0_ns <= ? AND t_end_ns >= ? ORDER BY block_id")
-              .arg(QLatin1String(Sessions::kBlockColumns)));
+              .arg(m_blockColumns));
   q.bindValue(0, m_sessionId);
   q.bindValue(1, timestampNs);
   q.bindValue(2, timestampNs);
@@ -253,7 +257,7 @@ Sessions::ReplayRowValues Sessions::SessionDbReader::readRowFromBlocks(qint64 ti
   std::vector<Sessions::ReadingRow> rows;
   while (q.next()) {
     rows.clear();
-    if (!Sessions::decodeBlockRow(q, rows))
+    if (!Sessions::decodeBlockRowAt(q, timestampNs, rows))
       continue;
 
     ReplayFrameValues::selectRowsAt(out, rows, timestampNs, layout);
@@ -354,7 +358,7 @@ void Sessions::SessionDbReader::fillSeekWindowFromBlocks(std::span<const qint64>
   q.setForwardOnly(true);
   q.prepare(QStringLiteral("SELECT %1 FROM blocks WHERE session_id = ? AND t_end_ns >= ? "
                            "AND t0_ns <= ? ORDER BY t0_ns, block_id")
-              .arg(QLatin1String(Sessions::kBlockColumns)));
+              .arg(m_blockColumns));
   q.bindValue(0, m_sessionId);
   q.bindValue(1, rowTimes.front());
   q.bindValue(2, rowTimes.back());
@@ -383,9 +387,9 @@ void Sessions::SessionDbReader::fillSeekWindowFromBlocks(std::span<const qint64>
 
 /**
  * @brief Reads one dense block's samples blob by rowid -- from `stream_blocks` (spec 0054) or
- *        `blocks` (spec 0055) per the entry's tag -- and decodes it from canonical little-endian
- *        float64. Rejects a blob whose length is not `frames * 8` rather than decoding past its
- *        end -- a truncated or foreign file must fail loudly, not silently misplay.
+ *        `blocks` (spec 0055) per the entry's tag -- and decodes it by the row's declared layout:
+ *        little-endian float64, or float32 in a compact session (spec 0138), never folded. A blob
+ *        whose length does not match that layout is rejected rather than decoded past its end.
  */
 bool Sessions::SessionDbReader::fetchStreamSamples(const PlayerStreamBlockIndex& entry,
                                                    std::vector<double>& out)
@@ -400,8 +404,9 @@ bool Sessions::SessionDbReader::fetchStreamSamples(const PlayerStreamBlockIndex&
     blobQuery.emplace(*m_db);
     blobQuery->setForwardOnly(true);
     blobQuery->prepare(entry.fromBlocks
-                         ? QStringLiteral("SELECT values_blob FROM blocks WHERE block_id = ?")
-                         : QStringLiteral("SELECT samples FROM stream_blocks "
+                         ? QStringLiteral("SELECT values_blob, %1 FROM blocks WHERE block_id = ?")
+                             .arg(m_blockEncodingColumn)
+                         : QStringLiteral("SELECT samples, 0 FROM stream_blocks "
                                           "WHERE stream_block_id = ?"));
   }
 
@@ -413,11 +418,13 @@ bool Sessions::SessionDbReader::fetchStreamSamples(const PlayerStreamBlockIndex&
   }
 
   const QByteArray blob = blobQuery->value(0).toByteArray();
+  const int encoding    = blockEncodingFromCell(blobQuery->value(1));
   blobQuery->finish();
 
-  if (!unpackStreamSamples(blob, entry.frames, out)) [[unlikely]] {
+  const bool dense = encoding == kEncodingPlain || encoding == kEncodingFloat32;
+  if (!dense || !unpackBlockValues(encoding, blob, entry.frames, out)) [[unlikely]] {
     qWarning() << "[Sessions::SessionDbReader] stream block" << entry.rowId << "has" << blob.size()
-               << "bytes, expected" << (entry.frames * kStreamSampleBytes);
+               << "bytes in layout" << encoding << "for" << entry.frames << "frames";
     return false;
   }
 

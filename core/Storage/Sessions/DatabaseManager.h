@@ -175,8 +175,9 @@ public:
   Q_INVOKABLE [[nodiscard]] static QString canonicalDbPath(const QString& projectTitle);
   static void setDbPathOverride(const QString& path);
 
-  static constexpr int kUserVersion          = 4;
-  static constexpr int kCaptureFormatVersion = 2;
+  static constexpr int kUserVersion                 = 5;
+  static constexpr int kCaptureFormatVersion        = 2;
+  static constexpr int kCompactCaptureFormatVersion = 3;
 
   static void createSchema(QSqlQuery& q);
   static void createSchemaVerifications(QSqlQuery& q);

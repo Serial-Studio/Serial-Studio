@@ -49,6 +49,7 @@ void Sessions::DatabaseSchema::createAll(QSqlQuery& q, int userVersion)
   createSampleTables(q);
   createStreamTables(q);
   createBlockTable(q);
+  migrateBlocksTable(q);
   createTagTables(q);
   createProjectMetadata(q);
   createVerifications(q);
@@ -203,9 +204,9 @@ void Sessions::DatabaseSchema::createStreamTables(QSqlQuery& q)
 
 /**
  * @brief Creates the unified block table (spec 0055 R7): one row per dataset per published block,
- *        for BOTH lanes. Little-endian float64 values plus their pre-transform twin, length-
- *        prefixed UTF-8 texts, and explicit per-sample times when `dt_ns` is 0. Additive -- v1/v2
- *        databases keep `readings` and `stream_blocks` and still replay.
+ *        for BOTH lanes. Values and their pre-transform twin in the layout `encoding` names
+ *        (NULL is little-endian float64, spec 0138 adds two), length-prefixed UTF-8 texts, and
+ *        per-sample times when `dt_ns` is 0. Additive -- v1/v2 databases still replay.
  */
 void Sessions::DatabaseSchema::createBlockTable(QSqlQuery& q)
 {
@@ -228,12 +229,28 @@ void Sessions::DatabaseSchema::createBlockTable(QSqlQuery& q)
          "  raw_values   BLOB,"
          "  texts        BLOB,"
          "  raw_texts    BLOB,"
-         "  times        BLOB"
+         "  times        BLOB,"
+         "  encoding     INTEGER"
          ")");
   q.exec("CREATE INDEX IF NOT EXISTS idx_blocks_session_uid_t0 "
          "ON blocks (session_id, unique_id, t0_ns)");
   q.exec("CREATE INDEX IF NOT EXISTS idx_blocks_session_t0 "
          "ON blocks (session_id, t0_ns, t_end_ns)");
+}
+
+/**
+ * @brief Adds the spec-0138 row-layout column to a `blocks` table created by an earlier build.
+ *        Nullable, and NULL means the plain layout, so every row already there keeps its meaning.
+ *        Runs on writers only: an archive opened read-only is never migrated, which is why every
+ *        reader probes for the column instead of assuming it.
+ */
+void Sessions::DatabaseSchema::migrateBlocksTable(QSqlQuery& q)
+{
+  if (sessionSchemaColumnExists(q, QStringLiteral("blocks"), QStringLiteral("encoding")))
+    return;
+
+  if (!q.exec("ALTER TABLE \"blocks\" ADD COLUMN encoding INTEGER"))
+    qWarning() << "[Sessions] ALTER add encoding failed:" << q.lastError().text();
 }
 
 /**

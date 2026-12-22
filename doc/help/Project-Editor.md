@@ -98,6 +98,8 @@ This panel shows a form for the selected tree item. Every change applies to the 
 3. Click the project root in the tree. The **Project Title** field is in the bar at the top of the panel; the [overview diagram](#project-overview-diagram) is below it.
 4. Set the **Project Title** (shown in the dashboard header).
 
+The **Settings** button (wrench icon) next to the Project Title opens the options that apply to the whole project: **Time Range** and **Point Count** for plots (see [Plots](Plots.md)), [Change-Driven Transforms](Dataset-Transforms.md#change-driven-transforms-opt-in), **Fast Lua Execution** (see [Frame Parser](Frame-Parser.md)), the alarm sequence and channel sounds, and in Pro builds the two Historian toggles, **Compact Session Storage** and **32-Bit Session Samples**, described in [Historian](Historian.md#compact-storage). All of them are saved in the project file.
+
 ### Step 2: configure frame parsing
 
 For `Serial.println` output you change nothing. A new project starts on End Delimiter Only with a `\n` delimiter, Plain Text (UTF8) decoding and the Built-In delimited-text parser, which splits on commas. You only need to change these settings if your device sends binary data or ends frames with something else.

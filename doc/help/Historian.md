@@ -76,7 +76,24 @@ Sessions are written in Write-Ahead-Logging (WAL) mode with `synchronous=NORMAL`
 
 If the disk falls behind and the block queue fills, blocks are dropped, and the dropped ones are counted in `sessions.frames_dropped`.
 
-Databases grow linearly with data rate and session length. As a floor, each stored numeric value takes 8 bytes (float64), twice that with its pre-transform twin, plus the raw bytes. There is no retention policy: delete sessions in the Historian window or with the `sessions.*` API commands.
+Databases grow linearly with data rate and session length. As a floor, each stored numeric value takes 8 bytes (float64), twice that with its pre-transform twin, plus the raw bytes. [Compact storage](#compact-storage) lowers that floor for values that repeat and for audio samples. There is no retention policy: delete sessions in the Historian window or with the `sessions.*` API commands.
+
+## Compact storage
+
+A project with hundreds of slow datasets records the same number again and again, and a project that records audio spends most of its file on samples. Two Historian options, both off by default, make those recordings smaller. They are saved in the project file. To reach them in the Project Editor, select the project root and click the **Settings** button (wrench icon) next to the Project Title; the two toggles sit below **Fast Lua Execution**.
+
+| Option | What it stores | What it costs |
+|--------|----------------|---------------|
+| **Compact Session Storage** | For frame-driven sources: one row per dataset for up to 64 consecutive samples instead of one row per published block, and a single value and text when a dataset did not change within that row. | Nothing. Every sample, timestamp and text reads back exactly as recorded. |
+| **32-Bit Session Samples** | For stream-driven sources such as audio: each sample as a 32-bit float, 4 bytes instead of 8. | Precision. About seven significant digits survive, a relative error of at most 6 × 10⁻⁸. |
+
+**32-Bit Session Samples** never touches a frame-driven dataset, so a counter or a timestamp with more than seven digits keeps all of them. A row keeps its 64-bit values when it carries text or pre-transform values, or when one of its samples is outside the 32-bit range.
+
+A change applies to the next session, saved or not. The recording in progress keeps the layout it started with, and sessions already in the file are never rewritten.
+
+To set the layout for one run without editing the project, start Serial Studio with `--session-storage` (see the [Command-Line Interface](Command-Line-Interface.md#operator-runtime--export-pro)). `--session-storage fold,float32` turns both options on and `--session-storage plain` turns both off, whatever the project says.
+
+A session recorded with either option on is a compact session, marked with `sessions.capture_format = 3`. This version of Serial Studio replays, exports, reports on and verifies compact sessions like any other. An earlier version cannot read their compact rows, and neither can a script that decodes every `values_blob` as `frames` float64 values: check the `encoding` column first, as described in [Sample data: the `blocks` table](#sample-data-the-blocks-table).
 
 ## Choosing between CSV, MDF4, Historian and reports
 
@@ -91,7 +108,7 @@ Session reports are rendered on demand from the database.
 
 ## Database format (for developers)
 
-The Historian file is a standard SQLite 3 database: no custom container, no compression, no encryption. Any SQLite client can open it directly, so you can use recorded sessions from your own software without going through Serial Studio at all. The schema is created with `PRAGMA user_version = 4` and evolves additively (new columns and tables are added, existing ones are never renamed or reordered). Queries that name their columns therefore keep working across application upgrades.
+The Historian file is a standard SQLite 3 database: no custom container, no compression, no encryption. Any SQLite client can open it directly, so you can use recorded sessions from your own software without going through Serial Studio at all. The schema is created with `PRAGMA user_version = 5` and evolves additively (new columns and tables are added, existing ones are never renamed or reordered). Queries that name their columns therefore keep working across application upgrades.
 
 The database runs in WAL mode (see [Performance notes](#performance-notes)), so reading it while Serial Studio is recording is safe. From external tools, open it read-only (`file:...?mode=ro` in SQLite URI syntax), because a second writer makes the recorder's transactions wait on the lock or fail with `SQLITE_BUSY`.
 
@@ -107,7 +124,7 @@ You can also drive the recording and the Historian from code. The [API](API-Refe
 | `sessions`        | Project title, start and end time, embedded project JSON (`project_json`), notes |
 | `columns`         | Dataset title, group, units, widget type, virtual flag |
 
-Databases recorded by older versions store per-frame rows in `readings` (one row per dataset per frame, `raw_*` and `final_*` value pairs) and `stream_blocks` (float64 sample blobs encoded like `values_blob`) instead of `blocks`. Current builds still read those tables for replay and CSV export, but no longer write them. To tell which format a session uses, read `sessions.capture_format` (`2` for the block format, `1` or NULL for the legacy per-frame format).
+Databases recorded by older versions store per-frame rows in `readings` (one row per dataset per frame, `raw_*` and `final_*` value pairs) and `stream_blocks` (float64 sample blobs encoded like `values_blob`) instead of `blocks`. Current builds still read those tables for replay and CSV export, but no longer write them. To tell which format a session uses, read `sessions.capture_format`: `3` for a block-format session recorded with [compact storage](#compact-storage), `2` for the block format without it, `1` or NULL for the legacy per-frame format.
 
 ### Timestamps
 
@@ -125,6 +142,7 @@ There is one row per dataset per published block, for frame-driven and stream-dr
 | `t0_ns`, `t_end_ns` | Timestamps of the first and last sample in the block |
 | `dt_ns` | Sample period. Non-zero: sample *i* sits at `t0_ns + i * dt_ns`. Zero: the block is irregular and per-sample offsets live in `times` |
 | `is_numeric` | 1 when every sample in the block is numeric |
+| `encoding` | Layout of the blobs in this row: NULL or 0 plain, 1 folded, 2 float32. Only a [compact session](#compact-storage) holds a row that is not plain |
 | `min_value`, `max_value`, `sum_value`, `finite_count` | Precomputed statistics over the finite final values, NULL when the block has none |
 
 The sample payloads are binary blobs, all little-endian regardless of the recording machine:
@@ -137,7 +155,14 @@ The sample payloads are binary blobs, all little-endian regardless of the record
 | `raw_texts` | Same encoding as `texts`, the pre-transform text; NULL unless the dataset has both |
 | `times` | `frames` int64 values: per-sample nanosecond offsets from `t0_ns`; present only when `dt_ns` is 0 |
 
-A blob whose length does not match `frames` (times 8 for the fixed-width blobs) is truncated or foreign. Reject it; do not decode past its end.
+That table describes a plain row. The other two layouts change the value and text blobs and leave `times` alone:
+
+| `encoding` | `values_blob`, `raw_values` | `texts`, `raw_texts` |
+|------------|-----------------------------|----------------------|
+| 1 (folded) | One float64: every one of the `frames` samples has this value. `frames` is at least 2 and `dt_ns` is 0 | One length-prefixed entry: every sample has this text |
+| 2 (float32) | `frames` IEEE-754 float32 values (4 bytes each); `raw_values` is NULL | NULL |
+
+A blob whose length does not match its layout (`frames` times 8 for a plain value blob or for `times`, 8 for a folded one, `frames` times 4 for float32) is truncated or foreign. Reject it; do not decode past its end, and do not try another layout. Treat an `encoding` value you do not know the same way.
 
 ### Metadata tables
 
@@ -163,21 +188,26 @@ for sid, started in db.execute("SELECT session_id, started_at FROM sessions"):
     print(sid, started)
 
 query = """
-  SELECT b.t0_ns, b.dt_ns, b.frames, b.values_blob, b.times
+  SELECT b.t0_ns, b.dt_ns, b.frames, b.values_blob, b.times, b.encoding
   FROM blocks b
   JOIN columns c ON c.session_id = b.session_id AND c.unique_id = b.unique_id
   WHERE b.session_id = ? AND c.title = 'Temperature'
   ORDER BY b.t0_ns
 """
-for t0, dt, frames, blob, times in db.execute(query, (1,)):
-    values = struct.unpack(f"<{frames}d", blob)
+for t0, dt, frames, blob, times, encoding in db.execute(query, (1,)):
+    if encoding == 1:
+        values = struct.unpack("<d", blob) * frames
+    elif encoding == 2:
+        values = struct.unpack(f"<{frames}f", blob)
+    else:
+        values = struct.unpack(f"<{frames}d", blob)
     if dt:
         stamps = [t0 + i * dt for i in range(frames)]
     else:
         stamps = [t0 + off for off in struct.unpack(f"<{frames}q", times)]
 ```
 
-Each iteration yields one block: `values` holds the final values and `stamps` their session-relative timestamps in nanoseconds. Use the same pattern with `raw_values` to recover pre-transform values. For `texts`, walk the uint32 length prefixes.
+Each iteration yields one block: `values` holds the final values and `stamps` their session-relative timestamps in nanoseconds. The three branches cover the [row layouts](#sample-data-the-blocks-table) a compact session can hold; a database created by a version without the `encoding` column needs the query without it. Use the same pattern with `raw_values` to recover pre-transform values. For `texts`, walk the uint32 length prefixes.
 
 ## See also
 
