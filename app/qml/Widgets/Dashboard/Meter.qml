@@ -68,6 +68,12 @@ InstrumentBase {
                                            ? Cpp_ThemeManager.alarmColorForSeverity(model.activeBandSeverity)
                                            : root.color
 
+  //
+  // A received sample that is no finite number ("No data", NaN): the model keeps the last good
+  // value, so the needle hides instead of resting on it and the caption shows the sample's text.
+  //
+  readonly property bool invalidReading: model.hasData && !model.validData
+
   readonly property real endAngleDeg: 85
   readonly property real startAngleDeg: -85
   readonly property real angleRangeDeg: endAngleDeg - startAngleDeg
@@ -717,6 +723,7 @@ InstrumentBase {
         Item {
           width: meterArea.faceR * 2
           height: meterArea.faceR * 2
+          visible: !root.invalidReading
           x: meterArea.faceCx - width / 2
           rotation: startAngleDeg + root.normalizedValue * angleRangeDeg
           y: meterArea.faceCy - height / 2 + Math.max(1, meterArea.faceR * 0.008)
@@ -749,6 +756,7 @@ InstrumentBase {
         Item {
           width: meterArea.faceR * 2
           height: meterArea.faceR * 2
+          visible: !root.invalidReading
           x: meterArea.faceCx - width / 2
           y: meterArea.faceCy - height / 2
           rotation: startAngleDeg + root.normalizedValue * angleRangeDeg

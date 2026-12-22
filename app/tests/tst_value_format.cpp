@@ -95,6 +95,7 @@ private slots:
   void formatValueKeepsTextAndEmptyValues();
   void formatValueIgnoresDecimalChoicesLikeTheGridDid();
   void captionTextOverridesOnlyForLabelsAndNotation();
+  void invalidTextIsTheDatasetTextOrADashNeverEmpty();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -359,6 +360,28 @@ void TstValueFormat::captionTextOverridesOnlyForLabelsAndNotation()
 
   d.isNumeric = false;
   QVERIFY(ValueFormat::captionText(d).isEmpty());
+}
+
+/**
+ * @brief A sample that is no finite number captions as the dataset's own text, and as "--" when
+ *        there is none or the number is NaN: an empty caption would let Bar, Gauge and Meter keep
+ *        showing the last good reading of a sensor that went away.
+ */
+void TstValueFormat::invalidTextIsTheDatasetTextOrADashNeverEmpty()
+{
+  Dataset d;
+  d.isNumeric = false;
+  d.value     = QStringLiteral("No data");
+  QCOMPARE(ValueFormat::invalidText(d), QStringLiteral("No data"));
+
+  d.value = QStringLiteral("  ");
+  QCOMPARE(ValueFormat::invalidText(d), QStringLiteral("--"));
+
+  d.value.clear();
+  QCOMPARE(ValueFormat::invalidText(d), QStringLiteral("--"));
+
+  d = holding(std::numeric_limits<double>::quiet_NaN(), QStringLiteral("72.5"));
+  QCOMPARE(ValueFormat::invalidText(d), QStringLiteral("--"));
 }
 
 QTEST_APPLESS_MAIN(TstValueFormat)

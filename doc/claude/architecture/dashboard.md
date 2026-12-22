@@ -164,6 +164,14 @@ so cached pointers would dangle. Consequences:
   `applySample()` counts the first sample as a change on `!hasData` alone, because it only emits
   when the reading *moved* and a first sample numerically equal to 0.0 would otherwise never
   publish the transition. Finiteness rides separately on `validData()`. `UI::AlarmMonitor` is unchanged and stays dataset-level.
+- **A sample that is no finite number never leaves the last reading on the face.** `m_value`
+  keeps the last good reading, so `applySample()` puts `DataModel::ValueFormat::invalidText()`
+  (the dataset's own text such as "No data", else the bar panel's "--"; never empty) into
+  `displayText`, which the captions of `Bar.qml`, `Gauge.qml`, `Meter.qml` and `DigitalPage.qml`
+  show in place of the number, and the three faces hide the needle or the fill on
+  `hasData && !validData` (`invalidReading`). A new face that draws from `value` or
+  `normalizedValue` gates on it too. The test pins the text; nothing tests the hidden needle.
+  Enforced: ctest:tst_value_format.
 - The value is clamped to the dataset's widget range before band lookup (mirrors analog-widget
   semantics); 3 s per-dataset, per-severity-tier cooldown.
 - `AlarmBand.blink` (`Keys::Blink`, JSON `blink`, default false) is rendering-only: LED panels

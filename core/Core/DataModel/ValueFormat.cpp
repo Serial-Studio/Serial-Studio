@@ -283,3 +283,16 @@ QString DataModel::ValueFormat::captionText(const Dataset& d)
 
   return formatValue(d);
 }
+
+/**
+ * @brief Returns the text an analog widget's caption shows for a sample that is no finite number:
+ *        the dataset's own text ("No data", "Disconnected") when the value is not numeric, the "--"
+ *        of the bar panel otherwise. Never empty, so the caption cannot fall back to the number.
+ */
+QString DataModel::ValueFormat::invalidText(const Dataset& d)
+{
+  if (!d.isNumeric && !d.value.trimmed().isEmpty())
+    return d.value;
+
+  return QStringLiteral("--");
+}

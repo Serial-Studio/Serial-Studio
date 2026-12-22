@@ -82,6 +82,12 @@ Item {
                                          : root.color
 
   //
+  // A received sample that is no finite number ("No data", NaN): the model keeps the last good
+  // value, so the fill hides instead of resting on it and the caption shows the sample's text.
+  //
+  readonly property bool invalidReading: model.hasData && !model.validData
+
+  //
   // Helper properties
   //
   readonly property bool isHorizontal: root.width > 1.5 * root.height
@@ -329,6 +335,7 @@ Item {
 
                 radius: 2
                 antialiasing: true
+                visible: !root.invalidReading
                 readonly property real innerW: innerWell.width - innerWell.border.width * 2
                 readonly property real innerH: innerWell.height - innerWell.border.width * 2
                 x: innerWell.border.width

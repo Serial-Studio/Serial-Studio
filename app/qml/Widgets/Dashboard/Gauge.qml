@@ -74,6 +74,12 @@ InstrumentBase {
                                            : root.color
 
   //
+  // A received sample that is no finite number ("No data", NaN): the model keeps the last good
+  // value, so the needle and its HDR capture, which draws a hidden source too, leave the face.
+  //
+  readonly property bool invalidReading: model.hasData && !model.validData
+
+  //
   // Helper properties
   //
 
@@ -719,6 +725,7 @@ InstrumentBase {
             width: parent.width
             height: parent.height
             transformOrigin: Item.Center
+            visible: !root.invalidReading
             y: Math.max(1, gaugeFace.width * 0.004)
             preferredRendererType: Shape.CurveRenderer
             rotation: startAngleDeg + root.normalizedValue * angleRangeDeg
@@ -747,6 +754,7 @@ InstrumentBase {
             antialiasing: true
             anchors.fill: parent
             transformOrigin: Item.Center
+            visible: !root.invalidReading
             preferredRendererType: Shape.CurveRenderer
             rotation: startAngleDeg + root.normalizedValue * angleRangeDeg
 
@@ -789,6 +797,7 @@ InstrumentBase {
           HdrBoost {
             target: needleShape
             anchors.fill: parent
+            active: !root.invalidReading
             rotation: needleShape.rotation
             boost: Cpp_Misc_GraphicsBackend.hdrSteadyIntensity
           }

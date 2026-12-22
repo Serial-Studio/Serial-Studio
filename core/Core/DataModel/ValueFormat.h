@@ -41,5 +41,6 @@ namespace DataModel::ValueFormat {
 [[nodiscard]] QString labelFor(const Dataset& d, double value);
 [[nodiscard]] QString formatValue(const Dataset& d);
 [[nodiscard]] QString captionText(const Dataset& d);
+[[nodiscard]] QString invalidText(const Dataset& d);
 
 }  // namespace DataModel::ValueFormat

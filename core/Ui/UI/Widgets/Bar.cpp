@@ -406,9 +406,10 @@ void Widgets::Bar::applySample(const DataModel::Dataset& dataset)
   if (m_hasData && dataset.displaySampleMs == m_sampleMs)
     return;
 
-  const bool valid = dataset.isNumeric && std::isfinite(dataset.numericValue);
-  const bool changed =
-    !m_hasData || valid != m_validData || (valid && dataset.numericValue != m_value);
+  const bool valid        = dataset.isNumeric && std::isfinite(dataset.numericValue);
+  const auto invalid_text = valid ? QString() : DataModel::ValueFormat::invalidText(dataset);
+  const bool moved        = valid ? dataset.numericValue != m_value : invalid_text != m_displayText;
+  const bool changed      = !m_hasData || valid != m_validData || moved;
   const bool extremes_changed = refreshExtremes(dataset);
   m_hasData                   = true;
   m_validData                 = valid;
@@ -419,7 +420,7 @@ void Widgets::Bar::applySample(const DataModel::Dataset& dataset)
     recomputeActiveBand(m_value);
   } else {
     m_activeBandIndex = -1;
-    m_displayText.clear();
+    m_displayText     = invalid_text;
   }
 
   if ((changed || extremes_changed) && isEnabled())
