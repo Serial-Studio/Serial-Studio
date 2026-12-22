@@ -45,6 +45,8 @@ private slots:
   void malformedThemeIsRejected();
   void codeEditorThemeResolvesToAnAbsolutePath();
   void localizedNamesFollowTheLanguage();
+  void aMissingSavedThemeIsNotOverwritten();
+  void aLegacyIndexStillOpensTheSameTheme();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -248,6 +250,75 @@ void TstThemeCatalog::localizedNamesFollowTheLanguage()
   const int systemIndex = catalog.indexOf(Misc::ThemeCatalog::systemTitle());
   QVERIFY(systemIndex >= 0);
   QVERIFY(!catalog.localizedNames().at(systemIndex).isEmpty());
+}
+
+//--------------------------------------------------------------------------------------------------
+// Startup selection
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief A saved theme whose extension is gone (its drive is not mounted) opens the default
+ *        without a verdict to persist it; once the theme is back, the same saved name selects it.
+ */
+void TstThemeCatalog::aMissingSavedThemeIsNotOverwritten()
+{
+  QTemporaryDir root;
+  QVERIFY(root.isValid());
+  QVERIFY(writeTheme(root.path(), QStringLiteral("plain"), minimalTheme(QStringLiteral("Plain"))));
+
+  Misc::ThemeCatalog catalog;
+  catalog.reloadUserThemes(root.path());
+
+  const auto missing = catalog.startupSelection(QStringLiteral("Neon"), 0);
+  QCOMPARE(missing.index, 0);
+  QVERIFY(!missing.persist);
+
+  QVERIFY(writeTheme(root.path(), QStringLiteral("neon"), minimalTheme(QStringLiteral("Neon"))));
+  catalog.reloadUserThemes(root.path());
+
+  const auto found = catalog.startupSelection(QStringLiteral("Neon"), 0);
+  QCOMPARE(found.index, catalog.indexOf(QStringLiteral("Neon")));
+  QVERIFY(found.index >= 0);
+  QVERIFY(found.persist);
+}
+
+/**
+ * @brief With no saved name the stored list index decides: one inside the three themes bundled
+ *        back then is kept, one past them moves up by the themes bundled since, and one out of
+ *        range opens the default. Each of these is persisted, as it always was.
+ */
+void TstThemeCatalog::aLegacyIndexStillOpensTheSameTheme()
+{
+  QTemporaryDir root;
+  QVERIFY(root.isValid());
+
+  const int bundled = Misc::ThemeCatalog::builtInCount();
+  QVERIFY(bundled >= 3);
+  for (int i = 0; i < bundled; ++i) {
+    const auto name = QStringLiteral("theme-%1").arg(i);
+    QVERIFY(writeTheme(root.path(), name, minimalTheme(name)));
+  }
+
+  Misc::ThemeCatalog catalog;
+  catalog.reloadUserThemes(root.path());
+  QCOMPARE(catalog.count(), bundled + 1);
+
+  const auto kept = catalog.startupSelection(QString(), 1);
+  QCOMPARE(kept.index, 1);
+  QVERIFY(kept.persist);
+
+  const auto moved = catalog.startupSelection(QString(), 3);
+  QCOMPARE(moved.index, bundled);
+  QCOMPARE(catalog.titleAt(moved.index), Misc::ThemeCatalog::systemTitle());
+  QVERIFY(moved.persist);
+
+  const auto tooFar = catalog.startupSelection(QString(), 999);
+  QCOMPARE(tooFar.index, 0);
+  QVERIFY(tooFar.persist);
+
+  const auto negative = catalog.startupSelection(QString(), -1);
+  QCOMPARE(negative.index, 0);
+  QVERIFY(negative.persist);
 }
 
 QTEST_APPLESS_MAIN(TstThemeCatalog)

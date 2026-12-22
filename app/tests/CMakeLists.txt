@@ -2448,6 +2448,26 @@ ss_add_unit_test(tst_theme_catalog
 )
 
 #
+# The startup recorder (spec 0137): stage nesting, the bounds of its table, and the report a start
+# past its threshold leaves while it is still stuck. The recorder lives in the Core library.
+#
+ss_add_unit_test(tst_startup_trace
+  SOURCES tst_startup_trace.cpp
+  LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+#
+# The workspace fallback (spec 0137): a stored folder that cannot be created is reported with the
+# temporary folder used instead, and the stored choice survives.
+#
+ss_add_unit_test(tst_workspace_fallback
+  SOURCES tst_workspace_fallback.cpp
+  LIBS    Qt6::Core
+          SerialStudio::Core
+)
+
+#
 # Spec 0113 R2/R3/R5: every bundled theme checks clean, a colour-only theme is silent, each
 # unknown name yields one message, and a path-like material key is an unknown parameter.
 #

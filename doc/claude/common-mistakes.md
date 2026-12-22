@@ -143,6 +143,10 @@ in-flight OS resize steps); render-thread saturation appears as `QWaitCondition:
 `QQuickWindow::event`, with `QSGRenderThread` busy in `renderSceneGraph`. Earned the hard way on
 2026-08-13: three plausible fixes read out of the source were all wrong, one sample was decisive.
 
+A slow *start* samples itself: past 10 s the startup recorder leaves `startup-<timestamp>.txt`
+(and on macOS a `.sample.txt`) under the app data folder's `Diagnostics`. Ask for those files
+before reasoning about a launch ([startup.md](architecture/startup.md) "Startup Trace").
+
 Related: `MacroEditor` grabs its offscreen widget only when dirty or focused
 ([scripting.md](architecture/scripting.md) "Embedded Code Editors"); the project-editor siblings
 still grab per tick. Never give a main-window-embedded editor an unconditional per-tick `grab()`

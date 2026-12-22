@@ -31,6 +31,16 @@
 namespace Misc {
 
 /**
+ * @brief The theme a launch opens with, and whether that choice may be written to the settings.
+ *        A saved theme the catalog cannot find opens the default without being overwritten, so
+ *        it comes back once its extension is reachable again (spec 0137).
+ */
+struct ThemeStartupSelection {
+  int index    = 0;
+  bool persist = true;
+};
+
+/**
  * @brief Owns which themes exist and what they are called: the bundled themes, the ones installed
  *        as extensions, the "System" entry, and the localized names shown in the UI. Holds no live
  *        theme state and reaches no singleton -- the workspace directory and the UI language are
@@ -47,6 +57,8 @@ public:
   [[nodiscard]] QString titleAt(int index) const;
   [[nodiscard]] QJsonObject theme(const QString& title) const;
   [[nodiscard]] bool contains(const QString& title) const;
+  [[nodiscard]] ThemeStartupSelection startupSelection(const QString& savedName,
+                                                       int legacyIndex) const;
 
   [[nodiscard]] const QStringList& titles() const noexcept;
   [[nodiscard]] const QStringList& userThemes() const noexcept;

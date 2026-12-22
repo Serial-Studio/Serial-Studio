@@ -37,6 +37,14 @@ static const QString kSystemTheme   = QStringLiteral("System");
 static const QString kFallbackTheme = QStringLiteral("Fallback");
 
 /**
+ * @brief How many themes were bundled while the selection was still stored as a list index. Every
+ *        theme bundled since sits after them, so a stored index at or past this count moves up by
+ *        that many: without it, a legacy "System" or extension choice would open as a new theme,
+ *        which spec 0113 R11 forbids.
+ */
+static constexpr int kLegacyBuiltInThemes = 3;
+
+/**
  * @brief The themes compiled into the binary, in the order the selector lists them.
  */
 static QStringList builtInThemeFiles()
@@ -54,7 +62,7 @@ static QStringList builtInThemeFiles()
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief How many themes the binary bundles, for the stored-index migration in ThemeManager.
+ * @brief How many themes the binary bundles, for the stored-index migration in startupSelection().
  */
 int Misc::ThemeCatalog::builtInCount()
 {
@@ -275,6 +283,35 @@ QJsonObject Misc::ThemeCatalog::theme(const QString& title) const
 bool Misc::ThemeCatalog::contains(const QString& title) const
 {
   return m_themes.contains(title);
+}
+
+/**
+ * @brief Picks the theme a launch opens with. A saved name wins when the catalog has it; when it
+ *        does not (its extension is on a drive that is absent), the default opens and the verdict
+ *        says not to persist it. Without a saved name the legacy list index is migrated, and an
+ *        index out of range falls back to the default, which is persisted as before.
+ */
+Misc::ThemeStartupSelection Misc::ThemeCatalog::startupSelection(const QString& savedName,
+                                                                 const int legacyIndex) const
+{
+  ThemeStartupSelection selection;
+  if (!savedName.isEmpty()) {
+    const int index   = indexOf(savedName);
+    selection.index   = index >= 0 ? index : 0;
+    selection.persist = index >= 0;
+    return selection;
+  }
+
+  int index = legacyIndex;
+  if (index >= kLegacyBuiltInThemes)
+    index += builtInCount() - kLegacyBuiltInThemes;
+
+  if (index >= 0 && index < count())
+    selection.index = index;
+
+  SS_ASSERT_LOG(selection.index >= 0);
+  SS_ASSERT_LOG(selection.index == 0 || selection.index < count());
+  return selection;
 }
 
 /**

@@ -25,13 +25,17 @@
 #include <QLoggingCategory>
 #include <QQmlContext>
 #include <QQuickStyle>
+#include <QQuickWindow>
+#include <QScopeGuard>
 #include <QStyleFactory>
+#include <QTimer>
 
 #if defined(SS_MIMALLOC_ACTIVE)
 #  include <mimalloc.h>
 #endif
 
 #include "Core/AppInfo.h"
+#include "Core/StartupTrace.h"
 #include "IO/ConnectionManager.h"
 #include "Misc/CLI.h"
 #include "Misc/CrashTracker.h"
@@ -39,6 +43,7 @@
 #include "Misc/GraphicsBackend.h"
 #include "Misc/HighDpiScaling.h"
 #include "Misc/ModuleManager.h"
+#include "Misc/Problems/StartupCheckers.h"
 #include "Misc/SimdSettings.h"
 #include "Platform/AppPlatform.h"
 #include "Platform/KioskSession.h"
@@ -145,6 +150,54 @@ static void shutdownSession()
 }
 
 /**
+ * @brief Ends the startup recording (spec 0137) and lets the Problem Center report a slow start or
+ *        a fallback workspace. Runs on the GUI thread; every call after the first does nothing.
+ */
+static void finishStartup()
+{
+  if (!Core::StartupTrace::running())
+    return;
+
+  Core::StartupTrace::finish();
+  Misc::StartupCheckers::startupFinished();
+}
+
+/**
+ * @brief Ends the startup recording of a launch that drew no frame, at the moment the wait for
+ *        one began: the grace period is not startup time.
+ */
+static void finishStartupWithoutFrame()
+{
+  if (!Core::StartupTrace::running())
+    return;
+
+  Core::StartupTrace::finishAtOpenStep();
+  Misc::StartupCheckers::startupFinished();
+}
+
+/**
+ * @brief Ends the startup recording at the first frame any window presents. The frame signal
+ *        comes from the render thread, so it is delivered through the application object. A
+ *        launch that draws nothing (headless, a welcome dialog built later) ends on the timer
+ *        instead, which fires only once the event loop is answering.
+ */
+static void armStartupFinish(QApplication& app, bool headless)
+{
+  constexpr int kFirstFrameGraceMs = 2000;
+  if (!Core::StartupTrace::running())
+    return;
+
+  Core::StartupTrace::step("first-frame");
+  const auto windows = QGuiApplication::allWindows();
+  for (auto* window : windows)
+    if (auto* quick = qobject_cast<QQuickWindow*>(window))
+      QObject::connect(
+        quick, &QQuickWindow::frameSwapped, &app, &finishStartup, Qt::SingleShotConnection);
+
+  QTimer::singleShot(headless ? 0 : kFirstFrameGraceMs, &app, &finishStartupWithoutFrame);
+}
+
+/**
  * @brief Brings the session up and runs the event loop, returning the process exit status. A UI
  *        that fails to load returns here rather than out of the caller, so the teardown ladder
  *        below runs on both paths.
@@ -156,11 +209,13 @@ static int runConfiguredSession(QApplication& app,
                                 bool headless,
                                 const QString& shortcutPath)
 {
+  Core::StartupTrace::step("qml-interface");
   if (!bootstrapModuleManager(moduleManager, cli, kioskSession, headless, shortcutPath)) {
     qCritical() << "Critical QML error";
     return EXIT_FAILURE;
   }
 
+  Core::StartupTrace::step("session-setup");
   Misc::CrashTracker::instance().setCheckpoint(QStringLiteral("event-loop"));
 
   if (cli.postRootSelfTestRequested()) {
@@ -184,6 +239,7 @@ static int runConfiguredSession(QApplication& app,
   cli.applyBusConfiguration();
 
   Platform::AppPlatform::installTerminationHandler();
+  armStartupFinish(app, headless);
   const int status = app.exec();
   teardownTrace("event-loop-exited");
   return status;
@@ -217,7 +273,11 @@ static QString launchedPackage(QApplication& app, Platform::FileOpenEventFilter&
 static int runApplication(int argc, char** argv, bool headless, const QString& shortcutPath)
 {
   Misc::CrashTracker::instance().setCheckpoint(QStringLiteral("qapplication-construct"));
+  Core::StartupTrace::step("qapplication");
   QApplication app(argc, argv);
+  const auto traceEnd = qScopeGuard(&Core::StartupTrace::finish);
+
+  Core::StartupTrace::step("core-services");
   Misc::ModuleManager::bootstrapCoreServices();
 
   Platform::FileOpenEventFilter fileOpenFilter;
@@ -229,6 +289,7 @@ static int runApplication(int argc, char** argv, bool headless, const QString& s
   Platform::AppPlatform::registerFileAssociation();
   configureApplicationStyle(app);
 
+  Core::StartupTrace::step("cli");
   Misc::CLI cli;
 #if defined(BUILD_COMMERCIAL) && defined(Q_OS_MACOS)
   cli.setLaunchedDeployment(launchedPackage(app, fileOpenFilter));
@@ -236,8 +297,10 @@ static int runApplication(int argc, char** argv, bool headless, const QString& s
 
   switch (cli.process(app)) {
     case Misc::CLI::ProcessResult::ExitSuccess:
+      Core::StartupTrace::cancel();
       return EXIT_SUCCESS;
     case Misc::CLI::ProcessResult::ExitFailure:
+      Core::StartupTrace::cancel();
       return EXIT_FAILURE;
     case Misc::CLI::ProcessResult::Continue:
       break;
@@ -245,6 +308,7 @@ static int runApplication(int argc, char** argv, bool headless, const QString& s
 
   Platform::AppPlatform::inhibitIdleSleep();
 
+  Core::StartupTrace::step("resources");
   Q_INIT_RESOURCE(rcc);
   Q_INIT_RESOURCE(translations);
 
@@ -258,14 +322,17 @@ static int runApplication(int argc, char** argv, bool headless, const QString& s
   }
 #endif
 
-  if (!cli.verifyShortcutProject())
+  if (!cli.verifyShortcutProject()) {
+    Core::StartupTrace::cancel();
     return EXIT_SUCCESS;
+  }
 
 #ifdef BUILD_COMMERCIAL
   cli.applyThemeOverride();
 #endif
 
   Misc::CrashTracker::instance().setCheckpoint(QStringLiteral("module-manager-bootstrap"));
+  Core::StartupTrace::step("modules");
   int status = EXIT_SUCCESS;
   Platform::KioskSession kioskSession;
   {
@@ -299,6 +366,10 @@ int main(int argc, char** argv)
 
   const bool benchmark = Misc::CLI::isBenchmarkRequested(argc, argv);
   const bool headless  = Misc::CLI::argvHasFlag(argc, argv, "--headless");
+  if (!cliEarlyExit && !benchmark)
+    Core::StartupTrace::begin(Core::StartupTrace::defaultOptions());
+
+  Core::StartupTrace::step("environment");
   if (headless || benchmark)
     argv = Platform::AppPlatform::injectPlatformArg(argc, argv, "offscreen");
 
@@ -309,6 +380,7 @@ int main(int argc, char** argv)
   Misc::SimdSettings::applyConfiguredLevel(Misc::CLI::argvValueFor(argc, argv, "--simd"));
 
   Misc::CrashTracker::instance().setCheckpoint(QStringLiteral("graphics-backend-apply"));
+  Core::StartupTrace::step("graphics-backend");
   Misc::GraphicsBackend::applyConfiguredBackend();
   Misc::HighDpiScaling::applyConfiguredPolicy();
 

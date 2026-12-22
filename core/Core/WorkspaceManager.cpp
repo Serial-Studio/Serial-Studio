@@ -30,22 +30,27 @@
 
 #include "Core/Prompt/UserPrompt.h"
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 
 //--------------------------------------------------------------------------------------------------
 // Constructor & singleton access
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Constructs the WorkspaceManager and initializes the workspace path.
+ * @brief Constructs the WorkspaceManager and initializes the workspace path. The folder the
+ *        settings name is kept apart from the one in use, so a fallback to the temporary folder
+ *        can be reported and never overwrites the stored choice (spec 0137).
  */
 Misc::WorkspaceManager::WorkspaceManager()
 {
+  const Core::StartupTrace::Scope stage("workspace");
   m_temporaryActive = false;
 
   auto def =
     QString("%1/%2").arg(QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation),
                          QStringLiteral("Serial Studio"));
-  m_path = m_settings.value(QStringLiteral("Workspace"), def).toString();
+  m_path           = m_settings.value(QStringLiteral("Workspace"), def).toString();
+  m_configuredPath = m_path;
 
   QDir dir(m_path);
   if (!dir.exists() && !dir.mkpath(".")) {
@@ -84,6 +89,23 @@ QString Misc::WorkspaceManager::path() const noexcept
 QString Misc::WorkspaceManager::shortPath() const
 {
   return path().replace(QDir::homePath(), QStringLiteral("~"));
+}
+
+/**
+ * @brief Whether the folder in use is not the one the settings name, because that one could not
+ *        be created. A benchmark's temporary redirect is not a fallback.
+ */
+bool Misc::WorkspaceManager::usingFallback() const noexcept
+{
+  return (m_temporaryActive ? m_savedPath : m_path) != m_configuredPath;
+}
+
+/**
+ * @brief Returns the folder the settings name, whether or not it could be used.
+ */
+QString Misc::WorkspaceManager::configuredPath() const noexcept
+{
+  return m_configuredPath;
 }
 
 /**
@@ -162,6 +184,7 @@ void Misc::WorkspaceManager::reset()
 {
   m_path = QString("%1/%2").arg(QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation),
                                 QStringLiteral("Serial Studio"));
+  m_configuredPath = m_path;
   m_settings.setValue(QStringLiteral("Workspace"), m_path);
 
   Q_EMIT pathChanged();
@@ -286,7 +309,8 @@ void Misc::WorkspaceManager::selectPath()
       QMetaObject::invokeMethod(
         this,
         [this, path]() {
-          m_path = path;
+          m_path           = path;
+          m_configuredPath = path;
           m_settings.setValue(QStringLiteral("Workspace"), path);
           Q_EMIT pathChanged();
         },

@@ -28,6 +28,7 @@
 
 #include "Core/SerialStudio.h"
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 
 //--------------------------------------------------------------------------------------------------
 // Bundled font families loaded on demand (spec 0120 R15)
@@ -76,6 +77,7 @@ static constexpr BundledFace kBundledFaces[] = {
  */
 Misc::CommonFonts::CommonFonts() : m_widgetFontIndex(0), m_widgetFontRevision(0)
 {
+  const Core::StartupTrace::Scope stage("fonts");
   QString monoFont;
 #ifdef Q_OS_LINUX
   monoFont = QFontDatabase::systemFont(QFontDatabase::FixedFont).family();

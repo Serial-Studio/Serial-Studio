@@ -31,6 +31,7 @@
 
 #include "Core/SerialStudio.h"
 #include "Core/Services.h"
+#include "Core/StartupTrace.h"
 #include "Core/Translator.h"
 #include "Core/WorkspaceManager.h"
 #include "Misc/ExtensionManager.h"
@@ -39,14 +40,6 @@
 //--------------------------------------------------------------------------------------------------
 // Utility functions
 //--------------------------------------------------------------------------------------------------
-
-/**
- * @brief How many themes were bundled while the selection was still stored as a list index. Every
- *        theme bundled since sits after them, so a stored index at or past this count moves up by
- *        that many: without it, a legacy "System" or extension choice would open as a new theme,
- *        which spec 0113 R11 forbids.
- */
-static constexpr int kLegacyBuiltInThemes = 3;
 
 /**
  * @brief Converts a QJsonObject to a QVariantMap.
@@ -107,7 +100,9 @@ static QVector<QPair<QColor, QColor>> extractDeviceColors(const QJsonObject& col
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Constructs the ThemeManager object and initializes theme loading.
+ * @brief Constructs the ThemeManager object and initializes theme loading. A saved theme the
+ *        catalog cannot find opens the default for this run without replacing the saved name, so
+ *        the choice returns with the drive its extension lives on (spec 0137).
  */
 Misc::ThemeManager::ThemeManager()
   : m_theme(0)
@@ -115,28 +110,19 @@ Misc::ThemeManager::ThemeManager()
   , m_applyingTheme(false)
   , m_persistSettings(true)
 {
+  const Core::StartupTrace::Scope stage("themes");
   m_catalog.loadBuiltInThemes();
   loadUserThemes();
 
-  int themeIndex       = 0;
   const auto savedName = m_settings.value("ApplicationThemeName").toString();
-  if (!savedName.isEmpty()) {
-    const int idx = m_catalog.indexOf(savedName);
-    themeIndex    = (idx >= 0) ? idx : 0;
-  }
-
-  else {
-    themeIndex = m_settings.value("ApplicationTheme", 0).toInt();
-    if (themeIndex >= kLegacyBuiltInThemes)
-      themeIndex += ThemeCatalog::builtInCount() - kLegacyBuiltInThemes;
-
-    if (themeIndex < 0 || themeIndex >= m_catalog.count())
-      themeIndex = 0;
-
+  const auto selection =
+    m_catalog.startupSelection(savedName, m_settings.value("ApplicationTheme", 0).toInt());
+  if (savedName.isEmpty())
     m_settings.remove("ApplicationTheme");
-  }
 
-  setTheme(themeIndex);
+  m_persistSettings = selection.persist;
+  setTheme(selection.index);
+  m_persistSettings = true;
 
   updateLocalizedThemeNames();
   auto& translator = Core::services().translator;

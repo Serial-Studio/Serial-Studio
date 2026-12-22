@@ -32,6 +32,7 @@
 #include <QNetworkRequest>
 
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 #include "Core/WorkspaceManager.h"
 #include "Misc/Extensions/ExtensionCatalog.h"
 
@@ -356,6 +357,7 @@ void Misc::ExtensionInstaller::removeAll()
  */
 void Misc::ExtensionInstaller::reload()
 {
+  const Core::StartupTrace::Scope stage("extension-manifest");
   m_installedExtensions = QJsonObject();
   loadInstalledManifest();
 }

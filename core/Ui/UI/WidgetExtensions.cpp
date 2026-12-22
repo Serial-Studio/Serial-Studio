@@ -36,6 +36,7 @@
 #include "Core/SerialStudio.h"
 #include "Core/Services.h"
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 #include "Core/WorkspaceManager.h"
 #include "Misc/ContextRegistry.h"
 #include "UI/WidgetManifestParser.h"
@@ -458,6 +459,7 @@ QVariantMap UI::WidgetExtensions::packageInfo(const QString& id) const
  */
 void UI::WidgetExtensions::rescan()
 {
+  const Core::StartupTrace::Scope stage("widget-extensions");
   m_order.clear();
   m_prompted.clear();
   m_findings.clear();

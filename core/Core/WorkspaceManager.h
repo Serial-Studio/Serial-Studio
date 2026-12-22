@@ -55,6 +55,8 @@ public:
 
   [[nodiscard]] QString path() const noexcept;
   [[nodiscard]] QString shortPath() const;
+  [[nodiscard]] bool usingFallback() const noexcept;
+  [[nodiscard]] QString configuredPath() const noexcept;
 
   [[nodiscard]] QString path(const QString& subdirectory) const;
 
@@ -77,5 +79,6 @@ private:
   QString m_path;
   QString m_savedPath;
   QSettings m_settings;
+  QString m_configuredPath;
 };
 }  // namespace Misc

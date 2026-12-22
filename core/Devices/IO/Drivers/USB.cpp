@@ -31,6 +31,7 @@
 #include "Core/Bus/Messages.h"
 #include "Core/Prompt/UserPrompt.h"
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 #include "IO/ConnectionManager.h"
 #include "IO/Drivers/USB/UsbHex.h"
 
@@ -80,6 +81,7 @@ IO::Drivers::USB::USB()
   , m_activeInEpType(0)
   , m_activeOutEpType(0)
 {
+  const Core::StartupTrace::Scope stage("usb-devices");
   connect(&m_pump, &UsbTransferPump::readError, this, &USB::onReadError, Qt::QueuedConnection);
   connect(&m_pump, &UsbTransferPump::dataReceived, this, &USB::onPumpData, Qt::DirectConnection);
   connect(

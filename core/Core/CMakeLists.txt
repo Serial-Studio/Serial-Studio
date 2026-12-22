@@ -70,6 +70,8 @@ qt_add_library(
   License.cpp
   Runtime.h
   Runtime.cpp
+  StartupTrace.h
+  StartupTrace.cpp
   ModuleConstruction.h
   ModuleConstruction.cpp
   IO/FrameConfig.h

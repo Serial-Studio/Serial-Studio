@@ -260,6 +260,39 @@ M3 (a real second session) is not started; everything above is single-context wi
 id 0. Ctor-edge proofs: `0039-session-context/ctor-proof.md` (M1) and `ctor-proof-m2.md`
 (M2 ownership).
 
+## Startup Trace (spec 0137)
+
+`Core::StartupTrace` (`core/Core/StartupTrace.h`) times the launch so a slow start names its own
+stage. It is a namespace of free functions over file-scope statics, not a singleton: opening a
+stage from a module constructor adds no `instance()` reach and no census entry.
+
+- **Lifetime.** `main()` calls `begin()` unless the run is the benchmark or an early-exit CLI
+  flag, so those start no watchdog thread. `runApplication()` holds a scope guard that calls
+  `finish()` on every return; the `cli.process()` exits and the shortcut-verification exit call
+  `cancel()` first, because they end without a window. Qt's parser leaves through `exit()` on a
+  bad option, which skips the guard, so `begin()` registers an `atexit` hook that ends the
+  recording and the report mutex is never destroyed: the watchdog cannot touch a dead static.
+- **Stages.** `step("name")` in `main.cpp` marks sequential stages; `Scope stage("name")` nests
+  inside them from `WorkspaceManager`, `CommonFonts`, `ThemeManager`, the `HID` and `USB`
+  constructors, `AudioDeviceCatalog::enumerate()`, `ExtensionInstaller::reload()`,
+  `WidgetExtensions::rescan()` and `AppState::restoreLastProject()`. Names are string literals
+  (the table stores the pointer). Off the launching thread or after `finish()` a scope records
+  nothing, so those functions stay free to call later. Never open one on the frame pipeline.
+- **End of the start.** `armStartupFinish()` ends it at the first `frameSwapped` of a window that
+  exists when the event loop starts, or on a 2 s timer when nothing draws (0 when headless). The
+  timer path calls `finishAtOpenStep()`, so the wait for a frame is not counted as startup time.
+- **Evidence.** Past 10 s (`SS_STARTUP_STALL_MS` overrides) the watchdog writes
+  `startup-<timestamp>.txt` under `AppLocalDataLocation/Diagnostics` while the launch is still
+  stuck, naming the open stage; on macOS it also starts `/usr/bin/sample` on the process, saved
+  beside the report as `.sample.txt`. `finish()` rewrites the report with final durations
+  (atomic save, so the stuck one survives a failed write). Each write prunes to five reports.
+  The folder is never the workspace, which may be the thing that is stuck. Known gap: a modal
+  prompt during the launch counts as startup time, since nothing cancels the recording for it.
+- **Surfacing.** `Misc::StartupCheckers` registers `startup.slow` and
+  `startup.workspace-fallback`. It takes the Problem Center by reference instead of reaching
+  `instance()`, and `startupFinished()` requests one run only after a slow or fallback start.
+  A workspace change re-runs the center only while the fallback warning is listed.
+
 ## AppState — Single Source of Truth
 
 `AppState` (`Cpp_AppState`) owns `operationMode`, `projectFilePath`, `frameConfig`.

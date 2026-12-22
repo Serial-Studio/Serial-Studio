@@ -352,6 +352,16 @@ Without the `shift()` cap, `history` grows forever. Long sessions with a long pl
 
 The dashboard redraws at 60 Hz by default, and **UI Refresh Rate (Hz)** on the Settings dialog's plotting page accepts 1 to 240. A very high data rate still adds CPU load parsing and updating datasets between redraws.
 
+### Serial Studio takes a long time to start
+
+A launch that needs more than 10 seconds to show its window saves a startup report. Open the [Problem Center](Problem-Center.md) (**Ctrl+K**, then `Problem Center`). An informational entry there gives how long the launch took, the slowest startup stage, and the full path of the report.
+
+The report is a text file named `startup-<date>-<time>.txt`, kept in a `Diagnostics` folder inside Serial Studio's application data folder and never in your workspace folder. It lists each startup stage with its duration, the Serial Studio version, and the operating system. It holds none of your data. On macOS a stack sample is saved beside it as a `.sample.txt` file. The report is written while the launch is still stuck, so a launch you had to force-quit leaves one too. Serial Studio keeps the five newest reports.
+
+Attach the report, and the sample when there is one, to the [bug report](#reporting-bugs-effectively).
+
+A workspace folder on an external or network drive deserves a look first: when the drive does not answer, the operating system can keep the launch waiting for it. When the folder cannot be used at all, Serial Studio works from a temporary folder for that session and the Problem Center shows a warning that names both folders. Recordings and exports from that session are in the temporary one. Reconnect the drive and restart Serial Studio, or choose another folder under **Workspace Folder** in the Settings dialog.
+
 ## Getting More Help
 
 Ask questions on [GitHub Discussions](https://github.com/Serial-Studio/Serial-Studio/discussions). For a bug, search the [issues](https://github.com/Serial-Studio/Serial-Studio/issues) first, closed ones included, then [open a new one](https://github.com/Serial-Studio/Serial-Studio/issues/new) with the details listed under [Reporting Bugs Effectively](#reporting-bugs-effectively). [DeepWiki](https://deepwiki.com/Serial-Studio/Serial-Studio) answers questions from the repository, though its answers may differ from this manual. Pro license holders can email alex@serial-studio.com with their order email.

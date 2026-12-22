@@ -37,6 +37,7 @@
 #include "Misc/Problems/LinkCheckers.h"
 #include "Misc/Problems/ProjectCheckers.h"
 #include "Misc/Problems/ScriptCheckers.h"
+#include "Misc/Problems/StartupCheckers.h"
 
 //--------------------------------------------------------------------------------------------------
 // Finding comparison
@@ -445,6 +446,7 @@ void Misc::ProblemCenter::setupExternalConnections()
   Misc::LinkCheckers::registerAll();
   Misc::ScriptCheckers::registerAll();
   Misc::ExtensionCheckers::registerAll();
+  Misc::StartupCheckers::registerAll(*this);
 
   m_notifications = &DataModel::pipelineModules().notifications;
 

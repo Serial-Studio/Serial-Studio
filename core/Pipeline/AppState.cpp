@@ -30,6 +30,7 @@
 #include "Core/ModuleConstruction.h"
 #include "Core/Runtime.h"
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 #include "DataModel/FrameBuilder.h"
 #include "DataModel/NotificationCenter.h"
 #include "DataModel/PipelineModules.h"
@@ -167,6 +168,7 @@ void AppState::setupExternalConnections()
  */
 void AppState::restoreLastProject()
 {
+  const Core::StartupTrace::Scope stage("restore-project");
   if (Core::Runtime::sealed())
     return;
 

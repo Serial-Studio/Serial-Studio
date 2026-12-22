@@ -57,6 +57,7 @@ qt_add_library(
   Misc/Problems/ProjectCheckers.cpp
   Misc/Problems/LinkCheckers.cpp
   Misc/Problems/ScriptCheckers.cpp
+  Misc/Problems/StartupCheckers.cpp
   Misc/ExtensionManager.cpp
   Misc/Extensions/PluginRunner.cpp
   Misc/Extensions/ExtensionCatalog.cpp
@@ -190,6 +191,7 @@ qt_add_library(
   Misc/Problems/LinkCheckers.h
   Misc/Problems/ScriptCheckers.h
   Misc/Problems/ExtensionCheckers.h
+  Misc/Problems/StartupCheckers.h
   Misc/ExtensionManager.h
   Misc/Extensions/PluginRunner.h
   Misc/Extensions/ExtensionCatalog.h

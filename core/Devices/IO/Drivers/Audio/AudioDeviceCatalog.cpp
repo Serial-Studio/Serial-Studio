@@ -27,6 +27,7 @@
 #include <QSet>
 
 #include "Core/SSAssert.h"
+#include "Core/StartupTrace.h"
 
 // Format preference under normalization and for an unresolved selection, cheapest decode first
 static constexpr ma_format kNormalizedFormats[] = {
@@ -257,6 +258,7 @@ bool IO::Drivers::AudioDeviceCatalog::validateOutput() const
  */
 bool IO::Drivers::AudioDeviceCatalog::enumerate(Enumeration& probe) const
 {
+  const Core::StartupTrace::Scope stage("audio-devices");
   SS_ASSERT(m_context != nullptr, return false);
 
   ma_uint32 inputCount          = 0;

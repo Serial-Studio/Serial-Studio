@@ -28,6 +28,7 @@
 #include <QSet>
 #include <QTimer>
 
+#include "Core/StartupTrace.h"
 #include "IO/ConnectionManager.h"
 
 //--------------------------------------------------------------------------------------------------
@@ -73,6 +74,7 @@ IO::Drivers::HID::HID()
   , m_running(false)
   , m_deviceIndex(0)
 {
+  const Core::StartupTrace::Scope stage("hid-devices");
   hidAcquire();
   m_deviceIndex = m_settings.value("HID/deviceIndex", 0).toInt();
   enumerateDevices();
