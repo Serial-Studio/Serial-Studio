@@ -237,6 +237,29 @@ def test_a_leg_requires_the_services_it_starts(suite):
     assert "inputs.opcua_sim" in str(env.get("SS_REQUIRE_OPCUA_SIM", ""))
 
 
+def test_the_slow_start_leg_lowers_the_threshold_for_its_own_instance_only(suite):
+    """
+    The startup report tests (spec 0137) need a start past the threshold, which only
+    SS_STARTUP_STALL_MS gives a runner. Set on the job or on another step, every instance of the
+    run would write a report and start a sampler, so the variable belongs to this one step.
+    """
+    legs = [
+        step
+        for step in _steps(suite)
+        if "test_startup_report.py" in str(step.get("run", ""))
+    ]
+    assert len(legs) == 1, "the startup report tests run in exactly one leg"
+    env = legs[0].get("env", {})
+    assert str(env.get("SS_STARTUP_STALL_MS", "")) == "1"
+    assert str(env.get("SS_EXPECT_SLOW_START", "")) == "1"
+    assert "ci_instance.sh start" in legs[0]["run"]
+    assert "ci_instance.sh stop" in legs[0]["run"]
+
+    others = [step for step in _steps(suite) if step is not legs[0]]
+    assert not any("SS_STARTUP_STALL_MS" in str(step) for step in others)
+    assert "SS_STARTUP_STALL_MS" not in str(suite.get("env", {}))
+
+
 def test_the_test_job_consumes_build_artifacts_not_a_release(suite):
     """Downloading from the Release is what forced test to run after upload."""
     steps = _steps(suite)

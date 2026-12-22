@@ -520,6 +520,30 @@ jobs:
         exit $STATUS
 
     #
+    # SS_STARTUP_STALL_MS=1 makes this instance's start a slow one (spec 0137): the watchdog
+    # writes the startup report, the Problem Center lists the start, and on macOS the system
+    # sampler saves a stack beside the report, here against the signed bundle. The variable is
+    # set on this step alone, so no other instance of the run writes a report
+    #
+    - name: '🐢 Run startup report tests (threshold lowered)'
+      if: ${{ !cancelled() }}
+      timeout-minutes: 10
+      env:
+        PYTHONIOENCODING: utf-8
+        PYTHONUTF8: '1'
+        SS_STARTUP_STALL_MS: '1'
+        SS_EXPECT_SLOW_START: '1'
+      run: |
+        bash tests/utils/ci_instance.sh start slowstart --headless --api-server
+        STATUS=0
+        pytest tests/integration/test_startup_report.py \
+          -m "${{ inputs.marker_expr }} and not gui" \
+          --timeout-method=${{ inputs.timeout_method }} \
+          -q --tb=line --timeout=60 --junit-xml=test-results-slowstart.xml || STATUS=$?
+        bash tests/utils/ci_instance.sh stop
+        exit $STATUS
+
+    #
     # --headless loads no QML, so no Taskbar registers and ui.window.getStatus answers
     # sessionActive false: every test that reads a dashboard session skips in the main run.
     # This instance runs windowed on a private Xvfb display instead. Linux only, since the

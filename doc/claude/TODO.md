@@ -28,11 +28,13 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 
 ## Code follow-ups
 
-- [ ] [Spec 0137](specs/0137-startup-stall-evidence/spec.md) (startup stall evidence) is written
-  but was never compiled: the machine it was written on had no compile database. Needs a build,
-  `ctest -R "tst_startup_trace|tst_workspace_fallback|tst_theme_catalog"`, and one launch with
-  `SS_STARTUP_STALL_MS=1` (a report under the app data folder's `Diagnostics`, the Problem Center
-  entry, and on macOS the `.sample.txt`). Then tick AC1 to AC7 there and set it `done`.
+- [ ] [Spec 0137](specs/0137-startup-stall-evidence/spec.md) (startup stall evidence) was written
+  on a machine with no compile database, so CI is its first build. A green run answers all of
+  it: the `ctest` suites `tst_startup_trace`, `tst_workspace_fallback` and `tst_theme_catalog`,
+  the 256 kHz gate, and the slow-start leg of `test-suite.yml`
+  (`tests/integration/test_startup_report.py`: the report, the Problem Center entry, and on
+  macOS the `.sample.txt` against the signed bundle). Then tick AC1 to AC7 there and set it
+  `done`. Only the first-frame path of a windowed launch stays unobserved.
 - [ ] Spec 0137 left three decisions open, listed in its amendment: a modal prompt during the
   launch counts as startup time, the "Problems" finding texts are not extracted by `lupdate`
   (all four checker families), and `doc/help/Problem-Center.md` lacks the two new checker ids.
