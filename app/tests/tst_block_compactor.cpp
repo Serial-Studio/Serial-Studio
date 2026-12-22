@@ -260,11 +260,11 @@ void TstBlockCompactor::storageValueParsesOnlyTheDocumentedNames()
 {
   const auto plain = parseStorageOptions(u"plain");
   QVERIFY(plain.has_value());
-  QVERIFY(!plain->foldRepeats && !plain->float32Samples && !plain->compact());
+  QVERIFY(!plain->foldRepeats && !plain->float32Samples && !plain->isCompact());
 
   const auto fold = parseStorageOptions(u"fold");
   QVERIFY(fold.has_value());
-  QVERIFY(fold->foldRepeats && !fold->float32Samples && fold->compact());
+  QVERIFY(fold->foldRepeats && !fold->float32Samples && fold->isCompact());
 
   const auto both = parseStorageOptions(u" Float32 , FOLD ");
   QVERIFY(both.has_value());
