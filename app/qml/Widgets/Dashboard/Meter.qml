@@ -51,7 +51,8 @@ InstrumentBase {
   // Spring follower emulates a real spring-driven movement: it tracks moving targets
   // continuously instead of restarting a fixed-duration animation on every sample.
   //
-  property real normalizedValue: model.normalizedValue
+  property real normalizedValue: root.needleParked ? -root.restOffsetDeg / root.angleRangeDeg
+                                                   : model.normalizedValue
   Behavior on normalizedValue {
     SpringAnimation {
       spring: 4.5
@@ -69,10 +70,13 @@ InstrumentBase {
                                            : root.color
 
   //
-  // A received sample that is no finite number ("No data", NaN): the model keeps the last good
-  // value, so the needle hides instead of resting on it and the caption shows the sample's text.
+  // No valid reading (nothing received yet, or a sample such as "No data" or NaN) parks the
+  // needle like a car gauge with the ignition off: below the zero mark, dimmed, HDR glow out.
   //
-  readonly property bool invalidReading: model.hasData && !model.validData
+  readonly property real restOffsetDeg: 4
+  readonly property bool needleParked: !model.validData
+  property real needleOpacity: root.needleParked ? 0.5 : 1.0
+  Behavior on needleOpacity { NumberAnimation { duration: 150 } }
 
   readonly property real endAngleDeg: 85
   readonly property real startAngleDeg: -85
@@ -723,7 +727,7 @@ InstrumentBase {
         Item {
           width: meterArea.faceR * 2
           height: meterArea.faceR * 2
-          visible: !root.invalidReading
+          opacity: root.needleOpacity
           x: meterArea.faceCx - width / 2
           rotation: startAngleDeg + root.normalizedValue * angleRangeDeg
           y: meterArea.faceCy - height / 2 + Math.max(1, meterArea.faceR * 0.008)
@@ -756,7 +760,7 @@ InstrumentBase {
         Item {
           width: meterArea.faceR * 2
           height: meterArea.faceR * 2
-          visible: !root.invalidReading
+          opacity: root.needleOpacity
           x: meterArea.faceCx - width / 2
           y: meterArea.faceCy - height / 2
           rotation: startAngleDeg + root.normalizedValue * angleRangeDeg
@@ -807,6 +811,7 @@ InstrumentBase {
           HdrBoost {
             target: needleShape
             anchors.fill: parent
+            active: !root.needleParked
             boost: Cpp_Misc_GraphicsBackend.hdrSteadyIntensity
           }
         }

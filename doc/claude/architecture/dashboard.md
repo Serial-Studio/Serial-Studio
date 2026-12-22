@@ -168,9 +168,13 @@ so cached pointers would dangle. Consequences:
   keeps the last good reading, so `applySample()` puts `DataModel::ValueFormat::invalidText()`
   (the dataset's own text such as "No data", else the bar panel's "--"; never empty) into
   `displayText`, which the captions of `Bar.qml`, `Gauge.qml`, `Meter.qml` and `DigitalPage.qml`
-  show in place of the number, and the three faces hide the needle or the fill on
-  `hasData && !validData` (`invalidReading`). A new face that draws from `value` or
-  `normalizedValue` gates on it too. The test pins the text; nothing tests the hidden needle.
+  show in place of the number, and the three faces take the reading off: `Bar.qml` hides its
+  fill on `hasData && !validData` (`invalidReading`), while `Gauge.qml` and `Meter.qml` never
+  hide the needle. On `!validData` (`needleParked`, which also covers a face that has received
+  nothing yet) it parks like a car gauge with the ignition off: `restOffsetDeg` below the zero
+  mark (12 on the gauge, 4 on the meter, whose face ends at 90 degrees), half opacity, HDR boost
+  off. A new needle face parks the same way; a new fill face gates on `invalidReading`. The test
+  pins the text; nothing tests the faces.
   Enforced: ctest:tst_value_format.
 - The value is clamped to the dataset's widget range before band lookup (mirrors analog-widget
   semantics); 3 s per-dataset, per-severity-tier cooldown.
