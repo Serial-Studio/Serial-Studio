@@ -153,9 +153,9 @@ IO::StreamProcessor::StreamProcessor(const StreamConfig& config,
     m_channels.push_back(std::move(state));
   }
 
-  const std::size_t slots = blockPoolSlotsFor(m_config);
-  m_updatePool.reserve(slots);
-  for (std::size_t i = 0; i < slots; ++i)
+  const std::size_t pool_slots = blockPoolSlotsFor(m_config);
+  m_updatePool.reserve(pool_slots);
+  for (std::size_t i = 0; i < pool_slots; ++i)
     m_updatePool.push_back(std::make_shared<DataModel::DataBlock>());
 }
 

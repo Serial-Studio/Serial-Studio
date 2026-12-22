@@ -813,28 +813,28 @@ void TestStreamWorker::aConsumerHoldingBlocksCostsNone()
 void TestStreamWorker::anExhaustedPoolCountsTheBlockAndRecovers()
 {
   const StreamConfig config = makeConfig();
-  const int slots           = static_cast<int>(StreamProcessor::blockPoolSlotsFor(config));
+  const int pool_slots      = static_cast<int>(StreamProcessor::blockPoolSlotsFor(config));
 
   StreamProcessor processor(config);
   ReentrantFeed feed(processor);
   feed.keepBlocks();
 
-  for (int i = 0; i < slots; ++i)
+  for (int i = 0; i < pool_slots; ++i)
     processor.onSampleBlock(makeStampedBlock(i));
 
-  QCOMPARE(feed.seen().size(), static_cast<std::size_t>(slots));
+  QCOMPARE(feed.seen().size(), static_cast<std::size_t>(pool_slots));
   QCOMPARE(processor.lostBlockCount(), quint64(0));
 
-  processor.onSampleBlock(makeStampedBlock(slots));
-  QCOMPARE(feed.seen().size(), static_cast<std::size_t>(slots));
+  processor.onSampleBlock(makeStampedBlock(pool_slots));
+  QCOMPARE(feed.seen().size(), static_cast<std::size_t>(pool_slots));
   QCOMPARE(processor.lostBlockCount(), quint64(1));
 
   feed.releaseBlocks();
-  processor.onSampleBlock(makeStampedBlock(slots + 1));
+  processor.onSampleBlock(makeStampedBlock(pool_slots + 1));
 
   const auto& seen = feed.seen();
-  QCOMPARE(seen.size(), static_cast<std::size_t>(slots + 1));
-  QCOMPARE(seen.back().first, static_cast<double>(slots + 1));
+  QCOMPARE(seen.size(), static_cast<std::size_t>(pool_slots + 1));
+  QCOMPARE(seen.back().first, static_cast<double>(pool_slots + 1));
   QCOMPARE(processor.lostBlockCount(), quint64(1));
 }
 
