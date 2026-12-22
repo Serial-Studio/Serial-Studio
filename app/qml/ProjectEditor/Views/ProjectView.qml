@@ -340,9 +340,14 @@ Widgets.Pane {
         }
       }
 
+      //
+      // Stacked above the diagram, whose dock area is lifted 1 px over this bar's bottom rule:
+      // without it a block scrolled to the top edge paints over the rule.
+      //
       Rectangle {
         id: statsBar
 
+        z: 1
         implicitHeight: 64
         Layout.fillWidth: true
         color: Cpp_ThemeManager.colors["groupbox_background"]
