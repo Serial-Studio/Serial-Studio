@@ -36,12 +36,16 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   macOS the `.sample.txt` against the signed bundle). Then tick AC1 to AC7 there and set it
   `done`. Only the first-frame path of a windowed launch stays unobserved.
 - [ ] [Spec 0138](specs/0138-session-compact-storage/spec.md) (compact session storage) was
-  written on a machine with no compile database, so CI is its first build. What settles it: the
-  `ctest` suites `tst_block_compactor`, `tst_stream_block_codec`, `tst_sessions_export_worker`
-  and `tst_sessions_legacy_archive`, then `tests/integration/test_session_compact_storage.py`
-  against a running app with `SS_BINARY` set, then by hand the two Project Editor toggles
-  (toggle, undo, save, reload), playback of a compact session, and one APU engine test with
-  both options on. Then tick AC1 to AC13 there and set it `done`.
+  written on a machine with no compile database, so CI was its first build (it builds on every
+  platform as of 2026-12-22). What settles it: the `ctest` suites `tst_block_compactor`,
+  `tst_stream_block_codec`, `tst_sessions_export_worker` and `tst_sessions_legacy_archive`,
+  then `tests/integration/test_session_compact_storage.py` against a running app with
+  `SS_BINARY` set, then by hand the two Project Editor toggles (toggle, undo, save, reload),
+  playback of a compact session, and one APU engine test with both options on. Then tick AC1
+  to AC13 there and set it `done`. Playback is a manual check only: the integration test
+  cannot replay, because no API command closes the session player and the first CI run that
+  tried left 39 later tests without live frames. AC5's replay half needs that command or the
+  manual check.
 - [ ] Spec 0138, found in review and left open: a session recorded or verified under a
   `--session-storage` override that differs in its 32-bit setting can report a divergence that
   is not one (proposed: regeneration follows the archive and ignores the override); a reader

@@ -401,6 +401,12 @@ skips every file and only the structural linter and the pinned formatter have ru
 
 ## Open Questions
 
+- **AC5's replay half has no automated check.** The integration test replayed the compact
+  session through `sessions.replay`, and no API command closes the session player, so the
+  first CI run left the app in playback and 39 later tests failed for want of live frames. The
+  replay step was removed; the test still verifies the session as reproduced. Either a
+  command that closes the player is added, or playback of a compact session stays a manual
+  check.
 - Does this ship in 4.3.0, whose scope is fixed by spec 0136, or after it?
 - Should the toggles be hidden in a build without the Historian, or shown disabled?
 - **Verification under a differing override (found in review, not fixed).** The verifier
