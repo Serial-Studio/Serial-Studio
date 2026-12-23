@@ -22,6 +22,31 @@ A chunk is the bytes one read from the device returns, and it can hold half a fr
 frame is one complete message. The driver talks to the transport (UART, TCP/UDP, BLE and so on),
 and a sink is any export or server that consumes frames besides the dashboard.
 
+## System overview
+
+The acquisition pipeline is the frame reader and the frame builder. The diagram shows what feeds
+it and where its output goes:
+
+```mermaid
+flowchart LR
+    DEV["Device"] -->|bytes| DRV["Driver"]
+    DRV -->|raw bytes| CON["Console"]
+    DRV -->|chunks| FR["Frame reader"]
+    FR -->|frames| FB["Frame builder<br/>parser and transforms"]
+    PRJ["Project file"] -->|delimiters| FR
+    PRJ -->|parser, datasets| FB
+    FB -->|data blocks| DASH["Dashboard"]
+    FB -->|data blocks| OUT["Exports and servers"]
+```
+
+- The console gets a copy of the raw bytes in every operation mode, before any parsing. In
+  **Console Only (No Parsing)** mode the chain ends there.
+- In **Parse via Project File** mode the project file tells the frame reader where a frame ends
+  and tells the frame builder how to parse it. **Quick Plot (Auto-Detected Format)** uses no
+  project file: a frame is one line, and a built-in tokenizer splits it.
+- The frame builder's data blocks go to the dashboard and, when one is switched on, to the
+  exports and servers listed in [Stage 5](#stage-5-fan-out).
+
 ## Troubleshooting
 
 | Symptom | What to do |
