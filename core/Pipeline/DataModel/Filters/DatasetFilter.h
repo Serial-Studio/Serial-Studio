@@ -137,6 +137,7 @@ public:
   [[nodiscard]] double step(double x, qint64 timestampMs) noexcept;
 
   void reset() noexcept;
+  void restart() noexcept;
   void setRate(double sampleRate) noexcept;
 
 private:

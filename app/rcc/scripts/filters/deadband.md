@@ -30,5 +30,6 @@ calculations.
 ## Notes
 
 The filter works sample by sample and does not depend on the sample
-rate. A value that is not a number passes through untouched. The filter
+rate. A text value passes through untouched and starts the filter
+over: the number after it is taken as a first reading. The filter also
 starts again on every connection.

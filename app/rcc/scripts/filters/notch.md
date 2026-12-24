@@ -46,6 +46,7 @@ source reports its rate up front, so there is no wait.
 ## Notes
 
 The first value sets the filter to its settled state for that input, so
-turning it on over a steady signal causes no start-up swing. A value
-that is not a number passes through untouched. The filter starts again
-on every connection.
+turning it on over a steady signal causes no start-up swing. A text
+value passes through untouched and starts the filter over: the number
+after it is taken as a first reading. The filter also starts again on
+every connection.

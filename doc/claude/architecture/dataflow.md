@@ -246,6 +246,12 @@ non-finite input through and passes everything through until a rate-tuned filter
   repeats per frame; a reprocess pass repeats computed datasets once per stamp. Without it a filter
   stops partway to a value that stands still, and a transform reading `datasetGetFinal` keeps a
   believable old one (2026-12-16: a loop that opened read 5.2 mA for good).
+- **A text value starts the filter over** (2026-12-23): `filter()`, and `refilter()` for a computed
+  dataset, call `FilterChannel::restart()` once per run of text values. It clears the filter's
+  state and keeps the tuned rate, so the number after a "Disconnected" is a first sample, filtered
+  at once, and never a blend with the values from before the text. A NaN still passes through
+  without touching the state, and a channel-fed dataset restarts nothing in a reprocess pass,
+  whose copy can hold an old text.
 - **Stream lane:** `StreamChannelConfig` carries `filter`/`filterParams`; `StreamProcessor` builds
   the channel in its constructor, tunes it once from the block's rate and steps the scratch
   samples after the transform and the timeout fallback.

@@ -34,6 +34,6 @@ shorter time on a faster source. Use **Exponential Smoothing** or
 
 ## Notes
 
-A value that is not a number passes through untouched and does not
-disturb the filter. The filter starts again from scratch on every
-connection.
+A text value passes through untouched and starts the filter over: the
+number after it is taken as a first reading. The filter also starts
+again from scratch on every connection.

@@ -89,9 +89,13 @@ and a filter has to merge both into one script.
    it. On a frame-based source it is measured from the source's timestamps; until the first
    measurement the filter passes its input through, and it re-tunes itself when the measured
    rate moves by more than 5 % for one second.
-8. **R8** — A non-numeric or not-a-number input passes through unchanged and does not disturb
-   the filter's state. State resets when a connection opens, when the filter or its parameters
-   change (a project edit rebuilds every filter).
+8. **R8** — A not-a-number input passes through unchanged and does not disturb the filter's
+   state. A text value passes through unchanged and starts the filter over: the number after
+   it is taken as a first sample, at the rate already measured. State resets when a connection
+   opens, when the filter or its parameters change (a project edit rebuilds every filter).
+   (Amended 2026-12-23, approved by the maintainer: the draft left the state alone on text
+   too, so a reading that showed "Disconnected" at 12 mA and came back at 4 mA showed values
+   between the two for several time constants, none of which was measured.)
 9. **R9** — A project with no filter pays nothing: every existing throughput gate is
    unchanged. With a second-order low-pass on each of the eight benchmark channels the
    frame-based pipeline still parses at least 256,000 frames per second.
@@ -285,6 +289,17 @@ this lands costs about 170 lines: its class, its help page and its test vectors.
   pass too, and the moved value is published for the transforms that read it. Measured on
   4.2.4 with a parser that returns an empty list: a loop that dropped from 12 mA to 0 froze
   at 5.2 mA.
+- **Text values** (amended 2026-12-23, approved by the maintainer): a dataset that shows text
+  after its transform starts its filter over, in `DatasetFilterBank::filter()` and, for a
+  computed dataset, in `refilter()`; a channel-fed dataset's copy in the reprocess pass can
+  hold a text its source has since replaced, so it restarts nothing there.
+  `FilterChannel::restart()` clears the filter's state and keeps the tuned rate and its
+  measurement, so the first number after the text is filtered as a first sample without the
+  pass-through that follows a reset. A slot restarts once per run of text values, which costs
+  one compare per frame while the text stands. The stream lane carries numbers only and is
+  unchanged. Pinned by `tst_filter_bank` (`textStartsTheFilterOver`,
+  `textKeepsTheMeasuredRate`, `reprocessTextStartsOnlyComputedOver`) and
+  `test_a_filter_starts_over_after_a_text_value`.
 - **API:** `project.dataset.listFilters`, `getFilterSchema`, `getFilter` (read-only) and
   `setFilter` (project mutation, same class as setting a transform). The generated dataset
   fields expose both properties. No command runs code, so spec 0098's launch rules do not

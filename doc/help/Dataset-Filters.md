@@ -22,7 +22,7 @@ flowchart LR
 
 Plots, widgets, alarm bands, CSV and MDF4 exports, and the API all receive the filtered number. A dataset without a filter is unchanged, and a dataset can have a filter without having a transform.
 
-Each dataset holds at most one filter, and a filter only acts on numbers. A text value passes through as it came, and so does a reading that isn't a number, without disturbing the filter's memory.
+Each dataset holds at most one filter, and a filter only acts on numbers. A text value passes through as it came and starts the filter over: the number after it is taken as a first reading, so a sensor that reports "Disconnected" and then returns doesn't blend with what it read before. A reading that isn't a number (NaN) passes through too, and leaves the filter's memory as it was.
 
 ### Filter or transform
 

@@ -210,6 +210,21 @@ void DataModel::FilterChannel::reset() noexcept
 }
 
 /**
+ * @brief Clears the filter's state and keeps the rate it is tuned to and its measurement, so
+ *        the next sample starts the filter again at once: a reset would pass the input through
+ *        until the rate had been measured anew. The filter is retuned because a filter's own
+ *        reset is free to drop what its last retune computed.
+ */
+void DataModel::FilterChannel::restart() noexcept
+{
+  SS_ASSERT(m_filter != nullptr, return);
+
+  m_filter->reset();
+  if (m_rate > 0.0)
+    setRate(m_rate);
+}
+
+/**
  * @brief Tunes the filter to @p sampleRate. A rate the parameters cannot work at leaves the
  *        channel passing its input through and marks it failed.
  */

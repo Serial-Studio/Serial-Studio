@@ -9,7 +9,8 @@ AC9 (integration half): without an entitlement, setting a filter fails with OPER
 and removing one still works.
 
 Also pins that a filter reaches a value that stands still when change-driven transforms skip
-its dataset, on a frame lane and in a project only dashboard.tick refreshes.
+its dataset, and that a filter starts over after a text value (R8 as amended 2026-12-23), each
+on a frame lane and in a project only dashboard.tick refreshes.
 
 The filter math itself is pinned by the C++ units tst_dataset_filters and tst_filter_bank.
 
@@ -238,7 +239,8 @@ def test_setting_a_filter_needs_an_entitlement(api_client, clean_state):
 
 # ---------------------------------------------------------------------------
 # A filtered computed dataset and one that reads it. "0,<microamps>" writes the loop, "1,<n>"
-# writes a variable neither dataset reads, so most frames skip both transforms.
+# writes a variable neither dataset reads, so most frames skip both transforms. A negative
+# loop value is a lost sensor: the transform returns a text.
 # ---------------------------------------------------------------------------
 
 _LOOP_PARSER = """
@@ -251,7 +253,8 @@ function parse(frame) {
 
 _LOOP_TRANSFORM = """
 function transform(value) {
-  return (tableGet("T", "raw") || 0) / 1000;
+  var raw = tableGet("T", "raw") || 0;
+  return raw < 0 ? "Disconnected" : raw / 1000;
 }
 """
 
@@ -264,7 +267,7 @@ function transform(value) {
 """
 
 
-def _loop_project(parsed: str) -> dict:
+def _loop_project(parsed: str, time_constant: float = 0.15) -> dict:
     project = _project()
     project["changeDrivenTransforms"] = True
     project["sources"][0]["busType"] = 1
@@ -289,7 +292,7 @@ def _loop_project(parsed: str) -> dict:
             "alias": "LOOP",
             "transformCode": _LOOP_TRANSFORM,
             "filter": "exponential",
-            "filterParams": {"timeConstant": 0.15},
+            "filterParams": {"timeConstant": time_constant},
         },
         {
             **common,
@@ -317,6 +320,24 @@ def _run_loop(api_client, device_simulator, microamps: int, seconds: float) -> N
         time.sleep(0.01)
 
 
+def _open_loop(api_client, device_simulator, project: dict) -> None:
+    """Loads the project and connects it to the simulated device."""
+    api_client.load_project_from_json(project)
+    time.sleep(0.3)
+    api_client.configure_network(host="127.0.0.1", port=9000, socket_type="tcp")
+    api_client.set_operation_mode("project")
+    api_client.command("project.activate")
+    time.sleep(0.2)
+    api_client.connect_device()
+    assert device_simulator.wait_for_connection(timeout=5.0)
+
+
+def _seen(api_client) -> float:
+    """What the dataset that reads the filtered loop saw last."""
+    params = {"table": "T", "name": "seen"}
+    return float(api_client.command("project.dataTable.getValue", params)["value"])
+
+
 @pytest.mark.integration
 @pytest.mark.project
 @pytest.mark.parametrize("parsed", ["[]", "[0]"], ids=["tick-only", "frame-lane"])
@@ -326,21 +347,30 @@ def test_a_filter_settles_on_a_value_that_stands_still(
     """A loop that drops to zero and stays there reads zero, in the dataset that reads the
     filtered one too; it used to freeze partway, at a believable value."""
     _require_filters(api_client)
-    api_client.load_project_from_json(_loop_project(parsed))
-    time.sleep(0.3)
-    api_client.configure_network(host="127.0.0.1", port=9000, socket_type="tcp")
-    api_client.set_operation_mode("project")
-    api_client.command("project.activate")
-    time.sleep(0.2)
-    api_client.connect_device()
-    assert device_simulator.wait_for_connection(timeout=5.0)
-
-    def seen() -> float:
-        params = {"table": "T", "name": "seen"}
-        return float(api_client.command("project.dataTable.getValue", params)["value"])
+    _open_loop(api_client, device_simulator, _loop_project(parsed))
 
     _run_loop(api_client, device_simulator, 12000, 3.0)
-    assert seen() == pytest.approx(12.0, abs=0.05)
+    assert _seen(api_client) == pytest.approx(12.0, abs=0.05)
 
     _run_loop(api_client, device_simulator, 0, 3.0)
-    assert seen() == pytest.approx(0.0, abs=0.05)
+    assert _seen(api_client) == pytest.approx(0.0, abs=0.05)
+
+
+@pytest.mark.integration
+@pytest.mark.project
+@pytest.mark.parametrize("parsed", ["[]", "[0]"], ids=["tick-only", "frame-lane"])
+def test_a_filter_starts_over_after_a_text_value(
+    api_client, clean_state, device_simulator, parsed
+):
+    """A loop that is lost at 12 mA and comes back at 4 mA reads 4 mA at once. With a time
+    constant of five seconds a filter that kept its memory would still read above 10 mA a
+    second after the return."""
+    _require_filters(api_client)
+    _open_loop(api_client, device_simulator, _loop_project(parsed, time_constant=5.0))
+
+    _run_loop(api_client, device_simulator, 12000, 2.0)
+    assert _seen(api_client) == pytest.approx(12.0, abs=0.05)
+
+    _run_loop(api_client, device_simulator, -1, 0.5)
+    _run_loop(api_client, device_simulator, 4000, 1.0)
+    assert _seen(api_client) == pytest.approx(4.0, abs=0.05)

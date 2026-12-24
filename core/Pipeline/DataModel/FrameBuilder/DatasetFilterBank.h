@@ -68,8 +68,8 @@ public:
 private:
   /**
    * @brief One filtered dataset: its channel, its identity, the last sample it took, the last
-   *        value it produced, the stamp of the last reprocess pass that stepped it and
-   *        whether it is counted as failed.
+   *        value it produced, the stamp of the last reprocess pass that stepped it, whether
+   *        it is counted as failed and whether it took no sample since it last started over.
    */
   struct Slot {
     FilterChannel channel;
@@ -78,8 +78,10 @@ private:
     double held;
     int uniqueId;
     bool failed;
+    bool fresh;
   };
 
+  void restart(Slot& slot) noexcept;
   void step(Slot& slot, qint64 timestampMs) noexcept;
   void write(Dataset& dataset, double input, double output) noexcept;
 

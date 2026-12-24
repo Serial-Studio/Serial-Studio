@@ -101,7 +101,8 @@ void DataModel::DatasetFilterBank::build(Frame& frame)
                          kUnfedSample,
                          kUnfedSample,
                          dataset.uniqueId,
-                         false});
+                         false,
+                         true});
     }
   }
 
@@ -120,6 +121,7 @@ void DataModel::DatasetFilterBank::reset() noexcept
     slot.held         = kUnfedSample;
     slot.refilteredMs = kNeverRefiltered;
     slot.failed       = false;
+    slot.fresh        = true;
   }
 
   m_failedCount.store(0, std::memory_order_relaxed);
@@ -171,18 +173,41 @@ void DataModel::DatasetFilterBank::write(Dataset& dataset, double input, double 
 
 /**
  * @brief Runs @p dataset's filter on its current numeric value, a new sample stamped
- *        @p timestampMs by its source. Text values and stale slots are left alone.
+ *        @p timestampMs by its source. A text value is left as it is and starts the filter
+ *        over; a stale slot is left alone.
  */
 void DataModel::DatasetFilterBank::filter(Dataset& dataset, qint64 timestampMs) noexcept
 {
   const auto index = static_cast<std::size_t>(dataset.filterSlot);
-  if (index >= m_slots.size() || !dataset.isNumeric) [[unlikely]]
+  if (index >= m_slots.size()) [[unlikely]]
     return;
 
   Slot& slot = m_slots[index];
+  if (!dataset.isNumeric) [[unlikely]] {
+    restart(slot);
+    return;
+  }
+
   slot.input = dataset.numericValue;
   step(slot, timestampMs);
   write(dataset, slot.input, slot.held);
+}
+
+/**
+ * @brief Makes @p slot's filter forget what it has seen, because its dataset now shows text:
+ *        a reading that says "Disconnected" and then returns must start from its first new
+ *        number, not blend with the values from before. The tuned rate is kept. A slot that
+ *        took no sample since it last started over is left alone: one compare per frame.
+ */
+void DataModel::DatasetFilterBank::restart(Slot& slot) noexcept
+{
+  if (slot.fresh)
+    return;
+
+  slot.channel.restart();
+  slot.input = kUnfedSample;
+  slot.held  = kUnfedSample;
+  slot.fresh = true;
 }
 
 /**
@@ -191,7 +216,8 @@ void DataModel::DatasetFilterBank::filter(Dataset& dataset, qint64 timestampMs) 
  */
 void DataModel::DatasetFilterBank::step(Slot& slot, qint64 timestampMs) noexcept
 {
-  slot.held = slot.channel.step(slot.input, timestampMs);
+  slot.fresh = false;
+  slot.held  = slot.channel.step(slot.input, timestampMs);
   if (slot.channel.failed() == slot.failed) [[likely]]
     return;
 
@@ -220,18 +246,25 @@ void DataModel::DatasetFilterBank::repeat(Dataset& dataset, qint64 timestampMs) 
 
 /**
  * @brief The reprocess pass's twin of filter(): a computed dataset's recomputed value is a
- *        new sample, but a channel-fed one is the sample the filter already saw, so it gets
- *        the value the filter last produced. A computed one steps once per stamp, because a
- *        refresh visits two copies that share the slot; a value that arrives at a stamp already
- *        stepped is kept as the sample to repeat.
+ *        new sample, stepped once per stamp because a refresh visits two copies of the slot (a
+ *        later value at that stamp is kept as the sample to repeat), and text starts its filter
+ *        over. A channel-fed one gets the value the filter last produced: its copy here is the
+ *        sample already seen, or a text its source has since replaced, so it restarts nothing.
  */
 void DataModel::DatasetFilterBank::refilter(Dataset& dataset, qint64 timestampMs) noexcept
 {
   const auto index = static_cast<std::size_t>(dataset.filterSlot);
-  if (index >= m_slots.size() || !dataset.isNumeric) [[unlikely]]
+  if (index >= m_slots.size()) [[unlikely]]
     return;
 
   Slot& slot = m_slots[index];
+  if (!dataset.isNumeric) [[unlikely]] {
+    if (dataset.virtual_)
+      restart(slot);
+
+    return;
+  }
+
   if (dataset.virtual_ && timestampMs > slot.refilteredMs) {
     slot.refilteredMs = timestampMs;
     filter(dataset, timestampMs);

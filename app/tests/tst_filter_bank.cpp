@@ -32,7 +32,8 @@
  * @file tst_filter_bank.cpp
  * @brief The frame lane's filter bank (spec 0133): slot stamping, the refusals it keeps for
  *        the Problem Center, per-sample filtering against a bare channel, the in-place value
- *        text, the reprocess rule and the reset on a connection edge.
+ *        text, the reprocess rule, the start over after a text value and the reset on a
+ *        connection edge.
  */
 
 namespace {
@@ -81,6 +82,16 @@ void setSample(Dataset& dataset, double value, const QString& text)
   dataset.isNumeric    = true;
 }
 
+/**
+ * @brief Gives @p dataset a text value, as a transform that returns a string leaves it.
+ */
+void setText(Dataset& dataset, const QString& text)
+{
+  dataset.numericValue = 0.0;
+  dataset.value        = text;
+  dataset.isNumeric    = false;
+}
+
 }  // namespace
 
 /**
@@ -93,6 +104,9 @@ private slots:
   void buildStampsSlotsAndKeepsRefusals();
   void filterMatchesABareChannel();
   void textValuesAreLeftAlone();
+  void textStartsTheFilterOver();
+  void textKeepsTheMeasuredRate();
+  void reprocessTextStartsOnlyComputedOver();
   void copiesOfTheTemplateShareOneState();
   void reprocessHoldsChannelFedAndStepsComputed();
   void computedStepsOncePerReprocessStamp();
@@ -204,6 +218,133 @@ void TstFilterBank::textValuesAreLeftAlone()
   bank.refilter(stale, 1002);
   QCOMPARE(stale.numericValue, 4.0);
   QCOMPARE(stale.value, QStringLiteral("4"));
+}
+
+/**
+ * @brief A text value starts the filter over (spec 0133 R8 as amended 2026-12-23): the number
+ *        that follows is taken as a first sample and owes nothing to the ones from before the
+ *        text. A reading that says "Disconnected" at 12 and returns at 4 shows 4, where the
+ *        filter that kept its memory showed 8.
+ */
+void TstFilterBank::textStartsTheFilterOver()
+{
+  Frame frame =
+    makeFrame({makeDataset(7, QStringLiteral("moving_average"), QStringLiteral("window"), 2)});
+  DatasetFilterBank bank;
+  bank.build(frame);
+  auto& dataset = frame.groups.front().datasets.front();
+
+  setSample(dataset, 12.0, QStringLiteral("12"));
+  bank.filter(dataset, 1000);
+  setSample(dataset, 12.0, QStringLiteral("12"));
+  bank.filter(dataset, 1001);
+  QCOMPARE(dataset.numericValue, 12.0);
+
+  for (qint64 stamp = 1002; stamp < 1005; ++stamp) {
+    setText(dataset, QStringLiteral("Disconnected"));
+    bank.filter(dataset, stamp);
+    QCOMPARE(dataset.value, QStringLiteral("Disconnected"));
+    QCOMPARE(dataset.numericValue, 0.0);
+  }
+
+  setSample(dataset, 4.0, QStringLiteral("4"));
+  bank.repeat(dataset, 1005);
+  QCOMPARE(dataset.numericValue, 4.0);
+
+  bank.filter(dataset, 1006);
+  QCOMPARE(dataset.numericValue, 4.0);
+  QCOMPARE(dataset.value, QStringLiteral("4"));
+
+  setSample(dataset, 6.0, QStringLiteral("6"));
+  bank.filter(dataset, 1007);
+  QCOMPARE(dataset.numericValue, 5.0);
+}
+
+/**
+ * @brief Starting over keeps the rate the filter is tuned to: the first number after the text
+ *        is taken as it comes and the second is already filtered. A filter that lost its rate
+ *        would pass every value through until it had measured the rate again.
+ */
+void TstFilterBank::textKeepsTheMeasuredRate()
+{
+  Frame frame =
+    makeFrame({makeDataset(7, QStringLiteral("exponential"), QStringLiteral("timeConstant"), 0.1)});
+  DatasetFilterBank bank;
+  bank.build(frame);
+  auto& dataset = frame.groups.front().datasets.front();
+
+  qint64 stamp = 1000;
+  for (int n = 0; n < 100; ++n, stamp += 10) {
+    setSample(dataset, 10.0, QStringLiteral("10"));
+    bank.filter(dataset, stamp);
+  }
+
+  setSample(dataset, 20.0, QStringLiteral("20"));
+  bank.filter(dataset, stamp);
+  QVERIFY(dataset.numericValue > 10.0 && dataset.numericValue < 20.0);
+
+  setText(dataset, QStringLiteral("Disconnected"));
+  bank.filter(dataset, stamp + 10);
+
+  setSample(dataset, 50.0, QStringLiteral("50"));
+  bank.filter(dataset, stamp + 20);
+  QCOMPARE(dataset.numericValue, 50.0);
+
+  setSample(dataset, 60.0, QStringLiteral("60"));
+  bank.filter(dataset, stamp + 30);
+  QVERIFY(dataset.numericValue > 50.0 && dataset.numericValue < 60.0);
+  QCOMPARE(bank.failedCount(), 0);
+}
+
+/**
+ * @brief In the reprocess pass a computed dataset that shows text starts its filter over, once
+ *        for the two copies of a refresh; a channel-fed one does not, because the copy the pass
+ *        holds can show a text its source has since replaced with numbers.
+ */
+void TstFilterBank::reprocessTextStartsOnlyComputedOver()
+{
+  Dataset computed  = makeDataset(8, QStringLiteral("moving_average"), QStringLiteral("window"), 2);
+  computed.virtual_ = true;
+  Frame frame       = makeFrame(
+    {makeDataset(7, QStringLiteral("moving_average"), QStringLiteral("window"), 2), computed});
+  DatasetFilterBank bank;
+  bank.build(frame);
+  Frame copy   = frame;
+  auto& fed    = frame.groups.front().datasets[0];
+  auto& made   = frame.groups.front().datasets[1];
+  auto& second = copy.groups.front().datasets[1];
+
+  setSample(made, 12.0, QStringLiteral("12"));
+  bank.refilter(made, 1000);
+  setSample(made, 12.0, QStringLiteral("12"));
+  bank.refilter(made, 1001);
+  QCOMPARE(made.numericValue, 12.0);
+
+  for (Dataset* each : {&made, &second}) {
+    setText(*each, QStringLiteral("No data"));
+    bank.refilter(*each, 1002);
+    QCOMPARE(each->value, QStringLiteral("No data"));
+  }
+
+  setSample(made, 4.0, QStringLiteral("4"));
+  bank.refilter(made, 1003);
+  QCOMPARE(made.numericValue, 4.0);
+  setSample(second, 4.0, QStringLiteral("4"));
+  bank.refilter(second, 1003);
+  QCOMPARE(second.numericValue, 4.0);
+
+  setSample(fed, 12.0, QStringLiteral("12"));
+  bank.filter(fed, 1000);
+  setSample(fed, 12.0, QStringLiteral("12"));
+  bank.filter(fed, 1001);
+
+  Dataset old = fed;
+  setText(old, QStringLiteral("OPEN"));
+  bank.refilter(old, 1002);
+
+  setSample(fed, 4.0, QStringLiteral("4"));
+  bank.filter(fed, 1003);
+  QCOMPARE(fed.numericValue, 8.0);
 }
 
 /**
