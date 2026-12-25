@@ -9,14 +9,17 @@ per-computer preferences, so they never change a project file.
 ## Themes
 
 **Preferences > General > Theme.** The bundled themes are Default, Fluent
-Light, Fluent Dark, Millennium Light, Millennium Dark and Starliner.
+Light, Fluent Dark, Millennium Light, Millennium Dark, Starliner, Sky Blue
+and Deep Blue.
 **Get Themes…** beside the selector opens the extension catalog filtered
 to themes.
 
 Millennium Light, Millennium Dark and Starliner are material themes: metal
 panel surfaces, with LED Panel indicators drawn as panel lamps. Choose one
 for a control-panel look. Default and the two Fluent themes are flatter
-and quieter.
+and quieter. Sky Blue and Deep Blue carry the colours of the Serial Studio
+website, with smooth panels and no metal grain: Sky Blue is light, with a
+navy toolbar and a cyan accent, and Deep Blue is its dark counterpart.
 
 ## Icon packs
 
@@ -27,7 +30,7 @@ controls stay the same under every pack.
 
 | Choice            | Look                               | Theme that names it               |
 |-------------------|------------------------------------|-----------------------------------|
-| Office            | Flat colour icons, the standard set | Default                          |
+| Office            | Flat colour icons, the standard set | Default, Sky Blue, Deep Blue     |
 | Basic             | Colourful icons drawn for Serial Studio | none                         |
 | Flat Color        | Flat multicolour icons             | none                              |
 | Fluent            | Microsoft Fluent colour icons      | Fluent Light, Fluent Dark         |
@@ -53,9 +56,9 @@ How to recommend one:
 
 **Preferences > General > Widget Toolbar Icons** sets the artwork of the
 small buttons on dashboard widgets on its own, whatever the Icon Pack is.
-**Follow theme** is the default: Default uses Office, Fluent Light and Fluent
-Dark use Outline, Millennium Light and Millennium Dark use Deco, and Starliner
-uses Fine Line. Any other entry uses that set's artwork. Builds without the
+**Follow theme** is the default: Default, Sky Blue and Deep Blue use Office,
+Fluent Light and Fluent Dark use Outline, Millennium Light and Millennium Dark
+use Deco, and Starliner uses Fine Line. Any other entry uses that set's artwork. Builds without the
 licensed art use Basic as the standard set, and in place of a set they lack.
 
 ## Where settings live

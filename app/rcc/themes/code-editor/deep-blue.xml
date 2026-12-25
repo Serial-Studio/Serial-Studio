@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style-scheme version="1.0" name="Serial Studio Deep Blue">
+  <!-- General Colors -->
+  <style name="Text" foreground="#E5ECF7" background="#001020"/>
+  <style name="Selection" background="#0B4F7E" foreground="#F2F7FF"/>
+  <style name="LineNumber" foreground="#8F959F" background="#02182A"/>
+  <style name="CurrentLine" background="#051B2E"/>
+  <style name="CurrentLineNumber" foreground="#0EA5E9" bold="true"/>
+  <style name="Occurrences" background="#213448"/>
+  <style name="SearchResult" background="#4A3F1E" foreground="#F2F7FF"/>
+
+  <!-- Syntax Highlighting (website palette: cyan on midnight) -->
+  <style name="Keyword" foreground="#38BDF8"/>
+  <style name="Type" foreground="#22D3EE"/>
+  <style name="Function" foreground="#FCD34D"/>
+  <style name="Macro" foreground="#C4B5FD"/>
+  <style name="String" foreground="#FB923C"/>
+  <style name="Number" foreground="#6EE7B7"/>
+  <style name="Comment" foreground="#6C7F98" italic="true"/>
+  <style name="Label" foreground="#C4B5FD"/>
+  <style name="Operator" foreground="#CBD2DC"/>
+  <style name="Punctuation" foreground="#ADB3BE"/>
+  <style name="Preprocessor" foreground="#C4B5FD"/>
+
+  <!-- Braces and Matching -->
+  <style name="Parentheses" background="#0B4F7E" foreground="#F2F7FF"/>
+  <style name="ParenthesesMismatch" background="#B91C1C" foreground="#FFFFFF"/>
+
+  <!-- Errors and Warnings -->
+  <style name="Warning" underlineColor="#F59E0B" underlineStyle="SingleUnderline"/>
+  <style name="Error" underlineColor="#EF4444" underlineStyle="SingleUnderline"/>
+  <style name="DisabledCode" foreground="#7588A2" italic="true"/>
+
+  <!-- Diff Highlighting -->
+  <style name="AddedLine" foreground="#10B981"/>
+  <style name="RemovedLine" foreground="#EF4444"/>
+  <style name="DiffContextLine" background="#192C40"/>
+  <style name="DiffSourceLine" background="#4A3F1E"/>
+  <style name="DiffDestLine" background="#0F3D33"/>
+</style-scheme>

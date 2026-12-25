@@ -171,7 +171,7 @@ full description is in [Operator Deployments](Operator-Deployments.md).
 | `--taskbar-mode` | `mode` | Operator taskbar visibility: `shown`, `autohide`, or `hidden`. |
 | `--taskbar-buttons` | `ids` | Comma-separated taskbar pin IDs for operator mode: `settings`, `console`, `notifications`, `clock`, `stopwatch`, `pause`, `file_transmission`, `ai_assistant`. |
 | `--no-taskbar-search` | | Hide the taskbar search bar in operator runtime mode. |
-| `--theme` | `name` | Override the application theme by name: `Default`, `Fluent Dark`, `Fluent Light`, `Millennium Light`, `Millennium Dark` or `Starliner`. An unknown name logs a warning with the available themes and leaves the theme unchanged. |
+| `--theme` | `name` | Override the application theme by name: `Default`, `Fluent Dark`, `Fluent Light`, `Millennium Light`, `Millennium Dark`, `Starliner`, `Sky Blue` or `Deep Blue`. An unknown name logs a warning with the available themes and leaves the theme unchanged. |
 
 ### Kiosk control channel
 

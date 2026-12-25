@@ -1,0 +1,257 @@
+{
+  "title": "Sky Blue",
+  "parameters": {
+    "code-editor-theme": "sky-blue",
+    "icon-pack": "office",
+    "widget-icon-pack": "office",
+    "start-icon": "qrc:/logo/start-dark.svg"
+  },
+  "translations": {
+    "en_US": "Sky Blue",
+    "es_MX": "Azul Cielo",
+    "de_DE": "Himmelblau",
+    "fr_FR": "Bleu Ciel",
+    "it_IT": "Azzurro Cielo",
+    "ja_JP": "スカイブルー",
+    "ko_KR": "스카이 블루",
+    "pl_PL": "Błękit Nieba",
+    "pt_BR": "Azul Céu",
+    "ru_RU": "Небесно-голубой",
+    "tr_TR": "Gök Mavisi",
+    "zh_CN": "天蓝",
+    "cs_CZ": "Nebeská modrá",
+    "uk_UA": "Небесно-блакитний",
+    "hi_IN": "आसमानी नीला",
+    "nl_NL": "Hemelsblauw",
+    "ro_RO": "Albastru Deschis",
+    "sv_SE": "Himmelsblå",
+    "ar_SA": "أزرق سماوي",
+    "he_IL": "תכלת",
+    "vi_VN": "Xanh Da Trời"
+  },
+  "colors": {
+    "groupbox_border": "#C1C6CD",
+    "groupbox_background": "#E4E9F0",
+    "groupbox_hard_border": "#A8ADB4",
+
+    "pane_background": "#EEF3FA",
+    "pane_section_label": "#001E33",
+    "pane_caption_bg_top": "#103755",
+    "pane_caption_border": "#4D6D8E",
+    "pane_caption_bg_bottom": "#345575",
+    "pane_caption_foreground": "#EFF4FB",
+
+    "setup_border": "#A8ADB4",
+    "toolbar_top": "#426283",
+    "titlebar_text": "#EFF4FB",
+    "toolbar_text": "#E2E7EE",
+    "toolbar_bottom": "#294B6A",
+    "toolbar_border": "#4D6D8E",
+    "toolbar_separator": "#567597",
+    "toolbar_checked_button_opacity": 0.7,
+    "toolbar_checked_button_border": "#001E33",
+    "toolbar_checked_button_background": "#00233B",
+
+    "error": "#B91C1C",
+    "alarm": "#DC2626",
+    "alarm_info": "#0284C7",
+    "alarm_ok": "#059669",
+    "alarm_warning": "#D97706",
+    "alarm_critical": "#DC2626",
+    "dashboard_background": "#C4C9D0",
+
+    "notebox_text": "#001E33",
+    "notebox_border": "#AFB4BB",
+    "notebox_background": "#DBE0E7",
+
+    "mid": "#C8CCD3",
+    "dark": "#A8ADB4",
+    "text": "#001E33",
+    "base": "#EFF4FB",
+    "link": "#075985",
+    "light": "#E4E9F0",
+    "window": "#EBF0F7",
+    "shadow": "#6281A4",
+    "accent": "#0277B5",
+    "button": "#E2E7EE",
+    "midlight": "#D6DBE2",
+    "highlight": "#0277B5",
+    "window_text": "#001E33",
+    "bright_text": "#FFFFFF",
+    "button_text": "#001E33",
+    "tooltip_base": "#1D4160",
+    "tooltip_text": "#EFF4FB",
+    "link_visited": "#6D28D9",
+    "alternate_base": "#E2E7EE",
+    "placeholder_text": "#466687",
+    "highlighted_text": "#FFFFFF",
+    "switch_highlight": "#0EA5E9",
+
+    "console_text": "#001E33",
+    "console_base": "#F7FAFF",
+    "console_border": "#AFB4BB",
+    "console_highlight": "#BAE6FD",
+
+    "widget_text": "#001E33",
+    "widget_base": "#EDF2F9",
+    "widget_button": "#E2E7EE",
+    "widget_border": "#A8ADB4",
+    "widget_window": "#E6EAF2",
+    "widget_highlight": "#0277B5",
+    "widget_button_text": "#001E33",
+    "widget_highlighted_text": "#FFFFFF",
+    "widget_placeholder_text": "#466687",
+
+    "window_border": "#AFB4BB",
+    "window_toolbar_background": "#E0E5EC",
+    "window_caption_active_top": "#EBF0F7",
+    "window_caption_active_text": "#001E33",
+    "window_caption_inactive_top": "#E0E5EC",
+    "window_caption_inactive_text": "#426283",
+    "window_caption_active_bottom": "#E0E5EC",
+    "window_caption_inactive_bottom": "#E0E5EC",
+
+    "taskbar_top": "#426283",
+    "taskbar_text": "#E2E7EE",
+    "taskbar_bottom": "#294B6A",
+    "taskbar_border": "#1D4160",
+    "taskbar_separator": "#567597",
+    "taskbar_highlight": "#0EA5E9",
+    "taskbar_indicator_active": "#FFFFFF",
+    "taskbar_indicator_inactive": "#ABB0B6",
+    "taskbar_checked_button_top": "#05314E",
+    "taskbar_checked_button_border": "#001F35",
+    "taskbar_checked_button_bottom": "#133957",
+
+    "start_menu_text": "#001E33",
+    "start_menu_border": "#A8ADB4",
+    "start_menu_highlight": "#0277B5",
+    "start_menu_background": "#EEF3FA",
+    "start_menu_gradient_top": "#103755",
+    "start_menu_version_text": "#FFFFFF",
+    "start_menu_gradient_bottom": "#0277B5",
+    "start_menu_highlighted_text": "#FFFFFF",
+    "start_menu_button_gradient_enabled": false,
+
+    "snap_indicator_border": "#0EA5E9",
+    "snap_indicator_background": "#400EA5E9",
+    "canvas_grid": "#3D00243D",
+
+    "table_text": "#001E33",
+    "table_cell_bg": "#F0F5FC",
+    "table_fg_header": "#001E33",
+    "table_separator": "#CDD2D9",
+    "table_border_header": "#AFB4BB",
+    "table_bg_header_top": "#F2F7FE",
+    "table_bg_header_bottom": "#DFE4EB",
+    "table_separator_header": "#AFB4BB",
+
+    "polar_indicator": "#DC2626",
+    "polar_background": "#EFF4FB",
+    "polar_foreground": "#002944",
+
+    "plot3d_x_axis": "#DC2626",
+    "plot3d_y_axis": "#059669",
+    "plot3d_z_axis": "#0284C7",
+    "plot3d_axis_text": "#FFFFFF",
+    "plot3d_grid_major": "#9CA0A7",
+    "plot3d_grid_minor": "#B9BDC4",
+    "plot3d_background_inner": "#DEE3EA",
+    "plot3d_background_outer": "#BEC3CA",
+
+    "plot_cursor_a": "#002944",
+    "plot_cursor_b": "#B91C1C",
+
+    "widget_colors": [
+      "#0284C7",
+      "#B45309",
+      "#059669",
+      "#7C3AED",
+      "#DC2626",
+      "#0F766E",
+      "#DB2777",
+      "#4338CA",
+      "#0891B2",
+      "#EA580C",
+      "#C026D3",
+      "#1D4ED8",
+      "#65A30D",
+      "#BE185D",
+      "#0369A1",
+      "#A16207",
+      "#047857",
+      "#6D28D9",
+      "#B91C1C",
+      "#475569"
+    ],
+
+    "device_colors": [
+      { "top": "#D5DCE6", "bottom": "#CBD2DC" },
+      { "top": "#DADAE6", "bottom": "#D0D0DC" },
+      { "top": "#CFDEE4", "bottom": "#C5D4DA" },
+      { "top": "#E0D9E3", "bottom": "#D6CFD9" },
+      { "top": "#CEDFE0", "bottom": "#C4D5D6" },
+      { "top": "#D7DBE6", "bottom": "#CDD1DC" },
+      { "top": "#E5D8DE", "bottom": "#DBCED4" },
+      { "top": "#D2DDE6", "bottom": "#C8D3DC" },
+      { "top": "#DDDAE5", "bottom": "#D3D0DB" },
+      { "top": "#CEDEE2", "bottom": "#C4D4D8" }
+    ]
+  },
+  "materials": {
+    "panel": {
+      "recipe": "brushed-metal",
+      "color": "#E6EAF2",
+      "grain": 0,
+      "bevel": false,
+      "shade": 0
+    },
+    "frame": {
+      "recipe": "gradient",
+      "top": "#CBD0D7",
+      "bottom": "#BBC0C7"
+    },
+    "strip": {
+      "recipe": "gradient",
+      "top": "#426283",
+      "bottom": "#294B6A"
+    },
+    "well": {
+      "recipe": "glass",
+      "top": "#000F1E",
+      "bottom": "#002239"
+    },
+    "header": {
+      "recipe": "brushed-metal",
+      "color": "#DADFE6",
+      "grain": 0,
+      "bevel": false,
+      "shade": 0.35
+    }
+  },
+  "surfaces": {
+    "dashboard": "frame",
+    "widget": "panel",
+    "toolbar": "strip",
+    "taskbar": "strip",
+    "display": "well",
+    "widget-header": "header"
+  },
+  "styles": {
+    "tab": {
+      "indicator": "#0EA5E9"
+    },
+    "instrument": {
+      "face": "#C6CBD2",
+      "band-opacity": 0.5,
+      "marker": "level"
+    },
+    "caption": {
+      "active-lift": 1.07
+    }
+  },
+  "widgets": {
+    "led": "lamp",
+    "output": "hardware"
+  }
+}

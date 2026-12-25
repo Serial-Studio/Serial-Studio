@@ -54,7 +54,9 @@ static QStringList builtInThemeFiles()
           QStringLiteral("fluent-dark"),
           QStringLiteral("millennium"),
           QStringLiteral("millennium-dark"),
-          QStringLiteral("starliner")};
+          QStringLiteral("starliner"),
+          QStringLiteral("sky-blue"),
+          QStringLiteral("deep-blue")};
 }
 
 //--------------------------------------------------------------------------------------------------
