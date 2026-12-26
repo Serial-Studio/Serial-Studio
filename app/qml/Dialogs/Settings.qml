@@ -211,7 +211,7 @@ Widgets.SmartDialog {
         Layout.alignment: Qt.AlignVCenter
         icon.source: "qrc:/icons/buttons/refresh.svg"
         onClicked: {
-          Cpp_ThemeManager.theme = 0
+          Cpp_ThemeManager.theme = Cpp_ThemeManager.availableThemes.length - 1
           if (Cpp_NativeWindow.csdAvailable)
             Cpp_NativeWindow.csdEnabled = true
 

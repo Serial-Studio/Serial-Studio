@@ -35,6 +35,8 @@
 
 static const QString kSystemTheme   = QStringLiteral("System");
 static const QString kFallbackTheme = QStringLiteral("Fallback");
+static const QString kClassicTheme  = QStringLiteral("Classic");
+static const QString kLegacyDefault = QStringLiteral("Default");
 
 /**
  * @brief How many themes were bundled while the selection was still stored as a list index. Every
@@ -55,8 +57,8 @@ static QStringList builtInThemeFiles()
           QStringLiteral("millennium"),
           QStringLiteral("millennium-dark"),
           QStringLiteral("starliner"),
-          QStringLiteral("sky-blue"),
-          QStringLiteral("deep-blue")};
+          QStringLiteral("california-light"),
+          QStringLiteral("california-dark")};
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -252,11 +254,17 @@ int Misc::ThemeCatalog::count() const
 }
 
 /**
- * @brief Returns the position of @p title, or -1 when the catalog does not know it.
+ * @brief Returns the position of @p title, or -1 when the catalog does not know it. "Default" is
+ *        what the Classic theme was called while it was the first-run theme, so a stored choice
+ *        or a --theme value under that name still finds it.
  */
 int Misc::ThemeCatalog::indexOf(const QString& title) const
 {
-  return static_cast<int>(m_titles.indexOf(title));
+  const auto index = static_cast<int>(m_titles.indexOf(title));
+  if (index < 0 && title == kLegacyDefault)
+    return static_cast<int>(m_titles.indexOf(kClassicTheme));
+
+  return index;
 }
 
 /**
@@ -289,9 +297,9 @@ bool Misc::ThemeCatalog::contains(const QString& title) const
 
 /**
  * @brief Picks the theme a launch opens with. A saved name wins when the catalog has it; when it
- *        does not (its extension is on a drive that is absent), the default opens and the verdict
- *        says not to persist it. Without a saved name the legacy list index is migrated, and an
- *        index out of range falls back to the default, which is persisted as before.
+ *        does not (its extension's drive is absent), the first theme opens, not persisted.
+ *        Without a saved name the legacy list index is migrated, and one past the list falls back
+ *        to the first theme. A negative index means nothing was ever stored: follow the system.
  */
 Misc::ThemeStartupSelection Misc::ThemeCatalog::startupSelection(const QString& savedName,
                                                                  const int legacyIndex) const
@@ -305,7 +313,10 @@ Misc::ThemeStartupSelection Misc::ThemeCatalog::startupSelection(const QString& 
   }
 
   int index = legacyIndex;
-  if (index >= kLegacyBuiltInThemes)
+  if (index < 0)
+    index = indexOf(kSystemTheme);
+
+  if (index >= kLegacyBuiltInThemes && legacyIndex >= 0)
     index += builtInCount() - kLegacyBuiltInThemes;
 
   if (index >= 0 && index < count())

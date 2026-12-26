@@ -26,13 +26,19 @@ NEW_SECTIONS = ("fonts", "materials", "surfaces", "styles", "widgets")
 RECIPES = {"flat", "gradient", "brushed-metal", "glass"}
 LOOKS = {"led": {"lamp"}, "output": {"hardware", "plain"}}
 OLDER_THEMES = ("fluent-light", "fluent-dark")
-BUNDLED_THEMES = ("millennium", "millennium-dark", "starliner", "sky-blue", "deep-blue")
+BUNDLED_THEMES = (
+    "millennium",
+    "millennium-dark",
+    "starliner",
+    "california-light",
+    "california-dark",
+)
 TITLES = {
     "millennium": "Millennium Light",
     "millennium-dark": "Millennium Dark",
     "starliner": "Starliner",
-    "sky-blue": "Sky Blue",
-    "deep-blue": "Deep Blue",
+    "california-light": "California Light",
+    "california-dark": "California Dark",
 }
 MATERIAL_THEMES = ("default",) + BUNDLED_THEMES
 

@@ -44,7 +44,7 @@ Click the **Extensions** button in the toolbar. The Extension Manager has three 
 1. Open the Extension Manager and find the installed extension (it shows an **Installed** badge).
 2. For plugins: click **Stop** first if it is running. A process that is still writing to its folder does not enjoy being deleted.
 3. Click the card, then click **Uninstall**.
-4. If you were using the uninstalled theme, Serial Studio falls back to **Default**.
+4. If you were using the uninstalled theme, Serial Studio falls back to **Classic**.
 
 ## Updating an extension
 

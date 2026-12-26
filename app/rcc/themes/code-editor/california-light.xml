@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style-scheme version="1.0" name="Serial Studio California Light">
+  <!-- General Colors -->
+  <style name="Text" foreground="#262626" background="#FFFFFF"/>
+  <style name="Selection" background="#A4CDFF" foreground="#262626"/>
+  <style name="LineNumber" foreground="#8E8E93" background="#FFFFFF"/>
+  <style name="CurrentLine" background="#E8F2FF"/>
+  <style name="CurrentLineNumber" foreground="#262626" bold="true"/>
+  <style name="Occurrences" background="#DCDCDC"/>
+  <style name="SearchResult" background="#FDE68A" foreground="#262626"/>
+
+  <!-- Syntax Highlighting (Xcode Default Light) -->
+  <style name="Keyword" foreground="#9B2393" bold="true"/>
+  <style name="Type" foreground="#0B4F79"/>
+  <style name="Function" foreground="#0F68A0"/>
+  <style name="Macro" foreground="#643820"/>
+  <style name="String" foreground="#C41A16"/>
+  <style name="Number" foreground="#1C00CF"/>
+  <style name="Comment" foreground="#5D6C79"/>
+  <style name="Label" foreground="#815F03"/>
+  <style name="Operator" foreground="#262626"/>
+  <style name="Punctuation" foreground="#262626"/>
+  <style name="Preprocessor" foreground="#643820"/>
+
+  <!-- Braces and Matching -->
+  <style name="Parentheses" background="#CFE4FF" foreground="#262626"/>
+  <style name="ParenthesesMismatch" background="#DC2626" foreground="#FFFFFF"/>
+
+  <!-- Errors and Warnings -->
+  <style name="Warning" underlineColor="#D97706" underlineStyle="SingleUnderline"/>
+  <style name="Error" underlineColor="#DC2626" underlineStyle="SingleUnderline"/>
+  <style name="DisabledCode" foreground="#8E8E93"/>
+
+  <!-- Diff Highlighting -->
+  <style name="AddedLine" foreground="#047857"/>
+  <style name="RemovedLine" foreground="#DC2626"/>
+  <style name="DiffContextLine" background="#E4E4E4"/>
+  <style name="DiffSourceLine" background="#FDE68A"/>
+  <style name="DiffDestLine" background="#A7F3D0"/>
+</style-scheme>

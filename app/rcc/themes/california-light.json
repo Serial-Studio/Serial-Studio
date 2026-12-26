@@ -1,0 +1,257 @@
+{
+  "title": "California Light",
+  "parameters": {
+    "code-editor-theme": "california-light",
+    "icon-pack": "office",
+    "widget-icon-pack": "office",
+    "start-icon": "qrc:/logo/start.svg"
+  },
+  "translations": {
+    "en_US": "California Light",
+    "es_MX": "California Claro",
+    "de_DE": "California Hell",
+    "fr_FR": "California Clair",
+    "it_IT": "California Chiaro",
+    "ja_JP": "カリフォルニア ライト",
+    "ko_KR": "캘리포니아 라이트",
+    "pl_PL": "California Jasny",
+    "pt_BR": "California Claro",
+    "ru_RU": "California Светлая",
+    "tr_TR": "California Açık",
+    "zh_CN": "California 浅色",
+    "cs_CZ": "California Světlý",
+    "uk_UA": "California Світла",
+    "hi_IN": "कैलिफ़ोर्निया लाइट",
+    "nl_NL": "California Licht",
+    "ro_RO": "California Luminos",
+    "sv_SE": "California Ljust",
+    "ar_SA": "كاليفورنيا فاتح",
+    "he_IL": "קליפורניה בהיר",
+    "vi_VN": "California Sáng"
+  },
+  "colors": {
+    "groupbox_border": "#CBCBCB",
+    "groupbox_background": "#F2F2F2",
+    "groupbox_hard_border": "#CBCBCB",
+
+    "pane_background": "#FCFCFC",
+    "pane_section_label": "#1D1D1F",
+    "pane_caption_bg_top": "#E5E5E5",
+    "pane_caption_border": "#CBCBCB",
+    "pane_caption_bg_bottom": "#F6F6F6",
+    "pane_caption_foreground": "#1D1D1F",
+
+    "setup_border": "#CBCBCB",
+    "toolbar_top": "#FCFCFC",
+    "titlebar_text": "#1D1D1F",
+    "toolbar_text": "#1D1D1F",
+    "toolbar_bottom": "#E5E5E5",
+    "toolbar_border": "#CBCBCB",
+    "toolbar_separator": "#D3D3D3",
+    "toolbar_checked_button_opacity": 0.7,
+    "toolbar_checked_button_border": "#C7C7C7",
+    "toolbar_checked_button_background": "#D8D8D8",
+
+    "error": "#B91C1C",
+    "alarm": "#DC2626",
+    "alarm_info": "#0284C7",
+    "alarm_ok": "#059669",
+    "alarm_warning": "#D97706",
+    "alarm_critical": "#DC2626",
+    "dashboard_background": "#E4E4E4",
+
+    "notebox_text": "#1D1D1F",
+    "notebox_border": "#C4C4C4",
+    "notebox_background": "#E9E9E9",
+
+    "mid": "#DDDDDD",
+    "dark": "#BDBDBD",
+    "text": "#1D1D1F",
+    "base": "#FDFDFD",
+    "link": "#0066CC",
+    "light": "#F2F2F2",
+    "window": "#FCFCFC",
+    "shadow": "#8E8E93",
+    "accent": "#0071E3",
+    "button": "#F0F0F0",
+    "midlight": "#E4E4E4",
+    "highlight": "#0071E3",
+    "window_text": "#1D1D1F",
+    "bright_text": "#FFFFFF",
+    "button_text": "#1D1D1F",
+    "tooltip_base": "#F9F9F9",
+    "tooltip_text": "#1D1D1F",
+    "link_visited": "#6D28D9",
+    "alternate_base": "#F0F0F0",
+    "placeholder_text": "#6A6A6F",
+    "highlighted_text": "#FFFFFF",
+    "switch_highlight": "#007AFF",
+
+    "console_text": "#1D1D1F",
+    "console_base": "#FFFFFF",
+    "console_border": "#C4C4C4",
+    "console_highlight": "#B3D7FF",
+
+    "widget_text": "#1D1D1F",
+    "widget_base": "#FBFBFB",
+    "widget_button": "#F0F0F0",
+    "widget_border": "#CBCBCB",
+    "widget_window": "#F7F7F7",
+    "widget_highlight": "#0071E3",
+    "widget_button_text": "#1D1D1F",
+    "widget_highlighted_text": "#FFFFFF",
+    "widget_placeholder_text": "#6A6A6F",
+
+    "window_border": "#C4C4C4",
+    "window_toolbar_background": "#F4F4F4",
+    "window_caption_active_top": "#F9F9F9",
+    "window_caption_active_text": "#1D1D1F",
+    "window_caption_inactive_top": "#F4F4F4",
+    "window_caption_inactive_text": "#6A6A6F",
+    "window_caption_active_bottom": "#F4F4F4",
+    "window_caption_inactive_bottom": "#F4F4F4",
+
+    "taskbar_top": "#FCFCFC",
+    "taskbar_text": "#1D1D1F",
+    "taskbar_bottom": "#E5E5E5",
+    "taskbar_border": "#D3D3D3",
+    "taskbar_separator": "#D6D6D6",
+    "taskbar_highlight": "#007AFF",
+    "taskbar_indicator_active": "#1D1D1F",
+    "taskbar_indicator_inactive": "#C0C0C0",
+    "taskbar_checked_button_top": "#D3D3D3",
+    "taskbar_checked_button_border": "#C7C7C7",
+    "taskbar_checked_button_bottom": "#DCDCDC",
+
+    "start_menu_text": "#1D1D1F",
+    "start_menu_border": "#CBCBCB",
+    "start_menu_highlight": "#0071E3",
+    "start_menu_background": "#FCFCFC",
+    "start_menu_gradient_top": "#3B9BFF",
+    "start_menu_version_text": "#FFFFFF",
+    "start_menu_gradient_bottom": "#0064D2",
+    "start_menu_highlighted_text": "#FFFFFF",
+    "start_menu_button_gradient_enabled": false,
+
+    "snap_indicator_border": "#007AFF",
+    "snap_indicator_background": "#40007AFF",
+    "canvas_grid": "#3D1D1D1F",
+
+    "table_text": "#1D1D1F",
+    "table_cell_bg": "#FEFEFE",
+    "table_fg_header": "#1D1D1F",
+    "table_separator": "#DBDBDB",
+    "table_border_header": "#C4C4C4",
+    "table_bg_header_top": "#FFFFFF",
+    "table_bg_header_bottom": "#EDEDED",
+    "table_separator_header": "#C4C4C4",
+
+    "polar_indicator": "#DC2626",
+    "polar_background": "#FDFDFD",
+    "polar_foreground": "#2C2C2E",
+
+    "plot3d_x_axis": "#DC2626",
+    "plot3d_y_axis": "#059669",
+    "plot3d_z_axis": "#0284C7",
+    "plot3d_axis_text": "#FFFFFF",
+    "plot3d_grid_major": "#B0B0B0",
+    "plot3d_grid_minor": "#CECECE",
+    "plot3d_background_inner": "#ECECEC",
+    "plot3d_background_outer": "#DADADA",
+
+    "plot_cursor_a": "#2C2C2E",
+    "plot_cursor_b": "#B91C1C",
+
+    "widget_colors": [
+      "#007AFF",
+      "#B45309",
+      "#059669",
+      "#7C3AED",
+      "#DC2626",
+      "#0F766E",
+      "#DB2777",
+      "#4338CA",
+      "#0891B2",
+      "#EA580C",
+      "#C026D3",
+      "#1D4ED8",
+      "#65A30D",
+      "#BE185D",
+      "#0369A1",
+      "#A16207",
+      "#047857",
+      "#6D28D9",
+      "#B91C1C",
+      "#475569"
+    ],
+
+    "device_colors": [
+      { "top": "#E2EAF7", "bottom": "#D8E0ED" },
+      { "top": "#ECE7F4", "bottom": "#E2DDEA" },
+      { "top": "#DAEDF1", "bottom": "#D0E3E7" },
+      { "top": "#F5E5ED", "bottom": "#EBDBE3" },
+      { "top": "#DDEDE6", "bottom": "#D3E3DC" },
+      { "top": "#E7E9F6", "bottom": "#DDDFEC" },
+      { "top": "#F9E5E5", "bottom": "#EEDBDB" },
+      { "top": "#DCECF5", "bottom": "#D2E2EB" },
+      { "top": "#F4E7DD", "bottom": "#EADED3" },
+      { "top": "#E8EBDE", "bottom": "#DEE1D4" }
+    ]
+  },
+  "materials": {
+    "panel": {
+      "recipe": "brushed-metal",
+      "color": "#F7F7F7",
+      "grain": 0,
+      "bevel": false,
+      "shade": 0
+    },
+    "frame": {
+      "recipe": "gradient",
+      "top": "#E7E7E7",
+      "bottom": "#DEDEDE"
+    },
+    "strip": {
+      "recipe": "gradient",
+      "top": "#FCFCFC",
+      "bottom": "#E5E5E5"
+    },
+    "well": {
+      "recipe": "glass",
+      "top": "#0E0E10",
+      "bottom": "#1C1C1E"
+    },
+    "header": {
+      "recipe": "brushed-metal",
+      "color": "#EEEEEE",
+      "grain": 0,
+      "bevel": false,
+      "shade": 0.35
+    }
+  },
+  "surfaces": {
+    "dashboard": "frame",
+    "widget": "panel",
+    "toolbar": "strip",
+    "taskbar": "strip",
+    "display": "well",
+    "widget-header": "header"
+  },
+  "styles": {
+    "tab": {
+      "indicator": "#007AFF"
+    },
+    "instrument": {
+      "face": "#E4E4E4",
+      "band-opacity": 0.5,
+      "marker": "level"
+    },
+    "caption": {
+      "active-lift": 1.07
+    }
+  },
+  "widgets": {
+    "led": "lamp",
+    "output": "hardware"
+  }
+}

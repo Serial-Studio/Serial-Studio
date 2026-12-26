@@ -13,7 +13,7 @@ Changes apply as you make them, so **Apply** and **Close** both just close the d
 
 ## Reset
 
-**Reset**, at the bottom left of the dialog, restores defaults on every tab at once, except the settings listed below. It turns **Enable API Server** and **Allow External API Connections** off, sets **Theme** to Default and **Custom Scale (%)** to 100, and returns **Rendering Backend** to Automatic and **Display Scaling** to Fractional where the platform lets you change them. It leaves these as they are:
+**Reset**, at the bottom left of the dialog, restores defaults on every tab at once, except the settings listed below. It turns **Enable API Server** and **Allow External API Connections** off, sets **Theme** to System and **Custom Scale (%)** to 100, and returns **Rendering Backend** to Automatic and **Display Scaling** to Fractional where the platform lets you change them. It leaves these as they are:
 
 - **Language**, **Icon Pack**, **Widget Toolbar Icons**, and **Workspace Folder**
 - **HDR Output**, **SIMD Instruction Set**, and **API Server Port**
@@ -24,7 +24,7 @@ Changes apply as you make them, so **Apply** and **Close** both just close the d
 | Setting | What it does | Default |
 |---------|--------------|---------|
 | **Language** | Interface language. Disabled while a device is connected. | The system language |
-| **Theme** | Colors and surfaces of the whole interface. **Get Themes…** opens the [extension catalog](Extensions.md) filtered to themes. | Default |
+| **Theme** | Colors and surfaces of the whole interface. **Get Themes…** opens the [extension catalog](Extensions.md) filtered to themes. **System** follows the light or dark setting of the operating system, with the Fluent themes on Windows and the California themes on macOS and Linux. | System |
 | **Icon Pack** | Artwork of the color icons on the toolbar, the Project Editor, the dashboard, and the dialogs. **Follow theme** uses the pack the theme names, or the standard set when it names none. **Office** pins the standard set; a build without it shows **Basic** there instead. | Follow theme |
 | **Widget Toolbar Icons** | Artwork of the small buttons on dashboard widgets, chosen separately from **Icon Pack**. **Follow theme** uses the set the theme names, or the standard set when it names none. Every other entry draws that set's own artwork. | Follow theme |
 | **Custom Window Decorations** | Draws Serial Studio's own window title bars. Not offered on macOS or Windows 11. Takes effect after restart. | On |

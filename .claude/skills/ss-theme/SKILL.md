@@ -39,7 +39,7 @@ source.** Never choose a lightness.
    --map '#OLD=#NEW' ... --out <scratchpad>/draft.json`. Neutrals (chroma under 16) move to hue H
    at their own lightness. `--chroma` goes to the window's side of L* 60, `--ink-chroma` to the
    other side: lettering, and in a light theme the dark toolbar strip and pane captions too
-   (Deep Blue: 15 and 6; Sky Blue: 4 and 22). Every signal colour needs a `--map` entry; the
+   (the withdrawn Deep Blue: 15 and 6; the first Sky Blue: 4 and 22). Every signal colour needs a `--map` entry; the
    script names the ones still missing. Pick each replacement within about 5 L* of the colour it
    replaces. `widget_colors` and `device_colors` are written by hand (rules 6 and 7).
 5. **Write the theme** from the draft: new title, the 21 translations, `code-editor-theme`, icon
@@ -123,4 +123,8 @@ Starliner's ladder (hue 267, chroma 15, website signals), it breaks none, and ke
 deviation: surface chroma 14.8, ratio 2.8, because a theme named for the website has to read as
 blue. It also missed two facts about the source: the website is light (its midnight blue is the
 hero and the navigation, not the page), and it uses the Office icons. Sky Blue, on Millennium
-Light's ladder, is the theme that matches the site; Deep Blue stays as its dark counterpart.
+Light's ladder, was the theme that matched the site. On 2026-12-25 Deep Blue was withdrawn and Sky
+Blue became California Light, tuned by the maintainer by screenshot toward macOS: true greys,
+every surface within 4 L* of the window, near-white strips, navy lettering and the site's accent.
+Its toolbar is lighter than its window, which no other bundled theme does, so its check reports
+orderings that are deliberate. California Dark is its counterpart on Starliner's ladder at chroma 0.

@@ -284,8 +284,9 @@ void TstThemeCatalog::aMissingSavedThemeIsNotOverwritten()
 
 /**
  * @brief With no saved name the stored list index decides: one inside the three themes bundled
- *        back then is kept, one past them moves up by the themes bundled since, and one out of
- *        range opens the default. Each of these is persisted, as it always was.
+ *        back then is kept, one past them moves up by the themes bundled since, and one past
+ *        the list opens the first theme. A negative index means nothing was stored, so a first
+ *        run follows the operating system. Each of these is persisted.
  */
 void TstThemeCatalog::aLegacyIndexStillOpensTheSameTheme()
 {
@@ -316,9 +317,16 @@ void TstThemeCatalog::aLegacyIndexStillOpensTheSameTheme()
   QCOMPARE(tooFar.index, 0);
   QVERIFY(tooFar.persist);
 
-  const auto negative = catalog.startupSelection(QString(), -1);
-  QCOMPARE(negative.index, 0);
-  QVERIFY(negative.persist);
+  const auto firstRun = catalog.startupSelection(QString(), -1);
+  QCOMPARE(catalog.titleAt(firstRun.index), Misc::ThemeCatalog::systemTitle());
+  QVERIFY(firstRun.persist);
+
+  QCOMPARE(catalog.indexOf(QStringLiteral("Default")), -1);
+  const auto classic = QStringLiteral("Classic");
+  QVERIFY(writeTheme(root.path(), QStringLiteral("classic"), minimalTheme(classic)));
+  catalog.reloadUserThemes(root.path());
+  QCOMPARE(catalog.indexOf(QStringLiteral("Default")), catalog.indexOf(classic));
+  QVERIFY(catalog.startupSelection(QStringLiteral("Default"), -1).persist);
 }
 
 QTEST_APPLESS_MAIN(TstThemeCatalog)

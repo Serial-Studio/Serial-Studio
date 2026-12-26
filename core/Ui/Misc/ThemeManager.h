@@ -117,6 +117,7 @@ public:
   [[nodiscard]] const QVector<QPair<QColor, QColor>>& deviceColors() const;
 
   [[nodiscard]] const QStringList& availableThemes() const;
+  [[nodiscard]] int themeIndex(const QString& title) const;
   [[nodiscard]] QColor getColor(const QString& name) const;
   [[nodiscard]] Q_INVOKABLE QColor alarmColorForSeverity(int severity) const;
   [[nodiscard]] Q_INVOKABLE QFont lettering(const QString& role, const QFont& base) const;

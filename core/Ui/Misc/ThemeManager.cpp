@@ -116,7 +116,7 @@ Misc::ThemeManager::ThemeManager()
 
   const auto savedName = m_settings.value("ApplicationThemeName").toString();
   const auto selection =
-    m_catalog.startupSelection(savedName, m_settings.value("ApplicationTheme", 0).toInt());
+    m_catalog.startupSelection(savedName, m_settings.value("ApplicationTheme", -1).toInt());
   if (savedName.isEmpty())
     m_settings.remove("ApplicationTheme");
 
@@ -263,6 +263,15 @@ const QVector<QPair<QColor, QColor>>& Misc::ThemeManager::deviceColors() const
 const QStringList& Misc::ThemeManager::availableThemes() const
 {
   return m_catalog.localizedNames();
+}
+
+/**
+ * @brief Returns the selector position of the theme titled @p title (its English name, or the
+ *        legacy "Default" for Classic), or -1 when there is none.
+ */
+int Misc::ThemeManager::themeIndex(const QString& title) const
+{
+  return m_catalog.indexOf(title);
 }
 
 /**
@@ -433,7 +442,7 @@ void Misc::ThemeManager::setSettingsPersistent(const bool persistent)
 
 /**
  * @brief Applies the system-resolved theme (Light or Dark) without changing the selected theme
- * index.
+ *        index: the Fluent pair on Windows, the California pair on every other platform.
  */
 void Misc::ThemeManager::loadSystemTheme()
 {
@@ -443,13 +452,14 @@ void Misc::ThemeManager::loadSystemTheme()
   qApp->styleHints()->setColorScheme(Qt::ColorScheme::Unknown);
   const auto scheme = qApp->styleHints()->colorScheme();
 
-  QString resolved;
-  if (scheme == Qt::ColorScheme::Dark)
-    resolved = QStringLiteral("Fluent Dark");
-  else if (scheme == Qt::ColorScheme::Light)
-    resolved = QStringLiteral("Fluent Light");
-  else
-    resolved = QStringLiteral("Fluent Light");
+#if defined(Q_OS_WIN)
+  const QString family = QStringLiteral("Fluent");
+#else
+  const QString family = QStringLiteral("California");
+#endif
+
+  const bool dark     = scheme == Qt::ColorScheme::Dark;
+  const auto resolved = family + (dark ? QStringLiteral(" Dark") : QStringLiteral(" Light"));
 
   const auto data = m_catalog.theme(resolved);
 

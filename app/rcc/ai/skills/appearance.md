@@ -8,18 +8,22 @@ per-computer preferences, so they never change a project file.
 
 ## Themes
 
-**Preferences > General > Theme.** The bundled themes are Default, Fluent
-Light, Fluent Dark, Millennium Light, Millennium Dark, Starliner, Sky Blue
-and Deep Blue.
+**Preferences > General > Theme.** The bundled themes are Classic, Fluent
+Light, Fluent Dark, Millennium Light, Millennium Dark, Starliner,
+California Light and California Dark. Classic was called Default before.
+**System**, the choice on a new installation, follows the light or dark
+setting of the operating system: the Fluent themes on Windows, the
+California themes on macOS and Linux.
 **Get Themes…** beside the selector opens the extension catalog filtered
 to themes.
 
 Millennium Light, Millennium Dark and Starliner are material themes: metal
 panel surfaces, with LED Panel indicators drawn as panel lamps. Choose one
-for a control-panel look. Default and the two Fluent themes are flatter
-and quieter. Sky Blue and Deep Blue carry the colours of the Serial Studio
-website, with smooth panels and no metal grain: Sky Blue is light, with a
-navy toolbar and a cyan accent, and Deep Blue is its dark counterpart.
+for a control-panel look. Classic and the two Fluent themes are flatter
+and quieter. California Light and California Dark are neutral themes in
+the style of macOS, with smooth panels, no metal grain and a blue accent.
+California Light is bright throughout, toolbar included, and California
+Dark is its dark counterpart.
 
 ## Icon packs
 
@@ -30,7 +34,7 @@ controls stay the same under every pack.
 
 | Choice            | Look                               | Theme that names it               |
 |-------------------|------------------------------------|-----------------------------------|
-| Office            | Flat colour icons, the standard set | Default, Sky Blue, Deep Blue     |
+| Office            | Flat colour icons, the standard set | Classic, California Light, California Dark |
 | Basic             | Colourful icons drawn for Serial Studio | none                         |
 | Flat Color        | Flat multicolour icons             | none                              |
 | Fluent            | Microsoft Fluent colour icons      | Fluent Light, Fluent Dark         |
@@ -56,7 +60,7 @@ How to recommend one:
 
 **Preferences > General > Widget Toolbar Icons** sets the artwork of the
 small buttons on dashboard widgets on its own, whatever the Icon Pack is.
-**Follow theme** is the default: Default, Sky Blue and Deep Blue use Office,
+**Follow theme** is the default: Classic, California Light and California Dark use Office,
 Fluent Light and Fluent Dark use Outline, Millennium Light and Millennium Dark
 use Deco, and Starliner uses Fine Line. Any other entry uses that set's artwork. Builds without the
 licensed art use Basic as the standard set, and in place of a set they lack.

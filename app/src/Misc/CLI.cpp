@@ -1311,7 +1311,8 @@ void CLI::applyThemeOverride()
 
   static auto& tm           = Misc::ThemeManager::instance();
   const QStringList& themes = tm.availableThemes();
-  const int idx             = themes.indexOf(name);
+  const int byTitle         = tm.themeIndex(name);
+  const int idx             = byTitle >= 0 ? byTitle : static_cast<int>(themes.indexOf(name));
   if (idx < 0) {
     qWarning().noquote() << "[CLI] Unknown --theme value:" << name
                          << "-- available themes:" << themes;
