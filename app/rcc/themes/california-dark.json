@@ -238,9 +238,6 @@
     "widget-header": "header"
   },
   "styles": {
-    "tab": {
-      "indicator": "#409CFF"
-    },
     "instrument": {
       "face": "#252525",
       "band-opacity": 0.5,
