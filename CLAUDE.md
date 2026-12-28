@@ -102,7 +102,7 @@ Full text: [doc/claude/delegation.md](doc/claude/delegation.md).
 
 ## Scripts
 
-All scripts in `scripts/` are CWD-independent and write LF endings; run from anywhere. The
+All scripts in `scripts/` are CWD-independent and write LF endings. The
 per-script table lives in [doc/claude/scripts.md](doc/claude/scripts.md). What binds you:
 a commit you issue is linted by the Claude hooks (`code-verify.py --check` and the pinned
 clang-format over its files), so it needs no pre-run; **run `sanitize-commit.py`** (sanitize
@@ -120,7 +120,7 @@ mechanics live in [doc/claude/scripts.md](doc/claude/scripts.md).
 
 ## Tests
 
-Python/pytest suite under `tests/`. The full catalog and these rules in full live in
+Python/pytest suite under `tests/`. The full catalog and these rules live in
 [tests/README.md](tests/README.md); read it before writing a test. What binds you:
 
 - **You don't build or launch the app, but you may drive a running one**, once the user has it
@@ -140,7 +140,7 @@ pytest tests/ -m "not destructive" -v     # skip server-crashing tests
 ## Project Overview
 
 Serial Studio: cross-platform telemetry dashboard, Qt 6.11.2 + C++20, 15+ visualization
-widgets, 5 output (control) widgets, 256 kHz+ data rate (CI-gated; see below). Frame parsers in
+widgets, 5 output (control) widgets, 256 kHz+ data rate (CI-gated). Frame parsers in
 JavaScript, Lua, or Built-In ("Native" in all internal identifiers; only user-facing strings and
 docs say Built-In). Other user-facing names differ from identifiers that stay as they are:
 Historian (`Sessions::`), Variables (`registers`), Computed Dataset (`virtual_`), Canvas Widget
@@ -265,8 +265,8 @@ breaks silently in each one: [doc/claude/subsystem-contracts.md](doc/claude/subs
 | A dataset property or any API-surface generator (specs 0036, 0037) | [project.md](doc/claude/architecture/project.md) "Dataset Property Registry", `project.md` "Generated API Surfaces" |
 | A toolbar button, palette entry, context menu, shortcut, or fixed icon (specs 0028/0063) | [commands-icons.md](doc/claude/architecture/commands-icons.md) "Icons", `commands-icons.md` "Commands" |
 | Installable widgets, `UI::WidgetExtensions` (spec 0038) | [dashboard.md](doc/claude/architecture/dashboard.md) "Widget Extensions" |
-| Joystick control: `UI::Joysticks`, `JoystickRouter`, `Widgets::Output::ControlRegistry`, a control's `joystick` binding, `lib/QJoysticks` (spec 0140) | [dashboard.md](doc/claude/architecture/dashboard.md) "Joystick Control" |
-| Alarm bands: `UI::AlarmMonitor` trackers, the annunciator's band points, the Project Editor's Alarm Bands buttons, the `suppressAlarms` or `alarmsWhileVisible` option (specs 0093/0105) | [dashboard.md](doc/claude/architecture/dashboard.md) "Alarm Bands" |
+| Joystick control: `UI::Joysticks`, `JoystickRouter`, `joystick` bindings, `lib/QJoysticks` (spec 0140) | [dashboard.md](doc/claude/architecture/dashboard.md) "Joystick Control" |
+| Alarm bands: `UI::AlarmMonitor`, the annunciator's band points, the Alarm Bands buttons, `suppressAlarms`/`alarmsWhileVisible` (specs 0093/0105) | [dashboard.md](doc/claude/architecture/dashboard.md) "Alarm Bands" |
 | `core/Ui/Console/Annotations.*`, `ConsoleAnnotations.qml` (spec 0059) | [dashboard.md](doc/claude/architecture/dashboard.md) "Frame annotation layer" |
 | `core/Api/API/Mirror/`, `streamAvailable()` (spec 0040) | [mirror.md](doc/claude/architecture/mirror.md) "Wire protocol" |
 | Chrome motion: a popup, menu, dialog or button animation in `app/qml` | [PopupEnter.qml](app/qml/Widgets/PopupEnter.qml), [PopupExit.qml](app/qml/Widgets/PopupExit.qml) |
