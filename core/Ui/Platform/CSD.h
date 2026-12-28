@@ -78,12 +78,14 @@ public:
   [[nodiscard]] qreal contentLeft() const;
   [[nodiscard]] qreal contentRight() const;
   [[nodiscard]] qreal leadingInset() const;
+  [[nodiscard]] QRectF maximizeButtonRect() const;
 
 public slots:
   void setTitle(const QString& title);
   void setWindowActive(bool active);
   void setLeadingInset(qreal inset);
   void setBackgroundColor(const QColor& color);
+  void setNativeMaximizeState(bool hovered, bool pressed);
 
 protected:
   void mouseUngrabEvent() override;
@@ -133,6 +135,8 @@ private:
   QPixmap m_icon;
   bool m_dragging;
   bool m_windowActive;
+  bool m_nativeMaxHovered;
+  bool m_nativeMaxPressed;
   qreal m_leadingInset;
   Button m_hoveredButton;
   Button m_pressedButton;

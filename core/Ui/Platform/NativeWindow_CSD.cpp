@@ -70,16 +70,23 @@ static bool isWindows11()
 #if defined(Q_OS_WIN)
 
 /**
- * @brief Answers WM_NCCALCSIZE for tracked CSD windows with the full window rect (inset by the
- *        system frame when maximized), so the restored WS_THICKFRAME never draws a native frame
- *        while DWM keeps rendering the drop shadow.
+ * @brief Native message filter of the tracked CSD windows. It answers WM_NCCALCSIZE with the full
+ *        window rect (inset by the system frame when maximized), so the restored WS_THICKFRAME
+ *        never draws a native frame while DWM keeps rendering the drop shadow. On Windows 11 it
+ *        also reports the title bar's maximize button as HTMAXBUTTON, which is what makes the
+ *        system offer Snap Layouts, and then serves that button's mouse traffic itself.
  */
 class CsdNativeShadowFilter : public QAbstractNativeEventFilter {
 public:
   /**
-   * @brief Filters Windows messages for the tracked windows; consumes only WM_NCCALCSIZE.
-   *        Matching resolves each window's live handle, so a destroyed or recreated platform
-   *        window can never be confused with a recycled HWND value.
+   * @brief Starts with no maximize press in flight.
+   */
+  CsdNativeShadowFilter() : m_maximizePressed(false) {}
+
+  /**
+   * @brief Filters Windows messages for the tracked windows. Matching resolves each window's
+   *        live handle, so a destroyed or recreated platform window can never be confused with
+   *        a recycled HWND value.
    */
   bool nativeEventFilter(const QByteArray& eventType, void* message, qintptr* result) override
   {
@@ -90,31 +97,161 @@ public:
       return false;
 
     auto* msg = static_cast<MSG*>(message);
-    if (msg->message != WM_NCCALCSIZE || msg->wParam != TRUE)
+    if (!handles(msg->message))
       return false;
 
-    bool tracked = false;
-    for (auto it = s_shadowWindows.cbegin(); it != s_shadowWindows.cend() && !tracked; ++it)
-      tracked = ((*it)->handle() != nullptr && reinterpret_cast<HWND>((*it)->winId()) == msg->hwnd);
-
-    if (!tracked)
+    QWindow* window = trackedWindow(msg->hwnd);
+    if (!window)
       return false;
 
-    if (IsZoomed(msg->hwnd)) {
-      const UINT dpi          = GetDpiForWindow(msg->hwnd);
-      const int pad           = GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi);
-      const int fx            = GetSystemMetricsForDpi(SM_CXSIZEFRAME, dpi) + pad;
-      const int fy            = GetSystemMetricsForDpi(SM_CYSIZEFRAME, dpi) + pad;
-      auto* params            = reinterpret_cast<NCCALCSIZE_PARAMS*>(msg->lParam);
-      params->rgrc[0].left   += fx;
-      params->rgrc[0].top    += fy;
-      params->rgrc[0].right  -= fx;
-      params->rgrc[0].bottom -= fy;
-    }
+    if (msg->message != WM_NCCALCSIZE)
+      return isWindows11() && filterMaximizeButton(window, msg, result);
 
+    if (msg->wParam != TRUE)
+      return false;
+
+    insetWhenMaximized(msg);
     *result = 0;
     return true;
   }
+
+private:
+  /**
+   * @brief True for the few messages this filter acts on, so every other one costs one switch.
+   */
+  [[nodiscard]] static bool handles(const UINT message)
+  {
+    switch (message) {
+      case WM_NCCALCSIZE:
+      case WM_NCHITTEST:
+      case WM_NCMOUSEMOVE:
+      case WM_NCMOUSELEAVE:
+      case WM_NCLBUTTONDOWN:
+      case WM_NCLBUTTONDBLCLK:
+      case WM_NCLBUTTONUP:
+        return true;
+      default:
+        return false;
+    }
+  }
+
+  /**
+   * @brief Returns the tracked window that owns @p hwnd, or null.
+   */
+  [[nodiscard]] static QWindow* trackedWindow(const HWND hwnd)
+  {
+    for (auto it = s_shadowWindows.cbegin(); it != s_shadowWindows.cend(); ++it)
+      if ((*it)->handle() != nullptr && reinterpret_cast<HWND>((*it)->winId()) == hwnd)
+        return *it;
+
+    return nullptr;
+  }
+
+  /**
+   * @brief Shrinks the client rect of a maximized window by the system frame it hangs off-screen.
+   */
+  static void insetWhenMaximized(MSG* msg)
+  {
+    SS_ASSERT(msg != nullptr, return);
+
+    if (!IsZoomed(msg->hwnd))
+      return;
+
+    const UINT dpi          = GetDpiForWindow(msg->hwnd);
+    const int pad           = GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi);
+    const int fx            = GetSystemMetricsForDpi(SM_CXSIZEFRAME, dpi) + pad;
+    const int fy            = GetSystemMetricsForDpi(SM_CYSIZEFRAME, dpi) + pad;
+    auto* params            = reinterpret_cast<NCCALCSIZE_PARAMS*>(msg->lParam);
+    params->rgrc[0].left   += fx;
+    params->rgrc[0].top    += fy;
+    params->rgrc[0].right  -= fx;
+    params->rgrc[0].bottom -= fy;
+  }
+
+  /**
+   * @brief True when the screen position a hit test carries lies on @p bar's maximize button.
+   */
+  [[nodiscard]] static bool overMaximizeButton(const QWindow* window,
+                                               const CSD::Titlebar* bar,
+                                               const MSG* msg)
+  {
+    POINT point{static_cast<short>(LOWORD(msg->lParam)), static_cast<short>(HIWORD(msg->lParam))};
+    if (!ScreenToClient(msg->hwnd, &point))
+      return false;
+
+    const qreal dpr = window->devicePixelRatio();
+    if (dpr <= 0)
+      return false;
+
+    return bar->maximizeButtonRect().contains(QPointF(point.x / dpr, point.y / dpr));
+  }
+
+  /**
+   * @brief Serves the maximize button as a native one: the hit test, then hover, press and
+   *        click, which Windows routes as non-client messages the QML item never sees.
+   */
+  [[nodiscard]] bool filterMaximizeButton(QWindow* window, MSG* msg, qintptr* result)
+  {
+    auto* decorator = s_decorators.value(window, nullptr);
+    auto* bar       = decorator ? decorator->titleBar() : nullptr;
+    if (!bar)
+      return false;
+
+    if (msg->message == WM_NCHITTEST) {
+      if (overMaximizeButton(window, bar, msg)) {
+        *result = HTMAXBUTTON;
+        return true;
+      }
+
+      m_maximizePressed = false;
+      bar->setNativeMaximizeState(false, false);
+      return false;
+    }
+
+    if (msg->message == WM_NCMOUSELEAVE) {
+      m_maximizePressed = false;
+      bar->setNativeMaximizeState(false, false);
+      return false;
+    }
+
+    if (msg->wParam != HTMAXBUTTON)
+      return false;
+
+    serveMaximizeMouse(bar, msg);
+    *result = 0;
+    return true;
+  }
+
+  /**
+   * @brief Applies one non-client mouse message that landed on the maximize button.
+   */
+  void serveMaximizeMouse(CSD::Titlebar* bar, const MSG* msg)
+  {
+    SS_ASSERT(bar != nullptr, return);
+    SS_ASSERT(msg != nullptr, return);
+
+    if (msg->message == WM_NCMOUSEMOVE) {
+      TRACKMOUSEEVENT track{sizeof(TRACKMOUSEEVENT), TME_LEAVE | TME_NONCLIENT, msg->hwnd, 0};
+      (void)TrackMouseEvent(&track);
+      bar->setNativeMaximizeState(true, m_maximizePressed);
+      return;
+    }
+
+    if (msg->message != WM_NCLBUTTONUP) {
+      m_maximizePressed = true;
+      bar->setNativeMaximizeState(true, true);
+      return;
+    }
+
+    const bool clicked = m_maximizePressed;
+    m_maximizePressed  = false;
+    bar->setNativeMaximizeState(true, false);
+    if (clicked)
+      Q_EMIT bar->maximizeClicked();
+  }
+
+private:
+  bool m_maximizePressed;
 };
 
 /**
@@ -179,11 +316,11 @@ NativeWindow::NativeWindow(QObject* parent)
 }
 
 /**
- * @brief Returns true when the custom CSD chrome is the active decoration scheme.
+ * @brief Always true here: Windows (10 and 11) and Linux can all draw the custom CSD chrome.
  */
 bool NativeWindow::csdAvailable() const
 {
-  return !isWindows11();
+  return true;
 }
 
 /**
@@ -279,7 +416,7 @@ int NativeWindow::frameTopInset(QObject* window)
   if (!w)
     return 0;
 
-  if (isWindows11() || !m_csdEnabled)
+  if (!m_csdEnabled)
     return 0;
 
   if (auto* decorator = s_decorators.value(w, nullptr))
@@ -317,7 +454,7 @@ bool NativeWindow::expectsTitlebar(QObject* window)
   if (s_decorators.contains(w))
     return true;
 
-  return !m_windows.contains(w) && !isWindows11() && m_csdEnabled;
+  return !m_windows.contains(w) && m_csdEnabled;
 }
 
 /**
@@ -363,14 +500,12 @@ void NativeWindow::addWindow(QObject* window, const QString& color)
   if (m_windows.contains(w)) {
     m_colors.insert(w, color);
 
-    if (isWindows11())
-      Q_EMIT w->activeChanged();
+    auto* decorator = s_decorators.value(w, nullptr);
+    if (decorator)
+      decorator->setColor(color);
 
-    else {
-      auto* decorator = s_decorators.value(w, nullptr);
-      if (decorator)
-        decorator->setColor(color);
-    }
+    else if (isWindows11())
+      Q_EMIT w->activeChanged();
 
     return;
   }
@@ -378,7 +513,7 @@ void NativeWindow::addWindow(QObject* window, const QString& color)
   m_windows.append(w);
   m_colors.insert(w, color);
 
-  if (isWindows11()) {
+  if (isWindows11() && !m_csdEnabled) {
     connect(w, &QWindow::activeChanged, this, &NativeWindow::onActiveChanged);
     connect(w, &QObject::destroyed, this, [this, w]() {
       auto index = m_windows.indexOf(w);
@@ -439,17 +574,13 @@ void NativeWindow::addWindow(QObject* window, const QString& color)
  */
 void NativeWindow::onThemeChanged()
 {
-  if (isWindows11()) {
-    for (auto* window : std::as_const(m_windows))
-      Q_EMIT window->activeChanged();
-  }
+  for (auto* window : std::as_const(m_windows)) {
+    auto* decorator = s_decorators.value(window, nullptr);
+    if (decorator)
+      decorator->updateTheme();
 
-  else {
-    for (auto* window : std::as_const(m_windows)) {
-      auto* decorator = s_decorators.value(window, nullptr);
-      if (decorator)
-        decorator->updateTheme();
-    }
+    else if (isWindows11())
+      Q_EMIT window->activeChanged();
   }
 }
 
@@ -462,8 +593,8 @@ void NativeWindow::onWindowStateChanged(Qt::WindowState state)
 }
 
 /**
- * @brief Applies the Windows 11 caption color; it ignores focus so the caption stays continuous
- *        with the toolbar.
+ * @brief Applies the Windows 11 caption color to a window that kept the system title bar (CSD
+ *        switched off); it ignores focus so the caption stays continuous with the toolbar.
  */
 void NativeWindow::onActiveChanged()
 {
@@ -472,7 +603,7 @@ void NativeWindow::onActiveChanged()
     return;
 
   auto* window = qobject_cast<QWindow*>(sender());
-  if (!window || !m_windows.contains(window))
+  if (!window || !m_windows.contains(window) || s_decorators.contains(window))
     return;
 
   static auto& themeManager = Misc::ThemeManager::instance();

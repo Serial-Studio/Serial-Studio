@@ -150,6 +150,8 @@ Titlebar::Titlebar(QQuickItem* parent)
   , m_title()
   , m_dragging(false)
   , m_windowActive(true)
+  , m_nativeMaxHovered(false)
+  , m_nativeMaxPressed(false)
   , m_leadingInset(0)
   , m_hoveredButton(Button::None)
   , m_pressedButton(Button::None)
@@ -262,6 +264,15 @@ qreal Titlebar::contentRight() const
 }
 
 /**
+ * @brief Returns the maximize button's area in item coordinates, empty when the window has none.
+ *        Windows 11 hit-tests it as the native maximize button, which is what offers Snap Layouts.
+ */
+QRectF Titlebar::maximizeButtonRect() const
+{
+  return buttonBackgroundRect(Button::Maximize);
+}
+
+/**
  * @brief Returns the width reserved after contentLeft() for hosted content (the menu bar).
  */
 qreal Titlebar::leadingInset() const
@@ -319,6 +330,20 @@ void Titlebar::setWindowActive(bool active)
     m_windowActive = active;
     update();
   }
+}
+
+/**
+ * @brief Shows the maximize button as hovered or pressed on behalf of the native hit test: once
+ *        Windows owns that button, its mouse traffic no longer reaches the item's own handlers.
+ */
+void Titlebar::setNativeMaximizeState(bool hovered, bool pressed)
+{
+  if (m_nativeMaxHovered == hovered && m_nativeMaxPressed == pressed)
+    return;
+
+  m_nativeMaxHovered = hovered;
+  m_nativeMaxPressed = pressed;
+  update();
 }
 
 /**
@@ -570,8 +595,9 @@ QPixmap Titlebar::renderColorizedSvg(const QString& svgPath,
 void Titlebar::drawButton(QPainter* painter, Button button, const QString& svgPath)
 {
   const QRectF iconRect = buttonRect(button);
-  const bool hovered    = (m_hoveredButton == button);
-  const bool pressed    = (m_pressedButton == button);
+  const bool native     = (button == Button::Maximize);
+  const bool hovered    = (m_hoveredButton == button) || (native && m_nativeMaxHovered);
+  const bool pressed    = (m_pressedButton == button) || (native && m_nativeMaxPressed);
 
   drawButtonHoverBackground(painter, button, hovered, pressed);
   const QColor iconColor = buttonIconColor(button, hovered, pressed);

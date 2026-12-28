@@ -100,9 +100,6 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   `controlScript.set`, `project.save`), because "own file" is read at dispatch time; a JS macro
   can also do it across calls, since it survives `project.open`. Closing it means refusing
   project loads to scripts, or pinning "own file" to the project the script came from.
-- [ ] Spec 0141 follow-up: the app's own title bar on Windows 11, so the menu bar can sit inside
-  it as VS Code's does. Needs the maximize-button hit test (`HTMAXBUTTON`) for Snap Layouts and
-  its own spec; until then Windows 11 shows the menus in a strip under the system title bar.
 
 ## Maintainer steps
 

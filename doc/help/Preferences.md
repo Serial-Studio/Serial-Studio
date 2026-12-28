@@ -27,7 +27,7 @@ Changes apply as you make them, so **Apply** and **Close** both just close the d
 | **Theme** | Colors and surfaces of the whole interface. **Get Themes…** opens the [extension catalog](Extensions.md) filtered to themes. **System** follows the light or dark setting of the operating system, with the Fluent themes on Windows and the California themes on macOS and Linux. | System |
 | **Icon Pack** | Artwork of the color icons on the toolbar, the Project Editor, the dashboard, and the dialogs. **Follow theme** uses the pack the theme names, or the standard set when it names none. **Office** pins the standard set; a build without it shows **Basic** there instead. | Follow theme |
 | **Widget Toolbar Icons** | Artwork of the small buttons on dashboard widgets, chosen separately from **Icon Pack**. **Follow theme** uses the set the theme names, or the standard set when it names none. Every other entry draws that set's own artwork. | Follow theme |
-| **Custom Window Decorations** | Draws Serial Studio's own window title bars. Not offered on macOS or Windows 11. Takes effect after restart. | On |
+| **Custom Window Decorations** | Draws Serial Studio's own window title bars. Not offered on macOS. Takes effect after restart. | On |
 | **Workspace Folder** | Where Serial Studio keeps its files. Disabled while a device is connected. | `Documents/Serial Studio` |
 | **Enable API Server** | Lets a script you write, for example in Python, read data from and control Serial Studio over TCP. Leave it off unless you need it. See the [API Reference](API-Reference.md). | Off |
 | **API Server Port** | TCP port of the API server, 1024 to 65535. Needs **Enable API Server** on. | 7777 |
