@@ -392,7 +392,9 @@ def check_menubar(errors: list[str], ids: set[str]) -> None:
             if cid not in ids:
                 fail(errors, f"{MENUBAR}: anyOf references unknown command '{cid}'")
             elif cid not in bound:
-                fail(errors, f"{MENUBAR}: '{cid}' has no binding in a window binding set")
+                fail(
+                    errors, f"{MENUBAR}: '{cid}' has no binding in a window binding set"
+                )
 
 
 def check_menu_includes(errors: list[str], nodes: list, names: set[str]) -> None:

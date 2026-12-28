@@ -25,7 +25,7 @@
 #include <QtTranslation>
 
 // clang-format off
-[[maybe_unused]] static constexpr std::array<const char*, 372> kCommandStrings = {{
+[[maybe_unused]] static constexpr std::array<const char*, 377> kCommandStrings = {{
   QT_TRANSLATE_NOOP("Commands", "3D Plot"),
   QT_TRANSLATE_NOOP("Commands", "AI Assistant"),
   QT_TRANSLATE_NOOP("Commands", "AI Wiki & Chat"),
@@ -236,8 +236,11 @@
   QT_TRANSLATE_NOOP("Commands", "Import Variables"),
   QT_TRANSLATE_NOOP("Commands", "Import this table's variables from CSV"),
   QT_TRANSLATE_NOOP("Commands", "InfluxDB Sink"),
+  QT_TRANSLATE_NOOP("Commands", "Joystick Control"),
+  QT_TRANSLATE_NOOP("Commands", "Joysticks"),
   QT_TRANSLATE_NOOP("Commands", "Knob"),
   QT_TRANSLATE_NOOP("Commands", "LED Panel"),
+  QT_TRANSLATE_NOOP("Commands", "Let joysticks move the output controls they are bound to"),
   QT_TRANSLATE_NOOP("Commands", "License Management"),
   QT_TRANSLATE_NOOP("Commands", "Lock"),
   QT_TRANSLATE_NOOP("Commands", "Lock Project Editor"),
@@ -352,6 +355,7 @@
   QT_TRANSLATE_NOOP("Commands", "Set a password and lock the Project Editor"),
   QT_TRANSLATE_NOOP("Commands", "Set a password to prevent session deletions"),
   QT_TRANSLATE_NOOP("Commands", "Set the value ranges that color this dataset's widget and raise alarms"),
+  QT_TRANSLATE_NOOP("Commands", "Set up joysticks and bind them to output controls"),
   QT_TRANSLATE_NOOP("Commands", "Show"),
   QT_TRANSLATE_NOOP("Commands", "Show All Hidden Groups"),
   QT_TRANSLATE_NOOP("Commands", "Show application info and license details"),
@@ -371,6 +375,7 @@
   QT_TRANSLATE_NOOP("Commands", "Slider"),
   QT_TRANSLATE_NOOP("Commands", "Smooth or clean up this dataset's value with a built-in filter"),
   QT_TRANSLATE_NOOP("Commands", "Start Menu"),
+  QT_TRANSLATE_NOOP("Commands", "Stop Joystick Control"),
   QT_TRANSLATE_NOOP("Commands", "Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds"),
   QT_TRANSLATE_NOOP("Commands", "Stopwatch"),
   QT_TRANSLATE_NOOP("Commands", "Switch to Console Only mode (no parsing)"),
