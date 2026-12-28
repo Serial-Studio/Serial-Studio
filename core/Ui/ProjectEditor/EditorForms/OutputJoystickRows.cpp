@@ -36,12 +36,12 @@ using enum DataModel::ProjectEditor::EditorWidget;
 /**
  * @brief Appends one editable row of the given widget kind.
  */
-static void appendRow(QStandardItemModel* model,
-                      const int widgetType,
-                      const QVariant& value,
-                      const int parameter,
-                      const QString& name,
-                      const QString& description)
+static void appendJoystickRow(QStandardItemModel* model,
+                              const int widgetType,
+                              const QVariant& value,
+                              const int parameter,
+                              const QString& name,
+                              const QString& description)
 {
   SS_ASSERT(model != nullptr, return);
   SS_ASSERT_LOG(!name.isEmpty());
@@ -163,12 +163,12 @@ static void appendAxisRows(QStandardItemModel* model, const DataModel::JoystickB
                  kOutputWidget_JoystickRest,
                  editorTr("Rests At"),
                  editorTr("Where the axis sits when nobody touches it"));
-  appendRow(model,
-            CheckBox,
-            b.invert,
-            kOutputWidget_JoystickInvert,
-            editorTr("Invert"),
-            editorTr("Reverses the direction of the axis"));
+  appendJoystickRow(model,
+                    CheckBox,
+                    b.invert,
+                    kOutputWidget_JoystickInvert,
+                    editorTr("Invert"),
+                    editorTr("Reverses the direction of the axis"));
   appendIntRow(model,
                qRound(b.deadzone * 100.0),
                0,
@@ -178,13 +178,13 @@ static void appendAxisRows(QStandardItemModel* model, const DataModel::JoystickB
                editorTr("Travel around the rest position that is ignored, so a stick that "
                         "does not return exactly to rest sends nothing"));
   if (rate)
-    appendRow(model,
-              FloatField,
-              b.speed,
-              kOutputWidget_JoystickSpeed,
-              editorTr("Speed"),
-              editorTr("How fast the value moves with the stick fully pushed, in units per "
-                       "second"));
+    appendJoystickRow(model,
+                      FloatField,
+                      b.speed,
+                      kOutputWidget_JoystickSpeed,
+                      editorTr("Speed"),
+                      editorTr("How fast the value moves with the stick fully pushed, in units per "
+                               "second"));
 }
 
 /**
@@ -218,13 +218,14 @@ static void appendButtonRows(QStandardItemModel* model, const DataModel::OutputW
                editorTr("Button or hat number, as the Joysticks window shows it when you "
                         "press it"));
   if (takesHold(widget))
-    appendRow(model,
-              CheckBox,
-              b.hold,
-              kOutputWidget_JoystickHold,
-              editorTr("Hold"),
-              editorTr("On while the button is held and off when it is released, instead of "
-                       "switching on each press"));
+    appendJoystickRow(
+      model,
+      CheckBox,
+      b.hold,
+      kOutputWidget_JoystickHold,
+      editorTr("Hold"),
+      editorTr("On while the button is held and off when it is released, instead of "
+               "switching on each press"));
 }
 
 //--------------------------------------------------------------------------------------------------
