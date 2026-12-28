@@ -159,7 +159,7 @@ never enter the project file; promotion uses the one-undo-step
   never `m_currentView`, or the inspector shows a stale form.
 - Dashed links come from `ProjectModel::linksForDiagram()`, a literal-name scan of the scripts
   (`ScriptReferenceScan.h`). The palette, links and inspector switches are `ui:` keys in the
-  diagram collapse map, not project keys of their own.
+  diagram collapse map, not project keys of their own; each is off unless its key is `false`.
 
 ## Multi-Source Architecture
 

@@ -59,17 +59,17 @@ Item {
 
   //
   // Builder chrome (spec 0134). The three switches ride in the collapse map, so they are
-  // remembered with the project like the collapse state itself.
+  // remembered with the project. All three start off: only an explicit false shows one.
   //
   property string localKey: ""
   property string selectedKey: ""
-  readonly property bool linksVisible: root.collapsedKeys["ui:links"] !== true
-  readonly property bool paletteVisible: root.collapsedKeys["ui:palette"] !== true
-  readonly property bool inspectorVisible: root.collapsedKeys["ui:inspector"] !== true
+  readonly property bool linksVisible: root.collapsedKeys["ui:links"] === false
+  readonly property bool paletteVisible: root.collapsedKeys["ui:palette"] === false
+  readonly property bool inspectorVisible: root.collapsedKeys["ui:inspector"] === false
 
   function toggleChrome(name) {
     const next = Object.assign({}, root.collapsedKeys)
-    next["ui:" + name] = next["ui:" + name] !== true
+    next["ui:" + name] = next["ui:" + name] === false
 
     root.collapsedKeys = next
     Cpp_JSON_ProjectModel.setDiagramCollapse(next)

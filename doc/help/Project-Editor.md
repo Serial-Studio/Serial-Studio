@@ -421,7 +421,7 @@ You can interact with the diagram:
 
 ### Building a project in the diagram
 
-The Project Overview has a block palette on its left and an inspector on its right, so you can assemble a whole project without leaving the diagram. Three switches in the bar above it, **Palette**, **Links** and **Inspector**, show or hide each part, and the project file remembers them.
+The Project Overview has a block palette on its left and an inspector on its right, so you can assemble a whole project without leaving the diagram. Three switches in the bar above it, **Palette**, **Links** and **Inspector**, show or hide each part, and the project file remembers them. All three start switched off, so a new project opens with the diagram alone: switch on **Palette** and **Inspector** to build on it.
 
 A typical first project goes like this:
 
