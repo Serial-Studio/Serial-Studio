@@ -32,9 +32,6 @@ Widgets.SmartDialog {
   readonly property int colSpacing: 8
   readonly property int colWSlot: 130
   readonly property int minWidth: 760
-  readonly property int colWInput: 150
-  readonly property int colWStatus: 170
-  readonly property int colWActions: 150
 
   //
   // The control Learn is waiting on, so its row can say so
@@ -55,6 +52,11 @@ Widgets.SmartDialog {
       list.push(qsTr("Joystick %1").arg(i + 1))
 
     return list
+  }
+
+  function isWaiting(binding) {
+    return Cpp_Joysticks.learning && root.learnGroup === binding.groupId
+        && root.learnWidget === binding.widgetId
   }
 
   function inputText(binding) {
@@ -439,7 +441,7 @@ Widgets.SmartDialog {
           width: parent.width - 32
           anchors.centerIn: parent
           wrapMode: Text.WordWrap
-          visible: bindingList.count === 0
+          visible: Cpp_Joysticks.bindings.length === 0
           font: Cpp_Misc_CommonFonts.uiFont
           horizontalAlignment: Text.AlignHCenter
           color: Cpp_ThemeManager.colors["placeholder_text"]
@@ -447,96 +449,131 @@ Widgets.SmartDialog {
                      + "Add an output panel in the Project Editor first.")
         }
 
-        ListView {
+        //
+        // One grid for every control, so each column is as wide as its longest entry and the
+        // names, inputs, statuses and buttons line up from row to row
+        //
+        Flickable {
           id: bindingList
 
           clip: true
-          spacing: 2
           anchors.margins: 8
+          contentWidth: width
           anchors.fill: parent
-          model: Cpp_Joysticks.bindings
+          boundsBehavior: Flickable.StopAtBounds
+          contentHeight: bindingGrid.implicitHeight
 
           ScrollBar.vertical: ScrollBar {
             policy: ScrollBar.AsNeeded
           }
 
-          delegate: RowLayout {
-            id: bindingRow
+          GridLayout {
+            id: bindingGrid
 
-            required property var modelData
-
-            readonly property bool waiting: Cpp_Joysticks.learning
-                && root.learnGroup === bindingRow.modelData.groupId
-                && root.learnWidget === bindingRow.modelData.widgetId
-
-            height: 30
-            spacing: root.colSpacing
+            columns: 5
+            rowSpacing: 2
             width: bindingList.width - 12
+            columnSpacing: root.colSpacing
 
-            Label {
-              elide: Text.ElideRight
-              Layout.fillWidth: true
-              font: Cpp_Misc_CommonFonts.uiFont
-              color: Cpp_ThemeManager.colors["text"]
-              text: bindingRow.modelData.group + " / " + bindingRow.modelData.control
-            }
+            Repeater {
+              model: Cpp_Joysticks.bindings
 
-            Label {
-              elide: Text.ElideRight
-              font: Cpp_Misc_CommonFonts.uiFont
-              Layout.preferredWidth: root.colWInput
-              color: bindingRow.modelData.bound ? Cpp_ThemeManager.colors["text"]
-                                                : Cpp_ThemeManager.colors["placeholder_text"]
-              text: bindingRow.waiting ? qsTr("Move a stick or press a button…")
-                                       : root.inputText(bindingRow.modelData)
-            }
+              delegate: Label {
+                required property int index
+                required property var modelData
 
-            Label {
-              elide: Text.ElideRight
-              font: Cpp_Misc_CommonFonts.uiFont
-              text: bindingRow.modelData.status
-              Layout.preferredWidth: root.colWStatus
-              color: Cpp_ThemeManager.colors["placeholder_text"]
-            }
-
-            RowLayout {
-              spacing: 4
-              Layout.preferredWidth: root.colWActions
-
-              Button {
-                objectName: "joysticks.learn"
+                Layout.row: index
+                Layout.column: 0
                 Layout.fillWidth: true
+                elide: Text.ElideRight
+                font: Cpp_Misc_CommonFonts.uiFont
+                color: Cpp_ThemeManager.colors["text"]
+                text: modelData.group + " / " + modelData.control
+              }
+            }
+
+            Repeater {
+              model: Cpp_Joysticks.bindings
+
+              delegate: Label {
+                required property int index
+                required property var modelData
+
+                Layout.row: index
+                Layout.column: 1
+                Layout.minimumWidth: implicitWidth
+                font: Cpp_Misc_CommonFonts.uiFont
+                color: modelData.bound ? Cpp_ThemeManager.colors["text"]
+                                       : Cpp_ThemeManager.colors["placeholder_text"]
+                text: root.isWaiting(modelData) ? qsTr("Move a stick or press a button…")
+                                                : root.inputText(modelData)
+              }
+            }
+
+            Repeater {
+              model: Cpp_Joysticks.bindings
+
+              delegate: Label {
+                required property int index
+                required property var modelData
+
+                Layout.row: index
+                Layout.column: 2
+                text: modelData.status
+                Layout.minimumWidth: implicitWidth
+                font: Cpp_Misc_CommonFonts.uiFont
+                color: Cpp_ThemeManager.colors["placeholder_text"]
+              }
+            }
+
+            Repeater {
+              model: Cpp_Joysticks.bindings
+
+              delegate: Button {
+                required property int index
+                required property var modelData
+
+                Layout.row: index
+                Layout.column: 3
+                Layout.fillWidth: true
+                objectName: "joysticks.learn"
                 font: Cpp_Misc_CommonFonts.uiFont
                 enabled: deviceList.count > 0 && !app.runtimeMode
-                text: bindingRow.waiting ? qsTr("Cancel") : qsTr("Learn")
+                text: root.isWaiting(modelData) ? qsTr("Cancel") : qsTr("Learn")
                 ToolTip.delay: 700
                 ToolTip.visible: hovered
                 ToolTip.text: qsTr("Bind this control to the next stick you move or "
                                    + "button you press.")
                 onClicked: {
-                  if (bindingRow.waiting) {
+                  if (root.isWaiting(modelData)) {
                     Cpp_Joysticks.cancelLearn()
                     return
                   }
 
-                  root.learnGroup = bindingRow.modelData.groupId
-                  root.learnWidget = bindingRow.modelData.widgetId
+                  root.learnGroup = modelData.groupId
+                  root.learnWidget = modelData.widgetId
                   Cpp_Joysticks.learn(root.learnGroup, root.learnWidget)
                 }
               }
+            }
 
-              Widgets.IconButton {
+            Repeater {
+              model: Cpp_Joysticks.bindings
+
+              delegate: Widgets.IconButton {
+                required property int index
+                required property var modelData
+
                 iconSize: 14
+                Layout.column: 4
+                Layout.row: index
                 ToolTip.delay: 700
                 ToolTip.visible: hovered
                 objectName: "joysticks.unbind"
                 icon.source: "qrc:/icons/buttons/clear.svg"
-                enabled: bindingRow.modelData.bound && !app.runtimeMode
+                enabled: modelData.bound && !app.runtimeMode
                 ToolTip.text: qsTr("Remove this control's joystick binding.")
-                onClicked: {
-                  Cpp_Joysticks.unbind(bindingRow.modelData.groupId,
-                                       bindingRow.modelData.widgetId)
-                }
+                onClicked: Cpp_Joysticks.unbind(modelData.groupId, modelData.widgetId)
               }
             }
           }
