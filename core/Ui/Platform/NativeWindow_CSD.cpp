@@ -84,14 +84,14 @@ public:
   CsdNativeShadowFilter() : m_maximizePressed(false) {}
 
   /**
-   * @brief Filters Windows messages for the tracked windows. Matching resolves each window's
-   *        live handle, so a destroyed or recreated platform window can never be confused with
-   *        a recycled HWND value.
+   * @brief Filters Windows messages for the tracked windows, matched by live handle so a
+   *        recycled HWND never passes for a destroyed window. @p result is null for queued
+   *        messages, the only route by which Qt offers non-client mouse input, so just the
+   *        sent size and hit-test messages require it.
    */
   bool nativeEventFilter(const QByteArray& eventType, void* message, qintptr* result) override
   {
     SS_ASSERT(message != nullptr, return false);
-    SS_ASSERT(result != nullptr, return false);
 
     if (eventType != "windows_generic_MSG")
       return false;
@@ -107,7 +107,7 @@ public:
     if (msg->message != WM_NCCALCSIZE)
       return isWindows11() && filterMaximizeButton(window, msg, result);
 
-    if (msg->wParam != TRUE)
+    if (msg->wParam != TRUE || !result)
       return false;
 
     insetWhenMaximized(msg);
@@ -198,7 +198,7 @@ private:
       return false;
 
     if (msg->message == WM_NCHITTEST) {
-      if (overMaximizeButton(window, bar, msg)) {
+      if (result && overMaximizeButton(window, bar, msg)) {
         *result = HTMAXBUTTON;
         return true;
       }
@@ -218,7 +218,9 @@ private:
       return false;
 
     serveMaximizeMouse(bar, msg);
-    *result = 0;
+    if (result)
+      *result = 0;
+
     return true;
   }
 
