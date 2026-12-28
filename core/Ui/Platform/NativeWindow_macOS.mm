@@ -262,6 +262,15 @@ QObject *NativeWindow::titlebarItem(QObject *window)
 }
 
 /**
+ * @brief Always false on macOS, for the same reason titlebarItem() is null.
+ */
+bool NativeWindow::expectsTitlebar(QObject *window)
+{
+  Q_UNUSED(window)
+  return false;
+}
+
+/**
  * @brief No-op on macOS; the titlebar height is reported via titlebarHeight().
  */
 int NativeWindow::frameTopInset(QObject *window)

@@ -119,7 +119,6 @@ private:
   }
 
   void drawButton(QPainter* painter, Button button, const QString& svgPath);
-  void drawTitleBesideContent(QPainter* painter, QRectF rect) const;
 
   [[nodiscard]] QColor buttonIconColor(Button button, bool hovered, bool pressed) const;
   void drawButtonHoverBackground(QPainter* painter, Button button, bool hovered, bool pressed);

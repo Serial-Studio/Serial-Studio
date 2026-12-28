@@ -45,12 +45,19 @@ Item {
   //
   property var titlebar: null
 
+  //
+  // True while the window has, or is about to get, a CSD title bar: the bar then waits for it
+  // instead of taking a strip that the window layout would have to give back.
+  //
+  property bool expectsTitlebar: false
+
   readonly property int stripHeight: 26
   readonly property bool inTitlebar: root.titlebar !== null
   readonly property bool fullScreen: root.window !== null
                                      && root.window.visibility === Window.FullScreen
   readonly property bool shown: Qt.platform.os !== "osx" && !app.runtimeMode
                                 && Cpp_NativeWindow.menuBarVisible && !root.fullScreen
+  readonly property bool asStrip: root.shown && !root.inTitlebar && !root.expectsTitlebar
   readonly property color textColor: root.inTitlebar
                                      ? root.titlebar.foregroundColor
                                      : Cpp_ThemeManager.colors["toolbar_text"]
@@ -84,8 +91,8 @@ Item {
 
   visible: root.shown
   Layout.fillWidth: true
-  Layout.minimumHeight: (root.shown && !root.inTitlebar) ? root.stripHeight : 0
-  Layout.maximumHeight: (root.shown && !root.inTitlebar) ? root.stripHeight : 0
+  Layout.minimumHeight: root.asStrip ? root.stripHeight : 0
+  Layout.maximumHeight: root.asStrip ? root.stripHeight : 0
 
   //
   // Role entries (About, Preferences, Exit) stay reachable in every window state, so they shed
@@ -199,9 +206,10 @@ Item {
   onFitCountChanged: Qt.callLater(root.relayout)
 
   //
-  // Finds the title bar to live in; deferred, since the decoration appears with the window.
+  // Finds the title bar to live in; run again whenever the window's decoration comes or goes.
   //
   function locate() {
+    root.expectsTitlebar = Cpp_NativeWindow.expectsTitlebar(root.window)
     root.titlebar = root.shown ? Cpp_NativeWindow.titlebarItem(root.window) : null
   }
 
@@ -225,6 +233,15 @@ Item {
   }
 
   Connections {
+    target: Cpp_NativeWindow
+
+    function onDecorationChanged(window) {
+      if (window === root.window)
+        root.locate()
+    }
+  }
+
+  Connections {
     target: Cpp_UI_CommandRegistry
 
     function onCommandsChanged() {
@@ -233,8 +250,8 @@ Item {
   }
 
   //
-  // Tells the title bar how much room the menus take, so the window title is drawn clear of
-  // them; restored to zero when the bar hides.
+  // Tells the title bar how much room the menus take; it drops the window title while they are
+  // there. Restored to zero when the bar hides.
   //
   Binding {
     when: root.inTitlebar
@@ -254,7 +271,7 @@ Item {
   //
   Rectangle {
     anchors.fill: parent
-    visible: !root.inTitlebar
+    visible: root.asStrip
     color: Cpp_ThemeManager.colors["toolbar_top"]
   }
 

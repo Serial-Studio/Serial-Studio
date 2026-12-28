@@ -305,6 +305,22 @@ QObject* NativeWindow::titlebarItem(QObject* window)
 }
 
 /**
+ * @brief True when @p window has a CSD title bar or will get one once it is registered, so the
+ *        menu bar can wait for it instead of taking a strip of the window it then gives back.
+ */
+bool NativeWindow::expectsTitlebar(QObject* window)
+{
+  auto* w = qobject_cast<QWindow*>(window);
+  if (!w)
+    return false;
+
+  if (s_decorators.contains(w))
+    return true;
+
+  return !m_windows.contains(w) && !isWindows11() && m_csdEnabled;
+}
+
+/**
  * @brief Removes a window from the management list.
  */
 void NativeWindow::removeWindow(QObject* window)
@@ -331,6 +347,8 @@ void NativeWindow::removeWindow(QObject* window)
     s_decorators.remove(w);
     delete decorator;
   }
+
+  Q_EMIT decorationChanged(w);
 }
 
 /**
@@ -408,6 +426,8 @@ void NativeWindow::addWindow(QObject* window, const QString& color)
       }
     });
   }
+
+  Q_EMIT decorationChanged(w);
 }
 
 //--------------------------------------------------------------------------------------------------

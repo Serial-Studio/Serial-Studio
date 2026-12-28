@@ -49,6 +49,7 @@ signals:
   void quitRequested();
   void csdEnabledChanged();
   void menuBarVisibleChanged();
+  void decorationChanged(QObject* window);
 
 public:
   explicit NativeWindow(QObject* parent = nullptr);
@@ -57,6 +58,7 @@ public:
   [[nodiscard]] Q_INVOKABLE int titlebarHeight(QObject* window);
   [[nodiscard]] Q_INVOKABLE int frameTopInset(QObject* window);
   [[nodiscard]] Q_INVOKABLE QObject* titlebarItem(QObject* window);
+  [[nodiscard]] Q_INVOKABLE bool expectsTitlebar(QObject* window);
 
   [[nodiscard]] bool csdAvailable() const;
   [[nodiscard]] bool csdEnabled() const;

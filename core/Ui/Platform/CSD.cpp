@@ -195,23 +195,13 @@ void Titlebar::paint(QPainter* painter)
     painter->setPen(foregroundColor().darker(130));
 
 #if defined(Q_OS_WIN)
-  rect.setX(contentLeft() + m_leadingInset);
+  rect.setX(contentLeft());
   painter->setFont(m_commonFonts->uiFont());
-  if (m_leadingInset > 0)
-    drawTitleBesideContent(painter, rect);
-
-  else
+  if (m_leadingInset <= 0)
     painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, title());
 #else
   painter->setFont(m_commonFonts->boldUiFont());
-  const qreal titleWidth = painter->fontMetrics().horizontalAdvance(title());
-  const qreal menusRight = contentLeft() + m_leadingInset;
-  if (m_leadingInset > 0 && (rect.width() - titleWidth) * 0.5 < menusRight) {
-    rect.setX(menusRight);
-    drawTitleBesideContent(painter, rect);
-  }
-
-  else
+  if (m_leadingInset <= 0)
     painter->drawText(rect, Qt::AlignCenter, title());
 #endif
 
@@ -269,22 +259,6 @@ qreal Titlebar::contentRight() const
     buttons += shouldShowButton(button) ? 1 : 0;
 
   return qMax<qreal>(contentLeft(), width() - CSD::ButtonWidth * buttons - CSD::IconMargin);
-}
-
-/**
- * @brief Draws the title left-aligned in @p rect, cut at the caption buttons and elided, for
- *        the layouts where hosted content (the menu bar) shares the bar with it.
- */
-void Titlebar::drawTitleBesideContent(QPainter* painter, QRectF rect) const
-{
-  SS_ASSERT(painter != nullptr, return);
-
-  rect.setRight(contentRight());
-  if (rect.width() <= 0)
-    return;
-
-  const auto text = painter->fontMetrics().elidedText(title(), Qt::ElideRight, int(rect.width()));
-  painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, text);
 }
 
 /**
@@ -348,7 +322,8 @@ void Titlebar::setWindowActive(bool active)
 }
 
 /**
- * @brief Reserves width for hosted content, so the title is drawn clear of it.
+ * @brief Reserves width for hosted content (the menu bar); the title is not drawn while any is
+ *        reserved, because beside the menus it can be neither centered nor read as a title.
  */
 void Titlebar::setLeadingInset(qreal inset)
 {
