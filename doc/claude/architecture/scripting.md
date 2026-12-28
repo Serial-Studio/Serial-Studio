@@ -492,7 +492,10 @@ pytest:test_message_box.py::test_a_stop_mid_api_call_is_no_script_error, ctest:t
 only `ICommandExecutor`, used by the parser, transforms, control script and macros) dispatches as
 `CommandOrigin::Script` and opens a `DispatchPolicyScope` over `API::ScriptCommandPolicy`, AFTER
 the trusted `RemoteDispatchScope` (which would otherwise shadow it). Refused, with an error and no
-prompt: extension repository and install/uninstall commands, the licensing mutators, and
+prompt: extension repository and install/uninstall commands, the licensing mutators,
+`ui.automation.click` and `ui.automation.key` (a script that drives the windows does anything a
+person can, and the Macros window's Lua keeps `os.execute` with no launch consent because only a
+person is meant to type there; the four reading commands and `ui.window.showMessageBox` stay), and
 `project.save` to any file but the project's own (checked after the saver's `.ssproj` suffix,
 case exact), through `askPath`, or with no project file (both open a Save dialog per call). Remote
 clients and the AI assistant keep their

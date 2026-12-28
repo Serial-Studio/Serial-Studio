@@ -111,7 +111,10 @@ empty settings key: session-only, never written to disk, refused with `CONSENT_R
 its prompt ("Allow API clients to drive the user interface?") is unanswered, denied on the
 offscreen platform, and granted in memory by `SERIAL_STUDIO_API_AUTO_CONSENT=1` with the other
 two. Consents do not compose: a device-write "yes" never unlocks a click, which
-`tst_server_auth` pins without a prompt. `API::SealedPolicy` denies all six names, because a
+`tst_server_auth` pins without a prompt. A project's own scripts and macros never reach that
+gate, so `API::ScriptCommandPolicy` refuses `click` and `key` for them outright
+(`tst_script_command_policy`): driving the windows reaches the Macros window, whose Lua starts
+programs with no launch consent. `API::SealedPolicy` denies all six names, because a
 sealed deployment's windows show the package content. The assistant tiers
 (`app/rcc/ai/command_safety.json`) put `listWindows` and `listElements` in `safe`, `screenshot`
 and `setReduceMotion` (it persists a preference, so it is no read) in `confirm`, `click` and

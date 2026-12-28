@@ -31,8 +31,10 @@
 namespace API::ScriptCommandPolicy {
 
 /**
- * @brief Commands no project script needs (spec 0120 R10): extension sources and installs, and
- *        licence changes. A loaded project is trusted, so these are refused, never prompted.
+ * @brief Commands no project script needs (spec 0120 R10): extension sources and installs,
+ *        licence changes, and clicks and keys, which reach everything a person can do in the
+ *        windows (the Macros window's Lua starts programs with no launch consent). A loaded
+ *        project is trusted, so these are refused, never prompted.
  */
 inline constexpr QLatin1StringView kRefused[] = {
   QLatin1StringView("extensions.addRepository"),
@@ -44,6 +46,8 @@ inline constexpr QLatin1StringView kRefused[] = {
   QLatin1StringView("licensing.deactivate"),
   QLatin1StringView("licensing.enableTrial"),
   QLatin1StringView("licensing.setLicense"),
+  QLatin1StringView("ui.automation.click"),
+  QLatin1StringView("ui.automation.key"),
 };
 
 /**

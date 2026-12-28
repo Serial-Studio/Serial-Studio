@@ -40,6 +40,7 @@ private slots:
   void everyListedCommandIsRefused_data();
   void everyListedCommandIsRefused();
   void ordinaryCommandsRun();
+  void drivingTheInterfaceIsRefused();
   void savingTheProjectsOwnFileRuns();
   void savingWithoutAPathRuns();
   void savingToAnotherFileIsRefused();
@@ -52,7 +53,7 @@ private slots:
 };
 
 /**
- * @brief The nine extension and licensing commands.
+ * @brief Every listed command: extensions, licensing, and the two that drive the interface.
  */
 void ScriptCommandPolicyTest::everyListedCommandIsRefused_data()
 {
@@ -83,6 +84,21 @@ void ScriptCommandPolicyTest::ordinaryCommandsRun()
   QVERIFY(!Policy::refusal(QStringLiteral("extensions.list"), {}, project).has_value());
   QVERIFY(!Policy::refusal(QStringLiteral("licensing.getStatus"), {}, project).has_value());
   QVERIFY(!Policy::refusal(QStringLiteral("project.open"), {}, project).has_value());
+}
+
+/**
+ * @brief Clicks and keys are named here, not only walked from the list: a script that drives the
+ *        Macros window runs Lua that starts programs with no launch consent. Reading the windows
+ *        stays open.
+ */
+void ScriptCommandPolicyTest::drivingTheInterfaceIsRefused()
+{
+  const QString project = QStringLiteral("/p/a.ssproj");
+  QVERIFY(Policy::refusal(QStringLiteral("ui.automation.click"), {}, project).has_value());
+  QVERIFY(Policy::refusal(QStringLiteral("ui.automation.key"), {}, project).has_value());
+  QVERIFY(!Policy::refusal(QStringLiteral("ui.automation.listElements"), {}, project).has_value());
+  QVERIFY(!Policy::refusal(QStringLiteral("ui.automation.screenshot"), {}, project).has_value());
+  QVERIFY(!Policy::refusal(QStringLiteral("ui.window.showMessageBox"), {}, project).has_value());
 }
 
 /**
