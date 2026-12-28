@@ -52,6 +52,7 @@
           "type": "submenu",
           "name": "export",
           "title": "Export",
+          "icon": "commands/export",
           "items": [
             {
               "type": "command",
@@ -246,6 +247,7 @@
           "type": "submenu",
           "name": "device",
           "title": "Device Type",
+          "icon": "commands/device-setup",
           "items": [
             {
               "type": "command",
@@ -334,6 +336,7 @@
           "type": "submenu",
           "name": "add-group",
           "title": "Add Group",
+          "icon": "editor/add-group",
           "items": [
             {
               "type": "command",
@@ -389,6 +392,7 @@
           "type": "submenu",
           "name": "add-dataset",
           "title": "Add Dataset",
+          "icon": "editor/add-dataset",
           "items": [
             {
               "type": "command",
@@ -420,6 +424,7 @@
           "type": "submenu",
           "name": "add-output",
           "title": "Add Output",
+          "icon": "editor/add-output-panel",
           "items": [
             {
               "type": "command",
@@ -508,6 +513,7 @@
           "type": "submenu",
           "name": "alarms",
           "title": "Alarms",
+          "icon": "commands/alarm-acknowledge",
           "items": [
             {
               "type": "command",
@@ -535,6 +541,7 @@
           "type": "submenu",
           "name": "console",
           "title": "Console",
+          "icon": "commands/console",
           "items": [
             {
               "type": "command",

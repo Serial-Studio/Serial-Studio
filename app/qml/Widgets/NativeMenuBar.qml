@@ -182,7 +182,7 @@ Platform.MenuBar {
       checkable: _item.marks
       role: root.platformRole(_item.node.role)
       shortcut: root.router.sequence(_item.meta)
-      text: root.router.label(_item.node, _item.hit)
+      text: String(root.router.label(_item.node, _item.hit)).replace(/&/g, "&&")
       enabled: _item.behavior !== null && _item.behavior.enabled !== false
                && (_item.relocated || _item.behavior.visible !== false)
 

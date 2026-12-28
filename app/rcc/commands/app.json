@@ -716,6 +716,7 @@
     {
       "id": "edit.cut",
       "title": "Cut",
+      "icon": "code/cut",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+X"
@@ -723,6 +724,7 @@
     {
       "id": "edit.copy",
       "title": "Copy",
+      "icon": "code/copy",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+C"
@@ -730,6 +732,7 @@
     {
       "id": "edit.paste",
       "title": "Paste",
+      "icon": "code/paste",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+V"
@@ -744,6 +747,7 @@
     {
       "id": "window.minimize",
       "title": "Minimize",
+      "icon": "commands/window-minimize",
       "kind": "action",
       "contexts": []
     },

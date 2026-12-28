@@ -100,8 +100,8 @@ Menu {
   }
 
   //
-  // Materializes `nodes` into `menu` in order; separators survive only between two visible
-  // neighbours, so no menu opens with a leading, trailing or doubled divider.
+  // Materializes `nodes` in order. A separator survives only between two visible neighbours,
+  // and goes in at the index its follower started at: the follower is in the menu by then.
   //
   function buildInto(menu, nodes) {
     let built = []
@@ -113,13 +113,14 @@ Menu {
         continue
       }
 
+      const start = menu.count
       const created = root.createNode(menu, node)
       if (created === null)
         continue
 
       if (pendingSeparator) {
         const separator = _separatorComponent.createObject(menu.contentItem)
-        menu.insertItem(menu.count, separator)
+        menu.insertItem(start, separator)
         built.push({ "type": "separator", "obj": separator, "owner": menu })
         pendingSeparator = false
       }
@@ -165,7 +166,7 @@ Menu {
 
     const item = _itemComponent.createObject(menu.contentItem, {
                                                "objectName": node.id,
-                                               "text": label,
+                                               "text": root.literal(label),
                                                "behavior": behavior,
                                                "checkable": node.kind === "toggle",
                                                "checked": checked,
@@ -182,7 +183,7 @@ Menu {
   function createSubMenu(menu, node) {
     const items = node.items !== undefined ? node.items : []
     const sub = _menuComponent.createObject(menu, {
-                                              "title": node.title,
+                                              "title": root.literal(node.title),
                                               "enabled": node.proGated === true
                                                          ? Cpp_CommercialBuild : true,
                                               "icon.source": root.iconFor(node.icon)
@@ -213,6 +214,13 @@ Menu {
 
     return created.map(entry => ({ "type": entry.type, "obj": entry.obj,
                                    "owner": entry.owner !== undefined ? entry.owner : menu }))
+  }
+
+  //
+  // Doubles every ampersand, which a menu would otherwise read as a mnemonic marker and drop.
+  //
+  function literal(text) {
+    return text !== undefined && text !== null ? String(text).replace(/&/g, "&&") : ""
   }
 
   //
