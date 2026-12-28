@@ -33,8 +33,8 @@ namespace API {
 /**
  * @brief The per-project consent to launch programs (spec 0098): one gate for a script's
  *        system.exec and a Process source's start, persisted per project file. A remote change
- *        clears it once per project per session (R13), and a headless operator's command-line
- *        project starts granted for the run. AUTO_CONSENT grants it for good.
+ *        clears it once per project per session (R13), a file a script loaded starts unanswered,
+ *        and an operator's command-line project starts granted. AUTO_CONSENT grants it for good.
  */
 class LaunchConsent : public QObject {
   // clang-format off
@@ -58,7 +58,7 @@ public:
 
 public slots:
   void noteRemoteChange();
-  void bindProject(const QString& projectPath);
+  void bindProject(const QString& projectPath, bool scriptLoaded = false);
   void setOperatorConsentedPath(const QString& projectPath);
 
 private:

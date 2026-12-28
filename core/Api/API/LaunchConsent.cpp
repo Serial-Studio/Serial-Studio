@@ -101,18 +101,24 @@ void API::LaunchConsent::noteRemoteChange()
 }
 
 /**
- * @brief Points the consent at @p projectPath and restores that file's standing answer. After a
- *        remote change this session, that answer is cleared once first, so a remote edit saved
- *        over an already-trusted file cannot inherit its grant. The operator's command-line
- *        project starts granted in memory otherwise.
+ * @brief Points the consent at @p projectPath and restores that file's standing answer, cleared
+ *        once first after a remote change (R13). Another file a script loaded is bound
+ *        session-only, its stored answer neither used nor erased, so one project cannot borrow
+ *        another's grant. The operator's command-line project starts granted in memory otherwise.
  */
-void API::LaunchConsent::bindProject(const QString& projectPath)
+void API::LaunchConsent::bindProject(const QString& projectPath, const bool scriptLoaded)
 {
-  m_projectPath = projectPath;
+  const auto key     = keyFor(projectPath);
+  const bool foreign = scriptLoaded && key != keyFor(m_projectPath);
+  m_projectPath      = projectPath;
   if (m_autoConsent)
     return;
 
-  const auto key = keyFor(projectPath);
+  if (foreign) {
+    m_gate.rebind(QString());
+    return;
+  }
+
   m_gate.rebind(key);
   if (m_tainted) {
     clearOnce(key);

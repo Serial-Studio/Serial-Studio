@@ -83,6 +83,8 @@ private slots:
 
   void remoteChangeClearsOnceThenHolds();
   void saveAsOntoATrustedFileAsksAgain();
+  void aFileAScriptLoadedStartsUnanswered();
+  void aScriptReloadingItsOwnFileKeepsTheGrant();
   void operatorProjectStartsGranted();
   void autoConsentIsNeverCleared();
   void keyFormatIsUnchanged();
@@ -171,6 +173,50 @@ void TstLaunchConsent::saveAsOntoATrustedFileAsksAgain()
   consent.bindProject(trusted);
   QVERIFY(!consent.isGranted());
   QVERIFY(!settings.contains(API::LaunchConsent::keyFor(trusted)));
+}
+
+/**
+ * @brief A trusted file that another project's script loaded starts unanswered, and its stored
+ *        answer is neither used nor erased: the person opening it later still finds it granted.
+ */
+void TstLaunchConsent::aFileAScriptLoadedStartsUnanswered()
+{
+  QSettings settings;
+  const auto first   = QStringLiteral("/projects/a.ssproj");
+  const auto trusted = QStringLiteral("/projects/trusted.ssproj");
+  settings.setValue(API::LaunchConsent::keyFor(trusted), true);
+
+  API::LaunchConsent consent(settings);
+  consent.bindProject(first);
+  consent.bindProject(trusted, true);
+  QVERIFY(!consent.isGranted());
+  QVERIFY(settings.value(API::LaunchConsent::keyFor(trusted)).toBool());
+
+  consent.bindProject(first);
+  consent.bindProject(trusted, true);
+  QVERIFY(!consent.isGranted());
+
+  consent.bindProject(first);
+  consent.bindProject(trusted);
+  QVERIFY(consent.isGranted());
+}
+
+/**
+ * @brief A script that reloads its own project's file is not another project: the grant holds.
+ */
+void TstLaunchConsent::aScriptReloadingItsOwnFileKeepsTheGrant()
+{
+  QSettings settings;
+  const auto path = QStringLiteral("/projects/rig.ssproj");
+  settings.setValue(API::LaunchConsent::keyFor(path), true);
+
+  API::LaunchConsent consent(settings);
+  consent.bindProject(path);
+  QVERIFY(consent.isGranted());
+
+  consent.bindProject(path, true);
+  QVERIFY(consent.isGranted());
+  QVERIFY(settings.value(API::LaunchConsent::keyFor(path)).toBool());
 }
 
 /**

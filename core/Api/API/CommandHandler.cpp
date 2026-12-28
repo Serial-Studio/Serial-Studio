@@ -21,6 +21,8 @@
 
 #include "API/CommandHandler.h"
 
+#include <QScopedValueRollback>
+
 #include "API/CommandRegistry.h"
 #include "API/Handlers/BluetoothLEHandler.h"
 #include "API/Handlers/ControlScriptHandler.h"
@@ -158,6 +160,26 @@ static API::DispatchPolicy scriptDispatchPolicy()
 }
 
 /**
+ * @brief The origin mark of the command processCommand() is running, restored on exit so a
+ *        request served inside a script's call answers for itself; GUI thread only, like the
+ *        dispatch scopes.
+ */
+static bool& scriptOriginMark()
+{
+  static bool active = false;
+  return active;
+}
+
+/**
+ * @brief Whether the command running now came from a project's script, so what it loads is not
+ *        something the person opened (the launch consent asks this when the project file changes).
+ */
+bool API::CommandHandler::scriptOriginActive() noexcept
+{
+  return scriptOriginMark();
+}
+
+/**
  * @brief Process a single command request under the origin's dispatch scope: a remote request
  *        answers to the server's policy for it and every command it nests; a trusted request
  *        shadows any remote scope it runs inside. Both scopes also shadow a caller's dispatch
@@ -167,6 +189,7 @@ API::CommandResponse API::CommandHandler::processCommand(const CommandRequest& r
                                                          const CommandOrigin origin)
 {
   static auto& registry = CommandRegistry::instance();
+  const QScopedValueRollback<bool> mark(scriptOriginMark(), origin == CommandOrigin::Script);
   if (origin != CommandOrigin::Remote) {
     const RemoteDispatchScope trusted((RemoteGate()));
     if (origin != CommandOrigin::Script)

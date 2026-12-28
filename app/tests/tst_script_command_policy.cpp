@@ -50,6 +50,9 @@ private slots:
   void aCaseVariantOfTheOwnFileIsRefused();
   void savingThroughADialogIsRefused();
   void aBareSaveWithNoProjectFileIsRefused();
+  void openingAnotherFileIsRefused();
+  void openingTheProjectsOwnFileRuns();
+  void openingAFileWithNoProjectFileIsRefused();
 };
 
 /**
@@ -208,6 +211,53 @@ void ScriptCommandPolicyTest::savingThroughADialogIsRefused()
 void ScriptCommandPolicyTest::aBareSaveWithNoProjectFileIsRefused()
 {
   QVERIFY(Policy::refusal(QStringLiteral("project.save"), {}, QString()).has_value());
+}
+
+/**
+ * @brief Opening any other file is refused, a dry run included: the opened file's launch consent
+ *        would become the open project's, and the script could then replace its code.
+ */
+void ScriptCommandPolicyTest::openingAnotherFileIsRefused()
+{
+  const QString project = QStringLiteral("/p/a.ssproj");
+  const QJsonObject params{
+    {QStringLiteral("filePath"), QStringLiteral("/p/trusted.ssproj")}
+  };
+  const QJsonObject preview{
+    {QStringLiteral("filePath"), QStringLiteral("/p/trusted.ssproj")},
+    {  QStringLiteral("dryRun"),                                true}
+  };
+  QVERIFY(Policy::refusal(QStringLiteral("project.open"), params, project).has_value());
+  QVERIFY(Policy::refusal(QStringLiteral("project.open"), preview, project).has_value());
+}
+
+/**
+ * @brief A script reopening its own project, by its own path, still works.
+ */
+void ScriptCommandPolicyTest::openingTheProjectsOwnFileRuns()
+{
+  QTemporaryDir dir;
+  QVERIFY(dir.isValid());
+  const auto own = dir.filePath(QStringLiteral("own.ssproj"));
+  QFile file(own);
+  QVERIFY(file.open(QIODevice::WriteOnly));
+  file.close();
+
+  const QJsonObject params{
+    {QStringLiteral("filePath"), own}
+  };
+  QVERIFY(!Policy::refusal(QStringLiteral("project.open"), params, own).has_value());
+}
+
+/**
+ * @brief A project that has no file yet has no file of its own to reopen.
+ */
+void ScriptCommandPolicyTest::openingAFileWithNoProjectFileIsRefused()
+{
+  const QJsonObject params{
+    {QStringLiteral("filePath"), QStringLiteral("/p/trusted.ssproj")}
+  };
+  QVERIFY(Policy::refusal(QStringLiteral("project.open"), params, QString()).has_value());
 }
 
 QTEST_APPLESS_MAIN(ScriptCommandPolicyTest)

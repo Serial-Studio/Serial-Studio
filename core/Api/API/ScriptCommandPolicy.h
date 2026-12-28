@@ -95,9 +95,23 @@ inline constexpr QLatin1StringView kRefused[] = {
 }
 
 /**
- * @brief The refusal a project script gets for @p name, or nothing when it may run. Saving to
- *        another file is refused because a launch consent follows the file: a script writing over
- *        an already-trusted project would inherit its grant. The project's own file still saves.
+ * @brief Whether a project.open with @p params names the open project's own file. A missing path
+ *        is the handler's to refuse, and a project with no file has no file of its own.
+ */
+[[nodiscard]] inline bool opensOwnFile(const QJsonObject& params, const QString& projectPath)
+{
+  const auto target = params.value(QStringLiteral("filePath")).toString();
+  if (target.isEmpty())
+    return true;
+
+  return !projectPath.isEmpty() && samePath(target, projectPath);
+}
+
+/**
+ * @brief The refusal a project script gets for @p name, or nothing when it may run. Opening or
+ *        saving another file is refused because a launch consent follows the file: a script that
+ *        opens an already-trusted project, or writes over it, would inherit its grant. The
+ *        project's own file still opens and saves.
  */
 [[nodiscard]] inline std::optional<QString> refusal(const QString& name,
                                                     const QJsonObject& params,
@@ -106,6 +120,10 @@ inline constexpr QLatin1StringView kRefused[] = {
   for (const auto& refused : kRefused)
     if (name == refused)
       return QStringLiteral("%1 is not available to a project's scripts.").arg(name);
+
+  if (name == QLatin1StringView("project.open") && !opensOwnFile(params, projectPath))
+    return QStringLiteral("project.open of another file is not available to a project's scripts; "
+                          "only the project's own file can be reopened.");
 
   if (name != QLatin1StringView("project.save") || savesOwnFile(params, projectPath))
     return std::nullopt;

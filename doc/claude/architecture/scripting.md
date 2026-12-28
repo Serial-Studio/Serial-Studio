@@ -495,7 +495,9 @@ the trusted `RemoteDispatchScope` (which would otherwise shadow it). Refused, wi
 prompt: extension repository and install/uninstall commands, the licensing mutators,
 `ui.automation.click` and `ui.automation.key` (a script that drives the windows does anything a
 person can, and the Macros window's Lua keeps `os.execute` with no launch consent because only a
-person is meant to type there; the four reading commands and `ui.window.showMessageBox` stay), and
+person is meant to type there; the four reading commands and `ui.window.showMessageBox` stay),
+`project.open` of any file but the project's own (a dry run included; the opened file's launch
+consent would become the open project's, see [io.md](io.md) "Opening a Link"), and
 `project.save` to any file but the project's own (checked after the saver's `.ssproj` suffix,
 case exact), through `askPath`, or with no project file (both open a Save dialog per call). Remote
 clients and the AI assistant keep their

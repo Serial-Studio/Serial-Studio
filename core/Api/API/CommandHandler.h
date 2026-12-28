@@ -57,6 +57,7 @@ private:
 
 public:
   [[nodiscard]] static CommandHandler& instance();
+  [[nodiscard]] static bool scriptOriginActive() noexcept;
 
   [[nodiscard]] QByteArray processMessage(const QByteArray& data,
                                           const CommandOrigin origin = CommandOrigin::Trusted);

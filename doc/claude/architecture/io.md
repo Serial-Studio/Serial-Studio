@@ -150,6 +150,18 @@ namesake of a removed 0034 hook, but a different, much smaller thing (see below)
   the operator named with `--headless` (`Core::Runtime::setOperatorProject`, set in
   `CLI::applyProjectAndAutoConnect`) is granted in memory by `bindProject()` unless the session is
   already tainted. Any other headless start is `Denied`.
+- **A project's script cannot borrow another project's grant.** Two layers, because the consent is
+  keyed on the file path and says nothing about who brought the file in.
+  `API::ScriptCommandPolicy` refuses a script's `project.open` of any file but its own (a
+  `project.batch` of open, `controlScript.setCode` and `io.connect` used to run the caller's code
+  under the opened file's grant). Behind it, `ProcessLauncher::onProjectFileChanged` passes
+  `CommandHandler::scriptOriginActive()` to `bindProject()`: a path change that happens inside a
+  script-origin command binds the gate session-only (empty key), so the stored answer is neither
+  used nor erased and a yes given then is not written under that file's key. The same key (the
+  script's own file, a sealed package) binds as usual. The mark is set by
+  `CommandHandler::processCommand` and only covers a load that completes inside the command: a
+  new command that defers its load past its own dispatch needs its own answer here.
+  Enforced: ctest:tst_script_command_policy, ctest:tst_launch_consent.
 - **Serial pickers show one label, and the label is also the id.** Every serial combo is built
   from `SerialPorts::listPorts()`, whose labels are `portName` plus the device description. The
   CAN backend registry hands that same string to `Entry::create()`, so `SerialCanBackendBase`'s

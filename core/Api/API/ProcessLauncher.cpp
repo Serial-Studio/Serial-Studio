@@ -33,6 +33,7 @@
 #include <QTimer>
 #include <QVariantMap>
 
+#include "API/CommandHandler.h"
 #include "API/HandlerContext.h"
 #include "API/Server.h"
 #include "Core/Runtime.h"
@@ -450,10 +451,10 @@ void API::ProcessLauncher::onConsentGranted()
 }
 
 /**
- * @brief Reaps every helper when the loaded project's file path actually changes, and rebinds
- *        the launch consent to the new file: a yes given to one project never carries to another.
- *        A pending reconnect belonged to the old project and is dropped. The operator project is
- *        applied first, so a command-line project the session had already restored still counts.
+ * @brief Reaps every helper when the project's file path actually changes and rebinds the launch
+ *        consent to the new file: a yes never carries to another project, and a file a script's
+ *        command loaded starts unanswered. A pending reconnect is dropped with the old project.
+ *        The operator project is applied first, so a restored command-line project still counts.
  */
 void API::ProcessLauncher::onProjectFileChanged()
 {
@@ -471,5 +472,5 @@ void API::ProcessLauncher::onProjectFileChanged()
   m_reconnectOnGrant = false;
   killAll();
 
-  m_consent.bindProject(consentTarget(path));
+  m_consent.bindProject(consentTarget(path), CommandHandler::scriptOriginActive());
 }
