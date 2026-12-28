@@ -377,6 +377,7 @@ Widgets.SmartWindow {
         z: 3
         window: root
         model: root.menuModel
+        interactive: root.editorInteractive
       }
 
       //

@@ -51,6 +51,13 @@ Item {
   //
   property bool expectsTitlebar: false
 
+  //
+  // False while the host blurs and locks its content: a bar in the title bar sits above that
+  // overlay, so it leaves; a strip stays in the blurred layout so nothing under it jumps.
+  //
+  property bool interactive: true
+  readonly property bool barShown: root.shown && (root.interactive || !root.inTitlebar)
+
   readonly property int stripHeight: 26
   readonly property bool inTitlebar: root.titlebar !== null
   readonly property bool fullScreen: root.window !== null
@@ -257,7 +264,7 @@ Item {
     when: root.inTitlebar
     target: root.titlebar
     property: "leadingInset"
-    value: root.shown ? _bar.width + 8 : 0
+    value: root.barShown ? _bar.width + 8 : 0
   }
 
   FontMetrics {
@@ -285,8 +292,8 @@ Item {
     padding: 0
     spacing: 0
     x: root.barLeft
-    visible: root.shown && height > 0
     height: parent ? parent.height : 0
+    visible: root.barShown && height > 0
     parent: root.inTitlebar ? root.titlebar : root
 
     background: Item {}
