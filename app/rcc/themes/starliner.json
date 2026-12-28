@@ -52,12 +52,12 @@
     "toolbar_checked_button_border": "#0A0D11",
     "toolbar_checked_button_background": "#12151A",
 
-    "error": "#E8554E",
-    "alarm": "#E8554E",
+    "error": "#FA7265",
+    "alarm": "#F46254",
     "alarm_info": "#4FA3FF",
     "alarm_ok": "#3CC46A",
     "alarm_warning": "#F0A030",
-    "alarm_critical": "#E8554E",
+    "alarm_critical": "#F46254",
     "dashboard_background": "#14171C",
 
     "notebox_text": "#E8ECF1",
@@ -72,10 +72,10 @@
     "light": "#3A424D",
     "window": "#262B33",
     "shadow": "#06080B",
-    "accent": "#1F62D6",
+    "accent": "#006FEB",
     "button": "#343B45",
     "midlight": "#2F353E",
-    "highlight": "#1F62D6",
+    "highlight": "#006FEB",
     "window_text": "#E8ECF1",
     "bright_text": "#FFFFFF",
     "button_text": "#E8ECF1",
@@ -97,7 +97,7 @@
     "widget_button": "#343B45",
     "widget_border": "#4A535F",
     "widget_window": "#262B33",
-    "widget_highlight": "#1F62D6",
+    "widget_highlight": "#006FEB",
     "widget_button_text": "#E8ECF1",
     "widget_highlighted_text": "#FFFFFF",
     "widget_placeholder_text": "#98A3B1",
@@ -125,11 +125,11 @@
 
     "start_menu_text": "#E8ECF1",
     "start_menu_border": "#4A535F",
-    "start_menu_highlight": "#1F62D6",
+    "start_menu_highlight": "#006FEB",
     "start_menu_background": "#1E2329",
     "start_menu_gradient_top": "#12151A",
     "start_menu_version_text": "#FFFFFF",
-    "start_menu_gradient_bottom": "#1F62D6",
+    "start_menu_gradient_bottom": "#006FEB",
     "start_menu_highlighted_text": "#FFFFFF",
     "start_menu_button_gradient_enabled": false,
 
@@ -150,7 +150,7 @@
     "polar_background": "#1A1E24",
     "polar_foreground": "#D6DCE4",
 
-    "plot3d_x_axis": "#E8554E",
+    "plot3d_x_axis": "#F46254",
     "plot3d_y_axis": "#3CC46A",
     "plot3d_z_axis": "#4FA3FF",
     "plot3d_axis_text": "#FFFFFF",
@@ -167,8 +167,8 @@
       "#F0A030",
       "#8FD3FF",
       "#3CC46A",
-      "#E8554E",
-      "#C9A96E",
+      "#F46254",
+      "#C29C82",
       "#A58BFF",
       "#2BC4B8",
       "#2F7BFF",
@@ -189,13 +189,13 @@
       { "top": "#262D38", "bottom": "#1E242D" },
       { "top": "#2A2D36", "bottom": "#21242C" },
       { "top": "#2E2C30", "bottom": "#242227" },
-      { "top": "#262F38", "bottom": "#1E252D" },
+      { "top": "#262E38", "bottom": "#1E252D" },
       { "top": "#2A2B38", "bottom": "#21222D" },
       { "top": "#282E33", "bottom": "#1F2429" },
-      { "top": "#252B3A", "bottom": "#1D222E" },
-      { "top": "#302D34", "bottom": "#26232A" },
+      { "top": "#252C3B", "bottom": "#1D222E" },
+      { "top": "#2F2C34", "bottom": "#26232A" },
       { "top": "#262E36", "bottom": "#1E242B" },
-      { "top": "#2B2A38", "bottom": "#22212D" }
+      { "top": "#2B2B38", "bottom": "#22212D" }
     ]
   },
   "materials": {
@@ -219,7 +219,7 @@
     "well": {
       "recipe": "glass",
       "top": "#030508",
-      "bottom": "#0E1218"
+      "bottom": "#0A0E13"
     },
     "header": {
       "recipe": "brushed-metal",

@@ -43,7 +43,7 @@ DropArea {
       // Invalid file name, show red rectangle
       //
       else
-        dropRectangle.color = Cpp_ThemeManager.colors["error"]
+        dropRectangle.color = Cpp_ThemeManager.colors["alarm"]
 
       //
       // Show drag&drop rectangle

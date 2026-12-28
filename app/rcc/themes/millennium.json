@@ -55,13 +55,13 @@
     "error": "#B3261A",
     "alarm": "#CB2E1E",
     "alarm_info": "#2B6FBE",
-    "alarm_ok": "#23893D",
-    "alarm_warning": "#C17700",
+    "alarm_ok": "#22873C",
+    "alarm_warning": "#BE7400",
     "alarm_critical": "#CB2E1E",
     "dashboard_background": "#C5C9CC",
 
     "notebox_text": "#1A1C1E",
-    "notebox_border": "#B0B4B6",
+    "notebox_border": "#A9ADB1",
     "notebox_background": "#DBE1DC",
 
     "mid": "#CBCCCE",
@@ -85,11 +85,11 @@
     "alternate_base": "#E6E7E8",
     "placeholder_text": "#5F6469",
     "highlighted_text": "#FFFFFF",
-    "switch_highlight": "#35AE55",
+    "switch_highlight": "#2C9848",
 
     "console_text": "#1A1C1E",
     "console_base": "#FAFAFA",
-    "console_border": "#B0B4B6",
+    "console_border": "#A9ADB1",
     "console_highlight": "#BFE3C8",
 
     "widget_text": "#1A1C1E",
@@ -102,12 +102,12 @@
     "widget_highlighted_text": "#FFFFFF",
     "widget_placeholder_text": "#5F6469",
 
-    "window_border": "#B0B4B6",
+    "window_border": "#A9ADB1",
     "window_toolbar_background": "#E3E5E7",
     "window_caption_active_top": "#EFF0F0",
     "window_caption_active_text": "#1A1C1E",
     "window_caption_inactive_top": "#E3E5E7",
-    "window_caption_inactive_text": "#5A6066",
+    "window_caption_inactive_text": "#535960",
     "window_caption_active_bottom": "#E3E5E7",
     "window_caption_inactive_bottom": "#E3E5E7",
 
@@ -116,7 +116,7 @@
     "taskbar_bottom": "#434950",
     "taskbar_border": "#3A3F45",
     "taskbar_separator": "#6C737B",
-    "taskbar_highlight": "#35AE55",
+    "taskbar_highlight": "#43BC62",
     "taskbar_indicator_active": "#FFFFFF",
     "taskbar_indicator_inactive": "#A9B0B8",
     "taskbar_checked_button_top": "#2B2F34",
@@ -141,17 +141,17 @@
     "table_cell_bg": "#F4F5F5",
     "table_fg_header": "#1A1C1E",
     "table_separator": "#D0D2D4",
-    "table_border_header": "#B0B4B6",
+    "table_border_header": "#A9ADB1",
     "table_bg_header_top": "#F6F7F7",
     "table_bg_header_bottom": "#E3E4E5",
-    "table_separator_header": "#B0B4B6",
+    "table_separator_header": "#A9ADB1",
 
     "polar_indicator": "#CB2E1E",
     "polar_background": "#F3F4F5",
     "polar_foreground": "#23272C",
 
     "plot3d_x_axis": "#CB2E1E",
-    "plot3d_y_axis": "#23893D",
+    "plot3d_y_axis": "#22873C",
     "plot3d_z_axis": "#2B6FBE",
     "plot3d_axis_text": "#FFFFFF",
     "plot3d_grid_major": "#9AA1A6",
@@ -167,10 +167,10 @@
       "#2B6FBE",
       "#CB2E1E",
       "#048C8F",
-      "#AA7705",
+      "#AA8006",
       "#6F3E9D",
       "#C64A6A",
-      "#436B17",
+      "#4C6B15",
       "#16558C",
       "#A24019",
       "#016592",
@@ -223,7 +223,7 @@
     },
     "header": {
       "recipe": "brushed-metal",
-      "color": "#DDDFE1",
+      "color": "#E3E5E7",
       "grain": 0.35,
       "bevel": false,
       "shade": 0.35
@@ -239,7 +239,7 @@
   },
   "styles": {
     "tab": {
-      "indicator": "#35AE55"
+      "indicator": "#2C9848"
     },
     "instrument": {
       "face": "#C8CBCE",

@@ -3,7 +3,7 @@
   <!-- General Colors -->
   <style name="Text" foreground="#DFDFE0" background="#1E1E1E"/>
   <style name="Selection" background="#3F638B" foreground="#FFFFFF"/>
-  <style name="LineNumber" foreground="#808080" background="#1E1E1E"/>
+  <style name="LineNumber" foreground="#8C8C8C" background="#1E1E1E"/>
   <style name="CurrentLine" background="#2A2A2A"/>
   <style name="CurrentLineNumber" foreground="#DFDFE0" bold="true"/>
   <style name="Occurrences" background="#3A3A3A"/>
@@ -16,7 +16,7 @@
   <style name="Macro" foreground="#FD8F3F"/>
   <style name="String" foreground="#FC6A5D"/>
   <style name="Number" foreground="#D0BF69"/>
-  <style name="Comment" foreground="#6C7986"/>
+  <style name="Comment" foreground="#7F8C98"/>
   <style name="Label" foreground="#BF8555"/>
   <style name="Operator" foreground="#DFDFE0"/>
   <style name="Punctuation" foreground="#DFDFE0"/>

@@ -3,7 +3,7 @@
   <!-- General Colors -->
   <style name="Text" foreground="#262626" background="#FFFFFF"/>
   <style name="Selection" background="#A4CDFF" foreground="#262626"/>
-  <style name="LineNumber" foreground="#8E8E93" background="#FFFFFF"/>
+  <style name="LineNumber" foreground="#6A6A6F" background="#FFFFFF"/>
   <style name="CurrentLine" background="#E8F2FF"/>
   <style name="CurrentLineNumber" foreground="#262626" bold="true"/>
   <style name="Occurrences" background="#DCDCDC"/>
@@ -24,16 +24,16 @@
 
   <!-- Braces and Matching -->
   <style name="Parentheses" background="#CFE4FF" foreground="#262626"/>
-  <style name="ParenthesesMismatch" background="#DC2626" foreground="#FFFFFF"/>
+  <style name="ParenthesesMismatch" background="#E9152D" foreground="#FFFFFF"/>
 
   <!-- Errors and Warnings -->
-  <style name="Warning" underlineColor="#D97706" underlineStyle="SingleUnderline"/>
-  <style name="Error" underlineColor="#DC2626" underlineStyle="SingleUnderline"/>
+  <style name="Warning" underlineColor="#D57406" underlineStyle="SingleUnderline"/>
+  <style name="Error" underlineColor="#E9152D" underlineStyle="SingleUnderline"/>
   <style name="DisabledCode" foreground="#8E8E93"/>
 
   <!-- Diff Highlighting -->
   <style name="AddedLine" foreground="#047857"/>
-  <style name="RemovedLine" foreground="#DC2626"/>
+  <style name="RemovedLine" foreground="#E9152D"/>
   <style name="DiffContextLine" background="#E4E4E4"/>
   <style name="DiffSourceLine" background="#FDE68A"/>
   <style name="DiffDestLine" background="#A7F3D0"/>

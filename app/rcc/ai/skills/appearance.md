@@ -61,7 +61,7 @@ How to recommend one:
 **Preferences > General > Widget Toolbar Icons** sets the artwork of the
 small buttons on dashboard widgets on its own, whatever the Icon Pack is.
 **Follow theme** is the default: Classic, California Light and California Dark use Office,
-Fluent Light and Fluent Dark use Outline, Millennium Light and Millennium Dark
+Fluent Light and Fluent Dark use Fluent, Millennium Light and Millennium Dark
 use Deco, and Starliner uses Fine Line. Any other entry uses that set's artwork. Builds without the
 licensed art use Basic as the standard set, and in place of a set they lack.
 

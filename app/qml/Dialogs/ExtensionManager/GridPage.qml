@@ -270,7 +270,7 @@ Item {
                 height: installedLabel.implicitHeight + 4
                 radius: 3
                 color: modelData.updateAvailable
-                       ? Cpp_ThemeManager.colors["error"]
+                       ? Cpp_ThemeManager.colors["alarm"]
                        : Cpp_ThemeManager.colors["accent"]
 
                 Label {

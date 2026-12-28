@@ -52,7 +52,7 @@
     "toolbar_checked_button_border": "#0D0D0D",
     "toolbar_checked_button_background": "#151515",
 
-    "error": "#FF453A",
+    "error": "#FF6961",
     "alarm": "#FF453A",
     "alarm_info": "#409CFF",
     "alarm_ok": "#30D158",
@@ -168,7 +168,7 @@
       "#64D2FF",
       "#30D158",
       "#FF453A",
-      "#F5CC2E",
+      "#FFD60A",
       "#BF7AF2",
       "#63E6E2",
       "#5E8CFF",

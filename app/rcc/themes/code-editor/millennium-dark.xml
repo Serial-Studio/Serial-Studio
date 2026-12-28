@@ -2,7 +2,7 @@
 <style-scheme version="1.0" name="Serial Studio Millennium Dark">
   <!-- General Colors -->
   <style name="Text" foreground="#E6E8EA" background="#15181B"/>
-  <style name="Selection" background="#2E5A3B" foreground="#F2F4F5"/>
+  <style name="Selection" background="#244F31" foreground="#F2F4F5"/>
   <style name="LineNumber" foreground="#8A9199" background="#1C2024"/>
   <style name="CurrentLine" background="#1F2327"/>
   <style name="CurrentLineNumber" foreground="#35AE55" bold="true"/>
@@ -23,7 +23,7 @@
   <style name="Preprocessor" foreground="#C586C0"/>
 
   <!-- Braces and Matching -->
-  <style name="Parentheses" background="#2E5A3B" foreground="#F2F4F5"/>
+  <style name="Parentheses" background="#244F31" foreground="#F2F4F5"/>
   <style name="ParenthesesMismatch" background="#CB2E1E" foreground="#FFFFFF"/>
 
   <!-- Errors and Warnings -->

@@ -16,7 +16,7 @@
   <style name="Macro" foreground="#B0A4E8"/>
   <style name="String" foreground="#E8A07A"/>
   <style name="Number" foreground="#9FD6B3"/>
-  <style name="Comment" foreground="#6E7F94" italic="true"/>
+  <style name="Comment" foreground="#74859A" italic="true"/>
   <style name="Label" foreground="#B0A4E8"/>
   <style name="Operator" foreground="#C9D2DC"/>
   <style name="Punctuation" foreground="#AAB4C0"/>
