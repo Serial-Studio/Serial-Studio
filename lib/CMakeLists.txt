@@ -176,6 +176,9 @@ endif()
 #   - Creates ZLIB::ZLIB alias for both system and FetchContent builds
 #   - Allows uniform linking: target_link_libraries(target ZLIB::ZLIB)
 #
+# GIT_TAG is the commit of tag v1.3.2:
+#   A tag is mutable; the commit it named when this pin was written is not.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(USE_SYSTEM_ZLIB)
@@ -193,8 +196,7 @@ else()
   FetchContent_Declare(
     zlib
     GIT_REPOSITORY https://github.com/madler/zlib.git
-    # A tag is mutable; the commit it named when this pin was written is not.
-    GIT_TAG        da607da739fa6047df13e66a2af6b8bec7c2a498 # v1.3.2
+    GIT_TAG        da607da739fa6047df13e66a2af6b8bec7c2a498
     GIT_PROGRESS   FALSE
   )
 
@@ -271,6 +273,9 @@ endif()
 #   - Handles EXPAT::EXPAT → expat::expat alias for system packages
 #   - Allows uniform linking: target_link_libraries(target expat::expat)
 #
+# GIT_TAG is the commit of tag R_2_8_3:
+#   A tag is mutable; the commit it named when this pin was written is not.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(USE_SYSTEM_EXPAT)
@@ -292,8 +297,7 @@ else()
   FetchContent_Declare(
     expat
     GIT_REPOSITORY https://github.com/libexpat/libexpat.git
-    # A tag is mutable; the commit it named when this pin was written is not.
-    GIT_TAG        92810461043fce37e70079b37ab1f04490a8f039 # R_2_8_3
+    GIT_TAG        92810461043fce37e70079b37ab1f04490a8f039
     GIT_PROGRESS   FALSE
     SOURCE_SUBDIR  expat
   )
@@ -399,6 +403,11 @@ add_subdirectory(mdflib)
 # configure. Building the targets does NOT put them in the application -- target_link_open62541()
 # stays a no-op outside BUILD_COMMERCIAL, so the GPL binary is unchanged.
 #
+# everest and p256m:
+#   everest and p256m are separate targets under mbedtls/3rdparty, so the three library targets
+#   alone left them on the app's warning set and their -Wundef reports (MBEDTLS_GCC_VERSION unset
+#   outside GCC) were the only third-party noise left in a clean build.
+#
 if(SS_ENABLE_OPCUA AND (BUILD_COMMERCIAL OR SS_BUILD_TESTS))
   set(ENABLE_TESTING             OFF CACHE BOOL "" FORCE)
   set(ENABLE_PROGRAMS            OFF CACHE BOOL "" FORCE)
@@ -410,11 +419,6 @@ if(SS_ENABLE_OPCUA AND (BUILD_COMMERCIAL OR SS_BUILD_TESTS))
   add_subdirectory(mbedtls)
   add_subdirectory(open62541)
 
-  #
-  # everest and p256m are separate targets under mbedtls/3rdparty, so the three library targets
-  # alone left them on the app's warning set and their -Wundef reports (MBEDTLS_GCC_VERSION unset
-  # outside GCC) were the only third-party noise left in a clean build.
-  #
   foreach(_ss_mbed_target
           mbedtls mbedx509 mbedcrypto
           ${MBEDTLS_TARGET_PREFIX}everest ${MBEDTLS_TARGET_PREFIX}p256m)
@@ -486,6 +490,9 @@ endif()
 # library cold. -fno-sanitize=cfi: libusb calls back into the executable through function pointers,
 # and CFI without cross-DSO support traps on a call target outside its own DSO.
 #
+# GIT_TAG is the commit of tag v1.0.30-0:
+#   A tag is mutable; the commit it named when this pin was written is not.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(BUILD_COMMERCIAL)
@@ -500,8 +507,7 @@ if(BUILD_COMMERCIAL)
   FetchContent_Declare(
     libusb_cmake
     GIT_REPOSITORY https://github.com/libusb/libusb-cmake.git
-    # A tag is mutable; the commit it named when this pin was written is not.
-    GIT_TAG        c8477c10ac2ac6b1718d4d498e102b9f18b776f5 # v1.0.30-0
+    GIT_TAG        c8477c10ac2ac6b1718d4d498e102b9f18b776f5
     GIT_PROGRESS   FALSE
   )
 
@@ -580,6 +586,23 @@ endfunction()
 #   Linux   : <exe dir>/canbus; scripts/ci/linux-create-appdir.sh copies it into the AppDir
 # SS_HAVE_CANSUB_PLUGIN tells the self-test (app/src/SelfTest) that a load check is owed.
 #
+# Build directory name (csub):
+#   Keep this name short. Mbed TLS nests about 150 characters below it, and link.exe fails with
+#   LNK1181 on an object path over MAX_PATH (260) even though cl.exe could write the object.
+#
+# Warning flags:
+#   Vendored code builds silent, like the rest of lib/. Upstream asks for -Wall, which clang-cl
+#   reads as -Weverything. The _INIT form keeps the platform's own default flags (/EHsc).
+#
+# Run paths:
+#   The host process has Qt loaded before it opens the plugin, so the module needs no path to the
+#   build machine's Qt; an absolute one would ship in the package (the issue #392 class). On macOS
+#   the one rpath it keeps is the bundle's own Frameworks directory.
+#
+# Licence notices on macOS:
+#   A non-code file inside Contents/PlugIns breaks codesign, so the notices never sit beside the
+#   module on macOS.
+#
 #---------------------------------------------------------------------------------------------------
 
 option(SS_ENABLE_CANSUB "Build and bundle the CSS Electronics CANsub CAN bus plugin (Pro)" ON)
@@ -609,8 +632,6 @@ function(target_link_cansub_plugin TARGET)
   set(_src_dir "${_lib_dir}/qt-cansub")
   set(_sdk_dir "${_lib_dir}/c-cpp-sdk-cansub")
 
-  # Keep this name short. Mbed TLS nests about 150 characters below it, and link.exe fails with
-  # LNK1181 on an object path over MAX_PATH (260) even though cl.exe could write the object.
   set(_bin_dir "${CMAKE_BINARY_DIR}/csub")
   get_filename_component(_qt_prefix "${Qt6_DIR}/../../.." ABSOLUTE)
 
@@ -636,8 +657,6 @@ function(target_link_cansub_plugin TARGET)
     list(APPEND _args -DCMAKE_MAKE_PROGRAM:FILEPATH=${CMAKE_MAKE_PROGRAM})
   endif()
 
-  # Vendored code builds silent, like the rest of lib/. Upstream asks for -Wall, which clang-cl
-  # reads as -Weverything. The _INIT form keeps the platform's own default flags (/EHsc).
   if(MSVC)
     set(_quiet /w)
   else()
@@ -648,9 +667,6 @@ function(target_link_cansub_plugin TARGET)
     -DCMAKE_CXX_FLAGS_INIT:STRING=${_quiet}
   )
 
-  # The host process has Qt loaded before it opens the plugin, so the module needs no path to the
-  # build machine's Qt; an absolute one would ship in the package (the issue #392 class). On macOS
-  # the one rpath it keeps is the bundle's own Frameworks directory.
   if(UNIX)
     list(APPEND _args -DCMAKE_SKIP_RPATH:BOOL=ON)
   endif()
@@ -697,8 +713,6 @@ function(target_link_cansub_plugin TARGET)
     COMMAND ${CMAKE_COMMAND} -E copy_if_different "${_plugin_file}" "${_run_dir}"
     VERBATIM)
 
-  # A non-code file inside Contents/PlugIns breaks codesign, so the notices never sit beside the
-  # module on macOS.
   include(GNUInstallDirs)
   set(_notices
     "${_src_dir}/THIRD_PARTY_NOTICES.md"
@@ -759,6 +773,60 @@ if(BUILD_COMMERCIAL)
   endif()
 
   message(STATUS "hidapi 0.14.0 configured")
+endif()
+
+#---------------------------------------------------------------------------------------------------
+# QJoysticks + SDL3 (Pro edition only, spec 0140)
+#---------------------------------------------------------------------------------------------------
+#
+# QJoysticks reads joysticks and gamepads for the joystick control of output controls. The tree in
+# lib/QJoysticks is the v2.0.0 tag, and its own CMakeLists fetches SDL3 at configure time and builds
+# it STATIC with only what joystick input needs (no audio, video, GPU, render, camera, sensor,
+# dialog or tray), so no SDL library ships beside the app and nothing is installed on the user's
+# machine. The SDL tag is pinned by QJOYSTICKS_SDL_TAG inside that file.
+#
+# EXCLUDE_FROM_ALL keeps the library's own install() rules out of the app's package; the targets
+# still build because SerialStudioUi links them.
+#
+# CMake target exposed: QJoysticks. The GPL binary contains neither it nor SDL.
+#
+# Bundled hidapi (macOS):
+#   SDL carries its own copy of hidapi and renames its functions to PLATFORM_hid_*, except the
+#   four macOS-only hid_darwin_* ones. Those collide at link time with lib/hidapi, which the HID
+#   driver uses, so SDL's copies are renamed the same way with compile definitions on its target.
+#
+# SDL_HIDAPI_LIBUSB:
+#   SDL's optional libusb controller drivers want a libusb dylib to load at run time; this build
+#   links libusb statically, and SDL stops the configure when that is all it finds. The native
+#   HID backends (IOKit, hidraw, Windows HID) stay on, and the result no longer depends on which
+#   libusb the build machine has.
+#
+#---------------------------------------------------------------------------------------------------
+
+if(BUILD_COMMERCIAL)
+  message(STATUS "Configuring QJoysticks 2.0.0 (bundled) with a static SDL3...")
+
+  set(QJOYSTICKS_BUILD_SHARED     OFF CACHE BOOL "" FORCE)
+  set(QJOYSTICKS_SDL              ON  CACHE BOOL "" FORCE)
+  set(QJOYSTICKS_FETCH_SDL        ON  CACHE BOOL "" FORCE)
+  set(QJOYSTICKS_VIRTUAL_JOYSTICK OFF CACHE BOOL "" FORCE)
+  set(QJOYSTICKS_BUILD_TESTS      OFF CACHE BOOL "" FORCE)
+  set(QJOYSTICKS_BUILD_EXAMPLES   OFF CACHE BOOL "" FORCE)
+
+  set(SDL_HIDAPI_LIBUSB OFF CACHE BOOL "" FORCE)
+
+  add_subdirectory(QJoysticks EXCLUDE_FROM_ALL)
+
+  if(APPLE AND TARGET SDL3-static)
+    target_compile_definitions(SDL3-static PRIVATE
+      hid_darwin_get_location_id=PLATFORM_hid_darwin_get_location_id
+      hid_darwin_set_open_exclusive=PLATFORM_hid_darwin_set_open_exclusive
+      hid_darwin_get_open_exclusive=PLATFORM_hid_darwin_get_open_exclusive
+      hid_darwin_is_device_open_exclusive=PLATFORM_hid_darwin_is_device_open_exclusive
+    )
+  endif()
+
+  message(STATUS "QJoysticks 2.0.0 configured")
 endif()
 
 #---------------------------------------------------------------------------------------------------
@@ -839,6 +907,7 @@ configure_third_party_lib(mdf)
 if(BUILD_COMMERCIAL)
   configure_third_party_lib(usb-1.0)
   configure_third_party_lib(${HIDAPI_CONCRETE_TARGET})
+  configure_third_party_lib(QJoysticks)
 endif()
 
 #---------------------------------------------------------------------------------------------------

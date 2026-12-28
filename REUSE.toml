@@ -238,6 +238,11 @@ path = ["lib/QSimpleUpdater/**"]
 SPDX-FileCopyrightText = "2014-2025 Alex Spataru <alex@serial-studio.com>"
 SPDX-License-Identifier = "MIT"
 
+[[annotations]]
+path = ["lib/QJoysticks/**"]
+SPDX-FileCopyrightText = "2015-2026 Alex Spataru <alex_spataru@outlook.com>"
+SPDX-License-Identifier = "MIT"
+
 # The device library is embedded in user firmware, closed commercial firmware included, so it is
 # MIT rather than the app's dual license (spec 0111).
 

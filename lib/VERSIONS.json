@@ -100,6 +100,26 @@
       "vendored": "full source tree, same author as this repository"
     },
     {
+      "path": "lib/QJoysticks",
+      "upstream": "alex-spataru/QJoysticks",
+      "url": "https://github.com/alex-spataru/QJoysticks",
+      "version": "2.0.0",
+      "ref": "v2.0.0",
+      "asserted_in": "lib/QJoysticks/CMakeLists.txt (project VERSION)",
+      "vendored": "CMakeLists.txt, LICENSE.md, README.md and src/ at the release tag, minus the keyboard joystick (VirtualJoystick.h/.cpp, off by option and the only Qt Widgets user); same author as this repository",
+      "note": "Never edited in place: a fix goes upstream and arrives with a new tag (spec 0140). Pro builds only."
+    },
+    {
+      "path": "lib/QJoysticks (SDL3)",
+      "upstream": "libsdl-org/SDL",
+      "url": "https://github.com/libsdl-org/SDL",
+      "version": "3.4.22",
+      "ref": "release-3.4.22",
+      "asserted_in": "lib/QJoysticks/CMakeLists.txt (QJOYSTICKS_SDL_TAG)",
+      "vendored": "FetchContent at configure time by QJoysticks' own CMakeLists, not a checked-in tree; built static with the audio, video, GPU, render, camera, sensor, dialog and tray subsystems off",
+      "note": "Zlib licence. Bumped by a QJoysticks release, never here."
+    },
+    {
       "path": "lib/qt-cansub",
       "upstream": "CSS-Electronics/qt-cansub",
       "url": "https://github.com/CSS-Electronics/qt-cansub",
