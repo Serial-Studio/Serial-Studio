@@ -222,36 +222,6 @@ Item {
       text: qsTr("Window decoration changes apply after restarting %1.").arg(Cpp_AppName)
     }
 
-    Label {
-      visible: Qt.platform.os !== "osx"
-      text: qsTr("Show Menu Bar")
-      color: Cpp_ThemeManager.colors["text"]
-    } Widgets.Toggle {
-      objectName: "settings.general.menuBarVisible"
-
-      Layout.rightMargin: -8
-      Layout.alignment: Qt.AlignRight
-      visible: Qt.platform.os !== "osx"
-      checked: Cpp_NativeWindow.menuBarVisible
-      palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
-      onCheckedChanged: {
-        if (checked !== Cpp_NativeWindow.menuBarVisible)
-          Cpp_NativeWindow.menuBarVisible = checked
-      }
-    }
-
-    Label {
-      Layout.columnSpan: 2
-      Layout.fillWidth: true
-      Layout.topMargin: -2
-      opacity: 0.7
-      wrapMode: Text.WordWrap
-      visible: Qt.platform.os !== "osx"
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-      text: qsTr("Adds File, Edit, View and the other menus to the top of each window.")
-    }
-
     Item {
       implicitHeight: 2
       Layout.columnSpan: 2

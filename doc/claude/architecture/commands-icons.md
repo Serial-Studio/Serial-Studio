@@ -237,7 +237,8 @@ A fourth render surface of the same catalog: `layouts/menubar.json`, surface `me
   stay non-native. Entries are never hidden: no binding or `visible === false` means disabled.
   Every non-role item is pinned to `NoRole`, or Qt's text heuristic relocates titles containing
   "Setup" or "About".
-- **Windows and Linux:** `Widgets/WindowMenuBar.qml`, off unless `Cpp_NativeWindow.menuBarVisible`.
+- **Windows and Linux:** `Widgets/WindowMenuBar.qml`, shown while `Cpp_NativeWindow.menuBarVisible`
+  (on by default, Preferences > Layout) and hidden while its window is full screen.
   It reparents its `MenuBar` into the CSD title bar (`titlebarItem(window)`, `leadingInset`) or
   takes a 26 px row at the top of the window layout. Menus are `CommandMenu` instances, so entries
   the window does not bind are left out, and there are no shortcut hints. Menus that do not fit

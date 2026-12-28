@@ -391,8 +391,8 @@ QtObject {
   }
 
   readonly property QtObject cmdAppMenuBar: QtObject {
-    readonly property bool visible: Qt.platform.os !== "osx"
     readonly property bool checked: Cpp_NativeWindow.menuBarVisible
+    readonly property bool visible: Qt.platform.os !== "osx" && !app.runtimeMode
     function run() { Cpp_NativeWindow.menuBarVisible = !Cpp_NativeWindow.menuBarVisible }
   }
 }

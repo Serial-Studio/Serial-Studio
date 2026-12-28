@@ -27,8 +27,8 @@ import QtQuick.Controls
 import SerialStudio
 
 //
-// Optional in-window menu bar of Windows and Linux (spec 0141): inside the CSD title bar when
-// there is one, else a thin strip. Lists only what this window's model binds.
+// In-window menu bar of Windows and Linux (spec 0141): inside the CSD title bar or a thin
+// strip. Lists what this window's model binds; hidden in full screen and operator deployments.
 //
 Item {
   id: root
@@ -47,8 +47,10 @@ Item {
 
   readonly property int stripHeight: 26
   readonly property bool inTitlebar: root.titlebar !== null
+  readonly property bool fullScreen: root.window !== null
+                                     && root.window.visibility === Window.FullScreen
   readonly property bool shown: Qt.platform.os !== "osx" && !app.runtimeMode
-                                && Cpp_NativeWindow.menuBarVisible
+                                && Cpp_NativeWindow.menuBarVisible && !root.fullScreen
   readonly property color textColor: root.inTitlebar
                                      ? root.titlebar.foregroundColor
                                      : Cpp_ThemeManager.colors["toolbar_text"]

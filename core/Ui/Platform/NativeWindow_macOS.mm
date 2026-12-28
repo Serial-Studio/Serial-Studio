@@ -81,7 +81,7 @@ static NSApplicationTerminateReply swizzled_applicationShouldTerminate(id self, 
 NativeWindow::NativeWindow(QObject *parent)
   : QObject(parent)
   , m_csdEnabled(m_settings.value("Window/CSDEnabled", true).toBool())
-  , m_menuBarVisible(m_settings.value("Window/MenuBarVisible", false).toBool())
+  , m_menuBarVisible(m_settings.value("Window/MenuBarVisible", true).toBool())
 {
   static auto& themeManager = Misc::ThemeManager::instance();
   connect(&themeManager, &Misc::ThemeManager::themeChanged,
