@@ -26,6 +26,7 @@
 #  include <dwmapi.h>
 #  include <windows.h>
 
+#  include <algorithm>
 #  include <QAbstractNativeEventFilter>
 #  include <QGuiApplication>
 #  include <QSet>
@@ -148,7 +149,9 @@ private:
   }
 
   /**
-   * @brief Shrinks the client rect of a maximized window by the system frame it hangs off-screen.
+   * @brief Shrinks the client rect of a maximized window by the system frame, per side and only
+   *        as far as it hangs outside the monitor's work area: Qt 6.11.2 pins a frameless
+   *        window to the work area exactly, where the full inset would leave a band.
    */
   static void insetWhenMaximized(MSG* msg)
   {
@@ -157,15 +160,23 @@ private:
     if (!IsZoomed(msg->hwnd))
       return;
 
-    const UINT dpi          = GetDpiForWindow(msg->hwnd);
-    const int pad           = GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi);
-    const int fx            = GetSystemMetricsForDpi(SM_CXSIZEFRAME, dpi) + pad;
-    const int fy            = GetSystemMetricsForDpi(SM_CYSIZEFRAME, dpi) + pad;
-    auto* params            = reinterpret_cast<NCCALCSIZE_PARAMS*>(msg->lParam);
-    params->rgrc[0].left   += fx;
-    params->rgrc[0].top    += fy;
-    params->rgrc[0].right  -= fx;
-    params->rgrc[0].bottom -= fy;
+    const UINT dpi = GetDpiForWindow(msg->hwnd);
+    const int pad  = GetSystemMetricsForDpi(SM_CXPADDEDBORDER, dpi);
+    const int fx   = GetSystemMetricsForDpi(SM_CXSIZEFRAME, dpi) + pad;
+    const int fy   = GetSystemMetricsForDpi(SM_CYSIZEFRAME, dpi) + pad;
+
+    RECT& rect = reinterpret_cast<NCCALCSIZE_PARAMS*>(msg->lParam)->rgrc[0];
+    RECT work  = {rect.left + fx, rect.top + fy, rect.right - fx, rect.bottom - fy};
+
+    MONITORINFO info{};
+    info.cbSize = sizeof(MONITORINFO);
+    if (GetMonitorInfoW(MonitorFromRect(&rect, MONITOR_DEFAULTTONEAREST), &info))
+      work = info.rcWork;
+
+    rect.left   += std::clamp<LONG>(work.left - rect.left, 0, fx);
+    rect.top    += std::clamp<LONG>(work.top - rect.top, 0, fy);
+    rect.right  -= std::clamp<LONG>(rect.right - work.right, 0, fx);
+    rect.bottom -= std::clamp<LONG>(rect.bottom - work.bottom, 0, fy);
   }
 
   /**
@@ -297,6 +308,33 @@ static void enableNativeShadow(QWindow* window)
                      0,
                      0,
                      SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_FRAMECHANGED);
+}
+
+/**
+ * @brief Squares the corners and drops the system border of a Windows 11 CSD window while it
+ *        fills the screen, then hands both back to DWM. Qt 6.11.0 maximizes a frameless window
+ *        by moving it over the work area without zooming it, so DWM still rounds it as a
+ *        floating window; the attribute ids are spelled out for SDKs older than Windows 11.
+ */
+static void applyFillScreenChrome(QWindow* window)
+{
+  if (!window || !window->handle() || !isWindows11())
+    return;
+
+  static constexpr DWORD kCornerPreference = 33;
+  static constexpr DWORD kBorderColor      = 34;
+  static constexpr DWORD kCornersDefault   = 0;
+  static constexpr DWORD kCornersSquare    = 1;
+  static constexpr COLORREF kBorderDefault = 0xFFFFFFFF;
+  static constexpr COLORREF kBorderNone    = 0xFFFFFFFE;
+
+  const bool fill_screen = window->windowStates() & (Qt::WindowMaximized | Qt::WindowFullScreen);
+  const DWORD corners    = fill_screen ? kCornersSquare : kCornersDefault;
+  const COLORREF border  = fill_screen ? kBorderNone : kBorderDefault;
+
+  auto* hwnd = reinterpret_cast<HWND>(window->winId());
+  (void)DwmSetWindowAttribute(hwnd, kCornerPreference, &corners, sizeof(corners));
+  (void)DwmSetWindowAttribute(hwnd, kBorderColor, &border, sizeof(border));
 }
 
 #endif
@@ -533,6 +571,8 @@ void NativeWindow::addWindow(QObject* window, const QString& color)
 
 #if defined(Q_OS_WIN)
     enableNativeShadow(w);
+    applyFillScreenChrome(w);
+    connect(w, &QWindow::windowStateChanged, this, [w]() { applyFillScreenChrome(w); });
 #endif
 
     connect(w, &QObject::destroyed, this, [this, w]() {
