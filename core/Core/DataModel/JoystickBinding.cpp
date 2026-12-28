@@ -116,15 +116,6 @@ static constexpr QLatin1StringView kDirectionLeft("left");
   return DataModel::JoystickHatDirection::Up;
 }
 
-/**
- * @brief @p value when it is finite, else @p fallback: a JSON number can be written as a string
- *        the parser turns into NaN, and NaN defeats every clamp after it.
- */
-[[nodiscard]] static double finiteOr(const double value, const double fallback)
-{
-  return std::isfinite(value) ? value : fallback;
-}
-
 //--------------------------------------------------------------------------------------------------
 // Binding
 //--------------------------------------------------------------------------------------------------

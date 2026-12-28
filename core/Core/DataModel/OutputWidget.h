@@ -21,6 +21,7 @@
 
 #pragma once
 
+#include <cmath>
 #include <QJsonObject>
 #include <QString>
 #include <QtGlobal>
@@ -107,6 +108,17 @@ inline constexpr int kMaxOutputDecimals = 9;
     default:
       return 1.0;
   }
+}
+
+/**
+ * @brief @p value when it is finite, else @p fallback. The project's numeric parser accepts the
+ *        strings "nan" and "inf" and reports success, and a non-finite bound defeats every
+ *        comparison downstream: an inversion swap never fires, qBound's own precondition does not
+ *        trip, and the control publishes NaN to QML as its current value.
+ */
+[[nodiscard]] inline double finiteOr(const double value, const double fallback)
+{
+  return std::isfinite(value) ? value : fallback;
 }
 
 /**

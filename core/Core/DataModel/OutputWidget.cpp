@@ -35,17 +35,6 @@
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief @p value when it is finite, else @p fallback. The project's numeric parser accepts the
- *        strings "nan" and "inf" and reports success, and a non-finite bound defeats every
- *        comparison downstream: an inversion swap never fires, qBound's own precondition does not
- *        trip, and the control publishes NaN to QML as its current value.
- */
-[[nodiscard]] static double finiteOr(const double value, const double fallback)
-{
-  return std::isfinite(value) ? value : fallback;
-}
-
-/**
  * @brief Forces an output widget's numeric fields into the ranges the rest of the code assumes;
  *        see the header for why both doors into the model call it.
  */
