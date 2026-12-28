@@ -28,11 +28,12 @@ QtObject {
   id: root
 
   //
-  // Host references supplied by the Dashboard pane; entries stay hidden or
-  // disabled via their own guards until each ref is assigned.
+  // Host references supplied by the Dashboard pane; entries stay hidden or disabled until
+  // each ref is assigned. A host with no dashboard on screen clears dashboardActive.
   //
   property var taskBar: null
   property var hostWindow: null
+  property bool dashboardActive: true
   property bool allowFullScreen: true
   property bool allowCloseWindow: false
   property bool allowExternalWindow: true
@@ -115,12 +116,14 @@ QtObject {
 
   readonly property QtObject cmdDashboardConsole: QtObject {
     readonly property bool visible: !app.runtimeMode
+    readonly property bool enabled: root.dashboardActive
     readonly property bool checked: Cpp_UI_Dashboard.terminalEnabled
     function run() { Cpp_UI_Dashboard.terminalEnabled = !Cpp_UI_Dashboard.terminalEnabled }
   }
 
   readonly property QtObject cmdDashboardNotifications: QtObject {
     readonly property bool visible: Cpp_CommercialBuild
+    readonly property bool enabled: root.dashboardActive
     readonly property bool checked: Cpp_UI_Dashboard.notificationLogEnabled
     function run() {
       Cpp_UI_Dashboard.notificationLogEnabled = !Cpp_UI_Dashboard.notificationLogEnabled
@@ -128,11 +131,13 @@ QtObject {
   }
 
   readonly property QtObject cmdDashboardClock: QtObject {
+    readonly property bool enabled: root.dashboardActive
     readonly property bool checked: Cpp_UI_Dashboard.clockEnabled
     function run() { Cpp_UI_Dashboard.clockEnabled = !Cpp_UI_Dashboard.clockEnabled }
   }
 
   readonly property QtObject cmdDashboardStopwatch: QtObject {
+    readonly property bool enabled: root.dashboardActive
     readonly property bool checked: Cpp_UI_Dashboard.stopwatchEnabled
     function run() { Cpp_UI_Dashboard.stopwatchEnabled = !Cpp_UI_Dashboard.stopwatchEnabled }
   }
@@ -204,13 +209,14 @@ QtObject {
     readonly property bool visible: Cpp_AppState.operationMode === SerialStudio.ProjectFile
         && !app.runtimeMode
     readonly property bool enabled: Cpp_AppState.operationMode === SerialStudio.ProjectFile
-        && !app.runtimeMode
+        && !app.runtimeMode && root.dashboardActive
     function run() {
       Cpp_UI_Dashboard.setFrozen(!Cpp_UI_Dashboard.frozen)
     }
   }
 
   readonly property QtObject cmdDashboardReset: QtObject {
+    readonly property bool enabled: root.dashboardActive
     function run() {
       Cpp_UI_Dashboard.clearPlotData()
       Cpp_CSV_Export.closeFile()
@@ -224,6 +230,7 @@ QtObject {
   }
 
   readonly property QtObject cmdIoPause: QtObject {
+    readonly property bool enabled: root.dashboardActive
     readonly property bool checked: Cpp_IO_Manager.paused
     function run() { Cpp_IO_Manager.paused = !Cpp_IO_Manager.paused }
   }

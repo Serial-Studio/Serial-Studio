@@ -782,6 +782,7 @@ Widgets.SmartWindow {
 
       hostWindow: root
       allowExternalWindow: false
+      dashboardActive: root.dashboardVisible
       onFullScreenRequested: root.toggleFullScreen()
     } Commands.CommandModel {
       id: _mwCommandModel
