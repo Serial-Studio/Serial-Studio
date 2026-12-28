@@ -111,6 +111,13 @@ in comments (`comment-dash-substitute`, advisory) and `documentation-verify.py` 
 space on both sides). The whole codebase carries baseline `--` debt, so both ship as advisory
 — new prose should still clear them.
 
+**CMake: comments live in the banner, never inside the code.** A `CMakeLists.txt` or `.cmake`
+file of ours explains itself in the `#---` banner above a block (or a plain comment block
+directly above a top-level command). Nothing is commented inside an `if`, `function`, `foreach`
+or a command's argument list, and no command carries an end-of-line comment. A why that belongs
+to one branch goes into the banner under a short label naming that branch or variable. Not
+linted: check with `grep -nE '^[[:space:]]+#' <file>`. Vendored trees under `lib/` are exempt.
+
 ### QML
 
 - **Christmas-tree property order** by **total rendered line length** (shortest first).

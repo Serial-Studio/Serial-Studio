@@ -85,6 +85,29 @@ endif()
 # /CETCOMPAT as cl.exe. The per-target /Qspectre /sdl /ZH:SHA_256 added in serial_studio_harden are
 # skipped for clang-cl (it rejects them); /NXCOMPAT is likewise applied there, not in this block.
 #
+# Directory-level _FORTIFY_SOURCE floor:
+#   The directory-level floor, inherited by every target including lib/. Targets that call
+#   serial_studio_harden() append their own ordered pair after this one and win, so a target
+#   opting in is never left on the floor level; see _ss_apply_fortify below. SHELL: keeps the
+#   pair atomic: CMake de-duplicates compile options, so a bare -U_FORTIFY_SOURCE here and the
+#   identical token in the per-target pair collapse into one, leaving both -D levels on the
+#   line with no -U between them -- GCC then warns "_FORTIFY_SOURCE redefined" on every TU.
+#
+# _FORTIFY_SOURCE=3 probe:
+#   _FORTIFY_SOURCE=3 needs __builtin_dynamic_object_size: GCC 12+ or Clang 12+ AND glibc
+#   2.34+. An older pair silently degrades to level 2 semantics, so the level is probed at
+#   configure time rather than assumed from the compiler version alone.
+#
+# ARM branch protection is non-Apple only:
+#   pac-ret is Linux-only: on macOS arm64 (not arm64e) compact unwind cannot encode
+#   RA signing, so ld falls back to DWARF for every function and the system unwinder
+#   fails to authenticate PACIASP-signed return addresses during unwinding. The LuaJIT
+#   error path (spec 0051) unwinds externally on macOS, so the hazard class persists;
+#   the gate stays as-is deliberately — re-enabling pac-ret on Apple is a separate,
+#   measured hardening change, not a rider on the runtime swap. Apple's supported
+#   pointer-auth ABI is arm64e, which distributed apps cannot target; keep branch
+#   protection for non-Apple ARM only.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(ENABLE_HARDENING)
@@ -114,12 +137,6 @@ if(ENABLE_HARDENING)
          add_compile_options(-fstack-clash-protection)
       endif()
 
-      # The directory-level floor, inherited by every target including lib/. Targets that call
-      # serial_studio_harden() append their own ordered pair after this one and win, so a target
-      # opting in is never left on the floor level; see _ss_apply_fortify below. SHELL: keeps the
-      # pair atomic: CMake de-duplicates compile options, so a bare -U_FORTIFY_SOURCE here and the
-      # identical token in the per-target pair collapse into one, leaving both -D levels on the
-      # line with no -U between them -- GCC then warns "_FORTIFY_SOURCE redefined" on every TU.
       if(PRODUCTION_OPTIMIZATION OR CMAKE_BUILD_TYPE STREQUAL "Release")
          add_compile_options("SHELL:-U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=2")
       elseif(CMAKE_BUILD_TYPE STREQUAL "RelWithDebInfo")
@@ -128,9 +145,6 @@ if(ENABLE_HARDENING)
          message(WARNING "FORTIFY_SOURCE disabled: requires optimization flags (-O1 or higher)")
       endif()
 
-      # _FORTIFY_SOURCE=3 needs __builtin_dynamic_object_size: GCC 12+ or Clang 12+ AND glibc
-      # 2.34+. An older pair silently degrades to level 2 semantics, so the level is probed at
-      # configure time rather than assumed from the compiler version alone.
       set(SS_FORTIFY3_SUPPORTED OFF)
       if(NOT APPLE
          AND ((CMAKE_CXX_COMPILER_ID STREQUAL "GNU"
@@ -164,14 +178,6 @@ int main() { return 0; }
             set(_hardening_x86 ON)
          endif()
       endforeach()
-      # pac-ret is Linux-only: on macOS arm64 (not arm64e) compact unwind cannot encode
-      # RA signing, so ld falls back to DWARF for every function and the system unwinder
-      # fails to authenticate PACIASP-signed return addresses during unwinding. The LuaJIT
-      # error path (spec 0051) unwinds externally on macOS, so the hazard class persists;
-      # the gate stays as-is deliberately — re-enabling pac-ret on Apple is a separate,
-      # measured hardening change, not a rider on the runtime swap. Apple's supported
-      # pointer-auth ABI is arm64e, which distributed apps cannot target; keep branch
-      # protection for non-Apple ARM only.
       if(_hardening_arm AND NOT _hardening_x86 AND NOT APPLE)
          add_compile_options(-mbranch-protection=standard)
       endif()

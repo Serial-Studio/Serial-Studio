@@ -72,6 +72,65 @@ include_guard(GLOBAL)
 #
 # Sandboxed builds (Flatpak/Flathub, detected via FLATPAK_ID) disable LTO and auto-enable hardening.
 #
+# macOS forces DISABLE_LTO:
+#   Xcode's ld drops DWARF (__eh_frame) unwind under -flto for compact-unwind fallback
+#   functions (llvm/llvm-project#135888, open upstream), which puts the Lua error path one
+#   codegen decision away from an unwind abort; the LTO link is also the longest single step
+#   of the macOS PGO-use stage. Neither cost is worth the remaining codegen win, so macOS
+#   builds without LTO.
+#
+# SS_OPT_CONFIGS:
+#   Gate the optimization/LTO flags below to optimized configs. On a multi-config generator
+#   (Visual Studio) CMAKE_BUILD_TYPE is ignored and a bare `cmake --build` builds Debug; without
+#   this gate PRODUCTION_OPTIMIZATION would inject /O2 into the Debug config, which already carries
+#   MSVC's /RTC1, and that combination is rejected by the compiler and aborts the build. Only the
+#   MSVC branches consume it; other toolchains tolerate -O3 alongside -g without a hard error.
+#
+# clang-cl flags:
+#   /clang:-O3 follows /O2 (last -O wins in clang) so this branch matches the -O3 used by
+#   every other production toolchain instead of clang-cl's /O2 -> -O2 mapping. The /O and LTO
+#   flags are gated to optimized configs (SS_OPT_CONFIGS) so they never collide with Debug's
+#   /RTC1 on a multi-config generator.
+#
+#   /Z7 embeds CodeView in the objects and lld-link's /DEBUG folds it into an external .pdb
+#   so CI can symbolize crash minidumps; codegen is untouched and cpack never installs the
+#   .pdb, so shipped packages are unchanged.
+#
+# clang-cl with LTO:
+#   -fwhole-program-vtables devirtualizes app-internal interfaces (hidden LTO visibility
+#   on COFF); dllimported Qt classes keep public visibility, so plugins are unaffected.
+#
+# MSVC flags:
+#   The /O and whole-program (/GL, /LTCG) flags are gated to optimized configs (SS_OPT_CONFIGS)
+#   so they never collide with Debug's /RTC1 on a multi-config generator; the conformance,
+#   /MP, /fp:precise and section flags stay unconditional.
+#
+# AppleClang flags:
+#   LTO is off on macOS (DISABLE_LTO is forced ON above); the blocks below stay guarded so a
+#   local build can flip it back, and they pick ThinLTO rather than -flto=auto.
+#   Frame pointers stay on: the Apple arm64 ABI walks x29 chains — but only
+#   non-leaf frames must keep them, so -momit-leaf-frame-pointer frees x29 in leaf loops
+#   (tokenizer/DSP). Hidden visibility stays on for tighter symbol binding.
+#
+# AppleClang with LTO:
+#   ThinLTO, not -flto=auto: clang has no partitioned-parallel LTO mode, so `auto` is monolithic
+#   full LTO with a single-threaded backend. On the 3-core macOS CI runner that made the
+#   PGO-use stage 4-7x slower than the same stage on Linux (GCC partitions) or Windows
+#   (clang-cl, already ThinLTO), and the final link alone cost ten minutes. That link cost is
+#   half of why the branch is off by default.
+#
+# AppleClang LTO objects (-object_path_lto):
+#   ld writes the LTO-merged objects to /tmp and unlinks them at exit, so the dSYM pass that
+#   follows the link reports "(arm64) /tmp/lto.o unable to open object file" and the debug
+#   symbols the CI job uploads cover only the non-LTO objects. -object_path_lto keeps them,
+#   and it must stay a directory: ThinLTO writes one object per module, not the single
+#   lto.o full LTO produces.
+#
+# Clang on Linux:
+#   Clang parity with the clang-cl/AppleClang branches: hidden visibility plus
+#   -fwhole-program-vtables devirtualizes app-internal interfaces under LTO (safe: single
+#   monolithic executable). GCC has no equivalent flag, so its branch is unchanged.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(PRODUCTION_OPTIMIZATION)
@@ -80,11 +139,6 @@ if(PRODUCTION_OPTIMIZATION)
       set(ENABLE_HARDENING ON CACHE BOOL "Auto-enabled hardening for sandboxed builds" FORCE)
       message(STATUS "Sandboxed build detected, disabling LTO and enabling hardening")
    elseif(APPLE)
-      # Xcode's ld drops DWARF (__eh_frame) unwind under -flto for compact-unwind fallback
-      # functions (llvm/llvm-project#135888, open upstream), which puts the Lua error path one
-      # codegen decision away from an unwind abort; the LTO link is also the longest single step
-      # of the macOS PGO-use stage. Neither cost is worth the remaining codegen win, so macOS
-      # builds without LTO.
       set(DISABLE_LTO ON)
       message(STATUS "macOS build detected, disabling LTO")
    else()
@@ -96,11 +150,6 @@ if(PRODUCTION_OPTIMIZATION)
    add_compile_definitions(NDEBUG)
    add_compile_definitions(SS_OPT_PRODUCTION)
 
-   # Gate the optimization/LTO flags below to optimized configs. On a multi-config generator
-   # (Visual Studio) CMAKE_BUILD_TYPE is ignored and a bare `cmake --build` builds Debug; without
-   # this gate PRODUCTION_OPTIMIZATION would inject /O2 into the Debug config, which already carries
-   # MSVC's /RTC1, and that combination is rejected by the compiler and aborts the build. Only the
-   # MSVC branches consume it; other toolchains tolerate -O3 alongside -g without a hard error.
    set(SS_OPT_CONFIGS "$<CONFIG:Release,RelWithDebInfo,MinSizeRel>")
 
    if(NOT MSVC)
@@ -172,14 +221,6 @@ if(PRODUCTION_OPTIMIZATION)
          endforeach()
       endforeach()
 
-      # /clang:-O3 follows /O2 (last -O wins in clang) so this branch matches the -O3 used by
-      # every other production toolchain instead of clang-cl's /O2 -> -O2 mapping. The /O and LTO
-      # flags are gated to optimized configs (SS_OPT_CONFIGS) so they never collide with Debug's
-      # /RTC1 on a multi-config generator.
-      #
-      # /Z7 embeds CodeView in the objects and lld-link's /DEBUG folds it into an external .pdb
-      # so CI can symbolize crash minidumps; codegen is untouched and cpack never installs the
-      # .pdb, so shipped packages are unchanged.
       add_compile_options(
          $<${SS_OPT_CONFIGS}:/O2>
          $<${SS_OPT_CONFIGS}:/Oi>
@@ -199,8 +240,6 @@ if(PRODUCTION_OPTIMIZATION)
       )
 
       if(NOT DISABLE_LTO)
-         # -fwhole-program-vtables devirtualizes app-internal interfaces (hidden LTO visibility
-         # on COFF); dllimported Qt classes keep public visibility, so plugins are unaffected.
          add_compile_options(
             $<${SS_OPT_CONFIGS}:/clang:-flto=thin>
             $<${SS_OPT_CONFIGS}:/clang:-fwhole-program-vtables>
@@ -222,9 +261,6 @@ if(PRODUCTION_OPTIMIZATION)
          endforeach()
       endforeach()
 
-      # The /O and whole-program (/GL, /LTCG) flags are gated to optimized configs (SS_OPT_CONFIGS)
-      # so they never collide with Debug's /RTC1 on a multi-config generator; the conformance,
-      # /MP, /fp:precise and section flags stay unconditional.
       add_compile_options(
          /permissive-
          /Zc:__cplusplus
@@ -253,11 +289,6 @@ if(PRODUCTION_OPTIMIZATION)
    elseif(APPLE)
       message(STATUS "Production branch: AppleClang (macOS)")
 
-      # LTO is off on macOS (DISABLE_LTO is forced ON above); the blocks below stay guarded so a
-      # local build can flip it back, and they pick ThinLTO rather than -flto=auto.
-      # Frame pointers stay on: the Apple arm64 ABI walks x29 chains — but only
-      # non-leaf frames must keep them, so -momit-leaf-frame-pointer frees x29 in leaf loops
-      # (tokenizer/DSP). Hidden visibility stays on for tighter symbol binding.
       add_compile_options(
          -O3
          -funroll-loops
@@ -271,11 +302,6 @@ if(PRODUCTION_OPTIMIZATION)
          -fdata-sections
          -gline-tables-only
       )
-      # ThinLTO, not -flto=auto: clang has no partitioned-parallel LTO mode, so `auto` is monolithic
-      # full LTO with a single-threaded backend. On the 3-core macOS CI runner that made the
-      # PGO-use stage 4-7x slower than the same stage on Linux (GCC partitions) or Windows
-      # (clang-cl, already ThinLTO), and the final link alone cost ten minutes. That link cost is
-      # half of why the branch is off by default.
       if(NOT DISABLE_LTO)
          add_compile_options(
             -flto=thin
@@ -286,11 +312,6 @@ if(PRODUCTION_OPTIMIZATION)
          -Wl,-dead_strip
       )
       if(NOT DISABLE_LTO)
-         # ld writes the LTO-merged objects to /tmp and unlinks them at exit, so the dSYM pass that
-         # follows the link reports "(arm64) /tmp/lto.o unable to open object file" and the debug
-         # symbols the CI job uploads cover only the non-LTO objects. -object_path_lto keeps them,
-         # and it must stay a directory: ThinLTO writes one object per module, not the single
-         # lto.o full LTO produces.
          file(MAKE_DIRECTORY ${CMAKE_BINARY_DIR}/lto.objects)
          add_link_options(
             -flto=thin
@@ -343,9 +364,6 @@ if(PRODUCTION_OPTIMIZATION)
       else()
          add_compile_options(-gline-tables-only)
       endif()
-      # Clang parity with the clang-cl/AppleClang branches: hidden visibility plus
-      # -fwhole-program-vtables devirtualizes app-internal interfaces under LTO (safe: single
-      # monolithic executable). GCC has no equivalent flag, so its branch is unchanged.
       if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
          add_compile_options(
             -fvisibility=hidden
@@ -446,6 +464,32 @@ endif()
 #
 # Requires PRODUCTION_OPTIMIZATION=ON for meaningful results.
 #
+# GENERATE counters:
+#   Counter updates are atomic on every toolchain (-fprofile-update=atomic /
+#   /GENPROFILE:EXACT): the training workload is heavily multithreaded (CSV/MDF4/Sessions/
+#   API/gRPC export workers next to the producer), and the default racy increments tear
+#   counts, making worker-side hot code look cold to the USE stage.
+#
+# USE profile merge:
+#   Always re-merge: a stale merged.profdata from an earlier configure would otherwise
+#   silently win over freshly written .profraw files in an incremental build dir.
+#
+# USE on clang-cl:
+#   GENERATE/USE drift shows up as -Wbackend-plugin "function control flow change
+#   detected (hash mismatch)" warnings, one per function, with the discarded count.
+#   -Wprofile-instr-out-of-date never fires here: it belongs to frontend
+#   instrumentation (-fprofile-instr-use), not the IR PGO (-fprofile-use) used below.
+#   Not promoted to -Werror: COMDAT template copies (QList<T>::reserve) legitimately
+#   hash differently across unity TUs and report "0 count discarded".
+#
+# USE on Clang and AppleClang:
+#   Same -Wbackend-plugin "function control flow change detected (hash mismatch)" note as
+#   the clang-cl branch above, and under ThinLTO it also covers inline functions defined in
+#   a header (SerialStudio::isAnyPlayerOpen, core/Storage/Replay/PlayerState.h): each TU
+#   carries its own COMDAT copy, one of them wins the profile and the others report their
+#   counts discarded. Left visible: the discarded count is the only measure of how much
+#   profile a real source change costs.
+#
 #---------------------------------------------------------------------------------------------------
 
 set(PGO_STAGE "GENERATE" CACHE STRING "PGO stage: GENERATE or USE")
@@ -465,10 +509,6 @@ if(ENABLE_PGO)
 
       add_compile_definitions(SS_PGO_INSTRUMENT)
 
-      # Counter updates are atomic on every toolchain (-fprofile-update=atomic /
-      # /GENPROFILE:EXACT): the training workload is heavily multithreaded (CSV/MDF4/Sessions/
-      # API/gRPC export workers next to the producer), and the default racy increments tear
-      # counts, making worker-side hot code look cold to the USE stage.
       if(MSVC AND NOT CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
          add_compile_options(/GL)
          add_link_options(
@@ -524,8 +564,6 @@ if(ENABLE_PGO)
             message(FATAL_ERROR "llvm-profdata not found. Install LLVM tools to use PGO with Clang")
          endif()
 
-         # Always re-merge: a stale merged.profdata from an earlier configure would otherwise
-         # silently win over freshly written .profraw files in an incremental build dir.
          set(PROFDATA_FILE "${PGO_PROFILE_DIR}/merged.profdata")
          message(STATUS "Merging profile data: ${PROFRAW_FILES}")
          execute_process(
@@ -549,22 +587,10 @@ if(ENABLE_PGO)
             /USEPROFILE:PGD=${PGO_PROFILE_DIR}/profile.pgd
          )
       elseif(MSVC AND CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
-         # GENERATE/USE drift shows up as -Wbackend-plugin "function control flow change
-         # detected (hash mismatch)" warnings, one per function, with the discarded count.
-         # -Wprofile-instr-out-of-date never fires here: it belongs to frontend
-         # instrumentation (-fprofile-instr-use), not the IR PGO (-fprofile-use) used below.
-         # Not promoted to -Werror: COMDAT template copies (QList<T>::reserve) legitimately
-         # hash differently across unity TUs and report "0 count discarded".
          add_compile_options(
             /clang:-fprofile-use=${PROFDATA_FILE}
          )
       elseif(CMAKE_CXX_COMPILER_ID MATCHES "Clang|AppleClang")
-         # Same -Wbackend-plugin "function control flow change detected (hash mismatch)" note as
-         # the clang-cl branch above, and under ThinLTO it also covers inline functions defined in
-         # a header (SerialStudio::isAnyPlayerOpen, core/Storage/Replay/PlayerState.h): each TU
-         # carries its own COMDAT copy, one of them wins the profile and the others report their
-         # counts discarded. Left visible: the discarded count is the only measure of how much
-         # profile a real source change costs.
          add_compile_options(
             -fprofile-use=${PROFDATA_FILE}
          )

@@ -45,6 +45,30 @@ include_guard(GLOBAL)
 # gate the Native lanes on zero (spec 0084). The statistics cost on every malloc is why this is a
 # separate build (CI enables it on the PGO training configure only), never the shipped binary.
 #
+# MI_SKIP_COLLECT_ON_EXIT:
+#   Skip the final heap collect at process exit: a long capture session can hold gigabytes of
+#   cold (paged-out) history, and touching every page just to free it makes quitting slow. The
+#   OS reclaims the whole address space anyway.
+#
+# MI_WIN_USE_FIXED_TLS (Windows, MSVC):
+#   Pin mimalloc's per-thread heap pointer to a fixed TLS slot. mimalloc.dll loads before the
+#   app (import-time redirect), so TlsAlloc() lands on a low slot and every malloc/free skips
+#   the dynamic TLS lookup. Only safe because we ship the DLL with the app.
+#
+# MI_OPT_ARCH (macOS):
+#   armv8.1-a LSE atomics for the malloc fast path. Auto-enabled for plain arm64 builds, but a
+#   universal (x86_64;arm64) build detects as x64 and silently drops it; forcing ON keeps the
+#   arm64 slice fast either way (mimalloc scopes the flag with -Xarch_arm64).
+#
+# GIT_TAG is the commit of tag v3.4.5:
+#   A tag is mutable; the commit it named when this pin was written is not.
+#
+# Redirect DLL per architecture (Windows):
+#   Mirror mimalloc's own per-arch redirect selection (MIMALLOC_REDIRECT_SUFFIX in its
+#   CMakeLists): x64 -> "", x86 -> "32", arm64 -> "-arm64", arm64ec -> "-arm64ec". Shipping the
+#   x64 DLL on another arch makes load-time patching fail silently and the CRT heap is used.
+#   Both VS (CMAKE_GENERATOR_PLATFORM) and Ninja (CMAKE_SYSTEM_PROCESSOR) builds are covered.
+#
 #---------------------------------------------------------------------------------------------------
 
 option(SS_MIMALLOC_ENABLE_APPLE "Enable mimalloc static override on macOS (advanced opt-out)" ON)
@@ -64,22 +88,13 @@ if(SS_MIMALLOC_PLATFORM)
   set(MI_BUILD_OBJECT OFF CACHE BOOL "" FORCE)
   set(MI_BUILD_TESTS  OFF CACHE BOOL "" FORCE)
 
-  # Skip the final heap collect at process exit: a long capture session can hold gigabytes of
-  # cold (paged-out) history, and touching every page just to free it makes quitting slow. The
-  # OS reclaims the whole address space anyway.
   set(MI_SKIP_COLLECT_ON_EXIT ON CACHE BOOL "" FORCE)
 
   if(WIN32 AND MSVC)
-    # Pin mimalloc's per-thread heap pointer to a fixed TLS slot. mimalloc.dll loads before the
-    # app (import-time redirect), so TlsAlloc() lands on a low slot and every malloc/free skips
-    # the dynamic TLS lookup. Only safe because we ship the DLL with the app.
     set(MI_WIN_USE_FIXED_TLS ON CACHE BOOL "" FORCE)
   endif()
 
   if(APPLE)
-    # armv8.1-a LSE atomics for the malloc fast path. Auto-enabled for plain arm64 builds, but a
-    # universal (x86_64;arm64) build detects as x64 and silently drops it; forcing ON keeps the
-    # arm64 slice fast either way (mimalloc scopes the flag with -Xarch_arm64).
     set(MI_OPT_ARCH ON CACHE BOOL "" FORCE)
   endif()
 
@@ -98,8 +113,7 @@ if(SS_MIMALLOC_PLATFORM)
   FetchContent_Declare(
     mimalloc
     GIT_REPOSITORY https://github.com/microsoft/mimalloc.git
-    # A tag is mutable; the commit it named when this pin was written is not.
-    GIT_TAG        acf2fdd329f9dc2a7ffe3f12a133fe7175e39378 # v3.4.5
+    GIT_TAG        acf2fdd329f9dc2a7ffe3f12a133fe7175e39378
   )
   FetchContent_MakeAvailable(mimalloc)
 
@@ -121,10 +135,6 @@ if(SS_MIMALLOC_PLATFORM)
   endif()
 
   if(WIN32 AND MSVC)
-    # Mirror mimalloc's own per-arch redirect selection (MIMALLOC_REDIRECT_SUFFIX in its
-    # CMakeLists): x64 -> "", x86 -> "32", arm64 -> "-arm64", arm64ec -> "-arm64ec". Shipping the
-    # x64 DLL on another arch makes load-time patching fail silently and the CRT heap is used.
-    # Both VS (CMAKE_GENERATOR_PLATFORM) and Ninja (CMAKE_SYSTEM_PROCESSOR) builds are covered.
     if(CMAKE_GENERATOR_PLATFORM STREQUAL "arm64ec")
       set(_ss_mi_redirect_suffix "-arm64ec")
     elseif(CMAKE_GENERATOR_PLATFORM MATCHES "^(ARM64|arm64)$"
@@ -143,6 +153,17 @@ if(SS_MIMALLOC_PLATFORM)
   endif()
 endif()
 
+# Debug builds on Windows are skipped:
+#   The Windows redirect DLL patches malloc at load time and must initialize before the CRT. A
+#   Debug build loads the debug CRT (ucrtbased) first, so the redirect loses the race, falls back
+#   to the system heap, and a half-redirected allocator over the debug CRT crashes on the first
+#   cross-boundary free. mimalloc is a release-hotpath optimization only, so skip it here rather
+#   than ship a Debug build that fails to launch.
+#
+# SS_MIMALLOC_ACTIVE and the include path:
+#   Expose <mimalloc.h> so the app can tune runtime options (see main.cpp). The macro gates those
+#   calls out of builds where the override is absent (SS_USE_MIMALLOC=OFF, sanitizers, other OSes).
+
 function(target_link_mimalloc target)
   if(NOT SS_MIMALLOC_PLATFORM)
     return()
@@ -153,18 +174,11 @@ function(target_link_mimalloc target)
     return()
   endif()
 
-  # The Windows redirect DLL patches malloc at load time and must initialize before the CRT. A
-  # Debug build loads the debug CRT (ucrtbased) first, so the redirect loses the race, falls back
-  # to the system heap, and a half-redirected allocator over the debug CRT crashes on the first
-  # cross-boundary free. mimalloc is a release-hotpath optimization only, so skip it here rather
-  # than ship a Debug build that fails to launch.
   if(WIN32 AND MSVC AND CMAKE_BUILD_TYPE STREQUAL "Debug")
     message(STATUS "mimalloc disabled for Windows Debug build (${target})")
     return()
   endif()
 
-  # Expose <mimalloc.h> so the app can tune runtime options (see main.cpp). The macro gates those
-  # calls out of builds where the override is absent (SS_USE_MIMALLOC=OFF, sanitizers, other OSes).
   target_compile_definitions(${target} PRIVATE SS_MIMALLOC_ACTIVE=1)
   target_include_directories(${target} PRIVATE "${mimalloc_SOURCE_DIR}/include")
   if(SS_ALLOC_STATS)

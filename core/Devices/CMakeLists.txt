@@ -303,6 +303,10 @@ if(BUILD_COMMERCIAL AND PRODUCTION_OPTIMIZATION)
   )
 endif()
 
+# miniaudio.cpp stays out of unity batches:
+#   ~90k-line vendored TU full of file-local symbols. Its per-source COMPILE_OPTIONS already opt it
+#   out of unity; the pin keeps a warning-flag cleanup from silently pulling it into a batch.
+
 if(SS_UNITY_BUILD)
   set_target_properties(SerialStudioDevices PROPERTIES
     UNITY_BUILD ON
@@ -313,8 +317,6 @@ if(SS_UNITY_BUILD)
     target_compile_options(SerialStudioDevices PRIVATE /bigobj)
   endif()
 
-  # ~90k-line vendored TU full of file-local symbols. Its per-source COMPILE_OPTIONS already opt it
-  # out of unity; the pin keeps a warning-flag cleanup from silently pulling it into a batch.
   set_source_files_properties(ThirdParty/miniaudio.cpp
     PROPERTIES SKIP_UNITY_BUILD_INCLUSION ON
   )

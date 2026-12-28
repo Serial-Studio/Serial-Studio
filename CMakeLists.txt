@@ -83,26 +83,26 @@ option(ENABLE_HARDENING        "Enable security hardening flags"       OFF)
 option(ENABLE_PGO              "Enable Profile-Guided Optimization"    OFF)
 option(BUILD_COMMERCIAL        "Enable commercial features"            OFF)
 option(ENABLE_GRPC             "Enable gRPC server support"            OFF)
-option(SS_USE_MIMALLOC         "Use the mimalloc allocator override (FetchContent from GitHub)" ON)
-option(SS_ALLOC_STATS          "Compile mimalloc with allocation statistics for the hotpath benchmark's allocation gate" OFF)
-option(SS_ENABLE_OPCUA         "Build the OPC UA driver against the bundled open62541 stack"   ON)
-option(SS_ENABLE_EIP           "Build the EtherNet/IP driver against the libplctag stack"      ON)
+option(SS_USE_MIMALLOC         "Use the mimalloc allocator override"    ON)
+option(SS_ALLOC_STATS          "Allocation stats for the hotpath gate" OFF)
+option(SS_ENABLE_OPCUA         "Build the OPC UA driver"                ON)
+option(SS_ENABLE_EIP           "Build the EtherNet/IP driver"           ON)
 option(SS_BUILD_TESTS          "Build the C++ unit-test tier"          OFF)
 option(SS_INAPP_TESTS          "Expose the in-app --selftest suites"   OFF)
-option(SS_PARSER_ONLY          "Configure only the fuzz targets and what they link (spec 0131)" OFF)
-option(SS_REQUIRE_ICON_ART     "Fail the configure when the licensed icon art is missing" OFF)
+option(SS_PARSER_ONLY          "Configure only the fuzz targets"       OFF)
+option(SS_REQUIRE_ICON_ART     "Require the licensed icon art"         OFF)
+option(WITH_WEBENGINE          "Build against Qt WebEngine"             ON)
+option(SS_UNITY_BUILD          "Monolithic jumbo build of app sources" OFF)
+
 set(SS_ICON_ART_DIR "" CACHE PATH "Checkout of the private licensed icon art (spec 0116)")
-option(SS_UNITY_BUILD          "Monolithic jumbo build of app sources (CI compile-time)" OFF)
 set(SS_UNITY_BATCH_SIZE 8 CACHE STRING
     "Sources per unity TU when SS_UNITY_BUILD=ON (0 = one monolithic TU)")
-
-option(WITH_WEBENGINE          "Build against Qt WebEngine (markdown viewers, PDF reports)" ON)
 
 if(WITH_WEBENGINE)
    add_compile_definitions(SERIAL_STUDIO_WITH_WEBENGINE)
    message(STATUS "WITH_WEBENGINE=ON, building with Qt WebEngine support")
 else()
-   message(STATUS "WITH_WEBENGINE=OFF, markdown viewers will use Qt rich-text and reports will be HTML-only")
+   message(STATUS "WITH_WEBENGINE=OFF, MD viewers will use rich-text and reports will be HTML")
 endif()
 
 #---------------------------------------------------------------------------------------------------
@@ -305,10 +305,6 @@ if(BUILD_COMMERCIAL)
         message(FATAL_ERROR "curl not found in PATH, required to validate license.")
     endif()
 
-    # Credentials go through a payload file, never the curl command line, so they
-    # are not visible in process listings or CI command echoes. Polar is asked first;
-    # Lemon Squeezy answers only for a key Polar does not hold yet (spec 0129). A key
-    # Polar holds reports "status":"granted" and a migrated activation keeps its id.
     set(POLAR_ORGANIZATION_ID "87bbbd8e-30c7-4367-ad23-22a16d3266ae")
     set(POLAR_PAYLOAD_FILE "${CMAKE_BINARY_DIR}/polar-validate-payload.json")
     file(WRITE "${POLAR_PAYLOAD_FILE}"
@@ -420,10 +416,6 @@ message(STATUS "CMAKE_SYSTEM_PROCESSOR: ${CMAKE_SYSTEM_PROCESSOR}")
 #---------------------------------------------------------------------------------------------------
 
 if (UNIX AND NOT APPLE)
-   # Located rather than hardcoded: /usr/bin is not where every distribution (or a Nix / Guix /
-   # container toolchain) keeps binutils, and a path that does not exist turns global LTO into a
-   # link failure with no useful message. Plain ar/ranlib on purpose -- the gcc-ar wrappers are
-   # what this block exists to avoid.
    find_program(SS_AR NAMES ar)
    find_program(SS_RANLIB NAMES ranlib)
    if(SS_AR AND SS_RANLIB)
@@ -567,10 +559,6 @@ include(${CMAKE_SOURCE_DIR}/cmake/Signing.cmake)
 #
 #---------------------------------------------------------------------------------------------------
 
-#
-# The parser-only configure is the fuzz tier and nothing else, so it is a test configure by
-# definition; forcing the option here keeps the documented command to one switch.
-#
 if(SS_PARSER_ONLY)
   set(SS_BUILD_TESTS ON CACHE BOOL "Build the C++ unit-test tier" FORCE)
 endif()
