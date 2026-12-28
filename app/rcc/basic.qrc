@@ -32,6 +32,8 @@
         <file>iconpacks/basic/code/24/reload@2x.png</file>
         <file>iconpacks/basic/code/24/save.png</file>
         <file>iconpacks/basic/code/24/save@2x.png</file>
+        <file>iconpacks/basic/code/24/select-all.png</file>
+        <file>iconpacks/basic/code/24/select-all@2x.png</file>
         <file>iconpacks/basic/code/24/template.png</file>
         <file>iconpacks/basic/code/24/template@2x.png</file>
         <file>iconpacks/basic/code/24/test.png</file>
@@ -370,6 +372,8 @@
         <file>iconpacks/basic/commands/32/joysticks@2x.png</file>
         <file>iconpacks/basic/commands/32/macro.png</file>
         <file>iconpacks/basic/commands/32/macro@2x.png</file>
+        <file>iconpacks/basic/commands/32/menu-bar.png</file>
+        <file>iconpacks/basic/commands/32/menu-bar@2x.png</file>
         <file>iconpacks/basic/commands/32/mf4-log.png</file>
         <file>iconpacks/basic/commands/32/mf4-log@2x.png</file>
         <file>iconpacks/basic/commands/32/mf4.png</file>

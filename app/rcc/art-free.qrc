@@ -220,6 +220,7 @@
         <file>iconpacks/fine-line/code/48/redo.svg</file>
         <file>iconpacks/fine-line/code/48/reload.svg</file>
         <file>iconpacks/fine-line/code/48/save.svg</file>
+        <file>iconpacks/fine-line/code/48/select-all.svg</file>
         <file>iconpacks/fine-line/code/48/template.svg</file>
         <file>iconpacks/fine-line/code/48/test.svg</file>
         <file>iconpacks/fine-line/code/48/undo.svg</file>
@@ -272,6 +273,7 @@
         <file>iconpacks/fine-line/commands/48/left-view.svg</file>
         <file>iconpacks/fine-line/commands/48/macro.svg</file>
         <file>iconpacks/fine-line/commands/48/map.svg</file>
+        <file>iconpacks/fine-line/commands/48/menu-bar.svg</file>
         <file>iconpacks/fine-line/commands/48/mf4-log.svg</file>
         <file>iconpacks/fine-line/commands/48/mf4.svg</file>
         <file>iconpacks/fine-line/commands/48/nasa.svg</file>

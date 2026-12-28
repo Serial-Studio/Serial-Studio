@@ -740,6 +740,7 @@
     {
       "id": "edit.selectAll",
       "title": "Select All",
+      "icon": "code/select-all",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+A"
@@ -754,6 +755,7 @@
     {
       "id": "app.menuBar",
       "title": "Menu Bar",
+      "icon": "commands/menu-bar",
       "tooltip": "Show or hide the menu bar",
       "kind": "toggle",
       "contexts": [],

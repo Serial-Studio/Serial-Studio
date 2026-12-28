@@ -193,3 +193,5 @@ color-rules|three lines of text each led by a color tag|highlight;color rules;te
 signal-filter|noisy trace with the smooth filtered curve drawn over it|signal filter;smoothing;wave|editor/filter
 frequency-markers|spectrum with two marker lines on its peaks|frequency markers;spectrum marker;flag|editor/frequency-markers
 joystick|arcade stick with a red ball, or a game controller where the style has no stick|joystick;game controller;gamepad|commands/joysticks
+select-all|lines of text inside a dashed selection frame|select all;selection;select text|code/select-all
+menu-bar|three stacked bars, the menu glyph|menu;menu bar;hamburger|commands/menu-bar

@@ -1160,6 +1160,16 @@
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
+  "iconpacks/basic/code/24/select-all.png": {
+   "sha256": "0da73b25fcbdd28a15f9510e3e4a1de7b9129163c52dcdb57fe8f0942dff18a1",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/code/24/select-all@2x.png": {
+   "sha256": "ecce65fb706afa25e1a425ba3a177cc1e8e5888045ce7db19083fe0c8c0918e4",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "iconpacks/basic/code/24/template.png": {
    "sha256": "9371f0427b94bbc4caefc44f7100d6fc87c41292055a2b3ed8119308d3c3c9ae",
    "source": "drawn",
@@ -2847,6 +2857,16 @@
   },
   "iconpacks/basic/commands/32/macro@2x.png": {
    "sha256": "e3b67775b5c8048ad8a263c8ca8e22b1e3521ba07a3f2841b14d982a4df79727",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/menu-bar.png": {
+   "sha256": "73f8fe8539bd7419341b9b8cea6d4c6b4e05956bd4938caa6d57e66f6fe267ba",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/menu-bar@2x.png": {
+   "sha256": "1f163b83b24625dc4eb65829449c87d24fa5f8023737d95408e9a08207601180",
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
@@ -8330,6 +8350,11 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "iconpacks/fine-line/code/48/select-all.svg": {
+   "sha256": "982cdc5b8516dbc91aab4fae4843dcc7ddb3c9281845cb75482847323f79de30",
+   "source": "tabler",
+   "license": "MIT"
+  },
   "iconpacks/fine-line/code/48/template.svg": {
    "sha256": "e2253af9deaa1a488895eb20fd2d2005cc609a0b06bac8903f4cd1821d3036be",
    "source": "tabler",
@@ -8587,6 +8612,11 @@
   },
   "iconpacks/fine-line/commands/48/map.svg": {
    "sha256": "255e2b951a7b0d89f3f9e10de9713232d7c5840e2dc9429a5c26fb62b5159bf5",
+   "source": "tabler",
+   "license": "MIT"
+  },
+  "iconpacks/fine-line/commands/48/menu-bar.svg": {
+   "sha256": "e437c69f982e2fa2cb25ad1dcfc6134fede2a37dea978b17acdee57fd6f46f29",
    "source": "tabler",
    "license": "MIT"
   },
@@ -10413,6 +10443,7 @@
   "iconpacks/basic/code/24/redo",
   "iconpacks/basic/code/24/reload",
   "iconpacks/basic/code/24/save",
+  "iconpacks/basic/code/24/select-all",
   "iconpacks/basic/code/24/template",
   "iconpacks/basic/code/24/test",
   "iconpacks/basic/code/24/undo",
@@ -10582,6 +10613,7 @@
   "iconpacks/basic/commands/32/help",
   "iconpacks/basic/commands/32/joysticks",
   "iconpacks/basic/commands/32/macro",
+  "iconpacks/basic/commands/32/menu-bar",
   "iconpacks/basic/commands/32/mf4",
   "iconpacks/basic/commands/32/mf4-log",
   "iconpacks/basic/commands/32/open-project",

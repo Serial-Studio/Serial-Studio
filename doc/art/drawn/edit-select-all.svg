@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs>
+<radialGradient id="s"><stop offset="0" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f4f4f4"/><stop offset="1" stop-color="#d4d4d4"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cd5ff"/><stop offset=".55" stop-color="#64baff"/><stop offset="1" stop-color="#3689e6"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+</defs>
+<ellipse cx="24" cy="43.6" rx="19" ry="3" fill="url(#s)"/>
+<path d="M9,4.5 H39 Q40.5,4.5 40.5,6 V40 Q40.5,41.5 39,41.5 H9 Q7.5,41.5 7.5,40 V6 Q7.5,4.5 9,4.5 Z" fill="url(#p)" stroke="#5b6670" stroke-opacity=".65" stroke-linejoin="round"/>
+<path d="M9,5.5 H39 Q39.5,5.5 39.5,6 V40 Q39.5,40.5 39,40.5 H9 Q8.5,40.5 8.5,40 V6 Q8.5,5.5 9,5.5 Z" fill="none" stroke="url(#h)"/>
+<rect x="11.5" y="9.5" width="25" height="27" rx="1" fill="url(#b)" stroke="#0d52bf" stroke-opacity=".7"/>
+<rect x="12.5" y="10.5" width="23" height="25" rx=".5" fill="none" stroke="url(#h)"/>
+<g fill="#fff">
+<rect x="15" y="14" width="18" height="2.6" rx="1"/>
+<rect x="15" y="19.4" width="14" height="2.6" rx="1"/>
+<rect x="15" y="24.8" width="18" height="2.6" rx="1"/>
+<rect x="15" y="30.2" width="11" height="2.6" rx="1"/>
+</g>
+</svg>

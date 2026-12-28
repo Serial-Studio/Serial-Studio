@@ -11,6 +11,7 @@ code/24/paste
 code/24/redo
 code/24/reload
 code/24/save
+code/24/select-all
 code/24/template
 code/24/test
 code/24/undo
@@ -180,6 +181,7 @@ commands/32/full-screen
 commands/32/help
 commands/32/joysticks
 commands/32/macro
+commands/32/menu-bar
 commands/32/mf4
 commands/32/mf4-log
 commands/32/open-project
