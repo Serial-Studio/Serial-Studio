@@ -226,11 +226,78 @@ def test_provider_recolour_keeps_composites_well_formed():
     assert "#e6e8ea#" not in out
 
 
-def test_art_root_repoints_every_tree(tmp_path, monkeypatch):
-    for name in ("ICONS", "PACKS", "QRC", "HOUSE_QRC"):
+def _art_root(tmp_path, monkeypatch):
+    for name in ("ICONS", "PACKS", "QRC", "QRC_PREFIX", "HOUSE_QRC"):
         monkeypatch.setattr(IP, name, getattr(IP, name))
     IP.use_art_root(tmp_path)
-    assert IP.ICONS == tmp_path / "icons"
-    assert IP.PACKS == tmp_path / "iconpacks"
-    assert IP.QRC == tmp_path / "iconpacks" / "iconpacks.qrc"
-    assert IP.HOUSE_QRC == tmp_path / "art.qrc"
+    return tmp_path.resolve()
+
+
+def test_art_root_repoints_every_tree(tmp_path, monkeypatch):
+    root = _art_root(tmp_path, monkeypatch)
+    assert IP.ICONS == root / "icons"
+    assert IP.PACKS == root / "iconpacks"
+    assert IP.QRC == root / "art.qrc"
+    assert IP.HOUSE_QRC == root / "art.qrc"
+
+
+def test_art_root_qrc_replaces_only_the_pack_lines(tmp_path, monkeypatch):
+    root = _art_root(tmp_path, monkeypatch)
+    folder = _pack(root, "fluent")
+    _write(folder / "widgets" / "48" / "gauge.svg", SVG)
+    _write(
+        root / "art.qrc",
+        '<RCC>\n    <qresource prefix="/">\n'
+        "        <file>actions/Open.svg</file>\n"
+        "        <file>iconpacks/fluent/widgets/48/gone.svg</file>\n"
+        "        <file>icons/widgets/48/gauge.svg</file>\n"
+        "    </qresource>\n</RCC>\n",
+    )
+    IP.cmd_qrc(None)
+    lines = [line.strip() for line in IP.QRC.read_text(encoding="utf-8").split("\n")]
+    assert lines[2:6] == [
+        "<file>actions/Open.svg</file>",
+        "<file>iconpacks/fluent/pack.json</file>",
+        "<file>iconpacks/fluent/widgets/48/gauge.svg</file>",
+        "<file>icons/widgets/48/gauge.svg</file>",
+    ]
+    assert not (root / "iconpacks" / "iconpacks.qrc").exists()
+    errors: list[str] = []
+    IP.check_qrc(errors)
+    assert errors == []
+
+
+def test_normalize_leaves_tracked_files_alone(tree, monkeypatch):
+    folder = _pack(tree, "fluent")
+    raw = (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">'
+        '<path d="M0 0h24v24H0z"/></svg>'
+    )
+    kept = folder / "widgets" / "48" / "gauge.svg"
+    fresh = folder / "widgets" / "48" / "bar.svg"
+    _write(kept, raw)
+    _write(fresh, raw)
+    monkeypatch.setattr(IP, "tracked_files", lambda _: {kept.resolve()})
+    IP.cmd_normalize(type("A", (), {"pack": "fluent"})())
+    assert kept.read_text(encoding="utf-8") == raw
+    assert 'width="48"' in fresh.read_text(encoding="utf-8")
+
+
+def test_art_root_house_sync_skips_what_the_public_qrc_compiles(tmp_path, monkeypatch):
+    root = _art_root(tmp_path / "art", monkeypatch)
+    public = tmp_path / "rcc.qrc"
+    _write(public, "<RCC>\n        <file>icons/buttons/shared.svg</file>\n</RCC>\n")
+    monkeypatch.setattr(IP, "PUBLIC_QRC", public)
+    monkeypatch.setattr(IP, "tracked_files", lambda _: set())
+    _write(root / "icons" / "buttons" / "shared.svg", SVG)
+    _write(root / "icons" / "widgets" / "48" / "bar.svg", SVG)
+    _write(
+        root / "art.qrc",
+        '<RCC>\n    <qresource prefix="/">\n'
+        "        <file>icons/widgets/48/gauge.svg</file>\n"
+        "    </qresource>\n</RCC>\n",
+    )
+    IP.cmd_house_sync(None)
+    text = IP.QRC.read_text(encoding="utf-8")
+    assert "<file>icons/widgets/48/bar.svg</file>" in text
+    assert "shared.svg" not in text

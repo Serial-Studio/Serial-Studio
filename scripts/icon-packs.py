@@ -16,18 +16,23 @@ Subcommands:
                         house art (PySide6) into --out.
   fetch-list PACK       the Icons8 id and target path for every base the pack still lacks,
                         from the mapping's column for the pack's style.
-  normalize PACK        rewrite every pack SVG into the house form: width, height and viewBox
-                        equal to the tier, artwork scaled in a group when the source differs.
+  normalize PACK        rewrite every pack SVG git does not track yet into the house form:
+                        width, height and viewBox equal to the tier, artwork scaled in a group
+                        when the source differs. Committed files are never rewritten.
   compose PACK          build the composite ids (base plus badge or label) from the pack's own
                         base artwork, and copy that artwork to every other plain id the base
                         serves; an id whose base the pack lacks is skipped. pack.json may carry
                         a "badges" map (plus, x, arrow, arrow-up, pencil, warning, no, lock) of
                         disc colours tuned to the style.
   qrc                   regenerate app/rcc/iconpacks/iconpacks.qrc from disk; --exclude PACK
-                        leaves a pack that is still being fetched out of the list.
+                        leaves a pack that is still being fetched out of the list. With
+                        --art-root the pack lines of that checkout's art.qrc are replaced
+                        instead, and every other line of it is kept.
   house-sync            after new house icons land: normalize every house SVG git does not
                         track yet (a fresh Icons8 download; committed files are never rewritten)
                         and add every house file missing from app/rcc/rcc.qrc to its icon block.
+                        With --art-root the list is that checkout's art.qrc, and a file that
+                        app/rcc/rcc.qrc already compiles is left out: one path, one resource.
 
 Usage: python3 scripts/icon-packs.py <subcommand> [options]
 """
@@ -49,7 +54,9 @@ ROOT = Path(__file__).resolve().parent.parent
 ICONS = ROOT / "app" / "rcc" / "icons"
 PACKS = ROOT / "app" / "rcc" / "iconpacks"
 QRC = PACKS / "iconpacks.qrc"
-HOUSE_QRC = ROOT / "app" / "rcc" / "rcc.qrc"
+QRC_PREFIX = ""
+PUBLIC_QRC = ROOT / "app" / "rcc" / "rcc.qrc"
+HOUSE_QRC = PUBLIC_QRC
 FREE_QRC = ROOT / "app" / "rcc" / "art-free.qrc"
 SPEC = ROOT / "doc" / "claude" / "specs" / "0115-icon-packs"
 MAPPING = SPEC / "icons8-map.csv"
@@ -182,6 +189,18 @@ def plain_id(row: dict) -> str | None:
     return None
 
 
+def tracked_files(folder: Path) -> set[Path]:
+    """Every file under @p folder that git tracks, resolved; empty outside a repository."""
+    listing = subprocess.run(
+        ["git", "ls-files", "-z"],
+        capture_output=True,
+        text=True,
+        check=False,
+        cwd=folder,
+    ).stdout
+    return {(folder / name).resolve() for name in listing.split("\0") if name}
+
+
 def rel(path: Path) -> str:
     """A path for messages: repository-relative when inside the tree, absolute otherwise."""
     try:
@@ -280,11 +299,12 @@ def check_qrc(errors: list[str]) -> None:
                 and path.name != ".DS_Store"
             ):
                 on_disk.add(path.relative_to(PACKS).as_posix())
-    listed = set(re.findall(r"<file>([^<]+)</file>", QRC.read_text(encoding="utf-8")))
+    entries = re.findall(r"<file>([^<]+)</file>", QRC.read_text(encoding="utf-8"))
+    listed = {e[len(QRC_PREFIX) :] for e in entries if e.startswith(QRC_PREFIX)}
     for missing in sorted(on_disk - listed):
-        errors.append(f"iconpacks.qrc: {missing} is on disk but not listed (run `qrc`)")
+        errors.append(f"{QRC.name}: {missing} is on disk but not listed (run `qrc`)")
     for stale in sorted(listed - on_disk):
-        errors.append(f"iconpacks.qrc: {stale} is listed but not on disk (run `qrc`)")
+        errors.append(f"{QRC.name}: {stale} is listed but not on disk (run `qrc`)")
 
 
 def cmd_check(args: argparse.Namespace) -> int:
@@ -304,7 +324,7 @@ def cmd_check(args: argparse.Namespace) -> int:
     if QRC.is_file():
         check_qrc(errors)
     else:
-        errors.append("iconpacks.qrc is missing (run `qrc`)")
+        errors.append(f"{QRC.name} is missing (run `qrc`)")
     for message in errors:
         print(f"error: {message}")
     print(f"icon-packs: {'CLEAN' if not errors else f'{len(errors)} error(s)'}")
@@ -473,9 +493,13 @@ def normalize_svg(path: Path, tier: int) -> bool:
 
 
 def cmd_normalize(args: argparse.Namespace) -> int:
+    """Only files git does not track are normalized: committed pack art is never rewritten."""
     folder = PACKS / args.pack
+    tracked = tracked_files(folder)
     changed = 0
     for path in sorted(folder.rglob("*.svg")):
+        if path.resolve() in tracked:
+            continue
         parts = path.relative_to(folder).parts
         tier = int(parts[1]) if len(parts) == 3 and parts[1].isdigit() else 48
         if normalize_svg(path, tier):
@@ -876,12 +900,27 @@ def cmd_qrc(args: argparse.Namespace) -> int:
                 and path.name != ".DS_Store"
             ):
                 entries.append(path.relative_to(PACKS).as_posix())
-    lines = ["<RCC>", '    <qresource prefix="/iconpacks">']
-    lines += [f"        <file>{entry}</file>" for entry in sorted(entries)]
-    lines += ["    </qresource>", "</RCC>", ""]
+    files = [f"        <file>{QRC_PREFIX}{entry}</file>" for entry in sorted(entries)]
+    if QRC_PREFIX:
+        lines = splice_pack_lines(QRC.read_text(encoding="utf-8").split("\n"), files)
+    else:
+        lines = ["<RCC>", '    <qresource prefix="/iconpacks">']
+        lines += files + ["    </qresource>", "</RCC>", ""]
     QRC.write_text("\n".join(lines), encoding="utf-8", newline="\n")
     print(f"qrc: {len(entries)} file(s) listed")
     return 0
+
+
+def splice_pack_lines(lines: list[str], files: list[str]) -> list[str]:
+    """Replaces the pack lines of a shared qrc with @p files and keeps every other line."""
+    marker = f"<file>{QRC_PREFIX}"
+    old = [i for i, line in enumerate(lines) if line.strip().startswith(marker)]
+    if old:
+        at = old[0]
+    else:
+        at = next(i for i, line in enumerate(lines) if "</qresource>" in line)
+    kept = [line for i, line in enumerate(lines) if i not in set(old)]
+    return kept[:at] + files + kept[at:]
 
 
 # ------------------------------------------------------------------------------------------------
@@ -891,26 +930,21 @@ def cmd_qrc(args: argparse.Namespace) -> int:
 
 def cmd_house_sync(_: argparse.Namespace) -> int:
     """Only files git does not track are normalized: the committed house set is never rewritten."""
-    tracked = set(
-        subprocess.run(
-            ["git", "ls-files", "--", str(ICONS)],
-            capture_output=True,
-            text=True,
-            check=False,
-            cwd=ROOT,
-        ).stdout.split()
-    )
+    tracked = tracked_files(ICONS)
     normalized = 0
     for path in sorted(ICONS.rglob("*.svg")):
         parts = path.relative_to(ICONS).parts
         if len(parts) != 3 or not parts[1].isdigit():
             continue
-        if path.relative_to(ROOT).as_posix() in tracked:
+        if path.resolve() in tracked:
             continue
         if normalize_svg(path, int(parts[1])):
             normalized += 1
     text = HOUSE_QRC.read_text(encoding="utf-8")
     listed = set(re.findall(r"<file>(icons/[^<]+)</file>", text))
+    if HOUSE_QRC != PUBLIC_QRC and PUBLIC_QRC.is_file():
+        public = PUBLIC_QRC.read_text(encoding="utf-8")
+        listed |= set(re.findall(r"<file>(icons/[^<]+)</file>", public))
     on_disk = {f"icons/{p.relative_to(ICONS).as_posix()}" for p in ICONS.rglob("*.svg")}
     missing = sorted(on_disk - listed)
     if missing:
@@ -945,10 +979,12 @@ def cmd_house_sync(_: argparse.Namespace) -> int:
 
 def use_art_root(root: Path) -> None:
     """Points every tree at the private art checkout (spec 0116)."""
-    global ICONS, PACKS, QRC, HOUSE_QRC
+    global ICONS, PACKS, QRC, QRC_PREFIX, HOUSE_QRC
+    root = root.resolve()
     ICONS = root / "icons"
     PACKS = root / "iconpacks"
-    QRC = PACKS / "iconpacks.qrc"
+    QRC = root / "art.qrc"
+    QRC_PREFIX = "iconpacks/"
     HOUSE_QRC = root / "art.qrc"
 
 
