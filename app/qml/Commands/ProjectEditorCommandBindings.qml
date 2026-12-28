@@ -45,6 +45,7 @@ QtObject {
     "editor.redo": root.cmdEditorRedo,
     "editor.importProto": root.cmdEditorImportProto,
     "editor.restoreBackup": root.cmdEditorRestoreBackup,
+    "editor.close": root.cmdEditorClose,
     "editor.lock": root.cmdEditorLock,
     "editor.addDevice": root.cmdEditorAddDevice,
     "editor.addGroup": root.cmdEditorAddGroup,
@@ -141,6 +142,11 @@ QtObject {
   readonly property QtObject cmdEditorRestoreBackup: QtObject {
     readonly property bool visible: root.editorWindow !== null
     function run() { root.editorWindow.showBackupRecovery() }
+  }
+
+  readonly property QtObject cmdEditorClose: QtObject {
+    readonly property bool visible: root.editorWindow !== null
+    function run() { root.editorWindow.close() }
   }
 
   readonly property QtObject cmdEditorLock: QtObject {

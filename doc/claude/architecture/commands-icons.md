@@ -232,13 +232,19 @@ A fourth render surface of the same catalog: `layouts/menubar.json`, surface `me
   the foreign ones at load), `role` (`about` / `preferences` / `quit` / `application`: macOS moves
   the item to the application menu, elsewhere it stays where it was authored) and `anyOf` (the
   first id the active window binds wins, e.g. `editor.open` over `project.open`).
+- **Role items sit where Windows puts them**, since only Windows and Linux show them in place:
+  Preferences closes Edit, License Management and About close Help, and File ends with two
+  `app.quit` nodes. The `macos` one is plain; the `other` one is `anyOf` `editor.close` first, so
+  the Project Editor's File menu ends with Close Project Editor and never offers Quit.
 - **macOS:** `Widgets/NativeMenuBar.qml`, one app-wide `Qt.labs.platform` `MenuBar` loaded by URL
   from `main.qml`. `main.cpp` leaves `AA_DontUseNativeMenuBar` unset on macOS only; QML popups
   stay non-native. Entries are never hidden: no binding or `visible === false` means disabled.
   Every non-role item is pinned to `NoRole`, or Qt's text heuristic relocates titles containing
   "Setup" or "About".
 - **Windows and Linux:** `Widgets/WindowMenuBar.qml`, shown while `Cpp_NativeWindow.menuBarVisible`
-  (on by default, Preferences > Layout) and hidden while its window is full screen.
+  (on by default, Preferences > Layout) and hidden while its window is full screen. The Project
+  Editor passes `interactive: editorInteractive`, which hides a title-bar bar while the lock or
+  mode overlay is up; a strip keeps its row, blurred and disabled with the layout.
   It reparents its `MenuBar` into the CSD title bar (`titlebarItem(window)`, `leadingInset`) or
   takes a 26 px row at the top of the window layout. Menus are `CommandMenu` instances, so entries
   the window does not bind are left out, and there are no shortcut hints. Menus that do not fit

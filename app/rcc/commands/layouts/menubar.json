@@ -77,13 +77,19 @@
         },
         {
           "type": "command",
-          "id": "app.preferences",
-          "role": "preferences"
+          "id": "app.quit",
+          "role": "quit",
+          "platform": "macos"
         },
         {
           "type": "command",
           "id": "app.quit",
-          "role": "quit"
+          "anyOf": [
+            "editor.close",
+            "app.quit"
+          ],
+          "role": "quit",
+          "platform": "other"
         }
       ]
     },
@@ -133,6 +139,14 @@
         {
           "type": "command",
           "id": "palette.open"
+        },
+        {
+          "type": "separator"
+        },
+        {
+          "type": "command",
+          "id": "app.preferences",
+          "role": "preferences"
         }
       ]
     },
@@ -571,11 +585,6 @@
         {
           "type": "command",
           "id": "app.problems"
-        },
-        {
-          "type": "command",
-          "id": "license.activate",
-          "role": "application"
         }
       ]
     },
@@ -632,6 +641,11 @@
         },
         {
           "type": "separator"
+        },
+        {
+          "type": "command",
+          "id": "license.activate",
+          "role": "application"
         },
         {
           "type": "command",

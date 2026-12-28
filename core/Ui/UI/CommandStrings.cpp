@@ -25,7 +25,7 @@
 #include <QtTranslation>
 
 // clang-format off
-[[maybe_unused]] static constexpr std::array<const char*, 377> kCommandStrings = {{
+[[maybe_unused]] static constexpr std::array<const char*, 379> kCommandStrings = {{
   QT_TRANSLATE_NOOP("Commands", "3D Plot"),
   QT_TRANSLATE_NOOP("Commands", "AI Assistant"),
   QT_TRANSLATE_NOOP("Commands", "AI Wiki & Chat"),
@@ -148,8 +148,10 @@
   QT_TRANSLATE_NOOP("Commands", "Clear the console output"),
   QT_TRANSLATE_NOOP("Commands", "Clock"),
   QT_TRANSLATE_NOOP("Commands", "Close"),
+  QT_TRANSLATE_NOOP("Commands", "Close Project Editor"),
   QT_TRANSLATE_NOOP("Commands", "Close Window"),
   QT_TRANSLATE_NOOP("Commands", "Close session file"),
+  QT_TRANSLATE_NOOP("Commands", "Close the Project Editor window"),
   QT_TRANSLATE_NOOP("Commands", "Collapse All"),
   QT_TRANSLATE_NOOP("Commands", "Collapse Duplicates"),
   QT_TRANSLATE_NOOP("Commands", "Collapse repeated console lines"),
