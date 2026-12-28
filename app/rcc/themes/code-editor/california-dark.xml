@@ -4,7 +4,7 @@
   <style name="Text" foreground="#DFDFE0" background="#1E1E1E"/>
   <style name="Selection" background="#3F638B" foreground="#FFFFFF"/>
   <style name="LineNumber" foreground="#8C8C8C" background="#1E1E1E"/>
-  <style name="CurrentLine" background="#2A2A2A"/>
+  <style name="CurrentLine" background="#252525"/>
   <style name="CurrentLineNumber" foreground="#DFDFE0" bold="true"/>
   <style name="Occurrences" background="#3A3A3A"/>
   <style name="SearchResult" background="#4A3F1E" foreground="#FFFFFF"/>
@@ -23,7 +23,7 @@
   <style name="Preprocessor" foreground="#FD8F3F"/>
 
   <!-- Braces and Matching -->
-  <style name="Parentheses" background="#3F638B" foreground="#FFFFFF"/>
+  <style name="Parentheses" background="#4A4A4A" foreground="#FFFFFF"/>
   <style name="ParenthesesMismatch" background="#FF453A" foreground="#FFFFFF"/>
 
   <!-- Errors and Warnings -->

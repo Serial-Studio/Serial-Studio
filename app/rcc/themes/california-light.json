@@ -31,7 +31,7 @@
   },
   "colors": {
     "groupbox_border": "#CBCBCB",
-    "groupbox_background": "#F2F2F2",
+    "groupbox_background": "#F6F6F6",
     "groupbox_hard_border": "#CBCBCB",
 
     "pane_background": "#FCFCFC",
@@ -56,7 +56,7 @@
     "alarm": "#E9152D",
     "alarm_info": "#007EAE",
     "alarm_ok": "#008932",
-    "alarm_warning": "#D57406",
+    "alarm_warning": "#C55300",
     "alarm_critical": "#E9152D",
     "dashboard_background": "#E4E4E4",
 
@@ -85,7 +85,7 @@
     "alternate_base": "#F0F0F0",
     "placeholder_text": "#6A6A6F",
     "highlighted_text": "#FFFFFF",
-    "switch_highlight": "#007AFF",
+    "switch_highlight": "#0071E3",
 
     "console_text": "#1D1D1F",
     "console_base": "#FFFFFF",
@@ -116,7 +116,7 @@
     "taskbar_bottom": "#E5E5E5",
     "taskbar_border": "#D3D3D3",
     "taskbar_separator": "#D3D3D3",
-    "taskbar_highlight": "#1E6EF4",
+    "taskbar_highlight": "#0071E3",
     "taskbar_indicator_active": "#1D1D1F",
     "taskbar_indicator_inactive": "#C0C0C0",
     "taskbar_checked_button_top": "#D3D3D3",
@@ -127,14 +127,14 @@
     "start_menu_border": "#CBCBCB",
     "start_menu_highlight": "#0071E3",
     "start_menu_background": "#FCFCFC",
-    "start_menu_gradient_top": "#1E6EF4",
-    "start_menu_version_text": "#FFFFFF",
-    "start_menu_gradient_bottom": "#0064D2",
+    "start_menu_gradient_top": "#F2F2F2",
+    "start_menu_version_text": "#636366",
+    "start_menu_gradient_bottom": "#E5E5E5",
     "start_menu_highlighted_text": "#FFFFFF",
     "start_menu_button_gradient_enabled": false,
 
-    "snap_indicator_border": "#007AFF",
-    "snap_indicator_background": "#40007AFF",
+    "snap_indicator_border": "#0071E3",
+    "snap_indicator_background": "#400071E3",
     "canvas_grid": "#3D1D1D1F",
 
     "table_text": "#1D1D1F",

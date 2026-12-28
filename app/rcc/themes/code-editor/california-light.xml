@@ -27,7 +27,7 @@
   <style name="ParenthesesMismatch" background="#E9152D" foreground="#FFFFFF"/>
 
   <!-- Errors and Warnings -->
-  <style name="Warning" underlineColor="#D57406" underlineStyle="SingleUnderline"/>
+  <style name="Warning" underlineColor="#C55300" underlineStyle="SingleUnderline"/>
   <style name="Error" underlineColor="#E9152D" underlineStyle="SingleUnderline"/>
   <style name="DisabledCode" foreground="#8E8E93"/>
 
