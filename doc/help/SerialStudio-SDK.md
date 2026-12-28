@@ -67,7 +67,7 @@ apiCall("io.ble.writeCharacteristic",
         { characteristicUuid: "fff1", data: "<base64 of 5600030C>" });
 ```
 
-Any command in the [API Reference](API-Reference.md) works from a script. Every call can fail (a wrong UUID, a disconnected device, a Pro-only command on a Free build), so check `ok`. `apiCall` has no allow-list, rate limit or payload cap.
+The commands in the [API Reference](API-Reference.md) work from a script, except a short list a project's scripts are refused: extension installs, license changes, `ui.automation.click` and `ui.automation.key`, and opening or saving any project file but the script's own (see [Frame Parser Scripting](Frame-Parser.md#calling-any-api-command-apicall)). Every call can fail (a wrong UUID, a disconnected device, a Pro-only command on a Free build, a refused command), so check `ok`. `apiCall` has no allow-list, rate limit or payload cap.
 
 ## The result envelope
 

@@ -95,11 +95,6 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   `api-schema.json` after it) still says `none` shows the application logo; since spec 0120 it
   shows no icon, as the help page says. The fix is the C++ string plus the same edit in the
   snapshot; the schema step of `build-linux` in `ci.yml` proves the two agree.
-- [ ] `doc/help/Frame-Parser.md` ("Calling any API command") still says the full command catalog
-  is callable from a project's scripts. Scripts and macros are refused the extension and
-  licensing mutators, `ui.automation.click` and `ui.automation.key`, and `project.open` or
-  `project.save` of any file but the project's own. The page needs that sentence; it is a
-  generator input, so it goes in its own commit with a `sanitize-commit.py` run.
 
 ## Maintainer steps
 

@@ -6793,7 +6793,7 @@ python test_api.py send dashboard.getStatus
 
 ## Calling the API from Frame Parsers, Transforms, and Canvas Widgets
 
-Lua and JavaScript project scripts can call any command in this reference through `apiCall()`, with no TCP socket: the call is dispatched in process on the dashboard thread. A project's own scripts are first-party code, so the gateway has no allow-list, rate limit or payload cap for them. Consent prompts apply only to remote clients, except that starting a program asks once per project whoever causes it. See [Consent Prompts](#consent-prompts) and [Frame Parser Scripting](Frame-Parser.md).
+Lua and JavaScript project scripts can call the commands in this reference through `apiCall()`, with no TCP socket: the call is dispatched in process on the dashboard thread. A project's own scripts are first-party code, so the gateway has no allow-list, rate limit or payload cap for them. A short list is refused to scripts and macros instead: extension installs, license changes, `ui.automation.click` and `ui.automation.key`, and opening or saving any project file but the script's own (the table is in [Frame Parser Scripting](Frame-Parser.md#calling-any-api-command-apicall)). Consent prompts apply only to remote clients, except that starting a program asks once per project whoever causes it. See [Consent Prompts](#consent-prompts) and [Frame Parser Scripting](Frame-Parser.md).
 
 ```lua
 local r = apiCall("project.dataset.list")

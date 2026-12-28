@@ -174,7 +174,7 @@ A macro is a plain text file with a `.js` or `.lua` suffix. The Macros window's 
 | `delay()` cap | 3600000 ms (1 hour) |
 | Verify budget (JavaScript) | 2000 ms |
 
-A macro can call any command the catalog lists, including the mutating `project.*` commands. Commands that offer a `dryRun` parameter honor it from a macro as well.
+A macro can call the commands the catalog lists, including the mutating `project.*` commands. It is refused the same short list as a project's scripts: extension installs, license changes, `ui.automation.click` and `ui.automation.key`, and opening or saving any project file but the open one (the table is in [Frame Parser Scripting](Frame-Parser.md#calling-any-api-command-apicall)). Commands that offer a `dryRun` parameter honor it from a macro as well.
 
 ## See also
 

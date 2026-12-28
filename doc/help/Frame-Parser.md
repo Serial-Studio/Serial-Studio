@@ -780,7 +780,17 @@ Script-driven changes are ephemeral. The user's toolbar toggles, **Points** spin
 
 Use `apiCall` when none of the dedicated helpers (`deviceWrite`, `actionFire`, the [dashboard helpers](#controlling-the-dashboard-clearplots-and-friends)) covers what you need. It's the same command surface exposed on TCP port 7777 for external clients. Frame parsers (free and Pro) can call it; calls from dataset transforms and Canvas widgets need a Pro license (see [Pro vs Free](Pro-vs-Free.md)); the control loop can call it too.
 
-The project's own scripts are first-party, so the gateway is ungated for them: the full command catalog is callable with no allow-list, no rate limit and no payload cap. The consent gates live on the network side. A remote TCP client still clears the user-consent prompts before any device write and before installing or replacing project scripts.
+The project's own scripts are first-party, so the gateway has no allow-list, no rate limit and no payload cap for them. The consent gates live on the network side. A remote TCP client still clears the user-consent prompts before any device write and before installing or replacing project scripts.
+
+A project file can come from someone else, so a short list of commands is refused to a project's scripts and to [macros](Macros.md). The call asks nothing: it returns `ok: false` with an `error` saying the command is not available to a project's scripts.
+
+| Refused from a script | Why |
+|-----------------------|-----|
+| `extensions.addRepository`, `extensions.removeRepository`, `extensions.install`, `extensions.uninstall` | Installing code is your decision, not the project's. |
+| `licensing.activate`, `licensing.activateOffline`, `licensing.deactivate`, `licensing.enableTrial`, `licensing.setLicense` | Changing the license is your decision, not the project's. |
+| `ui.automation.click`, `ui.automation.key` | A script that clicks and types can do anything you can do in the windows. The commands that only read them (`ui.automation.listWindows`, `ui.automation.listElements`, `ui.automation.screenshot`) still work. |
+| `project.open` of any file but the project's own | The answer to "Allow this project to launch programs?" is remembered per project file, and a script that opened another project could use that project's answer. |
+| `project.save` to any file but the project's own, or through a Save dialog | A script that saved over another project's file would take over that project's launch answer. |
 
 One exception applies to every caller: starting a program (`system.exec`, or a Process I/O source launching its program) asks once per project (see [Control Loop](Control-Loop.md) and [Process I/O](Drivers-Process-IO.md#launch-consent)).
 
