@@ -8,6 +8,8 @@
 
 #pragma once
 
+#include <QVariant>
+
 #include "Core/DataModel/Frame.h"
 
 class QStandardItemModel;
@@ -27,5 +29,12 @@ void appendOutputValueRows(QStandardItemModel* model, const OutputWidget& widget
  *        Position Labels for a knob, and a text field's placeholder and send-button dress.
  */
 void appendOutputPresentationRows(QStandardItemModel* model, const OutputWidget& widget);
+
+/**
+ * @brief Applies one of the numeric range rows (Minimum, Maximum, Step, Initial Value) to
+ *        @p widget. Pure field mutation: the caller commits the control through the project
+ *        model.
+ */
+void applyOutputRangeField(int parameter, const QVariant& value, OutputWidget& widget);
 
 }  // namespace DataModel

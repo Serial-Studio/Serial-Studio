@@ -45,6 +45,11 @@ enum class OutputReplyRole : quint8 {
 };
 
 /**
+ * @brief The role the reply picker row @p parameter edits.
+ */
+[[nodiscard]] OutputReplyRole outputReplyRole(int parameter);
+
+/**
  * @brief Resolves a reply picker index onto @p widget. Index 0 is "None"; an index past the end
  *        also unbinds. Walks the datasets exactly as the picker listed them.
  */

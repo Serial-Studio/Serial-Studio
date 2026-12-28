@@ -335,3 +335,28 @@ void DataModel::appendOutputPresentationRows(QStandardItemModel* model, const Ou
   if (widget.type == OutputWidgetType::TextField)
     appendTextFieldRows(model, widget);
 }
+
+//--------------------------------------------------------------------------------------------------
+// Commit
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Applies one numeric range row to the widget; see the header.
+ */
+void DataModel::applyOutputRangeField(const int parameter,
+                                      const QVariant& value,
+                                      OutputWidget& widget)
+{
+  SS_ASSERT_LOG(parameter == kOutputWidget_MinValue || parameter == kOutputWidget_MaxValue
+                || parameter == kOutputWidget_StepSize || parameter == kOutputWidget_InitialValue);
+
+  const double number = SerialStudio::toDouble(value);
+  if (parameter == kOutputWidget_MinValue)
+    widget.minValue = number;
+  else if (parameter == kOutputWidget_MaxValue)
+    widget.maxValue = number;
+  else if (parameter == kOutputWidget_StepSize)
+    widget.stepSize = number;
+  else
+    widget.initialValue = number;
+}

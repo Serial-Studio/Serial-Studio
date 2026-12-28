@@ -344,6 +344,23 @@ void DataModel::applyOutputStateTarget(OutputWidget& widget,
 }
 
 /**
+ * @brief Maps a reply picker row onto the role it edits; see the header.
+ */
+DataModel::OutputReplyRole DataModel::outputReplyRole(const int parameter)
+{
+  SS_ASSERT_LOG(parameter == kOutputWidget_ReplyToken || parameter == kOutputWidget_ReplyCode
+                || parameter == kOutputWidget_ReplyMessage);
+
+  if (parameter == kOutputWidget_ReplyToken)
+    return OutputReplyRole::Token;
+
+  if (parameter == kOutputWidget_ReplyCode)
+    return OutputReplyRole::Code;
+
+  return OutputReplyRole::Message;
+}
+
+/**
  * @brief Resolves a reply picker index onto the widget's token, code or message id (spec 0110).
  */
 void DataModel::applyOutputReplyTarget(OutputWidget& widget,

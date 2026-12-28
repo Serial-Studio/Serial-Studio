@@ -45,6 +45,7 @@
 #include "IO/ConnectionManager.h"
 #include "ProjectEditor/EditorForms/OutputJoystickRows.h"
 #include "ProjectEditor/EditorForms/OutputStateRows.h"
+#include "ProjectEditor/EditorForms/OutputValueRows.h"
 #include "ProjectEditor/ProjectEditor.h"
 #include "ProjectEditorItemIds.h"
 #include "UI/Alarms/SoundTheme.h"
@@ -1323,8 +1324,9 @@ void EditorCommit::applyOutputWidgetField(QStandardItem* item, DataModel::Output
 {
   const auto id    = item->data(ParameterType);
   const auto value = item->data(EditableValue);
+  const auto param = static_cast<OutputWidgetItem>(id.toInt());
 
-  switch (static_cast<OutputWidgetItem>(id.toInt())) {
+  switch (param) {
     case kOutputWidget_Title:
       widget.title = value.toString();
       break;
@@ -1350,7 +1352,7 @@ void EditorCommit::applyOutputWidgetField(QStandardItem* item, DataModel::Output
     case kOutputWidget_ShowTitle:
     case kOutputWidget_SpringReturn:
     case kOutputWidget_PositionLabels:
-      applyPresentationField(static_cast<OutputWidgetItem>(id.toInt()), value, widget);
+      applyPresentationField(param, value, widget);
       break;
     case kOutputWidget_OnLabel:
       widget.onLabel = value.toString();
@@ -1370,16 +1372,9 @@ void EditorCommit::applyOutputWidgetField(QStandardItem* item, DataModel::Output
       DataModel::applyOutputStateTarget(widget, m_model, value.toInt());
       break;
     case kOutputWidget_ReplyToken:
-      DataModel::applyOutputReplyTarget(
-        widget, m_model, DataModel::OutputReplyRole::Token, value.toInt());
-      break;
     case kOutputWidget_ReplyCode:
-      DataModel::applyOutputReplyTarget(
-        widget, m_model, DataModel::OutputReplyRole::Code, value.toInt());
-      break;
     case kOutputWidget_ReplyMessage:
-      DataModel::applyOutputReplyTarget(
-        widget, m_model, DataModel::OutputReplyRole::Message, value.toInt());
+      DataModel::applyOutputReplyTarget(widget, m_model, outputReplyRole(param), value.toInt());
       break;
     case kOutputWidget_StateOnValue:
       widget.stateOnValue = value.toString();
@@ -1388,16 +1383,10 @@ void EditorCommit::applyOutputWidgetField(QStandardItem* item, DataModel::Output
       widget.stateConfirmMs = qBound(0, value.toInt(), DataModel::kMaxOutputStateConfirmMs);
       break;
     case kOutputWidget_MinValue:
-      widget.minValue = SerialStudio::toDouble(value);
-      break;
     case kOutputWidget_MaxValue:
-      widget.maxValue = SerialStudio::toDouble(value);
-      break;
     case kOutputWidget_StepSize:
-      widget.stepSize = SerialStudio::toDouble(value);
-      break;
     case kOutputWidget_InitialValue:
-      widget.initialValue = SerialStudio::toDouble(value);
+      applyOutputRangeField(param, value, widget);
       break;
     case kOutputWidget_InputKind:
       widget.inputKind = static_cast<DataModel::OutputInputKind>(
@@ -1417,6 +1406,17 @@ void EditorCommit::applyOutputWidgetField(QStandardItem* item, DataModel::Output
       break;
     case kOutputWidget_TxEncoding:
       widget.txEncoding = value.toInt();
+      break;
+    case kOutputWidget_JoystickSlot:
+    case kOutputWidget_JoystickInput:
+    case kOutputWidget_JoystickIndex:
+    case kOutputWidget_JoystickMode:
+    case kOutputWidget_JoystickRest:
+    case kOutputWidget_JoystickInvert:
+    case kOutputWidget_JoystickDeadzone:
+    case kOutputWidget_JoystickSpeed:
+    case kOutputWidget_JoystickHold:
+      applyOutputJoystickField(param, value, widget);
       break;
   }
 }
@@ -1443,10 +1443,7 @@ void EditorCommit::onOutputWidgetItemChanged(QStandardItem* item)
       m_editor.m_forms.buildOutputWidgetModel(m_editor.m_selectedOutputWidget);
     }
   } else {
-    if (isOutputJoystickField(param))
-      applyOutputJoystickField(param, value, m_editor.m_selectedOutputWidget);
-    else
-      applyOutputWidgetField(item, m_editor.m_selectedOutputWidget);
+    applyOutputWidgetField(item, m_editor.m_selectedOutputWidget);
 
     if (param == kOutputWidget_Checkable || param == kOutputWidget_StateSource
         || param == kOutputWidget_InputKind || param == kOutputWidget_ReplyToken
