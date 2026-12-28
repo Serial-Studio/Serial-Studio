@@ -308,19 +308,6 @@ Item {
     }
 
     Label {
-      Layout.columnSpan: 2
-      Layout.fillWidth: true
-      Layout.topMargin: -2
-      opacity: 0.7
-      wrapMode: Text.WordWrap
-      visible: Qt.platform.os !== "osx"
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-      text: qsTr("Adds File, Edit, View and the other menus to the top of each window. "
-                 + "Hidden in full screen.")
-    }
-
-    Label {
       text: qsTr("Show Alignment Guides")
       color: Cpp_ThemeManager.colors["text"]
     } Widgets.Toggle {
