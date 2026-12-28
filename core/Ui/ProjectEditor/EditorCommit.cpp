@@ -43,6 +43,7 @@
 #include "DataModel/FrameBuilder.h"
 #include "DataModel/ProjectModel.h"
 #include "IO/ConnectionManager.h"
+#include "ProjectEditor/EditorForms/OutputJoystickRows.h"
 #include "ProjectEditor/EditorForms/OutputStateRows.h"
 #include "ProjectEditor/ProjectEditor.h"
 #include "ProjectEditorItemIds.h"
@@ -1436,13 +1437,20 @@ void EditorCommit::onOutputWidgetItemChanged(QStandardItem* item)
     const auto newType = static_cast<DataModel::OutputWidgetType>(value.toInt());
     if (m_editor.m_selectedOutputWidget.type != newType) {
       m_editor.m_selectedOutputWidget.type = newType;
+      if (!joystickBindingFits(m_editor.m_selectedOutputWidget.joystick, newType))
+        m_editor.m_selectedOutputWidget.joystick = JoystickBinding();
+
       m_editor.m_forms.buildOutputWidgetModel(m_editor.m_selectedOutputWidget);
     }
   } else {
-    applyOutputWidgetField(item, m_editor.m_selectedOutputWidget);
+    if (isOutputJoystickField(param))
+      applyOutputJoystickField(param, value, m_editor.m_selectedOutputWidget);
+    else
+      applyOutputWidgetField(item, m_editor.m_selectedOutputWidget);
+
     if (param == kOutputWidget_Checkable || param == kOutputWidget_StateSource
         || param == kOutputWidget_InputKind || param == kOutputWidget_ReplyToken
-        || param == kOutputWidget_Style)
+        || param == kOutputWidget_Style || outputJoystickFieldReshapesForm(param))
       m_editor.m_forms.buildOutputWidgetModel(m_editor.m_selectedOutputWidget);
   }
 

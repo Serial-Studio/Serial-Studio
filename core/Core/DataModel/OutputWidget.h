@@ -26,6 +26,8 @@
 #include <QtGlobal>
 #include <QVariant>
 
+#include "Core/DataModel/JoystickBinding.h"
+
 /**
  * @file OutputWidget.h
  * @brief The output-widget vocabulary of the project model: the control struct, its enums and
@@ -169,6 +171,8 @@ struct alignas(8) OutputWidget {
   QString units;                   ///< Suffix shown beside the value, e.g. "%"
   bool quantize     = false;       ///< Number field: snap a typed value to Step from Min
   bool springReturn = false;       ///< Selector: returns to Initial Value on release
+
+  JoystickBinding joystick;  ///< Joystick input that drives the control (spec 0140); unbound
 };
 
 static_assert(sizeof(OutputWidget) % alignof(OutputWidget) == 0, "Unaligned OutputWidget struct");

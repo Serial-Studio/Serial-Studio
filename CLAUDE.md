@@ -265,6 +265,7 @@ breaks silently in each one: [doc/claude/subsystem-contracts.md](doc/claude/subs
 | A dataset property or any API-surface generator (specs 0036, 0037) | [project.md](doc/claude/architecture/project.md) "Dataset Property Registry", `project.md` "Generated API Surfaces" |
 | A toolbar button, palette entry, context menu, shortcut, or fixed icon (specs 0028/0063) | [commands-icons.md](doc/claude/architecture/commands-icons.md) "Icons", `commands-icons.md` "Commands" |
 | Installable widgets, `UI::WidgetExtensions` (spec 0038) | [dashboard.md](doc/claude/architecture/dashboard.md) "Widget Extensions" |
+| Joystick control: `UI::Joysticks`, `JoystickRouter`, `Widgets::Output::ControlRegistry`, a control's `joystick` binding, `lib/QJoysticks` (spec 0140) | [dashboard.md](doc/claude/architecture/dashboard.md) "Joystick Control" |
 | Alarm bands: `UI::AlarmMonitor` trackers, the annunciator's band points, the Project Editor's Alarm Bands buttons, the `suppressAlarms` or `alarmsWhileVisible` option (specs 0093/0105) | [dashboard.md](doc/claude/architecture/dashboard.md) "Alarm Bands" |
 | `core/Ui/Console/Annotations.*`, `ConsoleAnnotations.qml` (spec 0059) | [dashboard.md](doc/claude/architecture/dashboard.md) "Frame annotation layer" |
 | `core/Api/API/Mirror/`, `streamAvailable()` (spec 0040) | [mirror.md](doc/claude/architecture/mirror.md) "Wire protocol" |

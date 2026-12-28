@@ -26,6 +26,7 @@ import QtQuick.Controls
 import SerialStudio
 
 import "Widgets" as Widgets
+import "Commands" as Commands
 import "Dialogs" as Dialogs
 import "MainWindow" as MainWindow
 import "ProjectEditor" as ProjectEditor
@@ -43,6 +44,11 @@ Item {
   // focus-grabbers (hover-follow, terminal auto-focus) stand down while set
   //
   property bool commandPaletteOpen: false
+
+  //
+  // Menu bar router, reached by the bindings that act on the active window
+  //
+  property alias menuRouter: _menuRouter
 
   //
   // The trial user asked not to see the days-remaining dialog at every launch (spec 0128)
@@ -358,6 +364,15 @@ Item {
     }
 
     //
+    // Joystick setup, bindings and the arming switch (Pro)
+    //
+    DialogLoader {
+      id: joysticksDialog
+
+      source: "qrc:/serial-studio.com/gui/qml/Dialogs/Joysticks.qml"
+    }
+
+    //
     // File transmission (XMODEM / YMODEM / ZMODEM / plain text / raw binary)
     //
     DialogLoader {
@@ -422,6 +437,27 @@ Item {
       ProjectEditor.ProjectEditor {
         id: projectEditor
       }
+    }
+  }
+
+  //
+  // Menu bar (spec 0141). The macOS bar loads by URL, so its platform module is imported only
+  // there; operator deployments keep the bare system menu.
+  //
+  Commands.MenuBarRouter {
+    id: _menuRouter
+
+    mainWindow: mainWindow
+    mainModel: mainWindow.menuModel
+    editorWindow: projectEditorLoader.item
+    editorModel: projectEditorLoader.item ? projectEditorLoader.item.menuModel : null
+  }
+
+  Loader {
+    Component.onCompleted: {
+      if (Qt.platform.os === "osx" && !app.runtimeMode)
+        setSource("qrc:/serial-studio.com/gui/qml/Widgets/NativeMenuBar.qml",
+                  { "router": _menuRouter })
     }
   }
 
@@ -803,6 +839,21 @@ Item {
   function showMacros() {
     if (!app.runtimeMode)
       macrosLoader.activate()
+  }
+
+  //
+  // Joysticks: Pro; operators keep it, since they are the ones driving
+  //
+  function showJoysticks() {
+    if (!Cpp_CommercialBuild)
+      return
+
+    if (!app.proVersion) {
+      Cpp_Licensing_TrialGate.requestProFeature("joysticks.arm")
+      return
+    }
+
+    joysticksDialog.activate()
   }
 
   //

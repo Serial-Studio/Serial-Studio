@@ -195,6 +195,19 @@ inline constexpr KeyView OutputDecimals("outputDecimals");
 inline constexpr KeyView OutputUnits("outputUnits");
 inline constexpr KeyView OutputQuantize("quantizeToStep");
 
+// Output widget joystick binding (spec 0140): absent means unbound
+inline constexpr KeyView OutputJoystick("joystick");
+inline constexpr KeyView JoystickSlot("slot");
+inline constexpr KeyView JoystickInputKind("input");
+inline constexpr KeyView JoystickIndex("index");
+inline constexpr KeyView JoystickDirection("direction");
+inline constexpr KeyView JoystickMode("mode");
+inline constexpr KeyView JoystickRest("rest");
+inline constexpr KeyView JoystickInvert("invert");
+inline constexpr KeyView JoystickDeadzone("deadzone");
+inline constexpr KeyView JoystickSpeed("speed");
+inline constexpr KeyView JoystickHold("hold");
+
 // Group keys
 inline constexpr KeyView GroupId("groupId");
 inline constexpr KeyView GroupType("groupType");

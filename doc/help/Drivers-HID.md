@@ -119,5 +119,6 @@ The driver is built on [hidapi](https://github.com/libusb/hidapi), a small cross
 - [Protocol Setup Guides](Protocol-Setup-Guides.md): step-by-step HID setup.
 - [Devices](Devices.md): driver capability summary across all transports.
 - [Use Cases](Use-Cases.md): gamepads, custom HID firmware, and HID-class sensors.
+- [Joysticks](Joysticks.md): using a gamepad to send commands instead of reading it as data.
 - [Drivers: USB](Drivers-USB.md): for vendor-specific (non-HID) USB devices.
 - [Drivers: UART](Drivers-UART.md): for USB-CDC virtual serial ports.

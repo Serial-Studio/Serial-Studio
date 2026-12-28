@@ -43,7 +43,7 @@
           "items": [
             { "type": "command", "id": "app.macros" },
             { "type": "command", "id": "app.remoteAttach" },
-            { "type": "command", "id": "app.problems" }
+            { "type": "command", "id": "app.joysticks", "pro": true }
           ] }
       ]
     },

@@ -338,6 +338,7 @@ target_sources(
   ProjectEditor/EditorSelection.cpp
   ProjectEditor/EditorTree.cpp
   ProjectEditor/EditorForms.cpp
+  ProjectEditor/EditorForms/OutputJoystickRows.cpp
   ProjectEditor/EditorForms/OutputStateRows.cpp
   ProjectEditor/EditorForms/OutputValueRows.cpp
   ProjectEditor/EditorForms/SourceFramingRows.cpp
@@ -370,6 +371,7 @@ target_sources(
   ProjectEditor/EditorSelection.h
   ProjectEditor/EditorTree.h
   ProjectEditor/EditorForms.h
+  ProjectEditor/EditorForms/OutputJoystickRows.h
   ProjectEditor/EditorForms/OutputStateRows.h
   ProjectEditor/EditorForms/OutputValueRows.h
   ProjectEditor/EditorForms/SourceFramingRows.h
@@ -454,6 +456,8 @@ if(BUILD_COMMERCIAL)
     UI/ImageProvider.h
     UI/Widgets/Output/Base.h
     UI/Widgets/Output/Button.h
+    UI/Widgets/Output/ControlPort.h
+    UI/Widgets/Output/ControlRegistry.h
     UI/Widgets/Output/Slider.h
     UI/Widgets/Output/Toggle.h
     UI/Widgets/Output/TextField.h
@@ -464,6 +468,8 @@ if(BUILD_COMMERCIAL)
     UI/Widgets/Output/PanelLayout.h
     Misc/DeploymentPackager.h
     Misc/ShortcutGenerator.h
+    UI/Joysticks/Joysticks.h
+    UI/Joysticks/JoystickRouter.h
     AI/Logging.h
     AI/KeyVault.h
     AI/CommandRegistry.h
@@ -541,6 +547,7 @@ if(BUILD_COMMERCIAL)
     UI/ImageProvider.cpp
     UI/Widgets/Output/Base.cpp
     UI/Widgets/Output/Button.cpp
+    UI/Widgets/Output/ControlRegistry.cpp
     UI/Widgets/Output/Slider.cpp
     UI/Widgets/Output/Toggle.cpp
     UI/Widgets/Output/TextField.cpp
@@ -550,6 +557,8 @@ if(BUILD_COMMERCIAL)
     UI/Widgets/Output/PanelLayout.cpp
     Misc/DeploymentPackager.cpp
     Misc/ShortcutGenerator.cpp
+    UI/Joysticks/Joysticks.cpp
+    UI/Joysticks/JoystickRouter.cpp
     AI/Logging.cpp
     AI/KeyVault.cpp
     AI/CommandRegistry.cpp
@@ -678,6 +687,12 @@ target_link_libraries(
   luajit
   QCodeEditor
 )
+
+# QJoysticks (with SDL3 static inside it) reads the joysticks that drive output controls; like
+# those controls it exists in Pro builds only (spec 0140).
+if(BUILD_COMMERCIAL)
+  target_link_libraries(SerialStudioUi PRIVATE QJoysticks)
+endif()
 
 if(MSVC)
   target_compile_options(SerialStudioUi PRIVATE /W4)

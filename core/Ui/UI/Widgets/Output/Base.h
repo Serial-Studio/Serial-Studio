@@ -154,6 +154,7 @@ public slots:
   void forgetState();
   void refreshState();
   void observeReply(const int token, const int code, const QString& message);
+  void flushPendingValue();
 
 protected:
   [[nodiscard]] QByteArray evaluateTransmitFunction(const QVariant& value, const int token);
@@ -161,9 +162,6 @@ protected:
   virtual void adjustVerdict(StateBinding::Verdict& verdict) const;
   void noteOperatorRequest(const QVariant& value, const int token, const bool bytesSent);
   void sendValueNow(const QVariant& value);
-
-private slots:
-  void flushPendingValue();
 
 private:
   void armWindowTimer();

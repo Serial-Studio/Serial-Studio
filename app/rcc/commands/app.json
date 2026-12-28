@@ -126,6 +126,36 @@
       "category": "tools"
     },
     {
+      "id": "app.joysticks",
+      "title": "Joysticks",
+      "icon": "commands/joysticks",
+      "tooltip": "Set up joysticks and bind them to output controls",
+      "kind": "action",
+      "contexts": [
+        "app",
+        "dashboard"
+      ],
+      "pro": true,
+      "category": "tools"
+    },
+    {
+      "id": "app.joystickArm",
+      "title": "Joystick Control",
+      "titleChecked": "Stop Joystick Control",
+      "icon": "commands/joysticks",
+      "tooltip": "Let joysticks move the output controls they are bound to",
+      "shortcut": "Ctrl+Shift+J",
+      "shortcutWindows": [
+        "main"
+      ],
+      "kind": "toggle",
+      "contexts": [
+        "dashboard"
+      ],
+      "pro": true,
+      "category": "tools"
+    },
+    {
       "id": "app.fileTransmission",
       "title": "File Transmission",
       "icon": "commands/file-transmission",
@@ -682,6 +712,48 @@
       "shortcutWindows": [
         "main"
       ]
+    },
+    {
+      "id": "edit.cut",
+      "title": "Cut",
+      "kind": "action",
+      "contexts": [],
+      "shortcut": "Ctrl+X"
+    },
+    {
+      "id": "edit.copy",
+      "title": "Copy",
+      "kind": "action",
+      "contexts": [],
+      "shortcut": "Ctrl+C"
+    },
+    {
+      "id": "edit.paste",
+      "title": "Paste",
+      "kind": "action",
+      "contexts": [],
+      "shortcut": "Ctrl+V"
+    },
+    {
+      "id": "edit.selectAll",
+      "title": "Select All",
+      "kind": "action",
+      "contexts": [],
+      "shortcut": "Ctrl+A"
+    },
+    {
+      "id": "window.minimize",
+      "title": "Minimize",
+      "kind": "action",
+      "contexts": []
+    },
+    {
+      "id": "app.menuBar",
+      "title": "Menu Bar",
+      "tooltip": "Show or hide the menu bar",
+      "kind": "toggle",
+      "contexts": [],
+      "category": "view"
     }
   ]
 }

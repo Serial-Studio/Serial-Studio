@@ -620,7 +620,9 @@ void Widgets::Output::Base::setRangeMessage(const QString& message)
 }
 
 /**
- * @brief Sends the value the pacing window held back.
+ * @brief Sends the value the pacing window held back. Public because a control that is about to
+ *        go, with its panel or with the application, never sees its pacing timer fire: whoever
+ *        put it at rest calls this so the rest value is not the one that gets lost (spec 0140).
  */
 void Widgets::Output::Base::flushPendingValue()
 {

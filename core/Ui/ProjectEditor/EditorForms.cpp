@@ -44,6 +44,7 @@
 #include "DataModel/ProjectModel.h"
 #include "DataModel/WidgetResolution.h"
 #include "IO/ConnectionManager.h"
+#include "ProjectEditor/EditorForms/OutputJoystickRows.h"
 #include "ProjectEditor/EditorForms/OutputStateRows.h"
 #include "ProjectEditor/EditorForms/OutputValueRows.h"
 #include "ProjectEditor/EditorForms/SourceFramingRows.h"
@@ -1309,6 +1310,7 @@ void EditorForms::buildOutputWidgetModel(const DataModel::OutputWidget& widget)
   buildOutputWidgetTransmitRow(widget);
   appendOutputValueRows(m_editor.m_outputWidgetModel, widget);
   appendOutputStateRows(m_editor.m_outputWidgetModel, widget, m_model);
+  appendOutputJoystickRows(m_editor.m_outputWidgetModel, widget);
 
   QObject::connect(
     m_editor.m_outputWidgetModel,

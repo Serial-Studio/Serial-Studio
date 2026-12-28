@@ -112,6 +112,7 @@
     QStringLiteral("Cpp_Sessions_Player"),
     QStringLiteral("Cpp_Sessions_Manager"),
     QStringLiteral("Cpp_ShortcutGenerator"),
+    QStringLiteral("Cpp_Joysticks"),
     QStringLiteral("Cpp_AI_Assistant"),
     QStringLiteral("Cpp_Image_Export"),
   };

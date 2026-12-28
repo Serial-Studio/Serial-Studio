@@ -1510,6 +1510,22 @@ endif()
 # runs in CI's unit tier; an SS_ENABLE_OPCUA=OFF configure has no open62541 to link and skips it
 # the same way a missing source does.
 #
+# tst_opcua_security:
+#   OpcUaSecurity owns the per-installation identity and trust store (spec 0067 stage 2). The suite
+#   generates a real self-signed certificate and drives the answers a trust prompt is built on:
+#   what the certificate names, whether the dialed host is one of those names, and whether the user
+#   accepted it. Trust is keyed on the SHA-256 fingerprint and is INDEPENDENT of the name and the
+#   clock, which is what spec 0075 E11 made the session read first. Needs no server; the sandboxed
+#   config location comes from QStandardPaths test mode inside the suite.
+#
+# tst_opcua_subscriptions:
+#   The subscription state machine (spec 0066 R7/R8/R11). Every tick is gated on a live session, so
+#   a stub host holding an UNOPENED OpcUaSession drives exactly the paths that must survive a server
+#   answering nothing: an individual monitored-item refusal that must not drag its neighbours into
+#   polling, an all-refused verdict that must, and what a reset forgets. The session is linked
+#   because the engine listens to its signals; nothing here dials, but the session owns an
+#   AsyncTcpDial member, so that TU comes along for its ctor/dtor and meta-object.
+#
 if(TARGET open62541)
   ss_add_unit_test(tst_opcua_marshal
     SOURCES tst_opcua_marshal.cpp
@@ -1522,14 +1538,6 @@ if(TARGET open62541)
     target_compile_definitions(tst_opcua_marshal PRIVATE BUILD_COMMERCIAL)
   endif()
 
-  #
-  # OpcUaSecurity owns the per-installation identity and trust store (spec 0067 stage 2). The suite
-  # generates a real self-signed certificate and drives the answers a trust prompt is built on:
-  # what the certificate names, whether the dialed host is one of those names, and whether the user
-  # accepted it. Trust is keyed on the SHA-256 fingerprint and is INDEPENDENT of the name and the
-  # clock, which is what spec 0075 E11 made the session read first. Needs no server; the sandboxed
-  # config location comes from QStandardPaths test mode inside the suite.
-  #
   ss_add_unit_test(tst_opcua_security
     SOURCES tst_opcua_security.cpp
             ${SS_CORE_SRC}/Devices/IO/Drivers/OpcUaSecurity.cpp
@@ -1542,14 +1550,6 @@ if(TARGET open62541)
     target_compile_definitions(tst_opcua_security PRIVATE BUILD_COMMERCIAL)
   endif()
 
-  #
-  # The subscription state machine (spec 0066 R7/R8/R11). Every tick is gated on a live session, so
-  # a stub host holding an UNOPENED OpcUaSession drives exactly the paths that must survive a server
-  # answering nothing: an individual monitored-item refusal that must not drag its neighbours into
-  # polling, an all-refused verdict that must, and what a reset forgets. The session is linked
-  # because the engine listens to its signals; nothing here dials, but the session owns an
-# AsyncTcpDial member, so that TU comes along for its ctor/dtor and meta-object.
-  #
   ss_add_unit_test(tst_opcua_subscriptions
     SOURCES tst_opcua_subscriptions.cpp
             ${SS_CORE_SRC}/Devices/IO/Drivers/OpcUa/OpcUaSubscriptions.cpp
@@ -2953,6 +2953,32 @@ ss_add_unit_test(tst_output_hardware_decisions
 )
 
 #
+# The joystick binding's shaping rules and JSON (spec 0140 AC2, AC3) are pure functions in
+# JoystickBinding.cpp, part of SerialStudio::Core, so no joystick, control or licence is needed.
+#
+ss_add_unit_test(tst_joystick_binding
+  SOURCES tst_joystick_binding.cpp
+  LIBS    Qt6::Core
+          Qt6::Gui
+          SerialStudio::Core
+)
+
+#
+# The joystick router (spec 0140 AC4) acts only through the control-port interface and takes input
+# as plain slot numbers, so the test feeds it by hand and records what it did: no joystick
+# library, no control model, no licence and no singleton. A Pro source, so a Pro configure only.
+#
+if(BUILD_COMMERCIAL)
+  ss_add_unit_test(tst_joystick_router
+    SOURCES tst_joystick_router.cpp
+            ${SS_CORE_SRC}/Ui/UI/Joysticks/JoystickRouter.cpp
+    LIBS    Qt6::Core
+            Qt6::Gui
+            SerialStudio::Core
+  )
+endif()
+
+#
 # The keypad entry rules and the command-line history (spec 0118 AC3, AC4) are pure functions in
 # OutputTextEntry.cpp, already part of SerialStudio::Core.
 #
@@ -3699,14 +3725,14 @@ endif()
 # the one the review broke (spec 0075 E1): a wire parser answers a hostile length with an error and
 # a counter, never with an assertion.
 #
+# fuzz_api_json:
+#   The API socket's reception machine: newline framing, the size/depth/rate guards, the token
+#   handshake, the HTTP sniff and the raw-forwarding gate. No handler runs -- the stub host answers
+#   every dispatch -- so a finding here is in the parser, not in a command.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(COMMAND ss_add_fuzz_target)
-  #
-  # The API socket's reception machine: newline framing, the size/depth/rate guards, the token
-  # handshake, the HTTP sniff and the raw-forwarding gate. No handler runs -- the stub host answers
-  # every dispatch -- so a finding here is in the parser, not in a command.
-  #
   ss_add_fuzz_target(fuzz_api_json
     SOURCES fuzz/fuzz_api_json.cpp
             ${SS_CORE_SRC}/Api/API/Server/ClientReception.cpp

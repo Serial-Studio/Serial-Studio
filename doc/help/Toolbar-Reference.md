@@ -54,7 +54,9 @@ A GPL build has only **Extensions** in this section, in the first slot. Everywhe
 | **Preferences** | <img src="cmd:app.preferences" alt="Preferences" width="16" height="16"> | Opens the [Preferences](Preferences.md) dialog. | |
 | **Macros** | <img src="cmd:app.macros" alt="Macros" width="16" height="16"> | Runs API commands and script macros interactively. See [Macros](Macros.md). | |
 | **Remote Dashboard** | <img src="cmd:app.remoteAttach" alt="Remote Dashboard" width="16" height="16"> | Watches another Serial Studio instance's dashboard over the network. | While a remote dashboard is attached, it replaces Connect at the right edge. |
-| **Problem Center** | <img src="cmd:app.problems" alt="Problem Center" width="16" height="16"> | Reviews project, link, and script diagnostics. See [Problem Center](Problem-Center.md). | |
+| **Joysticks** **(Pro)** | <img src="cmd:app.joysticks" alt="Joysticks" width="16" height="16"> | Sets up joysticks, binds them to output controls and turns joystick control on. See [Joysticks](Joysticks.md). | |
+
+The [Problem Center](Problem-Center.md) is in the **Tools** menu and on the Project Editor toolbar.
 
 ### Driver selection
 

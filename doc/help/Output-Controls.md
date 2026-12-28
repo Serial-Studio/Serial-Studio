@@ -595,6 +595,10 @@ The dashboard shows output controls in an Output Panel widget, and the panel lay
 - Larger Button Sizes and tall controls such as the Knob get proportionally larger cells.
 - If controls overflow the visible area, the panel scrolls vertically.
 
+## Driving Controls with a Joystick
+
+A joystick or gamepad can work sliders, knobs, buttons and toggles for you: a stick moves a slider, a button presses a button. The joystick acts on the control, so its range, its transmit function and its send rate apply exactly as they do under the mouse. Bind one from the **Joystick** section of the control's page in the Project Editor, or with **Learn** in the Joysticks window. See [Joysticks](Joysticks.md).
+
 ## Multi-Source Projects
 
 In projects with multiple devices, the target device comes from the source of the Output Panel group a control belongs to, not from a per-control property. Every control in a group transmits to that group's source. To send to a different device, place the control in an Output Panel group assigned to that source.
@@ -741,6 +745,7 @@ For protocols beyond the built-in [Protocol Helper Functions](#protocol-helper-f
 ## See Also
 
 - [SDK Reference](SerialStudio-SDK.md): the protocol encoders (`modbusWriteRegister`, `canSendFrame`, ...) a `transmit()` function returns, and the wider scripting surface.
+- [Joysticks](Joysticks.md): driving sliders, knobs, buttons and toggles with a joystick or gamepad.
 - [Actions](Actions.md): simple command buttons with timer support.
 - [Project Editor](Project-Editor.md): full guide to creating and configuring projects.
 - [Toolbar & Button Reference](Toolbar-Reference.md): the Project Editor's add-control buttons and the rest of the app's chrome.

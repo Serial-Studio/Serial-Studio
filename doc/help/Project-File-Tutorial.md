@@ -108,7 +108,7 @@ Set **Enable Plot Widget** to Yes for each. The Accelerometer widget reads its d
 
 ## Step 7: check, save, connect
 
-1. Open the **Problem Center** from the main window toolbar ([Problem Center](Problem-Center.md)). A finished project shows no project findings. If you see **Frames deliver fewer values than the project expects**, a frame index in a dataset form is too high. **Group widget cannot use its datasets** means the Motion group is missing a tag (Step 6).
+1. Open the **Problem Center** from the **Tools** menu or the Project Editor toolbar ([Problem Center](Problem-Center.md)). A finished project shows no project findings. If you see **Frames deliver fewer values than the project expects**, a frame index in a dataset form is too high. **Group widget cannot use its datasets** means the Motion group is missing a tag (Step 6).
 2. Click **Save** and save the project as `tutorial.ssproj`.
 3. In the **Device Setup** panel, check that **Operation Mode** reads Project File, confirm the connection from Step 1 and click **Connect**. If you are using the simulator, start `tutorial_sim.py` again.
 

@@ -102,7 +102,9 @@ void API::Handlers::ProjectOutputWidgetCommands::registerCommands()
       "comma-separated position labels, springReturn when it returns to initialValue on "
       "release): a slider, a knob and a number field refuse a "
       "value outside minValue to maxValue as out of range, so read these "
-      "before driving a control. Use BEFORE "
+      "before driving a control. joystick is the joystick input bound to the "
+      "control, in the shape project.outputWidget.update takes, or an empty "
+      "object when none is bound. Use BEFORE "
       "rewriting the transmitFunction so you preserve the user's "
       "current ranges and labels."),
     makeSchema({
@@ -268,6 +270,7 @@ API::CommandResponse API::Handlers::ProjectOutputWidgetCommands::outputWidgetGet
   result[QStringLiteral("decimals")]         = w.decimals;
   result[QStringLiteral("units")]            = w.units;
   result[QStringLiteral("quantize")]         = w.quantize;
+  result[Keys::OutputJoystick]               = DataModel::serialize(w.joystick);
   result[Keys::SourceId]                     = w.sourceId;
   result[QStringLiteral("txEncoding")]       = w.txEncoding;
   result[QStringLiteral("transmitFunction")] = w.transmitFunction;

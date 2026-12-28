@@ -79,6 +79,7 @@ For the three operation modes, see [Operation Modes](Operation-Modes.md); all th
 | | Image View (live camera/image feed) | ❌ | ✅ |
 | | Canvas (user-scripted Canvas2D widget) | ❌ | ✅ |
 | | Output (Control) Widgets + Output Panel | ❌ | ✅ |
+| | Joystick and gamepad control of output widgets | ❌ | ✅ |
 | **Data Export** | | | |
 | | CSV Export | ✅ | ✅ |
 | | CSV Playback/Import | ✅ | ✅ |
@@ -218,7 +219,7 @@ See [MDF4 Playback and Export](MDF4.md)
 
 Output widgets (Pro) send data *to* the device: buttons, toggles, sliders, knobs, text fields, and a freeform Output Panel. Each control runs a JavaScript transmit template (GCode, SCPI, Modbus, NMEA, CAN, SLCAN, GRBL, or custom binary) that converts the control's state into outgoing bytes. A Transmit Test Dialog previews the wire output before the real command is sent. In multi-device projects, each control targets a specific source.
 
-See [Output Controls](Output-Controls.md)
+See [Output Controls](Output-Controls.md). A joystick or gamepad can drive them: see [Joysticks](Joysticks.md).
 
 ### Multi-Device Projects
 

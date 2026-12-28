@@ -195,7 +195,7 @@ Frame delimiters, the decoder, and the frame parser belong to a project, so you 
 
 ## Common first-time issues
 
-The [Problem Center](Problem-Center.md) diagnoses most of these for you. Open it with the **Problem Center** button in the toolbar, or press **Ctrl+K** (**⌘+K** on macOS) outside the dashboard and pick `Problem Center`. **Connection Diagnostics** checks port permissions, drivers, and Bluetooth state. The link checkers tell you at which stage data stops: bytes, frames, or values.
+The [Problem Center](Problem-Center.md) diagnoses most of these for you. Open it from the **Tools** menu, or press **Ctrl+K** (**⌘+K** on macOS) outside the dashboard and pick `Problem Center`. **Connection Diagnostics** checks port permissions, drivers, and Bluetooth state. The link checkers tell you at which stage data stops: bytes, frames, or values.
 
 ### Serial port not showing up in the dropdown
 

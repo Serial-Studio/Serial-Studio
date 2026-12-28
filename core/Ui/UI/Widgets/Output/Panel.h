@@ -22,6 +22,7 @@ namespace Widgets {
 namespace Output {
 
 class Base;
+class ControlRegistry;
 
 /**
  * @brief Dashboard widget model for an output control panel.
@@ -48,6 +49,7 @@ signals:
 
 public:
   explicit Panel(int index, QQuickItem* parent = nullptr);
+  ~Panel() override;
 
   [[nodiscard]] int count() const noexcept;
   [[nodiscard]] QVariantList widgets() const;
@@ -68,6 +70,7 @@ private:
 private:
   const DataModel::TableApiContext* m_tableContext;
   UI::Dashboard& m_dashboard;
+  ControlRegistry& m_controls;
   QVariantList m_widgets;
   QVariantList m_models;
   QVariantList m_geometry;

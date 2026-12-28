@@ -62,6 +62,9 @@ private slots:
   void outputWidgetRoundTripsEveryField();
   void outputWidgetWithoutATitleIsRejected();
   void outputWidgetDefaultsOmitTheWriteLimitKeys();
+  void outputWidgetJoystickBindingRoundTrips();
+  void outputWidgetUnboundOmitsTheJoystickKey();
+  void outputWidgetDropsABindingItsTypeCannotUse();
   void outputWidgetStyleRoundTripsPerType();
   void outputWidgetStandardStyleOmitsTheStyleKey();
   void outputWidgetNormalizeDropsAStyleTheTypeCannotShow();
@@ -440,6 +443,85 @@ void TstFrameSerialization::outputWidgetRoundTripsEveryField()
   QCOMPARE(restored->onLabel, w.onLabel);
   QCOMPARE(restored->offLabel, w.offLabel);
   QCOMPARE(restored->transmitFunction, w.transmitFunction);
+}
+
+/**
+ * @brief A joystick binding travels with its control through the project file (spec 0140 AC3).
+ */
+void TstFrameSerialization::outputWidgetJoystickBindingRoundTrips()
+{
+  OutputWidget w;
+  w.type              = OutputWidgetType::Slider;
+  w.title             = QStringLiteral("Throttle");
+  w.joystick.input    = JoystickInput::Axis;
+  w.joystick.slot     = 1;
+  w.joystick.index    = 4;
+  w.joystick.mode     = JoystickAxisMode::Rate;
+  w.joystick.rest     = JoystickAxisRest::End;
+  w.joystick.invert   = true;
+  w.joystick.deadzone = 0.2;
+  w.joystick.speed    = 30;
+
+  const auto json = toJson(w);
+  QVERIFY(json.value(Keys::OutputJoystick).isObject());
+
+  const auto restored = fromJson<OutputWidget>(json);
+  QVERIFY(restored.has_value());
+  QCOMPARE(restored->joystick.input, JoystickInput::Axis);
+  QCOMPARE(restored->joystick.slot, 1);
+  QCOMPARE(restored->joystick.index, 4);
+  QCOMPARE(restored->joystick.mode, JoystickAxisMode::Rate);
+  QCOMPARE(restored->joystick.rest, JoystickAxisRest::End);
+  QCOMPARE(restored->joystick.invert, true);
+  QCOMPARE(restored->joystick.deadzone, 0.2);
+  QCOMPARE(restored->joystick.speed, 30.0);
+}
+
+/**
+ * @brief An unbound control writes no joystick key, so a project saved before spec 0140 reads
+ *        back and saves byte-identical, in a build with or without joystick support (AC7).
+ */
+void TstFrameSerialization::outputWidgetUnboundOmitsTheJoystickKey()
+{
+  OutputWidget w;
+  w.title = QStringLiteral("Valve");
+
+  const auto json = toJson(w);
+  QVERIFY(!json.contains(Keys::OutputJoystick));
+
+  const auto restored = fromJson<OutputWidget>(json);
+  QVERIFY(restored.has_value());
+  QVERIFY(!joystickBound(restored->joystick));
+}
+
+/**
+ * @brief An axis cannot drive a button and nothing drives a text field: the binding is dropped
+ *        when the control is read instead of being carried where the router would ignore it.
+ */
+void TstFrameSerialization::outputWidgetDropsABindingItsTypeCannotUse()
+{
+  OutputWidget button;
+  button.type           = OutputWidgetType::Button;
+  button.title          = QStringLiteral("Fire");
+  button.joystick.input = JoystickInput::Axis;
+
+  auto restored = fromJson<OutputWidget>(toJson(button));
+  QVERIFY(restored.has_value());
+  QVERIFY(!joystickBound(restored->joystick));
+
+  OutputWidget field;
+  field.type           = OutputWidgetType::TextField;
+  field.title          = QStringLiteral("Command");
+  field.joystick.input = JoystickInput::Button;
+
+  restored = fromJson<OutputWidget>(toJson(field));
+  QVERIFY(restored.has_value());
+  QVERIFY(!joystickBound(restored->joystick));
+
+  button.joystick.input = JoystickInput::Button;
+  restored              = fromJson<OutputWidget>(toJson(button));
+  QVERIFY(restored.has_value());
+  QVERIFY(joystickBound(restored->joystick));
 }
 
 /**

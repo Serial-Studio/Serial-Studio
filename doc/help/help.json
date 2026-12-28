@@ -132,6 +132,12 @@
   "file": "Output-Controls.md"
  },
  {
+  "id": "joysticks",
+  "title": "Joysticks (Pro)",
+  "section": "Configuration",
+  "file": "Joysticks.md"
+ },
+ {
   "id": "derived-values",
   "title": "Deriving Values",
   "section": "Scripting & Data Logic",

@@ -22,6 +22,7 @@
 #include "DataModel/PipelineModules.h"
 #include "IO/ConnectionManager.h"
 #include "UI/Dashboard.h"
+#include "UI/Joysticks/Joysticks.h"
 #include "UI/Widgets/Output/Button.h"
 #include "UI/Widgets/Output/PanelLayout.h"
 #include "UI/Widgets/Output/Slider.h"
@@ -88,7 +89,10 @@
  * @brief Constructs the panel model from the output group at the given index.
  */
 Widgets::Output::Panel::Panel(int index, QQuickItem* parent)
-  : QQuickItem(parent), m_tableContext(nullptr), m_dashboard(UI::Dashboard::instance())
+  : QQuickItem(parent)
+  , m_tableContext(nullptr)
+  , m_dashboard(UI::Dashboard::instance())
+  , m_controls(UI::Joysticks::instance().controls())
 {
   connect(&m_dashboard, &UI::Dashboard::updated, this, &Panel::refreshStates);
   connect(
@@ -132,6 +136,8 @@ Widgets::Output::Panel::Panel(int index, QQuickItem* parent)
     }
 
     m_models.append(QVariant::fromValue(model));
+    if (model)
+      m_controls.add(ow, model);
   }
 
   for (const auto& entry : std::as_const(m_models)) {
@@ -141,6 +147,19 @@ Widgets::Output::Panel::Panel(int index, QQuickItem* parent)
       break;
     }
   }
+}
+
+/**
+ * @brief Withdraws the controls from the joystick registry in the destructor BODY, while the
+ *        child models are still alive: QObject deletes children only after this returns, and a
+ *        control the joystick was holding is sent its rest value through its own model on the
+ *        way out (spec 0140 R8).
+ */
+Widgets::Output::Panel::~Panel()
+{
+  for (const auto& entry : std::as_const(m_models))
+    if (auto* model = entry.value<Base*>())
+      m_controls.remove(model);
 }
 
 //--------------------------------------------------------------------------------------------------

@@ -134,6 +134,15 @@ typedef enum {
   kOutputWidget_PositionLabels,
   kOutputWidget_ShowTitle,
   kOutputWidget_SpringReturn,
+  kOutputWidget_JoystickSlot,
+  kOutputWidget_JoystickInput,
+  kOutputWidget_JoystickIndex,
+  kOutputWidget_JoystickMode,
+  kOutputWidget_JoystickRest,
+  kOutputWidget_JoystickInvert,
+  kOutputWidget_JoystickDeadzone,
+  kOutputWidget_JoystickSpeed,
+  kOutputWidget_JoystickHold,
 } OutputWidgetItem;
 
 /**

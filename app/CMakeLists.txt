@@ -304,6 +304,7 @@ set(QML_SOURCES
   qml/Commands/AppCommandBindings.qml
   qml/Commands/CommandModel.qml
   qml/Commands/DashboardCommandBindings.qml
+  qml/Commands/MenuBarRouter.qml
   qml/Commands/ProjectEditorCommandBindings.qml
   qml/Commands/ProjectEditorMenuBindings.qml
   qml/Dialogs/About.qml
@@ -455,6 +456,7 @@ set(QML_SOURCES
   qml/Widgets/CommandMenu.qml
   qml/Widgets/CommandPalette.qml
   qml/Widgets/CommandToolbar.qml
+  qml/Widgets/WindowMenuBar.qml
   qml/Widgets/Combo.qml
   qml/Widgets/InfoBullet.qml
   qml/Widgets/LedIndicator.qml
@@ -468,6 +470,7 @@ set(QML_SOURCES
   qml/Widgets/MaterialSurface.qml
   qml/Widgets/MenuButton.qml
   qml/Widgets/MenuSurface.qml
+  qml/Widgets/NativeMenuBar.qml
   qml/Widgets/PanelTab.qml
   qml/Widgets/MiniWindow.qml
   qml/Widgets/Pane.qml
@@ -561,6 +564,7 @@ if(BUILD_COMMERCIAL)
     ${QML_SOURCES}
     qml/Dialogs/LicenseManagement.qml
     qml/Dialogs/OfflineActivation.qml
+    qml/Dialogs/Joysticks.qml
     qml/Dialogs/ShortcutGenerator.qml
     qml/Dialogs/SqlitePlayer.qml
     qml/Dialogs/Welcome.qml
@@ -650,6 +654,12 @@ endif()
 # The gRPC server mirrors the existing TCP/JSON API on port 8888, using
 # google.protobuf.Struct for dynamic command parameters.
 #
+# ENABLE_GRPC on SerialStudioUi:
+#   Only Ui still compiles #ifdef ENABLE_GRPC regions (the context registry and the extension
+#   manager name the server), so only it needs the define. Pipeline and Devices reach the server
+#   as a block sink and a raw tap the composition root binds (spec 0077), so neither includes
+#   GRPCServer.h, grpcpp or the generated stubs any more.
+#
 #---------------------------------------------------------------------------------------------------
 
 if(ENABLE_GRPC)
@@ -712,12 +722,6 @@ if(ENABLE_GRPC)
     ${PROTO_GENERATED_HDRS}
   )
 
-  #
-  # Only Ui still compiles #ifdef ENABLE_GRPC regions (the context registry and the extension
-  # manager name the server), so only it needs the define. Pipeline and Devices reach the server
-  # as a block sink and a raw tap the composition root binds (spec 0077), so neither includes
-  # GRPCServer.h, grpcpp or the generated stubs any more.
-  #
   target_compile_definitions(SerialStudioUi PRIVATE ENABLE_GRPC)
 endif()
 
@@ -1360,6 +1364,12 @@ endif()
 # In Release builds of the commercial edition, strip non-essential symbols from the final binary.
 # Also sets default symbol visibility to hidden so only Qt MOC-required exports remain in the
 # dynamic symbol table.
+#
+# Debug info sidecar:
+#   The line-table debug info Optimization.cmake emits is split into a sidecar (.dSYM / .debug)
+#   BEFORE the strip below, so a profile or crash stack from a shipped build can be symbolicated
+#   from the CI artifact while the binary users download stays stripped (spec 0084). On Windows
+#   the PDB is already a sidecar; it is simply no longer discarded (cpack never installs it).
 #---------------------------------------------------------------------------------------------------
 
 if(BUILD_COMMERCIAL AND PRODUCTION_OPTIMIZATION)
@@ -1368,10 +1378,6 @@ if(BUILD_COMMERCIAL AND PRODUCTION_OPTIMIZATION)
     VISIBILITY_INLINES_HIDDEN ON
   )
 
-  # The line-table debug info Optimization.cmake emits is split into a sidecar (.dSYM / .debug)
-  # BEFORE the strip below, so a profile or crash stack from a shipped build can be symbolicated
-  # from the CI artifact while the binary users download stays stripped (spec 0084). On Windows
-  # the PDB is already a sidecar; it is simply no longer discarded (cpack never installs it).
   if(APPLE)
     find_program(SS_DSYMUTIL dsymutil)
     if(SS_DSYMUTIL)

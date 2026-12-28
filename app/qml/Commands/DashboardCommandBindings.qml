@@ -61,6 +61,8 @@ QtObject {
     "app.about": root.cmdAppAbout,
     "app.sessions": root.cmdAppSessions,
     "app.fileTransmission": root.cmdAppFileTransmission,
+    "app.joysticks": root.cmdAppJoysticks,
+    "app.joystickArm": root.cmdAppJoystickArm,
     "app.ai": root.cmdAppAi,
     "dashboard.freeze": root.cmdDashboardFreeze,
     "quickplot.saveAsProject": root.cmdQuickPlotSaveAsProject,
@@ -163,6 +165,18 @@ QtObject {
     readonly property bool visible: Cpp_CommercialBuild
         && (!app.runtimeMode || Cpp_IO_FileTransmission.runtimeAccessAllowed)
     function run() { app.showFileTransmission() }
+  }
+
+  readonly property QtObject cmdAppJoysticks: QtObject {
+    readonly property bool visible: Cpp_CommercialBuild
+    function run() { app.showJoysticks() }
+  }
+
+  readonly property QtObject cmdAppJoystickArm: QtObject {
+    readonly property bool visible: Cpp_CommercialBuild
+    readonly property bool checked: Cpp_CommercialBuild && Cpp_Joysticks.armed
+    readonly property bool enabled: Cpp_CommercialBuild && Cpp_Joysticks.connected
+    function run() { Cpp_Joysticks.toggleArmed() }
   }
 
   readonly property QtObject cmdAppAi: QtObject {

@@ -177,6 +177,7 @@
 #  include "Sessions/Player.h"
 #  include "Sessions/ReportOptionsModel.h"
 #  include "UI/ImageProvider.h"
+#  include "UI/Joysticks/Joysticks.h"
 #  include "UI/Widgets/AudioExport.h"
 #  include "UI/Widgets/ImageExport.h"
 #  include "UI/Widgets/ImageView.h"
@@ -1410,6 +1411,7 @@ void Misc::ModuleManager::registerCommercialContextProperties(QQmlContext* ctx)
   registry.add("Cpp_Sessions_Player", &Sessions::Player::instance());
   registry.add("Cpp_Sessions_Manager", &Sessions::DatabaseManager::instance());
   registry.add("Cpp_ShortcutGenerator", &Misc::ShortcutGenerator::instance());
+  registry.add("Cpp_Joysticks", &UI::Joysticks::instance());
   registry.add("Cpp_AI_Assistant", &AI::Assistant::instance());
 
   registry.apply(ctx);

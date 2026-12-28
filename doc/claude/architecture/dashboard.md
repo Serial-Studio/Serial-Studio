@@ -671,6 +671,49 @@ opens, because `updated` fires only when a block arrived, so a silent device wou
 a control waiting forever (it also ends a state-only control's "waiting"). The reply path never
 touches `m_target` (spec 0080 R3).
 
+## Joystick Control (Pro) — spec 0140
+
+A joystick drives output controls by working the live control models, never by writing to a
+device. Four pieces, all GUI thread:
+
+- **`DataModel::JoystickBinding`** (`core/Core/DataModel/`, dual-licensed) lives on the
+  `OutputWidget` it drives, so it follows the control through save, undo, duplicate and the API.
+  It is serialized only when bound: an unbound control writes no `joystick` key, and a GPL build
+  round-trips the key without acting on it. The shaping rules (dead zone, position, rate,
+  press/flip/hold) are pure functions in the same file.
+- **`Widgets::Output::ControlRegistry`** holds the models that are on the dashboard. `Panel` adds
+  them when built and removes them in its destructor **body**, while the child models are still
+  alive: `aboutToRemove` is the last moment a rest value can be sent. The registry implements
+  `ControlPort`, whose methods are the setters QML calls and `Base::flushPendingValue`.
+- **`UI::JoystickRouter`** is pure logic over `ControlPort` and plain slot numbers. It includes
+  no joystick library and no control class, which is what lets `tst_joystick_router` run with
+  fake controls and no licence. Disarmed, it changes nothing.
+- **`UI::Joysticks`** (`Cpp_Joysticks`) owns the router, the registry and the `QJoysticks`
+  instance, maps devices to slots (remembered in `QSettings` by GUID plus ordinal), and holds the
+  arming switch and Learn.
+
+What breaks silently:
+
+- **One send path.** The router must never reach `m_target`, a transmit script or
+  `ConnectionManager`. Admission, the 50 ms pacing, the transmit script and the license gate are
+  inherited from `Base::sendValue`; a second path would skip all four.
+- **A rest value needs a flush.** The pacing window holds a value sent within 50 ms of the last
+  one on a timer that dies with the panel and never fires once the application is quitting.
+  `restControl` therefore calls `flushControl` after every rest value.
+- **The model does not snap a slider to its Step.** `Base` only clamps; the on-screen slider does
+  the snapping. The router snaps (`snapped()`), and carries the exact rate-mode value between
+  ticks so a slow rate does not round back to where it started.
+- **Arming is off at launch, turned off by every disconnect, and is not an API command.** A
+  remote client arming physical control of a machine is a consent decision (spec 0098) that has
+  not been made. `setArmed(true)` checks the commercial token once, so a moving stick does not
+  raise the Pro prompt on every reading.
+- **Nothing starts until needed.** `QJoysticks` (and SDL with it) is created by the first dialog
+  open or arm, and polls only while armed or while the dialog is open.
+- **An emergency stop is only ever engaged.** No release, loss or disarm lets go of one, even
+  when the binding carries `hold`.
+- **`lib/QJoysticks` is never edited in place.** It is the upstream tag; a fix goes upstream. It
+  fetches SDL3 itself and builds it static, inside `BUILD_COMMERCIAL` only.
+
 ## Dashboard Freeze Mode (Pro) — spec 0007
 
 One stored flag, one derived flag, one input gate — keep the three roles separate:

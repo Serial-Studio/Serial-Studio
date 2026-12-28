@@ -279,6 +279,9 @@ static void applyOutputWidgetFields(DataModel::OutputWidget& w,
   if (take(QStringLiteral("quantize")))
     w.quantize = params.value(QStringLiteral("quantize")).toBool();
 
+  if (take(Keys::OutputJoystick))
+    (void)DataModel::read(w.joystick, params.value(Keys::OutputJoystick).toObject());
+
   applyOutputStateFields(w, params, consumed);
   DataModel::normalize(w);
 }
@@ -398,7 +401,7 @@ void API::Handlers::ProjectUpdateCommands::registerCommands()
       "stepSize, initialValue, stateSource, stateDatasetId, stateTable, "
       "stateVariable, stateOnValue, stateConfirmMs, inputKind, decimals, "
       "units, quantize, style, labels, springReturn, replyTokenDatasetId, replyCodeDatasetId, "
-      "replyMessageDatasetId). style is 0=standard, 1=illuminated and "
+      "replyMessageDatasetId, joystick). style is 0=standard, 1=illuminated and "
       "2=emergency stop for a button (an emergency stop always latches), and "
       "3=selector for a knob, with one detent per stepSize from minValue to "
       "maxValue named by labels (comma-separated, one per position) and, with "
@@ -423,7 +426,17 @@ void API::Handlers::ProjectUpdateCommands::registerCommands()
       "transmit() runs and refuse a value outside it as out of range, so a "
       "transmitFunction needs no range clamp. decimals (-1 = automatic) and "
       "units are display only; quantize snaps a typed number field value to "
-      "stepSize counted from minValue. The transmitFunction is "
+      "stepSize counted from minValue. joystick binds one joystick input to "
+      "the control and replaces the whole binding: {slot (0 = Joystick 1), "
+      "input ('axis' for a slider or knob, 'button' or 'hat' for a button or "
+      "toggle), index, and for an axis mode ('position' maps the stick onto "
+      "minValue to maxValue, 'rate' moves the value at speed units per second "
+      "and holds it), rest ('centre' for a stick, 'end' for a trigger), "
+      "invert, deadzone (0 to 0.5); for a hat direction ('up', 'right', "
+      "'down', 'left'); for a button or hat hold (on while held instead of "
+      "flipping on each press)}. An empty object unbinds, and a binding the "
+      "control type cannot use is dropped. The operator still has to arm "
+      "joystick control in the app before a binding sends anything. The transmitFunction is "
       "**JavaScript only** -- runs in QJSEngine to convert UI state into "
       "device bytes. **Call meta.fetchScriptingDocs{kind:'output_widget_js'} "
       "before authoring** for the function signature (transmit(value) "

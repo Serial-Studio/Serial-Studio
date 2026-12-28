@@ -63,7 +63,20 @@ Each widget has:
   (dataset uniqueIds, -1 = unbound; token and code must both be set) with
   `stateConfirmMs`: the control sends a token as `transmit(value, token)`
   and waits for the device to echo it with a result code
+- `joystick`: the joystick input that drives the control, or `{}` when none.
+  `{slot, input, index, ...}` where `slot` 0 is Joystick 1. A slider or knob
+  takes `input: "axis"` with `mode` (`"position"` follows the stick across
+  `minValue`..`maxValue`, `"rate"` moves the value at `speed` units per second
+  and holds it), `rest` (`"centre"` for a stick, `"end"` for a trigger),
+  `invert` and `deadzone` (0 to 0.5). A button or toggle takes
+  `input: "button"`, or `input: "hat"` with `direction` (`"up"`, `"right"`,
+  `"down"`, `"left"`), plus `hold` (on while held). Writing `joystick`
+  replaces the whole binding; `{}` removes it. A text field takes none
 - `transmitFunction`: JS source that returns the bytes to send
+
+A joystick binding sends nothing by itself: the user turns on **Joystick
+Control** in the app, and you cannot turn it on for them. Tell them to open
+**Joysticks** and switch it on once the device is connected.
 
 Sliders, knobs and Number text fields enforce `minValue`..`maxValue` before
 `transmit()` runs; a value outside it is out of range and never reaches the

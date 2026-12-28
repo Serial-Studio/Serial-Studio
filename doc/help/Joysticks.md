@@ -1,0 +1,131 @@
+# Joysticks (Pro)
+
+You have a cart with two motors and a dashboard with two sliders, one per motor. Dragging two sliders with one mouse is no way to drive. Plug in a gamepad, bind its left stick to one slider and its right stick to the other, and the sticks move the sliders for you. Whatever a slider sends when you drag it, it sends when the stick moves it.
+
+A joystick drives [output controls](Output-Controls.md): sliders, knobs, buttons and toggles. It works the control on the dashboard and never talks to the device on its own, so the control's range, its transmit function and its send rate all still apply.
+
+To drive your first control:
+
+1. Build the control and check that it works with the mouse. See [Output Controls](Output-Controls.md).
+2. Plug in the joystick and click **Joysticks** in the toolbar (or run it from the command palette).
+3. In the **Controls** list, click **Learn** next to the control, then move the stick or press the button you want.
+4. Connect to your device and turn on **Joystick Control** at the bottom of the window.
+
+Joysticks are a Pro feature. They work with a license or during the 14-day trial that starts at first launch; see [Pro vs Free](Pro-vs-Free.md).
+
+> **Give the device its own timeout.** If Serial Studio is closed by force, the computer sleeps or the cable drops, the last value sent stays with the device. Firmware that moves a motor should stop it when no command has arrived for a short time.
+
+## The Joysticks window
+
+The window has three parts.
+
+**Joysticks** lists every joystick and gamepad that is plugged in. It updates when you plug one in or pull one out.
+
+- The checkbox turns a joystick off. A joystick that is off is ignored completely.
+- The list on the right gives the joystick a number, **Joystick 1** to **Joystick 4**. A binding names a number, not a model, so you can swap one gamepad for another without touching the project. Giving a joystick a number that is taken swaps the two.
+
+Both choices are remembered on this computer for that joystick. They survive a restart and a different USB port. Two joysticks of the same model are told apart by the order they were plugged in.
+
+**Live Input** shows the selected joystick's axes, buttons and hats as they move. Use it to find out which number a stick or button has.
+
+**Controls** lists every slider, knob, button and toggle in the project, what drives it, and whether it would respond right now:
+
+| Status | Meaning |
+|--------|---------|
+| Ready | Bound, joystick present, control on the dashboard. Turn on Joystick Control to drive it. |
+| Active | Joystick Control is on and the joystick drives this control. |
+| No joystick in slot N | Nothing plugged in has that number, or the joystick is turned off. |
+| Not on the dashboard | The control is not showing. Connect, and make sure its Output Panel is on the dashboard. |
+
+**Learn** binds the control to the next stick you move or button you press. It turns Joystick Control off first, so teaching a button does not fire it; turn control back on when you are done. The button next to it removes the binding. A text field cannot be bound.
+
+## Turning joystick control on
+
+Joysticks move nothing until **Joystick Control** is on. It is off every time Serial Studio starts and it turns itself off whenever the device disconnects, so reconnecting never resumes control by surprise. It can only be turned on while a device is connected.
+
+There are two ways to switch it:
+
+- The **Joystick Control** switch at the top of the Joysticks window.
+- **Ctrl+Shift+J**.
+
+A stick that is already pushed over when you turn control on does nothing until it moves. Joysticks keep driving while another window has the focus.
+
+## Sticks and triggers
+
+A slider or a knob takes an axis. Its options are on the control's page in the Project Editor, under **Joystick**:
+
+| Option | What it does |
+|--------|--------------|
+| Joystick | Which joystick number drives the control, or **None**. |
+| Axis | The axis number, as Live Input shows it. |
+| Mode | **Position** or **Rate**, described below. |
+| Rests At | **Center (stick)** for a stick that springs back to the middle, **One End (trigger)** for a trigger that springs back to one end. |
+| Invert | Reverses the direction. |
+| Dead Zone (%) | Travel around the rest position that is ignored, 0 to 50. The default is 10. |
+| Speed | Rate mode only: how fast the value moves at full stick, in units per second. |
+
+**Position** makes the control follow the stick. A stick covers the control's range from **Min** to **Max**, with the stick's center on the middle of the range. A trigger gives **Min** when released and **Max** when fully pressed. Let go and the control goes back to where the stick rests. Use it for a throttle or a steering angle.
+
+**Rate** makes the stick push the value. Hold the stick over and the value climbs at up to **Speed** units per second; let go and it stays where it is. It stops at **Min** and **Max**. Use it for an arm joint, where the joint should hold its angle when you release the stick.
+
+The dead zone matters most in Rate mode. A worn stick that rests slightly off center would otherwise creep the value all day.
+
+## Buttons and hats
+
+A button or a toggle takes a joystick button, or one direction of a hat (the D-pad). Under **Joystick** on the control's page:
+
+| Option | What it does |
+|--------|--------------|
+| Joystick | Which joystick number drives the control, or **None**. |
+| Input | **Button**, or **Hat Up**, **Hat Right**, **Hat Down** or **Hat Left**. |
+| Number | The button or hat number, as Live Input shows it. |
+| Hold | On while the button is held, off when it is released. Offered for a toggle and a latching button. |
+
+What a press does depends on the control:
+
+- A plain Button sends once per press, as a click does.
+- A Toggle, or a Button with **Toggle Button** enabled, flips on each press. With **Hold** it is on only while you hold the button.
+- An **Emergency Stop** button is engaged by a press and is never released from the joystick. Release it on the dashboard.
+
+## When a joystick goes away
+
+Serial Studio puts a control back to rest when the joystick that was holding it stops driving it. That happens when:
+
+- The joystick is unplugged or turned off in the Joysticks window.
+- Joystick Control is turned off, by you or by a disconnect.
+- The control leaves the dashboard.
+- Serial Studio is closed.
+
+A **Position** control is sent its **Initial Value**. A **Hold** control is switched off. A **Rate** control and a control you flipped with a press keep the value you left them at, since you did not let go of anything. Only controls the joystick has moved since control was turned on are touched.
+
+When a joystick is unplugged while control is on, a notification names it and the controls that were sent to rest.
+
+## What stays the same
+
+A joystick works the control exactly as your hand does:
+
+- A value outside **Min** to **Max** is never sent, and a control with a **Step** sends stepped values.
+- Each control sends at most 20 times per second. A fast stick movement is thinned to that rate and the last position is always sent.
+- The transmit function runs for every value, so the bytes on the wire are the ones you see when you drag the control.
+- The control on the dashboard moves, so you can see what the joystick is doing.
+
+## Troubleshooting
+
+**The joystick is not in the list.** Unplug it and plug it back in with the Joysticks window open. A wireless gamepad has to be paired with the computer first. On Linux, your user needs permission to read input devices.
+
+**The control does not move.** Read its **Status** in the Controls list. Then check that Joystick Control is on and that the joystick's checkbox is ticked.
+
+**The control moves on screen but the device does nothing.** The joystick is doing its part. Test the control with the mouse and see [Output Controls](Output-Controls.md).
+
+**The value creeps in Rate mode.** Raise **Dead Zone (%)**.
+
+**A trigger sits in the middle of the range.** Set **Rests At** to **One End (trigger)** on the control's page. Learn cannot always tell a gamepad trigger from a stick.
+
+**The same gamepad is also my data source.** A gamepad read through the [HID driver](Drivers-HID.md) is telemetry. This page is about using one to send commands. Both can be open at once.
+
+## See Also
+
+- [Output Controls](Output-Controls.md): the controls a joystick drives, and their transmit functions.
+- [Project Editor](Project-Editor.md): where a control's joystick options live.
+- [Operator Deployments](Operator-Deployments.md): operators can open the Joysticks window and turn control on, but cannot change bindings.
+- [Pro vs Free](Pro-vs-Free.md): what the license and the trial cover.

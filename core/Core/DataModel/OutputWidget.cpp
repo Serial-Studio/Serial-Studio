@@ -103,6 +103,10 @@ void DataModel::normalize(OutputWidget& w)
     qBound(0, static_cast<int>(w.inputKind), static_cast<int>(OutputInputKind::Number)));
   w.decimals = qBound(-1, w.decimals, kMaxOutputDecimals);
   w.units    = w.units.simplified();
+
+  normalize(w.joystick);
+  if (!joystickBindingFits(w.joystick, w.type))
+    w.joystick = JoystickBinding();
 }
 
 /**
@@ -374,6 +378,7 @@ bool DataModel::read(OutputWidget& w, const QJsonObject& obj)
   w.decimals  = ss_jsr(obj, Keys::OutputDecimals, -1).toInt();
   w.units     = ss_jsr(obj, Keys::OutputUnits, "").toString();
   w.quantize  = ss_jsr(obj, Keys::OutputQuantize, false).toBool();
+  (void)read(w.joystick, obj.value(Keys::OutputJoystick).toObject());
 
   normalize(w);
   return !w.title.isEmpty();
@@ -462,6 +467,9 @@ QJsonObject DataModel::serialize(const OutputWidget& w)
 
   if (w.quantize)
     obj.insert(Keys::OutputQuantize, true);
+
+  if (joystickBound(w.joystick))
+    obj.insert(Keys::OutputJoystick, serialize(w.joystick));
 
   return obj;
 }
