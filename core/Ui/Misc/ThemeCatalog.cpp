@@ -35,7 +35,7 @@
 
 static const QString kSystemTheme   = QStringLiteral("System");
 static const QString kFallbackTheme = QStringLiteral("Fallback");
-static const QString kClassicTheme  = QStringLiteral("Classic");
+static const QString kBreezeTheme   = QStringLiteral("Breeze");
 static const QString kLegacyDefault = QStringLiteral("Default");
 
 /**
@@ -255,14 +255,14 @@ int Misc::ThemeCatalog::count() const
 
 /**
  * @brief Returns the position of @p title, or -1 when the catalog does not know it. "Default" is
- *        what the Classic theme was called while it was the first-run theme, so a stored choice
+ *        what the Breeze theme was called while it was the first-run theme, so a stored choice
  *        or a --theme value under that name still finds it.
  */
 int Misc::ThemeCatalog::indexOf(const QString& title) const
 {
   const auto index = static_cast<int>(m_titles.indexOf(title));
   if (index < 0 && title == kLegacyDefault)
-    return static_cast<int>(m_titles.indexOf(kClassicTheme));
+    return static_cast<int>(m_titles.indexOf(kBreezeTheme));
 
   return index;
 }

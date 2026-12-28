@@ -267,7 +267,7 @@ const QStringList& Misc::ThemeManager::availableThemes() const
 
 /**
  * @brief Returns the selector position of the theme titled @p title (its English name, or the
- *        legacy "Default" for Classic), or -1 when there is none.
+ *        legacy "Default" for Breeze), or -1 when there is none.
  */
 int Misc::ThemeManager::themeIndex(const QString& title) const
 {

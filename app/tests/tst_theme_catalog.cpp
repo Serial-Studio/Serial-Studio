@@ -322,10 +322,10 @@ void TstThemeCatalog::aLegacyIndexStillOpensTheSameTheme()
   QVERIFY(firstRun.persist);
 
   QCOMPARE(catalog.indexOf(QStringLiteral("Default")), -1);
-  const auto classic = QStringLiteral("Classic");
-  QVERIFY(writeTheme(root.path(), QStringLiteral("classic"), minimalTheme(classic)));
+  const auto breeze = QStringLiteral("Breeze");
+  QVERIFY(writeTheme(root.path(), QStringLiteral("breeze"), minimalTheme(breeze)));
   catalog.reloadUserThemes(root.path());
-  QCOMPARE(catalog.indexOf(QStringLiteral("Default")), catalog.indexOf(classic));
+  QCOMPARE(catalog.indexOf(QStringLiteral("Default")), catalog.indexOf(breeze));
   QVERIFY(catalog.startupSelection(QStringLiteral("Default"), -1).persist);
 }
 
