@@ -192,3 +192,4 @@ bus-monitor|messages on two lanes over a time axis with one in red|timeline;bus 
 color-rules|three lines of text each led by a color tag|highlight;color rules;text color|console/color-rules
 signal-filter|noisy trace with the smooth filtered curve drawn over it|signal filter;smoothing;wave|editor/filter
 frequency-markers|spectrum with two marker lines on its peaks|frequency markers;spectrum marker;flag|editor/frequency-markers
+joystick|arcade stick with a red ball, or a game controller where the style has no stick|joystick;game controller;gamepad|commands/joysticks

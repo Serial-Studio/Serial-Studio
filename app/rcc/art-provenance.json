@@ -2830,6 +2830,16 @@
    "source": "drawn",
    "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
   },
+  "iconpacks/basic/commands/32/joysticks.png": {
+   "sha256": "9653804f38e658d27ccdde2e90928403e0c028fad0ed9b1554ec7f62c859f253",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
+  "iconpacks/basic/commands/32/joysticks@2x.png": {
+   "sha256": "4a7767fef4e0b05126cef669701088f7a6e3155518e70ddcd2eb0c187fb42b12",
+   "source": "drawn",
+   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
+  },
   "iconpacks/basic/commands/32/macro.png": {
    "sha256": "49c4b9b90d2f043721321eb12eb386f88136d3685aa7bba2b9aa3b50530343c5",
    "source": "drawn",
@@ -8555,6 +8565,11 @@
    "source": "tabler",
    "license": "MIT"
   },
+  "iconpacks/fine-line/commands/48/joysticks.svg": {
+   "sha256": "9f95b57496fd100e2e00992bf3ea7d0a395ed7ce406b84380265cc2d229208c5",
+   "source": "tabler",
+   "license": "MIT"
+  },
   "iconpacks/fine-line/commands/48/labels.svg": {
    "sha256": "4f69edb6a46c7f19136601ee65a913c02b869f652cd71bf60fb9b4d6ef1d43ae",
    "source": "tabler",
@@ -10565,6 +10580,7 @@
   "iconpacks/basic/commands/32/freeze",
   "iconpacks/basic/commands/32/full-screen",
   "iconpacks/basic/commands/32/help",
+  "iconpacks/basic/commands/32/joysticks",
   "iconpacks/basic/commands/32/macro",
   "iconpacks/basic/commands/32/mf4",
   "iconpacks/basic/commands/32/mf4-log",

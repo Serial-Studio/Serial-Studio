@@ -178,6 +178,7 @@ commands/32/file-transmission
 commands/32/freeze
 commands/32/full-screen
 commands/32/help
+commands/32/joysticks
 commands/32/macro
 commands/32/mf4
 commands/32/mf4-log
