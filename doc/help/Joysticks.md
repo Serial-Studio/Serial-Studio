@@ -121,7 +121,7 @@ A joystick works the control exactly as your hand does:
 
 **A trigger sits in the middle of the range.** Set **Rests At** to **One End (trigger)** on the control's page. Learn cannot always tell a gamepad trigger from a stick.
 
-**The same gamepad is also my data source.** A gamepad read through the [HID driver](Drivers-HID.md) is telemetry. This page is about using one to send commands. Both can be open at once.
+**The same gamepad is also the device I read data from.** A gamepad read through the [HID driver](Drivers-HID.md) is telemetry. This page is about using one to send commands. Both can be open at once.
 
 ## See Also
 
