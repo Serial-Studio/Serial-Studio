@@ -40,6 +40,7 @@
 
 #include "Core/IconRegistry.h"
 #include "Core/Services.h"
+#include "Core/SSAssert.h"
 #include "Misc/CommonFonts.h"
 #include "Misc/ThemeManager.h"
 
@@ -149,6 +150,7 @@ Titlebar::Titlebar(QQuickItem* parent)
   , m_title()
   , m_dragging(false)
   , m_windowActive(true)
+  , m_leadingInset(0)
   , m_hoveredButton(Button::None)
   , m_pressedButton(Button::None)
   , m_backgroundColor(QStringLiteral("#2d2d2d"))
@@ -159,6 +161,7 @@ Titlebar::Titlebar(QQuickItem* parent)
   setAcceptHoverEvents(true);
   setFillColor(Qt::transparent);
   setAcceptedMouseButtons(Qt::LeftButton | Qt::RightButton);
+  connect(this, &QQuickItem::widthChanged, this, &Titlebar::contentRightChanged);
 
   const auto& icon = QGuiApplication::windowIcon();
   if (!icon.isNull()) {
@@ -192,12 +195,24 @@ void Titlebar::paint(QPainter* painter)
     painter->setPen(foregroundColor().darker(130));
 
 #if defined(Q_OS_WIN)
-  rect.setX(CSD::IconSize + CSD::IconMargin * 2);
+  rect.setX(contentLeft() + m_leadingInset);
   painter->setFont(m_commonFonts->uiFont());
-  painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, title());
+  if (m_leadingInset > 0)
+    drawTitleBesideContent(painter, rect);
+
+  else
+    painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, title());
 #else
   painter->setFont(m_commonFonts->boldUiFont());
-  painter->drawText(rect, Qt::AlignCenter, title());
+  const qreal titleWidth = painter->fontMetrics().horizontalAdvance(title());
+  const qreal menusRight = contentLeft() + m_leadingInset;
+  if (m_leadingInset > 0 && (rect.width() - titleWidth) * 0.5 < menusRight) {
+    rect.setX(menusRight);
+    drawTitleBesideContent(painter, rect);
+  }
+
+  else
+    painter->drawText(rect, Qt::AlignCenter, title());
 #endif
 
   auto& registry = Core::services().iconRegistry;
@@ -234,6 +249,50 @@ QString Titlebar::title() const
   return m_title + " — Serial Studio";
   // code-verify on
 #endif
+}
+
+/**
+ * @brief Returns the x where content hosted in the title bar starts, right of the window icon.
+ */
+qreal Titlebar::contentLeft() const
+{
+  return CSD::IconSize + CSD::IconMargin * 2;
+}
+
+/**
+ * @brief Returns the x where hosted content must end: the left edge of the caption buttons.
+ */
+qreal Titlebar::contentRight() const
+{
+  int buttons = 0;
+  for (const auto button : {Button::Close, Button::Maximize, Button::Minimize})
+    buttons += shouldShowButton(button) ? 1 : 0;
+
+  return qMax<qreal>(contentLeft(), width() - CSD::ButtonWidth * buttons - CSD::IconMargin);
+}
+
+/**
+ * @brief Draws the title left-aligned in @p rect, cut at the caption buttons and elided, for
+ *        the layouts where hosted content (the menu bar) shares the bar with it.
+ */
+void Titlebar::drawTitleBesideContent(QPainter* painter, QRectF rect) const
+{
+  SS_ASSERT(painter != nullptr, return);
+
+  rect.setRight(contentRight());
+  if (rect.width() <= 0)
+    return;
+
+  const auto text = painter->fontMetrics().elidedText(title(), Qt::ElideRight, int(rect.width()));
+  painter->drawText(rect, Qt::AlignVCenter | Qt::AlignLeft, text);
+}
+
+/**
+ * @brief Returns the width reserved after contentLeft() for hosted content (the menu bar).
+ */
+qreal Titlebar::leadingInset() const
+{
+  return m_leadingInset;
 }
 
 /**
@@ -289,6 +348,19 @@ void Titlebar::setWindowActive(bool active)
 }
 
 /**
+ * @brief Reserves width for hosted content, so the title is drawn clear of it.
+ */
+void Titlebar::setLeadingInset(qreal inset)
+{
+  if (qFuzzyCompare(m_leadingInset + 1.0, inset + 1.0))
+    return;
+
+  m_leadingInset = qMax<qreal>(0, inset);
+  update();
+  Q_EMIT leadingInsetChanged();
+}
+
+/**
  * @brief Sets the title bar background color.
  */
 void Titlebar::setBackgroundColor(const QColor& color)
@@ -298,6 +370,7 @@ void Titlebar::setBackgroundColor(const QColor& color)
   if (m_backgroundColor != color) {
     m_backgroundColor = color;
     update();
+    Q_EMIT foregroundColorChanged();
   }
 }
 
@@ -819,6 +892,14 @@ int Window::titleBarHeight() const
     return CSD::TitleBarHeightMaximized;
 
   return CSD::TitleBarHeight;
+}
+
+/**
+ * @brief Returns the title bar item (null until setupTitleBar() ran).
+ */
+Titlebar* Window::titleBar() const
+{
+  return m_titleBar;
 }
 
 /**

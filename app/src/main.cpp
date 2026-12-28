@@ -63,7 +63,9 @@ static void setupQtApplicationMetadata()
   QApplication::setOrganizationDomain(APP_SUPPORT_URL);
 
   QApplication::setAttribute(Qt::AA_ShareOpenGLContexts);
+#if !defined(Q_OS_MACOS)
   QApplication::setAttribute(Qt::AA_DontUseNativeMenuBar);
+#endif
   QApplication::setAttribute(Qt::AA_DontUseNativeMenuWindows);
 }
 

@@ -26,6 +26,7 @@
 #include <QDebug>
 #include <QGuiApplication>
 #include <QHash>
+#include <QKeyEvent>
 #include <QWindow>
 #include <utility>
 #import <Cocoa/Cocoa.h>
@@ -80,6 +81,7 @@ static NSApplicationTerminateReply swizzled_applicationShouldTerminate(id self, 
 NativeWindow::NativeWindow(QObject *parent)
   : QObject(parent)
   , m_csdEnabled(m_settings.value("Window/CSDEnabled", true).toBool())
+  , m_menuBarVisible(m_settings.value("Window/MenuBarVisible", false).toBool())
 {
   static auto& themeManager = Misc::ThemeManager::instance();
   connect(&themeManager, &Misc::ThemeManager::themeChanged,
@@ -113,6 +115,52 @@ void NativeWindow::setCsdEnabled(bool enabled)
   m_csdEnabled = enabled;
   m_settings.setValue("Window/CSDEnabled", m_csdEnabled);
   Q_EMIT csdEnabledChanged();
+}
+
+/**
+ * @brief Returns whether the in-window menu bar is shown (Windows and Linux only).
+ */
+bool NativeWindow::menuBarVisible() const
+{
+  return m_menuBarVisible;
+}
+
+/**
+ * @brief Persists the in-window menu bar preference; open windows follow the change signal.
+ */
+void NativeWindow::setMenuBarVisible(bool visible)
+{
+  if (m_menuBarVisible == visible)
+    return;
+
+  m_menuBarVisible = visible;
+  m_settings.setValue("Window/MenuBarVisible", m_menuBarVisible);
+  Q_EMIT menuBarVisibleChanged();
+}
+
+/**
+ * @brief Delivers the standard cut/copy/paste/selectAll key to the focus window, so an Edit menu
+ *        item reaches whatever text control holds focus without knowing its type. The event goes
+ *        straight to the window, past the shortcut map, so it cannot re-trigger the menu item.
+ */
+void NativeWindow::sendEditKey(const QString &action)
+{
+  static const QHash<QString, Qt::Key> kKeys = {
+    {QStringLiteral("cut"), Qt::Key_X},
+    {QStringLiteral("copy"), Qt::Key_C},
+    {QStringLiteral("paste"), Qt::Key_V},
+    {QStringLiteral("selectAll"), Qt::Key_A},
+  };
+
+  auto *window = QGuiApplication::focusWindow();
+  if (!window || !kKeys.contains(action))
+    return;
+
+  const auto key = kKeys.value(action);
+  QKeyEvent press(QEvent::KeyPress, key, Qt::ControlModifier);
+  QKeyEvent release(QEvent::KeyRelease, key, Qt::ControlModifier);
+  (void)QCoreApplication::sendEvent(window, &press);
+  (void)QCoreApplication::sendEvent(window, &release);
 }
 
 /**
@@ -202,6 +250,15 @@ int NativeWindow::titlebarHeight(QObject *window)
 
   else
     return 32;
+}
+
+/**
+ * @brief Always null on macOS: the menu bar is the system one, never drawn in a title bar.
+ */
+QObject *NativeWindow::titlebarItem(QObject *window)
+{
+  Q_UNUSED(window)
+  return nullptr;
 }
 
 /**

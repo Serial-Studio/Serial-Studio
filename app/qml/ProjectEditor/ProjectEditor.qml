@@ -44,6 +44,11 @@ Widgets.SmartWindow {
   minimumHeight: layout.implicitHeight + 32
   property alias preferredWidth: layout.implicitWidth
   property alias preferredHeight: layout.implicitHeight
+
+  //
+  // CommandModel the menu bar resolves against (spec 0141)
+  //
+  readonly property var menuModel: _peProjectActions
   title: Cpp_JSON_ProjectModel.title + (Cpp_JSON_ProjectModel.modified ? " (" + qsTr("modified") + ")" : "")
 
   //
@@ -364,6 +369,15 @@ Widgets.SmartWindow {
       anchors.fill: parent
       enabled: Cpp_AppState.operationMode === SerialStudio.ProjectFile
                && !Cpp_JSON_ProjectModel.locked
+
+      //
+      // Optional menu bar of Windows and Linux; takes no room on macOS or when switched off
+      //
+      Widgets.WindowMenuBar {
+        z: 3
+        window: root
+        model: root.menuModel
+      }
 
       //
       // Toolbar

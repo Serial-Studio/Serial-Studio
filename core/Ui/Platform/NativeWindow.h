@@ -39,11 +39,16 @@ class NativeWindow : public QObject {
              READ csdEnabled
              WRITE setCsdEnabled
              NOTIFY csdEnabledChanged)
+  Q_PROPERTY(bool menuBarVisible
+             READ menuBarVisible
+             WRITE setMenuBarVisible
+             NOTIFY menuBarVisibleChanged)
   // clang-format on
 
 signals:
   void quitRequested();
   void csdEnabledChanged();
+  void menuBarVisibleChanged();
 
 public:
   explicit NativeWindow(QObject* parent = nullptr);
@@ -51,14 +56,18 @@ public:
   void installMacOSQuitInterceptor();
   [[nodiscard]] Q_INVOKABLE int titlebarHeight(QObject* window);
   [[nodiscard]] Q_INVOKABLE int frameTopInset(QObject* window);
+  [[nodiscard]] Q_INVOKABLE QObject* titlebarItem(QObject* window);
 
   [[nodiscard]] bool csdAvailable() const;
   [[nodiscard]] bool csdEnabled() const;
+  [[nodiscard]] bool menuBarVisible() const;
 
 public slots:
   void removeWindow(QObject* window);
   void addWindow(QObject* window, const QString& color = "");
   void setCsdEnabled(bool enabled);
+  void setMenuBarVisible(bool visible);
+  void sendEditKey(const QString& action);
   void setKioskLock(bool enabled);
   void activateApplication();
 
@@ -72,4 +81,5 @@ private:
   QList<QWindow*> m_windows;
   QSettings m_settings;
   bool m_csdEnabled;
+  bool m_menuBarVisible;
 };

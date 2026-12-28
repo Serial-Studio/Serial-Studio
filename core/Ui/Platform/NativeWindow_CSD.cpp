@@ -170,7 +170,9 @@ static void enableNativeShadow(QWindow* window)
  * @brief Constructs NativeWindow.
  */
 NativeWindow::NativeWindow(QObject* parent)
-  : QObject(parent), m_csdEnabled(m_settings.value("Window/CSDEnabled", true).toBool())
+  : QObject(parent)
+  , m_csdEnabled(m_settings.value("Window/CSDEnabled", true).toBool())
+  , m_menuBarVisible(m_settings.value("Window/MenuBarVisible", false).toBool())
 {
   static auto& themeManager = Misc::ThemeManager::instance();
   connect(&themeManager, &Misc::ThemeManager::themeChanged, this, &NativeWindow::onThemeChanged);
@@ -203,6 +205,36 @@ void NativeWindow::setCsdEnabled(bool enabled)
   m_csdEnabled = enabled;
   m_settings.setValue("Window/CSDEnabled", m_csdEnabled);
   Q_EMIT csdEnabledChanged();
+}
+
+/**
+ * @brief Returns whether the in-window menu bar is shown (Windows and Linux only).
+ */
+bool NativeWindow::menuBarVisible() const
+{
+  return m_menuBarVisible;
+}
+
+/**
+ * @brief Persists the in-window menu bar preference; open windows follow the change signal.
+ */
+void NativeWindow::setMenuBarVisible(bool visible)
+{
+  if (m_menuBarVisible == visible)
+    return;
+
+  m_menuBarVisible = visible;
+  m_settings.setValue("Window/MenuBarVisible", m_menuBarVisible);
+  Q_EMIT menuBarVisibleChanged();
+}
+
+/**
+ * @brief No-op off macOS: the Edit text items exist only in the native macOS menu bar, because an
+ *        in-window menu takes the focus the action would need.
+ */
+void NativeWindow::sendEditKey(const QString& action)
+{
+  Q_UNUSED(action)
 }
 
 /**
@@ -254,6 +286,22 @@ int NativeWindow::frameTopInset(QObject* window)
     return decorator->titleBarHeight();
 
   return CSD::TitleBarHeight;
+}
+
+/**
+ * @brief Returns the CSD title bar item of a decorated window, so QML can place the menu bar
+ *        inside it; null where the system draws the title bar.
+ */
+QObject* NativeWindow::titlebarItem(QObject* window)
+{
+  auto* w = qobject_cast<QWindow*>(window);
+  if (!w)
+    return nullptr;
+
+  if (auto* decorator = s_decorators.value(w, nullptr))
+    return decorator->titleBar();
+
+  return nullptr;
 }
 
 /**

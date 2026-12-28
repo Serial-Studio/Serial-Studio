@@ -10,6 +10,7 @@
         <file>commands/layouts/database-toolbar.json</file>
         <file>commands/layouts/database-detail-toolbar.json</file>
         <file>commands/layouts/editor-menus.json</file>
+        <file>commands/layouts/menubar.json</file>
         <file>ai/docs/control_script_js.md</file>
         <file>ai/docs/frame_parser_js.md</file>
         <file>ai/docs/frame_parser_lua.md</file>

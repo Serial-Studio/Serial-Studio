@@ -43,13 +43,31 @@ inline constexpr int TitleBarHeightMaximized = 28;
  * @brief Custom title bar widget with window controls for CSD windows.
  */
 class Titlebar : public QQuickPaintedItem {
+  // clang-format off
   Q_OBJECT
+  Q_PROPERTY(qreal contentLeft
+             READ contentLeft
+             CONSTANT)
+  Q_PROPERTY(qreal contentRight
+             READ contentRight
+             NOTIFY contentRightChanged)
+  Q_PROPERTY(qreal leadingInset
+             READ leadingInset
+             WRITE setLeadingInset
+             NOTIFY leadingInsetChanged)
+  Q_PROPERTY(QColor foregroundColor
+             READ foregroundColor
+             NOTIFY foregroundColorChanged)
+  // clang-format on
 
 signals:
   void closeClicked();
   void minimizeClicked();
   void maximizeClicked();
   void systemMenuRequested();
+  void leadingInsetChanged();
+  void contentRightChanged();
+  void foregroundColorChanged();
 
 public:
   explicit Titlebar(QQuickItem* parent = nullptr);
@@ -57,10 +75,14 @@ public:
   void paint(QPainter* painter) override;
 
   [[nodiscard]] QString title() const;
+  [[nodiscard]] qreal contentLeft() const;
+  [[nodiscard]] qreal contentRight() const;
+  [[nodiscard]] qreal leadingInset() const;
 
 public slots:
   void setTitle(const QString& title);
   void setWindowActive(bool active);
+  void setLeadingInset(qreal inset);
   void setBackgroundColor(const QColor& color);
 
 protected:
@@ -97,6 +119,7 @@ private:
   }
 
   void drawButton(QPainter* painter, Button button, const QString& svgPath);
+  void drawTitleBesideContent(QPainter* painter, QRectF rect) const;
 
   [[nodiscard]] QColor buttonIconColor(Button button, bool hovered, bool pressed) const;
   void drawButtonHoverBackground(QPainter* painter, Button button, bool hovered, bool pressed);
@@ -111,6 +134,7 @@ private:
   QPixmap m_icon;
   bool m_dragging;
   bool m_windowActive;
+  qreal m_leadingInset;
   Button m_hoveredButton;
   Button m_pressedButton;
   QColor m_backgroundColor;
@@ -134,6 +158,7 @@ public:
   ~Window() override;
 
   [[nodiscard]] int titleBarHeight() const;
+  [[nodiscard]] Titlebar* titleBar() const;
 
 public slots:
   void updateTheme();

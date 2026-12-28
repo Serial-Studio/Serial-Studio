@@ -223,6 +223,36 @@ the ribbon and the palette.
   `ProjectEditorMenuBindings.qml`. `generate-command-strings.py` walks `menus` too, so submenu
   titles reach the translations.
 
+### Menu bar (spec 0141)
+
+A fourth render surface of the same catalog: `layouts/menubar.json`, surface `menubar`, one
+`submenu` node per top-level menu.
+
+- **Node keys beyond the toolbar ones:** `platform` (`macos` / `other`; `filterLayoutNodes` drops
+  the foreign ones at load), `role` (`about` / `preferences` / `quit` / `application`: macOS moves
+  the item to the application menu, elsewhere it stays where it was authored) and `anyOf` (the
+  first id the active window binds wins, e.g. `editor.open` over `project.open`).
+- **macOS:** `Widgets/NativeMenuBar.qml`, one app-wide `Qt.labs.platform` `MenuBar` loaded by URL
+  from `main.qml`. `main.cpp` leaves `AA_DontUseNativeMenuBar` unset on macOS only; QML popups
+  stay non-native. Entries are never hidden: no binding or `visible === false` means disabled.
+  Every non-role item is pinned to `NoRole`, or Qt's text heuristic relocates titles containing
+  "Setup" or "About".
+- **Windows and Linux:** `Widgets/WindowMenuBar.qml`, off unless `Cpp_NativeWindow.menuBarVisible`.
+  It reparents its `MenuBar` into the CSD title bar (`titlebarItem(window)`, `leadingInset`) or
+  takes a 26 px row at the top of the window layout. Menus are `CommandMenu` instances, so entries
+  the window does not bind are left out, and there are no shortcut hints. Menus that do not fit
+  between `contentLeft` and `contentRight` (the caption buttons) fold into a trailing "..." menu
+  as cascades (`fitCount`, measured with `FontMetrics`); the title bar elides its title there.
+- **Whose behavior:** `Commands/MenuBarRouter.qml` (in `main.qml`, `app.menuRouter`) tracks the
+  last active of the main window and the Project Editor and resolves a node through that window's
+  `menuModel`, then the main window's. `menuModel` is the model the window's palette already
+  uses, so the binding-set order is unchanged. No second binding set exists for the bar.
+- **Edit text items** (`edit.cut/copy/paste/selectAll`) are macOS-only: they call
+  `Cpp_NativeWindow.sendEditKey`, which delivers the standard key to the focus window. An
+  in-window menu would take the focus the key needs.
+- **Verify:** `registry-verify.py` fails on a menu bar id (or `anyOf` alternative) with no binding
+  in `App`/`Dashboard`/`ProjectEditorCommandBindings.qml`, and on an unknown `platform` or `role`.
+
 ## Recipes
 
 - **New toolbar button:** add the command to the context manifest, add a `command` node to
@@ -231,6 +261,8 @@ the ribbon and the palette.
 - **New context-menu entry:** add the command to `projecteditor.json` with `contexts: []`, add a
   `command` node to the right menu in `editor-menus.json` (or to a fragment, to get it on every
   surface at once), add a `cmd…` entry to `ProjectEditorMenuBindings.qml`. No menu QML changes.
+- **New menu bar entry:** add a `command` node to the right menu in `layouts/menubar.json`. The
+  command needs a binding in a window binding set; nothing else changes.
 - **New palette command:** add the command with the right `contexts`, ensure a binding
   exists in every context's model (`registry-verify` + the binding-coverage check catch a
   miss).

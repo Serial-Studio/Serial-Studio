@@ -68,6 +68,7 @@ UI::CommandRegistry::CommandRegistry() : m_translator(Core::services().translato
   loadLayout(QStringLiteral(":/commands/layouts/database-toolbar.json"));
   loadLayout(QStringLiteral(":/commands/layouts/database-detail-toolbar.json"));
   loadMenus(QStringLiteral(":/commands/layouts/editor-menus.json"));
+  loadLayout(QStringLiteral(":/commands/layouts/menubar.json"));
 
   QHash<QString, QString> claimed;
   for (const auto& command : m_commands) {
@@ -276,13 +277,23 @@ QJsonArray UI::CommandRegistry::resolveMenuIncludes(const QJsonArray& nodes,
 
 /**
  * @brief Removes nodes gated to the other build tier (pro on GPL, gplOnly on
- *        commercial), recursing into child item lists.
+ *        commercial) or to the other platform ("macos" / "other"), recursing
+ *        into child item lists.
  */
 QJsonArray UI::CommandRegistry::filterLayoutNodes(const QJsonArray& nodes) const
 {
+#ifdef Q_OS_MACOS
+  const auto foreign = QStringLiteral("other");
+#else
+  const auto foreign = QStringLiteral("macos");
+#endif
+
   QJsonArray result;
   for (const auto& entry : nodes) {
     auto node = entry.toObject();
+    if (node.value(QStringLiteral("platform")).toString() == foreign)
+      continue;
+
 #ifdef BUILD_COMMERCIAL
     if (node.value(QStringLiteral("gplOnly")).toBool())
       continue;
@@ -485,6 +496,9 @@ QVariantMap UI::CommandRegistry::commandNode(const QJsonObject& node) const
   if (node.contains(QStringLiteral("hints")))
     map.insert(QStringLiteral("hints"),
                node.value(QStringLiteral("hints")).toObject().toVariantMap());
+
+  if (node.contains(QStringLiteral("anyOf")))
+    map.insert(QStringLiteral("anyOf"), node.value(QStringLiteral("anyOf")).toVariant());
 
   map.insert(QStringLiteral("role"), node.value(QStringLiteral("role")).toString());
   return map;

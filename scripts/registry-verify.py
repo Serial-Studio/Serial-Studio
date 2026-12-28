@@ -170,6 +170,7 @@ LAYOUTS = [
     "project-toolbar.json",
     "start-menu.json",
     "database-toolbar.json",
+    "menubar.json",
 ]
 KNOWN_CONTEXTS = {"app", "dashboard", "editor"}
 KNOWN_KINDS = {"action", "toggle"}
@@ -344,6 +345,54 @@ def check_menus(errors: list[str], ids: set[str]) -> None:
     bound = set(re.findall(r'"([\w.]+)":\s*root\.cmd', text))
     for cid in sorted(referenced - bound):
         fail(errors, f"{MENUS}: '{cid}' has no binding in {MENU_BINDINGS}")
+
+
+MENUBAR = "menubar.json"
+MENUBAR_BINDINGS = (
+    "AppCommandBindings.qml",
+    "DashboardCommandBindings.qml",
+    "ProjectEditorCommandBindings.qml",
+)
+MENUBAR_PLATFORMS = {"macos", "other"}
+MENUBAR_ROLES = {"about", "preferences", "quit", "application"}
+
+
+def menubar_nodes(nodes: list):
+    for node in nodes:
+        yield node
+        yield from menubar_nodes(node.get("items", []))
+
+
+def check_menubar(errors: list[str], ids: set[str]) -> None:
+    """Spec 0141: every entry of the menu bar needs behavior in a window's binding set, or it
+    would sit in the macOS bar disabled for good."""
+    path = RCC / "commands" / "layouts" / MENUBAR
+    if not path.exists():
+        return
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return
+
+    bound: set[str] = set()
+    for name in MENUBAR_BINDINGS:
+        text = (ROOT / "app" / "qml" / "Commands" / name).read_text(encoding="utf-8")
+        bound.update(re.findall(r'"([\w.]+)":\s*root\.cmd', text))
+
+    for node in menubar_nodes(data.get("items", [])):
+        platform = node.get("platform")
+        if platform is not None and platform not in MENUBAR_PLATFORMS:
+            fail(errors, f"{MENUBAR}: unknown platform '{platform}'")
+        role = node.get("role")
+        if role is not None and role not in MENUBAR_ROLES:
+            fail(errors, f"{MENUBAR}: unknown role '{role}'")
+        if node.get("type") != "command":
+            continue
+        for cid in node.get("anyOf", [node.get("id", "")]):
+            if cid not in ids:
+                fail(errors, f"{MENUBAR}: anyOf references unknown command '{cid}'")
+            elif cid not in bound:
+                fail(errors, f"{MENUBAR}: '{cid}' has no binding in a window binding set")
 
 
 def check_menu_includes(errors: list[str], nodes: list, names: set[str]) -> None:
@@ -1949,6 +1998,7 @@ def main() -> int:
     ids = check_manifests(errors)
     check_layouts(errors, ids)
     check_menus(errors, ids)
+    check_menubar(errors, ids)
     check_binding_guards(errors)
     check_widget_glyphs(errors)
     check_icon_render_sizes(errors)

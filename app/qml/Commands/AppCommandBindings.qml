@@ -93,7 +93,13 @@ QtObject {
     "alarms.silence": root.cmdAlarmsSilence,
     "alarms.reset": root.cmdAlarmsReset,
     "alarms.test": root.cmdAlarmsTest,
-    "alarms.mute": root.cmdAlarmsMute
+    "alarms.mute": root.cmdAlarmsMute,
+    "edit.cut": root.cmdEditCut,
+    "edit.copy": root.cmdEditCopy,
+    "edit.paste": root.cmdEditPaste,
+    "edit.selectAll": root.cmdEditSelectAll,
+    "window.minimize": root.cmdWindowMinimize,
+    "app.menuBar": root.cmdAppMenuBar
   })
 
   //
@@ -361,5 +367,32 @@ QtObject {
   readonly property QtObject cmdAlarmsMute: QtObject {
     readonly property bool checked: Cpp_UI_Alarms.muted
     function run() { Cpp_UI_Alarms.muted = !Cpp_UI_Alarms.muted }
+  }
+
+  //
+  // Menu bar entries (spec 0141). The Edit items hand the standard key to whatever holds
+  // focus, so they work on any text control; they exist only in the native macOS bar.
+  //
+  component EditCommand: QtObject {
+    required property string action
+    function run() { Cpp_NativeWindow.sendEditKey(action) }
+  }
+
+  readonly property QtObject cmdEditCut: EditCommand { action: "cut" }
+  readonly property QtObject cmdEditCopy: EditCommand { action: "copy" }
+  readonly property QtObject cmdEditPaste: EditCommand { action: "paste" }
+  readonly property QtObject cmdEditSelectAll: EditCommand { action: "selectAll" }
+
+  readonly property QtObject cmdWindowMinimize: QtObject {
+    function run() {
+      if (app.menuRouter.activeWindow)
+        app.menuRouter.activeWindow.showMinimized()
+    }
+  }
+
+  readonly property QtObject cmdAppMenuBar: QtObject {
+    readonly property bool visible: Qt.platform.os !== "osx"
+    readonly property bool checked: Cpp_NativeWindow.menuBarVisible
+    function run() { Cpp_NativeWindow.menuBarVisible = !Cpp_NativeWindow.menuBarVisible }
   }
 }

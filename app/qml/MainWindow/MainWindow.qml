@@ -222,6 +222,14 @@ Widgets.SmartWindow {
                                             && stack.currentItem === dashboardLoader
 
   //
+  // CommandModel the menu bar resolves against: the dashboard's own while it is shown (its
+  // bindings own the taskbar and window actions), the setup-screen one otherwise
+  //
+  readonly property var menuModel: (root.dashboardVisible && root.dashboard)
+                                   ? root.dashboard.paletteModel.toolActions
+                                   : _mwCommandModel
+
+  //
   // Toolbar functions aliases
   //
   function showConsole() { stack.pop() }
@@ -534,6 +542,15 @@ Widgets.SmartWindow {
       anchors.fill: parent
 
       //
+      // Optional menu bar of Windows and Linux; takes no room on macOS or when switched off
+      //
+      Widgets.WindowMenuBar {
+        z: 3
+        window: root
+        model: root.menuModel
+      }
+
+      //
       // Toolbar
       //
       Loader {
@@ -762,6 +779,10 @@ Widgets.SmartWindow {
       dashboardVisible: root.dashboardVisible
     } Commands.DashboardCommandBindings {
       id: _mwDashActions
+
+      hostWindow: root
+      allowExternalWindow: false
+      onFullScreenRequested: root.toggleFullScreen()
     } Commands.CommandModel {
       id: _mwCommandModel
 
