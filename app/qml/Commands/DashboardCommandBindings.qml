@@ -75,6 +75,7 @@ QtObject {
     "export.mdf4": root.cmdExportMdf4,
     "export.console": root.cmdExportConsole,
     "export.database": root.cmdExportDatabase,
+    "session.mark": root.cmdSessionMark,
     "console.echo": root.cmdConsoleEcho,
     "console.timestamp": root.cmdConsoleTimestamp,
     "console.clear": root.cmdConsoleClear,
@@ -280,6 +281,19 @@ QtObject {
     function run() {
       if (Cpp_CommercialBuild)
         Cpp_Sessions_Export.exportEnabled = !Cpp_Sessions_Export.exportEnabled
+    }
+  }
+
+  //
+  // Places a mark in the Historian session being recorded (spec 0146). Kept in
+  // operator deployments: marking a moment is an operator's action.
+  //
+  readonly property QtObject cmdSessionMark: QtObject {
+    readonly property bool visible: Cpp_CommercialBuild
+    readonly property bool enabled: Cpp_CommercialBuild ? Cpp_Sessions_Export.isOpen : false
+    function run() {
+      if (Cpp_CommercialBuild)
+        Cpp_Sessions_Export.placeMark()
     }
   }
 

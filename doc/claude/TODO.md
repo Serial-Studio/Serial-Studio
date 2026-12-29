@@ -17,6 +17,12 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 - [ ] Spec 0127 placeholder: `commands/lanes` (the Multi-Plot toolbar) borrows
   `commands/poliline` in `MultiPlot.qml` and in the `Plots.md` toolbar table until it has its
   own glyph.
+- [ ] Spec 0146 placeholder: `session.mark` (the Mark command in the Start menu and the File
+  menu) borrows `commands/database-export` in `app/rcc/commands/dashboard.json` until it has
+  its own glyph, a flag or a pin.
+- [ ] Spec 0147 placeholders: `db.explore` borrows `widgets/plot` and `db.compareSession`
+  borrows `widgets/multiplot` in `app/rcc/commands/database.json` until each has its own
+  glyph in the `database/` category.
 
 <!-- claim-verify on -->
 
@@ -40,6 +46,23 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
   `tst_joystick_binding`, `tst_joystick_router` and `tst_frame_serialization`, and AC1, AC6 and
   AC7 by hand with a gamepad. Still owed: `sanitize-commit.py`, once the tree holds no one
   else's uncommitted files.
+- [ ] Specs [0142](specs/0142-no-data-alarm/spec.md),
+  [0143](specs/0143-alarm-delay/spec.md),
+  [0144](specs/0144-recording-loss-accounting/spec.md),
+  [0145](specs/0145-frame-pacing-metric/spec.md),
+  [0146](specs/0146-session-marks/spec.md) and
+  [0147](specs/0147-session-explorer/spec.md) were written on 2026-12-28 on a machine with no
+  compiler and no compile database: nothing in them has been compiled or run, and each sits
+  at `draft` with an Amendment 1 that lists where it left its approved design and size. What
+  settles them: a build on every platform; the `ctest` suites `tst_alarm_delay`,
+  `tst_property_validators`, `tst_source_silence_watch`, `tst_frame_consumer`,
+  `tst_session_losses`, `tst_frame_pacing`, `tst_session_marks`, `tst_session_overview`,
+  `tst_sessions_legacy_archive` and `tst_sealed_policy_registry`; the 256 kHz gate; then,
+  against a running Pro build, `tests/integration/test_alarm_delay.py`,
+  `test_no_data_alarm.py`, `test_session_loss_records.py`, `test_session_marks.py`,
+  `test_session_overview.py` and `tests/performance/test_frame_pacing.py -s`. Also owed:
+  `--dump-api-schema` for the new commands and response fields, a translation refresh, and
+  the by-eye criteria each spec's amendment names. Then tick the boxes and set each `done`.
 - [ ] [Spec 0137](specs/0137-startup-stall-evidence/spec.md) (startup stall evidence) was written
   on a machine with no compile database, so CI is its first build. A green run answers all of
   it: the `ctest` suites `tst_startup_trace`, `tst_workspace_fallback` and `tst_theme_catalog`,

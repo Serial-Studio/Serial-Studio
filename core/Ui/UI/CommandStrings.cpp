@@ -25,7 +25,7 @@
 #include <QtTranslation>
 
 // clang-format off
-[[maybe_unused]] static constexpr std::array<const char*, 384> kCommandStrings = {{
+[[maybe_unused]] static constexpr std::array<const char*, 390> kCommandStrings = {{
   QT_TRANSLATE_NOOP("Commands", "3D Plot"),
   QT_TRANSLATE_NOOP("Commands", "AI Assistant"),
   QT_TRANSLATE_NOOP("Commands", "AI Wiki & Chat"),
@@ -160,6 +160,7 @@
   QT_TRANSLATE_NOOP("Commands", "Collapse the project tree to its overview"),
   QT_TRANSLATE_NOOP("Commands", "Command Palette"),
   QT_TRANSLATE_NOOP("Commands", "Compare Project"),
+  QT_TRANSLATE_NOOP("Commands", "Compare With"),
   QT_TRANSLATE_NOOP("Commands", "Compare the selected session against the project open in the editor"),
   QT_TRANSLATE_NOOP("Commands", "Compass"),
   QT_TRANSLATE_NOOP("Commands", "Configure the InfluxDB sink"),
@@ -208,6 +209,7 @@
   QT_TRANSLATE_NOOP("Commands", "Exit Full Screen"),
   QT_TRANSLATE_NOOP("Commands", "Expand All"),
   QT_TRANSLATE_NOOP("Commands", "Expand every item in the project tree"),
+  QT_TRANSLATE_NOOP("Commands", "Explore"),
   QT_TRANSLATE_NOOP("Commands", "Export"),
   QT_TRANSLATE_NOOP("Commands", "Export CSV"),
   QT_TRANSLATE_NOOP("Commands", "Export PDF"),
@@ -246,6 +248,7 @@
   QT_TRANSLATE_NOOP("Commands", "Joysticks"),
   QT_TRANSLATE_NOOP("Commands", "Knob"),
   QT_TRANSLATE_NOOP("Commands", "LED Panel"),
+  QT_TRANSLATE_NOOP("Commands", "Lay another session over the selected one"),
   QT_TRANSLATE_NOOP("Commands", "Let joysticks move the output controls they are bound to"),
   QT_TRANSLATE_NOOP("Commands", "License Management"),
   QT_TRANSLATE_NOOP("Commands", "Lock"),
@@ -255,6 +258,7 @@
   QT_TRANSLATE_NOOP("Commands", "Macros"),
   QT_TRANSLATE_NOOP("Commands", "Make every hidden group visible again"),
   QT_TRANSLATE_NOOP("Commands", "Manage your Serial Studio Pro license"),
+  QT_TRANSLATE_NOOP("Commands", "Mark"),
   QT_TRANSLATE_NOOP("Commands", "Mark named frequencies on this dataset's FFT plot and waterfall"),
   QT_TRANSLATE_NOOP("Commands", "Menu Bar"),
   QT_TRANSLATE_NOOP("Commands", "Meter"),
@@ -300,6 +304,7 @@
   QT_TRANSLATE_NOOP("Commands", "Output Panel"),
   QT_TRANSLATE_NOOP("Commands", "Paste"),
   QT_TRANSLATE_NOOP("Commands", "Pause"),
+  QT_TRANSLATE_NOOP("Commands", "Place a mark in the session being recorded"),
   QT_TRANSLATE_NOOP("Commands", "Play a CSV file as if it were live sensor data"),
   QT_TRANSLATE_NOOP("Commands", "Play an MDF4 file as if it were live sensor data (Pro)"),
   QT_TRANSLATE_NOOP("Commands", "Play every alarm priority sound and walk the annunciator"),
@@ -366,6 +371,7 @@
   QT_TRANSLATE_NOOP("Commands", "Show All Hidden Groups"),
   QT_TRANSLATE_NOOP("Commands", "Show application info and license details"),
   QT_TRANSLATE_NOOP("Commands", "Show or hide the menu bar"),
+  QT_TRANSLATE_NOOP("Commands", "Show the whole run of the selected session"),
   QT_TRANSLATE_NOOP("Commands", "Show this dataset as a 2D plot"),
   QT_TRANSLATE_NOOP("Commands", "Show this dataset as a bar or level"),
   QT_TRANSLATE_NOOP("Commands", "Show this dataset as a compass"),

@@ -150,6 +150,22 @@
       "category": "export"
     },
     {
+      "id": "session.mark",
+      "title": "Mark",
+      "icon": "commands/database-export",
+      "tooltip": "Place a mark in the session being recorded",
+      "kind": "action",
+      "contexts": [
+        "dashboard"
+      ],
+      "shortcut": "Ctrl+Shift+B",
+      "shortcutWindows": [
+        "main"
+      ],
+      "pro": true,
+      "category": "export"
+    },
+    {
       "id": "console.echo",
       "title": "Console Echo",
       "icon": "console/plain-text",

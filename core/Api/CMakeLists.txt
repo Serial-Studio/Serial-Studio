@@ -196,6 +196,7 @@ if(BUILD_COMMERCIAL)
     API/Handlers/InfluxHandler.cpp
     API/Handlers/ProcessHandler.cpp
     API/Handlers/SessionsHandler.cpp
+    API/Handlers/SessionsMarksHandler.cpp
   )
 endif()
 

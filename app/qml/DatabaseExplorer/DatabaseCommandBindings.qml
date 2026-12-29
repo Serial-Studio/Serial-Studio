@@ -32,6 +32,20 @@ QtObject {
   property var reportDialog: null
 
   //
+  // Session explorer window opened by the Explore and Compare With commands (spec 0147).
+  //
+  property var explorerWindow: null
+
+  //
+  // The session being recorded is not explored: its blocks are still being written.
+  //
+  readonly property bool explorable: Cpp_Sessions_Manager.isOpen
+                                     && root.explorerWindow !== null
+                                     && Cpp_Sessions_Manager.selectedSessionId >= 0
+                                     && Cpp_Sessions_Manager.selectedSessionId
+                                        !== Cpp_Sessions_Export.currentSessionId
+
+  //
   // Operator mode (deployed shortcut) keeps the explorer read-only: only the
   // export commands stay reachable.
   //
@@ -45,6 +59,8 @@ QtObject {
     "db.open": root.cmdDbOpen,
     "db.close": root.cmdDbClose,
     "db.replay": root.cmdDbReplay,
+    "db.explore": root.cmdDbExplore,
+    "db.compareSession": root.cmdDbCompareSession,
     "db.delete": root.cmdDbDelete,
     "db.lock": root.cmdDbLock,
     "db.exportCsv": root.cmdDbExportCsv,
@@ -68,6 +84,16 @@ QtObject {
     readonly property bool enabled: Cpp_Sessions_Manager.isOpen
                                     && Cpp_Sessions_Manager.selectedSessionId >= 0
     function run() { Cpp_Sessions_Manager.replaySelectedSession() }
+  }
+
+  readonly property QtObject cmdDbExplore: QtObject {
+    readonly property bool enabled: root.explorable
+    function run() { root.explorerWindow.openFor(Cpp_Sessions_Manager.selectedSessionId) }
+  }
+
+  readonly property QtObject cmdDbCompareSession: QtObject {
+    readonly property bool enabled: root.explorable && Cpp_Sessions_Manager.sessionCount > 1
+    function run() { root.explorerWindow.compareFor(Cpp_Sessions_Manager.selectedSessionId) }
   }
 
   readonly property QtObject cmdDbDelete: QtObject {

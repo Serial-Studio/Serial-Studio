@@ -32,6 +32,7 @@ private:
   static void registerBrowsingCommands();
   static void registerRegressionCommands();
   static void registerTagCommands();
+  static void registerMarkCommands();
 
   static CommandResponse getStatus(const QString& id, const QJsonObject& params);
   static CommandResponse setExportEnabled(const QString& id, const QJsonObject& params);
@@ -55,6 +56,12 @@ private:
   static CommandResponse renameTag(const QString& id, const QJsonObject& params);
   static CommandResponse assignTag(const QString& id, const QJsonObject& params);
   static CommandResponse removeTag(const QString& id, const QJsonObject& params);
+  static CommandResponse addMark(const QString& id, const QJsonObject& params);
+  static CommandResponse listMarks(const QString& id, const QJsonObject& params);
+  static CommandResponse updateMark(const QString& id, const QJsonObject& params);
+  static CommandResponse deleteMark(const QString& id, const QJsonObject& params);
+  static CommandResponse markValueChanges(const QString& id, const QJsonObject& params);
+  static CommandResponse getOverview(const QString& id, const QJsonObject& params);
 };
 
 }  // namespace Handlers

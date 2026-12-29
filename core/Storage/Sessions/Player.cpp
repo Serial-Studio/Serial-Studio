@@ -62,6 +62,7 @@ Sessions::Player::Player()
   , m_pendingSessionId(-1)
   , m_timestamp("--.--")
   , m_startTimestampSeconds(0.0)
+  , m_pendingSeekNs(-1)
   , m_layout()
   , m_restorePending(false)
   , m_bus(nullptr)
@@ -518,6 +519,11 @@ void Sessions::Player::onLoadFinished(const PlayerSessionPayloadPtr& payload)
 
   Q_EMIT openChanged();
   Q_EMIT playerStateChanged();
+
+  const qint64 startNs = m_pendingSeekNs;
+  m_pendingSeekNs      = -1;
+  if (startNs >= 0)
+    seekToSessionTime(startNs);
 }
 
 /**
@@ -530,12 +536,19 @@ void Sessions::Player::clearLocalState()
   if (m_synthesis)
     m_synthesis->clear();
 
+  const bool hadMarks = !m_markTimesNs.empty();
+
   m_filePath.clear();
   m_pendingSessionId      = -1;
   m_timestamp             = "--.--";
   m_startTimestampSeconds = 0.0;
   m_timestampsNs          = {};
+  m_markTimesNs           = {};
+  m_pendingSeekNs         = -1;
   m_layout                = ReplayLayout();
+
+  if (hadMarks)
+    Q_EMIT marksChanged();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -739,6 +752,99 @@ void Sessions::Player::setProgress(const double progress)
   updateTimestampDisplay();
 
   m_engine.armSeek();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Session marks (spec 0146)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Number of marks the session being loaded or played carries. It follows the mark list
+ *        alone, which every close empties, so its change signal covers every change of it.
+ */
+int Sessions::Player::markCount() const
+{
+  return static_cast<int>(m_markTimesNs.size());
+}
+
+/**
+ * @brief Hands the player the mark times of the session it is loading or playing, in time order.
+ *        Ignored with no session: an open that was refused must not leave marks behind.
+ */
+void Sessions::Player::setMarkTimes(const std::vector<qint64>& timesNs)
+{
+  if (!m_loading && !isOpen())
+    return;
+
+  m_markTimesNs = timesNs;
+  std::sort(m_markTimesNs.begin(), m_markTimesNs.end());
+  Q_EMIT marksChanged();
+}
+
+/**
+ * @brief The first frame at or after a time on the session's time base.
+ */
+int Sessions::Player::frameAtSessionTime(qint64 timestampNs) const
+{
+  SS_ASSERT(!m_timestampsNs.empty(), return 0);
+
+  const auto it = std::lower_bound(m_timestampsNs.begin(), m_timestampsNs.end(), timestampNs);
+  const auto at = static_cast<int>(std::distance(m_timestampsNs.begin(), it));
+  return qBound(0, at, static_cast<int>(m_timestampsNs.size()) - 1);
+}
+
+/**
+ * @brief Moves the replay to a time on the session's time base, paused, with the plots filled
+ *        from the data just before it, as a scrub does. While the session is still loading the
+ *        request is kept and applied when the load finishes.
+ */
+void Sessions::Player::seekToSessionTime(qint64 timestampNs)
+{
+  if (m_loading) {
+    m_pendingSeekNs = qMax<qint64>(0, timestampNs);
+    return;
+  }
+
+  if (!isOpen())
+    return;
+
+  if (isPlaying())
+    pause();
+
+  const int target = frameAtSessionTime(qMax<qint64>(0, timestampNs));
+  if (target == m_framePos)
+    return;
+
+  m_framePos = target;
+  updateTimestampDisplay();
+  m_engine.armSeek();
+}
+
+/**
+ * @brief Moves to the first mark after the current frame.
+ */
+void Sessions::Player::nextMark()
+{
+  if (!isOpen())
+    return;
+
+  for (const qint64 mark : m_markTimesNs)
+    if (frameAtSessionTime(mark) > m_framePos)
+      return seekToSessionTime(mark);
+}
+
+/**
+ * @brief Moves to the last mark before the current frame. Marks are compared by the frame they
+ *        land on, so the mark the replay is standing on is not found again.
+ */
+void Sessions::Player::previousMark()
+{
+  if (!isOpen())
+    return;
+
+  for (auto it = m_markTimesNs.rbegin(); it != m_markTimesNs.rend(); ++it)
+    if (frameAtSessionTime(*it) < m_framePos)
+      return seekToSessionTime(*it);
 }
 
 /**

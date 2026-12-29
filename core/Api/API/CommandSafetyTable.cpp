@@ -28,7 +28,7 @@
 namespace API::CommandSafety {
 
 // clang-format off
-static constexpr std::array<Entry, 482> kEntries = {{
+static constexpr std::array<Entry, 488> kEntries = {{
   {QLatin1StringView("alarms.acknowledge"), Tier::Confirm, false},
   {QLatin1StringView("alarms.clear"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("alarms.getProjectSounds"), Tier::Safe, false},
@@ -461,19 +461,24 @@ static constexpr std::array<Entry, 482> kEntries = {{
   {QLatin1StringView("project.workspace.validate"), Tier::Safe, false},
   {QLatin1StringView("scripts.get"), Tier::Safe, false},
   {QLatin1StringView("scripts.list"), Tier::Safe, false},
+  {QLatin1StringView("sessions.addMark"), Tier::Confirm, false},
   {QLatin1StringView("sessions.addTag"), Tier::Confirm, false},
   {QLatin1StringView("sessions.assignTag"), Tier::Confirm, false},
   {QLatin1StringView("sessions.close"), Tier::Confirm, false},
   {QLatin1StringView("sessions.delete"), Tier::AlwaysConfirm, false},
+  {QLatin1StringView("sessions.deleteMark"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("sessions.deleteTag"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("sessions.exportToCsv"), Tier::Confirm, false},
   {QLatin1StringView("sessions.get"), Tier::Safe, false},
   {QLatin1StringView("sessions.getDbPath"), Tier::Safe, false},
+  {QLatin1StringView("sessions.getOverview"), Tier::Safe, false},
   {QLatin1StringView("sessions.getRegression"), Tier::Safe, false},
   {QLatin1StringView("sessions.getStatus"), Tier::Safe, false},
   {QLatin1StringView("sessions.getVerification"), Tier::Safe, false},
   {QLatin1StringView("sessions.list"), Tier::Safe, false},
+  {QLatin1StringView("sessions.listMarks"), Tier::Safe, false},
   {QLatin1StringView("sessions.listTags"), Tier::Safe, false},
+  {QLatin1StringView("sessions.markValueChanges"), Tier::Confirm, false},
   {QLatin1StringView("sessions.openDatabase"), Tier::Confirm, false},
   {QLatin1StringView("sessions.regress"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("sessions.removeTag"), Tier::AlwaysConfirm, false},
@@ -481,6 +486,7 @@ static constexpr std::array<Entry, 482> kEntries = {{
   {QLatin1StringView("sessions.replay"), Tier::Confirm, false},
   {QLatin1StringView("sessions.setExportEnabled"), Tier::Confirm, false},
   {QLatin1StringView("sessions.setNotes"), Tier::Confirm, false},
+  {QLatin1StringView("sessions.updateMark"), Tier::Confirm, false},
   {QLatin1StringView("sessions.verify"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("stream.getInfo"), Tier::Safe, false},
   {QLatin1StringView("stream.getSources"), Tier::Safe, false},

@@ -20,6 +20,7 @@
         { "type": "command", "id": "export.console" },
         { "type": "command", "id": "export.database" }
       ] },
+    { "type": "command", "id": "session.mark" },
     { "type": "submenu", "name": "tools", "title": "Tools", "icon": "commands/tools",
       "items": [
         { "type": "command", "id": "dashboard.console" },

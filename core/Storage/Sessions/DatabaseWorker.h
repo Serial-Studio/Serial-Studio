@@ -32,6 +32,7 @@ class QSqlQuery;
 class QTextStream;
 
 namespace Sessions {
+struct SessionMark;
 
 /**
  * @brief Bundle of SQL-fetched data the manager needs to render a session report.
@@ -74,6 +75,7 @@ signals:
   void reportDataReady(const Sessions::ReportPayloadPtr& payload);
   void datasetListReady(int sessionId, const QVariantList& datasets);
   void streamStatsReady(int sessionId, const QVariantList& stats);
+  void marksGenerated(int sessionId, int count, const QString& error);
 
 public:
   explicit DatabaseWorker(QObject* parent = nullptr);
@@ -101,6 +103,11 @@ public slots:
   void assignTag(int sessionId, int tagId, quint64 token);
   void unassignTag(int sessionId, int tagId, quint64 token);
 
+  void updateMark(int markId, const QString& label, const QString& note, quint64 token);
+  void deleteMark(int markId, quint64 token);
+  void markValueChanges(
+    int sessionId, int uniqueId, int mode, double number, const QString& text, quint64 token);
+
   void persistLock(const QString& passwordHash, quint64 token);
 
   void storeProjectMetadata(const QString& projectJson, const QString& projectTitle, quint64 token);
@@ -118,6 +125,13 @@ private:
   void refreshSessionListInternal();
   void refreshTagListInternal();
   void refreshLockStateInternal();
+
+  void refreshMarksOf(int sessionId);
+  [[nodiscard]] int sessionOfMark(int markId);
+  [[nodiscard]] bool storeDataMarks(int sessionId,
+                                    const QString& title,
+                                    const std::vector<std::pair<qint64, QString>>& edges);
+  [[nodiscard]] static QVariantMap markRow(const SessionMark& mark);
 
   [[nodiscard]] QVariantList tagsForSession(int sessionId);
   [[nodiscard]] static QString formatDateForDisplay(const QString& isoDate);

@@ -78,6 +78,9 @@ class Player : public QObject {
   Q_PROPERTY(const QString& timestamp
              READ timestamp
              NOTIFY timestampChanged)
+  Q_PROPERTY(int markCount
+             READ markCount
+             NOTIFY marksChanged)
   // clang-format on
 
 signals:
@@ -85,6 +88,7 @@ signals:
   void loadingChanged();
   void timestampChanged();
   void playerStateChanged();
+  void marksChanged();
 
 private:
   explicit Player();
@@ -110,6 +114,8 @@ public:
   [[nodiscard]] int framePosition() const;
   [[nodiscard]] double progress() const;
   [[nodiscard]] const QString& timestamp() const;
+  [[nodiscard]] int markCount() const;
+  void setMarkTimes(const std::vector<qint64>& timesNs);
 
   void shutdown();
 
@@ -124,6 +130,9 @@ public slots:
   void openFile(const QString& filePath);
   void openFile(const QString& filePath, int sessionId);
   void setProgress(const double progress);
+  void seekToSessionTime(qint64 timestampNs);
+  void nextMark();
+  void previousMark();
 
 private slots:
   void updateData();
@@ -167,6 +176,7 @@ private:
   void anchorSteadyBase(int frameIndex);
   void processFrameBatch(int startFrame, int endFrame);
   [[nodiscard]] int seekWindowStartRow(int target) const;
+  [[nodiscard]] int frameAtSessionTime(qint64 timestampNs) const;
   void buildSeekWindow(int startRow,
                        int endRow,
                        QVector<double>& times,
@@ -191,6 +201,8 @@ private:
   DataModel::ReplayPlaybackEngine m_engine;
 
   std::vector<qint64> m_timestampsNs;
+  std::vector<qint64> m_markTimesNs;
+  qint64 m_pendingSeekNs;
 
   ReplayLayout m_layout;
   SessionDbReader m_reader;

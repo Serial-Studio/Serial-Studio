@@ -14,6 +14,7 @@
 import QtQuick
 
 PlayerDialog {
+  marksUi: true
   loadingUi: true
   player: Cpp_Sessions_Player
   title: qsTr("Session Player")

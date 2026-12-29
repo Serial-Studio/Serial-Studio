@@ -73,6 +73,10 @@
           ]
         },
         {
+          "type": "command",
+          "id": "session.mark"
+        },
+        {
           "type": "separator"
         },
         {

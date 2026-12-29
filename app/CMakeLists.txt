@@ -569,13 +569,17 @@ if(BUILD_COMMERCIAL)
     qml/Dialogs/ShortcutGenerator.qml
     qml/Dialogs/SqlitePlayer.qml
     qml/Dialogs/Welcome.qml
+    qml/DatabaseExplorer/CompareSessionDialog.qml
     qml/DatabaseExplorer/DatabaseCommandBindings.qml
     qml/DatabaseExplorer/DatabaseExplorer.qml
     qml/DatabaseExplorer/SessionList.qml
     qml/DatabaseExplorer/SessionDetail.qml
     qml/DatabaseExplorer/DriftReportDialog.qml
+    qml/DatabaseExplorer/MarksFromDataDialog.qml
     qml/DatabaseExplorer/ReportOptionsDialog.qml
     qml/DatabaseExplorer/ReportProgressDialog.qml
+    qml/DatabaseExplorer/SessionExplorer.qml
+    qml/DatabaseExplorer/SessionExplorerTraces.qml
     qml/Dialogs/RuntimeReconfigure.qml
     qml/Widgets/Dashboard/ConsoleBusMonitor.qml
     qml/MainWindow/Panes/SetupPanes/Drivers/Audio.qml

@@ -36,6 +36,7 @@ Widgets.SmartDialog {
   //
   required property var player
   property bool busy: false
+  property bool marksUi: false
   property bool indexing: false
   property real indexProgress: 0
   property bool loadingUi: false
@@ -184,6 +185,15 @@ Widgets.SmartDialog {
       visible: !root.loadingUi || root.player.isOpen
 
       Widgets.IconButton {
+        Layout.alignment: Qt.AlignVCenter
+        objectName: "player.previousMark"
+        ToolTip.text: qsTr("Previous mark")
+        onClicked: root.player.previousMark()
+        icon.source: "qrc:/icons/buttons/backward.svg"
+        visible: root.marksUi && root.player.markCount > 0
+      }
+
+      Widgets.IconButton {
         opacity: enabled ? 1 : 0.5
         Layout.alignment: Qt.AlignVCenter
         onClicked: root.player.previousFrame()
@@ -209,6 +219,15 @@ Widgets.SmartDialog {
         icon.source: "qrc:/icons/buttons/media-next.svg"
         enabled: (root.player.framePosition < root.player.frameCount - 1)
                  && !root.player.isPlaying
+      }
+
+      Widgets.IconButton {
+        objectName: "player.nextMark"
+        ToolTip.text: qsTr("Next mark")
+        Layout.alignment: Qt.AlignVCenter
+        onClicked: root.player.nextMark()
+        icon.source: "qrc:/icons/buttons/forward.svg"
+        visible: root.marksUi && root.player.markCount > 0
       }
     }
   }
