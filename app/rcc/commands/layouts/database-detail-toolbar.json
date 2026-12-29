@@ -5,6 +5,10 @@
       "type": "section",
       "items": [
         { "type": "command", "id": "db.replay",
+          "hints": { "iconSize": 24 } },
+        { "type": "command", "id": "db.explore",
+          "hints": { "iconSize": 24 } },
+        { "type": "command", "id": "db.compareSession",
           "hints": { "iconSize": 24 } }
       ]
     },

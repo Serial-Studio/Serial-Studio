@@ -72,6 +72,13 @@ Widgets.SmartWindow {
   }
 
   //
+  // Session explorer window (spec 0147), shared by both command surfaces
+  //
+  SessionExplorer {
+    id: _sessionExplorer
+  }
+
+  //
   // Progress dialog, auto-opens on the pdfExportBusy signal, closes when done
   //
   ReportProgressDialog {
@@ -187,6 +194,7 @@ Widgets.SmartWindow {
           id: _dbBindings
 
           reportDialog: _reportDialog
+          explorerWindow: _sessionExplorer
         }
 
         Commands.CommandModel {
@@ -231,6 +239,8 @@ Widgets.SmartWindow {
           rightPanel: Component {
             SessionDetail {
               id: detailPane
+
+              explorerWindow: _sessionExplorer
 
               Binding {
                 target: root
