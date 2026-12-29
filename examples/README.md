@@ -18,6 +18,7 @@ The **Examples** button in Serial Studio's toolbar also lets you browse and down
 | [Dual Drone Telemetry](Dual%20Drone%20Telemetry) | Multi-source two-drone simulator with synthetic camera feeds | Advanced | Yes |
 | [EM Wave Simulator](EM%20Wave%20Simulator) | Propagating electromagnetic plane wave visualizer | Advanced | Yes |
 | [EtherNet-IP Example](EtherNet-IP%20Example) | Allen-Bradley Logix tag polling over EtherNet/IP (no simulator; real hardware or emulator) | Advanced | Yes |
+| [Gamepad Flight Game](Gamepad%20Flight%20Game) | Arcade flight game flown with a gamepad through output controls | Advanced | Yes |
 | [Graphical Ping](Graphical%20Ping) | Live network latency plot driven by the system `ping` command | Beginner | |
 | [HexadecimalADC](HexadecimalADC) | Binary ADC data with CRC-16 and FFT analysis | Intermediate | |
 | [Hydrogen](Hydrogen) | Hydrogen 1s orbital Monte Carlo 3D visualization | Advanced | Yes |
@@ -93,6 +94,7 @@ The **Examples** button in Serial Studio's toolbar also lets you browse and down
 4. [Dual Drone Telemetry](Dual%20Drone%20Telemetry): two sources at once, with images, maps and output controls.
 5. [EtherNet-IP Example](EtherNet-IP%20Example): Logix tag polling against real hardware or an emulator.
 6. [MCP Client](MCP%20Client): AI assistant control through the Model Context Protocol.
+7. [Gamepad Flight Game](Gamepad%20Flight%20Game): joystick bindings, an Image View and a Canvas Widget around a game.
 
 ## Getting started
 

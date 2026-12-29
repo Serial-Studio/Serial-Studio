@@ -121,6 +121,17 @@
     "requiresPro": true
   },
   {
+    "id": "Gamepad Flight Game",
+    "title": "Gamepad Flight Game",
+    "description": "Arcade flight game in orbit, played on the dashboard: a gamepad drives output controls, a Python script renders the cockpit view to an Image View, a Canvas radar tracks gates and drones, and an Audio source plays the sound.",
+    "category": "Simulation",
+    "difficulty": "Advanced",
+    "hasProjectFile": true,
+    "projectFileName": "Gamepad Flight Game.ssproj",
+    "hasScreenshot": true,
+    "requiresPro": true
+  },
+  {
     "id": "Graphical Ping",
     "title": "Graphical Ping",
     "description": "Plots network latency to any host in real time, like the gping terminal tool. A Control Loop launches a Python helper that runs the system ping command and streams round-trip time and statistics over UDP.",
