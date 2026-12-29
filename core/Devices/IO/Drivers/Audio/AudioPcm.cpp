@@ -22,7 +22,10 @@
 
 #include "IO/Drivers/Audio/AudioPcm.h"
 
+#include <algorithm>
 #include <QDebug>
+
+#include "Core/SSAssert.h"
 
 /**
  * @brief Appends the native bytes of a value to the output buffer.
@@ -158,4 +161,82 @@ bool IO::Drivers::AudioPcm::packNormalizedSample(ma_format format,
 
   qWarning() << "Unsupported format:" << static_cast<int>(format);
   return false;
+}
+
+//--------------------------------------------------------------------------------------------------
+// CSV block packing
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Packs one CSV frame onto the end of @p out. A frame that fails is rolled back whole,
+ *        because half a frame would shift every channel after it; the tokens are views into the
+ *        caller's bytes, never copies, so a block of thousands of frames allocates nothing.
+ */
+static IO::Drivers::AudioPcm::CsvPack packCsvLine(const IO::Drivers::AudioPcm::CsvLayout& layout,
+                                                  QByteArrayView line,
+                                                  QVector<quint8>& out,
+                                                  qsizetype& fields)
+{
+  using namespace IO::Drivers::AudioPcm;
+
+  SS_ASSERT(layout.channels > 0, return CsvPack::BadValue);
+  SS_ASSERT(!line.isEmpty(), return CsvPack::BadValue);
+
+  fields = static_cast<qsizetype>(std::count(line.begin(), line.end(), ',')) + 1;
+  if (fields != layout.channels)
+    return CsvPack::ChannelMismatch;
+
+  const qsizetype mark = out.size();
+  qsizetype start      = 0;
+  bool packed          = true;
+  for (int i = 0; i < layout.channels && packed; ++i) {
+    qsizetype end = line.indexOf(',', start);
+    if (end < 0)
+      end = line.size();
+
+    const auto token = QByteArray::fromRawData(line.data() + start, end - start);
+    packed           = layout.normalized ? packNormalizedSample(layout.format, token, out)
+                                         : packCsvSample(layout.format, token, out);
+    start            = end + 1;
+  }
+
+  if (packed)
+    return CsvPack::Complete;
+
+  out.resize(mark);
+  return CsvPack::BadValue;
+}
+
+/**
+ * @brief Packs the newline-separated CSV frames of @p text onto @p out, walking the text in place.
+ *        Stops at the first frame that cannot be packed, or once @p out holds more than @p limit
+ *        bytes, which the playback ring could never take. @p fields receives the value count of a
+ *        frame with the wrong channel count.
+ */
+IO::Drivers::AudioPcm::CsvPack IO::Drivers::AudioPcm::packCsvBlock(const CsvLayout& layout,
+                                                                   QByteArrayView text,
+                                                                   qsizetype limit,
+                                                                   QVector<quint8>& out,
+                                                                   qsizetype& fields)
+{
+  SS_ASSERT(layout.channels > 0, return CsvPack::BadValue);
+  SS_ASSERT(limit > 0, return CsvPack::Full);
+
+  qsizetype start = 0;
+  while (start < text.size()) {
+    qsizetype end = text.indexOf('\n', start);
+    if (end < 0)
+      end = text.size();
+
+    const auto line = text.sliced(start, end - start).trimmed();
+    start           = end + 1;
+    if (!line.isEmpty() && out.size() > limit)
+      return CsvPack::Full;
+
+    const auto status = line.isEmpty() ? CsvPack::Complete : packCsvLine(layout, line, out, fields);
+    if (status != CsvPack::Complete)
+      return status;
+  }
+
+  return CsvPack::Complete;
 }

@@ -139,6 +139,28 @@ public:
   }
 
   /**
+   * @brief Producer side: appends as many whole @p frameBytes frames of @p data as fit and returns
+   *        the bytes taken, counting one overflow when that is short. A block lands in one call,
+   *        so a burst of sample frames costs one head update, not one for each frame.
+   */
+  [[nodiscard]] qsizetype writeFrames(const char* data,
+                                      qsizetype size,
+                                      qsizetype frameBytes) noexcept
+  {
+    SS_ASSERT(data != nullptr, return 0);
+    SS_ASSERT(size > 0 && frameBytes > 0, return 0);
+
+    const qsizetype take = (qMin(size, freeSpace()) / frameBytes) * frameBytes;
+    if (take < size)
+      m_overflows.fetch_add(1, std::memory_order_relaxed);
+
+    if (take <= 0 || !write(data, take))
+      return 0;
+
+    return take;
+  }
+
+  /**
    * @brief Consumer side: fills @p size bytes of @p out, silence-filling and counting an underrun
    *        when fewer were buffered. Returns how many real bytes were delivered.
    */

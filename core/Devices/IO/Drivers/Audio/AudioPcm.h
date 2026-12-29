@@ -24,6 +24,7 @@
 
 #include <cstring>
 #include <QByteArray>
+#include <QByteArrayView>
 #include <QtEndian>
 #include <QVector>
 
@@ -40,7 +41,7 @@ namespace Drivers {
  *
  *        decodeSample() and normalizationTerms() run once per sample on the capture path and are
  *        therefore defined here rather than in a translation unit of their own: the driver's
- *        render loops must keep inlining them. The two CSV packers run once per written frame on
+ *        render loops must keep inlining them. The CSV packers run once per written frame on
  *        the playback path and live in the implementation file.
  */
 namespace AudioPcm {
@@ -56,6 +57,33 @@ inline constexpr float kInvFullScaleS32 = 0x1p-31f;
 [[nodiscard]] bool packNormalizedSample(ma_format format,
                                         const QByteArray& token,
                                         QVector<quint8>& out);
+
+/**
+ * @brief What one written sample frame looks like: the device format, its channel count and
+ *        whether values arrive normalized to -1..1 or as raw per-format magnitudes.
+ */
+struct CsvLayout {
+  ma_format format;
+  int channels;
+  bool normalized;
+};
+
+/**
+ * @brief How a block of CSV sample frames packed: all of it, or stopped at a value that is not a
+ *        number, at a frame with the wrong channel count, or at the byte limit.
+ */
+enum class CsvPack : int {
+  Complete,
+  BadValue,
+  ChannelMismatch,
+  Full,
+};
+
+[[nodiscard]] CsvPack packCsvBlock(const CsvLayout& layout,
+                                   QByteArrayView text,
+                                   qsizetype limit,
+                                   QVector<quint8>& out,
+                                   qsizetype& fields);
 
 /**
  * @brief Yields the affine terms mapping a raw PCM magnitude to the normalized -1..1 range, as

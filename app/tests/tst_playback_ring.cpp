@@ -39,6 +39,7 @@ private slots:
   void roundTripsBytesInOrder();
   void readZeroFillsAndCountsUnderruns();
   void refusesAWriteThatDoesNotFit();
+  void writeFramesKeepsOnlyWholeFrames();
   void wrapsAroundTheEnd();
   void resetDropsBufferedAudio();
 };
@@ -107,6 +108,32 @@ void TstPlaybackRing::refusesAWriteThatDoesNotFit()
   QVERIFY(!ring.write(fits.constData(), 1));
   QCOMPARE(ring.overflows(), quint64(1));
   QCOMPARE(ring.available(), qsizetype(8));
+}
+
+/**
+ * @brief A block that does not fit is cut to whole frames and counted as one overflow, so a burst
+ *        never leaves half a sample frame in the ring.
+ */
+void TstPlaybackRing::writeFramesKeepsOnlyWholeFrames()
+{
+  IO::Drivers::PlaybackRing ring(10);
+  const std::vector<char> block{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};
+
+  QCOMPARE(ring.writeFrames(block.data(), 8, 4), qsizetype(8));
+  QCOMPARE(ring.overflows(), quint64(0));
+
+  QCOMPARE(ring.writeFrames(block.data(), 4, 4), qsizetype(0));
+  QCOMPARE(ring.overflows(), quint64(1));
+  QCOMPARE(ring.available(), qsizetype(8));
+
+  std::vector<char> out(8, 0);
+  QCOMPARE(ring.read(out.data(), 8), qsizetype(8));
+  QCOMPARE(ring.writeFrames(block.data(), 12, 4), qsizetype(8));
+  QCOMPARE(ring.overflows(), quint64(2));
+  QCOMPARE(ring.available(), qsizetype(8));
+
+  QCOMPARE(ring.read(out.data(), 8), qsizetype(8));
+  QCOMPARE(QByteArray(out.data(), 8), QByteArray(block.data(), 8));
 }
 
 /**

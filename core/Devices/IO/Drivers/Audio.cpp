@@ -226,10 +226,10 @@ bool IO::Drivers::Audio::configurationOk() const noexcept
 }
 
 /**
- * @brief Writes CSV-formatted audio frames into the playback ring; values are normalized -1..1
- *        floats or raw per-format magnitudes, matching whatever capture publishes. One call may
- *        carry many newline-separated frames, which is what makes a continuous tone possible: a
- *        single frame per call could only ever be one sample of an output period.
+ * @brief Writes CSV audio frames, one per line, into the playback ring: normalized -1..1 floats
+ *        or raw per-format magnitudes, matching what capture publishes. The text is packed in
+ *        place and the block reaches the ring in one write, so the many frames per call that a
+ *        continuous tone needs allocate nothing once the scratch buffer has grown.
  */
 qint64 IO::Drivers::Audio::write(const QByteArray& data)
 {
@@ -239,45 +239,28 @@ qint64 IO::Drivers::Audio::write(const QByteArray& data)
     return 0;
   }
 
-  const int channels     = m_config.playback.channels;
-  const ma_format format = m_config.playback.format;
+  const int channels = static_cast<int>(m_config.playback.channels);
+  const CsvLayout layout{m_config.playback.format, channels, m_normalization};
+  const auto frame = static_cast<qsizetype>(ma_get_bytes_per_sample(layout.format)) * channels;
+  SS_ASSERT(frame > 0, return 0);
+  SS_ASSERT(m_playbackRing.capacity() >= frame, return 0);
 
-  const auto lines = data.split('\n');
-  for (const auto& line : lines) {
-    if (line.trimmed().isEmpty())
-      continue;
-
-    if (!packPlaybackFrame(line, channels, format))
-      return 0;
-  }
-
-  return data.size();
-}
-
-/**
- * @brief Packs one CSV frame and hands it to the ring, reporting whether it landed. The scratch
- *        buffer is a member so a steady tone does not allocate once per sample frame.
- */
-bool IO::Drivers::Audio::packPlaybackFrame(const QByteArray& line, int channels, ma_format format)
-{
-  const QList<QByteArray> parts = line.trimmed().split(',');
-  if (parts.size() != channels) {
+  qsizetype fields = 0;
+  m_playbackScratch.resize(0);
+  const auto status =
+    packCsvBlock(layout, data, m_playbackRing.capacity(), m_playbackScratch, fields);
+  if (status == CsvPack::ChannelMismatch)
     logDriverError(tr("Audio channel mismatch"),
                    tr("Expected %1 value(s) per frame, got %2.")
-                     .arg(QString::number(channels), QString::number(parts.size())));
-    return false;
-  }
+                     .arg(QString::number(channels), QString::number(fields)));
 
-  m_playbackScratch.clear();
-  for (int i = 0; i < channels; ++i) {
-    const bool packed = m_normalization ? packNormalizedSample(format, parts[i], m_playbackScratch)
-                                        : packCsvSample(format, parts[i], m_playbackScratch);
-    if (!packed)
-      return false;
-  }
+  const qsizetype packed = m_playbackScratch.size();
+  if (packed <= 0)
+    return status == CsvPack::Complete ? data.size() : 0;
 
-  return m_playbackRing.write(reinterpret_cast<const char*>(m_playbackScratch.constData()),
-                              m_playbackScratch.size());
+  const auto* bytes       = reinterpret_cast<const char*>(m_playbackScratch.constData());
+  const qsizetype written = m_playbackRing.writeFrames(bytes, packed, frame);
+  return (status == CsvPack::Complete && written == packed) ? data.size() : 0;
 }
 
 /**

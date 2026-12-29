@@ -210,7 +210,6 @@ private:
   void persistSettings();
   void restoreSettings();
   void seedInputPool(qsizetype slotBytes);
-  [[nodiscard]] bool packPlaybackFrame(const QByteArray& line, int channels, ma_format format);
 
 private:
   bool m_init;
