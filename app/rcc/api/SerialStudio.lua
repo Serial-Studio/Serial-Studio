@@ -2670,6 +2670,12 @@ function scripts.list(options)
   return apiCall('scripts.list', p)
 end
 
+function sessions.addMark(options)
+  local p = {}
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('sessions.addMark', p)
+end
+
 function sessions.addTag(label)
   local p = {}
   p['label'] = label
@@ -2692,6 +2698,12 @@ function sessions.delete(sessionId)
   local p = {}
   p['sessionId'] = sessionId
   return apiCall('sessions.delete', p)
+end
+
+function sessions.deleteMark(markId)
+  local p = {}
+  p['markId'] = markId
+  return apiCall('sessions.deleteMark', p)
 end
 
 function sessions.deleteTag(tagId)
@@ -2718,6 +2730,14 @@ function sessions.getDbPath(projectTitle)
   return apiCall('sessions.getDbPath', p)
 end
 
+function sessions.getOverview(sessionId, uniqueId, options)
+  local p = {}
+  p['sessionId'] = sessionId
+  p['uniqueId'] = uniqueId
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('sessions.getOverview', p)
+end
+
 function sessions.getRegression()
   local p = {}
   return apiCall('sessions.getRegression', p)
@@ -2739,9 +2759,23 @@ function sessions.list()
   return apiCall('sessions.list', p)
 end
 
+function sessions.listMarks(sessionId)
+  local p = {}
+  p['sessionId'] = sessionId
+  return apiCall('sessions.listMarks', p)
+end
+
 function sessions.listTags()
   local p = {}
   return apiCall('sessions.listTags', p)
+end
+
+function sessions.markValueChanges(sessionId, uniqueId, options)
+  local p = {}
+  p['sessionId'] = sessionId
+  p['uniqueId'] = uniqueId
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('sessions.markValueChanges', p)
 end
 
 function sessions.openDatabase(filePath)
@@ -2787,6 +2821,13 @@ function sessions.setNotes(sessionId, notes)
   p['sessionId'] = sessionId
   p['notes'] = notes
   return apiCall('sessions.setNotes', p)
+end
+
+function sessions.updateMark(markId, options)
+  local p = {}
+  p['markId'] = markId
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('sessions.updateMark', p)
 end
 
 function sessions.verify(sessionId)

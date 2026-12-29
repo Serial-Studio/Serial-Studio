@@ -2993,6 +2993,12 @@ scripts.list = function(options) {
   return apiCall('scripts.list', p);
 };
 
+sessions.addMark = function(options) {
+  var p = {};
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('sessions.addMark', p);
+};
+
 sessions.addTag = function(label) {
   var p = {};
   p['label'] = label;
@@ -3015,6 +3021,12 @@ sessions.delete = function(sessionId) {
   var p = {};
   p['sessionId'] = sessionId;
   return apiCall('sessions.delete', p);
+};
+
+sessions.deleteMark = function(markId) {
+  var p = {};
+  p['markId'] = markId;
+  return apiCall('sessions.deleteMark', p);
 };
 
 sessions.deleteTag = function(tagId) {
@@ -3041,6 +3053,14 @@ sessions.getDbPath = function(projectTitle) {
   return apiCall('sessions.getDbPath', p);
 };
 
+sessions.getOverview = function(sessionId, uniqueId, options) {
+  var p = {};
+  p['sessionId'] = sessionId;
+  p['uniqueId'] = uniqueId;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('sessions.getOverview', p);
+};
+
 sessions.getRegression = function() {
   var p = {};
   return apiCall('sessions.getRegression', p);
@@ -3062,9 +3082,23 @@ sessions.list = function() {
   return apiCall('sessions.list', p);
 };
 
+sessions.listMarks = function(sessionId) {
+  var p = {};
+  p['sessionId'] = sessionId;
+  return apiCall('sessions.listMarks', p);
+};
+
 sessions.listTags = function() {
   var p = {};
   return apiCall('sessions.listTags', p);
+};
+
+sessions.markValueChanges = function(sessionId, uniqueId, options) {
+  var p = {};
+  p['sessionId'] = sessionId;
+  p['uniqueId'] = uniqueId;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('sessions.markValueChanges', p);
 };
 
 sessions.openDatabase = function(filePath) {
@@ -3110,6 +3144,13 @@ sessions.setNotes = function(sessionId, notes) {
   p['sessionId'] = sessionId;
   p['notes'] = notes;
   return apiCall('sessions.setNotes', p);
+};
+
+sessions.updateMark = function(markId, options) {
+  var p = {};
+  p['markId'] = markId;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('sessions.updateMark', p);
 };
 
 sessions.verify = function(sessionId) {

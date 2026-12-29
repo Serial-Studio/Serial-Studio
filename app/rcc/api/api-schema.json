@@ -4640,6 +4640,10 @@
                 "description": "How far the value must move back out of a band, in the dataset's units, before that band can alarm again. Stops a value that hovers at a limit from alarming over and over. Use 0 for none.",
                 "type": "number"
             },
+            "alarmDelay": {
+                "description": "How long the value must stay in a band, in seconds, before that band alarms. Stops a short spike from raising an alarm. Use 0 for none.",
+                "type": "number"
+            },
             "alarmsWhileVisible": {
                 "description": "Sends notifications, raises alarms, and plays sounds for the bands only while a widget showing this dataset is on screen. Suppress Alarms still turns them off entirely.",
                 "type": "boolean"
@@ -6043,7 +6047,7 @@
         ]
     },
     {
-        "description": "Patch source fields by id (Commercial). Required: sourceId. Optional fields: title, busType, frameStart, frameEnd, checksumAlgorithm, frameDetection, frameLength, frameHeaderMask, frameHeaderValue, frameBodyMask, frameBodyValue, decoderMethod, hexadecimalDelimiters.",
+        "description": "Patch source fields by id (Commercial). Required: sourceId. Optional fields: title, busType, frameStart, frameEnd, checksumAlgorithm, frameDetection, frameLength, frameHeaderMask, frameHeaderValue, frameBodyMask, frameBodyValue, decoderMethod, hexadecimalDelimiters, noDataTimeout.",
         "name": "project.source.update",
         "properties": {
             "busType": {
@@ -6093,6 +6097,10 @@
             "hexadecimalDelimiters": {
                 "description": "Interpret frameStart/frameEnd as hex byte sequences",
                 "type": "boolean"
+            },
+            "noDataTimeout": {
+                "description": "No-data alarm: seconds of silence on an open link before the source alarms, 0 to 86400 (0 = off)",
+                "type": "number"
             },
             "sourceId": {
                 "description": "Source ID to update",
@@ -6549,6 +6557,22 @@
         ]
     },
     {
+        "description": "Place a mark at the current time on the session being recorded (params: label?, note?; the label defaults to 'Mark N')",
+        "name": "sessions.addMark",
+        "properties": {
+            "label": {
+                "description": "Mark label, 1 to 128 characters",
+                "type": "string"
+            },
+            "note": {
+                "description": "Mark note, at most 4096 characters",
+                "type": "string"
+            }
+        },
+        "required": [
+        ]
+    },
+    {
         "description": "Create a new tag (params: label)",
         "name": "sessions.addTag",
         "properties": {
@@ -6598,6 +6622,19 @@
         },
         "required": [
             "sessionId"
+        ]
+    },
+    {
+        "description": "Delete one mark of a session that is not being recorded (params: markId)",
+        "name": "sessions.deleteMark",
+        "properties": {
+            "markId": {
+                "description": "Mark id",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "markId"
         ]
     },
     {
@@ -6653,6 +6690,36 @@
         ]
     },
     {
+        "description": "Reduce one dataset of a stored session to columns of minimum, maximum, mean and sample count over a time range (params: sessionId, uniqueId, columns?, fromNs?, toNs?)",
+        "name": "sessions.getOverview",
+        "properties": {
+            "columns": {
+                "description": "Number of columns, 1 to 4096 (default 1024)",
+                "type": "integer"
+            },
+            "fromNs": {
+                "description": "Range start in ns on the session's time base (default: the dataset's first sample)",
+                "type": "integer"
+            },
+            "sessionId": {
+                "description": "Session id",
+                "type": "integer"
+            },
+            "toNs": {
+                "description": "Range end in ns; a sample stamped exactly there is included (default: just past the dataset's last sample)",
+                "type": "integer"
+            },
+            "uniqueId": {
+                "description": "Dataset unique id within the session",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "sessionId",
+            "uniqueId"
+        ]
+    },
+    {
         "description": "Return the running flag, last regression drift report, and sweep status (no params)",
         "name": "sessions.getRegression",
         "properties": {
@@ -6690,11 +6757,46 @@
         ]
     },
     {
+        "description": "List a stored session's marks in time order (params: sessionId)",
+        "name": "sessions.listMarks",
+        "properties": {
+            "sessionId": {
+                "description": "Session id",
+                "type": "integer"
+            }
+        },
+        "required": [
+            "sessionId"
+        ]
+    },
+    {
         "description": "List all tags defined in the open database",
         "name": "sessions.listTags",
         "properties": {
         },
         "required": [
+        ]
+    },
+    {
+        "description": "Add one mark at each time a dataset of a stored session enters a value, or changes at all when no value is given (async; read them back with sessions.listMarks; params: sessionId, uniqueId, value?)",
+        "name": "sessions.markValueChanges",
+        "properties": {
+            "sessionId": {
+                "description": "Session id",
+                "type": "integer"
+            },
+            "uniqueId": {
+                "description": "Dataset unique id within the session",
+                "type": "integer"
+            },
+            "value": {
+                "description": "Value to enter: a number, or text for a text dataset. Omit to mark every change.",
+                "type": "string"
+            }
+        },
+        "required": [
+            "sessionId",
+            "uniqueId"
         ]
     },
     {
@@ -6824,6 +6926,27 @@
         "required": [
             "sessionId",
             "notes"
+        ]
+    },
+    {
+        "description": "Rename a mark or replace its note, on a session that is not being recorded (params: markId, label?, note?)",
+        "name": "sessions.updateMark",
+        "properties": {
+            "label": {
+                "description": "Mark label, 1 to 128 characters",
+                "type": "string"
+            },
+            "markId": {
+                "description": "Mark id",
+                "type": "integer"
+            },
+            "note": {
+                "description": "Mark note, at most 4096 characters",
+                "type": "string"
+            }
+        },
+        "required": [
+            "markId"
         ]
     },
     {

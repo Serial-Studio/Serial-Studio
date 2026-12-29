@@ -129,7 +129,9 @@ def _project():
                 "connectionSettings": {},
             }
         ],
-        "groups": [{"title": "Data", "widget": "", "sourceId": 0, "datasets": datasets}],
+        "groups": [
+            {"title": "Data", "widget": "", "sourceId": 0, "datasets": datasets}
+        ],
         "actions": [],
     }
 
@@ -202,9 +204,9 @@ def test_pacing_figures_follow_the_display_tick():
     assert pacing["periodMs"] == max(1, 1000 // fps)
 
     ticks = total["ticks"] - first["framePacing"]["total"]["ticks"]
-    assert 0.5 * fps * elapsed <= ticks <= 1.2 * fps * elapsed + fps, (
-        f"{ticks} ticks in {elapsed:.1f} s at {fps} Hz"
-    )
+    assert (
+        0.5 * fps * elapsed <= ticks <= 1.2 * fps * elapsed + fps
+    ), f"{ticks} ticks in {elapsed:.1f} s at {fps} Hz"
 
     assert total["frames"] > 0, "no presented frame was measured while plots updated"
     assert total["lateTicks"] <= total["ticks"]

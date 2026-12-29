@@ -59,7 +59,9 @@ def _project(title: str) -> dict:
                 "title": "A",
                 "widget": "",
                 "sourceId": 0,
-                "datasets": [{"title": "Ramp", "value": "%1", "index": 1, "graph": True}],
+                "datasets": [
+                    {"title": "Ramp", "value": "%1", "index": 1, "graph": True}
+                ],
             }
         ],
         "actions": [],
@@ -166,14 +168,17 @@ def test_overview_of_a_ramp_is_monotonic_and_loses_no_sample(
 
     with pytest.raises(APIError) as live:
         api_client.command(
-            "sessions.getOverview", {"sessionId": session_id, "uniqueId": 0, "columns": 8}
+            "sessions.getOverview",
+            {"sessionId": session_id, "uniqueId": 0, "columns": 8},
         )
 
     assert live.value.code == "SESSION_LIVE"
 
     _stop_recording(api_client)
     unique_id, stored_count, stored_min, stored_max = _stored(path, session_id)
-    assert stored_count and stored_count > RAMP_FRAMES // 2, "too few samples were recorded"
+    assert (
+        stored_count and stored_count > RAMP_FRAMES // 2
+    ), "too few samples were recorded"
 
     for columns in (4, 32, 2000):
         reply = api_client.command(
@@ -186,8 +191,12 @@ def test_overview_of_a_ramp_is_monotonic_and_loses_no_sample(
         assert sum(c["count"] for c in reply["columns"]) == stored_count
         assert min(c["min"] for c in drawn) == stored_min
         assert max(c["max"] for c in drawn) == stored_max
-        assert all(a["min"] <= b["min"] for a, b in zip(drawn, drawn[1:])), "minima fall"
-        assert all(a["max"] <= b["max"] for a, b in zip(drawn, drawn[1:])), "maxima fall"
+        assert all(
+            a["min"] <= b["min"] for a, b in zip(drawn, drawn[1:])
+        ), "minima fall"
+        assert all(
+            a["max"] <= b["max"] for a, b in zip(drawn, drawn[1:])
+        ), "maxima fall"
         assert all(c["min"] <= c["mean"] <= c["max"] for c in drawn)
 
     half = (reply["fromNs"] + reply["toNs"]) // 2
@@ -199,9 +208,13 @@ def test_overview_of_a_ramp_is_monotonic_and_loses_no_sample(
         "sessions.getOverview",
         {"sessionId": session_id, "uniqueId": unique_id, "columns": 16, "fromNs": half},
     )
-    halves = sum(c["count"] for c in first["columns"]) + sum(c["count"] for c in second["columns"])
+    halves = sum(c["count"] for c in first["columns"]) + sum(
+        c["count"] for c in second["columns"]
+    )
     boundary = _samples_at(path, session_id, unique_id, half)
-    assert halves - boundary == stored_count, "a range that splits a block miscounts its samples"
+    assert (
+        halves - boundary == stored_count
+    ), "a range that splits a block miscounts its samples"
 
 
 def _samples_at(path: str, session_id: int, unique_id: int, when_ns: int) -> int:

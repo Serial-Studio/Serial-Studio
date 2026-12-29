@@ -57,7 +57,9 @@ def _project(title: str) -> dict:
                 "title": "A",
                 "widget": "",
                 "sourceId": 0,
-                "datasets": [{"title": "Step", "value": "%1", "index": 1, "graph": True}],
+                "datasets": [
+                    {"title": "Step", "value": "%1", "index": 1, "graph": True}
+                ],
             }
         ],
         "actions": [],
@@ -170,7 +172,9 @@ class TestSessionMarks:
         try:
             status = api_client.command("sessions.getStatus")
         except APIError as error:
-            if any(w in error.message.lower() for w in ("commercial", "license", "pro")):
+            if any(
+                w in error.message.lower() for w in ("commercial", "license", "pro")
+            ):
                 pytest.skip("the historian needs a commercial build")
             raise
 
@@ -195,7 +199,9 @@ class TestSessionMarks:
         time.sleep(1.0)
         second = api_client.command("sessions.addMark")
         assert second["label"] == "Mark 2"
-        third = api_client.command("sessions.addMark", {"label": "Valve", "note": "opened"})
+        third = api_client.command(
+            "sessions.addMark", {"label": "Valve", "note": "opened"}
+        )
         assert third["label"] == "Valve"
 
         with pytest.raises(APIError) as blank:
@@ -208,14 +214,19 @@ class TestSessionMarks:
 
         path = _open_database(api_client, title, session_id)
         live = _wait_for_marks(
-            api_client, session_id, lambda m: len(m) == 3, "the recording's marks are not listed"
+            api_client,
+            session_id,
+            lambda m: len(m) == 3,
+            "the recording's marks are not listed",
         )
         assert [m["label"] for m in live] == ["Mark 1", "Mark 2", "Valve"]
         assert all(m["origin"] == "api" for m in live)
         assert live[2]["note"] == "opened"
         gap = live[1]["seconds"] - live[0]["seconds"]
         assert 0.8 <= gap <= 1.8, f"marks placed one second apart are {gap:.3f} s apart"
-        assert live[0]["timestampNs"] <= live[1]["timestampNs"] <= live[2]["timestampNs"]
+        assert (
+            live[0]["timestampNs"] <= live[1]["timestampNs"] <= live[2]["timestampNs"]
+        )
 
         with pytest.raises(APIError) as live_update:
             api_client.command(
@@ -230,7 +241,10 @@ class TestSessionMarks:
         _stop_recording(api_client)
         _open_database(api_client, title, session_id)
         stored = _wait_for_marks(
-            api_client, session_id, lambda m: len(m) == 3, "the closed session lost its marks"
+            api_client,
+            session_id,
+            lambda m: len(m) == 3,
+            "the closed session lost its marks",
         )
 
         api_client.command(
@@ -269,11 +283,15 @@ class TestSessionMarks:
             time.sleep(0.2)
 
         left = _on_disk(
-            path, "SELECT COUNT(*) FROM session_marks WHERE session_id = ?", (session_id,)
+            path,
+            "SELECT COUNT(*) FROM session_marks WHERE session_id = ?",
+            (session_id,),
         )
         assert left[0][0] == 0
 
-    def test_marks_from_data_fall_on_the_edges(self, api_client, clean_state, device_simulator):
+    def test_marks_from_data_fall_on_the_edges(
+        self, api_client, clean_state, device_simulator
+    ):
         title = "SS0146 Marks From Data"
         session_id = _start_recording(api_client, device_simulator, _project(title))
 
@@ -299,17 +317,24 @@ class TestSessionMarks:
         )
         assert started["scanning"] is True
         rising = _wait_for_marks(
-            api_client, session_id, lambda m: len(m) == 2, "'enters 1' did not yield two marks"
+            api_client,
+            session_id,
+            lambda m: len(m) == 2,
+            "'enters 1' did not yield two marks",
         )
         assert all(m["origin"] == "data" for m in rising)
         assert all(m["label"].startswith("Step = 1") for m in rising)
         assert rising[0]["timestampNs"] < rising[1]["timestampNs"]
 
         api_client.command(
-            "sessions.markValueChanges", {"sessionId": session_id, "uniqueId": unique_id}
+            "sessions.markValueChanges",
+            {"sessionId": session_id, "uniqueId": unique_id},
         )
         every = _wait_for_marks(
-            api_client, session_id, lambda m: len(m) == 5, "'any change' did not add three marks"
+            api_client,
+            session_id,
+            lambda m: len(m) == 5,
+            "'any change' did not add three marks",
         )
         times = sorted(m["timestampNs"] for m in every)
         assert len(set(times)) == 3, "the three changes are not three distinct moments"
@@ -317,7 +342,8 @@ class TestSessionMarks:
 
         with pytest.raises(APIError):
             api_client.command(
-                "sessions.markValueChanges", {"sessionId": session_id + 100000, "uniqueId": 1}
+                "sessions.markValueChanges",
+                {"sessionId": session_id + 100000, "uniqueId": 1},
             )
 
         api_client.command("sessions.delete", {"sessionId": session_id})

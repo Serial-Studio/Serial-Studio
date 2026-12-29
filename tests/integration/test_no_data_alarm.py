@@ -32,7 +32,9 @@ def _state(api_client) -> dict:
 
 
 def _source_points(api_client) -> list:
-    return [p for p in _state(api_client).get("points", []) if p.get("kind") == "source"]
+    return [
+        p for p in _state(api_client).get("points", []) if p.get("kind") == "source"
+    ]
 
 
 def _finding_codes(api_client) -> list:
@@ -164,9 +166,7 @@ def test_link_that_never_delivers_alarms_from_link_open(
 @pytest.mark.integration
 @pytest.mark.project
 @pytest.mark.network
-def test_source_without_a_limit_never_alarms(
-    api_client, device_simulator, clean_state
-):
+def test_source_without_a_limit_never_alarms(api_client, device_simulator, clean_state):
     _fresh(api_client)
     _load_project(api_client)
     _connect(api_client, device_simulator)
@@ -242,9 +242,7 @@ def test_limit_round_trips_and_is_omitted_when_off(api_client, clean_state):
 @pytest.mark.integration
 @pytest.mark.project
 @pytest.mark.parametrize("bad", [-1, 86401, "soon"])
-def test_out_of_range_limit_in_a_file_turns_the_alarm_off(
-    api_client, clean_state, bad
-):
+def test_out_of_range_limit_in_a_file_turns_the_alarm_off(api_client, clean_state, bad):
     _fresh(api_client)
     reloaded = _load_project(api_client, limit=bad)
     assert "noDataTimeout" not in reloaded["sources"][0]
