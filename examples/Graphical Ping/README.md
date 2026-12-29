@@ -8,6 +8,8 @@
 
 This project plots the network latency to a host in real time, the way the [gping](https://github.com/orf/gping) terminal tool does. A Python helper runs the operating system's `ping` command five times per second, parses the round-trip time from each reply, and streams it over UDP together with running statistics.
 
+![Graphical ping on the Serial Studio dashboard](doc/screenshot.png)
+
 The helper starts on its own: a Control Loop in the project launches it when you click **Connect**, and Serial Studio stops it when you disconnect.
 
 ## Project features

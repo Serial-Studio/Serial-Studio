@@ -139,7 +139,7 @@
     "difficulty": "Beginner",
     "hasProjectFile": true,
     "projectFileName": "graphical-ping.ssproj",
-    "hasScreenshot": false,
+    "hasScreenshot": true,
     "requiresPro": false
   },
   {
