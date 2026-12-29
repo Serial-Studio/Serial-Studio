@@ -23,7 +23,8 @@
       "contexts": [
         "app"
       ],
-      "category": "file"
+      "category": "file",
+      "ellipsis": true
     },
     {
       "id": "csv.open",
@@ -38,7 +39,8 @@
       "shortcutWindows": [
         "main"
       ],
-      "category": "file"
+      "category": "file",
+      "ellipsis": true
     },
     {
       "id": "mdf4.open",
@@ -49,7 +51,8 @@
       "contexts": [
         "app"
       ],
-      "category": "file"
+      "category": "file",
+      "ellipsis": true
     },
     {
       "id": "app.deploy",
@@ -277,7 +280,8 @@
         "dashboard"
       ],
       "order": 2,
-      "category": "view"
+      "category": "view",
+      "shortcutMac": "Meta+Ctrl+F"
     },
     {
       "id": "window.external",
@@ -362,7 +366,8 @@
       "shortcutContext": "application",
       "shortcutWindows": [
         "main"
-      ]
+      ],
+      "shortcutMac": "Meta+M"
     },
     {
       "id": "dashboard.focusSearch",
@@ -400,7 +405,7 @@
     {
       "id": "window.closeActive",
       "icon": "commands/window-close",
-      "title": "Close Window",
+      "title": "Close Widget Window",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+Shift+W",
@@ -411,7 +416,7 @@
     {
       "id": "window.minimizeActive",
       "icon": "commands/window-minimize",
-      "title": "Minimize Window",
+      "title": "Minimize Widget Window",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+Shift+M",
@@ -422,7 +427,7 @@
     {
       "id": "window.clearActive",
       "icon": "commands/clear",
-      "title": "Clear Window",
+      "title": "Clear Widget Window",
       "kind": "action",
       "contexts": [],
       "shortcut": "Ctrl+Home",
@@ -605,7 +610,8 @@
       "contexts": [
         "app",
         "dashboard"
-      ]
+      ],
+      "ellipsis": true
     },
     {
       "id": "mode.consoleOnly",
@@ -750,7 +756,30 @@
       "title": "Minimize",
       "icon": "commands/window-minimize",
       "kind": "action",
+      "contexts": [],
+      "shortcutMac": "Ctrl+M"
+    },
+    {
+      "id": "window.zoom",
+      "title": "Zoom",
+      "icon": "commands/full-screen",
+      "kind": "action",
       "contexts": []
+    },
+    {
+      "id": "window.bringAllToFront",
+      "title": "Bring All to Front",
+      "icon": "commands/external-window",
+      "kind": "action",
+      "contexts": []
+    },
+    {
+      "id": "window.closeFocused",
+      "title": "Close Window",
+      "icon": "commands/window-close",
+      "kind": "action",
+      "contexts": [],
+      "shortcutMac": "Ctrl+W"
     },
     {
       "id": "app.menuBar",

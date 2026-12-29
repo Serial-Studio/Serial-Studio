@@ -77,6 +77,11 @@
         },
         {
           "type": "command",
+          "id": "window.closeFocused",
+          "platform": "macos"
+        },
+        {
+          "type": "command",
           "id": "app.quit",
           "role": "quit",
           "platform": "macos"
@@ -233,7 +238,15 @@
         },
         {
           "type": "command",
-          "id": "app.fullScreen"
+          "id": "app.fullScreen",
+          "title": "Enter Full Screen",
+          "titleChecked": "Exit Full Screen",
+          "platform": "macos"
+        },
+        {
+          "type": "command",
+          "id": "app.fullScreen",
+          "platform": "other"
         }
       ]
     },
@@ -599,6 +612,10 @@
           "id": "window.minimize"
         },
         {
+          "type": "command",
+          "id": "window.zoom"
+        },
+        {
           "type": "separator"
         },
         {
@@ -619,6 +636,13 @@
         {
           "type": "command",
           "id": "window.clearActive"
+        },
+        {
+          "type": "separator"
+        },
+        {
+          "type": "command",
+          "id": "window.bringAllToFront"
         }
       ]
     },

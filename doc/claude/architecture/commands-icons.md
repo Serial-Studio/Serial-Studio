@@ -106,6 +106,9 @@ about a command lives inside a toolbar/menu QML file anymore.
 - **Command manifests** `app.json`, `dashboard.json`, `projecteditor.json`, `database.json`.
   Each command: `id` (`scope.verb`), `title`, `tooltip?`, `icon` (`"category/name"`),
   `titleChecked?`/`iconChecked?` (toggles), `shortcut?`, `shortcutWindows?`, `shortcutContext?` (e.g. `"application"`),
+  `shortcutMac?` (replaces `shortcut` on macOS, where Cmd+M, Cmd+W and Ctrl+Cmd+F are the
+  system's window commands), `ellipsis?` (the menu bar appends "…" after translation; never
+  type one into a title),
   `kind` (`action`|`toggle`), `pro?` (dropped from the catalog on GPL builds),
   `contexts` (which palettes list it — see below), `order?` (palette sort),
   `category` (palette grouping key, one of file/mode/connection/view/export/console/

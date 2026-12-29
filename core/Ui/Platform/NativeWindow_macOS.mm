@@ -228,6 +228,35 @@ void NativeWindow::activateApplication()
 }
 
 /**
+ * @brief Window > Zoom: toggles the key window between its standard and user size, the same
+ *        action as an Option-click on the green button.
+ */
+void NativeWindow::zoomFocusedWindow()
+{
+  [[NSApp keyWindow] performZoom:nil];
+}
+
+/**
+ * @brief File > Close Window: closes whichever window has the keyboard, a dialog included.
+ *        Goes through QWindow::close() so the window's own closing handler still runs.
+ */
+void NativeWindow::closeFocusedWindow()
+{
+  auto *window = QGuiApplication::focusWindow();
+  if (window)
+    (void)window->close();
+}
+
+/**
+ * @brief Window > Bring All to Front: raises every window of the application above the other
+ *        applications' windows without changing which one is key.
+ */
+void NativeWindow::bringAllToFront()
+{
+  [NSApp arrangeInFront:nil];
+}
+
+/**
  * @brief Retrieves the height of the title bar; must never force platform-window creation,
  * since materializing a hidden dialog centers it over its still-unpolished transient parent
  * and Cocoa then warns about an off-screen position.

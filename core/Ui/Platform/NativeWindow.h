@@ -72,6 +72,9 @@ public slots:
   void sendEditKey(const QString& action);
   void setKioskLock(bool enabled);
   void activateApplication();
+  void zoomFocusedWindow();
+  void closeFocusedWindow();
+  void bringAllToFront();
 
 private slots:
   void onThemeChanged();

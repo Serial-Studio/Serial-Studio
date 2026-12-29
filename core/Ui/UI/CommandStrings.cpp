@@ -25,7 +25,7 @@
 #include <QtTranslation>
 
 // clang-format off
-[[maybe_unused]] static constexpr std::array<const char*, 379> kCommandStrings = {{
+[[maybe_unused]] static constexpr std::array<const char*, 384> kCommandStrings = {{
   QT_TRANSLATE_NOOP("Commands", "3D Plot"),
   QT_TRANSLATE_NOOP("Commands", "AI Assistant"),
   QT_TRANSLATE_NOOP("Commands", "AI Wiki & Chat"),
@@ -128,6 +128,7 @@
   QT_TRANSLATE_NOOP("Commands", "Bar"),
   QT_TRANSLATE_NOOP("Commands", "Bar Panel"),
   QT_TRANSLATE_NOOP("Commands", "Bluetooth"),
+  QT_TRANSLATE_NOOP("Commands", "Bring All to Front"),
   QT_TRANSLATE_NOOP("Commands", "Browse and install extensions"),
   QT_TRANSLATE_NOOP("Commands", "Browse documentation, FAQ, and wiki"),
   QT_TRANSLATE_NOOP("Commands", "Browse example projects"),
@@ -143,12 +144,13 @@
   QT_TRANSLATE_NOOP("Commands", "Clean Up Unresolved Widgets"),
   QT_TRANSLATE_NOOP("Commands", "Clear All Workspaces"),
   QT_TRANSLATE_NOOP("Commands", "Clear Console"),
-  QT_TRANSLATE_NOOP("Commands", "Clear Window"),
+  QT_TRANSLATE_NOOP("Commands", "Clear Widget Window"),
   QT_TRANSLATE_NOOP("Commands", "Clear return-to-normal alarm points (sequences M and R)"),
   QT_TRANSLATE_NOOP("Commands", "Clear the console output"),
   QT_TRANSLATE_NOOP("Commands", "Clock"),
   QT_TRANSLATE_NOOP("Commands", "Close"),
   QT_TRANSLATE_NOOP("Commands", "Close Project Editor"),
+  QT_TRANSLATE_NOOP("Commands", "Close Widget Window"),
   QT_TRANSLATE_NOOP("Commands", "Close Window"),
   QT_TRANSLATE_NOOP("Commands", "Close session file"),
   QT_TRANSLATE_NOOP("Commands", "Close the Project Editor window"),
@@ -200,8 +202,10 @@
   QT_TRANSLATE_NOOP("Commands", "Edit Value Labels"),
   QT_TRANSLATE_NOOP("Commands", "Edit Workspace Widgets"),
   QT_TRANSLATE_NOOP("Commands", "Edit workspaces manually instead of using the automatic layout"),
+  QT_TRANSLATE_NOOP("Commands", "Enter Full Screen"),
   QT_TRANSLATE_NOOP("Commands", "EtherNet/IP"),
   QT_TRANSLATE_NOOP("Commands", "Examples"),
+  QT_TRANSLATE_NOOP("Commands", "Exit Full Screen"),
   QT_TRANSLATE_NOOP("Commands", "Expand All"),
   QT_TRANSLATE_NOOP("Commands", "Expand every item in the project tree"),
   QT_TRANSLATE_NOOP("Commands", "Export"),
@@ -255,7 +259,7 @@
   QT_TRANSLATE_NOOP("Commands", "Menu Bar"),
   QT_TRANSLATE_NOOP("Commands", "Meter"),
   QT_TRANSLATE_NOOP("Commands", "Minimize"),
-  QT_TRANSLATE_NOOP("Commands", "Minimize Window"),
+  QT_TRANSLATE_NOOP("Commands", "Minimize Widget Window"),
   QT_TRANSLATE_NOOP("Commands", "Modbus"),
   QT_TRANSLATE_NOOP("Commands", "Move Down"),
   QT_TRANSLATE_NOOP("Commands", "Move Up"),
@@ -405,5 +409,6 @@
   QT_TRANSLATE_NOOP("Commands", "Waterfall"),
   QT_TRANSLATE_NOOP("Commands", "Web View"),
   QT_TRANSLATE_NOOP("Commands", "Window"),
+  QT_TRANSLATE_NOOP("Commands", "Zoom"),
 }};
 // clang-format on

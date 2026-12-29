@@ -434,6 +434,21 @@ void NativeWindow::setKioskLock(bool enabled)
  */
 void NativeWindow::activateApplication() {}
 
+/**
+ * @brief No-op off macOS: Zoom is an entry of the macOS Window menu only.
+ */
+void NativeWindow::zoomFocusedWindow() {}
+
+/**
+ * @brief No-op off macOS: File > Close Window is an entry of the macOS menu bar only.
+ */
+void NativeWindow::closeFocusedWindow() {}
+
+/**
+ * @brief No-op off macOS: Bring All to Front is an entry of the macOS Window menu only.
+ */
+void NativeWindow::bringAllToFront() {}
+
 //--------------------------------------------------------------------------------------------------
 // Window management
 //--------------------------------------------------------------------------------------------------

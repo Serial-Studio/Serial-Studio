@@ -48,6 +48,22 @@ static const QHash<QString, QKeySequence::StandardKey> kStandardKeys = {
   {       QStringLiteral("Redo"),        QKeySequence::Redo},
 };
 
+/**
+ * @brief The shortcut a command has on this platform. On macOS "shortcutMac" replaces
+ *        "shortcut", because Cmd+M, Cmd+W and Ctrl+Cmd+F belong to the system's own window
+ *        commands there; an empty "shortcutMac" leaves the command without one.
+ */
+[[nodiscard]] static QString platformShortcut(const QJsonObject& command)
+{
+#ifdef Q_OS_MACOS
+  const auto mac = command.value(QStringLiteral("shortcutMac"));
+  if (mac.isString())
+    return mac.toString();
+#endif
+
+  return command.value(QStringLiteral("shortcut")).toString();
+}
+
 //--------------------------------------------------------------------------------------------------
 // Constructor & singleton access functions
 //--------------------------------------------------------------------------------------------------
@@ -72,7 +88,7 @@ UI::CommandRegistry::CommandRegistry() : m_translator(Core::services().translato
 
   QHash<QString, QString> claimed;
   for (const auto& command : m_commands) {
-    const auto shortcut = command.value(QStringLiteral("shortcut")).toString();
+    const auto shortcut = platformShortcut(command);
     if (shortcut.isEmpty())
       continue;
 
@@ -396,7 +412,7 @@ QVariantList UI::CommandRegistry::shortcutCommands(const QString& window) const
 
   QVariantList result;
   for (const auto& command : m_commands) {
-    const auto shortcut = command.value(QStringLiteral("shortcut")).toString();
+    const auto shortcut = platformShortcut(command);
     if (shortcut.isEmpty())
       continue;
 
@@ -436,7 +452,9 @@ QVariantMap UI::CommandRegistry::toVariant(const QJsonObject& command) const
              command.value(QStringLiteral("iconChecked")).toString());
   map.insert(QStringLiteral("category"), command.value(QStringLiteral("category")).toString());
 
-  const auto shortcut  = command.value(QStringLiteral("shortcut")).toString();
+  map.insert(QStringLiteral("ellipsis"), command.value(QStringLiteral("ellipsis")).toBool());
+
+  const auto shortcut  = platformShortcut(command);
   const auto sequences = sequencesFor(shortcut);
   map.insert(QStringLiteral("sequences"), sequences);
   map.insert(QStringLiteral("shortcutContext"),
@@ -486,6 +504,9 @@ QVariantMap UI::CommandRegistry::commandNode(const QJsonObject& node) const
   auto map = toVariant(m_commands.at(index));
   if (node.contains(QStringLiteral("title")))
     map.insert(QStringLiteral("title"), translated(node, "title"));
+
+  if (node.contains(QStringLiteral("titleChecked")))
+    map.insert(QStringLiteral("titleChecked"), translated(node, "titleChecked"));
 
   if (node.contains(QStringLiteral("tooltip")))
     map.insert(QStringLiteral("tooltip"), translated(node, "tooltip"));

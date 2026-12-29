@@ -112,6 +112,12 @@ License Management goes in Tools, About goes at the bottom of Help, and Window i
   menus in the title bar, the window still drags by the empty part of the title bar, and the title
   does not overlap them. Windows 11: the menus appear in a strip under the title bar. Switch off:
   no visual difference from today.
+- [ ] **AC10** (amendment 2026-12-28) — Maintainer, macOS build: Cmd+M minimizes the window and
+  Ctrl+M opens the Start Menu; Cmd+W closes the focused window, a dialog included; View ends with
+  "Enter Full Screen" (Ctrl+Cmd+F), which reads "Exit Full Screen" while full screen, and appears
+  once; Window holds Minimize, Zoom, the three "Widget Window" entries and Bring All to Front;
+  the file and save entries that open a dialog end in an ellipsis in the menu and not on the
+  toolbar.
 
 ## Constraints & Invariants
 
@@ -298,3 +304,35 @@ has run AC1 to AC5 and AC7 to AC9; only AC6 is checked.
   the caption buttons and elided. Scrolling the bar was considered and rejected: it fights window
   dragging and hides menus with no hint. This takes the change past 1.5 times the approved size;
   the maintainer accepted that with the request.
+
+## Amendment (2026-12-28): macOS standard window commands
+
+Approved by the maintainer in chat on 2026-12-28, after a review against the Apple menu-bar
+guidelines found five gaps. macOS only; the Windows and Linux menus are unchanged.
+
+- **`shortcutMac` (command key).** Replaces `shortcut` on macOS. Cmd+M, Cmd+W and Ctrl+Cmd+F
+  belong to the system's window commands there, so Start Menu moves to Ctrl+M (`Meta+M` in Qt
+  spelling), Minimize takes Cmd+M, Close Window takes Cmd+W and Full Screen takes Ctrl+Cmd+F.
+  The three window commands have no `shortcutWindows`: the native menu item owns the key, so no
+  `Shortcut` object can fire a second time.
+- **`ellipsis` (command key).** `MenuBarRouter.label()` appends "…" after translation. A title
+  with the ellipsis baked in would have been a new string in every language and would have put
+  the ellipsis on toolbar buttons too. Set on Open Project, Open CSV, Open MDF4, Save Project As,
+  Restore Backup, Import Protobuf Schema and Save as Project. The in-window bar for Windows and
+  Linux does not go through `label()` and shows no ellipsis.
+- **Three commands:** `window.zoom`, `window.bringAllToFront` and `window.closeFocused`, bound
+  application-wide to new `NativeWindow` slots (`performZoom:`, `arrangeInFront:`, and
+  `QWindow::close()` on the focus window so its closing handler runs). This restores the File >
+  Close Window entry the first build dropped. The slots are no-ops off macOS.
+- **Widget window names.** `window.closeActive`, `window.minimizeActive` and `window.clearActive`
+  are titled "Close Widget Window", "Minimize Widget Window" and "Clear Widget Window", as the
+  Design table above always said.
+- **Full Screen.** The macOS layout node overrides the title to "Enter Full Screen" with the
+  checked title "Exit Full Screen" (a node may now override `titleChecked`), so the entry renames
+  itself and shows no checkmark. Other platforms keep the "Full Screen" checkmark entry.
+
+Unchecked, all on AC10: `NativeWindow_macOS.mm` has no syntax check; whether AppKit adds its own
+"Enter Full Screen" to a menu titled View (a duplicate; the cure is the
+`NSFullScreenMenuItemEverywhere` default set to NO before launch); whether Cmd+W double-fires in
+the dialogs that carry their own `StandardKey.Close` shortcut (harmless if so: the second close
+finds a closed window).

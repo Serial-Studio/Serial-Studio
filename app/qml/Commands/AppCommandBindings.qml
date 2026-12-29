@@ -99,6 +99,9 @@ QtObject {
     "edit.paste": root.cmdEditPaste,
     "edit.selectAll": root.cmdEditSelectAll,
     "window.minimize": root.cmdWindowMinimize,
+    "window.zoom": root.cmdWindowZoom,
+    "window.closeFocused": root.cmdWindowCloseFocused,
+    "window.bringAllToFront": root.cmdWindowBringAllToFront,
     "app.menuBar": root.cmdAppMenuBar
   })
 
@@ -388,6 +391,22 @@ QtObject {
       if (app.menuRouter.activeWindow)
         app.menuRouter.activeWindow.showMinimized()
     }
+  }
+
+  //
+  // The standard macOS window commands act on the window that has the keyboard, a dialog
+  // included, which is what Cmd+W and Zoom mean there.
+  //
+  readonly property QtObject cmdWindowZoom: QtObject {
+    function run() { Cpp_NativeWindow.zoomFocusedWindow() }
+  }
+
+  readonly property QtObject cmdWindowCloseFocused: QtObject {
+    function run() { Cpp_NativeWindow.closeFocusedWindow() }
+  }
+
+  readonly property QtObject cmdWindowBringAllToFront: QtObject {
+    function run() { Cpp_NativeWindow.bringAllToFront() }
   }
 
   readonly property QtObject cmdAppMenuBar: QtObject {

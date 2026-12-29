@@ -91,10 +91,19 @@ QtObject {
   }
 
   //
-  // Menu text for a resolved node: a binding's own title wins, then the checked title of a
-  // toggle that renames itself (Connect / Disconnect), then the catalog title.
+  // Menu text: the plain label, plus an ellipsis when the command asks for more before it acts.
+  // Added here, after translation, so a toolbar button keeps the plain title.
   //
   function label(node, hit) {
+    const meta = hit !== null ? hit.meta : node
+    return root.plainLabel(node, hit) + (meta.ellipsis === true ? "\u2026" : "")
+  }
+
+  //
+  // A binding's own title wins, then the checked title of a toggle that renames itself
+  // (Connect / Disconnect), then the catalog title.
+  //
+  function plainLabel(node, hit) {
     if (hit === null)
       return node.title
 
