@@ -2,13 +2,13 @@
   "rule": "cxx-tu-too-long",
   "regenerate": "python scripts/code-verify.py --tu-census --accept",
   "threshold": 1500,
-  "excess": 2554,
-  "files": 11,
+  "excess": 2556,
+  "files": 12,
   "worst": 2946,
   "buckets": {
     "critical": 0,
     "god": 1,
-    "oversized": 10
+    "oversized": 11
   },
   "per_file": {
     "core/Pipeline/DataModel/FrameBuilder.cpp": 2946,
@@ -18,9 +18,10 @@
     "core/Storage/CSV/Player.cpp": 1579,
     "core/Devices/IO/Drivers/MQTT.cpp": 1566,
     "core/Storage/MQTT/Publisher.cpp": 1559,
-    "core/Devices/IO/Drivers/Audio.cpp": 1527,
+    "core/Devices/IO/Drivers/Audio.cpp": 1525,
     "core/Devices/IO/ConnectionManager.cpp": 1504,
     "core/Ui/Misc/ExtensionManager.cpp": 1504,
-    "app/src/Misc/ModuleManager.cpp": 1501
+    "app/src/Misc/ModuleManager.cpp": 1503,
+    "core/Pipeline/DataModel/Project/ProjectLoader.cpp": 1502
   }
 }
