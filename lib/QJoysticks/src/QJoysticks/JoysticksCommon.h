@@ -4,8 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#ifndef _QJOYSTICKS_COMMON_H
-#define _QJOYSTICKS_COMMON_H
+#pragma once
 
 #include <QList>
 #include <QString>
@@ -38,64 +37,70 @@ inline constexpr int kQJoysticksGamepadButtons = 26;
  *
  * `id` is the position of the device in the QJoysticks list and changes when a device is
  * attached or removed. `instanceID` stays the same for as long as the device is attached, and
- * `guid` identifies the device model across sessions and USB ports.
+ * `guid` (32 hex characters, empty when unknown) identifies the device model across sessions
+ * and USB ports. `vendor` and `product` are the USB ids, 0 when unknown.
+ *
+ * `axes` run from -1 to 1, and `povs` are angles in degrees with -1 for a centered POV. A
+ * `blacklisted` device is disabled: it stays in the list and reports no input.
  *
  * A device with `gamepad` set reports in the gamepad layout: its axes and buttons are numbered
  * by what they are (left stick X, D-pad up), the same on every operating system, and it has no
- * POVs because the D-pad is four buttons. Any other device reports the axes, buttons and POVs
- * of its driver, unaltered, and those numbers mean something for that device and system only.
+ * POVs because the D-pad is four buttons. `type` is its kind ("xboxone", "ps5", "standard"),
+ * `buttonsPresent` says which buttons of the layout the pad really has, and `buttonLabels`
+ * holds what is printed on each one, empty where unknown. Any other device reports the axes,
+ * buttons and POVs of its driver, unaltered, with those three fields empty, and its numbers
+ * mean something for that device and system only.
  */
 struct QJoystickDevice {
-  int id         = -1;         ///< Position in the QJoysticks device list
-  int instanceID = -1;         ///< Backend instance id, stable while attached
-  QString name;                ///< Display name
-  QString guid;                ///< Device GUID as 32 hex characters, empty when unknown
-  QList<int> povs;             ///< POV angles in degrees, -1 when centered
-  QList<double> axes;          ///< Axis values from -1 to 1
-  QList<bool> buttons;         ///< Button states
-  bool blacklisted = false;    ///< True when the joystick is disabled
-  bool gamepad     = false;    ///< True when the device reports in the gamepad layout
-  int vendor       = 0;        ///< USB vendor id, 0 when unknown
-  int product      = 0;        ///< USB product id, 0 when unknown
-  QString type;                ///< Gamepad kind ("xboxone", "ps5", "standard"), empty otherwise
-  QList<bool> buttonsPresent;  ///< Gamepad: whether the pad has each button; empty otherwise
-  QStringList buttonLabels;    ///< Gamepad: what is printed on each button, empty where unknown
+  int id         = -1;
+  int instanceID = -1;
+  QString name;
+  QString guid;
+  QList<int> povs;
+  QList<double> axes;
+  QList<bool> buttons;
+  bool blacklisted = false;
+  bool gamepad     = false;
+  int vendor       = 0;
+  int product      = 0;
+  QString type;
+  QList<bool> buttonsPresent;
+  QStringList buttonLabels;
 };
 
 /**
- * @brief A rumble request for one joystick.
+ * @brief A rumble request for one joystick: `strength` from 0 to 1, for `length` milliseconds.
  */
 struct QJoystickRumble {
-  uint length               = 0;        ///< Duration of the effect in milliseconds
-  qreal strength            = 0;        ///< Strength of the effect, from 0 to 1
-  QJoystickDevice* joystick = nullptr;  ///< Target joystick
+  uint length               = 0;
+  qreal strength            = 0;
+  QJoystickDevice* joystick = nullptr;
 };
 
 /**
- * @brief A POV (hat) change.
+ * @brief A POV (hat) change: `angle` in degrees, clockwise from up, or -1 when centered.
+ *        `joystick` is the device that caused it, in this and in the other events.
  */
 struct QJoystickPOVEvent {
-  int pov                   = 0;        ///< POV number
-  int angle                 = -1;       ///< Angle in degrees, -1 when centered
-  QJoystickDevice* joystick = nullptr;  ///< Device that caused the event
+  int pov                   = 0;
+  int angle                 = -1;
+  QJoystickDevice* joystick = nullptr;
 };
 
 /**
- * @brief An axis change.
+ * @brief An axis change: `value` from -1 to 1.
  */
 struct QJoystickAxisEvent {
-  int axis                  = 0;        ///< Axis number
-  qreal value               = 0;        ///< Axis value from -1 to 1
-  QJoystickDevice* joystick = nullptr;  ///< Device that caused the event
+  int axis                  = 0;
+  qreal value               = 0;
+  QJoystickDevice* joystick = nullptr;
 };
 
 /**
  * @brief A button press or release.
  */
 struct QJoystickButtonEvent {
-  int button                = 0;        ///< Button number
-  bool pressed              = false;    ///< True when the button is pressed
-  QJoystickDevice* joystick = nullptr;  ///< Device that caused the event
+  int button                = 0;
+  bool pressed              = false;
+  QJoystickDevice* joystick = nullptr;
 };
-
-#endif

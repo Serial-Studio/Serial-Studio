@@ -4,8 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#ifndef _QJOYSTICKS_SDL_JOYSTICK_H
-#define _QJOYSTICKS_SDL_JOYSTICK_H
+#pragma once
 
 #include <QJoysticks/JoystickBackend.h>
 #include <QTimer>
@@ -66,5 +65,3 @@ private:
   QTimer m_timer;
   QMap<int, QJoystickDevice*> m_joysticks;
 };
-
-#endif

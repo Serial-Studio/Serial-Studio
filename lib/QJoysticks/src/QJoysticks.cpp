@@ -82,7 +82,8 @@ QJoysticks* QJoysticks::getInstance()
 
 /**
  * @brief Connects the backend and the virtual joystick to this object, then registers the
- *        devices the backend already has.
+ *        devices the backend already has. enabledChanged() is relayed after the device list
+ *        was rebuilt, so a listener already finds the virtual joystick in it, or gone from it.
  */
 void QJoysticks::wireBackend()
 {
@@ -101,6 +102,9 @@ void QJoysticks::wireBackend()
   connect(m_virtualJoystick, &VirtualJoystick::axisEvent, this, &QJoysticks::axisEvent);
   connect(m_virtualJoystick, &VirtualJoystick::buttonEvent, this, &QJoysticks::buttonEvent);
   connect(m_virtualJoystick, &VirtualJoystick::enabledChanged, this, &QJoysticks::updateInterfaces);
+  connect(m_virtualJoystick, &VirtualJoystick::enabledChanged, this, [this] {
+    Q_EMIT enabledChanged(m_virtualJoystick->joystickEnabled());
+  });
 #endif
 
   connect(this, &QJoysticks::POVEvent, this, &QJoysticks::onPOVEvent);
@@ -507,7 +511,8 @@ void QJoysticks::setPollInterval(const int milliseconds)
 
 /**
  * @brief Chooses where the blacklist lives: in QSettings, under the application's
- *        organization and name, or in memory only. Entries made so far are carried over.
+ *        organization and name, or in memory only. Entries are carried over in both
+ *        directions, so a device does not change state because the storage did.
  */
 void QJoysticks::setBlacklistPersistent(const bool persistent)
 {
@@ -515,6 +520,10 @@ void QJoysticks::setBlacklistPersistent(const bool persistent)
     return;
 
   if (!persistent) {
+    const auto names = m_settings->childKeys();
+    for (const auto& name : names)
+      m_blacklist.insert(name, m_settings->value(name).toBool());
+
     delete m_settings;
     m_settings = nullptr;
     return;
@@ -541,7 +550,8 @@ void QJoysticks::setVirtualJoystickRange(const qreal range)
 }
 
 /**
- * @brief Enables or disables the virtual joystick. Does nothing in a build without it.
+ * @brief Enables or disables the virtual joystick and reports a change with enabledChanged().
+ *        Does nothing in a build without it.
  */
 void QJoysticks::setVirtualJoystickEnabled(const bool enabled)
 {
@@ -577,9 +587,10 @@ void QJoysticks::setSortJoysticksByBlacklistState(const bool sort)
 }
 
 /**
- * @brief Blacklists or whitelists a joystick. Blacklisting first reports every axis at 0,
- *        every button released and every POV centered, so nothing downstream is left holding
- *        the last live value of a device that just went silent.
+ * @brief Blacklists or whitelists a joystick. Blacklisting first puts every axis at 0, every
+ *        button released and every POV centered, in the stored state and in a report, so
+ *        neither a getter nor anything downstream is left holding the last live value of a
+ *        device that just went silent.
  */
 void QJoysticks::setBlacklisted(const int index, const bool blacklisted)
 {
@@ -588,6 +599,10 @@ void QJoysticks::setBlacklisted(const int index, const bool blacklisted)
     return;
 
   if (blacklisted) {
+    device->axes.fill(0.0);
+    device->buttons.fill(false);
+    device->povs.fill(-1);
+
     for (int i = 0; i < device->axes.count(); ++i)
       Q_EMIT axisChanged(index, i, 0);
 

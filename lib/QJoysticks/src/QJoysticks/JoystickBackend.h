@@ -4,8 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#ifndef _QJOYSTICKS_BACKEND_H
-#define _QJOYSTICKS_BACKEND_H
+#pragma once
 
 #include <QJoysticks/JoysticksCommon.h>
 #include <QMap>
@@ -47,5 +46,3 @@ public slots:
   virtual void setPollInterval(const int milliseconds) = 0;
   virtual void rumble(const QJoystickRumble& request)  = 0;
 };
-
-#endif

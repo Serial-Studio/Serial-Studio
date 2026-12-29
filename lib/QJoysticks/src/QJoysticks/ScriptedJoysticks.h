@@ -4,8 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#ifndef _QJOYSTICKS_SCRIPTED_JOYSTICKS_H
-#define _QJOYSTICKS_SCRIPTED_JOYSTICKS_H
+#pragma once
 
 #include <QJoysticks/JoystickBackend.h>
 
@@ -46,5 +45,3 @@ private:
   int m_rumbleCount;
   QMap<int, QJoystickDevice*> m_joysticks;
 };
-
-#endif

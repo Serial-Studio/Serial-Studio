@@ -4,8 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#ifndef _QJOYSTICKS_MAIN_H
-#define _QJOYSTICKS_MAIN_H
+#pragma once
 
 #include <QHash>
 #include <QJoysticks/JoysticksCommon.h>
@@ -150,5 +149,3 @@ private:
   QHash<QString, bool> m_blacklist;
   QList<QJoystickDevice*> m_devices;
 };
-
-#endif

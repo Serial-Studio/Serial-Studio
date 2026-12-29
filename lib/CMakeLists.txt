@@ -780,7 +780,7 @@ endif()
 #---------------------------------------------------------------------------------------------------
 #
 # QJoysticks reads joysticks and gamepads for the joystick control of output controls. The tree in
-# lib/QJoysticks is the v2.0.0 tag, and its own CMakeLists fetches SDL3 at configure time and builds
+# lib/QJoysticks is the v2.0.1 tag, and its own CMakeLists fetches SDL3 at configure time and builds
 # it STATIC with only what joystick input needs (no audio, video, GPU, render, camera, sensor,
 # dialog or tray), so no SDL library ships beside the app and nothing is installed on the user's
 # machine. The SDL tag is pinned by QJOYSTICKS_SDL_TAG inside that file.
@@ -804,7 +804,7 @@ endif()
 #---------------------------------------------------------------------------------------------------
 
 if(BUILD_COMMERCIAL)
-  message(STATUS "Configuring QJoysticks 2.0.0 (bundled) with a static SDL3...")
+  message(STATUS "Configuring QJoysticks 2.0.1 (bundled) with a static SDL3...")
 
   set(QJOYSTICKS_BUILD_SHARED     OFF CACHE BOOL "" FORCE)
   set(QJOYSTICKS_SDL              ON  CACHE BOOL "" FORCE)
@@ -826,7 +826,7 @@ if(BUILD_COMMERCIAL)
     )
   endif()
 
-  message(STATUS "QJoysticks 2.0.0 configured")
+  message(STATUS "QJoysticks 2.0.1 configured")
 endif()
 
 #---------------------------------------------------------------------------------------------------

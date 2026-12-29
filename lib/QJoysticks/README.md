@@ -33,7 +33,7 @@ Built this way it is a static library with no keyboard joystick and no tests. Bu
 | `QJOYSTICKS_BUILD_SHARED` | ON | OFF | Shared library instead of static |
 | `QJOYSTICKS_SDL` | ON | ON | Build the SDL3 backend, which reads real devices |
 | `QJOYSTICKS_FETCH_SDL` | ON | ON | Download SDL3 and embed it. OFF uses an installed SDL3 |
-| `QJOYSTICKS_VIRTUAL_JOYSTICK` | ON | OFF | Keyboard joystick (needs Qt Widgets) |
+| `QJOYSTICKS_VIRTUAL_JOYSTICK` | ON | OFF | Keyboard joystick (needs Qt Gui) |
 | `QJOYSTICKS_BUILD_TESTS` | ON | OFF | Build the unit tests |
 | `QJOYSTICKS_BUILD_EXAMPLES` | OFF | OFF | Build the example application |
 
@@ -165,7 +165,7 @@ joysticks.setVirtualJoystickEnabled(true);
 | 1 to 9 | Buttons 1 to 9 |
 | 0 | Button 0, and returns every axis to rest |
 
-The keys are fixed. `setVirtualJoystickRange()` limits how far an axis travels (1 is full travel) and `setVirtualJoystickAxisSensibility()` sets how fast it gets there, from 0 to 1. The POV reads like any other: 0 is up and -1 is centered. It reports as an ordinary joystick, not as a gamepad. Without the option, the three functions do nothing.
+The keys are fixed. `enabledChanged(bool)` reports the keyboard joystick being turned on or off. `setVirtualJoystickRange()` limits how far an axis travels (1 is full travel) and `setVirtualJoystickAxisSensibility()` sets how fast it gets there, from 0 to 1. The POV reads like any other: 0 is up and -1 is centered. It reports as an ordinary joystick, not as a gamepad. Without the option, the three functions do nothing.
 
 ## Testing without a joystick
 
@@ -203,7 +203,7 @@ ctest --test-dir build --output-on-failure
 - `QJoysticks::getInstance()` still works and still keeps its blacklist in `QSettings`. An object you construct yourself keeps it in memory unless you call `setBlacklistPersistent(true)`.
 - A centered POV reads -1 from the start. In 1.x it read 0, the same as "up", until it was first moved.
 - If SDL cannot start, `available()` returns `false`. In 1.x the library quit your application.
-- The keyboard joystick is an option. Without it, the `setVirtualJoystick...` functions do nothing.
+- The keyboard joystick is an option. Without it, the `setVirtualJoystick...` functions do nothing. It needs Qt Gui and no longer Qt Widgets: if your application got Widgets through QJoysticks, link it yourself.
 - The bundled controller database is gone: SDL3 ships a current one.
 - A gamepad reports in the gamepad layout described above, with its D-pad as four buttons and no POV. Check any gamepad button or axis number you saved under 1.x.
 - The keyboard joystick's POV reads 0 for up and -1 when centered, like every other POV. In 1.x it read 360 for up and 0 when centered, and any key that was not an arrow centered it.
@@ -211,3 +211,5 @@ ctest --test-dir build --output-on-failure
 ## License
 
 QJoysticks is released under the MIT license. See [LICENSE](LICENSE.md).
+
+The repository follows the [REUSE](https://reuse.software) specification: every source file names its copyright holder and license in its header, [REUSE.toml](REUSE.toml) covers the files that cannot, and the license text is in [LICENSES](LICENSES). SDL3 is fetched at build time and stays under its own zlib license.

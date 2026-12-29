@@ -103,10 +103,10 @@
       "path": "lib/QJoysticks",
       "upstream": "alex-spataru/QJoysticks",
       "url": "https://github.com/alex-spataru/QJoysticks",
-      "version": "2.0.0",
-      "ref": "v2.0.0",
+      "version": "2.0.1",
+      "ref": "v2.0.1",
       "asserted_in": "lib/QJoysticks/CMakeLists.txt (project VERSION)",
-      "vendored": "CMakeLists.txt, LICENSE.md, README.md and src/ at the release tag, minus the keyboard joystick (VirtualJoystick.h/.cpp, off by option and the only Qt Widgets user); same author as this repository",
+      "vendored": "CMakeLists.txt, LICENSE.md, README.md and src/ at the release tag, minus the keyboard joystick (VirtualJoystick.h/.cpp, off by option and the only Qt Gui user); same author as this repository",
       "note": "Never edited in place: a fix goes upstream and arrives with a new tag (spec 0140). Pro builds only."
     },
     {
