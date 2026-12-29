@@ -8733,73 +8733,73 @@ Add %4 dataset(s) using the template's defaults?</source>
 <context>
     <name>DataModel::ProjectModel</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Lock Project</source>
         <translation>プロジェクトをロック</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="288"/>
         <source>Choose a password to lock the project:</source>
         <translation>プロジェクトをロックするパスワードを選択:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Confirm the password:</source>
         <translation>パスワードを確認:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="300"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
         <source>Passwords do not match</source>
         <translation>パスワードが一致しません</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>入力された2つのパスワードが一致しません。プロジェクトはロックされませんでした。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
         <source>Unlock Project</source>
         <translation>プロジェクトをアンロック</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
         <source>Enter the project password:</source>
         <translation>プロジェクトのパスワードを入力:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="349"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
         <source>Incorrect password</source>
         <translation>パスワードが正しくありません</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>入力されたパスワードがプロジェクトファイルに保存されているものと一致しません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
         <source>Save Quick Plot as Project</source>
         <translation>クイックプロットをプロジェクトとして保存</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
         <source>Quick Plot Project</source>
         <translation>クイックプロットプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="520"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
         <source>New Project</source>
         <translation>新規プロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1072"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
         <source>Edit Control Loop</source>
         <translation>制御ループを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8808,174 +8808,179 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
         <source>Change MQTT Publisher</source>
         <translation>MQTT パブリッシャーを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="678"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
         <source>Change InfluxDB Sink</source>
         <translation>InfluxDB シンクを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
         <source>Change Alarm Sounds</source>
         <translation>アラームサウンドを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
         <source>Change Project Title</source>
         <translation>プロジェクトタイトルを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1091"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
         <source>Edit Shared Library</source>
         <translation>共有ライブラリを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1108"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
         <source>Edit JavaScript Library</source>
         <translation>JavaScriptライブラリを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1124"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
         <source>Change Point Count</source>
         <translation>ポイント数を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1142"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
         <source>Change Plot Time Range</source>
         <translation>プロット時間範囲を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1164"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
         <source>Toggle Freeze</source>
         <translation>フリーズを切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1179"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>変更駆動型変換を切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>高速Lua実行の切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <source>Toggle Joystick Control on Connect</source>
+        <translation>接続時にジョイスティックコントロールをオンにする</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
         <source>Toggle Compact Session Storage</source>
         <translation>コンパクトセッションストレージを切り替える</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1228"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>32ビットセッションサンプルを切り替える</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1260"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>高速Lua実行を有効にしますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1267"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Fast Lua Execution</source>
         <translation>高速Lua実行</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
         <source>Change Frame Start Sequence</source>
         <translation>フレーム開始シーケンスを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1315"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
         <source>Change Frame End Sequence</source>
         <translation>フレーム終了シーケンスを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1334"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
         <source>Change Checksum</source>
         <translation>チェックサムを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1353"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
         <source>Change Frame Detection</source>
         <translation>フレーム検出を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1372"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
         <source>Change Decoder</source>
         <translation>デコーダを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1391"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
         <source>Toggle Hex Delimiters</source>
         <translation>16進デリミタを切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>Project error</source>
         <translation>プロジェクトエラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
         <source>Project title cannot be empty!</source>
         <translation>プロジェクトのタイトルを空にすることはできません!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
         <source>You need to add at least one group!</source>
         <translation>少なくとも1つのグループを追加する必要があります!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>You need to add at least one dataset!</source>
         <translation>少なくとも1つのデータセットを追加する必要があります!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="243"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="244"/>
         <source>Your project needs a title</source>
         <translation>プロジェクトにタイトルが必要です</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="245"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="246"/>
         <source>Add a group to get started</source>
         <translation>グループを追加して開始してください</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="247"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="248"/>
         <source>Add a dataset to a group</source>
         <translation>グループにデータセットを追加してください</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="262"/>
         <source>Open the Project view at the top of the tree and enter a name. You can rename the project at any time.</source>
         <translation>ツリーの上部にあるプロジェクトビューを開いて名前を入力してください。プロジェクトはいつでも名前を変更できます。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="264"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="265"/>
         <source>Groups organize datasets into dashboard widgets. Use the Group button in the toolbar above to create one, then add datasets to it.</source>
         <translation>グループはデータセットをダッシュボードウィジェットに整理します。上部のツールバーにあるグループボタンを使用して作成し、データセットを追加してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="268"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="269"/>
         <source>Datasets are the values that appear on the dashboard. Select a group in the tree and use the Dataset button in the toolbar to add one.</source>
         <translation>データセットはダッシュボードに表示される値です。ツリーでグループを選択し、ツールバーのデータセットボタンを使用して追加してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studioプロジェクトファイル (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="880"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
         <source>Untitled Project</source>
         <translation>無題のプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="900"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
         <source>Device A</source>
         <translation>デバイス A</translation>
     </message>
@@ -8985,12 +8990,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>グループ名を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="992"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
         <source>Cannot add to the current project</source>
         <translation>現在のプロジェクトに追加できません</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="995"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
         <source>Import</source>
         <translation>インポート</translation>
     </message>
@@ -17943,52 +17948,62 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>このジョイスティックは標準レイアウトがないため、入力は番号付けされています。ここでバインドされたコントロールは、このコンピュータ上のこのジョイスティックで機能します。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <source>Test Rumble</source>
+        <translation>ラムブルをテスト</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
+        <translation>このジョイスティックを一瞬振動させます。ラムブルモーターを持たないジョイスティックでは何も起こりません。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
         <source>Left Trigger</source>
         <translation>左トリガー</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
         <source>Right Trigger</source>
         <translation>右トリガー</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
         <source>Left Stick</source>
         <translation>左スティック</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
         <source>Left Stick X</source>
         <translation>左スティック X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
         <source>Left Stick Y</source>
         <translation>左スティック Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
         <source>Right Stick</source>
         <translation>右スティック</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
         <source>Right Stick X</source>
         <translation>右スティック X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
         <source>Right Stick Y</source>
         <translation>右スティック Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
         <source>Axis %1</source>
         <translation>軸 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
         <source>Hat %1</source>
         <translation>ハット %1</translation>
     </message>
@@ -17997,7 +18012,7 @@ Another driver or application may already have it open. On Linux, try unloading 
     <name>Joysticks</name>
     <message>
         <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="217"/>
         <source>Joysticks</source>
         <translation>ジョイスティック</translation>
     </message>
@@ -18042,67 +18057,67 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>準備ができたらオンにしてください。既に押されているスティックは、動くまで何もしません。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="238"/>
         <source>No joystick is connected. Plug one in and it appears here.</source>
         <translation>ジョイスティックが接続されていません。接続するとここに表示されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="239"/>
         <source>Joystick input is not available on this computer.</source>
         <translation>このコンピュータではジョイスティック入力が利用できません。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="281"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>オフにしてこのジョイスティックを完全に無視します。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="321"/>
         <source>Live Input</source>
         <translation>ライブ入力</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="355"/>
         <source>Controls</source>
         <translation>コントロール</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="378"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>このプロジェクトにはまだスライダー、ノブ、ボタン、スイッチがありません。まずプロジェクトエディターで出力パネルを追加してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="434"/>
         <source>Move a stick or press a button…</source>
         <translation>スティックを動かすか、ボタンを押してください…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Learn</source>
         <translation>学習</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="471"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>このコントロールを次に動かすスティックまたは押すボタンにバインドします。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="501"/>
         <source>Remove this control's joystick binding.</source>
         <translation>このコントロールのジョイスティックバインディングを削除します。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="515"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>デッドゾーン、反転、レートモード、ホールドは、プロジェクトエディターの各コントロールのページで設定されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="536"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
@@ -23466,121 +23481,121 @@ Click Refresh to update the list.</source>
         <translation>このプロジェクトは Serial Studio の古いバージョンで保存されました（ファイル形式 %1、現在 %2）。新しい設定はデフォルト値を使用します。プロジェクトを保存して更新を保持してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="909"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1108"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="354"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>無題のプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="916"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
         <source>Save Imported Project</source>
         <translation>インポートしたプロジェクトを保存</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="333"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studioプロジェクトファイル (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="952"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
         <source>File open error</source>
         <translation>ファイルを開くエラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1012"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>最初に少なくとも1つのグループを含むプロジェクトを開くか、代わりに「プロジェクトを作成」を選択してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1021"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>開いているプロジェクトにソースを追加するとマルチソースプロジェクトになりますが、このビルドではサポートされていません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1042"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
         <source>The import produced no groups.</source>
         <translation>インポートでグループが生成されませんでした。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1055"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
         <source>Add Import to Project</source>
         <translation>インポートをプロジェクトに追加</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
         <source>Device A</source>
         <translation>デバイス A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>マルチソースプロジェクトにはProライセンスが必要です</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>このプロジェクトには複数のデバイスが含まれています。最初のデバイスのみが読み込まれました。マルチソースプロジェクトを使用するには、Serial Studio Proライセンスが必要です。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1359"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
         <source>Workspace IDs remapped on load</source>
         <translation>ワークスペースIDが読み込み時に再割り当てされました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1個のカスタムワークスペースIDが新しい予約済み自動範囲と重複したため、ユーザー範囲に移動されました。プロジェクトを保存して再マッピングを確定してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="290"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="293"/>
         <source>Do you want to save your changes?</source>
         <translation>変更を保存しますか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="291"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="294"/>
         <source>You have unsaved modifications in this project!</source>
         <translation>このプロジェクトには未保存の変更があります!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="331"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="334"/>
         <source>Save Serial Studio Project</source>
         <translation>Serial Studioプロジェクトを保存</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="424"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="427"/>
         <source>File save error</source>
         <translation>ファイル保存エラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="723"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="726"/>
         <source>Project file removed from disk</source>
         <translation>プロジェクトファイルがディスクから削除されました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="724"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="727"/>
         <source>%1 was deleted or renamed by another program. Save the project to recreate it.</source>
         <translation>%1 は別のプログラムによって削除または名前変更されました。プロジェクトを保存して再作成してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="758"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="761"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="783"/>
         <source>Project file changed on disk</source>
         <translation>プロジェクトファイルがディスク上で変更されました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="759"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="762"/>
         <source>%1 was changed by another program. Serial Studio kept the version it has open; reopen the file to load the other program's changes.</source>
         <translation>%1 は別のプログラムによって変更されました。Serial Studio は開いているバージョンを保持しました。別のプログラムの変更を読み込むにはファイルを再度開いてください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="821"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="824"/>
         <source>%1 can no longer be read and may be damaged. Serial Studio kept the version it has open. Save the project to write it back to disk.</source>
         <translation>%1 は読み込めなくなり、破損している可能性があります。Serial Studio は開いているバージョンを保持しました。プロジェクトを保存してディスクに書き戻してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="777"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
         <source>The project file was modified by another program.
 
 Reload it and discard your unsaved changes?</source>
@@ -23589,7 +23604,7 @@ Reload it and discard your unsaved changes?</source>
 再読み込みして未保存の変更を破棄しますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="779"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="782"/>
         <source>The project file was modified by another program.
 
 Reload it?</source>
@@ -23598,7 +23613,7 @@ Reload it?</source>
 再読み込みしますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="820"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="823"/>
         <source>Project file could not be reloaded</source>
         <translation>プロジェクトファイルを再読み込みできませんでした</translation>
     </message>
@@ -24514,32 +24529,32 @@ Reload it?</source>
         <translation>高速Lua実行：</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
         <source>Alarm Sequence:</source>
         <translation>アラームシーケンス:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
         <source>App preference</source>
         <translation>アプリ設定</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="429"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
         <source>Device</source>
         <translation>デバイス</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
         <source>Devices</source>
         <translation>デバイス</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
         <source>Channel Sounds:</source>
         <translation>チャンネルサウンド:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
         <source>Edit...</source>
         <translation>編集…</translation>
     </message>
@@ -24555,121 +24570,131 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
+        <source>Joystick Control on Connect:</source>
+        <translation>接続時のジョイスティックコントロール:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
+        <translation>このプロジェクトが接続するたびにジョイスティックコントロールをオンにするため、手動で行う必要がありません。初回と異なるジョイスティックが接続されたときは、一度手動でオンにしてください。デフォルトではオフです。</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
         <source>Compact Session Storage:</source>
         <translation>コンパクトセッションストレージ:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>ヒストリアンのサンプルブロックごとに1回繰り返される値を保存します。多くのスローデータセットを持つプロジェクトの場合、録画がはるかに小さくなります。次のセッションに適用されます。デフォルトではオフです。</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="293"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
         <source>32-Bit Session Samples:</source>
         <translation>32ビット セッション サンプル</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>オーディオおよび他の高密度サンプルをHistorianに32ビット数値として保存し、サイズを半減させます。約7桁の有効数字を保持します。次のセッションに適用されます。デフォルトではオフです。</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>自動リセット、ロックインなし (A-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>自動リセット、確認までロックイン (A)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>手動リセット、ロックインなし (M-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>手動リセット、確認までロックイン (M)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>リングバック、ロックインなし (R-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="332"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>リングバック、確認までロックイン (R)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>アラームがクリアされた後の動作を定義します。自動リセットは自動的に終了し、手動リセットはリセットを待機し、リングバックはクリア時に短いトーンを発します。ロックインは確認されるまで表示を保持します。</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="435"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
         <source>Group</source>
         <translation>グループ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="436"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
         <source>Groups</source>
         <translation>グループ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="441"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
         <source>Dataset</source>
         <translation>データセット</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
         <source>Datasets</source>
         <translation>データセット</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
         <source>Action</source>
         <translation>アクション</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="448"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
         <source>Actions</source>
         <translation>アクション</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="536"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>パレットからブロックをドラッグして図に配置するか、右クリックして追加してください。ブロックをクリックして編集し、ダブルクリックするとそのページが開きます</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="563"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
         <source>Palette</source>
         <translation>パレット</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="564"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
         <source>Show or hide the block palette</source>
         <translation>ブロックパレットの表示/非表示を切り替え</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="565"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
         <source>Links</source>
         <translation>リンク</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>テーブルと計算データセットのリンクを表示または非表示にします</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Inspector</source>
         <translation>インスペクター</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>選択したブロックの設定を表示または非表示にします</translation>
     </message>
@@ -30096,153 +30121,243 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="78"/>
         <source>Joystick</source>
         <translation>ジョイスティック</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="81"/>
         <source>Xbox controller</source>
         <translation>Xbox コントローラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="84"/>
         <source>PlayStation controller</source>
         <translation>PlayStation コントローラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="88"/>
         <source>Nintendo controller</source>
         <translation>Nintendo コントローラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="90"/>
         <source>Gamepad</source>
         <translation>ゲームパッド</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="111"/>
         <source>up</source>
         <translation>上</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="113"/>
         <source>right</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="115"/>
         <source>down</source>
         <translation>下</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="117"/>
         <source>left</source>
         <translation>左</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
         <source>Not bound</source>
         <translation>バインドされていません</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="136"/>
         <source>axis %1</source>
         <translation>軸 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="138"/>
         <source>button %1</source>
         <translation>ボタン %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="140"/>
         <source>hat %1 %2</source>
         <translation>ハット %1 %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="143"/>
         <source>%1 (rate)</source>
         <translation>%1 (レート)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="145"/>
         <source>Joystick %1, %2</source>
         <translation>ジョイスティック %1、%2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="357"/>
         <source>Button %1</source>
         <translation>ボタン %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="499"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="656"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="675"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1161"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1214"/>
         <source>Joysticks</source>
         <translation>ジョイスティック</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="500"/>
         <source>Joystick control stays off</source>
         <translation>ジョイスティック制御はオフのままです</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="501"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>最初にデバイスに接続してから、ジョイスティック制御をオンにしてください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="657"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="695"/>
+        <source>Joystick Control is off</source>
+        <translation>ジョイスティックコントロールはオフです</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="658"/>
+        <source>The device reconnected by itself. Turn Joystick Control back on when you are ready.</source>
+        <translation>デバイスが自動的に再接続されました。準備ができたらジョイスティックコントロールをオンに戻してください。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="676"/>
+        <source>Joystick Control is on</source>
+        <translation>ジョイスティックコントロールはオンです</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="678"/>
+        <source>The device reconnected and the controls were put back to rest. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>デバイスが再接続され、コントロールが初期状態に戻されました。Ctrl+Shift+Jを押してオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <source>This project turns it on when it connects. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>このプロジェクトは接続時にオンにします。Ctrl+Shift+Jを押してオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="693"/>
+        <source>Check the joystick in the Joysticks window, then turn on Joystick Control there. From then on it turns on by itself.</source>
+        <translation>ジョイスティックウィンドウでジョイスティックを確認してから、そこでジョイスティックコントロールをONにしてください。その後は自動的にONになります。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="696"/>
+        <source>This project turns Joystick Control on when it connects. You have not used %1 with it on this computer yet.</source>
+        <translation>このプロジェクトは接続時にジョイスティックコントロールをONにします。このコンピュータでまだ %1 をONの状態で使用していません。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="700"/>
+        <source>Joystick %1 is a different joystick</source>
+        <translation>ジョイスティック %1 は別のジョイスティックです</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="701"/>
+        <source>This project last used %1 as Joystick %2. Now %3 has that number, so Joystick Control stays off.</source>
+        <translation>このプロジェクトは最後に %1 をジョイスティック %2 として使用しました。現在 %3 がその番号を持っているため、ジョイスティックコントロールはOFFのままです。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="705"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1215"/>
+        <source>Joystick Control was turned off</source>
+        <translation>ジョイスティックコントロールがOFFになりました</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="706"/>
+        <source>%1 was plugged in as Joystick %2. It is not the joystick you last used with this project, so the controls were put back to rest.</source>
+        <translation>%1 がジョイスティック %2 として接続されました。このプロジェクトで最後に使用したジョイスティックではないため、コントロールは初期状態に戻されました。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="723"/>
+        <source>Open Joysticks</source>
+        <translation>ジョイスティックを開く</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="724"/>
+        <source>Keep Off</source>
+        <translation>OFFのままにする</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="783"/>
+        <source>This project turns control on when it connects.</source>
+        <translation>このプロジェクトは接続時にコントロールをONにします。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="785"/>
+        <source>This project turns control on when it connects. Turn it on once yourself to allow that with this joystick.</source>
+        <translation>このプロジェクトは接続時にコントロールをONにします。このジョイスティックでそれを許可するために、一度自分でONにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="788"/>
+        <source>This project turns control on when it connects, once a joystick it uses is plugged in.</source>
+        <translation>このプロジェクトは接続時に制御をオンにします。使用するジョイスティックが接続されると、一度だけ有効になります。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="941"/>
         <source>Unbind Joystick</source>
         <translation>ジョイスティックをバインド解除</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="998"/>
         <source>Bind Joystick</source>
         <translation>ジョイスティックをバインド</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1162"/>
         <source>Joystick %1 disconnected</source>
         <translation>ジョイスティック %1 が切断されました</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1163"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 は接続されなくなりました。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1164"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 は接続されなくなりました。休止状態に送信: %2。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1216"/>
+        <source>%1 is not the joystick you last used with this project.</source>
+        <translation>%1 はこのプロジェクトで最後に使用したジョイスティックではありません。</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1347"/>
         <source>No joystick in slot %1</source>
         <translation>スロット %1 にジョイスティックがありません</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1351"/>
         <source>Needs a standard gamepad</source>
         <translation>標準ゲームパッドが必要です</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1352"/>
         <source>Made for another joystick</source>
         <translation>別のジョイスティック用に設計されています</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1355"/>
         <source>Not on the dashboard</source>
         <translation>ダッシュボード上にありません</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Active</source>
         <translation>アクティブ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Ready</source>
         <translation>準備完了</translation>
     </message>

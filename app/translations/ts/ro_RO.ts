@@ -8733,73 +8733,73 @@ Adaugă %4 set(uri) de date folosind valorile implicite ale șablonului?</transl
 <context>
     <name>DataModel::ProjectModel</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Lock Project</source>
         <translation>Blochează Proiectul</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="288"/>
         <source>Choose a password to lock the project:</source>
         <translation>Alegeți o parolă pentru a bloca proiectul:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Confirm the password:</source>
         <translation>Confirmați parola:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="300"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
         <source>Passwords do not match</source>
         <translation>Parolele nu se potrivesc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Cele două parole introduse nu se potrivesc. Proiectul nu a fost blocat.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
         <source>Unlock Project</source>
         <translation>Deblochează Proiectul</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
         <source>Enter the project password:</source>
         <translation>Introduceți parola proiectului:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="349"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
         <source>Incorrect password</source>
         <translation>Parolă incorectă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>Parola introdusă nu se potrivește cu cea stocată în fișierul proiectului.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
         <source>Save Quick Plot as Project</source>
         <translation>Salvează Graficul Rapid ca Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
         <source>Quick Plot Project</source>
         <translation>Proiect Grafic Rapid</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="520"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
         <source>New Project</source>
         <translation>Proiect Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1072"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
         <source>Edit Control Loop</source>
         <translation>Editează Bucla de Control</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8808,174 +8808,179 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați testat mai întâi în modul Sigur.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
         <source>Change MQTT Publisher</source>
         <translation>Modificare Publisher MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="678"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
         <source>Change InfluxDB Sink</source>
         <translation>Modificare Destinație Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
         <source>Change Alarm Sounds</source>
         <translation>Modifică Sunetele de Alarmă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
         <source>Change Project Title</source>
         <translation>Modificare Titlu Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1091"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
         <source>Edit Shared Library</source>
         <translation>Editează Biblioteca Partajată</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1108"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
         <source>Edit JavaScript Library</source>
         <translation>Editează Biblioteca Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1124"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
         <source>Change Point Count</source>
         <translation>Modificare Număr de Puncte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1142"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
         <source>Change Plot Time Range</source>
         <translation>Schimbă Intervalul de Timp Al Graficului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1164"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
         <source>Toggle Freeze</source>
         <translation>Comută Înghețare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1179"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Comută Transformări Conduse de Schimbare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Comutare Execuție Lua Rapidă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <source>Toggle Joystick Control on Connect</source>
+        <translation>Activează Controlul Joystick la Conectare</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Comutare Stocare Sesiune Compactă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1228"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Comutare Eșantioane Sesiune 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1260"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Activare Execuție Lua Rapidă?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1267"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Fast Lua Execution</source>
         <translation>Execuție Lua Rapidă</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
         <source>Change Frame Start Sequence</source>
         <translation>Schimbă Secvența de Start A Cadrului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1315"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
         <source>Change Frame End Sequence</source>
         <translation>Schimbă Secvența de Sfârșit A Cadrului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1334"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
         <source>Change Checksum</source>
         <translation>Schimbă Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1353"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
         <source>Change Frame Detection</source>
         <translation>Schimbă Detectare Cadru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1372"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
         <source>Change Decoder</source>
         <translation>Schimbă Decodor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1391"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Comută Delimitatori Hex</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>Project error</source>
         <translation>Eroare proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
         <source>Project title cannot be empty!</source>
         <translation>Titlul proiectului nu poate fi gol!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
         <source>You need to add at least one group!</source>
         <translation>Trebuie să adăugați cel puțin un grup!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>You need to add at least one dataset!</source>
         <translation>Trebuie să adăugați cel puțin un set de date!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="243"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="244"/>
         <source>Your project needs a title</source>
         <translation>Proiectul necesită un titlu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="245"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="246"/>
         <source>Add a group to get started</source>
         <translation>Adaugă un grup pentru a începe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="247"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="248"/>
         <source>Add a dataset to a group</source>
         <translation>Adaugă un set de date la un grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="262"/>
         <source>Open the Project view at the top of the tree and enter a name. You can rename the project at any time.</source>
         <translation>Deschide vizualizarea Proiect în partea de sus a arborelui și introdu un nume. Poți redenumi proiectul oricând.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="264"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="265"/>
         <source>Groups organize datasets into dashboard widgets. Use the Group button in the toolbar above to create one, then add datasets to it.</source>
         <translation>Grupurile organizează seturile de date în widget-uri de tablou de bord. Folosește butonul Grup din bara de instrumente de mai sus pentru a crea unul, apoi adaugă seturi de date la acesta.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="268"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="269"/>
         <source>Datasets are the values that appear on the dashboard. Select a group in the tree and use the Dataset button in the toolbar to add one.</source>
         <translation>Seturile de date sunt valorile care apar pe tabloul de bord. Selectați un grup în arbore și utilizați butonul Set de Date din bara de instrumente pentru a adăuga unul.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Fișiere Proiect Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="880"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
         <source>Untitled Project</source>
         <translation>Proiect Fără Titlu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="900"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
         <source>Device A</source>
         <translation>Dispozitiv A</translation>
     </message>
@@ -8985,12 +8990,12 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Redenumire Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="992"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
         <source>Cannot add to the current project</source>
         <translation>Nu se poate adăuga la proiectul curent</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="995"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
         <source>Import</source>
         <translation>Importă</translation>
     </message>
@@ -17945,52 +17950,62 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Acest joystick nu are o schemă standard, deci intrările sale sunt numerotate. O comandă legată aici funcționează cu acest joystick pe acest computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <source>Test Rumble</source>
+        <translation>Testează Vibrația</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
+        <translation>Vibrează acest joystick pentru o clipă. Nu se întâmplă nimic pe un joystick care nu are motor de vibrație.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
         <source>Left Trigger</source>
         <translation>Declanșator Stâng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
         <source>Right Trigger</source>
         <translation>Declanșator Drept</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
         <source>Left Stick</source>
         <translation>Stick Stâng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
         <source>Left Stick X</source>
         <translation>Stick Stâng X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
         <source>Left Stick Y</source>
         <translation>Stick Stâng Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
         <source>Right Stick</source>
         <translation>Stick Drept</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
         <source>Right Stick X</source>
         <translation>Stick Drept X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
         <source>Right Stick Y</source>
         <translation>Stick Drept Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
         <source>Axis %1</source>
         <translation>Axa %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
         <source>Hat %1</source>
         <translation>Pălărie %1</translation>
     </message>
@@ -17999,7 +18014,7 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
     <name>Joysticks</name>
     <message>
         <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="217"/>
         <source>Joysticks</source>
         <translation>Joystick-uri</translation>
     </message>
@@ -18044,67 +18059,67 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
         <translation>Porniți-l când sunteți gata să conduceți. Un stick care este deja împins nu face nimic până când se mișcă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="238"/>
         <source>No joystick is connected. Plug one in and it appears here.</source>
         <translation>Niciun joystick conectat. Conectați unul și va apărea aici.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="239"/>
         <source>Joystick input is not available on this computer.</source>
         <translation>Intrarea joystick nu este disponibilă pe acest computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="281"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>Opriți pentru a ignora complet acest joystick.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="321"/>
         <source>Live Input</source>
         <translation>Intrare Activ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="355"/>
         <source>Controls</source>
         <translation>Controale</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="378"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Acest proiect nu are încă cursoare, butoane de reglare, butoane sau comutatoare. Adaugă mai întâi un panou de ieșire în Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="434"/>
         <source>Move a stick or press a button…</source>
         <translation>Mișcă un stick sau apasă un buton…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Learn</source>
         <translation>Învață</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="471"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Leagă această comandă la următorul stick pe care îl mișți sau buton pe care îl apasă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="501"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Elimină legarea joystick-ului acestei comenzi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="515"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Zona moartă, inversare, modul de rată și Hold se setează pe pagina fiecărei comenzi din Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="536"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -23468,121 +23483,121 @@ Faceți clic pe Reîmprospătare pentru a actualiza lista.</translation>
         <translation>Acest proiect a fost salvat de o versiune mai veche a Serial Studio (format fișier %1, acum %2). Noile setări folosesc valorile implicite. Salvați proiectul pentru a păstra actualizarea.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="909"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1108"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="354"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>Proiect Fără Titlu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="916"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
         <source>Save Imported Project</source>
         <translation>Salvează Proiectul Importat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="333"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Fișiere Proiect Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="952"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
         <source>File open error</source>
         <translation>Eroare la deschiderea fișierului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1012"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>Deschide mai întâi un proiect cu cel puțin un grup sau alege Creează Proiect.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1021"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>Adăugarea unei surse într-un proiect deschis îl transformă într-un proiect cu surse multiple, ceea ce această versiune nu suportă.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1042"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
         <source>The import produced no groups.</source>
         <translation>Importul nu a generat niciun grup.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1055"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
         <source>Add Import to Project</source>
         <translation>Adaugă Import în Proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
         <source>Device A</source>
         <translation>Dispozitiv A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>Proiectele cu surse multiple necesită licență Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>Acest proiect conține dispozitive multiple. Doar primul dispozitiv a fost încărcat. O licență Serial Studio Pro este necesară pentru a utiliza proiecte cu surse multiple.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1359"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
         <source>Workspace IDs remapped on load</source>
         <translation>ID-urile spațiului de lucru remapate la încărcare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1 ID-uri personalizate de spațiu de lucru s-au suprapus cu noua zonă automată rezervată și au fost mutate în zona utilizatorului. Salvează proiectul pentru a face remaparea permanentă.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="290"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="293"/>
         <source>Do you want to save your changes?</source>
         <translation>Doriți să salvați modificările?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="291"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="294"/>
         <source>You have unsaved modifications in this project!</source>
         <translation>Aveți modificări nesalvate în acest proiect!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="331"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="334"/>
         <source>Save Serial Studio Project</source>
         <translation>Salvează Proiect Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="424"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="427"/>
         <source>File save error</source>
         <translation>Eroare la salvarea fișierului</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="723"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="726"/>
         <source>Project file removed from disk</source>
         <translation>Fișier proiect eliminat de pe disc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="724"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="727"/>
         <source>%1 was deleted or renamed by another program. Save the project to recreate it.</source>
         <translation>%1 a fost șters sau redenumit de alt program. Salvează proiectul pentru a-l recrea.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="758"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="761"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="783"/>
         <source>Project file changed on disk</source>
         <translation>Fișier proiect modificat pe disc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="759"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="762"/>
         <source>%1 was changed by another program. Serial Studio kept the version it has open; reopen the file to load the other program's changes.</source>
         <translation>%1 a fost modificat de alt program. Serial Studio a păstrat versiunea pe care o are deschisă; redeschideți fișierul pentru a încărca modificările din celălalt program.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="821"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="824"/>
         <source>%1 can no longer be read and may be damaged. Serial Studio kept the version it has open. Save the project to write it back to disk.</source>
         <translation>%1 nu mai poate fi citit și poate fi deteriorat. Serial Studio a păstrat versiunea pe care o are deschisă. Salvați proiectul pentru a-l rescrie pe disc.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="777"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
         <source>The project file was modified by another program.
 
 Reload it and discard your unsaved changes?</source>
@@ -23591,7 +23606,7 @@ Reload it and discard your unsaved changes?</source>
 Îl reîncarci și renunți la modificările nesalvate?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="779"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="782"/>
         <source>The project file was modified by another program.
 
 Reload it?</source>
@@ -23600,7 +23615,7 @@ Reload it?</source>
 Îl reîncarci?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="820"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="823"/>
         <source>Project file could not be reloaded</source>
         <translation>Fișierul proiect nu a putut fi reîncărcat</translation>
     </message>
@@ -24516,32 +24531,32 @@ Reload it?</source>
         <translation>Execuție Lua Rapidă:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
         <source>Alarm Sequence:</source>
         <translation>Secvență Alarmă:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
         <source>App preference</source>
         <translation>Preferință aplicație</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="429"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
         <source>Device</source>
         <translation>Dispozitiv</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
         <source>Devices</source>
         <translation>Dispozitive</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
         <source>Channel Sounds:</source>
         <translation>Sunete Canal:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
         <source>Edit...</source>
         <translation>Editează...</translation>
     </message>
@@ -24557,121 +24572,131 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
+        <source>Joystick Control on Connect:</source>
+        <translation>Controlul Joystick la Conectare:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
+        <translation>Activează Controlul Joystick de fiecare dată când acest proiect se conectează, pentru ca tu să nu trebuie să o faci. Prima dată, și ori de câte ori este conectat un joystick diferit, îl activezi o dată singur. Dezactivat implicit.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
         <source>Compact Session Storage:</source>
         <translation>Stocarea Compactă A Sesiunilor:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>Stochează o valoare care se repetă o dată pe bloc de eșantioane în Istoric. Înregistrări mult mai mici pentru proiecte cu multe seturi de date lente. Se aplică următoarei sesiuni. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="293"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
         <source>32-Bit Session Samples:</source>
         <translation>Eșantioane Sesiune 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>Stochează audio și alte eșantioane dense ca numere 32-bit în Istoric, reducând dimensiunea lor la jumătate. Păstrează aproximativ șapte cifre semnificative. Se aplică următoarei sesiuni. Dezactivat implicit.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>A-4 - Resetare automată, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>A - Resetare automată, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>M-4 - Resetare manuală, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>M - Resetare manuală, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>R-4 - Ringback, fără blocare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="332"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>R - Ringback, blocare până la confirmare</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>Ce face o alarmă după ce se șterge. Resetarea automată o termină de la sine, resetarea manuală așteaptă ca cineva să o reseteze, iar ringback emite un ton scurt când se șterge. Blocarea o ține afișată până când este confirmată.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="435"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
         <source>Group</source>
         <translation>Grup</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="436"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
         <source>Groups</source>
         <translation>Grupuri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="441"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
         <source>Dataset</source>
         <translation>Set de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
         <source>Datasets</source>
         <translation>Seturi de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
         <source>Action</source>
         <translation>Acțiune</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="448"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
         <source>Actions</source>
         <translation>Acțiuni</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="536"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>Trageți un bloc din paletă pe diagramă, sau faceți clic dreapta pentru a adăuga unul. Faceți clic pe un bloc pentru a-l edita; dublu-clic deschide pagina acestuia.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="563"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
         <source>Palette</source>
         <translation>Paletă</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="564"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
         <source>Show or hide the block palette</source>
         <translation>Afișați sau ascundeți paleta de blocuri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="565"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
         <source>Links</source>
         <translation>Legături</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>Afișează sau ascunde legăturile tabelului și ale setului de date calculat</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Inspector</source>
         <translation>Inspector</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>Afișează sau ascunde setările blocului selectat</translation>
     </message>
@@ -30106,153 +30131,243 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="78"/>
         <source>Joystick</source>
         <translation>Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="81"/>
         <source>Xbox controller</source>
         <translation>Controler Xbox</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="84"/>
         <source>PlayStation controller</source>
         <translation>Controler PlayStation</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="88"/>
         <source>Nintendo controller</source>
         <translation>Controler Nintendo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="90"/>
         <source>Gamepad</source>
         <translation>Gamepad</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="111"/>
         <source>up</source>
         <translation>sus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="113"/>
         <source>right</source>
         <translation>dreapta</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="115"/>
         <source>down</source>
         <translation>jos</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="117"/>
         <source>left</source>
         <translation>stânga</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
         <source>Not bound</source>
         <translation>Nu este asociat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="136"/>
         <source>axis %1</source>
         <translation>axa %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="138"/>
         <source>button %1</source>
         <translation>buton %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="140"/>
         <source>hat %1 %2</source>
         <translation>pălărie %1 %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="143"/>
         <source>%1 (rate)</source>
         <translation>%1 (rată)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="145"/>
         <source>Joystick %1, %2</source>
         <translation>Joystick %1, %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="357"/>
         <source>Button %1</source>
         <translation>Buton %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="499"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="656"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="675"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1161"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1214"/>
         <source>Joysticks</source>
         <translation>Joystick-uri</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="500"/>
         <source>Joystick control stays off</source>
         <translation>Controlul joystick-ului rămâne dezactivat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="501"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Conectați-vă la un dispozitiv mai întâi, apoi activați controlul joystick-ului.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="657"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="695"/>
+        <source>Joystick Control is off</source>
+        <translation>Controlul Joystick-ului este dezactivat</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="658"/>
+        <source>The device reconnected by itself. Turn Joystick Control back on when you are ready.</source>
+        <translation>Dispozitivul s-a reconectat singur. Activează Controlul Joystick înapoi când ești gata.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="676"/>
+        <source>Joystick Control is on</source>
+        <translation>Controlul Joystick-ului este activat</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="678"/>
+        <source>The device reconnected and the controls were put back to rest. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>Dispozitivul s-a reconectat și comenzile au fost readuse în poziția de repaus. Apasă Ctrl+Shift+J pentru a-l dezactiva.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <source>This project turns it on when it connects. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>Acest proiect îl activează când se conectează. Apasă Ctrl+Shift+J pentru a-l dezactiva.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="693"/>
+        <source>Check the joystick in the Joysticks window, then turn on Joystick Control there. From then on it turns on by itself.</source>
+        <translation>Verifică joystick-ul în fereastra Joystick-uri, apoi activează Controlul Joystick acolo. De atunci se activează automat.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="696"/>
+        <source>This project turns Joystick Control on when it connects. You have not used %1 with it on this computer yet.</source>
+        <translation>Acest proiect activează Controlul Joystick la conectare. Nu ai folosit %1 cu acesta pe acest computer încă.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="700"/>
+        <source>Joystick %1 is a different joystick</source>
+        <translation>Joystick %1 este un joystick diferit</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="701"/>
+        <source>This project last used %1 as Joystick %2. Now %3 has that number, so Joystick Control stays off.</source>
+        <translation>Acest proiect a folosit ultima dată %1 ca Joystick %2. Acum %3 are acel număr, deci Controlul Joystick rămâne oprit.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="705"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1215"/>
+        <source>Joystick Control was turned off</source>
+        <translation>Controlul Joystick a fost oprit</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="706"/>
+        <source>%1 was plugged in as Joystick %2. It is not the joystick you last used with this project, so the controls were put back to rest.</source>
+        <translation>%1 a fost conectat ca Joystick %2. Nu este joystick-ul pe care l-ai folosit ultima dată cu acest proiect, deci comenzile au fost readuse la repaus.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="723"/>
+        <source>Open Joysticks</source>
+        <translation>Deschide Joystick-uri</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="724"/>
+        <source>Keep Off</source>
+        <translation>Ține Oprit</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="783"/>
+        <source>This project turns control on when it connects.</source>
+        <translation>Acest proiect activează controlul la conectare.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="785"/>
+        <source>This project turns control on when it connects. Turn it on once yourself to allow that with this joystick.</source>
+        <translation>Acest proiect activează controlul la conectare. Activează-l o dată singur pentru a permite asta cu acest joystick.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="788"/>
+        <source>This project turns control on when it connects, once a joystick it uses is plugged in.</source>
+        <translation>Acest proiect activează controlul când se conectează, o dată ce un joystick pe care îl utilizează este conectat.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="941"/>
         <source>Unbind Joystick</source>
         <translation>Deconectați Joystick-ul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="998"/>
         <source>Bind Joystick</source>
         <translation>Conectați Joystick-ul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1162"/>
         <source>Joystick %1 disconnected</source>
         <translation>Joystick %1 deconectat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1163"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 nu mai este conectat.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1164"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 nu mai este conectat. Trimis în repaus: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1216"/>
+        <source>%1 is not the joystick you last used with this project.</source>
+        <translation>%1 nu este joystick-ul pe care l-ați folosit ultima dată cu acest proiect.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1347"/>
         <source>No joystick in slot %1</source>
         <translation>Niciun joystick în slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1351"/>
         <source>Needs a standard gamepad</source>
         <translation>Necesită o gamepad standard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1352"/>
         <source>Made for another joystick</source>
         <translation>Creat pentru alt joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1355"/>
         <source>Not on the dashboard</source>
         <translation>Nu este pe Tabloul de Bord</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Active</source>
         <translation>Activ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Ready</source>
         <translation>Gata</translation>
     </message>

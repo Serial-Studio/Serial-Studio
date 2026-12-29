@@ -8733,73 +8733,73 @@ Add %4 dataset(s) using the template's defaults?</source>
 <context>
     <name>DataModel::ProjectModel</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Lock Project</source>
         <translation>Bloquear Proyecto</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="288"/>
         <source>Choose a password to lock the project:</source>
         <translation>Elegir una contraseña para bloquear el proyecto:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Confirm the password:</source>
         <translation>Confirmar la contraseña:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="300"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
         <source>Passwords do not match</source>
         <translation>Las contraseñas no coinciden</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Las dos contraseñas ingresadas no coinciden. El proyecto no fue bloqueado.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
         <source>Unlock Project</source>
         <translation>Desbloquear Proyecto</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
         <source>Enter the project password:</source>
         <translation>Ingresar la contraseña del proyecto:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="349"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
         <source>Incorrect password</source>
         <translation>Contraseña incorrecta</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>La contraseña ingresada no coincide con la almacenada en el archivo del proyecto.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
         <source>Save Quick Plot as Project</source>
         <translation>Guardar Gráfica Rápida como Proyecto</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
         <source>Quick Plot Project</source>
         <translation>Proyecto de Gráfica Rápida</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="520"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
         <source>New Project</source>
         <translation>Proyecto Nuevo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1072"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
         <source>Edit Control Loop</source>
         <translation>Editar Bucle de Control</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8808,174 +8808,179 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Actívalo solo para scripts en los que confíes y que hayas probado primero en modo seguro.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
         <source>Change MQTT Publisher</source>
         <translation>Cambiar Publicador MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="678"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
         <source>Change InfluxDB Sink</source>
         <translation>Cambiar Destino Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
         <source>Change Alarm Sounds</source>
         <translation>Cambiar Sonidos de Alarma</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
         <source>Change Project Title</source>
         <translation>Cambiar Título del Proyecto</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1091"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
         <source>Edit Shared Library</source>
         <translation>Editar Biblioteca Compartida</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1108"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
         <source>Edit JavaScript Library</source>
         <translation>Editar Biblioteca Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1124"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
         <source>Change Point Count</source>
         <translation>Cambiar Cantidad de Puntos</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1142"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
         <source>Change Plot Time Range</source>
         <translation>Cambiar Rango de Tiempo del Gráfico</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1164"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
         <source>Toggle Freeze</source>
         <translation>Alternar Congelación</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1179"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Alternar Transformaciones Dirigidas por Cambios</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Alternar Ejecución Rápida de Lua</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <source>Toggle Joystick Control on Connect</source>
+        <translation>Activar Control por Joystick al Conectar</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Alternar Almacenamiento Compacto de Sesiones</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1228"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Alternar Muestras de Sesión de 32 Bits</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1260"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>¿Habilitar Ejecución Rápida de Lua?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1267"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Fast Lua Execution</source>
         <translation>Ejecución Rápida de Lua</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
         <source>Change Frame Start Sequence</source>
         <translation>Cambiar Secuencia de Inicio de Trama</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1315"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
         <source>Change Frame End Sequence</source>
         <translation>Cambiar Secuencia de Fin de Trama</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1334"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
         <source>Change Checksum</source>
         <translation>Cambiar Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1353"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
         <source>Change Frame Detection</source>
         <translation>Cambiar Detección de Tramas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1372"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
         <source>Change Decoder</source>
         <translation>Cambiar Decodificador</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1391"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Alternar Delimitadores Hex</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>Project error</source>
         <translation>Error de proyecto</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
         <source>Project title cannot be empty!</source>
         <translation>El título del proyecto no puede estar vacío.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
         <source>You need to add at least one group!</source>
         <translation>Se necesita agregar al menos un grupo.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>You need to add at least one dataset!</source>
         <translation>Se necesita agregar al menos un conjunto de datos.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="243"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="244"/>
         <source>Your project needs a title</source>
         <translation>El proyecto necesita un título</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="245"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="246"/>
         <source>Add a group to get started</source>
         <translation>Agregar un grupo para comenzar</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="247"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="248"/>
         <source>Add a dataset to a group</source>
         <translation>Agregar un conjunto de datos a un grupo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="262"/>
         <source>Open the Project view at the top of the tree and enter a name. You can rename the project at any time.</source>
         <translation>Abrir la vista Proyecto en la parte superior del árbol e ingresar un nombre. Se puede renombrar el proyecto en cualquier momento.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="264"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="265"/>
         <source>Groups organize datasets into dashboard widgets. Use the Group button in the toolbar above to create one, then add datasets to it.</source>
         <translation>Los grupos organizan conjuntos de datos en widgets del tablero. Usar el botón Grupo en la barra de herramientas superior para crear uno, luego agregar conjuntos de datos.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="268"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="269"/>
         <source>Datasets are the values that appear on the dashboard. Select a group in the tree and use the Dataset button in the toolbar to add one.</source>
         <translation>Los conjuntos de datos son los valores que aparecen en el tablero. Selecciona un grupo en el árbol y usa el botón Conjunto de Datos en la barra de herramientas para agregar uno.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Archivos de Proyecto de Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="880"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
         <source>Untitled Project</source>
         <translation>Proyecto sin Título</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="900"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
         <source>Device A</source>
         <translation>Dispositivo A</translation>
     </message>
@@ -8985,12 +8990,12 @@ Actívalo solo para scripts en los que confíes y que hayas probado primero en m
         <translation>Renombrar Grupo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="992"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
         <source>Cannot add to the current project</source>
         <translation>No se puede agregar al proyecto actual</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="995"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
         <source>Import</source>
         <translation>Importar</translation>
     </message>
@@ -17944,52 +17949,62 @@ Otro controlador o aplicación puede tenerla abierta. En Linux, intente descarga
         <translation>Este joystick no tiene un diseño estándar, por lo que sus entradas están numeradas. Un control vinculado aquí funciona con este joystick en esta computadora.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <source>Test Rumble</source>
+        <translation>Probar Vibración</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
+        <translation>Hace vibrar este joystick por un momento. No ocurre nada en un joystick que no tiene motor de vibración.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
         <source>Left Trigger</source>
         <translation>Gatillo Izquierdo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
         <source>Right Trigger</source>
         <translation>Gatillo Derecho</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
         <source>Left Stick</source>
         <translation>Palanca Izquierda</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
         <source>Left Stick X</source>
         <translation>Palanca Izquierda X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
         <source>Left Stick Y</source>
         <translation>Palanca Izquierda Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
         <source>Right Stick</source>
         <translation>Palanca Derecha</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
         <source>Right Stick X</source>
         <translation>Palanca Derecha X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
         <source>Right Stick Y</source>
         <translation>Palanca Derecha Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
         <source>Axis %1</source>
         <translation>Eje %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
         <source>Hat %1</source>
         <translation>Sombrero %1</translation>
     </message>
@@ -17998,7 +18013,7 @@ Otro controlador o aplicación puede tenerla abierta. En Linux, intente descarga
     <name>Joysticks</name>
     <message>
         <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="217"/>
         <source>Joysticks</source>
         <translation>Joysticks</translation>
     </message>
@@ -18043,67 +18058,67 @@ Otro controlador o aplicación puede tenerla abierta. En Linux, intente descarga
         <translation>Actívalo cuando estés listo para conducir. Un stick que ya está presionado no hace nada hasta que se mueva.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="238"/>
         <source>No joystick is connected. Plug one in and it appears here.</source>
         <translation>Ningún joystick está conectado. Conecta uno y aparecerá aquí.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="239"/>
         <source>Joystick input is not available on this computer.</source>
         <translation>La entrada de joystick no está disponible en esta computadora.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="281"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>Desactiva para ignorar este joystick completamente.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="321"/>
         <source>Live Input</source>
         <translation>Entrada en Vivo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="355"/>
         <source>Controls</source>
         <translation>Controles</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="378"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Este proyecto aún no tiene controles deslizantes, perillas, botones o interruptores. Primero agrega un panel de salida en el Editor de Proyectos.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="434"/>
         <source>Move a stick or press a button…</source>
         <translation>Mueve una palanca o presiona un botón…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Learn</source>
         <translation>Aprender</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="471"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Vincula este control a la próxima palanca que muevas o botón que presiones.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="501"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Elimina el vinculación de joystick de este control.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="515"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>La zona muerta, inversión, modo de velocidad y Mantener se configuran en la página de cada control en el Editor de Proyectos.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="536"/>
         <source>Close</source>
         <translation>Cerrar</translation>
     </message>
@@ -23467,121 +23482,121 @@ Haz clic en Actualizar para actualizar la lista.</translation>
         <translation>Este proyecto fue guardado por una versión anterior de Serial Studio (formato de archivo %1, ahora %2). Los ajustes nuevos usan sus valores predeterminados. Guarda el proyecto para mantener la actualización.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="909"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1108"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="354"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>Proyecto sin Título</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="916"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
         <source>Save Imported Project</source>
         <translation>Guardar Proyecto Importado</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="333"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Archivos de Proyecto de Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="952"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
         <source>File open error</source>
         <translation>Error al abrir archivo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1012"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>Primero abre un proyecto con al menos un grupo, o elige Crear Proyecto en su lugar.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1021"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>Agregar una fuente a un proyecto abierto lo convierte en un proyecto de múltiples fuentes, lo cual esta compilación no soporta.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1042"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
         <source>The import produced no groups.</source>
         <translation>La importación no produjo grupos.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1055"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
         <source>Add Import to Project</source>
         <translation>Agregar Importación al Proyecto</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
         <source>Device A</source>
         <translation>Dispositivo A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>Los proyectos multi-fuente requieren licencia Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>Este proyecto contiene múltiples dispositivos. Solo se ha cargado el primer dispositivo. Se requiere una licencia Serial Studio Pro para usar proyectos multi-dispositivo.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1359"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
         <source>Workspace IDs remapped on load</source>
         <translation>IDs de espacios de trabajo remapeados al cargar</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1 ID(s) de espacio de trabajo personalizado se superpusieron con el nuevo rango automático reservado y se movieron al rango de usuario. Guarda el proyecto para hacer permanente el reasignado.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="290"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="293"/>
         <source>Do you want to save your changes?</source>
         <translation>¿Guardar cambios?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="291"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="294"/>
         <source>You have unsaved modifications in this project!</source>
         <translation>¡Tienes modificaciones sin guardar en este proyecto!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="331"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="334"/>
         <source>Save Serial Studio Project</source>
         <translation>Guardar Proyecto de Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="424"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="427"/>
         <source>File save error</source>
         <translation>Error al guardar archivo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="723"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="726"/>
         <source>Project file removed from disk</source>
         <translation>Archivo de proyecto eliminado del disco</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="724"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="727"/>
         <source>%1 was deleted or renamed by another program. Save the project to recreate it.</source>
         <translation>%1 fue eliminado o renombrado por otro programa. Guarda el proyecto para recrearlo.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="758"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="761"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="783"/>
         <source>Project file changed on disk</source>
         <translation>Archivo de proyecto modificado en el disco</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="759"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="762"/>
         <source>%1 was changed by another program. Serial Studio kept the version it has open; reopen the file to load the other program's changes.</source>
         <translation>%1 fue modificado por otro programa. Serial Studio conservó la versión que tiene abierta; vuelve a abrir el archivo para cargar los cambios del otro programa.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="821"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="824"/>
         <source>%1 can no longer be read and may be damaged. Serial Studio kept the version it has open. Save the project to write it back to disk.</source>
         <translation>%1 ya no se puede leer y puede estar dañado. Serial Studio conservó la versión que tiene abierta. Guarda el proyecto para escribirlo de nuevo en el disco.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="777"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
         <source>The project file was modified by another program.
 
 Reload it and discard your unsaved changes?</source>
@@ -23590,7 +23605,7 @@ Reload it and discard your unsaved changes?</source>
 ¿Recargarlo y descartar los cambios no guardados?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="779"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="782"/>
         <source>The project file was modified by another program.
 
 Reload it?</source>
@@ -23599,7 +23614,7 @@ Reload it?</source>
 ¿Recargarlo?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="820"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="823"/>
         <source>Project file could not be reloaded</source>
         <translation>No se pudo recargar el archivo de proyecto</translation>
     </message>
@@ -24515,32 +24530,32 @@ Reload it?</source>
         <translation>Ejecución Rápida de Lua:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
         <source>Alarm Sequence:</source>
         <translation>Secuencia de Alarma:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
         <source>App preference</source>
         <translation>Preferencia de aplicación</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="429"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
         <source>Device</source>
         <translation>Dispositivo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
         <source>Devices</source>
         <translation>Dispositivos</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
         <source>Channel Sounds:</source>
         <translation>Sonidos de Canal:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
         <source>Edit...</source>
         <translation>Editar…</translation>
     </message>
@@ -24556,121 +24571,131 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
+        <source>Joystick Control on Connect:</source>
+        <translation>Control por Joystick al Conectar:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
+        <translation>Activa Control por Joystick cada vez que este proyecto se conecta, para que no tengas que hacerlo. La primera vez, y siempre que se conecte un joystick diferente, lo activas una vez tú mismo. Desactivado por defecto.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
         <source>Compact Session Storage:</source>
         <translation>Almacenamiento Compacto de Sesiones:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>Almacena un valor que se repite una vez por bloque de muestras en el Historiador. Grabaciones mucho más pequeñas para proyectos con muchos conjuntos de datos lentos. Se aplica a la próxima sesión. Desactivado de forma predeterminada.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="293"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
         <source>32-Bit Session Samples:</source>
         <translation>Muestras de Sesión de 32 Bits</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>Almacena audio y otras muestras densas como números de 32 bits en el Historiador, reduciendo su tamaño a la mitad. Mantiene aproximadamente siete dígitos significativos. Se aplica a la siguiente sesión. Desactivado de forma predeterminada.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>Restablecimiento automático, sin bloqueo (A-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>Restablecimiento automático, bloqueado hasta reconocimiento (A)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>Restablecimiento manual, sin bloqueo (M-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>Restablecimiento manual, bloqueado hasta reconocimiento (M)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>Ringback, sin bloqueo (R-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="332"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>Ringback, bloqueado hasta reconocimiento (R)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>Qué hace una alarma después de que se borra. El reinicio automático la termina por sí solo, el reinicio manual espera a que alguien la reinicie, y la devolución de llamada emite un tono breve cuando se borra. El bloqueo la mantiene visible hasta que se reconozca.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="435"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
         <source>Group</source>
         <translation>Grupo</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="436"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
         <source>Groups</source>
         <translation>Grupos</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="441"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
         <source>Dataset</source>
         <translation>Conjunto de Datos</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
         <source>Datasets</source>
         <translation>Conjuntos de Datos</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
         <source>Action</source>
         <translation>Acción</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="448"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
         <source>Actions</source>
         <translation>Acciones</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="536"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>Arrastra un bloque desde la paleta al diagrama, o haz clic derecho para agregar uno. Haz clic en un bloque para editarlo; doble clic abre su página.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="563"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
         <source>Palette</source>
         <translation>Paleta</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="564"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
         <source>Show or hide the block palette</source>
         <translation>Mostrar u ocultar la paleta de bloques</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="565"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
         <source>Links</source>
         <translation>Enlaces</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>Mostrar u ocultar enlaces de tabla y Conjunto de Datos Calculado</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Inspector</source>
         <translation>Inspector</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>Mostrar u ocultar la configuración del bloque seleccionado</translation>
     </message>
@@ -30101,153 +30126,243 @@ Agrega direcciones absolutas arriba para consultar el controlador.</translation>
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="78"/>
         <source>Joystick</source>
         <translation>Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="81"/>
         <source>Xbox controller</source>
         <translation>Controlador Xbox</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="84"/>
         <source>PlayStation controller</source>
         <translation>Controlador PlayStation</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="88"/>
         <source>Nintendo controller</source>
         <translation>Controlador Nintendo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="90"/>
         <source>Gamepad</source>
         <translation>Gamepad</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="111"/>
         <source>up</source>
         <translation>arriba</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="113"/>
         <source>right</source>
         <translation>derecha</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="115"/>
         <source>down</source>
         <translation>abajo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="117"/>
         <source>left</source>
         <translation>izquierda</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
         <source>Not bound</source>
         <translation>No vinculado</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="136"/>
         <source>axis %1</source>
         <translation>eje %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="138"/>
         <source>button %1</source>
         <translation>botón %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="140"/>
         <source>hat %1 %2</source>
         <translation>sombrero %1 %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="143"/>
         <source>%1 (rate)</source>
         <translation>%1 (velocidad)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="145"/>
         <source>Joystick %1, %2</source>
         <translation>Joystick %1, %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="357"/>
         <source>Button %1</source>
         <translation>Botón %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="499"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="656"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="675"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1161"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1214"/>
         <source>Joysticks</source>
         <translation>Joysticks</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="500"/>
         <source>Joystick control stays off</source>
         <translation>El control de joystick está desactivado</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="501"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Conecta a un dispositivo primero, luego activa el control de joystick.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="657"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="695"/>
+        <source>Joystick Control is off</source>
+        <translation>El control de joystick está desactivado</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="658"/>
+        <source>The device reconnected by itself. Turn Joystick Control back on when you are ready.</source>
+        <translation>El dispositivo se reconectó automáticamente. Activa Control por Joystick de nuevo cuando estés listo.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="676"/>
+        <source>Joystick Control is on</source>
+        <translation>El control de joystick está activado</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="678"/>
+        <source>The device reconnected and the controls were put back to rest. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>El dispositivo se reconectó y los controles se pusieron en reposo. Presiona Ctrl+Mayús+J para desactivarlo.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <source>This project turns it on when it connects. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>Este proyecto lo activa al conectarse. Presiona Ctrl+Mayús+J para desactivarlo.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="693"/>
+        <source>Check the joystick in the Joysticks window, then turn on Joystick Control there. From then on it turns on by itself.</source>
+        <translation>Verificar el joystick en la ventana de Joysticks, luego activar Control de Joystick ahí. A partir de entonces se activa automáticamente.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="696"/>
+        <source>This project turns Joystick Control on when it connects. You have not used %1 with it on this computer yet.</source>
+        <translation>Este proyecto activa Control de Joystick al conectarse. No ha usado %1 con esta función activada en esta computadora aún.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="700"/>
+        <source>Joystick %1 is a different joystick</source>
+        <translation>Joystick %1 es un joystick diferente</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="701"/>
+        <source>This project last used %1 as Joystick %2. Now %3 has that number, so Joystick Control stays off.</source>
+        <translation>Este proyecto usó %1 como Joystick %2 la última vez. Ahora %3 tiene ese número, así que Control de Joystick permanece apagado.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="705"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1215"/>
+        <source>Joystick Control was turned off</source>
+        <translation>Control de Joystick fue desactivado</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="706"/>
+        <source>%1 was plugged in as Joystick %2. It is not the joystick you last used with this project, so the controls were put back to rest.</source>
+        <translation>%1 se conectó como Joystick %2. No es el joystick que usó por última vez con este proyecto, así que los controles se restablecieron.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="723"/>
+        <source>Open Joysticks</source>
+        <translation>Abrir Joysticks</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="724"/>
+        <source>Keep Off</source>
+        <translation>Mantener Apagado</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="783"/>
+        <source>This project turns control on when it connects.</source>
+        <translation>Este proyecto activa el control al conectarse.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="785"/>
+        <source>This project turns control on when it connects. Turn it on once yourself to allow that with this joystick.</source>
+        <translation>Este proyecto activa el control al conectarse. Actívelo una vez usted mismo para permitir eso con este joystick.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="788"/>
+        <source>This project turns control on when it connects, once a joystick it uses is plugged in.</source>
+        <translation>Este proyecto activa el control cuando se conecta, una vez que se conecta un joystick que utiliza.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="941"/>
         <source>Unbind Joystick</source>
         <translation>Desvinculador de Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="998"/>
         <source>Bind Joystick</source>
         <translation>Vincular Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1162"/>
         <source>Joystick %1 disconnected</source>
         <translation>Joystick %1 desconectado</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1163"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 ya no está conectado.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1164"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 ya no está conectado. Enviado a reposo: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1216"/>
+        <source>%1 is not the joystick you last used with this project.</source>
+        <translation>%1 no es el joystick que utilizaste por última vez con este proyecto.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1347"/>
         <source>No joystick in slot %1</source>
         <translation>Sin joystick en el slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1351"/>
         <source>Needs a standard gamepad</source>
         <translation>Requiere un gamepad estándar</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1352"/>
         <source>Made for another joystick</source>
         <translation>Diseñado para otro joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1355"/>
         <source>Not on the dashboard</source>
         <translation>No está en el tablero</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Active</source>
         <translation>Activo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Ready</source>
         <translation>Listo</translation>
     </message>

@@ -8733,140 +8733,145 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
 <context>
     <name>DataModel::ProjectModel</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>Project error</source>
         <translation>Lỗi dự án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="180"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="181"/>
         <source>Project title cannot be empty!</source>
         <translation>Tiêu đề dự án không được để trống!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="189"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="190"/>
         <source>You need to add at least one group!</source>
         <translation>Bạn cần thêm ít nhất một nhóm!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="203"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="204"/>
         <source>You need to add at least one dataset!</source>
         <translation>Bạn cần thêm ít nhất một tập dữ liệu!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="243"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="244"/>
         <source>Your project needs a title</source>
         <translation>Dự án của bạn cần có tiêu đề</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="245"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="246"/>
         <source>Add a group to get started</source>
         <translation>Thêm một nhóm để bắt đầu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="247"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="248"/>
         <source>Add a dataset to a group</source>
         <translation>Thêm tập dữ liệu vào nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="262"/>
         <source>Open the Project view at the top of the tree and enter a name. You can rename the project at any time.</source>
         <translation>Mở chế độ xem Dự án ở đầu cây và nhập tên. Bạn có thể đổi tên dự án bất cứ lúc nào.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="264"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="265"/>
         <source>Groups organize datasets into dashboard widgets. Use the Group button in the toolbar above to create one, then add datasets to it.</source>
         <translation>Nhóm tổ chức các tập dữ liệu thành widget bảng điều khiển. Sử dụng nút Nhóm trên thanh công cụ để tạo nhóm, sau đó thêm tập dữ liệu vào đó.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="268"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="269"/>
         <source>Datasets are the values that appear on the dashboard. Select a group in the tree and use the Dataset button in the toolbar to add one.</source>
         <translation>Tập dữ liệu là các giá trị xuất hiện trên bảng điều khiển. Chọn một nhóm trong cây và sử dụng nút Tập dữ liệu trên thanh công cụ để thêm.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Lock Project</source>
         <translation>Khóa Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="288"/>
         <source>Choose a password to lock the project:</source>
         <translation>Chọn mật khẩu để khóa dự án:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
         <source>Confirm the password:</source>
         <translation>Xác nhận mật khẩu:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="300"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
         <source>Passwords do not match</source>
         <translation>Mật khẩu không khớp</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Hai mật khẩu bạn nhập không khớp. Dự án chưa được khóa.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="338"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
         <source>Unlock Project</source>
         <translation>Mở Khóa Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
         <source>Enter the project password:</source>
         <translation>Nhập mật khẩu dự án:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="349"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
         <source>Incorrect password</source>
         <translation>Mật khẩu không đúng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>Mật khẩu bạn nhập không khớp với mật khẩu được lưu trong tệp dự án.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
         <source>Save Quick Plot as Project</source>
         <translation>Lưu Biểu Đồ Nhanh dưới Dạng Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
         <source>Quick Plot Project</source>
         <translation>Dự Án Biểu Đồ Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="520"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
         <source>New Project</source>
         <translation>Dự Án Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="694"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
         <source>Change Alarm Sounds</source>
         <translation>Thay Đổi Âm Thanh Cảnh Báo</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1072"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
         <source>Edit Control Loop</source>
         <translation>Chỉnh Sửa Vòng Lặp Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1212"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <source>Toggle Joystick Control on Connect</source>
+        <translation>Bật Điều Khiển Joystick khi Kết Nối</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Bật/tắt Lưu Trữ Phiên Gọn Nhẹ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1228"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Bật/tắt Mẫu Phiên 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1261"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8875,107 +8880,107 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong Chế độ An toàn trước tiên.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
         <source>Change MQTT Publisher</source>
         <translation>Thay Đổi MQTT Publisher</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="678"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
         <source>Change InfluxDB Sink</source>
         <translation>Thay Đổi Đích Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
         <source>Change Project Title</source>
         <translation>Thay Đổi Tiêu Đề Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1091"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
         <source>Edit Shared Library</source>
         <translation>Chỉnh Sửa Thư Viện Dùng Chung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1108"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
         <source>Edit JavaScript Library</source>
         <translation>Chỉnh Sửa Thư Viện Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1124"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
         <source>Change Point Count</source>
         <translation>Thay Đổi Số Lượng Điểm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1142"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
         <source>Change Plot Time Range</source>
         <translation>Thay Đổi Phạm Vi Thời Gian Biểu Đồ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1164"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
         <source>Toggle Freeze</source>
         <translation>Bật/tắt Đóng Băng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1179"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Bật/tắt Biến Đổi theo Thay Đổi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Bật/tắt Thực Thi Lua Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1260"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Bật Thực Thi Lua Nhanh?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1267"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Fast Lua Execution</source>
         <translation>Thực Thi Lua Nhanh</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
         <source>Change Frame Start Sequence</source>
         <translation>Thay Đổi Chuỗi Bắt Đầu Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1315"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
         <source>Change Frame End Sequence</source>
         <translation>Thay Đổi Chuỗi Kết Thúc Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1334"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
         <source>Change Checksum</source>
         <translation>Thay Đổi Checksum</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1353"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
         <source>Change Frame Detection</source>
         <translation>Thay Đổi Phát Hiện Khung</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1372"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
         <source>Change Decoder</source>
         <translation>Thay Đổi Bộ Giải Mã</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1391"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Bật/tắt Dấu Phân Cách Hex</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Tệp Dự Án Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="880"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
         <source>Untitled Project</source>
         <translation>Dự Án Chưa Đặt Tên</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="900"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
         <source>Device A</source>
         <translation>Thiết Bị A</translation>
     </message>
@@ -8985,12 +8990,12 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Đổi Tên Nhóm</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="992"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
         <source>Cannot add to the current project</source>
         <translation>Không thể thêm vào dự án hiện tại</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="995"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
         <source>Import</source>
         <translation>Nhập</translation>
     </message>
@@ -17943,52 +17948,62 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Joystick này không có bố cục tiêu chuẩn, do đó các đầu vào của nó được đánh số. Một điều khiển được liên kết tại đây hoạt động với joystick này trên máy tính này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="302"/>
+        <source>Test Rumble</source>
+        <translation>Kiểm Tra Rung</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="307"/>
+        <source>Shakes this joystick for a moment. Nothing happens on a joystick that has no rumble motor.</source>
+        <translation>Làm cho joystick này rung một lát. Không có gì xảy ra trên joystick không có motor rung.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="337"/>
         <source>Left Trigger</source>
         <translation>Trích Kích Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="344"/>
         <source>Right Trigger</source>
         <translation>Trích Kích Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="360"/>
         <source>Left Stick</source>
         <translation>Cần Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="361"/>
         <source>Left Stick X</source>
         <translation>Cần Trái X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="362"/>
         <source>Left Stick Y</source>
         <translation>Cần Trái Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="368"/>
         <source>Right Stick</source>
         <translation>Cần Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="369"/>
         <source>Right Stick X</source>
         <translation>Cần Phải X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="370"/>
         <source>Right Stick Y</source>
         <translation>Cần Phải Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="390"/>
         <source>Axis %1</source>
         <translation>Trục %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="406"/>
         <source>Hat %1</source>
         <translation>Mũi %1</translation>
     </message>
@@ -17997,7 +18012,7 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
     <name>Joysticks</name>
     <message>
         <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="217"/>
         <source>Joysticks</source>
         <translation>Tay Cầm Điều Khiển</translation>
     </message>
@@ -18042,67 +18057,67 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
         <translation>Bật nó khi sẵn sàng điều khiển. Một cần đã được đẩy không làm gì cho đến khi nó di chuyển.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="238"/>
         <source>No joystick is connected. Plug one in and it appears here.</source>
         <translation>Không có joystick nào được kết nối. Cắm một cái vào và nó sẽ xuất hiện ở đây.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="239"/>
         <source>Joystick input is not available on this computer.</source>
         <translation>Đầu vào joystick không khả dụng trên máy tính này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="281"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>Tắt để bỏ qua joystick này hoàn toàn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="321"/>
         <source>Live Input</source>
         <translation>Đầu Vào Trực Tiếp</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="355"/>
         <source>Controls</source>
         <translation>Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="378"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Dự án này chưa có thanh trượt, núm xoay, nút bấm hoặc công tắc. Trước tiên hãy thêm bảng điều khiển đầu ra trong Trình chỉnh sửa Dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="434"/>
         <source>Move a stick or press a button…</source>
         <translation>Di chuyển một cần hoặc nhấn một nút…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
         <source>Learn</source>
         <translation>Học</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="471"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Liên kết điều khiển này với cần tiếp theo bạn di chuyển hoặc nút bạn nhấn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="501"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Xóa liên kết joystick của điều khiển này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="515"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Vùng chết, đảo chiều, chế độ tốc độ và Giữ được đặt trên trang của mỗi điều khiển trong Trình chỉnh sửa Dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="536"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -23466,121 +23481,121 @@ Nhấn Làm Mới để cập nhật danh sách.</translation>
         <translation>Dự án này được lưu bởi phiên bản Serial Studio cũ hơn (định dạng tệp %1, hiện tại %2). Các cài đặt mới sử dụng giá trị mặc định. Lưu dự án để giữ bản cập nhật.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="909"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1108"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="354"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>Dự Án Chưa Đặt Tên</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="916"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
         <source>Save Imported Project</source>
         <translation>Lưu Dự Án Đã Nhập</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="333"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Tệp Dự Án Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="952"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
         <source>File open error</source>
         <translation>Lỗi mở tệp</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1012"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>Mở một dự án có ít nhất một nhóm trước, hoặc chọn Tạo Dự Án để thay thế.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1021"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>Thêm nguồn vào dự án đang mở sẽ biến nó thành dự án đa nguồn, tính năng mà phiên bản này không hỗ trợ.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1042"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
         <source>The import produced no groups.</source>
         <translation>Quá trình nhập không tạo ra nhóm nào.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1055"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
         <source>Add Import to Project</source>
         <translation>Thêm Nhập vào Dự Án</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1196"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
         <source>Device A</source>
         <translation>Thiết Bị A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>Dự án đa nguồn yêu cầu giấy phép Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>Dự án này chứa nhiều thiết bị. Chỉ thiết bị đầu tiên được tải. Cần có giấy phép Serial Studio Pro để sử dụng dự án đa nguồn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1359"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
         <source>Workspace IDs remapped on load</source>
         <translation>ID Không Gian Làm Việc Được Ánh Xạ Lại Khi Tải</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1 ID không gian làm việc tùy chỉnh bị trùng với dải tự động mới đã được chuyển sang dải người dùng. Lưu dự án để áp dụng ánh xạ vĩnh viễn.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="290"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="293"/>
         <source>Do you want to save your changes?</source>
         <translation>Lưu các thay đổi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="291"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="294"/>
         <source>You have unsaved modifications in this project!</source>
         <translation>Dự án có các thay đổi chưa được lưu!</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="331"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="334"/>
         <source>Save Serial Studio Project</source>
         <translation>Lưu Dự Án Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="424"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="427"/>
         <source>File save error</source>
         <translation>Lỗi lưu tệp</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="723"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="726"/>
         <source>Project file removed from disk</source>
         <translation>Tệp dự án đã bị xóa khỏi đĩa</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="724"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="727"/>
         <source>%1 was deleted or renamed by another program. Save the project to recreate it.</source>
         <translation>%1 đã bị xóa hoặc đổi tên bởi chương trình khác. Lưu dự án để tạo lại tệp.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="758"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="761"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="783"/>
         <source>Project file changed on disk</source>
         <translation>Tệp dự án đã thay đổi trên đĩa</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="759"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="762"/>
         <source>%1 was changed by another program. Serial Studio kept the version it has open; reopen the file to load the other program's changes.</source>
         <translation>%1 đã được thay đổi bởi chương trình khác. Serial Studio giữ lại phiên bản đang mở; hãy mở lại tệp để tải các thay đổi từ chương trình kia.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="821"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="824"/>
         <source>%1 can no longer be read and may be damaged. Serial Studio kept the version it has open. Save the project to write it back to disk.</source>
         <translation>%1 không thể đọc được nữa và có thể bị hỏng. Serial Studio giữ lại phiên bản đang mở. Lưu dự án để ghi lại đĩa.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="777"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="780"/>
         <source>The project file was modified by another program.
 
 Reload it and discard your unsaved changes?</source>
@@ -23589,7 +23604,7 @@ Reload it and discard your unsaved changes?</source>
 Tải lại và hủy các thay đổi chưa lưu?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="779"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="782"/>
         <source>The project file was modified by another program.
 
 Reload it?</source>
@@ -23598,7 +23613,7 @@ Reload it?</source>
 Tải lại tệp?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="820"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="823"/>
         <source>Project file could not be reloaded</source>
         <translation>Không thể tải lại tệp dự án</translation>
     </message>
@@ -24514,32 +24529,32 @@ Tải lại tệp?</translation>
         <translation>Thực Thi Lua Nhanh:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="315"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="341"/>
         <source>Alarm Sequence:</source>
         <translation>Chuỗi Cảnh Báo:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="326"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="352"/>
         <source>App preference</source>
         <translation>Tùy chọn ứng dụng</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="429"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="455"/>
         <source>Device</source>
         <translation>Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="430"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="456"/>
         <source>Devices</source>
         <translation>Thiết Bị</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="345"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="371"/>
         <source>Channel Sounds:</source>
         <translation>Âm Thanh Kênh:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="351"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="377"/>
         <source>Edit...</source>
         <translation>Chỉnh Sửa…</translation>
     </message>
@@ -24555,121 +24570,131 @@ Tải lại tệp?</translation>
     </message>
     <message>
         <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="272"/>
+        <source>Joystick Control on Connect:</source>
+        <translation>Điều Khiển Joystick khi Kết Nối:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="284"/>
+        <source>Turns Joystick Control on each time this project connects, so you do not have to. The first time, and whenever a different joystick is plugged in, you turn it on once yourself. Off by default.</source>
+        <translation>Bật Điều Khiển Joystick mỗi khi dự án này kết nối, để bạn không phải làm. Lần đầu tiên và bất cứ khi nào một joystick khác được cắm vào, bạn bật nó một lần. Tắt theo mặc định.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="298"/>
         <source>Compact Session Storage:</source>
         <translation>Lưu Trữ Phiên Gọn Nhẹ:</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="283"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="309"/>
         <source>Stores a value that repeats once per block of samples in the Historian. Much smaller recordings for projects with many slow datasets. Applies to the next session. Off by default.</source>
         <translation>Lưu trữ một giá trị lặp lại một lần cho mỗi khối mẫu trong Nhà sử dụng. Ghi âm nhỏ hơn nhiều cho các dự án có nhiều tập dữ liệu chậm. Áp dụng cho phiên tiếp theo. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="293"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="319"/>
         <source>32-Bit Session Samples:</source>
         <translation>Mẫu Phiên Làm Việc 32-Bit</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="304"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
         <source>Stores audio and other dense samples as 32-bit numbers in the Historian, halving their size. Keeps about seven significant digits. Applies to the next session. Off by default.</source>
         <translation>Lưu trữ âm thanh và các mẫu dày đặc khác dưới dạng số 32-bit trong Historian, giảm kích thước của chúng. Giữ lại khoảng bảy chữ số có nghĩa. Áp dụng cho phiên làm việc tiếp theo. Tắt theo mặc định.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="327"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="353"/>
         <source>Automatic reset, no lock-in (A-4)</source>
         <translation>Đặt lại tự động, không khóa (A-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="328"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="354"/>
         <source>Automatic reset, lock-in until acknowledged (A)</source>
         <translation>Đặt lại tự động, khóa cho đến khi xác nhận (A)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="329"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="355"/>
         <source>Manual reset, no lock-in (M-4)</source>
         <translation>Đặt lại thủ công, không khóa (M-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="330"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="356"/>
         <source>Manual reset, lock-in until acknowledged (M)</source>
         <translation>Đặt lại thủ công, khóa cho đến khi xác nhận (M)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="331"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="357"/>
         <source>Ringback, no lock-in (R-4)</source>
         <translation>Tín hiệu gọi lại, không khóa (R-4)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="332"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="358"/>
         <source>Ringback, lock-in until acknowledged (R)</source>
         <translation>Tín hiệu gọi lại, khóa cho đến khi xác nhận (R)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="338"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="364"/>
         <source>What an alarm does after it clears. Automatic reset ends it by itself, manual reset waits for someone to reset it, and ringback sounds a short tone when it clears. Lock-in keeps it showing until it is acknowledged.</source>
         <translation>Điều mà cảnh báo thực hiện sau khi nó xóa. Đặt lại tự động kết thúc nó, đặt lại thủ công chờ ai đó đặt lại nó, và tín hiệu gọi lại phát ra một nốt ngắn khi nó xóa. Khóa giữ nó hiển thị cho đến khi nó được xác nhận.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="435"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="461"/>
         <source>Group</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="436"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="462"/>
         <source>Groups</source>
         <translation>Nhóm</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="441"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="467"/>
         <source>Dataset</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="442"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="468"/>
         <source>Datasets</source>
         <translation>Tập Dữ Liệu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="447"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="473"/>
         <source>Action</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="448"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="474"/>
         <source>Actions</source>
         <translation>Hành Động</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="536"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="562"/>
         <source>Drag a block from the palette onto the diagram, or right-click to add one. Click a block to edit it; double-click opens its page.</source>
         <translation>Kéo một khối từ bảng lệnh vào sơ đồ, hoặc nhấp chuột phải để thêm một khối. Nhấp vào khối để chỉnh sửa; nhấp đôi để mở trang của nó.</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="563"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="589"/>
         <source>Palette</source>
         <translation>Bảng Lệnh</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="564"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="590"/>
         <source>Show or hide the block palette</source>
         <translation>Hiển thị hoặc ẩn bảng lệnh khối</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="565"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="591"/>
         <source>Links</source>
         <translation>Liên Kết</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="566"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="592"/>
         <source>Show or hide table and computed dataset links</source>
         <translation>Hiển thị hoặc ẩn các liên kết bảng và dataset tính toán</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="567"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="593"/>
         <source>Inspector</source>
         <translation>Trình Kiểm Tra</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="568"/>
+        <location filename="../../qml/ProjectEditor/Views/ProjectView.qml" line="594"/>
         <source>Show or hide the settings of the selected block</source>
         <translation>Hiển thị hoặc ẩn cài đặt của khối đã chọn</translation>
     </message>
@@ -30096,153 +30121,243 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="78"/>
         <source>Joystick</source>
         <translation>Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="81"/>
         <source>Xbox controller</source>
         <translation>Bộ điều khiển Xbox</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="84"/>
         <source>PlayStation controller</source>
         <translation>Bộ điều khiển PlayStation</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="88"/>
         <source>Nintendo controller</source>
         <translation>Bộ điều khiển Nintendo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="90"/>
         <source>Gamepad</source>
         <translation>Tay Cầm Trò Chơi</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="111"/>
         <source>up</source>
         <translation>lên</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="113"/>
         <source>right</source>
         <translation>phải</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="115"/>
         <source>down</source>
         <translation>xuống</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="117"/>
         <source>left</source>
         <translation>trái</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
         <source>Not bound</source>
         <translation>Chưa được gán</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="136"/>
         <source>axis %1</source>
         <translation>trục %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="138"/>
         <source>button %1</source>
         <translation>nút %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="140"/>
         <source>hat %1 %2</source>
         <translation>mũ %1 %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="143"/>
         <source>%1 (rate)</source>
         <translation>%1 (tốc độ)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="145"/>
         <source>Joystick %1, %2</source>
         <translation>Joystick %1, %2</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="357"/>
         <source>Button %1</source>
         <translation>Nút %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="499"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="656"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="675"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1161"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1214"/>
         <source>Joysticks</source>
         <translation>Tay Cầm Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="500"/>
         <source>Joystick control stays off</source>
         <translation>Điều khiển tay cầm ở chế độ tắt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="501"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Kết nối với một thiết bị trước, sau đó bật điều khiển tay cầm.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="657"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="695"/>
+        <source>Joystick Control is off</source>
+        <translation>Điều khiển tay cầm ở chế độ tắt</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="658"/>
+        <source>The device reconnected by itself. Turn Joystick Control back on when you are ready.</source>
+        <translation>Thiết bị đã tự kết nối lại. Bật Điều Khiển Joystick trở lại khi bạn sẵn sàng.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="676"/>
+        <source>Joystick Control is on</source>
+        <translation>Điều Khiển Joystick đang bật</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="678"/>
+        <source>The device reconnected and the controls were put back to rest. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>Thiết bị đã kết nối lại và các điều khiển đã được đặt lại trạng thái ban đầu. Nhấn Ctrl+Shift+J để tắt nó.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <source>This project turns it on when it connects. Press Ctrl+Shift+J to turn it off.</source>
+        <translation>Dự án này bật nó khi kết nối. Nhấn Ctrl+Shift+J để tắt nó.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="693"/>
+        <source>Check the joystick in the Joysticks window, then turn on Joystick Control there. From then on it turns on by itself.</source>
+        <translation>Kiểm tra tay cầm điều khiển trong cửa sổ Tay Cầm Điều Khiển, sau đó bật Điều Khiển Tay Cầm ở đó. Từ đó trở đi nó sẽ tự bật.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="696"/>
+        <source>This project turns Joystick Control on when it connects. You have not used %1 with it on this computer yet.</source>
+        <translation>Dự án này bật Điều Khiển Tay Cầm khi kết nối. Bạn chưa sử dụng %1 với nó trên máy tính này.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="700"/>
+        <source>Joystick %1 is a different joystick</source>
+        <translation>Joystick %1 là một tay cầm điều khiển khác</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="701"/>
+        <source>This project last used %1 as Joystick %2. Now %3 has that number, so Joystick Control stays off.</source>
+        <translation>Dự án này lần cuối sử dụng %1 là Joystick %2. Bây giờ %3 có số đó, vì vậy Điều Khiển Tay Cầm vẫn tắt.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="705"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1215"/>
+        <source>Joystick Control was turned off</source>
+        <translation>Điều Khiển Tay Cầm đã bị tắt</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="706"/>
+        <source>%1 was plugged in as Joystick %2. It is not the joystick you last used with this project, so the controls were put back to rest.</source>
+        <translation>%1 được cắm vào như Joystick %2. Nó không phải là tay cầm điều khiển bạn lần cuối sử dụng với dự án này, vì vậy các điều khiển đã được đặt lại.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="723"/>
+        <source>Open Joysticks</source>
+        <translation>Mở Tay Cầm Điều Khiển</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="724"/>
+        <source>Keep Off</source>
+        <translation>Giữ Tắt</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="783"/>
+        <source>This project turns control on when it connects.</source>
+        <translation>Dự án này bật điều khiển khi kết nối.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="785"/>
+        <source>This project turns control on when it connects. Turn it on once yourself to allow that with this joystick.</source>
+        <translation>Dự án này bật điều khiển khi kết nối. Bạn hãy bật nó một lần để cho phép điều đó với tay cầm điều khiển này.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="788"/>
+        <source>This project turns control on when it connects, once a joystick it uses is plugged in.</source>
+        <translation>Dự án này bật điều khiển khi kết nối, sau khi một joystick mà nó sử dụng được cắm vào.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="941"/>
         <source>Unbind Joystick</source>
         <translation>Hủy Liên Kết Tay Cầm</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="998"/>
         <source>Bind Joystick</source>
         <translation>Liên Kết Tay Cầm</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1162"/>
         <source>Joystick %1 disconnected</source>
         <translation>Tay cầm %1 đã ngắt kết nối</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1163"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 không còn kết nối.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1164"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 không còn kết nối. Đã gửi về trạng thái nghỉ: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1216"/>
+        <source>%1 is not the joystick you last used with this project.</source>
+        <translation>%1 không phải là joystick bạn lần cuối đã sử dụng với dự án này.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1347"/>
         <source>No joystick in slot %1</source>
         <translation>Không có joystick trong Slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1351"/>
         <source>Needs a standard gamepad</source>
         <translation>Cần một bộ điều khiển trò chơi tiêu chuẩn</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1352"/>
         <source>Made for another joystick</source>
         <translation>Được thiết kế cho một joystick khác</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1355"/>
         <source>Not on the dashboard</source>
         <translation>Không có trên Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Active</source>
         <translation>Hoạt Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="1357"/>
         <source>Ready</source>
         <translation>Sẵn Sàng</translation>
     </message>
