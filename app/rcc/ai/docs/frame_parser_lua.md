@@ -204,7 +204,8 @@ deviceWrite(data, sourceId?) -> { ok = true } | { ok = false, error = "..." }
 - `data` is a Lua string (raw bytes are fine, Lua strings are 8-bit clean).
 - `sourceId` is optional; default is the source this parser belongs to.
 - Synchronous, fire-and-forget. Does not throw. Calls are logged as
-  `[deviceWrite] source=N bytes=M written=K`.
+  `[deviceWrite] source=N bytes=M written=K`, at most one line a second per
+  source: a later line ends in `(+N more)` for the calls it stands for.
 
 Use for closed-loop control from inside `parse()`: ack a frame, raise an
 alarm, request a status push. NOT for user-triggered commands; those

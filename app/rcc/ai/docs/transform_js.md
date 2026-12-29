@@ -279,7 +279,8 @@ deviceWrite(data, sourceId?) -> { ok: true } | { ok: false, error: "..." }
 - `data` is a string (UTF-8 on the wire) or an array of byte values (0–255).
 - `sourceId` is optional; default is the source the dataset belongs to.
 - Synchronous, fire-and-forget. Never throws. Logged as
-  `[deviceWrite] source=N bytes=M written=K`.
+  `[deviceWrite] source=N bytes=M written=K`, at most one line a second per
+  source: a later line ends in `(+N more)` for the calls it stands for.
 
 Use for **closed-loop control**: react to a sensor reading by pushing a
 setpoint, alarm, or request back to the device. Latch repeated actions in

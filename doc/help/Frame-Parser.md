@@ -569,7 +569,7 @@ deviceWrite(data, sourceId?)
 
 `deviceWrite` is **synchronous and fire-and-forget**: it pushes bytes to the driver and returns immediately. It doesn't wait for a reply or retry, and it doesn't block parsing.
 
-Every call is logged to the application log as `[deviceWrite] source=<id> bytes=<n> written=<n>` for debugging.
+Calls are logged to the application log as `[deviceWrite] source=<id> bytes=<n> written=<n>` for debugging. A source that writes more than once a second logs one line a second, and that line ends in `(+N more)` for the calls it stands for. A change between success and failure is logged at once.
 
 #### deviceWrite() Lua example
 

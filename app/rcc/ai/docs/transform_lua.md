@@ -243,7 +243,8 @@ deviceWrite(data, sourceId?) -> { ok = true } | { ok = false, error = "..." }
 - `data` is a Lua string (8-bit clean).
 - `sourceId` is optional; default is the source the dataset belongs to.
 - Synchronous, fire-and-forget. Does not throw. Calls are logged as
-  `[deviceWrite] source=N bytes=M written=K`.
+  `[deviceWrite] source=N bytes=M written=K`, at most one line a second per
+  source: a later line ends in `(+N more)` for the calls it stands for.
 
 Use for **closed-loop control**: compute a setpoint from a sensor value and
 push it back to the device on the same frame.

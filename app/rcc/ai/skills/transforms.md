@@ -400,7 +400,8 @@ Transforms can drive output directly:
 - `deviceWrite(data, sourceId?)`: synchronous fire-and-forget byte
   write. `{ ok, error? }`, never throws. `sourceId` defaults to the
   source the dataset belongs to. Logged
-  `[deviceWrite] source=N bytes=M written=K`.
+  `[deviceWrite] source=N bytes=M written=K`, at most one line a second
+  per source.
 - `actionFire(actionId)`: fires an existing project Action by its
   stable `actionId` (NOT its index). Reuses the action's payload and
   timer mode. Same shape. Logged `[actionFire] id=N index=M ok`.

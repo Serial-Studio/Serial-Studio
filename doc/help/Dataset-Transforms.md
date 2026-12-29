@@ -546,7 +546,7 @@ deviceWrite(data, sourceId?)
 
 `deviceWrite` is **synchronous and fire-and-forget**: it pushes the bytes to the driver immediately. It does not block waiting for a reply, and it does not throw. Every failure becomes `{ ok = false, error = "..." }`.
 
-To check that control commands fired the way you expected, look in the application log, where every call is logged as `[deviceWrite] source=<id> bytes=<n> written=<n>`.
+To check that control commands fired the way you expected, look in the application log, where calls are logged as `[deviceWrite] source=<id> bytes=<n> written=<n>`. A source that writes more than once a second logs one line a second, and that line ends in `(+N more)` for the calls it stands for. A change between success and failure is logged at once.
 
 ### Lua example: PWM controller
 

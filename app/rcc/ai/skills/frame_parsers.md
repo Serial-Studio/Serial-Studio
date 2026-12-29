@@ -265,7 +265,8 @@ Parsers can drive output without going through a widget:
 - `deviceWrite(data, sourceId?)`: synchronous fire-and-forget byte write.
   Returns `{ ok, error? }`, never throws. `data` is a Lua string or JS
   string / byte array. `sourceId` defaults to the source this parser
-  belongs to. Logged `[deviceWrite] source=N bytes=M written=K`.
+  belongs to. Logged `[deviceWrite] source=N bytes=M written=K`, at most
+  one line a second per source.
 - `actionFire(actionId)`: fires an existing project Action by its
   stable `actionId` (NOT its index). Reuses the action's payload,
   encoding, and timer mode. Same return shape. Logged

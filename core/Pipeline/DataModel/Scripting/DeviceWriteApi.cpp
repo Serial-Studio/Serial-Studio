@@ -28,6 +28,8 @@ extern "C" {
 }
 // clang-format on
 
+#include <atomic>
+#include <chrono>
 #include <QByteArray>
 #include <QDebug>
 #include <QJSEngine>
@@ -40,6 +42,17 @@ extern "C" {
 #include "DataModel/Scripting/DashboardApi.h"
 #include "DataModel/Scripting/ScriptResult.h"
 #include "IO/PipelineHost.h"
+
+//--------------------------------------------------------------------------------------------------
+// Constants
+//--------------------------------------------------------------------------------------------------
+
+static constexpr std::size_t kWriteLogSlots = 16;
+static constexpr qint64 kWriteLogIntervalNs = 1'000'000'000;
+
+static std::atomic<int> s_writeLogOutcome[kWriteLogSlots];
+static std::atomic<qint64> s_writeLogAtNs[kWriteLogSlots];
+static std::atomic<quint32> s_writeLogSkipped[kWriteLogSlots];
 
 //--------------------------------------------------------------------------------------------------
 // Device writer binding (spec 0077 T64)
@@ -86,6 +99,36 @@ using namespace DataModel::ScriptResult;
 //--------------------------------------------------------------------------------------------------
 
 /**
+ * @brief Decides whether a write's log line prints now; @p skipped receives how many earlier
+ *        writes it stands for. A source logs once a second while its outcome holds, so a script
+ *        streaming samples at frame rate cannot bury the log, and a change between success and
+ *        failure prints at once. Atomics only: scripts call this from several threads.
+ */
+static bool claimWriteLog(int sourceId, bool succeeded, quint32& skipped)
+{
+  SS_ASSERT(sourceId >= 0, return true);
+
+  using Clock        = std::chrono::steady_clock;
+  const auto slot    = static_cast<std::size_t>(sourceId) % kWriteLogSlots;
+  const auto elapsed = Clock::now().time_since_epoch();
+  const qint64 now   = std::chrono::duration_cast<std::chrono::nanoseconds>(elapsed).count();
+  const int outcome  = succeeded ? 1 : 2;
+  SS_ASSERT(now > 0, return true);
+
+  qint64 last = s_writeLogAtNs[slot].load(std::memory_order_relaxed);
+  const bool changed =
+    s_writeLogOutcome[slot].exchange(outcome, std::memory_order_relaxed) != outcome;
+  const bool due = changed || now - last >= kWriteLogIntervalNs;
+  if (!due || !s_writeLogAtNs[slot].compare_exchange_strong(last, now, std::memory_order_relaxed)) {
+    s_writeLogSkipped[slot].fetch_add(1, std::memory_order_relaxed);
+    return false;
+  }
+
+  skipped = s_writeLogSkipped[slot].exchange(0, std::memory_order_relaxed);
+  return true;
+}
+
+/**
  * @brief Performs the synchronous write to @p sourceId and logs the attempt. The drivers own
  *        their sockets on the GUI thread, so a parser or transform engine hosted on the pipeline
  *        thread (spec 0051 M3) marshals there: writing across threads only buffers the bytes and
@@ -115,10 +158,18 @@ static qint64 performDeviceWrite(int sourceId, const QByteArray& data, QString& 
   if (written <= 0 && errorMsgOut.isEmpty())
     errorMsgOut = QStringLiteral("device not connected or write failed");
 
-  qInfo().noquote() << QStringLiteral("[deviceWrite] source=%1 bytes=%2 written=%3")
-                         .arg(sourceId)
-                         .arg(data.size())
-                         .arg(written);
+  quint32 skipped = 0;
+  if (!claimWriteLog(sourceId, written > 0, skipped))
+    return written;
+
+  auto line = QStringLiteral("[deviceWrite] source=%1 bytes=%2 written=%3")
+                .arg(sourceId)
+                .arg(data.size())
+                .arg(written);
+  if (skipped > 0)
+    line += QStringLiteral(" (+%1 more)").arg(skipped);
+
+  qInfo().noquote() << line;
   return written;
 }
 
