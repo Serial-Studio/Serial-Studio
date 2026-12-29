@@ -220,6 +220,17 @@ Item {
   }
 
   //
+  // A joystick has to be confirmed before control turns on by itself (spec 0149)
+  //
+  Connections {
+    ignoreUnknownSignals: true
+    target: Cpp_CommercialBuild ? Cpp_Joysticks : null
+    function onDialogRequested() {
+      app.showJoysticks()
+    }
+  }
+
+  //
   // Main window: hosts dashboard, terminal, and every transient dialog
   //
   MainWindow.MainWindow {

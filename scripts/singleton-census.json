@@ -1,20 +1,20 @@
 {
   "spec": "0039-session-context",
   "regenerate": "python scripts/code-verify.py --singleton-census --accept",
-  "total": 805,
-  "files": 205,
+  "total": 807,
+  "files": 206,
   "buckets": {
     "root": 214,
     "accessor": 72,
     "ctor-capture": 63,
     "deferred": 7,
     "static-cache": 409,
-    "loose": 40
+    "loose": 42
   },
   "cross_library_total": 0,
   "per_edge": {},
   "per_class": {
-    "CommandRegistry": 57,
+    "CommandRegistry": 58,
     "AppState": 51,
     "UI::Dashboard": 49,
     "Misc::ThemeManager": 31,
@@ -66,6 +66,7 @@
     "Misc::IconRegistry": 4,
     "Misc::ConnectionDiagnostics": 4,
     "API::CommandHandler": 4,
+    "UI::Joysticks": 4,
     "AI::Assistant": 4,
     "QCanBus": 4,
     "ProjectModel": 4,
@@ -74,7 +75,6 @@
     "Widgets::ImageExport": 3,
     "Misc::Utilities": 3,
     "API::MirrorSession": 3,
-    "UI::Joysticks": 3,
     "MirrorPublisher": 3,
     "ProcessLauncher": 3,
     "QCoreApplication": 3,
@@ -1547,6 +1547,17 @@
         "deferred": 0,
         "static-cache": 8,
         "loose": 0
+      }
+    },
+    "core/Ui/ApiHandlers/JoysticksHandler.cpp": {
+      "total": 2,
+      "buckets": {
+        "root": 0,
+        "accessor": 0,
+        "ctor-capture": 0,
+        "deferred": 0,
+        "static-cache": 0,
+        "loose": 2
       }
     },
     "core/Ui/ApiHandlers/ProblemsHandler.cpp": {

@@ -12,15 +12,22 @@
 
 #include <cmath>
 #include <QCoreApplication>
+#include <QGuiApplication>
 
+#include "API/CommandRegistry.h"
 #include "API/HandlerContext.h"
+#include "AppState.h"
+#include "Core/Bus/MessageBus.h"
+#include "Core/Bus/Messages.h"
 #include "Core/License.h"
 #include "Core/Licensing/CommercialToken.h"
+#include "Core/Services.h"
 #include "Core/SSAssert.h"
 #include "DataModel/NotificationCenter.h"
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
 #include "IO/ConnectionManager.h"
+#include "Misc/Utilities.h"
 #include "ProjectEditor/EditorForms/OutputJoystickRows.h"
 
 //--------------------------------------------------------------------------------------------------
@@ -31,6 +38,7 @@ static constexpr int kPollIntervalMs      = 20;
 static constexpr int kTickIntervalMs      = 20;
 static constexpr int kReadIntervalMs      = 33;
 static constexpr int kSlotChoices         = 4;
+static constexpr int kDecideDelayMs       = 250;
 static constexpr double kMaxTickSeconds   = 0.1;
 static constexpr double kLearnAxisTravel  = 0.5;
 static constexpr double kTriggerRestBelow = -0.5;
@@ -145,17 +153,24 @@ static_assert(DataModel::kJoystickStandardButtons == kQJoysticksGamepadButtons,
  * @brief Wires the registry, the timers, the disconnect and the quit, and starts nothing: no
  *        joystick library exists until start(). A disconnect and the application closing both
  *        disarm, which is what sends the rest values while the controls can still take them.
+ *        The connect hook is direct so it runs inside the request and can tell whose it is.
  */
 UI::Joysticks::Joysticks()
-  : m_dialogOpen(false)
+  : m_linkUp(false)
+  , m_dialogOpen(false)
   , m_learnGroup(-1)
   , m_learnWidget(-1)
   , m_selectedDevice(-1)
   , m_joysticks(nullptr)
   , m_router(m_controls)
+  , m_onConnect(m_settings)
 {
   m_tickTimer.setInterval(kTickIntervalMs);
   m_readTimer.setInterval(kReadIntervalMs);
+  m_rumbleClock.start();
+  m_decideTimer.setSingleShot(true);
+  m_decideTimer.setInterval(kDecideDelayMs);
+  connect(&m_decideTimer, &QTimer::timeout, this, &Joysticks::decideOnConnect);
   connect(&m_tickTimer, &QTimer::timeout, this, &Joysticks::onTick);
   connect(&m_readTimer, &QTimer::timeout, this, &Joysticks::readingsChanged);
 
@@ -171,10 +186,37 @@ UI::Joysticks::Joysticks()
   auto* connections = &API::handlerContext().connectionManager;
   connect(
     connections, &IO::ConnectionManager::connectedChanged, this, &Joysticks::onConnectedChanged);
+  connect(connections, &IO::ConnectionManager::connectingChanged, this, [this, connections] {
+    if (!connections->isConnected() && !connections->isConnecting())
+      m_onConnect.requestAbandoned();
+  });
 
   auto* project = &DataModel::pipelineModules().projectModel;
   connect(project, &DataModel::ProjectModel::groupsChanged, this, &Joysticks::bindingsChanged);
   connect(project, &DataModel::ProjectModel::groupDataChanged, this, &Joysticks::bindingsChanged);
+  connect(project, &DataModel::ProjectModel::jsonFileChanged, this, [this, project] {
+    m_onConnect.setProjectPath(project->jsonFilePath());
+    Q_EMIT onConnectNoteChanged();
+  });
+  connect(project,
+          &DataModel::ProjectModel::joystickControlOnConnectChanged,
+          this,
+          &Joysticks::onConnectNoteChanged);
+  connect(this, &Joysticks::bindingsChanged, this, &Joysticks::onConnectNoteChanged);
+  connect(this, &Joysticks::armedChanged, this, &Joysticks::onConnectNoteChanged);
+
+  connect(&DataModel::pipelineModules().appState, &AppState::operationModeChanged, this, [this] {
+    m_onConnect.linkClosed(false, true);
+  });
+
+  m_linkUp = connections->isConnected();
+  m_onConnect.setProjectPath(project->jsonFilePath());
+  m_connectHook = Core::services().bus.subscribe<Core::Bus::ConnectionAboutToOpen>(
+    this,
+    [this](const std::shared_ptr<const Core::Bus::ConnectionAboutToOpen>&) {
+      onConnectRequested();
+    },
+    Qt::DirectConnection);
 
   connect(qApp, &QCoreApplication::aboutToQuit, this, [this] { setArmed(false); });
 }
@@ -418,11 +460,31 @@ Widgets::Output::ControlRegistry& UI::Joysticks::controls() noexcept
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Turns joystick control on or off. Turning it on is refused without a valid license,
- *        asked for once here so a moving stick does not ask again on every reading, and refused
- *        while no device is connected, since there would be nothing to drive.
+ * @brief The switch, the toolbar command and the shortcut: a hand turning control on or off.
+ *        Turning it on in a project that asks for control on connect is what confirms the
+ *        joysticks in its slots for the next connect (spec 0149 R6), unless a command did it:
+ *        a client that drives the window is not the hand on the joystick.
  */
 void UI::Joysticks::setArmed(const bool armed)
+{
+  const bool was = m_router.armed();
+  engage(armed);
+  const bool command =
+    Core::License::remoteDispatchActive() || API::DispatchPolicyScope::active() != nullptr;
+  if (!armed || was || !m_router.armed() || command)
+    return;
+
+  m_onConnect.confirm(onConnectState());
+  Q_EMIT onConnectNoteChanged();
+}
+
+/**
+ * @brief Turns joystick control on or off: the one way in, for a hand and for the connect
+ *        alike. Turning it on is refused without a valid license, asked for once here so a
+ *        moving stick does not ask again on every reading, and refused while no device is
+ *        connected, since there would be nothing to drive.
+ */
+void UI::Joysticks::engage(const bool armed)
 {
   if (armed == m_router.armed())
     return;
@@ -442,11 +504,76 @@ void UI::Joysticks::setArmed(const bool armed)
 
   if (armed)
     start();
+  else
+    stopRumbles();
 
   cancelLearn();
   m_router.setArmed(armed);
   updateTimers();
   Q_EMIT armedChanged();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Rumble
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Rumbles the switched-on joystick in @p slot for a command (spec 0149 R14). Only while
+ *        control is on, so nothing shakes a pad the user has not switched on, and no more
+ *        often than the limiter allows.
+ */
+UI::JoystickRumbleVerdict UI::Joysticks::rumble(const int slot,
+                                                const double strength,
+                                                const int milliseconds)
+{
+  SS_ASSERT(slot >= 0 && slot <= DataModel::kMaxJoystickSlot,
+            return JoystickRumbleVerdict::NoJoystick);
+  SS_ASSERT_LOG(milliseconds > 0 && milliseconds <= kRumbleMaxMs);
+
+  if (!m_router.armed() || !m_joysticks)
+    return JoystickRumbleVerdict::ControlOff;
+
+  const int holder = deviceInSlot(slot);
+  if (holder < 0)
+    return JoystickRumbleVerdict::NoJoystick;
+
+  const bool stop = JoystickRumbleLimiter::strength(strength) <= 0.0;
+  if (!m_rumbles.admit(slot, m_rumbleClock.elapsed(), milliseconds, stop))
+    return JoystickRumbleVerdict::TooSoon;
+
+  m_joysticks->rumble(holder, JoystickRumbleLimiter::strength(strength), milliseconds);
+  return JoystickRumbleVerdict::Sent;
+}
+
+/**
+ * @brief The Test Rumble button: a short shake of the joystick the window is showing. A hand
+ *        is on it, so it works with control off and skips the limiter.
+ */
+void UI::Joysticks::testRumble()
+{
+  if (!m_joysticks || m_selectedDevice < 0
+      || static_cast<size_t>(m_selectedDevice) >= m_devices.size())
+    return;
+
+  m_joysticks->rumble(m_selectedDevice, kTestRumbleStrength, kTestRumbleMs);
+}
+
+/**
+ * @brief Stops every rumble a command started that is still playing: control is going off, and
+ *        what a command asked for ends with it (spec 0149 R17).
+ */
+void UI::Joysticks::stopRumbles()
+{
+  SS_ASSERT_LOG(m_rumbleClock.isValid());
+
+  const auto now = m_rumbleClock.elapsed();
+  for (int slot = 0; slot <= DataModel::kMaxJoystickSlot && m_joysticks; ++slot) {
+    const int holder = m_rumbles.playing(slot, now) ? deviceInSlot(slot) : -1;
+    if (holder >= 0)
+      m_joysticks->rumble(holder, 0.0, 1);
+  }
+
+  m_rumbles.stopped();
 }
 
 /**
@@ -458,15 +585,213 @@ void UI::Joysticks::toggleArmed()
 }
 
 /**
- * @brief A disconnect always disarms (spec 0140 R7): reconnecting must not resume control that
- *        the operator did not switch back on.
+ * @brief A disconnect always disarms (spec 0140 R7). A link that opens is decided on a short
+ *        while later, once the joystick library has listed what is plugged in; it is started
+ *        here only for a project that asks for control on connect (spec 0149).
  */
 void UI::Joysticks::onConnectedChanged()
 {
-  if (!connected())
-    setArmed(false);
+  auto& manager  = API::handlerContext().connectionManager;
+  const bool up  = manager.isConnected();
+  const bool was = m_router.armed();
+  if (!up)
+    engage(false);
 
+  if (up != m_linkUp && !up) {
+    m_decideTimer.stop();
+    m_onConnect.linkClosed(was, manager.lastCloseRequested());
+  }
+
+  if (up != m_linkUp && up) {
+    const auto state = onConnectState();
+    if (state.enabled && state.bound)
+      start();
+
+    m_decideTimer.start();
+  }
+
+  m_linkUp = up;
+  updateTimers();
   Q_EMIT connectedChanged();
+}
+
+/**
+ * @brief A connect was asked for in project mode. Only one the user asked for in the window
+ *        may turn control on: not an API client or a script (a remote scope), not the
+ *        assistant (a dispatch-policy scope alone), not a run with no screen. A request whose
+ *        attempt has already failed by the next turn of the event loop is forgotten.
+ */
+void UI::Joysticks::onConnectRequested()
+{
+  const bool screen = qGuiApp && QGuiApplication::platformName() != QLatin1String("offscreen");
+  const bool command =
+    Core::License::remoteDispatchActive() || API::DispatchPolicyScope::active() != nullptr;
+  m_onConnect.connectRequested(screen && !command);
+
+  QMetaObject::invokeMethod(
+    this,
+    [this] {
+      const auto& manager = API::handlerContext().connectionManager;
+      if (!manager.isConnected() && !manager.isConnecting())
+        m_onConnect.requestAbandoned();
+    },
+    Qt::QueuedConnection);
+}
+
+/**
+ * @brief Acts on the verdict for the link that just opened. A restore sends the rest values
+ *        before control comes back, since the device may have missed them (spec 0149 R12).
+ */
+void UI::Joysticks::decideOnConnect()
+{
+  const auto decision = m_onConnect.linkOpened(onConnectState());
+  updateTimers();
+  Q_EMIT onConnectNoteChanged();
+  if (!connected() || m_router.armed())
+    return;
+
+  auto& notifications = DataModel::pipelineModules().notifications;
+  if (decision.verdict == JoystickOnConnectVerdict::Off && decision.restoring)
+    notifications.postInfo(
+      tr("Joysticks"),
+      tr("Joystick Control is off"),
+      tr("The device reconnected by itself. Turn Joystick Control back on when you are ready."));
+
+  if (decision.verdict == JoystickOnConnectVerdict::AskFirstTime
+      || decision.verdict == JoystickOnConnectVerdict::AskDifferent)
+    warn(decision);
+
+  if (decision.verdict != JoystickOnConnectVerdict::On)
+    return;
+
+  if (decision.restoring)
+    m_router.restBound();
+
+  engage(true);
+  if (!m_router.armed())
+    return;
+
+  notifications.postInfo(
+    tr("Joysticks"),
+    tr("Joystick Control is on"),
+    decision.restoring
+      ? tr("The device reconnected and the controls were put back to rest. Press Ctrl+Shift+J "
+           "to turn it off.")
+      : tr("This project turns it on when it connects. Press Ctrl+Shift+J to turn it off."));
+}
+
+/**
+ * @brief Shows the message box for a joystick that has to be confirmed, from the event loop
+ *        and never from inside the connect or the joystick poll, which a modal would re-enter.
+ */
+void UI::Joysticks::warn(const JoystickOnConnectDecision& decision)
+{
+  SS_ASSERT_LOG(decision.slot >= 0);
+  SS_ASSERT_LOG(decision.verdict != JoystickOnConnectVerdict::On);
+
+  const auto slot = QString::number(decision.slot + 1);
+  const auto next = tr("Check the joystick in the Joysticks window, then turn on Joystick "
+                       "Control there. From then on it turns on by itself.");
+  QString title   = tr("Joystick Control is off");
+  QString body    = tr("This project turns Joystick Control on when it connects. You have not "
+                       "used %1 with it on this computer yet.")
+                      .arg(decision.name);
+  if (decision.verdict == JoystickOnConnectVerdict::AskDifferent) {
+    title = tr("Joystick %1 is a different joystick").arg(slot);
+    body  = tr("This project last used %1 as Joystick %2. Now %3 has that number, so Joystick "
+               "Control stays off.")
+              .arg(decision.previous, slot, decision.name);
+  } else if (decision.verdict == JoystickOnConnectVerdict::AskSwapped) {
+    title = tr("Joystick Control was turned off");
+    body  = tr("%1 was plugged in as Joystick %2. It is not the joystick you last used with "
+               "this project, so the controls were put back to rest.")
+              .arg(decision.name, slot);
+  }
+
+  const auto text = body + QStringLiteral("\n\n") + next;
+  QMetaObject::invokeMethod(
+    this,
+    [this, title, text] {
+      const int answer = Misc::Utilities::showMessageBox(
+        title,
+        text,
+        QMessageBox::Warning,
+        qApp->applicationName(),
+        QMessageBox::Open | QMessageBox::Cancel,
+        QMessageBox::Open,
+        {
+          {  QMessageBox::Open, tr("Open Joysticks")},
+          {QMessageBox::Cancel,       tr("Keep Off")}
+      });
+      if (answer == QMessageBox::Open)
+        Q_EMIT dialogRequested();
+    },
+    Qt::QueuedConnection);
+}
+
+/**
+ * @brief What the decision reads: the project's setting, the license, and the switched-on
+ *        joystick in each slot a binding names, lowest slot first.
+ */
+UI::JoystickOnConnectState UI::Joysticks::onConnectState() const
+{
+  const auto& project = DataModel::pipelineModules().projectModel;
+  JoystickOnConnectState state{
+    project.joystickControlOnConnect(), Licensing::CommercialToken::current().isValid(), false, {}};
+
+  quint32 mask = 0;
+  for (const auto& group : project.groups())
+    for (const auto& widget : group.outputWidgets)
+      if (DataModel::joystickBound(widget.joystick))
+        mask |= 1u << qBound(0, widget.joystick.slot, DataModel::kMaxJoystickSlot);
+
+  state.bound = mask != 0;
+  for (int slot = 0; slot <= DataModel::kMaxJoystickSlot; ++slot) {
+    const int holder = ((mask >> slot) & 1u) != 0 ? deviceInSlot(slot) : -1;
+    if (holder >= 0)
+      state.seats.push_back(seat(m_devices[static_cast<size_t>(holder)]));
+  }
+
+  return state;
+}
+
+/**
+ * @brief A device as the decision knows it. The key is the library's identifier, or the name
+ *        when it has none, followed by an ordinal that tells two identical devices apart and
+ *        is left out here: two units of one model are the same joystick.
+ */
+UI::JoystickSeat UI::Joysticks::seat(const Device& device) const
+{
+  SS_ASSERT_LOG(device.slot >= 0);
+  SS_ASSERT_LOG(!device.key.isEmpty());
+
+  const auto model = device.key.left(device.key.lastIndexOf(QLatin1Char('#')));
+  return {device.slot,
+          JoystickOnConnect::identity(
+            device.layout == DataModel::JoystickLayout::Standard, model, device.name),
+          device.name};
+}
+
+/**
+ * @brief The line under the switch in the Joysticks window; empty for a project that does not
+ *        turn control on when it connects.
+ */
+QString UI::Joysticks::onConnectNote() const
+{
+  switch (m_onConnect.note(onConnectState())) {
+    case JoystickOnConnectNote::Confirmed:
+      return tr("This project turns control on when it connects.");
+    case JoystickOnConnectNote::Waiting:
+      return tr("This project turns control on when it connects. Turn it on once yourself to "
+                "allow that with this joystick.");
+    case JoystickOnConnectNote::NothingPlugged:
+      return tr("This project turns control on when it connects, once a joystick it uses is "
+                "plugged in.");
+    case JoystickOnConnectNote::None:
+      break;
+  }
+
+  return QString();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -847,11 +1172,51 @@ void UI::Joysticks::refreshDevices()
 
   syncLayouts();
   cancelLearn();
+  checkArrivals(before);
   Q_EMIT devicesChanged();
   Q_EMIT selectedDeviceChanged();
   Q_EMIT deviceChanged();
   Q_EMIT readingsChanged();
   Q_EMIT bindingsChanged();
+}
+
+/**
+ * @brief A joystick that just took a bound slot while control is on has to be the confirmed
+ *        one in a project that turns control on by itself; otherwise control goes off, which
+ *        rests the controls, and the user is told why (spec 0149 R10).
+ */
+void UI::Joysticks::checkArrivals(const std::vector<Device>& before)
+{
+  SS_ASSERT_LOG(m_devices.size() <= static_cast<size_t>(DataModel::kMaxJoystickSlot) + 1);
+
+  const auto state = onConnectState();
+  for (size_t i = 0; i < m_devices.size() && m_router.armed(); ++i) {
+    const auto& device = m_devices[i];
+    const bool known   = std::any_of(before.begin(), before.end(), [&](const Device& d) {
+      return d.instanceId == device.instanceId;
+    });
+    const auto arrived = seat(device);
+    const bool seated  = std::any_of(state.seats.begin(), state.seats.end(), [&](const auto& s) {
+      return s.slot == arrived.slot && s.identity == arrived.identity;
+    });
+    if (known || !device.enabled || !seated)
+      continue;
+
+    const auto decision = m_onConnect.joystickArrived(state, arrived);
+    if (decision.verdict == JoystickOnConnectVerdict::Off)
+      continue;
+
+    engage(false);
+    if (decision.verdict == JoystickOnConnectVerdict::AskSwapped)
+      warn(decision);
+    else
+      DataModel::pipelineModules().notifications.postWarning(
+        tr("Joysticks"),
+        tr("Joystick Control was turned off"),
+        tr("%1 is not the joystick you last used with this project.").arg(arrived.name));
+  }
+
+  Q_EMIT onConnectNoteChanged();
 }
 
 /**
@@ -914,7 +1279,7 @@ void UI::Joysticks::syncLayouts()
  */
 void UI::Joysticks::updateTimers()
 {
-  const bool active = m_router.armed() || m_dialogOpen;
+  const bool active = m_router.armed() || m_dialogOpen || m_decideTimer.isActive();
   if (m_joysticks)
     m_joysticks->setPollInterval(active ? kPollIntervalMs : 0);
 

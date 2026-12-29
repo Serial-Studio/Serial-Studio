@@ -157,6 +157,7 @@ private slots:
   void bindingForAnotherLayoutChangesNothing();
   void standardBindingDrivesOnAStandardSlot();
   void slotChangingLayoutRestsWhatItHeld();
+  void restBoundRestsEveryHeldControlButAnEmergencyStop();
 };
 
 /**
@@ -681,6 +682,42 @@ void JoystickRouterTests::slotChangingLayoutRestsWhatItHeld()
   router.axisMoved(0, 0, -1.0);
   router.tick(1.0);
   QCOMPARE(port.sends(), sent);
+}
+
+/**
+ * @brief Spec 0149 R12: after a link came back by itself, every control a joystick holds by
+ *        position or by a held button is sent its rest value, driven or not, since the device
+ *        may have missed the first one. A rate control keeps its value and an emergency stop
+ *        stays engaged.
+ */
+void JoystickRouterTests::restBoundRestsEveryHeldControlButAnEmergencyStop()
+{
+  FakeControls port;
+  port.add(slider(0));
+  port.add(slider(1, JoystickAxisMode::Rate));
+  port.add(pressed(OutputWidgetType::Toggle, 0, true));
+  port.add(pressed(OutputWidgetType::Button, 1, false));
+  auto stop      = pressed(OutputWidgetType::Button, 2, true);
+  stop.checkable = true;
+  stop.style     = OutputWidgetStyle::EmergencyStop;
+  port.add(stop);
+  port.controls[0].value   = 80;
+  port.controls[1].value   = 70;
+  port.controls[4].latched = true;
+  UI::JoystickRouter router(port);
+
+  router.restBound();
+
+  QCOMPARE(port.controls[0].value, 50.0);
+  QCOMPARE(port.controls[0].flushes, 1);
+  QCOMPARE(port.controls[1].value, 70.0);
+  QCOMPARE(port.controls[1].flushes, 0);
+  QCOMPARE(port.controls[2].latchSends, 1);
+  QVERIFY(!port.controls[2].latched);
+  QCOMPARE(port.controls[3].latchSends + port.controls[3].clicks, 0);
+  QVERIFY(port.controls[4].latched);
+  QCOMPARE(port.controls[4].latchSends, 0);
+  QVERIFY(!router.armed());
 }
 
 QTEST_APPLESS_MAIN(JoystickRouterTests)

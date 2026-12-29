@@ -72,6 +72,7 @@ DataModel::ProjectModel::ProjectModel(Core::Bus::MessageBus& bus)
   , m_frozen(false)
   , m_changeDrivenTransforms(false)
   , m_luaFastMode(false)
+  , m_joystickControlOnConnect(false)
   , m_sessionFoldRepeats(false)
   , m_sessionFloat32Samples(false)
   , m_nextUniqueId(1)
@@ -882,11 +883,12 @@ void DataModel::ProjectModel::newJsonFile()
   m_plotTimeRange           = 10.0;
   m_frozen                  = false;
   m_changeDrivenTransforms.store(false, std::memory_order_relaxed);
-  m_luaFastMode           = false;
-  m_sessionFoldRepeats    = false;
-  m_sessionFloat32Samples = false;
-  m_nextUniqueId          = 1;
-  m_controlScriptCode     = "";
+  m_luaFastMode              = false;
+  m_joystickControlOnConnect = false;
+  m_sessionFoldRepeats       = false;
+  m_sessionFloat32Samples    = false;
+  m_nextUniqueId             = 1;
+  m_controlScriptCode        = "";
   m_transformLibrary.clear();
   m_transformLibraryJs.clear();
   static auto& controlScript = DataModel::ControlScript::instance();
@@ -928,6 +930,7 @@ void DataModel::ProjectModel::newJsonFile()
   Q_EMIT frozenChanged();
   Q_EMIT changeDrivenTransformsChanged();
   Q_EMIT luaFastModeChanged();
+  Q_EMIT joystickControlOnConnectChanged();
   Q_EMIT sessionStorageChanged();
 
   if (wasLocked)
@@ -1198,6 +1201,23 @@ void DataModel::ProjectModel::setLuaFastMode(const bool enabled)
   m_luaFastMode = enabled;
   setModified(true);
   Q_EMIT luaFastModeChanged();
+}
+
+/**
+ * @brief Sets whether Joystick Control turns on when the user connects this project (spec
+ *        0149). Not license-gated: the flag only asks, and turning control on is where the
+ *        license and the confirmed joystick are checked.
+ */
+void DataModel::ProjectModel::setJoystickControlOnConnect(const bool enabled)
+{
+  if (m_joystickControlOnConnect == enabled)
+    return;
+
+  const ProjectUndoScope undo_scope{*this, tr("Toggle Joystick Control on Connect")};
+
+  m_joystickControlOnConnect = enabled;
+  setModified(true);
+  Q_EMIT joystickControlOnConnectChanged();
 }
 
 /**

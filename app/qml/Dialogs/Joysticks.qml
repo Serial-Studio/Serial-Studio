@@ -176,6 +176,16 @@ Widgets.SmartDialog {
                           : qsTr("Turn it on when you are ready to drive. A stick that is "
                                  + "already pushed does nothing until it moves.")
                 }
+
+                Label {
+                  wrapMode: Text.WordWrap
+                  Layout.fillWidth: true
+                  visible: text.length > 0
+                  font: Cpp_Misc_CommonFonts.uiFont
+                  text: Cpp_Joysticks.onConnectNote
+                  objectName: "joysticks.onConnectNote"
+                  color: Cpp_ThemeManager.colors["placeholder_text"]
+                }
               }
 
               Switch {

@@ -245,7 +245,7 @@ The cleanup treats macOS `.app` bundles as directories (recursive remove) and Wi
 
 ## Tips for kiosk-style setups
 
-Pair the deployment with a project lock: a locked `.ssproj` plus runtime mode limits the editor surface available at the workstation. See [Project Lock](Project-Lock.md). When one `.ssproj` serves several machine variants, declare a [workspace profile](Project-Editor.md#workspace-profiles) per variant and start each bench with `--profile <name>`. The operator then only sees that variant's workspaces, and you keep a single project file. On a dedicated display, combine **Fullscreen** with the OS's autostart hook to bring the dashboard up on boot.
+Pair the deployment with a project lock: a locked `.ssproj` plus runtime mode limits the editor surface available at the workstation. See [Project Lock](Project-Lock.md). A project that sets **Joystick Control on Connect** asks the operator to confirm the joystick once on each workstation, and turns control on by itself after that; see [Joysticks](Joysticks.md). When one `.ssproj` serves several machine variants, declare a [workspace profile](Project-Editor.md#workspace-profiles) per variant and start each bench with `--profile <name>`. The operator then only sees that variant's workspaces, and you keep a single project file. On a dedicated display, combine **Fullscreen** with the OS's autostart hook to bring the dashboard up on boot.
 
 On Linux, a deployment shortcut (`.desktop`) appears in the application menu once you save it to `~/.local/share/applications/`. If the entry does not show up, run `update-desktop-database ~/.local/share/applications`.
 

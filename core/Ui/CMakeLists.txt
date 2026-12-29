@@ -410,6 +410,8 @@ if(BUILD_COMMERCIAL)
     ProjectEditor/Editors/PainterCodeEditor.cpp
     ApiHandlers/NotificationsHandler.h
     ApiHandlers/NotificationsHandler.cpp
+    ApiHandlers/JoysticksHandler.h
+    ApiHandlers/JoysticksHandler.cpp
     Console/BusMonitor.h
     Console/BusMonitor.cpp
     Console/ModbusRtuAnalyzer.h
@@ -469,7 +471,9 @@ if(BUILD_COMMERCIAL)
     Misc/DeploymentPackager.h
     Misc/ShortcutGenerator.h
     UI/Joysticks/Joysticks.h
+    UI/Joysticks/JoystickOnConnect.h
     UI/Joysticks/JoystickRouter.h
+    UI/Joysticks/JoystickRumble.h
     AI/Logging.h
     AI/KeyVault.h
     AI/CommandRegistry.h
@@ -558,6 +562,7 @@ if(BUILD_COMMERCIAL)
     Misc/DeploymentPackager.cpp
     Misc/ShortcutGenerator.cpp
     UI/Joysticks/Joysticks.cpp
+    UI/Joysticks/JoystickOnConnect.cpp
     UI/Joysticks/JoystickRouter.cpp
     AI/Logging.cpp
     AI/KeyVault.cpp

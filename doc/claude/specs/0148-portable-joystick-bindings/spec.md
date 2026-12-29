@@ -52,7 +52,9 @@ with its value, and a round plot per stick.
   mapping through the backend's standard environment variable.
 - No circularity test (the "Avg Error" figure on the reference page). It grades stick hardware,
   which is not what an operator needs before driving a machine. See Tradeoffs.
-- No rumble, battery level or connection type in the device view.
+- No rumble, battery level or connection type in the device view. *Amended 2026-12-28:*
+  [spec 0149](../0149-joystick-control-on-connect/spec.md) adds a **Test Rumble** button and a
+  rumble command.
 - No change to arming, the send path, pacing, rest-on-loss, slots or per-machine settings.
 - No new API command.
 - Not a picture of the controller. Tiles and plots only.

@@ -295,6 +295,18 @@ ColumnLayout {
             : qsTr("This joystick has no standard layout, so its inputs are numbered. A "
                    + "control bound here works with this joystick on this computer.")
     }
+
+    Button {
+      ToolTip.delay: 700
+      ToolTip.visible: hovered
+      text: qsTr("Test Rumble")
+      Layout.alignment: Qt.AlignVCenter
+      font: Cpp_Misc_CommonFonts.uiFont
+      objectName: "joysticks.testRumble"
+      onClicked: Cpp_Joysticks.testRumble()
+      ToolTip.text: qsTr("Shakes this joystick for a moment. Nothing happens on a joystick "
+                         + "that has no rumble motor.")
+    }
   }
 
   //

@@ -707,8 +707,29 @@ What breaks silently:
   remote client arming physical control of a machine is a consent decision (spec 0098) that has
   not been made. `setArmed(true)` checks the commercial token once, so a moving stick does not
   raise the Pro prompt on every reading.
+- **A project may ask for control on connect; a hand confirms (spec 0149).**
+  `ProjectModel::joystickControlOnConnect` (`Keys::JoystickControlOnConnect`, written only when
+  true). `UI::JoystickOnConnect` is the pure decision over plain data and a `QSettings`
+  (`Joysticks/OnConnect/<project>/<slot>`); `UI::Joysticks` feeds it. What breaks silently:
+  - `engage()` is the one arming door, with the license check. `setArmed()` is the hand's entry
+    and the only caller that confirms a joystick; the connect path calls `engage()` and never
+    confirms.
+  - The request mark is taken inside `ConnectionAboutToOpen` (a direct subscription), where
+    `Core::License::remoteDispatchActive()` and `API::DispatchPolicyScope::active()` (the
+    assistant opens only the second) still say whose connect it is, and dies when the
+    attempt ends unconnected. An API or script connect and an offscreen run never arm.
+  - The verdict is read 250 ms after the link opens, from a timer, and the message box is posted
+    to the event loop. Never open a modal inside `connectedChanged` or `refreshDevices()`.
+  - A link the driver dropped (`lastCloseRequested()` false) restores control on the reopen,
+    after `JoystickRouter::restBound()` re-sends every rest value; an emergency stop is skipped.
+- **Rumble is a command, limited in the module (spec 0149).** `joysticks.rumble`
+  (`JoysticksHandler`, `NoCapability`, sealed-allowed, assistant `confirm`) ends in
+  `UI::Joysticks::rumble()`, which refuses while disarmed and drops what
+  `UI::JoystickRumbleLimiter` does not admit (one per 50 ms per slot, 2 s at most). Disarming
+  stops what a command started. `testRumble()` is the window's button and skips both rules.
 - **Nothing starts until needed.** `QJoysticks` (and SDL with it) is created by the first dialog
-  open or arm, and polls only while armed or while the dialog is open.
+  open or arm, by a connect in a project that asks for control on connect, and polls only while
+  armed, while the dialog is open or while that connect is being decided.
 - **An emergency stop is only ever engaged.** No release, loss or disarm lets go of one, even
   when the binding carries `hold`.
 - **A binding's number is never read under the other layout (spec 0148).** A device the

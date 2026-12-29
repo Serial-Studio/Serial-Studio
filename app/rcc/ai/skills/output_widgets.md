@@ -88,6 +88,15 @@ A joystick binding sends nothing by itself: the user turns on **Joystick
 Control** in the app, and you cannot turn it on for them. Tell them to open
 **Joysticks** and switch it on once the device is connected.
 
+A project can set `joystickControlOnConnect` (Project Editor, **Joystick
+Control on Connect**) so control turns on when the user clicks Connect. It
+still needs the user: they switch control on once per joystick and computer
+to confirm it, and a connect you start through the API never turns it on.
+
+`joysticks.rumble {slot, strength, durationMs}` shakes a joystick (`slot` 0
+is Joystick 1, `strength` 0 to 1, at most 2000 ms, one request per 50 ms per
+joystick). It is refused while Joystick Control is off.
+
 Sliders, knobs and Number text fields enforce `minValue`..`maxValue` before
 `transmit()` runs; a value outside it is out of range and never reaches the
 script, so do not write a range clamp in the function. Read the range with

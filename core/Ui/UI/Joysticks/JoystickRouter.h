@@ -31,6 +31,7 @@ public:
   [[nodiscard]] QStringList slotLost(int slot);
 
   void setArmed(bool armed);
+  void restBound();
   void setSlotLayout(int slot, DataModel::JoystickLayout layout);
   void axisMoved(int slot, int axis, double value);
   void buttonChanged(int slot, int button, bool pressed);

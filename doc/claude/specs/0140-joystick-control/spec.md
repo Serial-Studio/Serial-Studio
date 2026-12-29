@@ -73,6 +73,9 @@ Intel-only binaries and predates this repository's rules.
 7. **R7** — Joystick control has one arming switch, off at every launch and turned off by every
    disconnect. While off, joystick input changes nothing. The switch is in the dialog and is a
    command (toolbar, palette, shortcut), and the main window shows when it is on.
+   *Amended 2026-12-28:* [spec 0149](../0149-joystick-control-on-connect/spec.md) lets a project
+   turn the switch on at a connect the user asked for, once the user has confirmed the joystick,
+   and lifts the "no rumble" non-goal.
 8. **R8** — While armed, if a bound joystick is removed, the application is closing, or a bound
    control leaves the dashboard, each affected position-mode or Hold control is sent its
    Initial Value (or off) once, and the operator is told which joystick or control was lost.

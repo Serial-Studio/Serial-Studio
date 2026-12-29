@@ -6092,6 +6092,30 @@ write error.
 
 **Parameters:** None
 
+### Joysticks Commands - Pro (1)
+
+**Note:** This command needs a Serial Studio Pro license or an active trial.
+
+Reaches a joystick the user drives the dashboard's controls with. No command turns Joystick
+Control on: that is the user's switch. See [Joysticks](Joysticks.md).
+
+#### 🔵 `joysticks.rumble`
+Shake a joystick. Works only while Joystick Control is on.
+
+**Parameters:**
+- `slot` (int, optional): Which joystick, `0` to `15`. `0` is Joystick 1, the default
+- `strength` (number): `0` to `1`; values outside are brought inside. `0` stops a rumble
+- `durationMs` (int): How long, above `0`. Cut to `2000`
+
+**Returns:** `sent` (bool), `slot`, `strength` and `durationMs` as used. Each joystick takes one
+request every 50 ms; one that comes sooner is a success with `sent: false` and a `reason`. The
+command fails with `OPERATION_FAILED` while Joystick Control is off or when no switched-on
+joystick has that number. A joystick with no rumble motor ignores the request.
+
+```javascript
+apiCall("joysticks.rumble", { slot: 0, strength: 0.8, durationMs: 250 });
+```
+
 ### Notifications Commands - Pro (8)
 
 **Note:** These commands require a Serial Studio Pro license.

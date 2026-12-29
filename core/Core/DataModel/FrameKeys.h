@@ -255,6 +255,9 @@ inline constexpr KeyView PlotTimeRange("plotTimeRange");
 inline constexpr KeyView ChangeDrivenTransforms("changeDrivenTransforms");
 inline constexpr KeyView LuaFastMode("luaFastMode");
 
+// Joystick Control on connect (spec 0149); written only when true
+inline constexpr KeyView JoystickControlOnConnect("joystickControlOnConnect");
+
 // Session storage (spec 0138); written only when true
 inline constexpr KeyView SessionFoldRepeats("sessionFoldRepeats");
 inline constexpr KeyView SessionFloat32Samples("sessionFloat32Samples");

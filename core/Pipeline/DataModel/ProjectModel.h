@@ -125,6 +125,10 @@ class ProjectModel : public QObject {
              READ luaFastMode
              WRITE setLuaFastMode
              NOTIFY luaFastModeChanged)
+  Q_PROPERTY(bool joystickControlOnConnect
+             READ joystickControlOnConnect
+             WRITE setJoystickControlOnConnect
+             NOTIFY joystickControlOnConnectChanged)
   Q_PROPERTY(bool sessionFoldRepeats
              READ sessionFoldRepeats
              WRITE setSessionFoldRepeats
@@ -211,6 +215,7 @@ signals:
   void frozenChanged();
   void changeDrivenTransformsChanged();
   void luaFastModeChanged();
+  void joystickControlOnConnectChanged();
   void sessionStorageChanged();
   void jsonFileChanged();
   void projectFileChangedOnDisk();
@@ -404,6 +409,11 @@ public:
   }
 
   [[nodiscard]] bool luaFastMode() const noexcept { return m_luaFastMode; }
+
+  [[nodiscard]] bool joystickControlOnConnect() const noexcept
+  {
+    return m_joystickControlOnConnect;
+  }
 
   [[nodiscard]] bool sessionFoldRepeats() const noexcept { return m_sessionFoldRepeats; }
 
@@ -739,6 +749,7 @@ public slots:
   void setFrozen(const bool frozen);
   void setChangeDrivenTransforms(const bool enabled);
   void setLuaFastMode(const bool enabled);
+  void setJoystickControlOnConnect(const bool enabled);
   void setSessionFoldRepeats(const bool enabled);
   void setSessionFloat32Samples(const bool enabled);
   void requestLuaFastMode(const bool enabled);
@@ -1427,6 +1438,7 @@ private:
   bool m_frozen;
   std::atomic<bool> m_changeDrivenTransforms;
   bool m_luaFastMode;
+  bool m_joystickControlOnConnect;
   bool m_sessionFoldRepeats;
   bool m_sessionFloat32Samples;
   int m_nextUniqueId;

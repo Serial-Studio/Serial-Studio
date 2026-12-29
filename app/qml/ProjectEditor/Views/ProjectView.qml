@@ -264,6 +264,32 @@ Widgets.Pane {
                 }
 
                 //
+                // Joystick Control on connect (spec 0149): the project asks, a hand confirms
+                //
+                Label {
+                  visible: Cpp_CommercialBuild
+                  Layout.alignment: Qt.AlignVCenter
+                  text: qsTr("Joystick Control on Connect:")
+                }
+
+                Widgets.Toggle {
+                  Layout.leftMargin: -9
+                  visible: Cpp_CommercialBuild
+                  objectName: "project.joystickControlOnConnect"
+                  Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
+                  checked: Cpp_JSON_ProjectModel.joystickControlOnConnect
+
+                  ToolTip.delay: 700
+                  ToolTip.visible: hovered
+                  ToolTip.text: qsTr("Turns Joystick Control on each time this project connects, "
+                                     + "so you do not have to. The first time, and whenever a "
+                                     + "different joystick is plugged in, you turn it on once "
+                                     + "yourself. Off by default.")
+
+                  onToggled: Cpp_JSON_ProjectModel.joystickControlOnConnect = checked
+                }
+
+                //
                 // Historian storage (spec 0138): both apply to the next recorded session
                 //
                 Label {

@@ -16,7 +16,10 @@
 #include <QVariantList>
 #include <vector>
 
+#include "Core/Bus/Subscription.h"
+#include "UI/Joysticks/JoystickOnConnect.h"
 #include "UI/Joysticks/JoystickRouter.h"
+#include "UI/Joysticks/JoystickRumble.h"
 #include "UI/Widgets/Output/ControlRegistry.h"
 
 class QJoysticks;
@@ -70,6 +73,9 @@ class Joysticks : public QObject {
   Q_PROPERTY(QVariantList bindings
              READ bindings
              NOTIFY bindingsChanged)
+  Q_PROPERTY(QString onConnectNote
+             READ onConnectNote
+             NOTIFY onConnectNoteChanged)
   // clang-format on
 
 signals:
@@ -81,6 +87,8 @@ signals:
   void learningChanged();
   void connectedChanged();
   void selectedDeviceChanged();
+  void onConnectNoteChanged();
+  void dialogRequested();
 
 private:
   explicit Joysticks();
@@ -104,6 +112,8 @@ public:
   [[nodiscard]] QVariantList buttons() const;
   [[nodiscard]] QVariantList hats() const;
   [[nodiscard]] QVariantList bindings() const;
+  [[nodiscard]] QString onConnectNote() const;
+  [[nodiscard]] JoystickRumbleVerdict rumble(int slot, double strength, int milliseconds);
   [[nodiscard]] Widgets::Output::ControlRegistry& controls() noexcept;
 
 public slots:
@@ -116,11 +126,14 @@ public slots:
   void learn(int groupId, int widgetId);
   void cancelLearn();
   void unbind(int groupId, int widgetId);
+  void testRumble();
 
 private slots:
   void refreshDevices();
   void onTick();
   void onConnectedChanged();
+  void onConnectRequested();
+  void decideOnConnect();
   void onPov(int js, int pov, int angle);
   void onAxis(int js, int axis, qreal value);
   void onButton(int js, int button, bool pressed);
@@ -136,6 +149,12 @@ private:
   };
 
   void start();
+  void engage(bool armed);
+  void stopRumbles();
+  void checkArrivals(const std::vector<Device>& before);
+  void warn(const JoystickOnConnectDecision& decision);
+  [[nodiscard]] JoystickSeat seat(const Device& device) const;
+  [[nodiscard]] JoystickOnConnectState onConnectState() const;
   void syncLayouts();
   void updateTimers();
   void snapshotAxes();
@@ -148,6 +167,7 @@ private:
   [[nodiscard]] QString bindingStatus(const DataModel::OutputWidget& widget) const;
 
 private:
+  bool m_linkUp;
   bool m_dialogOpen;
   int m_learnGroup;
   int m_learnWidget;
@@ -155,12 +175,17 @@ private:
   QJoysticks* m_joysticks;
   QTimer m_tickTimer;
   QTimer m_readTimer;
+  QTimer m_decideTimer;
   QSettings m_settings;
   QElapsedTimer m_tickClock;
+  QElapsedTimer m_rumbleClock;
   std::vector<Device> m_devices;
   QHash<int, double> m_learnBaseline;
   Widgets::Output::ControlRegistry m_controls;
   JoystickRouter m_router;
+  JoystickOnConnect m_onConnect;
+  JoystickRumbleLimiter m_rumbles;
+  Core::Bus::Subscription m_connectHook;
 };
 
 }  // namespace UI

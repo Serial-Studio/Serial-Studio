@@ -138,6 +138,9 @@ void DataModel::ProjectPersistence::serializeDocumentScalars(QJsonObject& json) 
   json.insert(Keys::Frozen, m_model.m_frozen);
   json.insert(Keys::ChangeDrivenTransforms, m_model.changeDrivenTransforms());
   json.insert(Keys::LuaFastMode, m_model.m_luaFastMode);
+  if (m_model.m_joystickControlOnConnect)
+    json.insert(Keys::JoystickControlOnConnect, true);
+
   json.insert(Keys::HexadecimalDelimiters, m_model.m_hexadecimalDelimiters);
 
   if (m_model.m_sessionFoldRepeats)

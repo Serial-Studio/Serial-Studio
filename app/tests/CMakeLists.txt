@@ -2979,6 +2979,35 @@ if(BUILD_COMMERCIAL)
 endif()
 
 #
+# Joystick Control on connect (spec 0149 AC2 to AC6): the decision and its per-project records
+# take plain data and a QSettings, so the test points them at a temporary ini file. No joystick
+# library, no licence and no singleton. A Pro source, so a Pro configure only.
+#
+if(BUILD_COMMERCIAL)
+  ss_add_unit_test(tst_joystick_on_connect
+    SOURCES tst_joystick_on_connect.cpp
+            ${SS_CORE_SRC}/Ui/UI/Joysticks/JoystickOnConnect.cpp
+    LIBS    Qt6::Core
+            Qt6::Gui
+            SerialStudio::Core
+  )
+endif()
+
+#
+# The limits on a commanded joystick rumble (spec 0149 AC12, AC13) live in a header that takes
+# the time as an argument, so the test moves the clock by hand. A Pro source, so a Pro configure
+# only.
+#
+if(BUILD_COMMERCIAL)
+  ss_add_unit_test(tst_joystick_rumble
+    SOURCES tst_joystick_rumble.cpp
+    LIBS    Qt6::Core
+            Qt6::Gui
+            SerialStudio::Core
+  )
+endif()
+
+#
 # The keypad entry rules and the command-line history (spec 0118 AC3, AC4) are pure functions in
 # OutputTextEntry.cpp, already part of SerialStudio::Core.
 #

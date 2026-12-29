@@ -64,6 +64,27 @@ There are two ways to switch it:
 
 A stick that is already pushed over when you turn control on does nothing until it moves. Joysticks keep driving while another window has the focus.
 
+### Turning it on when the project connects
+
+A project you drive with a joystick every time can turn Joystick Control on for you. In the Project Editor, open the project's settings and switch on **Joystick Control on Connect**. The setting is saved in the project file.
+
+From then on, clicking **Connect** turns Joystick Control on, and a notification says so. Before that happens the first time, Serial Studio asks you to confirm the joystick:
+
+1. Connect. A message says Joystick Control is off and offers to open the Joysticks window.
+2. Check that the joystick listed there is the one in your hands.
+3. Turn on **Joystick Control** yourself, once.
+
+That confirms the joystick for this project on this computer. A line under the switch tells you whether the project still waits for that step.
+
+Serial Studio asks again when a different joystick has the number the project uses. The joystick is known by its name, so another gamepad of the same model counts as the same one, and a gamepad of another model does not. If a different joystick is plugged in while control is on, control turns off and the controls go back to rest.
+
+Some connections never turn control on:
+
+- One started by an API client or by a script. Only your own click on **Connect** counts.
+- One in a project with no control bound to a joystick, or with no joystick plugged in.
+
+When the device drops the link and comes back by itself, Serial Studio sends the rest value to each **Position** and **Hold** control and then turns control back on, as long as the same joystick is still there. If you disconnected yourself, the next connect is decided as any other.
+
 ## Sticks and triggers
 
 A slider or a knob takes an axis. Its options are on the control's page in the Project Editor, under **Joystick**:
@@ -116,6 +137,25 @@ Serial Studio puts a control back to rest when the joystick that was holding it 
 A **Position** control is sent its **Initial Value**. A **Hold** control is switched off. A **Rate** control and a control you flipped with a press keep the value you left them at, since you did not let go of anything. Only controls the joystick has moved since control was turned on are touched.
 
 When a joystick is unplugged while control is on, a notification names it and the controls that were sent to rest.
+
+## Rumble
+
+**Test Rumble** in the Joysticks window shakes the selected joystick for a moment. It works whether or not Joystick Control is on, and does nothing on a joystick that has no rumble motor.
+
+A script or an API client shakes a joystick with the `joysticks.rumble` command, for example when a limit is reached. From a project script:
+
+```javascript
+apiCall("joysticks.rumble", { slot: 0, strength: 0.8, durationMs: 250 });
+```
+
+`slot` 0 is Joystick 1. The command has these limits:
+
+- It works only while Joystick Control is on, so nothing shakes a joystick you have not switched on.
+- `strength` is held between 0 and 1. A strength of 0 stops a rumble that is playing.
+- One request lasts at most 2 seconds.
+- Each joystick takes one request every 50 ms. A request that comes sooner is dropped, and the reply says `sent: false`.
+
+Turning Joystick Control off stops a rumble a command started.
 
 ## What stays the same
 

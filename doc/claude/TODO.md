@@ -28,6 +28,13 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 
 ## Code follow-ups
 
+- [ ] [Spec 0149](specs/0149-joystick-control-on-connect/spec.md) (Joystick Control on connect,
+  rumble) is in the tree, compiled by nobody yet. What settles it: a build, then `ctest -R
+  "tst_joystick_on_connect|tst_joystick_rumble|tst_joystick_router"` and the three command-table
+  suites, `pytest tests/integration/test_joystick_on_connect.py
+  tests/integration/test_joystick_rumble.py`, and AC7, AC8, AC9 and AC16 by hand with a gamepad.
+  Still owed: `--dump-api-schema` for `joysticks.rumble`, then `sanitize-commit.py`.
+  `ProjectLoader.cpp` is 2 lines over the 1500-line cap.
 - [ ] [Spec 0148](specs/0148-portable-joystick-bindings/spec.md) (portable joystick bindings) is
   in the tree, compiled by nobody yet. What settles it: a build, then the `ctest` suites
   `tst_joystick_binding`, `tst_joystick_router` and `tst_frame_serialization`, and AC1, AC6 and

@@ -149,6 +149,32 @@ void UI::JoystickRouter::setArmed(const bool armed)
 }
 
 /**
+ * @brief Sends its rest value to every control a joystick holds by position or by a held
+ *        button, whether or not it was driven: after a link came back by itself the device
+ *        may have missed the rest values sent while it was gone (spec 0149 R12). An emergency
+ *        stop is never let go of.
+ */
+void UI::JoystickRouter::restBound()
+{
+  const int count = m_port.controlCount();
+  SS_ASSERT_LOG(count >= 0);
+
+  for (int i = 0; i < count; ++i) {
+    const auto& config = m_port.controlConfig(i);
+    const bool stop    = config.style == DataModel::OutputWidgetStyle::EmergencyStop;
+    if (stop || !DataModel::joystickRestsOnLoss(config.joystick))
+      continue;
+
+    if (config.joystick.input == DataModel::JoystickInput::Axis)
+      m_port.setControlValue(i, config.initialValue);
+    else
+      m_port.setControlLatched(i, false);
+
+    m_port.flushControl(i);
+  }
+}
+
+/**
  * @brief Says which layout the joystick in @p slot reports in (spec 0148). A slot whose layout
  *        changes holds a different kind of device, so what the old one was holding goes to
  *        rest and its readings are forgotten, exactly as if it had been pulled.

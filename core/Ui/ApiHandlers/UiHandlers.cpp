@@ -33,6 +33,7 @@
 #include "ApiHandlers/WorkspacesHandler.h"
 
 #ifdef BUILD_COMMERCIAL
+#  include "ApiHandlers/JoysticksHandler.h"
 #  include "ApiHandlers/NotificationsHandler.h"
 #endif
 
@@ -55,5 +56,6 @@ void UI::ApiHandlers::registerAll(const std::unique_ptr<UI::Alarms::AlarmAnnunci
   API::Handlers::DiagnosticsHandler::registerCommands();
 #ifdef BUILD_COMMERCIAL
   API::Handlers::NotificationsHandler::registerCommands();
+  API::Handlers::JoysticksHandler::registerCommands();
 #endif
 }
