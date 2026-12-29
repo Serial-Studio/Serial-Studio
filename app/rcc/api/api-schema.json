@@ -3187,6 +3187,28 @@
         ]
     },
     {
+        "description": "Rumble a joystick while Joystick Control is on (params: slot?, strength, durationMs)",
+        "name": "joysticks.rumble",
+        "properties": {
+            "durationMs": {
+                "description": "How long, in milliseconds; at most 2000",
+                "type": "integer"
+            },
+            "slot": {
+                "description": "Which joystick, as a binding's slot stores it: 0 is Joystick 1 (default 0)",
+                "type": "integer"
+            },
+            "strength": {
+                "description": "0 to 1; 0 stops the rumble",
+                "type": "number"
+            }
+        },
+        "required": [
+            "strength",
+            "durationMs"
+        ]
+    },
+    {
         "description": "Activate the stored license key against the server",
         "name": "licensing.activate",
         "properties": {

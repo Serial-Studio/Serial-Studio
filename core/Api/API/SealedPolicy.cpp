@@ -205,6 +205,7 @@ static constexpr QLatin1StringView kAllowed[] = {
   QLatin1StringView("io.usb.setOutEndpointIndex"),
   QLatin1StringView("io.usb.setTransferMode"),
   QLatin1StringView("io.writeData"),
+  QLatin1StringView("joysticks.rumble"),
   QLatin1StringView("licensing.activate"),
   QLatin1StringView("licensing.activateOffline"),
   QLatin1StringView("licensing.deactivate"),

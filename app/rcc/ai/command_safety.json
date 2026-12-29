@@ -230,6 +230,7 @@
     "extensions.saveState",
     "influx.setEnabled",
     "io.opcua.exportCertificate",
+    "joysticks.rumble",
     "mdf4Export.close",
     "mdf4Export.setEnabled",
     "mdf4Player.close",

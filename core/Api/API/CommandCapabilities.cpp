@@ -330,6 +330,7 @@ static constexpr QLatin1StringView kPlain[] = {
   QLatin1StringView("io.usb.setIsoPacketSize"),
   QLatin1StringView("io.usb.setOutEndpointIndex"),
   QLatin1StringView("io.usb.setTransferMode"),
+  QLatin1StringView("joysticks.rumble"),
   QLatin1StringView("licensing.activate"),
   QLatin1StringView("licensing.activateOffline"),
   QLatin1StringView("licensing.deactivate"),
