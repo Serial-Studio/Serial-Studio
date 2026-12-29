@@ -84,6 +84,9 @@ Popup {
   transformOrigin: Popup.BottomLeft
   closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutsideParent
 
+  palette.base: Cpp_ThemeManager.colors["base"]
+  palette.button: Cpp_ThemeManager.colors["button"]
+
   enter: Widgets.PopupEnter {}
   exit: Widgets.PopupExit {}
 

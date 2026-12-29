@@ -472,6 +472,9 @@ Item {
               x: settingsButton.width - width
               closePolicy: Popup.CloseOnEscape | Popup.CloseOnPressOutsideParent
 
+              palette.base: Cpp_ThemeManager.colors["base"]
+              palette.button: Cpp_ThemeManager.colors["button"]
+
               background: Rectangle {
                 radius: 4
                 opacity: 0.95

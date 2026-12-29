@@ -23,11 +23,13 @@ import QtQuick
 import QtQuick.Controls
 
 //
-// A Switch that voices the Toggle Changed event (spec 0087 R16) and takes the theme highlight
+// A Switch that voices Toggle Changed (spec 0087 R16); sets the roles Windows dark mode tints blue
 //
 Switch {
   id: root
 
+  palette.base: Cpp_ThemeManager.colors["base"]
+  palette.button: Cpp_ThemeManager.colors["button"]
   palette.highlight: Cpp_ThemeManager.colors["switch_highlight"]
   onToggled: Cpp_UI_Alarms.playEvent("toggle")
 }

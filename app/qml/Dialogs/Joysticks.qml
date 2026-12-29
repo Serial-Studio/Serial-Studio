@@ -197,6 +197,8 @@ Widgets.SmartDialog {
                 objectName: "joysticks.armed"
                 enabled: Cpp_Joysticks.connected
                 Layout.alignment: Qt.AlignVCenter
+                palette.base: Cpp_ThemeManager.colors["base"]
+                palette.button: Cpp_ThemeManager.colors["button"]
                 onToggled: {
                   Cpp_Joysticks.armed = checked
                   checked = Qt.binding(() => Cpp_Joysticks.armed)

@@ -102,6 +102,8 @@ Item {
       objectName: !root.lever && root.idPrefix.length > 0 ? root.idPrefix + ".toggle" : ""
 
       palette.highlight: root.color
+      palette.base: Cpp_ThemeManager.colors["base"]
+      palette.button: Cpp_ThemeManager.colors["button"]
 
       onToggled: {
         root.flip()

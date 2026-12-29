@@ -28,5 +28,7 @@ import QtQuick.Controls
 RadioButton {
   id: root
 
+  palette.base: Cpp_ThemeManager.colors["base"]
+  palette.button: Cpp_ThemeManager.colors["button"]
   onToggled: Cpp_UI_Alarms.playEvent("toggle")
 }
