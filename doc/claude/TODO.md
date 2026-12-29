@@ -31,8 +31,8 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 - [ ] [Spec 0148](specs/0148-portable-joystick-bindings/spec.md) (portable joystick bindings) is
   in the tree, compiled by nobody yet. What settles it: a build, then the `ctest` suites
   `tst_joystick_binding`, `tst_joystick_router` and `tst_frame_serialization`, and AC1, AC6 and
-  AC7 by hand with a gamepad. Still owed: dump `app/rcc/api/api-schema.json` from the built app
-  and run `sanitize-commit.py`.
+  AC7 by hand with a gamepad. Still owed: `sanitize-commit.py`, once the tree holds no one
+  else's uncommitted files.
 - [ ] [Spec 0137](specs/0137-startup-stall-evidence/spec.md) (startup stall evidence) was written
   on a machine with no compile database, so CI is its first build. A green run answers all of
   it: the `ctest` suites `tst_startup_trace`, `tst_workspace_fallback` and `tst_theme_catalog`,
