@@ -34,12 +34,16 @@
 #  include <mimalloc.h>
 #endif
 
+#include "API/HandlerContext.h"
+#include "ApiHandlers/DashboardHandler.h"
 #include "Core/AppInfo.h"
+#include "Core/Services.h"
 #include "Core/StartupTrace.h"
 #include "IO/ConnectionManager.h"
 #include "Misc/CLI.h"
 #include "Misc/CrashTracker.h"
 #include "Misc/DeploymentSession.h"
+#include "Misc/FramePacing.h"
 #include "Misc/GraphicsBackend.h"
 #include "Misc/HighDpiScaling.h"
 #include "Misc/ModuleManager.h"
@@ -48,6 +52,7 @@
 #include "Platform/AppPlatform.h"
 #include "Platform/KioskSession.h"
 #include "SessionContext.h"
+#include "UI/Widgets/SessionExplorer.h"
 
 /**
  * @brief Configures QApplication name/org/version metadata and global Qt attributes.
@@ -99,6 +104,9 @@ static bool bootstrapModuleManager(Misc::ModuleManager& moduleManager,
   moduleManager.setEphemeralSession(cli.runtimeMode());
   moduleManager.configureUpdater();
   moduleManager.registerQmlTypes();
+#ifdef BUILD_COMMERCIAL
+  Widgets::SessionExplorer::registerQmlType();
+#endif
   kioskSession.configure(cli.kioskScreen(), cli.kioskReserveLeft(), cli.kioskControl());
 
   const QString settingsSuffix =
@@ -200,6 +208,24 @@ static void armStartupFinish(QApplication& app, bool headless)
 }
 
 /**
+ * @brief Starts the dashboard pacing figures (spec 0145) on the main window and lets
+ *        dashboard.getStatus read them. A headless run has no window to measure and reports so.
+ */
+static void attachFramePacing(Misc::FramePacing& pacing, bool headless)
+{
+  QQuickWindow* main_window = nullptr;
+  const auto windows        = QGuiApplication::allWindows();
+  for (auto* window : windows)
+    if (!headless && main_window == nullptr && window->objectName() == QLatin1String("main"))
+      main_window = qobject_cast<QQuickWindow*>(window);
+
+  auto& services = Core::services();
+  pacing.attach(
+    main_window, services.timerEvents, services.bus, API::handlerContext().connectionManager);
+  API::Handlers::DashboardHandler::bindFramePacing(&pacing);
+}
+
+/**
  * @brief Brings the session up and runs the event loop, returning the process exit status. A UI
  *        that fails to load returns here rather than out of the caller, so the teardown ladder
  *        below runs on both paths.
@@ -242,7 +268,12 @@ static int runConfiguredSession(QApplication& app,
 
   Platform::AppPlatform::installTerminationHandler();
   armStartupFinish(app, headless);
+
+  Misc::FramePacing pacing;
+  attachFramePacing(pacing, headless);
   const int status = app.exec();
+  API::Handlers::DashboardHandler::bindFramePacing(nullptr);
+  pacing.detach();
   teardownTrace("event-loop-exited");
   return status;
 }

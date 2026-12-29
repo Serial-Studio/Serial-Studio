@@ -40,7 +40,17 @@
 #include "DataModel/Project/ProjectSealing.h"
 #include "DataModel/ProjectModel.h"
 #include "DSP.h"
+#include "Misc/FramePacing.h"
 #include "UI/Dashboard.h"
+
+//--------------------------------------------------------------------------------------------------
+// Constants
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief The pacing object the composition root attached to the main window, or null.
+ */
+static const Misc::FramePacing* s_framePacing = nullptr;
 
 //--------------------------------------------------------------------------------------------------
 // Command registration
@@ -737,6 +747,52 @@ static QJsonObject plotMemoryJson(const UI::PlotMemoryReport& report)
 }
 
 /**
+ * @brief Binds the pacing figures getStatus reports (spec 0145); null unbinds before the object
+ *        dies. Interface thread, like every command.
+ */
+void API::Handlers::DashboardHandler::bindFramePacing(const Misc::FramePacing* pacing) noexcept
+{
+  s_framePacing = pacing;
+}
+
+/**
+ * @brief Serializes one set of pacing figures, times in milliseconds.
+ */
+static QJsonObject pacingFiguresJson(const Misc::PacingFigures& figures)
+{
+  constexpr double kNsPerMs = 1e6;
+
+  QJsonObject o;
+  o[QStringLiteral("ticks")]        = static_cast<double>(figures.ticks);
+  o[QStringLiteral("lateTicks")]    = static_cast<double>(figures.lateTicks);
+  o[QStringLiteral("worstTickMs")]  = static_cast<double>(figures.worstTickNs) / kNsPerMs;
+  o[QStringLiteral("frames")]       = static_cast<double>(figures.frames);
+  o[QStringLiteral("lateFrames")]   = static_cast<double>(figures.lateFrames);
+  o[QStringLiteral("worstFrameMs")] = static_cast<double>(figures.worstFrameNs) / kNsPerMs;
+  return o;
+}
+
+/**
+ * @brief Serializes the pacing report for getStatus; zeros and measured=false with no window.
+ */
+static QJsonObject framePacingJson()
+{
+  Misc::PacingSnapshot snapshot{
+    false, 0, {0, 0, 0, 0, 0, 0},
+      {0, 0, 0, 0, 0, 0}
+  };
+  if (s_framePacing != nullptr)
+    snapshot = s_framePacing->snapshot();
+
+  QJsonObject o;
+  o[QStringLiteral("measured")] = snapshot.measured;
+  o[QStringLiteral("periodMs")] = snapshot.periodMs;
+  o[QStringLiteral("total")]    = pacingFiguresJson(snapshot.total);
+  o[QStringLiteral("recent")]   = pacingFiguresJson(snapshot.recent);
+  return o;
+}
+
+/**
  * @brief Get all dashboard configuration settings
  */
 API::CommandResponse API::Handlers::DashboardHandler::getStatus(const QString& id,
@@ -773,6 +829,7 @@ API::CommandResponse API::Handlers::DashboardHandler::getStatus(const QString& i
   result[QStringLiteral("running")]           = running;
   const auto plotMemory                       = dashboard.plotMemory();
   result[QStringLiteral("plotMemory")]        = plotMemoryJson(plotMemory);
+  result[QStringLiteral("framePacing")]       = framePacingJson();
 
   int railLimited = 0;
   for (const auto& curve : plotMemory.inexact)

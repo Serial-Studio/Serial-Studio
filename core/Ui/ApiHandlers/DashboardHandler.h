@@ -23,6 +23,10 @@
 
 #include "Core/Api/CommandProtocol.h"
 
+namespace Misc {
+class FramePacing;
+}  // namespace Misc
+
 namespace API::Handlers {
 /**
  * @brief Handler for dashboard configuration commands.
@@ -30,6 +34,7 @@ namespace API::Handlers {
 class DashboardHandler {
 public:
   static void registerCommands();
+  static void bindFramePacing(const Misc::FramePacing* pacing) noexcept;
 
 private:
   static void registerModeAndFpsCommands();

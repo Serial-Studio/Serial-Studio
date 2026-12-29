@@ -23,6 +23,7 @@ Logging telemetry from a test stand or a vehicle, where a few milliseconds of un
 | CSV timestamps come in clumps | Frames extracted from one read share the chunk's timestamp, within nanoseconds (see [Timestamp ownership](#timestamp-ownership)) | Nothing. The clump is the arrival time of the read, which is all the driver measured. |
 | The dashboard looks laggy at 100 kHz | The dashboard redraws at the UI refresh rate on purpose, not at the input rate | The rate is set under **Plotting > UI Refresh Rate (Hz)** in [Preferences](Preferences.md) (default 60, range 1 to 240). Open the CSV or the Historian (Pro) for full-rate data. |
 | A widget skips frames | Widgets sample the latest data on each redraw, not per frame | Nothing. Export and the Historian see every frame. |
+| Plots stutter or move in steps | The window is drawing late: the display tick is being delayed, or frames are presented long after the tick that changed them | Read the pacing figures described under [Dashboard runs on the GUI thread](#dashboard-runs-on-the-gui-thread). |
 | The dashboard updates late or in jumps while a [dataset transform](Dataset-Transforms.md) is active | Transforms run on the pipeline thread, so a heavy one (regex, JSON parsing, tight Lua loops) delays every block flush behind it. The window stays responsive; only the data is late. | Profile it. For expensive per-frame math, work offline against the Historian database. |
 
 ## What is and isn't guaranteed
@@ -71,6 +72,13 @@ The pipeline thread flushes a shared, trimmed copy of the current block into eac
 ### Dashboard runs on the GUI thread
 
 The dashboard drains finished blocks on each UI refresh tick and renders whatever has accumulated since the last tick. At the 256 kHz benchmark rate and the default 60 Hz tick, that comes to about 4,300 frames per redraw, and they arrive as several blocks because each block flushes at 64 samples (frame mode) or 4096 (stream mode). Consumers drain their own queues independently of the dashboard.
+
+To find out whether the dashboard is keeping up with its own refresh rate, read `framePacing` from the `dashboard.getStatus` [API](API-Reference.md) command while the dashboard is running. It holds two measurements, each as a total since the link opened and over the last ten seconds:
+
+- **Late ticks** (`lateTicks` out of `ticks`): display ticks that arrived more than one and a half periods after the previous one. A high share means the GUI thread is busy between ticks, usually with too many widgets for the refresh rate.
+- **Late frames** (`lateFrames` out of `frames`): ticks that changed the dashboard and then waited more than two periods before the window presented a frame. A high share while late ticks stay low means the drawing is the slow part, not the GUI thread.
+
+A handful of late ticks while you resize or move the window is normal. If the ten-second figures stay high with the window left alone, lower **UI Refresh Rate (Hz)**, close plots, or shorten the plot time range. An idle dashboard presents no frames, and that is not counted as late; neither is a window that is minimized or hidden. The figures cover the main window only, and a headless run reports `measured: false`.
 
 ## Timestamp ownership
 
