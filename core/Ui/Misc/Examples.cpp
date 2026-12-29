@@ -369,7 +369,9 @@ void Misc::Examples::onContentsReply()
 
 /**
  * @brief Handles individual file download completion and triggers the next
- *        download. Auto-opens the project file when all downloads complete.
+ *        download. Auto-opens the project file when all downloads complete. The folder is
+ *        shown only when the manifest says the example has a step to run by hand from it
+ *        (`revealFolder`), or when no project opens and the files are all there is to see.
  */
 void Misc::Examples::onFileDownloadReply()
 {
@@ -406,17 +408,15 @@ void Misc::Examples::onFileDownloadReply()
   m_loading = false;
   Q_EMIT loadingChanged();
 
-  Misc::Utilities::revealFile(m_downloadPath);
+  const auto example      = selectedExample();
+  const auto project_file = example.value("projectFileName").toString();
+  const auto project_path = m_downloadPath + "/" + project_file;
+  const bool has_project  = !project_file.isEmpty() && QFile::exists(project_path);
+  if (!has_project || example.value("revealFolder").toBool())
+    Misc::Utilities::revealFile(m_downloadPath);
 
-  if (m_selectedIndex >= 0 && m_selectedIndex < m_filteredExamples.count()) {
-    const auto example      = m_filteredExamples.at(m_selectedIndex).toMap();
-    const auto project_file = example.value("projectFileName").toString();
-    if (!project_file.isEmpty()) {
-      const auto path = m_downloadPath + "/" + project_file;
-      if (QFile::exists(path))
-        Q_EMIT projectFileReady(path);
-    }
-  }
+  if (has_project)
+    Q_EMIT projectFileReady(project_path);
 }
 
 //--------------------------------------------------------------------------------------------------

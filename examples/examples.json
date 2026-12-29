@@ -8,7 +8,8 @@
     "hasProjectFile": true,
     "projectFileName": "AcknowledgedCommands.ssproj",
     "hasScreenshot": false,
-    "requiresPro": true
+    "requiresPro": true,
+    "revealFolder": true
   },
   {
     "id": "Project Tutorial",
@@ -19,7 +20,8 @@
     "hasProjectFile": true,
     "projectFileName": "tutorial.ssproj",
     "hasScreenshot": false,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "ANSI Color Test",
@@ -30,7 +32,8 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "API Test",
@@ -41,7 +44,8 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "BLE Battery",
@@ -85,7 +89,8 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": true,
-    "requiresPro": true
+    "requiresPro": true,
+    "revealFolder": true
   },
   {
     "id": "Dual Drone Telemetry",
@@ -151,7 +156,8 @@
     "hasProjectFile": true,
     "projectFileName": "HexadecimalADC.ssproj",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "Hydrogen",
@@ -217,7 +223,8 @@
     "hasProjectFile": true,
     "projectFileName": "LTE Modem.ssproj",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "MCP Client",
@@ -229,7 +236,8 @@
     "projectFileName": "",
     "hasScreenshot": true,
     "screenshotFileName": "diagram.jpg",
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "Modbus PLC Simulator",
@@ -251,7 +259,8 @@
     "hasProjectFile": true,
     "projectFileName": "OPC UA PLC Simulator.ssproj",
     "hasScreenshot": true,
-    "requiresPro": true
+    "requiresPro": true,
+    "revealFolder": true
   },
   {
     "id": "MPU6050",
@@ -262,7 +271,8 @@
     "hasProjectFile": true,
     "projectFileName": "MPU6050.ssproj",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "MQTT Subscriber Example",
@@ -284,7 +294,8 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "Protobuf Example",
@@ -306,7 +317,8 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "RC Plane Simulator",
@@ -350,7 +362,8 @@
     "hasProjectFile": true,
     "projectFileName": "system-monitor.ssproj",
     "hasScreenshot": true,
-    "requiresPro": true
+    "requiresPro": true,
+    "revealFolder": true
   },
   {
     "id": "Testo T549i",
@@ -373,7 +386,8 @@
     "hasProjectFile": true,
     "projectFileName": "TinyGPS.ssproj",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "UDP Function Generator",
@@ -384,7 +398,8 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": true,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   },
   {
     "id": "Vibration Test Rig",
@@ -417,6 +432,7 @@
     "hasProjectFile": false,
     "projectFileName": "",
     "hasScreenshot": false,
-    "requiresPro": false
+    "requiresPro": false,
+    "revealFolder": true
   }
 ]
