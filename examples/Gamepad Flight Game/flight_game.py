@@ -83,10 +83,12 @@ SEA = 0.24
 CEILING = 1600.0
 FLOOR = 150.0
 
-# The planet is the height map seen from far above, bent over a sphere.
+# The planet is the height map seen from far above, bent over a sphere. Its
+# edge is drawn as a circle PLANET_DISC focal lengths in radius.
 PLANET_SHRINK = 10.0
 PLANET_RADIUS = 9400.0
 PLANET_RELIEF = 0.18
+PLANET_DISC = 2.0
 
 # ------------------------------------------------------------------------------
 # Game rules
@@ -210,7 +212,9 @@ class Renderer:
 
     Each screen column casts one ray across the height map and keeps the
     nearest ground that covers each pixel. The ground falls away with the
-    square of the distance, which bends the horizon into the limb of a planet.
+    square of the distance, faster toward the sides of the picture, so the
+    horizon is the circular edge of a planet. Hills flatten out before they
+    reach that edge, which keeps it smooth.
     The view is drawn level, a little larger than the picture, then rotated by
     the bank angle and cropped, so the corners never show. Columns are
     independent, so the picture is drawn in vertical strips on a few threads.
@@ -417,8 +421,14 @@ class Renderer:
         ix = np.floor(gx).astype(np.int32) & (n - 1)
         iy = np.floor(gy).astype(np.int32) & (n - 1)
 
-        ground = self.terrain.height[iy, ix] * PLANET_RELIEF
-        ground -= (z * z)[:, None] * (1.0 + u * u)[None, :] / (2.0 * PLANET_RADIUS)
+        dip = math.sqrt(2.0 * eye[2] / PLANET_RADIUS)
+        side = np.minimum(u * u, 0.96 * PLANET_DISC**2)
+        edge = dip + PLANET_DISC - np.sqrt(PLANET_DISC**2 - side)
+        bend = (edge / dip) ** 2
+        reach = math.sqrt(2.0 * eye[2] * PLANET_RADIUS) / np.sqrt(bend)
+        relief = np.clip(2.0 - 2.5 * z[:, None] / reach[None, :], 0.0, 1.0)
+        ground = self.terrain.height[iy, ix] * (PLANET_RELIEF * relief)
+        ground -= (z * z)[:, None] * bend[None, :] / (2.0 * PLANET_RADIUS)
 
         ys = horizon + (eye[2] - ground) * (focal / z)[:, None]
         yi = np.clip(ys, 0, fh).astype(np.int32)
@@ -1016,7 +1026,6 @@ class Game:
         self.vspeed = 0.0
         self.throttle = 55.0
         self.g_load = 1.0
-        self.boost = 100.0
         self.boosting = 0.0
         self.hull = 100.0
         self.score = 0
@@ -1299,11 +1308,9 @@ class Game:
         pull = 1.0 / max(math.cos(self.roll), 0.3) + q * self.speed / 40.0
         self.g_load = clamp(pull, -2.0, 9.0)
 
-        boosting = boost_cmd if self.boost > 1.0 else 0.0
-        self.boost = clamp(self.boost + (9.0 - 34.0 * boosting) * dt, 0.0, 100.0)
-        self.boosting += (boosting - self.boosting) * min(1.0, 4.0 * dt)
+        self.boosting += (boost_cmd - self.boosting) * min(1.0, 4.0 * dt)
 
-        target = 70.0 + 1.1 * throttle + 120.0 * boosting - 55.0 * brake_cmd
+        target = 70.0 + 1.1 * throttle + 120.0 * boost_cmd - 55.0 * brake_cmd
         self.speed += (target - self.speed) * 0.9 * dt
         self.speed = clamp(self.speed, 45.0, 320.0)
 
@@ -1520,7 +1527,6 @@ class Game:
 
             self.cells.remove(cell)
             self.hull = min(100.0, self.hull + 25.0)
-            self.boost = 100.0
             self.say("REPAIR CELL  HULL +25")
             self.sounds.append(("heal", 1.0))
             self.buzz(0.3, 120)
@@ -1597,7 +1603,7 @@ class Game:
             "%.0f" % (self.speed * 3.6),
             "%.1f" % self.vspeed,
             "%.0f" % self.throttle,
-            "%.0f" % self.boost,
+            "%.0f" % (self.boosting * 100.0),
             "%.2f" % self.g_load,
             "%.0f" % self.hull,
             "%d" % self.score,

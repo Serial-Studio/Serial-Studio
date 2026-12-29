@@ -25,7 +25,7 @@ Image View, gauges, Canvas radar ◄── UDP 9000 ◄── JPEG + telemetry +
 | Cockpit View (Image View) | The picture out of the cockpit | JPEG frames, found in the byte stream by autodetect |
 | Radar (Canvas Widget) | Gates, drones and asteroids around you, nose up | One text dataset that lists every contact |
 | Attitude (Gyroscope) | Pitch, roll and yaw | Telemetry |
-| Flight Instruments | Speed, compass, height above the planet, afterburner charge, altitude plot | Telemetry |
+| Flight Instruments | Speed, compass, height above the planet, afterburner, altitude plot | Telemetry |
 | Mission (Data Grid) | Score, gates, combo, time left, hull | Telemetry |
 | Flight Controls (Output Panel) | Six sliders and two buttons | You |
 | Game Sound (Audio source) | Nothing on the dashboard; it plays the sound | Samples the frame parser writes to it |
@@ -93,9 +93,9 @@ The bindings use the standard gamepad layout, so they name the same stick, trigg
 - Each gate is worth 100 points times your combo, and adds a few seconds to the clock. A missed gate resets the combo.
 - Red drones are worth 150 points times your combo and 3 seconds. Hold **Fire** with one near the crosshair.
 - A drone that has you in front of it fires red bolts at where you are heading. A bolt costs 12 hull, so change course when you see one coming. The radar shows bolts as amber dots.
-- The afterburner drains its charge and recharges when you let go.
+- The afterburner makes you faster for as long as you hold it.
 - Asteroids tumble across the course. Hitting one costs 12 to 32 hull, more for a bigger one. Shooting one is worth 50 points times your combo, or 25 for a small one. A big asteroid breaks into pieces that fly apart, and each piece can still hit you.
-- A green repair cell near the course gives back 25 hull and refills the afterburner.
+- A green repair cell near the course gives back 25 hull.
 - Every 5 gates you enter the next sector, for 250 points times its number. Each sector has more and faster asteroids and drones that fire more often, and from sector 3 the gates move up and down.
 - The gamepad rumbles when you hit something, when something explodes near you, when you take damage and when the game ends. This needs Joystick Control to be on.
 - The game ends when the hull or the clock reaches zero. **Fire** then flies again and **Menu** goes back to the title.
@@ -126,7 +126,7 @@ Commands travel the other way as text lines to UDP port 9001, one per control, i
 
 ## How the picture is made
 
-The planet is a 2048 x 2048 height map built from filtered random noise that tiles in both directions, coloured as land, sea and cloud. Each screen column casts one ray across it and keeps the nearest ground that covers each pixel, the method flight games used before 3D graphics cards. The ground drops away with the square of the distance, which bends the horizon into a curve. `numpy` does this for a whole strip of columns at once, and a few threads share the strips. The view is drawn level, then rotated by the bank angle and cropped.
+The planet is a 2048 x 2048 height map built from filtered random noise that tiles in both directions, coloured as land, sea and cloud. Each screen column casts one ray across it and keeps the nearest ground that covers each pixel, the method flight games used before 3D graphics cards. The ground drops away with the square of the distance, faster toward the sides of the picture, so the horizon is the circular edge of a planet, and hills flatten out before they reach it. `numpy` does this for a whole strip of columns at once, and a few threads share the strips. The view is drawn level, then rotated by the bank angle and cropped.
 
 An explosion is a few dozen particles (a flash, flame, sparks, then a little smoke), each painted with a soft textured brush.
 
