@@ -450,41 +450,41 @@ Cada ação do dispositivo ainda requer sua aprovação explícita por chamada n
 <context>
     <name>API::ProcessLauncher</name>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="145"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="146"/>
         <source>No program specified</source>
         <translation>Nenhum programa especificado</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="149"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="150"/>
         <source>This project's script wants to run:
 %1</source>
         <translation>O script deste projeto deseja executar:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="153"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="154"/>
         <source>Launching programs needs the user's consent; a prompt was shown</source>
         <translation>Iniciar programas requer o consentimento do usuário; um prompt foi exibido</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="158"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="159"/>
         <source>Launching programs was denied by the user</source>
         <translation>Iniciar programas foi negado pelo usuário</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="164"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="165"/>
         <source>Program "%1" not found in PATH</source>
         <translation>Programa "%1" não encontrado no PATH</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="236"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="237"/>
         <source>This project's Process I/O source wants to run:
 %1</source>
         <translation>A fonte Process I/O deste projeto deseja executar:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="239"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="240"/>
         <source>in %1</source>
         <translation>em %1</translation>
     </message>
@@ -6809,22 +6809,22 @@ Habilite apenas em redes confiáveis. Clientes não confiáveis podem ler dados 
         <translation>Valor</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Pausar</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Retomar</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Aguardando dados…</translation>
     </message>
@@ -8193,8 +8193,8 @@ Adicionar %4 dataset(s) usando os padrões do modelo?</translation>
         <translation>Ocultar no Dashboard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Automático</translation>
     </message>
@@ -9457,8 +9457,8 @@ Ative-o apenas para scripts em que você confia e que testou primeiro no modo se
         <translation>Quantas das amostras mais recentes são calculadas em média.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Constante de tempo (s)</translation>
     </message>
@@ -10656,7 +10656,7 @@ Ative-o apenas para scripts em que você confia e que testou primeiro no modo se
         <translation>Editar Conjunto de Dados</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1477"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1478"/>
         <source>Edit Output Widget</source>
         <translation>Editar Widget de Saída</translation>
     </message>
@@ -17872,176 +17872,238 @@ Outro driver ou aplicativo pode já tê-la aberto. No Linux, tente descarregar o
     </message>
 </context>
 <context>
-    <name>Joysticks</name>
+    <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="194"/>
-        <source>Joysticks</source>
-        <translation>Joysticks</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Up</source>
+        <translation>Acima</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>up</source>
-        <translation>cima</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Right</source>
+        <translation>Direita</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>right</source>
-        <translation>direita</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Down</source>
+        <translation>Abaixo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>down</source>
-        <translation>para baixo</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Left</source>
+        <translation>Esquerda</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>left</source>
-        <translation>esquerda</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <source>Centered</source>
+        <translation>Centralizado</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="66"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <source>%1°</source>
+        <translation>%1°</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <source>%1 · Vendor %2 · Product %3</source>
+        <translation>%1 · Fabricante %2 · Produto %3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <source>Number</source>
+        <translation>Número</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="64"/>
-        <source>Not bound</source>
-        <translation>Não vinculado</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <source>Layout</source>
+        <translation>Layout</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="68"/>
-        <source>%1, axis %2 (rate)</source>
-        <translation>%1, eixo %2 (taxa)</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>Standard gamepad</source>
+        <translation>Controle padrão</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="69"/>
-        <source>%1, axis %2</source>
-        <translation>%1, eixo %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>This joystick only</source>
+        <translation>Apenas este joystick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="72"/>
-        <source>%1, button %2</source>
-        <translation>%1, botão %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
+        <translation>Os botões e alavancas são identificados por nome, portanto um controle vinculado aqui funciona com qualquer controle padrão em qualquer computador.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="74"/>
-        <source>%1, hat %2 %3</source>
-        <translation>%1, hat %2 %3</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
+        <translation>Este joystick não possui layout padrão, portanto suas entradas são numeradas. Um controle vinculado aqui funciona com este joystick neste computador.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="105"/>
-        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
-        <translation>Controle controles deslizantes, botões rotativos, botões e chaves no painel com um joystick ou gamepad. Atribua um número a cada joystick, vincule seus sticks e botões aos controles e ative o controle por joystick.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <source>Left Trigger</source>
+        <translation>Gatilho Esquerdo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="118"/>
-        <source>Joystick Control</source>
-        <translation>Controle por Joystick</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <source>Right Trigger</source>
+        <translation>Gatilho Direito</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="148"/>
-        <source>Joysticks are moving the controls</source>
-        <translation>Os joysticks estão movendo os controles</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <source>Left Stick</source>
+        <translation>Analógico Esquerdo</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="149"/>
-        <source>Joysticks are not moving anything</source>
-        <translation>Os joysticks não estão movendo nada</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <source>Left Stick X</source>
+        <translation>Analógico Esquerdo X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="158"/>
-        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
-        <translation>Conecte a um dispositivo primeiro. O controle sempre começa desativado e desativa novamente quando o dispositivo se desconecta.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <source>Left Stick Y</source>
+        <translation>Analógico Esquerdo Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
-        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
-        <translation>Desative para soltar as mãos com segurança. Também desativa quando o dispositivo se desconecta.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <source>Right Stick</source>
+        <translation>Analógico Direito</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="163"/>
-        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
-        <translation>Ative quando estiver pronto para controlar. Um stick já pressionado não faz nada até se mover.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <source>Right Stick X</source>
+        <translation>Analógico Direito X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="215"/>
-        <source>No joystick is connected. Plug one in and it appears here.</source>
-        <translation>Nenhum joystick conectado. Conecte um e ele aparecerá aqui.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <source>Right Stick Y</source>
+        <translation>Analógico Direito Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="216"/>
-        <source>Joystick input is not available on this computer.</source>
-        <translation>Entrada de joystick não está disponível neste computador.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="258"/>
-        <source>Turn off to ignore this joystick completely.</source>
-        <translation>Desative para ignorar este joystick completamente.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="296"/>
-        <source>Live Input</source>
-        <translation>Entrada Ao Vivo</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="335"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
         <source>Axis %1</source>
         <translation>Eixo %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="406"/>
-        <source>Hat %1: centered</source>
-        <translation>Chapéu %1: centralizado</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <source>Hat %1</source>
+        <translation>Chapéu %1</translation>
+    </message>
+</context>
+<context>
+    <name>Joysticks</name>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <source>Joysticks</source>
+        <translation>Joysticks</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="407"/>
-        <source>Hat %1: %2°</source>
-        <translation>Chapéu %1: %2°</translation>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
+        <source>Joystick %1</source>
+        <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="90"/>
+        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
+        <translation>Controle controles deslizantes, botões rotativos, botões e chaves no painel com um joystick ou gamepad. Atribua um número a cada joystick, vincule seus sticks e botões aos controles e ative o controle por joystick.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="131"/>
+        <source>Joystick Control</source>
+        <translation>Controle por Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
+        <source>Joysticks are moving the controls</source>
+        <translation>Os joysticks estão movendo os controles</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="162"/>
+        <source>Joysticks are not moving anything</source>
+        <translation>Os joysticks não estão movendo nada</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="171"/>
+        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
+        <translation>Conecte a um dispositivo primeiro. O controle sempre começa desativado e desativa novamente quando o dispositivo se desconecta.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="174"/>
+        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
+        <translation>Desative para soltar as mãos com segurança. Também desativa quando o dispositivo se desconecta.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="176"/>
+        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
+        <translation>Ative quando estiver pronto para controlar. Um stick já pressionado não faz nada até se mover.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <source>No joystick is connected. Plug one in and it appears here.</source>
+        <translation>Nenhum joystick conectado. Conecte um e ele aparecerá aqui.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <source>Joystick input is not available on this computer.</source>
+        <translation>Entrada de joystick não está disponível neste computador.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <source>Turn off to ignore this joystick completely.</source>
+        <translation>Desative para ignorar este joystick completamente.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <source>Live Input</source>
+        <translation>Entrada Ao Vivo</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
         <source>Controls</source>
         <translation>Controles</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="448"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Este projeto ainda não possui controles deslizantes, botões rotativos, botões ou chaves. Adicione um painel de saída no Editor de Projeto primeiro.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="508"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
         <source>Move a stick or press a button…</source>
         <translation>Mova um analógico ou pressione um botão…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Learn</source>
         <translation>Aprender</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="545"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Vincule este controle ao próximo analógico que você mover ou botão que pressionar.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="575"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Remover a vinculação de joystick deste controle.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="589"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Zona morta, inversão, modo de taxa e Manter são configurados na página de cada controle no Editor de Projeto.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="608"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
         <source>Close</source>
         <translation>Fechar</translation>
     </message>
@@ -20479,8 +20541,8 @@ Deseja abrir a página de download?</translation>
         <translation>Não foi possível gravar Info.plist: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>O gravador de atalhos do Windows não está disponível nesta plataforma.</translation>
     </message>
@@ -20511,8 +20573,8 @@ Deseja abrir a página de download?</translation>
         <translation>Falha ao salvar o arquivo .lnk (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>O gravador de atalhos do macOS não está disponível nesta plataforma.</translation>
     </message>
@@ -21219,39 +21281,39 @@ Adicione grupos acima para consultar múltiplos tipos de registradores.</transla
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Bytes por valor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Número de bytes combinados em cada valor de canal.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Endianness</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Ordem de bytes usada ao combinar valores multi-byte.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Valores com sinal</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Interpreta cada valor como com sinal em complemento de dois.</translation>
     </message>
@@ -21266,9 +21328,9 @@ Adicione grupos acima para consultar múltiplos tipos de registradores.</transla
         <translation>Entradas tag:índice separadas por vírgula, ex.: 1:0,2:1,3:2. Tags podem ser decimais ou hexadecimais prefixadas com 0x.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Validar checksum</translation>
     </message>
@@ -21554,8 +21616,8 @@ Adicione grupos acima para consultar múltiplos tipos de registradores.</transla
         <translation>Nomes de parâmetros separados por vírgula. A posição de cada chave define seu índice de canal.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Campos (em ordem de canal)</translation>
     </message>
@@ -23603,8 +23665,8 @@ Recarregá-lo?</translation>
         <translation>Deseja excluir o widget de saída "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Esta ação não pode ser desfeita. Deseja continuar?</translation>
     </message>
@@ -23931,17 +23993,17 @@ Recarregá-lo?</translation>
         <translation>Novo Perfil de Espaço de Trabalho</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Nome:</translation>
     </message>
@@ -24152,15 +24214,15 @@ Recarregá-lo?</translation>
         <translation>Alterar Faixa de Stream</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Espaço de Trabalho</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Novo Espaço de Trabalho</translation>
     </message>
@@ -24276,15 +24338,15 @@ Recarregá-lo?</translation>
         <translation>Mover Tabela</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Nova Tabela de Variáveis</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Tabela de Variáveis</translation>
     </message>
@@ -24871,8 +24933,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Analisador de Frames Desabilitado</translation>
     </message>
@@ -24938,8 +25000,8 @@ O Serial Studio pode reescrever os operadores não suportados como chamadas bit.
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Função Parse Ausente</translation>
     </message>
@@ -24955,8 +25017,8 @@ Certifique-se de que seu código inclui:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Erro de Execução da Função de Análise</translation>
     </message>
@@ -30039,63 +30101,153 @@ Adicione endereços absolutos acima para consultar o controlador.</translation>
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="292"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <source>Joystick</source>
+        <translation>Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <source>Xbox controller</source>
+        <translation>Controle Xbox</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <source>PlayStation controller</source>
+        <translation>Controle PlayStation</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <source>Nintendo controller</source>
+        <translation>Controle Nintendo</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <source>Gamepad</source>
+        <translation>Gamepad</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <source>up</source>
+        <translation>para cima</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <source>right</source>
+        <translation>para a direita</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <source>down</source>
+        <translation>para baixo</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <source>left</source>
+        <translation>para a esquerda</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <source>Not bound</source>
+        <translation>Não vinculado</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <source>axis %1</source>
+        <translation>eixo %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <source>button %1</source>
+        <translation>botão %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <source>hat %1 %2</source>
+        <translation>hat %1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <source>%1 (rate)</source>
+        <translation>%1 (taxa)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <source>Joystick %1, %2</source>
+        <translation>Joystick %1, %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <source>Button %1</source>
+        <translation>Botão %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
         <source>Joysticks</source>
         <translation>Joysticks</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
         <source>Joystick control stays off</source>
         <translation>Controle de joystick desativado</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Conecte a um dispositivo primeiro e depois ative o controle de joystick.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="466"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
         <source>Unbind Joystick</source>
         <translation>Desassociar Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="522"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
         <source>Bind Joystick</source>
         <translation>Associar Joystick</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="681"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
         <source>Joystick %1 disconnected</source>
         <translation>Joystick %1 desconectado</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="682"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 não está mais conectado.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="683"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 não está mais conectado. Enviado para repouso: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="805"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
         <source>No joystick in slot %1</source>
         <translation>Nenhum joystick no slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="808"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <source>Needs a standard gamepad</source>
+        <translation>Requer um gamepad padrão</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <source>Made for another joystick</source>
+        <translation>Configurado para outro joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
         <source>Not on the dashboard</source>
         <translation>Não está no dashboard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Active</source>
         <translation>Ativo</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Ready</source>
         <translation>Pronto</translation>
     </message>

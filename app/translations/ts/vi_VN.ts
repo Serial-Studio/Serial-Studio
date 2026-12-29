@@ -450,41 +450,41 @@ Mỗi hành động thiết bị vẫn yêu cầu sự chấp thuận rõ ràng 
 <context>
     <name>API::ProcessLauncher</name>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="145"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="146"/>
         <source>No program specified</source>
         <translation>Không chỉ định chương trình</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="149"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="150"/>
         <source>This project's script wants to run:
 %1</source>
         <translation>Script của dự án này muốn chạy:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="153"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="154"/>
         <source>Launching programs needs the user's consent; a prompt was shown</source>
         <translation>Khởi chạy chương trình cần sự đồng ý của người dùng; đã hiển thị hộp thoại xác nhận</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="158"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="159"/>
         <source>Launching programs was denied by the user</source>
         <translation>Khởi chạy chương trình đã bị người dùng từ chối</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="164"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="165"/>
         <source>Program "%1" not found in PATH</source>
         <translation>Không tìm thấy chương trình "%1" trong PATH</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="236"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="237"/>
         <source>This project's Process I/O source wants to run:
 %1</source>
         <translation>Nguồn Process I/O của dự án này muốn chạy:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="239"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="240"/>
         <source>in %1</source>
         <translation>trong %1</translation>
     </message>
@@ -6809,22 +6809,22 @@ Chỉ bật tính năng này trên các mạng đáng tin cậy. Các máy khác
         <translation>Giá Trị</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Tạm Dừng</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Tiếp Tục</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Đang chờ dữ liệu…</translation>
     </message>
@@ -8223,8 +8223,8 @@ Thêm %4 dataset sử dụng giá trị mặc định của mẫu?</translation>
         <translation>Volt, Ampe, v.v.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Tự Động</translation>
     </message>
@@ -9457,8 +9457,8 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Có bao nhiêu mẫu gần đây được lấy trung bình.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Hằng số thời gian (s)</translation>
     </message>
@@ -10656,7 +10656,7 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
         <translation>Chỉnh Sửa Dataset</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1477"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1478"/>
         <source>Edit Output Widget</source>
         <translation>Chỉnh Sửa Widget Đầu Ra</translation>
     </message>
@@ -17871,176 +17871,238 @@ Trình điều khiển hoặc ứng dụng khác có thể đã mở nó. Trên 
     </message>
 </context>
 <context>
-    <name>Joysticks</name>
+    <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="194"/>
-        <source>Joysticks</source>
-        <translation>Tay Cầm Điều Khiển</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Up</source>
+        <translation>Lên</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>up</source>
-        <translation>lên</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Right</source>
+        <translation>Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>right</source>
-        <translation>phải</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Down</source>
+        <translation>Xuống</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>down</source>
-        <translation>xuống</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Left</source>
+        <translation>Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>left</source>
-        <translation>trái</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <source>Centered</source>
+        <translation>Căn Giữa</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="66"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <source>%1°</source>
+        <translation>%1°</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <source>%1 · Vendor %2 · Product %3</source>
+        <translation>%1 · Nhà Sản Xuất %2 · Sản Phẩm %3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <source>Number</source>
+        <translation>Số</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="64"/>
-        <source>Not bound</source>
-        <translation>Chưa được gán</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <source>Layout</source>
+        <translation>Bố Cục</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="68"/>
-        <source>%1, axis %2 (rate)</source>
-        <translation>%1, trục %2 (tốc độ)</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>Standard gamepad</source>
+        <translation>Tay Cầm Tiêu Chuẩn</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="69"/>
-        <source>%1, axis %2</source>
-        <translation>%1, trục %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>This joystick only</source>
+        <translation>Chỉ Joystick Này</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="72"/>
-        <source>%1, button %2</source>
-        <translation>%1, nút %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
+        <translation>Các Thanh Điều Khiển và Nút được biết đến theo tên, vì vậy một điều khiển được liên kết ở đây hoạt động với bất kỳ tay cầm tiêu chuẩn nào trên bất kỳ máy tính nào.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="74"/>
-        <source>%1, hat %2 %3</source>
-        <translation>%1, mũ %2 %3</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
+        <translation>Joystick này không có bố cục tiêu chuẩn, do đó các đầu vào của nó được đánh số. Một điều khiển được liên kết tại đây hoạt động với joystick này trên máy tính này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="105"/>
-        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
-        <translation>Điều khiển các thanh trượt, núm xoay, nút và công tắc trên bảng điều khiển bằng joystick hoặc tay cầm trò chơi. Gán cho mỗi joystick một số, gán các cần và nút của nó với các điều khiển, sau đó bật điều khiển joystick.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <source>Left Trigger</source>
+        <translation>Trích Kích Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="118"/>
-        <source>Joystick Control</source>
-        <translation>Điều Khiển Joystick</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <source>Right Trigger</source>
+        <translation>Trích Kích Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="148"/>
-        <source>Joysticks are moving the controls</source>
-        <translation>Các Joystick đang di chuyển các điều khiển</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <source>Left Stick</source>
+        <translation>Cần Trái</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="149"/>
-        <source>Joysticks are not moving anything</source>
-        <translation>Các Joystick không di chuyển bất cứ thứ gì</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <source>Left Stick X</source>
+        <translation>Cần Trái X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="158"/>
-        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
-        <translation>Kết nối với một thiết bị trước. Điều khiển luôn bắt đầu ở trạng thái tắt và tắt lại khi thiết bị ngắt kết nối.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <source>Left Stick Y</source>
+        <translation>Cần Trái Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
-        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
-        <translation>Tắt nó để rút tay an toàn. Nó cũng tắt khi thiết bị ngắt kết nối.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <source>Right Stick</source>
+        <translation>Cần Phải</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="163"/>
-        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
-        <translation>Bật nó khi sẵn sàng điều khiển. Một cần đã được đẩy không làm gì cho đến khi nó di chuyển.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <source>Right Stick X</source>
+        <translation>Cần Phải X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="215"/>
-        <source>No joystick is connected. Plug one in and it appears here.</source>
-        <translation>Không có joystick nào được kết nối. Cắm một cái vào và nó sẽ xuất hiện ở đây.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <source>Right Stick Y</source>
+        <translation>Cần Phải Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="216"/>
-        <source>Joystick input is not available on this computer.</source>
-        <translation>Đầu vào joystick không khả dụng trên máy tính này.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="258"/>
-        <source>Turn off to ignore this joystick completely.</source>
-        <translation>Tắt để bỏ qua joystick này hoàn toàn.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="296"/>
-        <source>Live Input</source>
-        <translation>Đầu Vào Trực Tiếp</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="335"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
         <source>Axis %1</source>
         <translation>Trục %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="406"/>
-        <source>Hat %1: centered</source>
-        <translation>Mũ %1: căn giữa</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <source>Hat %1</source>
+        <translation>Mũi %1</translation>
+    </message>
+</context>
+<context>
+    <name>Joysticks</name>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <source>Joysticks</source>
+        <translation>Tay Cầm Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="407"/>
-        <source>Hat %1: %2°</source>
-        <translation>Mũ %1: %2°</translation>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
+        <source>Joystick %1</source>
+        <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="90"/>
+        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
+        <translation>Điều khiển các thanh trượt, núm xoay, nút và công tắc trên bảng điều khiển bằng joystick hoặc tay cầm trò chơi. Gán cho mỗi joystick một số, gán các cần và nút của nó với các điều khiển, sau đó bật điều khiển joystick.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="131"/>
+        <source>Joystick Control</source>
+        <translation>Điều Khiển Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
+        <source>Joysticks are moving the controls</source>
+        <translation>Các Joystick đang di chuyển các điều khiển</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="162"/>
+        <source>Joysticks are not moving anything</source>
+        <translation>Các Joystick không di chuyển bất cứ thứ gì</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="171"/>
+        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
+        <translation>Kết nối với một thiết bị trước. Điều khiển luôn bắt đầu ở trạng thái tắt và tắt lại khi thiết bị ngắt kết nối.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="174"/>
+        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
+        <translation>Tắt nó để rút tay an toàn. Nó cũng tắt khi thiết bị ngắt kết nối.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="176"/>
+        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
+        <translation>Bật nó khi sẵn sàng điều khiển. Một cần đã được đẩy không làm gì cho đến khi nó di chuyển.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <source>No joystick is connected. Plug one in and it appears here.</source>
+        <translation>Không có joystick nào được kết nối. Cắm một cái vào và nó sẽ xuất hiện ở đây.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <source>Joystick input is not available on this computer.</source>
+        <translation>Đầu vào joystick không khả dụng trên máy tính này.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <source>Turn off to ignore this joystick completely.</source>
+        <translation>Tắt để bỏ qua joystick này hoàn toàn.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <source>Live Input</source>
+        <translation>Đầu Vào Trực Tiếp</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
         <source>Controls</source>
         <translation>Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="448"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Dự án này chưa có thanh trượt, núm xoay, nút bấm hoặc công tắc. Trước tiên hãy thêm bảng điều khiển đầu ra trong Trình chỉnh sửa Dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="508"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
         <source>Move a stick or press a button…</source>
         <translation>Di chuyển một cần hoặc nhấn một nút…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Cancel</source>
         <translation>Hủy</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Learn</source>
         <translation>Học</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="545"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Liên kết điều khiển này với cần tiếp theo bạn di chuyển hoặc nút bạn nhấn.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="575"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Xóa liên kết joystick của điều khiển này.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="589"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Vùng chết, đảo chiều, chế độ tốc độ và Giữ được đặt trên trang của mỗi điều khiển trong Trình chỉnh sửa Dự án.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="608"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -20478,8 +20540,8 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Không thể tạo cấu trúc thư mục bundle .app.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Trình ghi lối tắt Windows không khả dụng trên nền tảng này.</translation>
     </message>
@@ -20510,8 +20572,8 @@ Bạn có muốn mở trang tải xuống không?</translation>
         <translation>Lưu tệp .lnk thất bại (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Trình tạo lối tắt macOS không khả dụng trên nền tảng này.</translation>
     </message>
@@ -21218,39 +21280,39 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Số byte trên mỗi giá trị</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Số byte được kết hợp thành mỗi giá trị kênh.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Thứ Tự Byte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Thứ tự byte được sử dụng khi kết hợp các giá trị nhiều byte.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Giá trị có dấu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Diễn giải mỗi giá trị dưới dạng số có dấu bù hai.</translation>
     </message>
@@ -21265,9 +21327,9 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Các mục tag:index phân tách bằng dấu phẩy, ví dụ 1:0,2:1,3:2. Thẻ có thể là số thập phân hoặc số hex có tiền tố 0x.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Xác thực checksum</translation>
     </message>
@@ -21553,8 +21615,8 @@ Thêm nhóm ở trên để truy vấn nhiều loại thanh ghi.</translation>
         <translation>Tên tham số phân tách bằng dấu phẩy. Vị trí của mỗi khóa xác định chỉ số kênh của nó.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Trường (theo thứ tự kênh)</translation>
     </message>
@@ -23602,8 +23664,8 @@ Tải lại tệp?</translation>
         <translation>Bạn có muốn xóa widget đầu ra "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Hành động này không thể hoàn tác. Bạn có muốn tiếp tục không?</translation>
     </message>
@@ -23930,17 +23992,17 @@ Tải lại tệp?</translation>
         <translation>Hồ Sơ Không Gian Làm Việc Mới</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Tên:</translation>
     </message>
@@ -24151,15 +24213,15 @@ Tải lại tệp?</translation>
         <translation>Thay Đổi Làn Luồng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Không Gian Làm Việc</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Không Gian Làm Việc Mới</translation>
     </message>
@@ -24275,15 +24337,15 @@ Tải lại tệp?</translation>
         <translation>Di Chuyển Bảng</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Bảng Biến Mới</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Bảng Biến</translation>
     </message>
@@ -24938,8 +25000,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Bộ Phân Tích Frame Đã Tắt</translation>
     </message>
@@ -25005,8 +25067,8 @@ Serial Studio có thể viết lại các toán tử không được hỗ trợ 
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Thiếu Hàm Parse</translation>
     </message>
@@ -25022,8 +25084,8 @@ Vui lòng đảm bảo mã của bạn bao gồm:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Lỗi Runtime Hàm Parse</translation>
     </message>
@@ -30034,63 +30096,153 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="292"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <source>Joystick</source>
+        <translation>Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <source>Xbox controller</source>
+        <translation>Bộ điều khiển Xbox</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <source>PlayStation controller</source>
+        <translation>Bộ điều khiển PlayStation</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <source>Nintendo controller</source>
+        <translation>Bộ điều khiển Nintendo</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <source>Gamepad</source>
+        <translation>Tay Cầm Trò Chơi</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <source>up</source>
+        <translation>lên</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <source>right</source>
+        <translation>phải</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <source>down</source>
+        <translation>xuống</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <source>left</source>
+        <translation>trái</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <source>Not bound</source>
+        <translation>Chưa được gán</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <source>axis %1</source>
+        <translation>trục %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <source>button %1</source>
+        <translation>nút %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <source>hat %1 %2</source>
+        <translation>mũ %1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <source>%1 (rate)</source>
+        <translation>%1 (tốc độ)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <source>Joystick %1, %2</source>
+        <translation>Joystick %1, %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <source>Button %1</source>
+        <translation>Nút %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
         <source>Joysticks</source>
         <translation>Tay Cầm Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
         <source>Joystick control stays off</source>
         <translation>Điều khiển tay cầm ở chế độ tắt</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Kết nối với một thiết bị trước, sau đó bật điều khiển tay cầm.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="466"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
         <source>Unbind Joystick</source>
         <translation>Hủy Liên Kết Tay Cầm</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="522"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
         <source>Bind Joystick</source>
         <translation>Liên Kết Tay Cầm</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="681"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
         <source>Joystick %1 disconnected</source>
         <translation>Tay cầm %1 đã ngắt kết nối</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="682"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 không còn kết nối.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="683"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 không còn kết nối. Đã gửi về trạng thái nghỉ: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="805"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
         <source>No joystick in slot %1</source>
         <translation>Không có joystick trong Slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="808"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <source>Needs a standard gamepad</source>
+        <translation>Cần một bộ điều khiển trò chơi tiêu chuẩn</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <source>Made for another joystick</source>
+        <translation>Được thiết kế cho một joystick khác</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
         <source>Not on the dashboard</source>
         <translation>Không có trên Bảng Điều Khiển</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Active</source>
         <translation>Hoạt Động</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Ready</source>
         <translation>Sẵn Sàng</translation>
     </message>

@@ -450,41 +450,41 @@ Elke apparaatactie vereist nog steeds je expliciete goedkeuring per aanroep in d
 <context>
     <name>API::ProcessLauncher</name>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="145"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="146"/>
         <source>No program specified</source>
         <translation>Geen programma opgegeven</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="149"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="150"/>
         <source>This project's script wants to run:
 %1</source>
         <translation>Het script van dit project wil uitvoeren:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="153"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="154"/>
         <source>Launching programs needs the user's consent; a prompt was shown</source>
         <translation>Het starten van programma's vereist toestemming van de gebruiker; een prompt werd getoond</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="158"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="159"/>
         <source>Launching programs was denied by the user</source>
         <translation>Het starten van programma's werd geweigerd door de gebruiker</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="164"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="165"/>
         <source>Program "%1" not found in PATH</source>
         <translation>Programma "%1" niet gevonden in PATH</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="236"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="237"/>
         <source>This project's Process I/O source wants to run:
 %1</source>
         <translation>De Process I/O-bron van dit project wil uitvoeren:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="239"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="240"/>
         <source>in %1</source>
         <translation>in %1</translation>
     </message>
@@ -6809,22 +6809,22 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Waarde</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Wachten op gegevens…</translation>
     </message>
@@ -8193,8 +8193,8 @@ Voeg %4 dataset(s) toe met de standaardwaarden van de sjabloon?</translation>
         <translation>Verbergen op Dashboard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Automatisch</translation>
     </message>
@@ -9457,8 +9457,8 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Hoeveel van de meest recente samples worden gemiddeld.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Tijdconstante (s)</translation>
     </message>
@@ -10656,7 +10656,7 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Dataset Bewerken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1477"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1478"/>
         <source>Edit Output Widget</source>
         <translation>Uitvoerwidget Bewerken</translation>
     </message>
@@ -17872,176 +17872,238 @@ Een ander stuurprogramma of toepassing heeft deze mogelijk al geopend. Probeer o
     </message>
 </context>
 <context>
-    <name>Joysticks</name>
+    <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="194"/>
-        <source>Joysticks</source>
-        <translation>Joysticks</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Up</source>
+        <translation>Omhoog</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>up</source>
-        <translation>omhoog</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Right</source>
+        <translation>Rechts</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>right</source>
-        <translation>rechts</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Down</source>
+        <translation>Omlaag</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>down</source>
-        <translation>omlaag</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Left</source>
+        <translation>Links</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>left</source>
-        <translation>links</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <source>Centered</source>
+        <translation>Gecentreerd</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="66"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <source>%1°</source>
+        <translation>%1°</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <source>%1 · Vendor %2 · Product %3</source>
+        <translation>%1 · Fabrikant %2 · Product %3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <source>Number</source>
+        <translation>Getal</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="64"/>
-        <source>Not bound</source>
-        <translation>Niet gekoppeld</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <source>Layout</source>
+        <translation>Indeling</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="68"/>
-        <source>%1, axis %2 (rate)</source>
-        <translation>%1, as %2 (snelheid)</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>Standard gamepad</source>
+        <translation>Standaard gamepad</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="69"/>
-        <source>%1, axis %2</source>
-        <translation>%1, as %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>This joystick only</source>
+        <translation>Alleen deze joystick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="72"/>
-        <source>%1, button %2</source>
-        <translation>%1, knop %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
+        <translation>Sticks en knoppen zijn bekend bij naam, dus een besturing die hier is gekoppeld, werkt met elke standaard gamepad op elke computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="74"/>
-        <source>%1, hat %2 %3</source>
-        <translation>%1, hat %2 %3</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
+        <translation>Deze joystick heeft geen standaardindeling, dus de ingangen zijn genummerd. Een besturing die hier is gekoppeld, werkt met deze joystick op deze computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="105"/>
-        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
-        <translation>Bedien schuifregelaars, draaiknoppen, knoppen en schakelaars op het dashboard met een joystick of gamepad. Geef elke joystick een nummer, koppel de sticks en knoppen aan besturingselementen, en schakel joystickbesturing in.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <source>Left Trigger</source>
+        <translation>Linker Trigger</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="118"/>
-        <source>Joystick Control</source>
-        <translation>Joystickbesturing</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <source>Right Trigger</source>
+        <translation>Rechter Trigger</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="148"/>
-        <source>Joysticks are moving the controls</source>
-        <translation>Joysticks verplaatsen de besturingselementen</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <source>Left Stick</source>
+        <translation>Linker Stick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="149"/>
-        <source>Joysticks are not moving anything</source>
-        <translation>Joysticks verplaatsen niets</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <source>Left Stick X</source>
+        <translation>Linker Stick X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="158"/>
-        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
-        <translation>Verbind eerst met een apparaat. Besturing staat altijd uit en wordt opnieuw uitgeschakeld wanneer het apparaat verbreekt.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <source>Left Stick Y</source>
+        <translation>Linker Stick Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
-        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
-        <translation>Schakel uit om veilig je handen los te laten. Het wordt ook uitgeschakeld wanneer het apparaat verbreekt.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <source>Right Stick</source>
+        <translation>Rechter Stick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="163"/>
-        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
-        <translation>Schakel in wanneer je klaar bent om te rijden. Een stick die al ingedrukt is, doet niets totdat deze beweegt.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <source>Right Stick X</source>
+        <translation>Rechter Stick X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="215"/>
-        <source>No joystick is connected. Plug one in and it appears here.</source>
-        <translation>Geen joystick verbonden. Sluit er een aan en deze verschijnt hier.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <source>Right Stick Y</source>
+        <translation>Rechter Stick Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="216"/>
-        <source>Joystick input is not available on this computer.</source>
-        <translation>Joystick-invoer is niet beschikbaar op deze computer.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="258"/>
-        <source>Turn off to ignore this joystick completely.</source>
-        <translation>Schakel uit om deze joystick volledig te negeren.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="296"/>
-        <source>Live Input</source>
-        <translation>Live Invoer</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="335"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
         <source>Axis %1</source>
         <translation>As %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="406"/>
-        <source>Hat %1: centered</source>
-        <translation>Hat %1: gecentreerd</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <source>Hat %1</source>
+        <translation>Hoed %1</translation>
+    </message>
+</context>
+<context>
+    <name>Joysticks</name>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <source>Joysticks</source>
+        <translation>Joysticks</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="407"/>
-        <source>Hat %1: %2°</source>
-        <translation>Hat %1: %2°</translation>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
+        <source>Joystick %1</source>
+        <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="90"/>
+        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
+        <translation>Bedien schuifregelaars, draaiknoppen, knoppen en schakelaars op het dashboard met een joystick of gamepad. Geef elke joystick een nummer, koppel de sticks en knoppen aan besturingselementen, en schakel joystickbesturing in.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="131"/>
+        <source>Joystick Control</source>
+        <translation>Joystickbesturing</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
+        <source>Joysticks are moving the controls</source>
+        <translation>Joysticks verplaatsen de besturingselementen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="162"/>
+        <source>Joysticks are not moving anything</source>
+        <translation>Joysticks verplaatsen niets</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="171"/>
+        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
+        <translation>Verbind eerst met een apparaat. Besturing staat altijd uit en wordt opnieuw uitgeschakeld wanneer het apparaat verbreekt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="174"/>
+        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
+        <translation>Schakel uit om veilig je handen los te laten. Het wordt ook uitgeschakeld wanneer het apparaat verbreekt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="176"/>
+        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
+        <translation>Schakel in wanneer je klaar bent om te rijden. Een stick die al ingedrukt is, doet niets totdat deze beweegt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <source>No joystick is connected. Plug one in and it appears here.</source>
+        <translation>Geen joystick verbonden. Sluit er een aan en deze verschijnt hier.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <source>Joystick input is not available on this computer.</source>
+        <translation>Joystick-invoer is niet beschikbaar op deze computer.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <source>Turn off to ignore this joystick completely.</source>
+        <translation>Schakel uit om deze joystick volledig te negeren.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <source>Live Input</source>
+        <translation>Live Invoer</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
         <source>Controls</source>
         <translation>Besturing</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="448"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Dit project heeft nog geen schuifregelaars, draaiknoppen, knoppen of schakelaars. Voeg eerst een uitvoerpaneel toe in de Project Editor.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="508"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
         <source>Move a stick or press a button…</source>
         <translation>Beweeg een stick of druk op een knop…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Learn</source>
         <translation>Leren</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="545"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Bind dit besturingselement aan de volgende stick die u beweegt of knop die u indrukt.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="575"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Verwijder de joystick-binding van dit besturingselement.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="589"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Dode zone, inversie, snelheidsmodus en Hold worden ingesteld op de pagina van elk besturingselement in de Project Editor.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="608"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -20479,8 +20541,8 @@ Wilt u de downloadpagina openen?</translation>
         <translation>Kon Info.plist niet schrijven: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Windows-snelkoppelingsschrijver is niet beschikbaar op dit platform.</translation>
     </message>
@@ -20511,8 +20573,8 @@ Wilt u de downloadpagina openen?</translation>
         <translation>Opslaan van .lnk-bestand mislukt (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>MacOS-snelkoppelingsschrijver is niet beschikbaar op dit platform.</translation>
     </message>
@@ -21219,39 +21281,39 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Bytes per waarde</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Aantal bytes dat wordt gecombineerd tot elke kanaalwaarde.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Endianness</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Bytevolgorde die wordt gebruikt bij het combineren van multi-bytewaarden.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Getekende waarden</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Interpreteert elke waarde als two's-complement getekend.</translation>
     </message>
@@ -21266,9 +21328,9 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Door komma's gescheiden tag:index-vermeldingen, bijv. 1:0,2:1,3:2. Tags kunnen decimaal zijn of met 0x-prefix hexadecimaal.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Checksum valideren</translation>
     </message>
@@ -21554,8 +21616,8 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Komma-gescheiden parameternamen. De positie van elke sleutel bepaalt zijn kanaalindex.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Velden (in kanaalvolgorde)</translation>
     </message>
@@ -23603,8 +23665,8 @@ Opnieuw laden?</translation>
         <translation>Wilt u outputwidget "%1" verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Deze actie kan niet ongedaan worden gemaakt. Doorgaan?</translation>
     </message>
@@ -23931,17 +23993,17 @@ Opnieuw laden?</translation>
         <translation>Nieuw Werkruimteprofiel</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Naam:</translation>
     </message>
@@ -24152,15 +24214,15 @@ Opnieuw laden?</translation>
         <translation>Streamlane Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Nieuwe Werkruimte</translation>
     </message>
@@ -24276,15 +24338,15 @@ Opnieuw laden?</translation>
         <translation>Tabel Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Nieuwe Variabelentabel</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Variabelentabel</translation>
     </message>
@@ -24871,8 +24933,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Frame-parser Uitgeschakeld</translation>
     </message>
@@ -24938,8 +25000,8 @@ Serial Studio kan de niet-ondersteunde operatoren herschrijven als bit.*-aanroep
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Ontbrekende Parse-functie</translation>
     </message>
@@ -24955,8 +25017,8 @@ Zorg ervoor dat uw code het volgende bevat:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Runtime-fout in Parse-functie</translation>
     </message>
@@ -30039,63 +30101,153 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="292"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <source>Joystick</source>
+        <translation>Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <source>Xbox controller</source>
+        <translation>Xbox-controller</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <source>PlayStation controller</source>
+        <translation>PlayStation-controller</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <source>Nintendo controller</source>
+        <translation>Nintendo-controller</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <source>Gamepad</source>
+        <translation>Gamepad</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <source>up</source>
+        <translation>omhoog</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <source>right</source>
+        <translation>rechts</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <source>down</source>
+        <translation>omlaag</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <source>left</source>
+        <translation>links</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <source>Not bound</source>
+        <translation>Niet gekoppeld</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <source>axis %1</source>
+        <translation>as %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <source>button %1</source>
+        <translation>knop %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <source>hat %1 %2</source>
+        <translation>hat %1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <source>%1 (rate)</source>
+        <translation>%1 (snelheid)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <source>Joystick %1, %2</source>
+        <translation>Joystick %1, %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <source>Button %1</source>
+        <translation>Knop %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
         <source>Joysticks</source>
         <translation>Joysticks</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
         <source>Joystick control stays off</source>
         <translation>Joystickbesturing staat uit</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Maak eerst verbinding met een apparaat en schakel joystickbesturing in.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="466"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
         <source>Unbind Joystick</source>
         <translation>Joystick Ontkoppelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="522"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
         <source>Bind Joystick</source>
         <translation>Joystick Koppelen</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="681"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
         <source>Joystick %1 disconnected</source>
         <translation>Joystick %1 verbroken</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="682"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 is niet langer verbonden.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="683"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 is niet langer verbonden. Verzonden naar rust: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="805"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
         <source>No joystick in slot %1</source>
         <translation>Geen joystick in slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="808"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <source>Needs a standard gamepad</source>
+        <translation>Vereist een standaard gamepad</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <source>Made for another joystick</source>
+        <translation>Gemaakt voor een ander joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
         <source>Not on the dashboard</source>
         <translation>Niet op het Dashboard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Active</source>
         <translation>Actief</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Ready</source>
         <translation>Gereed</translation>
     </message>

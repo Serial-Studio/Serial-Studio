@@ -450,41 +450,41 @@ Fiecare acțiune asupra dispozitivului necesită în continuare aprobarea dvs. e
 <context>
     <name>API::ProcessLauncher</name>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="145"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="146"/>
         <source>No program specified</source>
         <translation>Niciun program specificat</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="149"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="150"/>
         <source>This project's script wants to run:
 %1</source>
         <translation>Scriptul acestui proiect dorește să ruleze:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="153"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="154"/>
         <source>Launching programs needs the user's consent; a prompt was shown</source>
         <translation>Lansarea programelor necesită consimțământul utilizatorului; a fost afișată o solicitare</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="158"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="159"/>
         <source>Launching programs was denied by the user</source>
         <translation>Lansarea programelor a fost refuzată de utilizator</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="164"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="165"/>
         <source>Program "%1" not found in PATH</source>
         <translation>Programul "%1" nu a fost găsit în PATH</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="236"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="237"/>
         <source>This project's Process I/O source wants to run:
 %1</source>
         <translation>Sursa Process I/O a acestui proiect dorește să ruleze:
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="239"/>
+        <location filename="../../../core/Api/API/ProcessLauncher.cpp" line="240"/>
         <source>in %1</source>
         <translation>în %1</translation>
     </message>
@@ -6809,22 +6809,22 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Valoare</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Pauză</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Reia</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Se așteaptă date…</translation>
     </message>
@@ -8193,8 +8193,8 @@ Adaugă %4 set(uri) de date folosind valorile implicite ale șablonului?</transl
         <translation>Ascunde în Tablou de Bord</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Automat</translation>
     </message>
@@ -9457,8 +9457,8 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Câte dintre cele mai recente eșantioane sunt mediate.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Constanta de timp (s)</translation>
     </message>
@@ -10656,7 +10656,7 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Editează Set de Date</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1477"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1478"/>
         <source>Edit Output Widget</source>
         <translation>Editează Widget-ul de Ieșire</translation>
     </message>
@@ -17873,176 +17873,238 @@ Un alt driver sau aplicație ar putea să îl dețină deja deschis. Pe Linux, �
     </message>
 </context>
 <context>
-    <name>Joysticks</name>
+    <name>JoystickDeviceView</name>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="194"/>
-        <source>Joysticks</source>
-        <translation>Joystick-uri</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Up</source>
+        <translation>Sus</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>up</source>
-        <translation>sus</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Right</source>
+        <translation>Dreapta</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>right</source>
-        <translation>dreapta</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Down</source>
+        <translation>Jos</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>down</source>
-        <translation>jos</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="36"/>
+        <source>Left</source>
+        <translation>Stânga</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="42"/>
-        <source>left</source>
-        <translation>stânga</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="49"/>
+        <source>Centered</source>
+        <translation>Centrat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="66"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="54"/>
+        <source>%1°</source>
+        <translation>%1°</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="239"/>
+        <source>%1 · Vendor %2 · Product %3</source>
+        <translation>%1 · Producător %2 · Produs %3</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="257"/>
+        <source>Number</source>
+        <translation>Număr</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="266"/>
         <source>Joystick %1</source>
         <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="64"/>
-        <source>Not bound</source>
-        <translation>Neconectat</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="274"/>
+        <source>Layout</source>
+        <translation>Aspect</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="68"/>
-        <source>%1, axis %2 (rate)</source>
-        <translation>%1, axa %2 (viteză)</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>Standard gamepad</source>
+        <translation>Gamepad standard</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="69"/>
-        <source>%1, axis %2</source>
-        <translation>%1, axa %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="283"/>
+        <source>This joystick only</source>
+        <translation>Doar acest joystick</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="72"/>
-        <source>%1, button %2</source>
-        <translation>%1, buton %2</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="293"/>
+        <source>Sticks and buttons are known by name, so a control bound here works with any standard gamepad on any computer.</source>
+        <translation>Butoanele și axele sunt cunoscute după nume, deci o comandă legată aici funcționează cu orice gamepad standard pe orice computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="74"/>
-        <source>%1, hat %2 %3</source>
-        <translation>%1, pălărie %2 %3</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="295"/>
+        <source>This joystick has no standard layout, so its inputs are numbered. A control bound here works with this joystick on this computer.</source>
+        <translation>Acest joystick nu are o schemă standard, deci intrările sale sunt numerotate. O comandă legată aici funcționează cu acest joystick pe acest computer.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="105"/>
-        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
-        <translation>Controlați glisoare, butoane și comutatoare de pe tablou de bord cu un joystick sau gamepad. Atribuiți fiecărui joystick un număr, conectați butoanele și comenzile acestuia la controale, apoi activați controlul joystick.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="325"/>
+        <source>Left Trigger</source>
+        <translation>Declanșator Stâng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="118"/>
-        <source>Joystick Control</source>
-        <translation>Controlul Joystick</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="332"/>
+        <source>Right Trigger</source>
+        <translation>Declanșator Drept</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="148"/>
-        <source>Joysticks are moving the controls</source>
-        <translation>Joystick-urile mișcă comenzile</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="348"/>
+        <source>Left Stick</source>
+        <translation>Stick Stâng</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="149"/>
-        <source>Joysticks are not moving anything</source>
-        <translation>Joystick-urile nu mișcă nimic</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="349"/>
+        <source>Left Stick X</source>
+        <translation>Stick Stâng X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="158"/>
-        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
-        <translation>Conectați-vă la un dispozitiv mai întâi. Controlul pornește întotdeauna oprit și se oprește din nou când dispozitivul se deconectează.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="350"/>
+        <source>Left Stick Y</source>
+        <translation>Stick Stâng Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
-        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
-        <translation>Opriți-l pentru a vă elibera mâinile în siguranță. Se oprește și când dispozitivul se deconectează.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="356"/>
+        <source>Right Stick</source>
+        <translation>Stick Drept</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="163"/>
-        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
-        <translation>Porniți-l când sunteți gata să conduceți. Un stick care este deja împins nu face nimic până când se mișcă.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="357"/>
+        <source>Right Stick X</source>
+        <translation>Stick Drept X</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="215"/>
-        <source>No joystick is connected. Plug one in and it appears here.</source>
-        <translation>Niciun joystick conectat. Conectați unul și va apărea aici.</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="358"/>
+        <source>Right Stick Y</source>
+        <translation>Stick Drept Y</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="216"/>
-        <source>Joystick input is not available on this computer.</source>
-        <translation>Intrarea joystick nu este disponibilă pe acest computer.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="258"/>
-        <source>Turn off to ignore this joystick completely.</source>
-        <translation>Opriți pentru a ignora complet acest joystick.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="296"/>
-        <source>Live Input</source>
-        <translation>Intrare Activ</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="335"/>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="378"/>
         <source>Axis %1</source>
         <translation>Axa %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="406"/>
-        <source>Hat %1: centered</source>
-        <translation>Hat %1: centrat</translation>
+        <location filename="../../qml/Dialogs/JoystickDeviceView.qml" line="394"/>
+        <source>Hat %1</source>
+        <translation>Pălărie %1</translation>
+    </message>
+</context>
+<context>
+    <name>Joysticks</name>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="207"/>
+        <source>Joysticks</source>
+        <translation>Joystick-uri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="407"/>
-        <source>Hat %1: %2°</source>
-        <translation>Hat %1: %2°</translation>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="52"/>
+        <source>Joystick %1</source>
+        <translation>Joystick %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="90"/>
+        <source>Drive sliders, knobs, buttons and switches on the dashboard with a joystick or gamepad. Give each joystick a number, bind its sticks and buttons to controls, then turn joystick control on.</source>
+        <translation>Controlați glisoare, butoane și comutatoare de pe tablou de bord cu un joystick sau gamepad. Atribuiți fiecărui joystick un număr, conectați butoanele și comenzile acestuia la controale, apoi activați controlul joystick.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="131"/>
+        <source>Joystick Control</source>
+        <translation>Controlul Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="161"/>
+        <source>Joysticks are moving the controls</source>
+        <translation>Joystick-urile mișcă comenzile</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="162"/>
+        <source>Joysticks are not moving anything</source>
+        <translation>Joystick-urile nu mișcă nimic</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="171"/>
+        <source>Connect to a device first. Control always starts off and turns off again when the device disconnects.</source>
+        <translation>Conectați-vă la un dispozitiv mai întâi. Controlul pornește întotdeauna oprit și se oprește din nou când dispozitivul se deconectează.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="174"/>
+        <source>Turn it off to take your hands off safely. It also turns off when the device disconnects.</source>
+        <translation>Opriți-l pentru a vă elibera mâinile în siguranță. Se oprește și când dispozitivul se deconectează.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="176"/>
+        <source>Turn it on when you are ready to drive. A stick that is already pushed does nothing until it moves.</source>
+        <translation>Porniți-l când sunteți gata să conduceți. Un stick care este deja împins nu face nimic până când se mișcă.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="228"/>
+        <source>No joystick is connected. Plug one in and it appears here.</source>
+        <translation>Niciun joystick conectat. Conectați unul și va apărea aici.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="229"/>
+        <source>Joystick input is not available on this computer.</source>
+        <translation>Intrarea joystick nu este disponibilă pe acest computer.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="271"/>
+        <source>Turn off to ignore this joystick completely.</source>
+        <translation>Opriți pentru a ignora complet acest joystick.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="311"/>
+        <source>Live Input</source>
+        <translation>Intrare Activ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="345"/>
         <source>Controls</source>
         <translation>Controale</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="448"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="368"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>Acest proiect nu are încă cursoare, butoane de reglare, butoane sau comutatoare. Adaugă mai întâi un panou de ieșire în Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="508"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="424"/>
         <source>Move a stick or press a button…</source>
         <translation>Mișcă un stick sau apasă un buton…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Cancel</source>
         <translation>Anulează</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="542"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="458"/>
         <source>Learn</source>
         <translation>Învață</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="545"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="461"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>Leagă această comandă la următorul stick pe care îl mișți sau buton pe care îl apasă.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="575"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="491"/>
         <source>Remove this control's joystick binding.</source>
         <translation>Elimină legarea joystick-ului acestei comenzi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="589"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="505"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Zona moartă, inversare, modul de rată și Hold se setează pe pagina fiecărei comenzi din Editorul de Proiect.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="608"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="526"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -20480,8 +20542,8 @@ Doriți să deschideți pagina de descărcare?</translation>
         <translation>Nu s-a putut scrie Info.plist: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Scrierea de comenzi rapide Windows nu este disponibilă pe această platformă.</translation>
     </message>
@@ -20512,8 +20574,8 @@ Doriți să deschideți pagina de descărcare?</translation>
         <translation>Salvarea fișierului .lnk a eșuat (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Scrierea de comenzi rapide macOS nu este disponibilă pe această platformă.</translation>
     </message>
@@ -21220,39 +21282,39 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Octeți per valoare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Numărul de octeți combinați în fiecare valoare de canal.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Endianness</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Ordinea octeților utilizată la combinarea valorilor multi-octet.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Valori semnate</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Interpretează fiecare valoare ca semnat în complement față de doi.</translation>
     </message>
@@ -21267,9 +21329,9 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Intrări tag:index separate prin virgulă, ex. 1:0,2:1,3:2. Tag-urile pot fi zecimale sau hexazecimale cu prefix 0x.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Validează checksum</translation>
     </message>
@@ -21555,8 +21617,8 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Nume parametri separați prin virgulă. Poziția fiecărei chei stabilește indexul canalului său.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Câmpuri (în ordinea canalelor)</translation>
     </message>
@@ -23604,8 +23666,8 @@ Reload it?</source>
         <translation>Doriți să ștergeți widget-ul de ieșire "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Această acțiune nu poate fi anulată. Doriți să continuați?</translation>
     </message>
@@ -23932,17 +23994,17 @@ Reload it?</source>
         <translation>Profil Spațiu de Lucru Nou</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Nume:</translation>
     </message>
@@ -24153,15 +24215,15 @@ Reload it?</source>
         <translation>Schimbă Linia de Flux</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Spațiu de Lucru Nou</translation>
     </message>
@@ -24277,15 +24339,15 @@ Reload it?</source>
         <translation>Mută Tabel</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Tabel de Variabile Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Tabel de Variabile</translation>
     </message>
@@ -24873,8 +24935,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Analizor de Trame Dezactivat</translation>
     </message>
@@ -24940,8 +25002,8 @@ Serial Studio poate rescrie operatorii nesuportați ca apeluri bit.* și reînc�
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Funcție Parse Lipsă</translation>
     </message>
@@ -24957,8 +25019,8 @@ Asigurați-vă că codul include:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Eroare de Execuție A Funcției Parse</translation>
     </message>
@@ -30044,63 +30106,153 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>UI::Joysticks</name>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="292"/>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="680"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="70"/>
+        <source>Joystick</source>
+        <translation>Joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="73"/>
+        <source>Xbox controller</source>
+        <translation>Controler Xbox</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="76"/>
+        <source>PlayStation controller</source>
+        <translation>Controler PlayStation</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="80"/>
+        <source>Nintendo controller</source>
+        <translation>Controler Nintendo</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="82"/>
+        <source>Gamepad</source>
+        <translation>Gamepad</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="103"/>
+        <source>up</source>
+        <translation>sus</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="105"/>
+        <source>right</source>
+        <translation>dreapta</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="107"/>
+        <source>down</source>
+        <translation>jos</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="109"/>
+        <source>left</source>
+        <translation>stânga</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="122"/>
+        <source>Not bound</source>
+        <translation>Nu este asociat</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="128"/>
+        <source>axis %1</source>
+        <translation>axa %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="130"/>
+        <source>button %1</source>
+        <translation>buton %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="132"/>
+        <source>hat %1 %2</source>
+        <translation>pălărie %1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="135"/>
+        <source>%1 (rate)</source>
+        <translation>%1 (rată)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="137"/>
+        <source>Joystick %1, %2</source>
+        <translation>Joystick %1, %2</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="315"/>
+        <source>Button %1</source>
+        <translation>Buton %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="437"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="836"/>
         <source>Joysticks</source>
         <translation>Joystick-uri</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="438"/>
         <source>Joystick control stays off</source>
         <translation>Controlul joystick-ului rămâne dezactivat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="439"/>
         <source>Connect to a device first, then turn joystick control on.</source>
         <translation>Conectați-vă la un dispozitiv mai întâi, apoi activați controlul joystick-ului.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="466"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="616"/>
         <source>Unbind Joystick</source>
         <translation>Deconectați Joystick-ul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="522"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="673"/>
         <source>Bind Joystick</source>
         <translation>Conectați Joystick-ul</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="681"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="837"/>
         <source>Joystick %1 disconnected</source>
         <translation>Joystick %1 deconectat</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="682"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="838"/>
         <source>%1 is no longer connected.</source>
         <translation>%1 nu mai este conectat.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="683"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="839"/>
         <source>%1 is no longer connected. Sent to rest: %2.</source>
         <translation>%1 nu mai este conectat. Trimis în repaus: %2.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="805"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="982"/>
         <source>No joystick in slot %1</source>
         <translation>Niciun joystick în slot %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="808"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="986"/>
+        <source>Needs a standard gamepad</source>
+        <translation>Necesită o gamepad standard</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="987"/>
+        <source>Made for another joystick</source>
+        <translation>Creat pentru alt joystick</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="990"/>
         <source>Not on the dashboard</source>
         <translation>Nu este pe Tabloul de Bord</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Active</source>
         <translation>Activ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="810"/>
+        <location filename="../../../core/Ui/UI/Joysticks/Joysticks.cpp" line="992"/>
         <source>Ready</source>
         <translation>Gata</translation>
     </message>
