@@ -95,6 +95,7 @@ io.process = io.process or {}
 io.s7 = io.s7 or {}
 io.uart = io.uart or {}
 io.usb = io.usb or {}
+joysticks = joysticks or {}
 licensing = licensing or {}
 mdf4Export = mdf4Export or {}
 mdf4Player = mdf4Player or {}
@@ -1569,6 +1570,14 @@ function io.writeData(data, data_encoding)
   local p = {}
   p['data'] = SerialStudio._encode(data, data_encoding)
   return apiCall('io.writeData', p)
+end
+
+function joysticks.rumble(strength, durationMs, options)
+  local p = {}
+  p['strength'] = strength
+  p['durationMs'] = durationMs
+  if options then for k, v in pairs(options) do p[k] = v end end
+  return apiCall('joysticks.rumble', p)
 end
 
 function licensing.activate()

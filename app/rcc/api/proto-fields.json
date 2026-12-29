@@ -1621,6 +1621,15 @@
       "reserved": [],
       "next": 3
     },
+    "joysticks.rumble": {
+      "fields": {
+        "durationMs": 2,
+        "slot": 3,
+        "strength": 4
+      },
+      "reserved": [],
+      "next": 5
+    },
     "licensing.activate": {
       "fields": {},
       "reserved": [],

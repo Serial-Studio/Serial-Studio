@@ -28,7 +28,7 @@
 namespace API::CommandSafety {
 
 // clang-format off
-static constexpr std::array<Entry, 481> kEntries = {{
+static constexpr std::array<Entry, 482> kEntries = {{
   {QLatin1StringView("alarms.acknowledge"), Tier::Confirm, false},
   {QLatin1StringView("alarms.clear"), Tier::AlwaysConfirm, false},
   {QLatin1StringView("alarms.getProjectSounds"), Tier::Safe, false},
@@ -288,6 +288,7 @@ static constexpr std::array<Entry, 481> kEntries = {{
   {QLatin1StringView("io.usb.setOutEndpointIndex"), Tier::AlwaysConfirm, true},
   {QLatin1StringView("io.usb.setTransferMode"), Tier::AlwaysConfirm, true},
   {QLatin1StringView("io.writeData"), Tier::AlwaysConfirm, true},
+  {QLatin1StringView("joysticks.rumble"), Tier::Confirm, false},
   {QLatin1StringView("licensing.activate"), Tier::Blocked, false},
   {QLatin1StringView("licensing.activateOffline"), Tier::Blocked, false},
   {QLatin1StringView("licensing.deactivate"), Tier::Blocked, false},

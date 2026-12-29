@@ -33,6 +33,10 @@
       "sha256": "8762b5dd27a5b77101af2f9e10d85f8cf14de2625b77f88cee6047c4aeff6260"
     },
     {
+      "path": "examples/Gamepad Flight Game/Gamepad Flight Game.ssproj",
+      "sha256": "c1e11dbb8f1e615152121191892160c7d68dc8ad73d1e2d8cc128efc78a71327"
+    },
+    {
       "path": "examples/Graphical Ping/graphical-ping.ssproj",
       "sha256": "2ecf8198e53887ac16b107f7c580a52bc0d1cc7270678269396721993fde08dc"
     },

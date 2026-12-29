@@ -418,6 +418,7 @@ io.process = io.process || {};
 io.s7 = io.s7 || {};
 io.uart = io.uart || {};
 io.usb = io.usb || {};
+var joysticks = (typeof joysticks !== 'undefined') ? joysticks : {};
 var licensing = (typeof licensing !== 'undefined') ? licensing : {};
 var mdf4Export = (typeof mdf4Export !== 'undefined') ? mdf4Export : {};
 var mdf4Player = (typeof mdf4Player !== 'undefined') ? mdf4Player : {};
@@ -1892,6 +1893,14 @@ io.writeData = function(data, dataEncoding) {
   var p = {};
   p['data'] = SerialStudio._encode(data, dataEncoding);
   return apiCall('io.writeData', p);
+};
+
+joysticks.rumble = function(strength, durationMs, options) {
+  var p = {};
+  p['strength'] = strength;
+  p['durationMs'] = durationMs;
+  if (options) for (var k in options) p[k] = options[k];
+  return apiCall('joysticks.rumble', p);
 };
 
 licensing.activate = function() {
