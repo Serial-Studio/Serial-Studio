@@ -1499,6 +1499,7 @@ def validator_function(validate: str) -> str:
         "fftWindowRange": "isValidFftWindow",
         "transformLanguageDomain": "isValidTransformLanguage",
         "deadbandNonNegative": "isValidAlarmDeadband",
+        "delayRange": "isValidAlarmDelay",
         "formatKindDomain": "isValidValueFormat",
     }[validate]
 
@@ -2579,6 +2580,7 @@ def render_firmware_c(wire: dict, declaration: dict) -> str:
     lines = comment_block("/*", " * ", " */", MIT_NOTICE) + [""]
     lines += comment_block("/*", " * ", " */", DECLARATION_BANNER)
     lines += ["", "#ifndef SS_VOCABULARY_H", "#define SS_VOCABULARY_H", ""]
+    lines += ["/* clang-format off */", ""]
     lines += [
         f'#define SS_PREFIX "{declaration["prefix"]}"',
         f'#define SS_REQUEST "{declaration["request"]}"',
@@ -2611,7 +2613,7 @@ def render_firmware_c(wire: dict, declaration: dict) -> str:
         f'#define SS_DATASET_WIDGET_{macro_name(w)} "{w}"'
         for w in wire["datasetWidgets"]
     ]
-    return "\n".join(lines + ["", "#endif", ""])
+    return "\n".join(lines + ["", "/* clang-format on */", "", "#endif", ""])
 
 
 def python_tuple(name: str, items: list[str]) -> list[str]:

@@ -366,7 +366,7 @@ Item {
                     rightPadding: 6
                     elide: Text.ElideRight
                     Layout.maximumWidth: 130
-                    text: row.modelData.kind === "band" ? row.modelData.label : row.modelData.channel
+                    text: row.modelData.kind === "notification" ? row.modelData.channel : row.modelData.label
                     visible: text.length > 0
                     color: Cpp_ThemeManager.colors["placeholder_text"]
                     font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)

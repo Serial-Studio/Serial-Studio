@@ -98,6 +98,7 @@ typedef enum {
   kSourceView_FrameBodyMask,
   kSourceView_FrameBodyValue,
   kSourceView_ConnectionSequence,
+  kSourceView_NoDataTimeout,
 } SourceItem;
 
 /**

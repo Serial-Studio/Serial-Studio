@@ -30,12 +30,17 @@ using Finding = Misc::ProblemCenter::Finding;
 
 /**
  * @brief Walks the project for alarm intent: an enabled dataset whose bands raise alarms (drawn
- *        by a widget and not suppressed, spec 0093), or a sounds map. Command/rebuild rate only.
+ *        by a widget and not suppressed, spec 0093), a source with a No-Data Alarm limit (spec
+ *        0142), or a sounds map. Command/rebuild rate only.
  */
 bool UI::Alarms::AnnunciatorChecker::definesAlarms(const DataModel::ProjectModel& project)
 {
   if (!project.sounds().isEmpty())
     return true;
+
+  for (const auto& source : project.sources())
+    if (DataModel::sanitizedNoDataTimeout(source.noDataTimeout) > 0)
+      return true;
 
   const auto& groups = project.groups();
   for (const auto& group : groups) {
@@ -80,8 +85,8 @@ void UI::Alarms::AnnunciatorChecker::collect(QList<Finding>& out, bool projectDe
     f.severity    = Misc::ProblemCenter::Warning;
     f.code        = QStringLiteral("alarms.disabled");
     f.title       = tr("Aural alerts are off, but this project defines alarms");
-    f.explanation = tr("The project configures alarm bands or alarm sounds, and none of them "
-                       "will be heard while the master enable is off.");
+    f.explanation = tr("The project configures alarm bands, a no-data alarm or alarm sounds, "
+                       "and none of them will be heard while the master enable is off.");
     f.remedy      = tr("Enable alarm sounds in Preferences > Sounds, or remove the project's "
                        "alarm configuration.");
     out.append(f);

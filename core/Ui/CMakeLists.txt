@@ -74,6 +74,7 @@ qt_add_library(
   UI/Widgets/StrokeHdrMaterial.cpp
   Misc/GraphicsBackend.cpp
   Misc/HdrOutput.cpp
+  Misc/FramePacing.cpp
   Misc/HighDpiScaling.cpp
   Misc/SimdSettings.cpp
   Misc/CrashTracker.cpp
@@ -110,8 +111,10 @@ qt_add_library(
   UI/Alarms/AlarmAnnunciator.cpp
   UI/Alarms/AnnunciatorChecker.cpp
   UI/Alarms/AnnunciatorSequence.cpp
+  UI/Alarms/AnnunciatorSources.cpp
   UI/Alarms/AppEventSounds.cpp
   UI/Alarms/SoundTheme.cpp
+  UI/Alarms/SourceSilenceWatch.cpp
   UI/Automation/ElementCatalog.cpp
   UI/Automation/InputSynthesizer.cpp
   UI/Automation/WindowCapture.cpp
@@ -207,6 +210,8 @@ qt_add_library(
   UI/Widgets/StrokeHdrMaterial.h
   Misc/GraphicsBackend.h
   Misc/HdrOutput.h
+  Misc/FramePacing.h
+  Misc/FramePacingMeter.h
   Misc/HdrTransfer.h
   Misc/HighDpiScaling.h
   Misc/SimdSettings.h
@@ -239,6 +244,7 @@ qt_add_library(
   UI/Dashboard/WidgetMapBuilder.h
   UI/DashboardWidget.h
   UI/AlarmDeadband.h
+  UI/AlarmDelay.h
   UI/AlarmMonitor.h
   UI/WidgetVisibility.h
   UI/Alarms/AlarmAnnunciator.h
@@ -246,6 +252,7 @@ qt_add_library(
   UI/Alarms/AnnunciatorSequence.h
   UI/Alarms/AppEventSounds.h
   UI/Alarms/SoundTheme.h
+  UI/Alarms/SourceSilenceWatch.h
   UI/Automation/ElementCatalog.h
   UI/Automation/InputSynthesizer.h
   UI/Automation/WindowCapture.h
@@ -434,6 +441,7 @@ if(BUILD_COMMERCIAL)
     UI/Widgets/Plot3D/Plot3DStereo.h
     UI/Widgets/Plot3D/Plot3DEyeMaterial.h
     UI/Widgets/ImageView.h
+    UI/Widgets/SessionExplorer.h
     UI/Widgets/ImageExport.h
     UI/Widgets/AudioExport.h
     UI/Widgets/Waterfall.h
@@ -530,6 +538,7 @@ if(BUILD_COMMERCIAL)
     UI/Widgets/Plot3D/Plot3DStereo.cpp
     UI/Widgets/Plot3D/Plot3DEyeMaterial.cpp
     UI/Widgets/ImageView.cpp
+    UI/Widgets/SessionExplorer.cpp
     UI/Widgets/ImageExport.cpp
     UI/Widgets/AudioExport.cpp
     UI/Widgets/Waterfall.cpp

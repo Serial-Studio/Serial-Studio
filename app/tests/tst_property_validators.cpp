@@ -59,6 +59,9 @@ private slots:
 
   void isValidAlarmDeadband_data();
   void isValidAlarmDeadband();
+
+  void isValidAlarmDelay_data();
+  void isValidAlarmDelay();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -219,6 +222,32 @@ void TstPropertyValidators::isValidAlarmDeadband()
   QFETCH(bool, expected);
 
   QCOMPARE(DataModel::PropertyHooks::isValidAlarmDeadband(deadband), expected);
+}
+
+//--------------------------------------------------------------------------------------------------
+// isValidAlarmDelay
+//--------------------------------------------------------------------------------------------------
+
+void TstPropertyValidators::isValidAlarmDelay_data()
+{
+  QTest::addColumn<double>("seconds");
+  QTest::addColumn<bool>("expected");
+
+  QTest::newRow("zero disables the delay") << 0.0 << true;
+  QTest::newRow("fraction of a second") << 0.25 << true;
+  QTest::newRow("one hour is the ceiling") << 3600.0 << true;
+  QTest::newRow("past the ceiling") << 3600.5 << false;
+  QTest::newRow("negative") << -0.1 << false;
+  QTest::newRow("positive infinity") << std::numeric_limits<double>::infinity() << false;
+  QTest::newRow("NaN") << std::numeric_limits<double>::quiet_NaN() << false;
+}
+
+void TstPropertyValidators::isValidAlarmDelay()
+{
+  QFETCH(double, seconds);
+  QFETCH(bool, expected);
+
+  QCOMPARE(DataModel::PropertyHooks::isValidAlarmDelay(seconds), expected);
 }
 
 QTEST_APPLESS_MAIN(TstPropertyValidators)

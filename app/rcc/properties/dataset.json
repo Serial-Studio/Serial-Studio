@@ -40,6 +40,7 @@
     "ExtremeHold",
     "SuppressAlarms",
     "AlarmDeadband",
+    "AlarmDelay",
     "AlarmsWhileVisible",
     "Format",
     "FormatWidth",
@@ -415,6 +416,11 @@
       "kind": "validator",
       "signature": "bool isValidAlarmDeadband(double deadband)",
       "origin": "PropertyValidators.cpp:isValidAlarmDeadband (alarm deadband, 2026-10)"
+    },
+    "delayRange": {
+      "kind": "validator",
+      "signature": "bool isValidAlarmDelay(double seconds)",
+      "origin": "PropertyValidators.cpp:isValidAlarmDelay (alarm delay, spec 0143)"
     },
     "formatKindDomain": {
       "kind": "validator",
@@ -813,7 +819,8 @@
           "ExtremeHold",
           "SuppressAlarms",
           "AlarmsWhileVisible",
-          "AlarmDeadband"
+          "AlarmDeadband",
+          "AlarmDelay"
         ]
       },
       {
@@ -1904,6 +1911,38 @@
       "api": {
         "expose": true,
         "name": "alarmDeadband",
+        "rebuildTree": true
+      }
+    },
+    {
+      "id": "AlarmDelay",
+      "wire": {
+        "include": true
+      },
+      "field": "alarmDelay",
+      "jsonKey": "AlarmDelay",
+      "formId": "kDatasetView_AlarmDelay",
+      "type": "double",
+      "default": 0,
+      "scope": "document",
+      "persist": "whenPositive",
+      "readTransform": "toDouble",
+      "section": "widget",
+      "widget": "FloatField",
+      "label": "Alarm Delay (s)",
+      "description": "How long the value must stay in a band, in seconds, before that band alarms. Stops a short spike from raising an alarm. Use 0 for none.",
+      "placeholder": 0,
+      "visibleWhen": "alarmBandsDrawn",
+      "validate": "delayRange",
+      "apiError": "Invalid alarmDelay: must be between 0 and 3600 (seconds, 0 = no delay)",
+      "rebuildTree": true,
+      "undo": {
+        "label": "Edit Dataset",
+        "coalesce": true
+      },
+      "api": {
+        "expose": true,
+        "name": "alarmDelay",
         "rebuildTree": true
       }
     },

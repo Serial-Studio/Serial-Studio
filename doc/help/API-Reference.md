@@ -1735,6 +1735,18 @@ Get all dashboard configuration settings.
     "inexact": [
       {"uniqueId": 3, "retainedRateHz": 4000.0, "bytes": 1048576, "reason": "ceiling"}
     ]
+  },
+  "framePacing": {
+    "measured": true,
+    "periodMs": 16,
+    "total": {
+      "ticks": 5400, "lateTicks": 12, "worstTickMs": 41.3,
+      "frames": 5318, "lateFrames": 7, "worstFrameMs": 38.9
+    },
+    "recent": {
+      "ticks": 600, "lateTicks": 0, "worstTickMs": 17.2,
+      "frames": 596, "lateFrames": 0, "worstFrameMs": 15.8
+    }
   }
 }
 ```
@@ -1742,6 +1754,16 @@ Get all dashboard configuration settings.
 `plotMemory.inexact` lists the time-plot curves whose history no longer keeps every sample;
 `reason` is `ceiling` (per-curve limit), `rail` (the plot-memory limit), or `none` when no
 limit was recorded.
+
+`framePacing` reports how evenly the main window is drawing. `periodMs` is the period of the
+display timer at the current refresh rate. `ticks` counts display ticks, `lateTicks` the ticks
+that came more than 1.5 periods after the previous one, and `worstTickMs` is the longest
+interval between two ticks. `frames` counts the ticks that changed the dashboard and were then
+shown, `lateFrames` the ones that waited more than 2 periods for the window to present a frame,
+and `worstFrameMs` is the longest such wait. `total` covers the time since the link last
+opened and `recent` the last ten seconds. `measured` is `false`, and every figure is zero, when
+the application has no dashboard window (a headless run). Other dashboard windows are not
+measured. See [Threading and Timing](Threading-and-Timing.md).
 
 **Example:**
 ```bash
@@ -2681,8 +2703,10 @@ Patch any subset of dataset fields by group id and dataset id. Changing `transfo
   the value sits in a band counts as entering the band, hiding it removes the point.
   `suppressAlarms` wins when both are set
 - `alarmDeadband` (number, optional, `>= 0`): Hysteresis in the dataset's units; the active band
-  holds until the value leaves it by more than this, and a step into a more severe band is never
-  delayed (0 = none)
+  holds until the value leaves it by more than this, and it never holds back a step into a more
+  severe band (0 = none)
+- `alarmDelay` (number, optional, `0` to `3600`): Seconds the value must stay in a Warning or
+  Critical band before that band alarms; a step out of a band is never delayed (0 = none)
 - `displayTickCount` (int, optional, clamped to `>= 0`)
 - `displayFormat` (string, optional): `""` (auto), `"0d"` to `"3d"`, `"sci"`, `"hex"` or
   `"bin"`. Hexadecimal and binary render the rounded value with a `0x` / `0b` prefix, two's
@@ -4522,7 +4546,8 @@ updating a source is Pro, because a project with more than one source is a Pro f
 read-only command works in every build. See [Project Editor](Project-Editor.md).
 
 #### 🟢 `project.source.list`
-List every source in the project, with its id, title and bus type.
+List every source in the project, with its id, title, bus type, framing fields and
+`noDataTimeout` (seconds, `0` when the no-data alarm is off).
 
 **Parameters:** None
 
@@ -4580,6 +4605,10 @@ Patch source fields. Pass only what changes.
 - `title`, `busType`, `frameStart`, `frameEnd`, `checksumAlgorithm`, `frameDetection` (0-4),
   `frameLength`, `frameHeaderMask`, `frameHeaderValue`, `frameBodyMask`, `frameBodyValue`,
   `decoderMethod`, `hexadecimalDelimiters` (optional): the fields to change
+- `noDataTimeout` (number, optional, `0` to `86400`): Seconds of silence on an open link before
+  the source raises its no-data alarm point; `0` turns it off. A value outside the range is
+  refused. The project file stores the key only when it is above zero, so a free build sets it
+  in the Project Editor or in the project JSON. See [No-data alarm](Aural-Alerts.md#no-data-alarm).
 
 ### Data Table Commands (13)
 
@@ -5928,7 +5957,11 @@ Recording control, database browsing, and the tag vocabulary shared across store
 for the verdict. See [Historian](Historian.md).
 
 #### 🔵 `sessions.getStatus`
-Return the recording flags: `exportEnabled` and `isOpen`.
+Return the recording state: `exportEnabled`, `isOpen`, `writeFailed`, `currentSessionId`, and
+three counters of what the recorder could not take: `queueOverruns` (published blocks discarded
+because the recorder's queue was full, since the application started), `rawOverruns` (raw-byte
+chunks, this session) and `droppedBlocks` (blocks a failed database write did not store, this
+session).
 
 **Parameters:** None
 
@@ -5961,7 +5994,11 @@ List every session stored in the open database.
 **Parameters:** None
 
 #### 🔵 `sessions.get`
-Return one stored session's metadata and tags.
+Return one stored session's metadata and tags, and what it lost while it was recorded: `losses`
+is an array of `{site, sourceId, amount, unit, records}`, one entry per loss site and source
+(`sourceId` is `-1` when the site belongs to no source), and `lossRecords` is the number of loss
+rows behind them. Both are empty and zero for a session that lost nothing and for one recorded
+before loss records existed. See [Loss records](Historian.md#loss-records).
 
 **Parameters:**
 - `sessionId` (int): Session id
@@ -5978,6 +6015,68 @@ Set free-form notes on a stored session.
 **Parameters:**
 - `sessionId` (int): Session id
 - `notes` (string): Notes text
+
+#### 🔵 `sessions.addMark`
+Place a [mark](Historian.md#marks) at the current time on the session being recorded. Fails with
+`EXECUTION_ERROR` when no session is recording, which includes the time between connecting and the
+first recorded sample.
+
+**Parameters:**
+- `label` (string, optional): Mark name, 1 to 128 characters. Defaults to `Mark N`, counted within the session
+- `note` (string, optional): Note, at most 4096 characters
+
+**Returns:** `label`, `sessionId` and `placed`. The mark is written by the recorder within about a
+second; `sessions.listMarks` shows it after the Historian reloads the session list.
+
+#### 🔵 `sessions.listMarks`
+List a stored session's marks in time order.
+
+**Parameters:**
+- `sessionId` (int): Session id
+
+**Returns:** `sessionId`, `count` and `marks`. Each mark carries `markId`, `timestampNs` and
+`seconds` (time from the start of the session), `label`, `note` and `origin` (`operator`, `api` or
+`data`).
+
+#### 🔵 `sessions.updateMark`
+Rename a mark or replace its note. A field left out keeps its value. Fails with `SESSION_LIVE` for
+the session being recorded.
+
+**Parameters:**
+- `markId` (int): Mark id
+- `label` (string, optional): New name
+- `note` (string, optional): New note
+
+#### 🔵 `sessions.deleteMark`
+Delete one mark. Fails with `SESSION_LIVE` for the session being recorded, and while the database
+is locked.
+
+**Parameters:**
+- `markId` (int): Mark id
+
+#### 🔵 `sessions.markValueChanges`
+Add one mark at each time a dataset of a stored session changes to a value. The scan runs in the
+background; read the result with `sessions.listMarks`. A scan that finds more than 1,000 marks adds
+none.
+
+**Parameters:**
+- `sessionId` (int): Session id
+- `uniqueId` (int): Dataset unique id within the session
+- `value` (string, optional): The value to look for, a number or a text. Leave it out to mark every change
+
+#### 🔵 `sessions.getOverview`
+Reduce one dataset of a stored session to columns of minimum, maximum, mean and sample count over
+a time range. This is what the session explorer draws. The session being recorded is refused, and
+so is a session stored in the pre-block format.
+
+**Parameters:**
+- `sessionId` (int): Session id
+- `uniqueId` (int): Dataset unique id within the session
+- `columns` (int, optional): Number of columns, 1 to 4096 (default 1024)
+- `fromNs` (int, optional): Range start in ns on the session's time base (default: the dataset's first sample)
+- `toNs` (int, optional): Range end in ns; a sample stamped exactly there is included (default: just past the dataset's last sample)
+
+**Returns:** `sessionId`, `uniqueId`, `fromNs`, `toNs`, `samples` (the dataset's total sample count) and `columns`, an array of `{tNs, min, max, mean, count}` in time order. `tNs` is the column's start. A column with no samples has `min`, `max` and `mean` set to `null`. When the range is wide enough that a column holds whole storage blocks, each block's samples are counted in the column where the block starts, so the counts always add up to the samples in the range; a block longer than a column shows its range in every column it crosses with a `count` of 0 after the first.
 
 #### 🔵 `sessions.replay`
 Start the player on a stored session. It loads the project stored with the recording, so a remote

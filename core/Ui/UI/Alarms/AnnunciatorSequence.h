@@ -89,15 +89,18 @@ enum class Sequence : int {
 }
 
 /**
- * @brief What an alarm point is keyed on: a dataset's band state or a notification pair.
+ * @brief What an alarm point is keyed on: a dataset's band state, a notification pair, or a
+ *        source that stopped delivering (spec 0142).
  */
 enum class PointKind : int {
   Band         = 0,
   Notification = 1,
+  Source       = 2,
 };
 
 /**
- * @brief Identity of one alarm point; id is the dataset uniqueId or a hash of channel + title.
+ * @brief Identity of one alarm point; id is the dataset uniqueId, a hash of channel + title, or
+ *        the source id.
  */
 struct PointKey {
   PointKind kind;

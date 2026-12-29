@@ -217,6 +217,7 @@ struct alignas(8) Dataset {
   double wgtMin           = 0;      ///< Minimum value (for widgets)
   double wgtMax           = 0;      ///< Maximum value (for widgets)
   double alarmDeadband    = 0;      ///< Hysteresis before the active alarm band releases (0 = none)
+  double alarmDelay       = 0;      ///< Seconds a value must stay in a band before it alarms
   double ledHigh          = 80;     ///< LED activation threshold
   double formatScale      = 1;      ///< Linear decoder: value = raw * formatScale + formatOffset
   double formatOffset     = 0;      ///< Linear decoder offset
@@ -306,6 +307,7 @@ struct alignas(8) Source {
   int frameHeaderValue = 0;            ///< Fixed Length: header rule value (masked when read)
   int frameBodyMask    = 0;            ///< Fixed Length: body rule mask (0 = no body rule)
   int frameBodyValue   = 0;            ///< Fixed Length: body rule value (masked when read)
+  double noDataTimeout = 0;            ///< Seconds of silence before the no-data alarm (0 = off)
 };
 
 static_assert(sizeof(Source) % alignof(Source) == 0, "Unaligned Source struct");
@@ -337,6 +339,21 @@ struct TableDef {
   std::vector<RegisterDef> registers;
 };
 
+inline constexpr double kMaxNoDataTimeoutS = 86400.0;
+inline constexpr double kMaxAlarmDelayS    = 3600.0;
+
+/**
+ * @brief A source's no-data limit as it may be stored: seconds from 0 (off) to a day. Anything a
+ *        file or a caller supplies outside that, or not a number, turns the alarm off.
+ */
+[[nodiscard]] inline double sanitizedNoDataTimeout(double seconds) noexcept
+{
+  if (!std::isfinite(seconds) || seconds <= 0 || seconds > kMaxNoDataTimeoutS)
+    return 0;
+
+  return seconds;
+}
+
 /**
  * @brief Serializes a Source to a QJsonObject.
  */
@@ -364,6 +381,9 @@ struct TableDef {
     obj.insert(Keys::FrameBodyMask, s.frameBodyMask);
     obj.insert(Keys::FrameBodyValue, s.frameBodyValue);
   }
+
+  if (s.noDataTimeout > 0)
+    obj.insert(Keys::NoDataTimeout, s.noDataTimeout);
 
   if (!s.connectionSettings.isEmpty())
     obj.insert(Keys::SourceConn, s.connectionSettings);
@@ -1085,6 +1105,8 @@ void read_fixed_frame_settings(FixedFrameSettings& out, const QJsonObject& obj);
   s.frameHeaderValue      = ss_jsr(obj, Keys::FrameHeaderValue, 0).toInt();
   s.frameBodyMask         = ss_jsr(obj, Keys::FrameBodyMask, 0).toInt();
   s.frameBodyValue        = ss_jsr(obj, Keys::FrameBodyValue, 0).toInt();
+  s.noDataTimeout =
+    sanitizedNoDataTimeout(SerialStudio::toDouble(ss_jsr(obj, Keys::NoDataTimeout, 0)));
 
   if (obj.contains(Keys::ChecksumAlgorithm))
     s.checksumAlgorithm = obj.value(Keys::ChecksumAlgorithm).toString();

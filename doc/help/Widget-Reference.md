@@ -246,6 +246,7 @@ Three dataset options in the Widget Settings control when bands alert:
 | **Suppress Alarms** (`suppressAlarms`)         | Bands stay drawn, but the dataset posts no notification, raises no alarm point and plays no sound. A redline that should be seen but not heard is the usual case. | Off |
 | **Alarms only while visible** (`alarmsWhileVisible`) | The dataset alerts only while a widget showing it is on screen. **Suppress Alarms** wins when both are on. | Off |
 | **Alarm Deadband** (`alarmDeadband`)           | Hysteresis in the dataset's units: an active band holds until the value leaves it by more than the deadband. | 0 |
+| **Alarm Delay (s)** (`alarmDelay`)             | Seconds the value must stay in a Warning or Critical band before that band alarms. | 0 |
 
 **Alarms only while visible.** The bands stay drawn and the dataset keeps recording, but a notification, an alarm point and a sound happen only while a widget showing the dataset is on screen. A widget showing the dataset counts as on screen when all of these hold:
 
@@ -255,7 +256,9 @@ Three dataset options in the Widget Settings control when bands alert:
 
 An open pop-out counts, and so does a frozen dashboard. Revealing the dataset while its value already sits in a Warning or Critical band counts as entering the band, so the point and the notification arrive at once. Hiding it removes the point, and nothing is recorded for the time it was hidden. One project can carry several device profiles on their own workspaces this way: only the profile the operator is looking at alerts.
 
-**Alarm Deadband.** A value that hovers on a band edge would enter and leave the band on every frame, raising a point each time. The hold only ever delays a step down: a move into a more severe band takes effect immediately, so a deadband never postpones a Critical. A temperature with a Warning band at 80 and a deadband of 1 alarms at 80.0 and clears at 78.9, not at 79.9.
+**Alarm Deadband.** A value that hovers on a band edge would enter and leave the band on every frame, raising a point each time. The hold only ever delays a step down: the deadband never postpones a move into a more severe band. A temperature with a Warning band at 80 and a deadband of 1 alarms at 80.0 and clears at 78.9, not at 79.9.
+
+**Alarm Delay.** A single bad reading, or a transient when a valve opens, puts the value in a band for a moment and raises a full alarm. With a delay, the band alarms only after the value has stayed at that severity or above for the whole delay, counted at the dashboard's refresh rate. Each step up waits: from normal to Warning, from normal to Critical, and from Warning to Critical, and time spent at Critical counts toward Warning. A step down, or out of every band, is immediate and cancels a step that was waiting. If the device stops sending while the value sits in a band, the alarm is still raised when the delay ends. A value already in a band when the link opens, or when a dataset with **Alarms only while visible** comes on screen, starts the delay at that moment. The delay only holds back the alarm point, the sound and the notification: the widget shows the band's color as soon as the value enters it. A project that needs an instant Critical leaves the delay at 0.
 
 **Band schema.** Under the dataset's `alarmBands` array, each entry is an object:
 
@@ -382,7 +385,8 @@ Every dataset in a project file supports these visualization-related fields:
 | `alarmBands`       | array  | `[]`    | Colored value bands for bar/gauge/meter widgets, LED panels, and bar panels; ignored on any other dataset. Each entry: `{min, max, severity, color?, label?, blink?}`; see [Alarm bands](#alarm-bands). Legacy `alarmEnabled` / `alarmLow` / `alarmHigh` keys from older releases are still read and migrated to bands on load, but no longer written. |
 | `suppressAlarms`   | bool   | false   | Keeps the dataset's alarm bands drawn but stops its band notifications, alarm points, and sounds. Written only when true. Editor label "Suppress Alarms". |
 | `alarmsWhileVisible` | bool | false   | The dataset's alarm bands notify, raise alarm points, and sound only while a widget showing it is on screen (see [Alarm bands](#alarm-bands)); `suppressAlarms` wins when both are set. Written only when true. Editor label "Alarms only while visible". |
-| `alarmDeadband`    | double | 0       | Hysteresis in the dataset's units: the active alarm band holds until the value leaves it by more than this; escalation is never delayed. Must be >= 0; written only when positive. Editor label "Alarm Deadband". |
+| `alarmDeadband`    | double | 0       | Hysteresis in the dataset's units: the active alarm band holds until the value leaves it by more than this; it never delays an escalation. Must be >= 0; written only when positive. Editor label "Alarm Deadband". |
+| `alarmDelay`       | double | 0       | Seconds the value must stay in a Warning or Critical band before that band alarms; leaving a band is never delayed. Must be 0 to 3600; written only when positive. Editor label "Alarm Delay (s)". |
 | `fftSamples`       | int    | 256     | FFT window size (power of 2, 8 to 262144). The Waterfall clamps it to 65536. |
 | `fftWindow`        | int    | 5       | FFT window function, applied to both the FFT plot and the waterfall: 0 = Rectangular, 1 = Bartlett, 2 = Hann, 3 = Hamming, 4 = Blackman, 5 = Blackman-Harris, 6 = Nuttall, 7 = Blackman-Nuttall, 8 = Flat Top, 9 = Welch, 10 = Bartlett-Hann, 11 = Bohman, 12 = Cosine, 13 = Lanczos, 14 = Parzen. |
 | `fftSamplingRate`  | int    | 100     | FFT sampling rate in Hz. |

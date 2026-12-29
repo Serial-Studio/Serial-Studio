@@ -2235,6 +2235,7 @@
     "project.dataset.update": {
       "fields": {
         "alarmDeadband": 43,
+        "alarmDelay": 55,
         "alarmsWhileVisible": 44,
         "alias": 4,
         "color": 5,
@@ -2290,7 +2291,7 @@
       "reserved": [
         21
       ],
-      "next": 55
+      "next": 56
     },
     "project.declaration.adopt": {
       "fields": {
@@ -2791,11 +2792,12 @@
         "frameLength": 15,
         "frameStart": 7,
         "hexadecimalDelimiters": 8,
+        "noDataTimeout": 16,
         "sourceId": 9,
         "title": 10
       },
       "reserved": [],
-      "next": 16
+      "next": 17
     },
     "project.template.apply": {
       "fields": {
@@ -3008,6 +3010,14 @@
       "reserved": [],
       "next": 3
     },
+    "sessions.addMark": {
+      "fields": {
+        "label": 2,
+        "note": 3
+      },
+      "reserved": [],
+      "next": 4
+    },
     "sessions.addTag": {
       "fields": {
         "label": 2
@@ -3031,6 +3041,13 @@
     "sessions.delete": {
       "fields": {
         "sessionId": 2
+      },
+      "reserved": [],
+      "next": 3
+    },
+    "sessions.deleteMark": {
+      "fields": {
+        "markId": 2
       },
       "reserved": [],
       "next": 3
@@ -3063,6 +3080,17 @@
       "reserved": [],
       "next": 3
     },
+    "sessions.getOverview": {
+      "fields": {
+        "columns": 2,
+        "fromNs": 3,
+        "sessionId": 4,
+        "toNs": 5,
+        "uniqueId": 6
+      },
+      "reserved": [],
+      "next": 7
+    },
     "sessions.getRegression": {
       "fields": {},
       "reserved": [],
@@ -3085,10 +3113,26 @@
       "reserved": [],
       "next": 2
     },
+    "sessions.listMarks": {
+      "fields": {
+        "sessionId": 2
+      },
+      "reserved": [],
+      "next": 3
+    },
     "sessions.listTags": {
       "fields": {},
       "reserved": [],
       "next": 2
+    },
+    "sessions.markValueChanges": {
+      "fields": {
+        "sessionId": 2,
+        "uniqueId": 3,
+        "value": 4
+      },
+      "reserved": [],
+      "next": 5
     },
     "sessions.openDatabase": {
       "fields": {
@@ -3144,6 +3188,15 @@
       },
       "reserved": [],
       "next": 4
+    },
+    "sessions.updateMark": {
+      "fields": {
+        "label": 2,
+        "markId": 3,
+        "note": 4
+      },
+      "reserved": [],
+      "next": 5
     },
     "sessions.verify": {
       "fields": {

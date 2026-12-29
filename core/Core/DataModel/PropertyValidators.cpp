@@ -87,6 +87,15 @@ bool DataModel::PropertyHooks::isValidAlarmDeadband(double deadband)
 }
 
 /**
+ * @brief Returns true when @p seconds is a usable alarm on-delay: finite, not negative and at
+ *        most an hour, past which the rule wanted is a duration alarm, not a spike filter.
+ */
+bool DataModel::PropertyHooks::isValidAlarmDelay(double seconds)
+{
+  return std::isfinite(seconds) && seconds >= 0 && seconds <= DataModel::kMaxAlarmDelayS;
+}
+
+/**
  * @brief Returns true when @p window names a SerialStudio::FFTWindow value.
  */
 bool DataModel::PropertyHooks::isValidFftWindow(int window)

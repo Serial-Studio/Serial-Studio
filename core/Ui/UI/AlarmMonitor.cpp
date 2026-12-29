@@ -40,17 +40,39 @@
 //--------------------------------------------------------------------------------------------------
 
 static constexpr qint64 kMinNotifyIntervalMs = 3000;
+static constexpr qint64 kMaxDelayWaitMs = static_cast<qint64>(DataModel::kMaxAlarmDelayS) * 1000;
+
+/**
+ * @brief A dataset's Alarm Delay in milliseconds; anything that is not a positive finite number
+ *        of seconds is no delay, and the manifest's one-hour ceiling holds here too.
+ */
+[[nodiscard]] static qint64 delayMsFor(double seconds) noexcept
+{
+  if (!std::isfinite(seconds) || seconds <= 0)
+    return 0;
+
+  return static_cast<qint64>(std::llround(qMin(seconds, DataModel::kMaxAlarmDelayS) * 1000.0));
+}
 
 //--------------------------------------------------------------------------------------------------
 // Constructor & singleton access
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Constructs the AlarmMonitor.
+ * @brief Constructs the AlarmMonitor and the single-shot timer that settles a delayed band entry
+ *        when no further data arrives to trigger an evaluation (spec 0143 R5).
  */
 UI::AlarmMonitor::AlarmMonitor()
-  : m_dashboard(nullptr), m_notificationCenter(nullptr), m_visibility(nullptr)
-{}
+  : m_armedDeadlineMs(-1)
+  , m_dashboard(nullptr)
+  , m_notificationCenter(nullptr)
+  , m_visibility(nullptr)
+{
+  m_clock.start();
+  m_delayTimer.setSingleShot(true);
+  m_delayTimer.setTimerType(Qt::PreciseTimer);
+  connect(&m_delayTimer, &QTimer::timeout, this, &AlarmMonitor::evaluatePending);
+}
 
 /**
  * @brief Out of line so the owned WidgetVisibility is complete where it is destroyed.
@@ -79,7 +101,7 @@ void UI::AlarmMonitor::setupExternalConnections(UISessionRegistry& registry)
 
   auto& dashboard = UI::Dashboard::instance();
   connect(&dashboard, &UI::Dashboard::widgetCountChanged, this, &AlarmMonitor::rebuildTrackers);
-  connect(&dashboard, &UI::Dashboard::dataReset, this, &AlarmMonitor::rebuildTrackers);
+  connect(&dashboard, &UI::Dashboard::dataReset, this, &AlarmMonitor::resetTrackers);
   connect(&dashboard, &UI::Dashboard::updated, this, &AlarmMonitor::evaluateAlarms);
 
   m_visibility = std::make_unique<WidgetVisibility>(dashboard, registry);
@@ -94,10 +116,12 @@ void UI::AlarmMonitor::setupExternalConnections(UISessionRegistry& registry)
 /**
  * @brief Rebuilds the per-dataset tracker list from the Dashboard's dataset map, one tracker per
  *        dataset whose bands raise alarms: drawn by a widget and not suppressed (spec 0093); the
- *        baseline band is re-captured on the next evaluation so layout rebuilds never re-fire.
+ *        baseline band is re-captured on the next evaluation so layout rebuilds never re-fire. A
+ *        delayed dataset keeps its state when its bands are unchanged (carryDelayState).
  */
 void UI::AlarmMonitor::rebuildTrackers()
 {
+  const std::vector<Tracker> previous = std::move(m_trackers);
   m_trackers.clear();
   SS_ASSERT(m_dashboard != nullptr, return);
 
@@ -121,11 +145,16 @@ void UI::AlarmMonitor::rebuildTrackers()
     tracker.whileVisible  = dataset.alarmsWhileVisible;
     tracker.shown         = !m_visibility || m_visibility->isShown(it.key());
     tracker.revealPending = false;
+    tracker.quietSeverity = -1;
     tracker.rangeMin      = qMin(dataset.wgtMin, dataset.wgtMax);
     tracker.rangeMax      = qMax(dataset.wgtMin, dataset.wgtMax);
     tracker.deadband      = qMax(0.0, dataset.alarmDeadband);
+    tracker.lastValue     = 0;
+    tracker.delayMs       = delayMsFor(dataset.alarmDelay);
+    tracker.deadlineMs    = -1;
     tracker.title         = dataset.title;
     tracker.units         = dataset.units;
+    tracker.delay         = AlarmDelay::idle();
     tracker.lastFireMs    = {0, 0, 0, 0};
 
     tracker.bands.reserve(dataset.alarmBands.size());
@@ -144,10 +173,72 @@ void UI::AlarmMonitor::rebuildTrackers()
       tracker.rangeMax = qMax(tracker.rangeMax, band.max);
     }
 
+    carryDelayState(tracker, previous);
     m_trackers.push_back(std::move(tracker));
   }
 
+  armDelayTimer();
   Q_EMIT trackersRebuilt();
+}
+
+/**
+ * @brief A hard reset (link opened, player opened, disconnect) starts every tracker over: nothing
+ *        is carried, so a value already in a band waits its full Alarm Delay (spec 0143 R7).
+ */
+void UI::AlarmMonitor::resetTrackers()
+{
+  m_trackers.clear();
+  rebuildTrackers();
+}
+
+/**
+ * @brief Whether two trackers describe the same bands, edge for edge; a carried band index is
+ *        only meaningful then.
+ */
+bool UI::AlarmMonitor::sameBands(const Tracker& a, const Tracker& b) noexcept
+{
+  if (a.bands.size() != b.bands.size())
+    return false;
+
+  for (size_t i = 0; i < a.bands.size(); ++i) {
+    const auto& x = a.bands[i];
+    const auto& y = b.bands[i];
+    if (x.min != y.min || x.max != y.max || x.severity != y.severity)
+      return false;
+  }
+
+  return true;
+}
+
+/**
+ * @brief Hands a delayed tracker the alarm state its predecessor in @p previous held, when the
+ *        bands and the visibility gate are unchanged. A dataset without a delay is left to
+ *        re-seed as it always has.
+ */
+void UI::AlarmMonitor::carryDelayState(Tracker& tracker,
+                                       const std::vector<Tracker>& previous) noexcept
+{
+  if (tracker.delayMs <= 0)
+    return;
+
+  for (const auto& old : previous) {
+    if (old.uniqueId != tracker.uniqueId)
+      continue;
+
+    if (!old.initialized || old.whileVisible != tracker.whileVisible || old.shown != tracker.shown
+        || !sameBands(old, tracker))
+      return;
+
+    tracker.hint          = old.hint;
+    tracker.lastFiredBand = old.lastFiredBand;
+    tracker.initialized   = true;
+    tracker.quietSeverity = old.quietSeverity;
+    tracker.lastValue     = old.lastValue;
+    tracker.deadlineMs    = old.deadlineMs;
+    tracker.delay         = old.delay;
+    tracker.lastFireMs    = old.lastFireMs;
+    return;
+  }
 }
 
 /**
@@ -195,6 +286,56 @@ void UI::AlarmMonitor::evaluateAlarms()
 
     processValue(tracker, dataset.numericValue);
   }
+
+  armDelayTimer();
+}
+
+/**
+ * @brief Settles the delayed band entries whose time has come, from the value each tracker last
+ *        saw: evaluation otherwise runs only when data arrives, so a value that entered a band
+ *        and was followed by silence would never alarm. Walks the live tracker list, so a
+ *        rebuild between arming and firing cannot leave it a stale target.
+ */
+void UI::AlarmMonitor::evaluatePending()
+{
+  SS_ASSERT(m_dashboard != nullptr, return);
+
+  m_armedDeadlineMs = -1;
+  for (auto& tracker : m_trackers) {
+    if (tracker.deadlineMs < 0 || (tracker.whileVisible && !tracker.shown))
+      continue;
+
+    processValue(tracker, tracker.lastValue);
+  }
+
+  armDelayTimer();
+}
+
+/**
+ * @brief Arms the single-shot timer for the earliest pending deadline, or stops it when no
+ *        tracker is waiting. Re-arming for the deadline already armed is skipped, since this
+ *        runs after every display-tick evaluation.
+ */
+void UI::AlarmMonitor::armDelayTimer()
+{
+  qint64 earliest = -1;
+  for (const auto& tracker : m_trackers)
+    if (tracker.deadlineMs >= 0 && (earliest < 0 || tracker.deadlineMs < earliest))
+      earliest = tracker.deadlineMs;
+
+  if (earliest < 0) {
+    m_armedDeadlineMs = -1;
+    m_delayTimer.stop();
+    return;
+  }
+
+  if (m_delayTimer.isActive() && earliest == m_armedDeadlineMs)
+    return;
+
+  SS_ASSERT(m_clock.isValid(), return);
+  const qint64 wait = qBound<qint64>(1, earliest - m_clock.elapsed(), kMaxDelayWaitMs);
+  m_armedDeadlineMs = earliest;
+  m_delayTimer.start(static_cast<int>(wait));
 }
 
 /**
@@ -229,8 +370,11 @@ void UI::AlarmMonitor::applyVisibility()
 
     tracker.initialized   = false;
     tracker.revealPending = false;
+    tracker.quietSeverity = -1;
     tracker.hint          = -1;
     tracker.lastFiredBand = -1;
+    tracker.deadlineMs    = -1;
+    tracker.delay         = AlarmDelay::idle();
   }
 
   if (!changed)
@@ -247,6 +391,8 @@ void UI::AlarmMonitor::applyVisibility()
 
     processValue(tracker, it->numericValue);
   }
+
+  armDelayTimer();
 }
 
 /**
@@ -293,10 +439,34 @@ int UI::AlarmMonitor::resolveBand(const Tracker& tracker, double value) noexcept
 }
 
 /**
+ * @brief Applies the dataset's Alarm Delay to the band the deadband resolved (spec 0143): a step
+ *        up into a Warning or Critical band is held back until UI::AlarmDelay::step says it has
+ *        lasted, and the tracker records when to look again. Without a delay this is @p candidate.
+ */
+int UI::AlarmMonitor::settleBand(Tracker& tracker, int candidate, qint64 nowMs) noexcept
+{
+  const int count  = static_cast<int>(tracker.bands.size());
+  const int active = tracker.initialized ? tracker.lastFiredBand : -1;
+  SS_ASSERT(candidate < count, return candidate);
+  SS_ASSERT(active < count, return candidate);
+
+  const int top       = AlarmDelay::kSeverityCount - 1;
+  const int activeSev = active < 0 ? -1 : qMin(tracker.bands[active].severity, top);
+  const int nextSev   = candidate < 0 ? -1 : qMin(tracker.bands[candidate].severity, top);
+  const auto decision =
+    AlarmDelay::step(tracker.delay, active, activeSev, candidate, nextSev, tracker.delayMs, nowMs);
+
+  tracker.deadlineMs = decision.deadlineMs;
+  return decision.band;
+}
+
+/**
  * @brief Posts a notification on transition into a Warning or Critical band after clamping the
- *        value to the widget range widened to the band extents and the deadband hold. Every band
- *        change is emitted as bandTransition (spec 0087) ahead of the cooldown: a rebuilt tracker
- *        re-seeds silently, a revealed one seeds and then notifies (spec 0105: reveal = entry).
+ *        value to the widget range widened to the band extents, the deadband hold and the Alarm
+ *        Delay. Every band change is emitted as bandTransition (spec 0087) ahead of the cooldown:
+ *        a rebuilt tracker re-seeds silently, a revealed one seeds and then notifies (spec 0105:
+ *        reveal = entry). A seed the delay held back stays silent when it settles, up to the
+ *        severity held at the seed: a step further up that began later is a real entry.
  */
 void UI::AlarmMonitor::processValue(Tracker& tracker, double value)
 {
@@ -305,13 +475,20 @@ void UI::AlarmMonitor::processValue(Tracker& tracker, double value)
   if (tracker.rangeMax > tracker.rangeMin)
     value = qBound(tracker.rangeMin, value, tracker.rangeMax);
 
-  const int idx = resolveBand(tracker, value);
-  if (idx >= 0)
-    tracker.hint = idx;
+  const int candidate = resolveBand(tracker, value);
+  if (candidate >= 0)
+    tracker.hint = candidate;
 
+  tracker.lastValue  = value;
+  const int idx      = settleBand(tracker, candidate, m_clock.elapsed());
+  const bool waiting = tracker.deadlineMs >= 0;
   const bool seeding = !tracker.initialized;
-  if (!seeding && idx == tracker.lastFiredBand)
+  if (!seeding && idx == tracker.lastFiredBand) {
+    if (!waiting)
+      tracker.quietSeverity = -1;
+
     return;
+  }
 
   tracker.initialized   = true;
   tracker.lastFiredBand = idx;
@@ -322,7 +499,15 @@ void UI::AlarmMonitor::processValue(Tracker& tracker, double value)
 
   const bool reveal     = tracker.revealPending;
   tracker.revealPending = false;
-  if (idx < 0 || (seeding && !reveal))
+  if (seeding && !reveal && waiting && candidate >= 0)
+    tracker.quietSeverity = tracker.bands[candidate].severity;
+
+  const bool held  = tracker.quietSeverity >= 0 && severity <= tracker.quietSeverity;
+  const bool quiet = (seeding && !reveal) || held;
+  if (!waiting)
+    tracker.quietSeverity = -1;
+
+  if (idx < 0 || quiet)
     return;
 
   const auto& band = tracker.bands[idx];

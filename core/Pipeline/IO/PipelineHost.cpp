@@ -21,6 +21,7 @@
 
 #include "IO/PipelineHost.h"
 
+#include <algorithm>
 #include <QDeadlineTimer>
 #include <QEvent>
 
@@ -337,6 +338,43 @@ IO::LinkStats IO::PipelineHost::linkStats() const
   }
 
   return stats;
+}
+
+/**
+ * @brief The same counters per source, with the dense lane folded in: what the no-data alarm
+ *        (spec 0142) and the session's loss records (spec 0144) sample once a second. A device id
+ *        is its source id in a project. Same contract as linkStats(): pulled, never on the frame
+ *        path, and the vector is built per call.
+ */
+std::vector<IO::SourceActivity> IO::PipelineHost::sourceActivity() const
+{
+  std::vector<SourceActivity> rows;
+  rows.reserve(m_readers.size());
+  for (const auto& [deviceId, slot] : m_readers) {
+    const auto* reader = slot.reader.data();
+    if (!reader)
+      continue;
+
+    rows.push_back(
+      SourceActivity{deviceId, reader->framesExtracted(), reader->droppedFrameCount(), 0});
+  }
+
+  for (const auto& worker : m_streamPool->workers()) {
+    const auto* processor = worker ? worker->processor() : nullptr;
+    if (!processor)
+      continue;
+
+    const int sourceId = worker->sourceId();
+    auto row           = std::find_if(
+      rows.begin(), rows.end(), [sourceId](const auto& r) { return r.sourceId == sourceId; });
+    if (row == rows.end())
+      row = rows.insert(rows.end(), SourceActivity{sourceId, 0, 0, 0});
+
+    row->delivered  += processor->blocksProcessed();
+    row->lostBlocks += processor->lostBlockCount();
+  }
+
+  return rows;
 }
 
 //--------------------------------------------------------------------------------------------------

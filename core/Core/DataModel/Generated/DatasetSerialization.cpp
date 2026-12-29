@@ -116,6 +116,9 @@ static void writeDatasetNumbers(QJsonObject& obj, const Dataset& d)
   if (d.alarmDeadband > 0)
     obj.insert(Keys::AlarmDeadband, d.alarmDeadband);
 
+  if (d.alarmDelay > 0)
+    obj.insert(Keys::AlarmDelay, d.alarmDelay);
+
   obj.insert(Keys::LedHigh, d.ledHigh);
   if (!d.transformCode.isEmpty())
     obj.insert(Keys::TransformLanguage, d.transformLanguage);
@@ -260,6 +263,7 @@ static void readDatasetNumbers(Dataset& d, const QJsonObject& obj)
   d.wgtMin = SerialStudio::toDouble(ss_jsr(obj, Keys::WgtMin, 0));
   d.wgtMax = SerialStudio::toDouble(ss_jsr(obj, Keys::WgtMax, 0));
   d.alarmDeadband = SerialStudio::toDouble(ss_jsr(obj, Keys::AlarmDeadband, 0));
+  d.alarmDelay = SerialStudio::toDouble(ss_jsr(obj, Keys::AlarmDelay, 0));
   d.ledHigh = SerialStudio::toDouble(ss_jsr(obj, Keys::LedHigh, 80));
   d.transformLanguage = ss_jsr(obj, Keys::TransformLanguage, -1).toInt();
   d.format = ss_jsr(obj, Keys::Format, 0).toInt();

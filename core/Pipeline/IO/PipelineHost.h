@@ -60,6 +60,18 @@ class StreamWorker;
 class StreamWorkerPool;
 
 /**
+ * @brief What one source has delivered and lost since its reader and stream worker were created:
+ *        frames extracted plus stream blocks published, frames its reader queue dropped and
+ *        stream blocks lost. Pulled at 1 Hz like LinkStats; a decrease means a reset.
+ */
+struct SourceActivity {
+  int sourceId;
+  quint64 delivered;
+  quint64 droppedFrames;
+  quint64 lostBlocks;
+};
+
+/**
  * @brief Refcounted state for one runOnObjectThread dispatch, so the queued lambda owns what it
  *        touches instead of pointing at the waiter's stack. dispatch() runs the functor only
  *        while a loop is published and abandon() blocks behind it, so the waiter can never
@@ -172,6 +184,7 @@ public:
   void injectPayload(int sourceId, const CapturedDataPtr& payload) override;
   void resetQuickPlotHeaders() override;
   [[nodiscard]] LinkStats linkStats() const override;
+  [[nodiscard]] std::vector<SourceActivity> sourceActivity() const;
 
   void registerFrameReader(int deviceId, FrameReader* reader);
   void registerIngestThread();

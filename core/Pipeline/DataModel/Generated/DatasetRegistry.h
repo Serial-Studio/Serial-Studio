@@ -72,6 +72,7 @@ typedef enum {
   kDatasetView_ExtremeHold,
   kDatasetView_SuppressAlarms,
   kDatasetView_AlarmDeadband,
+  kDatasetView_AlarmDelay,
   kDatasetView_AlarmsWhileVisible,
   kDatasetView_Format,
   kDatasetView_FormatWidth,
@@ -221,6 +222,9 @@ inline constexpr DatasetProperty kDatasetProperties[] = {
   {"AlarmDeadband", "alarmDeadband", "alarmDeadband", "Edit Dataset", "dataset",
    kDatasetView_AlarmDeadband, PropertyType::Double, PropertyWidget::FloatField,
    PersistRule::WhenPositive, true, true, true, false},
+  {"AlarmDelay", "alarmDelay", "alarmDelay", "Edit Dataset", "dataset", kDatasetView_AlarmDelay,
+   PropertyType::Double, PropertyWidget::FloatField, PersistRule::WhenPositive, true, true, true,
+   false},
   {"LedHigh", "ledHigh", "ledHigh", "Edit Dataset", "dataset", kDatasetView_LED_High,
    PropertyType::Double, PropertyWidget::FloatField, PersistRule::Always, true, true, false,
    false},
@@ -277,7 +281,7 @@ inline constexpr DatasetProperty kDatasetProperties[] = {
 /**
  * @brief Number of declared dataset properties.
  */
-inline constexpr int kDatasetPropertyCount = 54;
+inline constexpr int kDatasetPropertyCount = 55;
 
 /**
  * @brief Returns the property bound to a form-field id, or null when none is.

@@ -100,6 +100,36 @@ ring nodes, so cached pointers would dangle): `plotIndexes`, `multiplotCurves`, 
 `yLinePushIndexes`, `xLinePushIndexes`, `multiSampleIndexes` and the commercial
 `waterfallIndexes`. It is cleared with the push tables in `clearPushTables()`.
 
+## Frame Pacing — `Misc::FramePacing` (spec 0145)
+
+`dashboard.getStatus` `framePacing` reports late display ticks and the wait from a changed tick
+to the next presented frame of the MAIN window, as a total since link open and over ten
+one-second buckets. Two classes under `core/Ui/Misc/`:
+
+- **`FramePacingMeter`** (header-only, pure, times passed in): `noteTick` / `noteUpdate` /
+  `rotate` / `reset` / `total` / `recent` on the GUI thread, `noteFrame` on the scene-graph
+  render thread. The frame counters, the pending stamp, the period and the bucket index are
+  relaxed atomics; the tick counters are plain. **`noteFrame` touches atomics only**: no Qt
+  object, no lock, no log line, no `SS_ASSERT`. Enforced: ctest:tst_frame_pacing.
+- **`FramePacing`** (QObject) holds the wiring: `TimerEvents::uiTimeout`, `timeout1Hz` and
+  `fpsChanged`, the bus's `DashboardUpdated` tick (the same one the mirror wakes on), the
+  connection manager's `connectedChanged` (reset on link open), and
+  `QQuickWindow::frameSwapped` with `Qt::DirectConnection` to a functor that owns the meter by
+  `shared_ptr`. Direct is deliberate: a queued hop would time the GUI thread's backlog instead
+  of the frame. The shared pointer is what makes `detach()` safe against a frame in flight.
+
+`main.cpp` builds the object on the stack once the interface is loaded, attaches it to the
+window whose `objectName` is `main` (no window in a headless run: `measured` false, zeros),
+binds it to `DashboardHandler` and unbinds/detaches it after `exec()` returns. It takes its
+inputs from `Core::services()` and `API::handlerContext()`, so it adds no singleton reach.
+"Late" is fixed: a tick interval above 1.5 periods, a wait above 2 periods; the period is the
+timer's whole-millisecond interval (16 ms at 60 Hz), and the tick after a rate change is
+counted but not judged. An idle dashboard presents nothing and is never late; a change is not
+timed while the window is unexposed (`onTick` drops the stamp), and a stamp no frame took within
+one second is replaced by the next change (`kAbandonNs`), so a view that redraws nothing never
+reads as one enormous late frame. External windows are not measured, and there is no Problem
+Center finding yet.
+
 ## Alarm Bands — Central Tracking in `UI::AlarmMonitor`
 
 **Contract (moved verbatim from CLAUDE.md, 2026-11-04):** Whether a dataset's bands are drawn has ONE home, `SerialStudio::datasetRendersAlarmBands` (Bar, Gauge, Meter, or a Bar Panel / LED Panel member); whether they alarm is `datasetRaisesBandAlarms` beside it (drawn, non-empty, `suppressAlarms` off) and, with `alarmsWhileVisible`, `datasetAlarmsNow` (a widget on screen). A second copy of one lets a band drawn nowhere sound while the editor refuses to open it. Bands on other datasets are kept and ignored, never cleared.
@@ -185,6 +215,33 @@ so cached pointers would dangle. Consequences:
   Enforced: ctest:tst_value_format.
 - The value is clamped to the dataset's widget range before band lookup (mirrors analog-widget
   semantics); 3 s per-dataset, per-severity-tier cooldown.
+- **Alarm Delay (spec 0143).** `Dataset::alarmDelay` (seconds) is the on-delay, applied in
+  `AlarmMonitor::settleBand` AFTER the deadband through the pure rule `UI::AlarmDelay::step`
+  (`core/Ui/UI/AlarmDelay.h`): a step up into severity 2 or 3 waits until the value has sat at
+  that severity or above for the delay, a step down passes at once. Evaluation only runs on
+  `Dashboard::updated`, so a single-shot `m_delayTimer` armed for the earliest deadline
+  re-evaluates waiting trackers from `lastValue`; without it a value that enters a band and is
+  followed by silence never alarms. A delayed tracker keeps its state across a
+  `widgetCountChanged` rebuild that left its bands alone (`carryDelayState`), or the re-seed
+  would clear an active point and raise it again one delay later; `dataReset` goes through
+  `resetTrackers()` and carries nothing. A seed the delay held back settles silently
+  (`quietSeverity`), like the immediate seed it replaces, up to the severity held at the seed: a
+  step further up that began later notifies. Faces never read the delay: band colors
+  stay immediate. Enforced: ctest:tst_alarm_delay.
+- **No-Data Alarm (spec 0142).** `Source::noDataTimeout` (seconds, 0 = off, written only when
+  positive, sanitized on read by `DataModel::sanitizedNoDataTimeout`) is a per-source limit, not
+  a dataset property: it is NOT in the Dataset Property Registry. The annunciator samples it on
+  the 1 Hz health tick (`AlarmAnnunciator::sampleSourceSilence`, `AnnunciatorSources.cpp`),
+  BEFORE that tick's audio early returns, so the point exists with the master enable off. The
+  rule is the pure `UI::Alarms::SourceSilenceWatch`; delivery counts are pulled from
+  `IO::PipelineHost::sourceActivity()` (frames extracted plus dense-lane blocks, per source),
+  exactly as `linkStats()` is, and nothing runs per frame. The watch runs only while connected,
+  unpaused, in project mode and with no player open; anything else removes the points outright
+  (`stopSourceWatch`, also first thing in `onLinkClosed`, so a no-data point is never held
+  across a dropped link). Points are `PointKind::Source` keyed by source id, Caution, API kind
+  `"source"`; their notification carries `kNotificationOriginAlarmMonitor` so it never becomes
+  a second, notification point. A fourth `PointKind` must extend `kKinds` in
+  `pointToVariant`. Enforced: ctest:tst_source_silence_watch.
 - `AlarmBand.blink` (`Keys::Blink`, JSON `blink`, default false) is rendering-only: LED panels
   flash while the band is active. LED Panel members with no bands synthesize a runtime
   `[ledHigh, +inf)` band inside `LEDPanel` (severity -1 = dataset color); nothing is migrated

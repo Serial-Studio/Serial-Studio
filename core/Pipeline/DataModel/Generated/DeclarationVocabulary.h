@@ -77,9 +77,9 @@ inline constexpr Keys::KeyView kDatasetKeys[] = {
   Keys::FFTWindow, Keys::FFTSamplingRate, Keys::FFTLogX, Keys::FFTMin, Keys::FFTMax, Keys::Widget,
   Keys::DisplayTickCount, Keys::DisplayFormat, Keys::DecimalPoints, Keys::WgtMin, Keys::WgtMax,
   Keys::ExtremeHold, Keys::SuppressAlarms, Keys::AlarmsWhileVisible, Keys::AlarmDeadband,
-  Keys::LedHigh, Keys::Overview, Keys::Format, Keys::FormatWidth, Keys::FormatSigned,
-  Keys::FormatFractionBits, Keys::FormatBitOffset, Keys::FormatBitWidth, Keys::FormatScale,
-  Keys::FormatOffset, Keys::LabelsDefault, Keys::Min, Keys::Max,
+  Keys::AlarmDelay, Keys::LedHigh, Keys::Overview, Keys::Format, Keys::FormatWidth,
+  Keys::FormatSigned, Keys::FormatFractionBits, Keys::FormatBitOffset, Keys::FormatBitWidth,
+  Keys::FormatScale, Keys::FormatOffset, Keys::LabelsDefault, Keys::Min, Keys::Max,
 };
 
 /**
@@ -237,6 +237,10 @@ inline void sanitizeDatasetWire(Dataset& d)
   d.alarmDeadband = std::isfinite(d.alarmDeadband) ? d.alarmDeadband : 0;
   if (!PropertyHooks::isValidAlarmDeadband(d.alarmDeadband))
     d.alarmDeadband = 0;
+
+  d.alarmDelay = std::isfinite(d.alarmDelay) ? d.alarmDelay : 0;
+  if (!PropertyHooks::isValidAlarmDelay(d.alarmDelay))
+    d.alarmDelay = 0;
 
   d.ledHigh = std::isfinite(d.ledHigh) ? d.ledHigh : 80;
   if (!inWireDomain(d.format, kFormatDomain))

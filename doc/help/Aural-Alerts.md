@@ -19,7 +19,7 @@ A dataset that crosses into a Warning or Critical band, or a Warning or Critical
 | Priority | Fed by | Bundled sound | Repeats |
 |----------|--------|---------------|---------|
 | Warning  | Critical alarm band (severity 3), Critical notification (Pro) | One sustained 2.4 s tone | Default 5 s, adjustable 2.5 s to 15 s in Preferences > Sounds, until acknowledged, silenced or the condition clears |
-| Caution  | Warning alarm band (severity 2), Warning notification (Pro) | Three-pulse burst | Default 10 s, adjustable 2.5 s to 30 s in Preferences > Sounds, until acknowledged, silenced or the condition clears |
+| Caution  | Warning alarm band (severity 2), a source's No-Data Alarm, Warning notification (Pro) | Three-pulse burst | Default 10 s, adjustable 2.5 s to 30 s in Preferences > Sounds, until acknowledged, silenced or the condition clears |
 | Advisory | Info notification (Pro) | Single pulse | Once, only while nothing else sounds |
 
 ### If an alarm stays silent
@@ -33,9 +33,19 @@ A band raises an alarm point only when all of these hold:
 
 See [Alarm bands](Widget-Reference.md#alarm-bands) for the dataset settings.
 
-An **Alarm Deadband** on the dataset (default 0, in the dataset's units) holds the active band until the value has left it by that margin, so a reading that hovers on a threshold raises one point instead of one per frame. A step into a more severe band is never held back.
+An **Alarm Deadband** on the dataset (default 0, in the dataset's units) holds the active band until the value has left it by that margin, so a reading that hovers on a threshold raises one point instead of one per frame. The deadband never holds back a step into a more severe band.
+
+An **Alarm Delay** on the dataset (default 0, in seconds) does the opposite job: the value has to stay in a Warning or Critical band for that long before the band raises its point, so a spike of one or two readings raises nothing. The point, the sound and the notification wait together, and they still arrive if the device stops sending while the value sits in the band. Leaving a band is never delayed. The widget's needle, fill and band colors follow the value at once either way.
 
 Info and OK alarm bands never alert. The `Problems` and `System` notification channels never raise alarm points.
+
+### No-data alarm
+
+A device that stops sending leaves every gauge on its last reading, and no band alarm fires because no new value arrives. A **No-Data Alarm** on the source covers that case. Select the device in the Project Editor and set **No-Data Alarm (s)** to the longest silence you accept, in seconds, from 0 to 86400. The default, 0, turns it off.
+
+While the link is open, a source that delivers nothing for longer than its limit raises one Caution point titled with the source's name and labelled *No data*, and posts one notification on the `Alarms` channel. The time counts from the last frame, or from the moment the link opened when nothing has arrived yet. The check runs once a second, so the point appears up to a second after the limit and clears up to a second after the next frame.
+
+Pausing or closing the link removes the point, and nothing is raised while a recording is replayed. The option needs no dataset, band or widget, and it works in project mode only. Pick a limit above the longest gap the device leaves in normal use: a device that reports once a minute alarms under a 10 s limit.
 
 ## Alarm points and sequences
 
@@ -43,7 +53,7 @@ The sequences are the ISA-18.1 annunciator sequences, and the priority names and
 
 Most projects can stay on the default, **A-4**. With it, a point appears when the value enters a band, sounds until you acknowledge it, and disappears when the value leaves. Read on only if you need alarms to wait for a manual Reset. You set the sequence in **Preferences > Sounds > Sequence (ISA-18.1)**, and a project may override it.
 
-An alarm point is one dataset's alarm-band state, or one notification identified by its channel and title. Each point is in one of four states:
+An alarm point is one dataset's alarm-band state, one source's no-data state, or one notification identified by its channel and title. Each point is in one of four states:
 
 | State | Meaning | Bell | Sound |
 |-------|---------|------|-------|
@@ -158,7 +168,7 @@ These commands need the API Server, which is off by default (port 7777); see [AP
 
 | Command | Purpose |
 |---------|---------|
-| `alarms.state` | Sequence, mute, enable, highest priority, unacknowledged count, the sounding burst (`priority`, `file`, `burstStartedMs`, `burstCount`) and every active point (`kind`, `title`, `channel`, `priority`, `state`, `silenced`, `sinceMs`). |
+| `alarms.state` | Sequence, mute, enable, highest priority, unacknowledged count, the sounding burst (`priority`, `file`, `burstStartedMs`, `burstCount`) and every active point (`kind`, `title`, `channel`, `priority`, `state`, `silenced`, `sinceMs`). `kind` is `band`, `notification` or `source`; for a `source` point `id` is the source ID. |
 | `alarms.acknowledge`, `alarms.silence`, `alarms.reset`, `alarms.clear`, `alarms.test` | The operator actions. |
 | `alarms.setMuted` | Takes `muted` (boolean). |
 | `alarms.getProjectSounds`, `alarms.setProjectSounds` | Read or replace the project's `sounds` object; the setter validates every path and returns the rejected ones. |

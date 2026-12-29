@@ -58,6 +58,7 @@ void setActionIconResolver(ActionIconResolver resolver) noexcept;
 [[nodiscard]] bool isValidFftWindow(int window);
 [[nodiscard]] bool isValidTransformLanguage(int language);
 [[nodiscard]] bool isValidAlarmDeadband(double deadband);
+[[nodiscard]] bool isValidAlarmDelay(double seconds);
 [[nodiscard]] bool isValidValueFormat(int format);
 [[nodiscard]] bool isValidFormatFraction(const Dataset& d);
 [[nodiscard]] bool isValidFormatBitField(const Dataset& d);

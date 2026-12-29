@@ -303,6 +303,7 @@ void EditorCommit::onSourceItemChanged(QStandardItem* item)
       break;
     case kSourceView_FrameDecoder:
     case kSourceView_ChecksumFunction:
+    case kSourceView_NoDataTimeout:
       handleSourceDecoderChecksumChange(item, updated);
       break;
     default:
@@ -401,7 +402,7 @@ void EditorCommit::handleSourceFrameStartEndChange(QStandardItem* item, DataMode
 }
 
 /**
- * @brief Applies a decoder-method or checksum-algorithm edit to the source.
+ * @brief Applies a decoder-method, checksum-algorithm or no-data-limit edit to the source.
  */
 void EditorCommit::handleSourceDecoderChecksumChange(QStandardItem* item,
                                                      DataModel::Source& updated)
@@ -412,6 +413,15 @@ void EditorCommit::handleSourceDecoderChecksumChange(QStandardItem* item,
   if (id == kSourceView_FrameDecoder) {
     updated.decoderMethod = item->data(EditableValue).toInt();
     m_model.updateSource(sid, updated);
+    m_editor.m_selectedSource = updated;
+    return;
+  }
+
+  if (id == kSourceView_NoDataTimeout) {
+    const double seconds  = SerialStudio::toDouble(item->data(EditableValue));
+    updated.noDataTimeout = DataModel::sanitizedNoDataTimeout(seconds);
+    m_model.setNextUndoHint(tr("Edit Device"), QStringLiteral("source-silence:%1").arg(sid));
+    m_model.updateSource(sid, updated, false);
     m_editor.m_selectedSource = updated;
     return;
   }

@@ -21,6 +21,7 @@
 
 #pragma once
 
+#include <QElapsedTimer>
 #include <QJsonObject>
 #include <QList>
 #include <QObject>
@@ -36,6 +37,7 @@
 #include "UI/Alarms/AnnunciatorSequence.h"
 #include "UI/Alarms/AppEventSounds.h"
 #include "UI/Alarms/SoundTheme.h"
+#include "UI/Alarms/SourceSilenceWatch.h"
 
 namespace Core::Bus {
 class MessageBus;
@@ -279,6 +281,9 @@ private:
   void resumeBurstAfterRestart();
   [[nodiscard]] bool tryRecoverDevice();
   void registerChecker();
+  void sampleSourceSilence();
+  void stopSourceWatch();
+  void reapUnwatchedSourcePoints();
 
   bool m_armed;
   bool m_headless;
@@ -303,6 +308,8 @@ private:
   SoundTheme m_theme;
   AppEventSounds m_events;
   AnnunciatorSequence m_sequence;
+  SourceSilenceWatch m_silence;
+  QElapsedTimer m_silenceClock;
   IO::Audio::SoundPlayer m_player;
   Core::Bus::Subscription m_notifications;
   QList<IO::Audio::SoundPlayer::OutputDevice> m_devices;

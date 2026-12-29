@@ -22,6 +22,7 @@
 #include "UI/Alarms/AlarmAnnunciator.h"
 
 #include <algorithm>
+#include <iterator>
 #include <QDateTime>
 #include <QFileInfo>
 #include <QHash>
@@ -920,6 +921,7 @@ void UI::Alarms::AlarmAnnunciator::onDataReset()
  */
 void UI::Alarms::AlarmAnnunciator::onLinkClosed(bool wasDrop)
 {
+  stopSourceWatch();
   if (!wasDrop) {
     dropAllPoints();
     return;
@@ -1024,6 +1026,7 @@ void UI::Alarms::AlarmAnnunciator::onHealthTick()
 {
   m_player.collectGarbage();
   refreshConfiguredAlarms();
+  sampleSourceSilence();
 
   const bool advisoryDone = m_soundingPriority == Priority::Advisory
                          && !m_player.laneActive(IO::Audio::SoundPlayer::AlarmLane);
@@ -1408,12 +1411,15 @@ int UI::Alarms::AlarmAnnunciator::notificationId(const QString& channel,
 QVariantMap UI::Alarms::AlarmAnnunciator::pointToVariant(const Point& point) const
 {
   static const char* kStates[] = {"normal", "alert", "acknowledged", "returnToNormal"};
-  int groupId                  = -1;
-  const bool band              = point.key.kind == PointKind::Band;
-  const int widgetIndex        = band ? widgetForDataset(point.key.id, groupId) : -1;
+  static const char* kKinds[]  = {"band", "notification", "source"};
+  SS_ASSERT(static_cast<unsigned>(point.key.kind) < std::size(kKinds), return {});
+  SS_ASSERT(static_cast<unsigned>(point.state) < std::size(kStates), return {});
+  int groupId           = -1;
+  const bool band       = point.key.kind == PointKind::Band;
+  const int widgetIndex = band ? widgetForDataset(point.key.id, groupId) : -1;
 
   QVariantMap m;
-  m.insert(QStringLiteral("kind"), band ? QStringLiteral("band") : QStringLiteral("notification"));
+  m.insert(QStringLiteral("kind"), QString::fromLatin1(kKinds[static_cast<int>(point.key.kind)]));
   m.insert(QStringLiteral("id"), point.key.id);
   m.insert(QStringLiteral("title"), point.title);
   m.insert(QStringLiteral("channel"), point.channel);

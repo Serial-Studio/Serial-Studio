@@ -23,9 +23,13 @@
 
 #include <array>
 #include <memory>
+#include <QElapsedTimer>
 #include <QObject>
 #include <QString>
+#include <QTimer>
 #include <vector>
+
+#include "UI/AlarmDelay.h"
 
 namespace DataModel {
 class NotificationCenter;
@@ -71,7 +75,9 @@ public:
 
 private slots:
   void rebuildTrackers();
+  void resetTrackers();
   void evaluateAlarms();
+  void evaluatePending();
   void applyVisibility();
 
 private:
@@ -91,19 +97,31 @@ private:
     bool whileVisible;
     bool shown;
     bool revealPending;
+    int quietSeverity;
     double rangeMin;
     double rangeMax;
     double deadband;
+    double lastValue;
+    qint64 delayMs;
+    qint64 deadlineMs;
     QString title;
     QString units;
+    AlarmDelay::State delay;
     std::array<qint64, 4> lastFireMs;
     std::vector<Band> bands;
   };
 
   [[nodiscard]] static int bandIndexFor(const Tracker& tracker, double value) noexcept;
   [[nodiscard]] static int resolveBand(const Tracker& tracker, double value) noexcept;
+  [[nodiscard]] static int settleBand(Tracker& tracker, int candidate, qint64 nowMs) noexcept;
+  [[nodiscard]] static bool sameBands(const Tracker& a, const Tracker& b) noexcept;
+  static void carryDelayState(Tracker& tracker, const std::vector<Tracker>& previous) noexcept;
   void processValue(Tracker& tracker, double value);
+  void armDelayTimer();
 
+  QTimer m_delayTimer;
+  QElapsedTimer m_clock;
+  qint64 m_armedDeadlineMs;
   std::vector<Tracker> m_trackers;
   Dashboard* m_dashboard;
   DataModel::NotificationCenter* m_notificationCenter;

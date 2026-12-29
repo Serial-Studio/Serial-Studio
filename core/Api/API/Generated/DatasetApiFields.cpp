@@ -279,19 +279,20 @@ static QString applyDatasetNumberFields3(DataModel::Dataset& d,
     rebuildTree = true;
   }
 
+  const auto key_alarm_delay = takeDatasetField(params, consumed, {Keys::AlarmDelay});
+  if (!key_alarm_delay.isEmpty()) {
+    const auto candidate = SerialStudio::toDouble(params.value(key_alarm_delay));
+    if (!PropertyHooks::isValidAlarmDelay(candidate))
+      return QStringLiteral("Invalid alarmDelay: must be between 0 and 3600 (seconds, 0 = no "
+                            "delay)");
+
+    d.alarmDelay = candidate;
+    rebuildTree = true;
+  }
+
   const auto key_led_high = takeDatasetField(params, consumed, {Keys::LedHigh});
   if (!key_led_high.isEmpty())
     d.ledHigh = SerialStudio::toDouble(params.value(key_led_high));
-
-  const auto key_transform_language = takeDatasetField(params, consumed, {Keys::TransformLanguage});
-  if (!key_transform_language.isEmpty()) {
-    const auto candidate = params.value(key_transform_language).toInt();
-    if (!PropertyHooks::isValidTransformLanguage(candidate))
-      return QStringLiteral("Invalid transformLanguage: must be -1 (inherit), 0 (JS), 1 (Lua) or "
-                            "3 (Expression)");
-
-    d.transformLanguage = candidate;
-  }
 
   return QString();
 }
@@ -308,6 +309,16 @@ static QString applyDatasetNumberFields4(DataModel::Dataset& d,
                                          QSet<QString>& consumed)
 {
   Q_UNUSED(rebuildTree);
+
+  const auto key_transform_language = takeDatasetField(params, consumed, {Keys::TransformLanguage});
+  if (!key_transform_language.isEmpty()) {
+    const auto candidate = params.value(key_transform_language).toInt();
+    if (!PropertyHooks::isValidTransformLanguage(candidate))
+      return QStringLiteral("Invalid transformLanguage: must be -1 (inherit), 0 (JS), 1 (Lua) or "
+                            "3 (Expression)");
+
+    d.transformLanguage = candidate;
+  }
 
   const auto key_format = takeDatasetField(params, consumed, {Keys::Format});
   if (!key_format.isEmpty()) {
@@ -337,10 +348,6 @@ static QString applyDatasetNumberFields4(DataModel::Dataset& d,
   if (!key_format_bit_width.isEmpty())
     d.formatBitWidth = qBound(1, params.value(key_format_bit_width).toInt(), 64);
 
-  const auto key_format_scale = takeDatasetField(params, consumed, {Keys::FormatScale});
-  if (!key_format_scale.isEmpty())
-    d.formatScale = SerialStudio::toDouble(params.value(key_format_scale));
-
   return QString();
 }
 
@@ -356,6 +363,10 @@ static QString applyDatasetNumberFields5(DataModel::Dataset& d,
                                          QSet<QString>& consumed)
 {
   Q_UNUSED(rebuildTree);
+
+  const auto key_format_scale = takeDatasetField(params, consumed, {Keys::FormatScale});
+  if (!key_format_scale.isEmpty())
+    d.formatScale = SerialStudio::toDouble(params.value(key_format_scale));
 
   const auto key_format_offset = takeDatasetField(params, consumed, {Keys::FormatOffset});
   if (!key_format_offset.isEmpty())
@@ -841,10 +852,11 @@ static void datasetSchemaPart3(QJsonObject& props)
                                      "value that hovers at a limit from alarming over and over. "
                                      "Use 0 for none.",
                                      QJsonArray()));
-  props.insert(Keys::LedHigh,
+  props.insert(Keys::AlarmDelay,
                datasetSchemaProperty("number",
-                                     "The LED turns on when the value reaches this level. Use "
-                                     "alarm bands for more than two states.",
+                                     "How long the value must stay in a band, in seconds, before "
+                                     "that band alarms. Stops a short spike from raising an "
+                                     "alarm. Use 0 for none.",
                                      QJsonArray()));
 }
 
@@ -855,6 +867,11 @@ static void datasetSchemaPart3(QJsonObject& props)
  */
 static void datasetSchemaPart4(QJsonObject& props)
 {
+  props.insert(Keys::LedHigh,
+               datasetSchemaProperty("number",
+                                     "The LED turns on when the value reaches this level. Use "
+                                     "alarm bands for more than two states.",
+                                     QJsonArray()));
   props.insert(Keys::Overview,
                datasetSchemaProperty("boolean",
                                      "Show this dataset in the project overview panel",
@@ -907,10 +924,6 @@ static void datasetSchemaPart4(QJsonObject& props)
                                      "The raw number is multiplied by this value, then the offset "
                                      "is added.",
                                      QJsonArray()));
-  props.insert(Keys::FormatOffset,
-               datasetSchemaProperty("number",
-                                     "Added to the value after it is multiplied by the scale.",
-                                     QJsonArray()));
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -920,6 +933,10 @@ static void datasetSchemaPart4(QJsonObject& props)
  */
 static void datasetSchemaPart5(QJsonObject& props)
 {
+  props.insert(Keys::FormatOffset,
+               datasetSchemaProperty("number",
+                                     "Added to the value after it is multiplied by the scale.",
+                                     QJsonArray()));
   props.insert(Keys::LabelsDefault,
                datasetSchemaProperty("string",
                                      "Text shown for a value no label row matches; empty shows "

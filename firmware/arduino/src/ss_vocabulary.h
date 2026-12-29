@@ -15,6 +15,8 @@
 #ifndef SS_VOCABULARY_H
 #define SS_VOCABULARY_H
 
+/* clang-format off */
+
 #define SS_PREFIX "#ss"
 #define SS_REQUEST "#ss?"
 #define SS_COMMAND "#ss!"
@@ -66,6 +68,7 @@
 #define SS_KEY_SUPPRESS_ALARMS "suppressAlarms"
 #define SS_KEY_ALARMS_WHILE_VISIBLE "alarmsWhileVisible"
 #define SS_KEY_ALARM_DEADBAND "alarmDeadband"
+#define SS_KEY_ALARM_DELAY "alarmDelay"
 #define SS_KEY_LED_HIGH "ledHigh"
 #define SS_KEY_OVERVIEW_DISPLAY "overviewDisplay"
 #define SS_KEY_FORMAT "format"
@@ -131,5 +134,7 @@
 #define SS_DATASET_WIDGET_COMPASS "compass"
 #define SS_DATASET_WIDGET_GAUGE "gauge"
 #define SS_DATASET_WIDGET_METER "meter"
+
+/* clang-format on */
 
 #endif

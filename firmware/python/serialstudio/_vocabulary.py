@@ -56,6 +56,7 @@ KEY_EXTREME_HOLD = "extremeHold"
 KEY_SUPPRESS_ALARMS = "suppressAlarms"
 KEY_ALARMS_WHILE_VISIBLE = "alarmsWhileVisible"
 KEY_ALARM_DEADBAND = "alarmDeadband"
+KEY_ALARM_DELAY = "alarmDelay"
 KEY_LED_HIGH = "ledHigh"
 KEY_OVERVIEW_DISPLAY = "overviewDisplay"
 KEY_FORMAT = "format"
@@ -141,6 +142,7 @@ DATASET_KEYS = (
     "suppressAlarms",
     "alarmsWhileVisible",
     "alarmDeadband",
+    "alarmDelay",
     "ledHigh",
     "overviewDisplay",
     "format",

@@ -237,7 +237,8 @@ Each dataset maps to one data field in your device's output. To plot a value you
 - **Minimum Value (optional) / Maximum Value (optional).** Range for Bar, Gauge, and Meter displays; falls back to the General section's Minimum Value / Maximum Value when left unset.
 - **Suppress Alarms.** Shown while the dataset has alarm bands that a widget draws. Keeps the bands on the widget but stops the dataset's band notifications, alarm points, and sounds. With several datasets selected, the row follows the first one, and a change applies to every selected dataset.
 - **Alarms only while visible.** Shown under the same condition, beside Suppress Alarms. The dataset's bands notify, raise alarm points, and sound only while a widget showing it is on screen: the active tab of a dashboard window that is not minimized, the widget neither minimized nor closed, or an open pop-out. Revealing it while the value sits in a band counts as entering the band; hiding it removes the point. Suppress Alarms wins when both are on. Multi-selection behaves as for Suppress Alarms.
-- **Alarm Deadband.** Shown under the same condition. Hysteresis in the dataset's units: once a band is active it holds until the value leaves it by more than this amount, so a reading hovering on a threshold raises one alarm instead of one per frame. A step into a more severe band is never delayed. 0 (the default) disables it.
+- **Alarm Deadband.** Shown under the same condition. Hysteresis in the dataset's units: once a band is active it holds until the value leaves it by more than this amount, so a reading hovering on a threshold raises one alarm instead of one per frame. The deadband never holds back a step into a more severe band. 0 (the default) disables it.
+- **Alarm Delay (s).** Shown under the same condition. How long, in seconds, the value must stay in a Warning or Critical band before that band alarms, so a short spike raises nothing. Each step up in severity waits its own delay; a step down or out of a band takes effect at once. 0 (the default) disables it, and the largest value is 3600.
 
 ### Step 5: add actions (optional)
 
@@ -277,6 +278,7 @@ To configure a source, select it in the tree, or click **Add Device** in the too
 - **Bus Type.** Free: Serial Port, Network, Bluetooth LE. Pro: Audio Input, Modbus, CAN Bus, Raw USB, HID Device, Process, MQTT Subscriber, OPC UA, Siemens S7, EtherNet/IP, IEC 60870-5-104.
 - **Connection Settings.** Bus-specific parameters (serial port, baud rate, IP address, and so on) saved with the project. For a serial device see the [UART driver](Drivers-UART.md).
 - **Framing and decoding.** Frame detection, delimiters, data conversion and checksum take the same fields as in [Detection, decoding, and integrity](#detection-decoding-and-integrity), set per source.
+- **No-Data Alarm (s).** The longest silence you accept from this device while the link is open, in seconds, from 0 to 86400. Past it the source raises a Caution alarm point, and the next frame clears it. The default, 0, turns it off. See [No-data alarm](Aural-Alerts.md#no-data-alarm).
 
 Each source has its own Frame Parser tab for a per-source parser script.
 

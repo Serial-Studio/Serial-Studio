@@ -419,6 +419,15 @@ ss_add_unit_test(tst_alarm_deadband
 )
 
 #
+# Alarm delay (spec 0143): the one on-delay rule the alarm monitor applies after the deadband,
+# tabulated over spike, stay, escalation, step-down and cancel sequences. Header-only.
+#
+ss_add_unit_test(tst_alarm_delay
+  SOURCES tst_alarm_delay.cpp
+  LIBS    Qt6::Core
+)
+
+#
 # "Add to current project" (spec 0083): the pure id remap an importer's project goes through
 # before the loader appends it. Frame.h's serializers and readers come with SerialStudio::Core.
 #
@@ -967,6 +976,35 @@ ss_add_unit_test(tst_sweep_segments
 #
 ss_add_unit_test(tst_sessions_legacy_archive
   SOURCES tst_sessions_legacy_archive.cpp
+  LIBS    Qt6::Core Qt6::Gui Qt6::Sql SerialStudio::Core
+)
+
+#
+# The loss lane of a session file (spec 0144): the ledger that turns sampled counter totals into
+# records, the one INSERT the worker runs, and the probing reader. LossLedger.h and BlockReader.h
+# are header-only, so the link set is the legacy-archive suite's and the exporter stays out.
+#
+ss_add_unit_test(tst_session_losses
+  SOURCES tst_session_losses.cpp
+  LIBS    Qt6::Core Qt6::Gui Qt6::Sql SerialStudio::Core
+)
+
+#
+# The mark lane of a session file (spec 0146): the text limits, the time conversion, the one
+# INSERT both workers run, the probing reader and the edge finder behind marks from data.
+# SessionMarks.h and BlockReader.h are header-only, so the exporter stays out of this link too.
+#
+ss_add_unit_test(tst_session_marks
+  SOURCES tst_session_marks.cpp
+  LIBS    Qt6::Core Qt6::Gui Qt6::Sql SerialStudio::Core
+)
+
+#
+# Session explorer reader (spec 0147): block summaries to columns, exact range statistics, holes,
+# thinning and the two-session difference. SessionOverview.h is header-only like the two above.
+#
+ss_add_unit_test(tst_session_overview
+  SOURCES tst_session_overview.cpp
   LIBS    Qt6::Core Qt6::Gui Qt6::Sql SerialStudio::Core
 )
 
@@ -3603,6 +3641,26 @@ ss_add_unit_test(tst_annunciator_sequence
           ${SS_CORE_SRC}/Ui/UI/Alarms/AnnunciatorSequence.cpp
   LIBS    Qt6::Core
           SerialStudio::Core
+)
+
+#
+# The no-data rule behind a silent source's alarm point (spec 0142): silence past the limit,
+# clearing on delivery, counting from link open, and a counter reset. Pure C++, no signals.
+#
+ss_add_unit_test(tst_source_silence_watch
+  SOURCES tst_source_silence_watch.cpp
+          ${SS_CORE_SRC}/Ui/UI/Alarms/SourceSilenceWatch.cpp
+  LIBS    Qt6::Core
+)
+
+#
+# Misc::FramePacingMeter, the dashboard pacing figures (spec 0145): which ticks and presented
+# frames are late, what the ten-second window forgets, and that recording never allocates. The
+# meter is header-only and takes its times as arguments, so the suite needs no window and no clock.
+#
+ss_add_unit_test(tst_frame_pacing
+  SOURCES tst_frame_pacing.cpp
+  LIBS    Qt6::Core
 )
 
 #

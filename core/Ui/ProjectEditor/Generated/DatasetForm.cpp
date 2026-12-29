@@ -962,6 +962,21 @@ void DataModel::ProjectEditor::buildWidgetRangeRows(CustomModel* model,
                                     "Use 0 for none."), ParameterDescription);
     model->appendRow(item_alarm_deadband);
   }
+
+  if (PropertyHooks::alarmBandsDrawn(dataset, m_projectModelRef)) {
+    auto* item_alarm_delay = new QStandardItem();
+    item_alarm_delay->setEditable(true);
+    item_alarm_delay->setData(true, Active);
+    item_alarm_delay->setData(FloatField, WidgetType);
+    item_alarm_delay->setData(dataset.alarmDelay, EditableValue);
+    item_alarm_delay->setData(kDatasetView_AlarmDelay, ParameterType);
+    item_alarm_delay->setData(0, PlaceholderValue);
+    item_alarm_delay->setData(tr("Alarm Delay (s)"), ParameterName);
+    item_alarm_delay->setData(tr("How long the value must stay in a band, in seconds, before that "
+                                 "band alarms. Stops a short spike from raising an alarm. Use 0 "
+                                 "for none."), ParameterDescription);
+    model->appendRow(item_alarm_delay);
+  }
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -1110,6 +1125,9 @@ static bool applyDatasetNumberEdit(int formId, const QVariant& value, DataModel:
       return true;
     case kDatasetView_AlarmDeadband:
       d.alarmDeadband = SerialStudio::toDouble(value);
+      return true;
+    case kDatasetView_AlarmDelay:
+      d.alarmDelay = SerialStudio::toDouble(value);
       return true;
     case kDatasetView_LED_High:
       d.ledHigh = SerialStudio::toDouble(value);
@@ -1272,6 +1290,8 @@ static bool datasetRowVisible(int formId,
       return PropertyHooks::alarmBandsDrawn(d, pm);
     case kDatasetView_AlarmDeadband:
       return PropertyHooks::alarmBandsDrawn(d, pm);
+    case kDatasetView_AlarmDelay:
+      return PropertyHooks::alarmBandsDrawn(d, pm);
     case kDatasetView_LED_High:
       return PropertyHooks::ledBandsAbsent(d, pm);
     default:
@@ -1377,6 +1397,8 @@ QVariant Registry::datasetFormValue(int formId,
       return d.alarmsWhileVisible;
     case kDatasetView_AlarmDeadband:
       return d.alarmDeadband;
+    case kDatasetView_AlarmDelay:
+      return d.alarmDelay;
     case kDatasetView_LED_High:
       return d.ledHigh;
     default:

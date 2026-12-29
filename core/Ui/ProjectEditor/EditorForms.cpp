@@ -590,6 +590,21 @@ void EditorForms::buildSourcePayloadRows(const DataModel::Source& source)
   checksumItem->setData(tr("Select the checksum algorithm used to validate frames"),
                         ParameterDescription);
   m_editor.m_sourceModel->appendRow(checksumItem);
+
+  auto* silenceItem = new QStandardItem();
+  silenceItem->setEditable(true);
+  silenceItem->setData(true, Active);
+  silenceItem->setData(FloatField, WidgetType);
+  silenceItem->setData(source.noDataTimeout, EditableValue);
+  silenceItem->setData(kSourceView_NoDataTimeout, ParameterType);
+  silenceItem->setData(0, PlaceholderValue);
+  silenceItem->setData(0, MinValue);
+  silenceItem->setData(DataModel::kMaxNoDataTimeoutS, MaxValue);
+  silenceItem->setData(tr("No-Data Alarm (s)"), ParameterName);
+  silenceItem->setData(tr("Raises an alarm when this device sends nothing for this many seconds "
+                          "while the link is open. Use 0 for none."),
+                       ParameterDescription);
+  m_editor.m_sourceModel->appendRow(silenceItem);
 }
 
 /**

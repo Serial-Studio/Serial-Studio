@@ -191,7 +191,10 @@ shares one project with other profiles, each on its own workspace, so they
 alarm only while their workspace is on screen; it never replaces
 `suppressAlarms`, which wins when both are set. Set `alarmDeadband` (dataset units, `>= 0`) when a value hovers
 around a threshold: the active band holds until the value leaves it by that
-margin, and a step into a more severe band is never delayed.
+margin, and it never holds back a step into a more severe band. Set
+`alarmDelay` (seconds, `0` to `3600`) when short spikes raise alarms nobody
+can act on: a Warning or Critical band then alarms only after the value has
+stayed in it that long, and leaving a band is still immediate.
 
 FFT and Waterfall also honor `fftWindow`, the window function applied before
 the transform (reduces spectral leakage). Integer values: 0=Rectangular,

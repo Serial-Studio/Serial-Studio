@@ -7,7 +7,7 @@ Aural alerts are in every build. The bell at the right of the dashboard
 taskbar is the annunciator. Full reference:
 `meta.fetchHelp{path:"Aural-Alerts"}`. To add or edit bands, load
 `dashboard_layout`, which owns `alarmBands`, `suppressAlarms`,
-`alarmsWhileVisible` and `alarmDeadband`.
+`alarmsWhileVisible`, `alarmDeadband` and `alarmDelay`.
 
 ## Two vocabularies
 
@@ -22,6 +22,18 @@ flight-deck words, and the same word means different things:
 
 Info and OK bands never alert. The `Problems` and `System` notification
 channels never become points. Say which vocabulary you mean.
+
+## No-data alarm
+
+A source with `noDataTimeout` above 0 (seconds, at most 86400) raises one
+Caution point of kind `source` when it delivers nothing for that long on
+an open link, titled with the source's name. The next frame clears it, and
+so does pausing or disconnecting. It needs no dataset, band or widget, and
+it is off by default. Read it with `project.source.list`; set it with
+`project.source.update{sourceId, noDataTimeout}` (Pro) or the **No-Data
+Alarm (s)** field of the device in the Project Editor. A band alarm cannot
+catch a silent device, because bands are only evaluated when a value
+arrives.
 
 ## Operator actions
 
@@ -55,8 +67,10 @@ Work down this list, starting from `alarms.state`:
 5. The band is Info or OK.
 6. The value already left the band. Under the default sequence a momentary
    alarm stops as soon as it clears.
-7. An `alarmDeadband` is holding the active band. A step into a more severe
-   band is never held back.
+7. An `alarmDeadband` is holding the active band. The deadband never holds
+   back a step into a more severe band.
+8. An `alarmDelay` has not elapsed yet. The band alarms only after the value
+   has stayed in it for that many seconds; a shorter spike raises nothing.
 
 Opening a project or starting the application never sounds. Disconnecting
 on purpose returns every point to Normal. An unrequested link drop stops

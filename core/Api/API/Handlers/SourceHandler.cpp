@@ -21,6 +21,7 @@
 
 #include "API/Handlers/SourceHandler.h"
 
+#include <cmath>
 #include <QJsonArray>
 #include <QJsonObject>
 #include <QMetaObject>
@@ -72,7 +73,8 @@ void API::Handlers::SourceHandler::registerCommands()
     QStringLiteral("Patch source fields by id (Commercial). Required: sourceId. Optional "
                    "fields: title, busType, frameStart, frameEnd, checksumAlgorithm, "
                    "frameDetection, frameLength, frameHeaderMask, frameHeaderValue, "
-                   "frameBodyMask, frameBodyValue, decoderMethod, hexadecimalDelimiters."),
+                   "frameBodyMask, frameBodyValue, decoderMethod, hexadecimalDelimiters, "
+                   "noDataTimeout."),
     makeSchema(
       {
         {QString(Keys::SourceId),
@@ -120,7 +122,11 @@ void API::Handlers::SourceHandler::registerCommands()
         QStringLiteral("Decoder method enum (0=PlainText, 1=Hex, 2=Base64)")},
        {QString(Keys::HexadecimalDelimiters),
         QStringLiteral("boolean"),
-        QStringLiteral("Interpret frameStart/frameEnd as hex byte sequences")}}),
+        QStringLiteral("Interpret frameStart/frameEnd as hex byte sequences")},
+       {QString(Keys::NoDataTimeout),
+        QStringLiteral("number"),
+        QStringLiteral("No-data alarm: seconds of silence on an open link before the source "
+                       "alarms, 0 to 86400 (0 = off)")}}),
     &sourceUpdate);
 
   registerPropertyCommands();
@@ -221,6 +227,7 @@ API::CommandResponse API::Handlers::SourceHandler::sourceList(const QString& id,
     obj[Keys::ChecksumAlgorithm]        = src.checksumAlgorithm;
     obj[Keys::FrameDetection]           = src.frameDetection;
     obj[Keys::FrameLength]              = src.frameLength;
+    obj[Keys::NoDataTimeout]            = src.noDataTimeout;
     obj[QStringLiteral("frameDetectionLabel")] =
       EnumLabels::frameDetectionLabel(src.frameDetection);
     obj[Keys::DecoderMethod]                  = src.decoderMethod;
@@ -378,6 +385,19 @@ API::CommandResponse API::Handlers::SourceHandler::sourceUpdate(const QString& i
 
   if (params.contains(Keys::HexadecimalDelimiters))
     updated.hexadecimalDelimiters = params[Keys::HexadecimalDelimiters].toBool();
+
+  if (params.contains(Keys::NoDataTimeout)) {
+    bool parsed          = false;
+    const double seconds = SerialStudio::toDouble(params[Keys::NoDataTimeout], &parsed);
+    if (!parsed || !std::isfinite(seconds) || seconds < 0
+        || seconds > DataModel::kMaxNoDataTimeoutS)
+      return CommandResponse::makeError(
+        id,
+        QStringLiteral("INVALID_PARAM"),
+        QStringLiteral("Invalid noDataTimeout: must be between 0 and 86400 (seconds, 0 = off)"));
+
+    updated.noDataTimeout = seconds;
+  }
 
   QMetaObject::invokeMethod(&projectModel,
                             "updateSource",
