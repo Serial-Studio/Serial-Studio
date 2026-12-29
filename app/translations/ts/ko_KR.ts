@@ -3621,267 +3621,267 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>프로젝트 비교</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="163"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="164"/>
         <source>Compare the selected session against the project open in the editor</source>
         <translation>에디터에서 열린 프로젝트와 선택한 세션 비교</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="164"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="165"/>
         <source>Compass</source>
         <translation>나침반</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="165"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="166"/>
         <source>Configure the InfluxDB sink</source>
         <translation>InfluxDB Sink 구성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="166"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="167"/>
         <source>Configure the MQTT publisher</source>
         <translation>MQTT 게시자 구성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="167"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="168"/>
         <source>Connect</source>
         <translation>연결</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="168"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="169"/>
         <source>Connect or disconnect from the configured device</source>
         <translation>구성된 장치에 연결 또는 연결 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="171"/>
         <source>Connection Diagnostics</source>
         <translation>연결 진단</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="171"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="172"/>
         <source>Console</source>
         <translation>콘솔</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="172"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="173"/>
         <source>Console Echo</source>
         <translation>콘솔 에코</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="173"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
         <source>Console Only Mode</source>
         <translation>콘솔 전용 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="174"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
         <source>Console Timestamps</source>
         <translation>콘솔 타임스탬프</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="175"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
         <source>Console Transcript</source>
         <translation>콘솔 기록</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
         <source>Create a new JSON project</source>
         <translation>새 JSON 프로젝트 생성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="178"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="179"/>
         <source>Customize Workspaces</source>
         <translation>작업 공간 사용자 지정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="180"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="181"/>
         <source>Data Grid</source>
         <translation>데이터 그리드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="181"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="182"/>
         <source>Dataset</source>
         <translation>데이터셋</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="182"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="183"/>
         <source>Dataset Container</source>
         <translation>데이터셋 컨테이너</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="183"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="184"/>
         <source>Delete</source>
         <translation>삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="184"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="185"/>
         <source>Delete the selected session</source>
         <translation>선택한 세션 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="185"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="186"/>
         <source>Delete this item</source>
         <translation>이 항목 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="186"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="187"/>
         <source>Deploy</source>
         <translation>배포</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="187"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
         <source>Deploy Operator App</source>
         <translation>운영자 앱 배포</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
         <source>Disconnect</source>
         <translation>연결 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="190"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
         <source>Drop workspace widgets whose source is gone</source>
         <translation>소스가 사라진 작업 공간 위젯 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="191"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
         <source>Duplicate</source>
         <translation>복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="192"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
         <source>Duplicate this item</source>
         <translation>이 항목 복제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="193"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
         <source>Echo transmitted data in the console</source>
         <translation>콘솔에 전송된 데이터 에코</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
         <source>Edit Alarm Bands</source>
         <translation>알람 밴드 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="196"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
         <source>Edit Canvas Code</source>
         <translation>Canvas 코드 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="197"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
         <source>Edit Control Loop</source>
         <translation>제어 루프 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
         <source>Edit Frame Parser</source>
         <translation>프레임 파서 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="200"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
         <source>Edit Frequency Markers</source>
         <translation>주파수 마커 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
         <source>Edit Value Labels</source>
         <translation>값 레이블 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
         <source>Enter Full Screen</source>
         <translation>전체 화면 진입</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="206"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
         <source>EtherNet/IP</source>
         <translation>EtherNet/IP</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
         <source>Exit Full Screen</source>
         <translation>전체 화면 종료</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
         <source>Export Variables</source>
         <translation>변수 내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="216"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
         <source>Export this table's variables to CSV</source>
         <translation>이 테이블의 변수를 CSV로 내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
         <source>IEC 60870-5-104</source>
         <translation>IEC 60870-5-104</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
         <source>Import Variables</source>
         <translation>변수 가져오기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
         <source>Import this table's variables from CSV</source>
         <translation>CSV에서 이 테이블의 변수를 가져옵니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="244"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
         <source>InfluxDB Sink</source>
         <translation>InfluxDB Sink</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
         <source>LED Panel</source>
         <translation>LED 패널</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
         <source>Mark named frequencies on this dataset's FFT plot and waterfall</source>
         <translation>이 데이터셋의 FFT 플롯 및 워터폴에 명명된 주파수 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="262"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
         <source>Minimize Widget Window</source>
         <translation>위젯 창 최소화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
         <source>Mute Sounds</source>
         <translation>소리 음소거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
         <source>OPC UA</source>
         <translation>OPC UA</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
         <source>Open the frame parser for this device</source>
         <translation>이 장치의 프레임 파서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
         <source>Open the historian documentation</source>
         <translation>히스토리안 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
         <source>Set the value ranges that color this dataset's widget and raise alarms</source>
         <translation>이 데이터셋의 위젯을 색상으로 표시하고 알람을 발생시키는 값 범위 설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
         <source>Show words instead of numbers for this dataset's values</source>
         <translation>이 데이터셋의 값에 숫자 대신 단어 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
         <source>Switch to Quick Plot mode (auto-detected line format)</source>
         <translation>빠른 플롯 모드로 전환 (자동 감지된 줄 형식)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="201"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="202"/>
         <source>Edit Transform Code</source>
         <translation>변환 코드 편집</translation>
     </message>
@@ -3911,989 +3911,1082 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>프로젝트 편집기 창 닫기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="169"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="163"/>
+        <source>Compare With</source>
+        <translation>비교 대상 선택</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="170"/>
         <source>Connection</source>
         <translation>연결</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="176"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="177"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="179"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="180"/>
         <source>Cut</source>
         <translation>잘라내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="188"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="189"/>
         <source>Device Type</source>
         <translation>장치 유형</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="194"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="195"/>
         <source>Edit</source>
         <translation>편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="198"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="199"/>
         <source>Edit Filter</source>
         <translation>필터 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="203"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
         <source>Edit Workspace Widgets</source>
         <translation>작업공간 위젯 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="204"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="205"/>
         <source>Edit workspaces manually instead of using the automatic layout</source>
         <translation>자동 레이아웃 대신 작업공간을 수동으로 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="207"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="208"/>
         <source>Examples</source>
         <translation>예제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="209"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
         <source>Expand All</source>
         <translation>모두 펼치기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="210"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
         <source>Expand every item in the project tree</source>
         <translation>프로젝트 트리의 모든 항목 펼치기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="211"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
+        <source>Explore</source>
+        <translation>탐색</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
         <source>Export</source>
         <translation>내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="212"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="214"/>
         <source>Export CSV</source>
         <translation>CSV 내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="213"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
         <source>Export PDF</source>
         <translation>PDF 내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="215"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
         <source>Export selected session to CSV</source>
         <translation>선택한 세션을 CSV로 내보내기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="217"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
         <source>Extensions</source>
         <translation>확장 기능</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="218"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
         <source>FFT Plot</source>
         <translation>FFT 플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="219"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
         <source>File</source>
         <translation>파일</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="220"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
         <source>File Transmission</source>
         <translation>파일 전송</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="221"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
         <source>Fill every empty dataset alias from its title</source>
         <translation>모든 빈 데이터셋 별칭을 제목으로 채우기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="222"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
         <source>Freeze Dashboard</source>
         <translation>대시보드 고정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="223"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
         <source>Full Screen</source>
         <translation>전체 화면</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="224"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
         <source>GPS Map</source>
         <translation>GPS 맵</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="225"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
         <source>Gauge</source>
         <translation>게이지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="226"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
         <source>Generate a PDF report for the selected session</source>
         <translation>선택한 세션에 대한 PDF 보고서 생성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="227"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
         <source>Generate a project from a Protocol Buffers (.proto) schema</source>
         <translation>Protocol Buffers(.proto) 스키마에서 프로젝트 생성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="228"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
         <source>Generic</source>
         <translation>일반</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="229"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
         <source>Group</source>
         <translation>그룹</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="230"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
         <source>Gyroscope</source>
         <translation>자이로스코프</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="231"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
         <source>HID</source>
         <translation>HID</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="232"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
         <source>Help</source>
         <translation>도움말</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="233"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
         <source>Help Center</source>
         <translation>도움말 센터</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="234"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
         <source>Hex Display</source>
         <translation>16진수 디스플레이</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="235"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
         <source>Hide</source>
         <translation>숨기기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="236"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="238"/>
         <source>Hide this item from the dashboard and frame building</source>
         <translation>대시보드 및 프레임 구성에서 이 항목 숨기기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="237"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
         <source>Historian</source>
         <translation>히스토리안</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="239"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
         <source>Image</source>
         <translation>이미지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="240"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="242"/>
         <source>Image View</source>
         <translation>이미지 뷰</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="241"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="243"/>
         <source>Import Protobuf Schema</source>
         <translation>Protobuf 스키마 가져오기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="245"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
         <source>Joystick Control</source>
         <translation>조이스틱 제어</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="246"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="248"/>
         <source>Joysticks</source>
         <translation>조이스틱</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="247"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
         <source>Knob</source>
         <translation>노브</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="249"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <source>Lay another session over the selected one</source>
+        <translation>선택한 세션 위에 다른 세션을 겹쳐서 표시</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
         <source>Let joysticks move the output controls they are bound to</source>
         <translation>조이스틱이 바인딩된 출력 제어를 움직이도록 허용</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="250"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
         <source>License Management</source>
         <translation>라이선스 관리</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="251"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
         <source>Lock</source>
         <translation>잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="252"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
         <source>Lock Project Editor</source>
         <translation>프로젝트 편집기 잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="253"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
         <source>MDF4 File</source>
         <translation>MDF4 파일</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="254"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
         <source>MQTT Publisher</source>
         <translation>MQTT 발행자</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="255"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="258"/>
         <source>Macros</source>
         <translation>매크로</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="256"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
         <source>Make every hidden group visible again</source>
         <translation>숨겨진 모든 그룹을 다시 표시합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="257"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
         <source>Manage your Serial Studio Pro license</source>
         <translation>Serial Studio Pro 라이선스 관리</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="259"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <source>Mark</source>
+        <translation>마크</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
         <source>Menu Bar</source>
         <translation>메뉴 바</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="260"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
         <source>Meter</source>
         <translation>미터</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="261"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
         <source>Minimize</source>
         <translation>최소화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="263"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
         <source>Modbus</source>
         <translation>Modbus</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="264"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
         <source>Move Down</source>
         <translation>위로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="265"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
         <source>Move Up</source>
         <translation>아래로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="266"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
         <source>Move this item down among its siblings</source>
         <translation>이 항목을 형제 항목 중에서 아래로 이동합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="267"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="271"/>
         <source>Move this item out of every folder</source>
         <translation>이 항목을 모든 폴더에서 꺼냅니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="268"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
         <source>Move this item up among its siblings</source>
         <translation>이 항목을 형제 항목 중에서 위로 이동합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="269"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
         <source>Move to Folder</source>
         <translation>폴더로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="270"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
         <source>Multi-Plot</source>
         <translation>다중 플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="272"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
         <source>Navigate Back</source>
         <translation>뒤로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="273"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
         <source>Navigate Forward</source>
         <translation>앞으로 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="274"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
         <source>Network</source>
         <translation>네트워크</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="275"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
         <source>New</source>
         <translation>새로 만들기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="276"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
         <source>New Folder</source>
         <translation>새 폴더</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="277"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="281"/>
         <source>New Project</source>
         <translation>새 프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="278"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
         <source>New Sub-Folder</source>
         <translation>새 하위 폴더</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="279"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
         <source>Next Workspace</source>
         <translation>다음 작업 공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="280"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="282"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
         <source>Open</source>
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="283"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
         <source>Open CSV</source>
         <translation>CSV 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="284"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
         <source>Open MDF4</source>
         <translation>MDF4 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="285"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
         <source>Open Project</source>
         <translation>프로젝트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="286"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
         <source>Open a session file</source>
         <translation>세션 파일 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="287"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
         <source>Open an existing JSON project</source>
         <translation>기존 JSON 프로젝트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="288"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
         <source>Open application settings and preferences</source>
         <translation>애플리케이션 설정 및 환경설정 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="289"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="293"/>
         <source>Open the Assistant</source>
         <translation>어시스턴트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="290"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="294"/>
         <source>Open the Project Editor documentation</source>
         <translation>프로젝트 편집기 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="291"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
         <source>Open the Project Editor to create or modify your JSON layout</source>
         <translation>프로젝트 편집기를 열어 JSON 레이아웃 생성 또는 수정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="292"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
         <source>Open the canvas script for this group</source>
         <translation>이 그룹의 캔버스 스크립트 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="295"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
         <source>Open the project control loop</source>
         <translation>프로젝트 제어 루프 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="296"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
         <source>Open the value transform for this dataset</source>
         <translation>이 데이터셋의 값 변환 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="297"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
         <source>Open the variables documentation</source>
         <translation>변수 문서 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="298"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
         <source>Open this workspace to edit its widgets</source>
         <translation>이 작업 공간을 열어 위젯 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="299"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
         <source>Output</source>
         <translation>출력</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="300"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
         <source>Output Panel</source>
         <translation>출력 패널</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="301"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
         <source>Paste</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="302"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
         <source>Pause</source>
         <translation>일시정지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="303"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <source>Place a mark in the session being recorded</source>
+        <translation>기록 중인 세션에 마크 삽입</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
         <source>Play a CSV file as if it were live sensor data</source>
         <translation>CSV 파일을 실시간 센서 데이터처럼 재생</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="304"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
         <source>Play an MDF4 file as if it were live sensor data (Pro)</source>
         <translation>MDF4 파일을 실시간 센서 데이터처럼 재생 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="305"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
         <source>Play every alarm priority sound and walk the annunciator</source>
         <translation>모든 알람 우선순위 소리 재생 및 경보기 순회</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="306"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
         <source>Plot</source>
         <translation>플롯</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="307"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
         <source>Preferences</source>
         <translation>환경설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="308"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
         <source>Previous Workspace</source>
         <translation>이전 작업공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="309"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
         <source>Problem Center</source>
         <translation>문제 센터</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="310"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
         <source>Process</source>
         <translation>프로세스</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="311"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
         <source>Project</source>
         <translation>프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="312"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
         <source>Project Editor</source>
         <translation>프로젝트 편집기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="313"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
         <source>Project File Mode</source>
         <translation>프로젝트 파일 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="314"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
         <source>Protobuf</source>
         <translation>Protobuf</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="315"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
         <source>Quick Plot Mode</source>
         <translation>빠른 플롯 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="316"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
         <source>Quit</source>
         <translation>종료</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="317"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
         <source>Rebuild the automatic workspace layout</source>
         <translation>자동 작업 공간 레이아웃 재구성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="318"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
         <source>Redo</source>
         <translation>다시 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="319"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
         <source>Redo the last undone project edit</source>
         <translation>마지막으로 취소한 프로젝트 편집 다시 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="320"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
         <source>Remote Dashboard</source>
         <translation>원격 대시보드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="321"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
         <source>Remove Transform</source>
         <translation>변환 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="322"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
         <source>Remove every user workspace</source>
         <translation>모든 사용자 작업 공간 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="323"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
         <source>Remove the value transform from this dataset</source>
         <translation>이 데이터셋에서 값 변환 제거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="324"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
         <source>Rename</source>
         <translation>이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="325"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
         <source>Rename this item</source>
         <translation>이 항목의 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="326"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
         <source>Replay</source>
         <translation>재생</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="327"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
         <source>Replay selected session on the dashboard</source>
         <translation>선택한 세션을 대시보드에서 재생</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="328"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
         <source>Reset</source>
         <translation>재설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="329"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
         <source>Reset Alarms</source>
         <translation>알람 재설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="330"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
         <source>Reset to Auto Layout</source>
         <translation>자동 레이아웃으로 재설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="331"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
         <source>Restore</source>
         <translation>복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="332"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
         <source>Restore Backup</source>
         <translation>백업 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="333"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
         <source>Restore Project</source>
         <translation>프로젝트 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="334"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
         <source>Restore a recent automatic snapshot of the current project</source>
         <translation>현재 프로젝트의 최근 자동 스냅샷 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="335"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
         <source>Restore the project file from this session file</source>
         <translation>이 세션 파일에서 프로젝트 파일 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="336"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
         <source>Resume</source>
         <translation>재개</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="337"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
         <source>Review project, link, and script diagnostics</source>
         <translation>프로젝트, 링크 및 스크립트 진단 검토</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="338"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
         <source>Run API commands and script macros interactively</source>
         <translation>API 명령 및 스크립트 매크로를 대화형으로 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="339"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
         <source>Save</source>
         <translation>저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="340"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
         <source>Save As</source>
         <translation>다른 이름으로 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="341"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
         <source>Save Project</source>
         <translation>프로젝트 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="342"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
         <source>Save Project As</source>
         <translation>프로젝트를 다른 이름으로 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
         <source>Save as Project</source>
         <translation>프로젝트로 저장</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
         <source>Search</source>
         <translation>검색</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="345"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
         <source>Search and run any Serial Studio command</source>
         <translation>Serial Studio 명령 검색 및 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="346"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
         <source>Seed Aliases from Titles</source>
         <translation>제목에서 별칭 생성</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="347"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
         <source>Select All</source>
         <translation>모두 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
         <source>Select Bluetooth Low Energy communication</source>
         <translation>Bluetooth Low Energy 통신 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="349"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
         <source>Select CAN Bus communication (Pro)</source>
         <translation>CAN Bus 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="350"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
         <source>Select EtherNet/IP communication (Pro)</source>
         <translation>EtherNet/IP 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="351"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
         <source>Select HID device communication (Pro)</source>
         <translation>HID 장치 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="352"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
         <source>Select IEC 60870-5-104 communication (Pro)</source>
         <translation>IEC 60870-5-104 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="353"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
         <source>Select MODBUS communication (Pro)</source>
         <translation>MODBUS 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
         <source>Select OPC UA communication (Pro)</source>
         <translation>OPC UA 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="355"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
         <source>Select Serial port (UART) communication</source>
         <translation>직렬 포트 (UART) 통신 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="356"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
         <source>Select Siemens S7comm communication (Pro)</source>
         <translation>Siemens S7comm 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="357"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
         <source>Select TCP/UDP network communication</source>
         <translation>TCP/UDP 네트워크 통신 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="358"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="363"/>
         <source>Select audio input device (Pro)</source>
         <translation>오디오 입력 장치 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="359"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
         <source>Select process pipe communication (Pro)</source>
         <translation>프로세스 파이프 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="360"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
         <source>Select raw USB communication (Pro)</source>
         <translation>Raw USB 통신 선택 (Pro)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="361"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
         <source>Set a password and lock the Project Editor</source>
         <translation>비밀번호를 설정하고 프로젝트 편집기 잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="362"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
         <source>Set a password to prevent session deletions</source>
         <translation>세션 삭제를 방지하려면 비밀번호를 설정하세요</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="364"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
         <source>Set up joysticks and bind them to output controls</source>
         <translation>조이스틱을 설정하고 출력 제어에 바인딩</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="365"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
         <source>Show</source>
         <translation>표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="366"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
         <source>Show All Hidden Groups</source>
         <translation>숨겨진 모든 그룹 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="367"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
         <source>Show application info and license details</source>
         <translation>애플리케이션 정보 및 라이선스 세부 정보 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="368"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
         <source>Show or hide the menu bar</source>
         <translation>메뉴 바 표시 또는 숨기기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="369"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <source>Show the whole run of the selected session</source>
+        <translation>선택한 세션의 전체 실행 표시</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
         <source>Show this dataset as a 2D plot</source>
         <translation>이 데이터셋을 2D 플롯으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="370"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
         <source>Show this dataset as a bar or level</source>
         <translation>이 데이터셋을 막대 또는 레벨로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="371"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="377"/>
         <source>Show this dataset as a compass</source>
         <translation>이 데이터셋을 나침반으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="372"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
         <source>Show this dataset as a gauge</source>
         <translation>이 데이터셋을 게이지로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="373"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
         <source>Show this dataset as a waterfall plot</source>
         <translation>이 데이터셋을 워터폴 플롯으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="374"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
         <source>Show this dataset as an FFT plot</source>
         <translation>이 데이터셋을 FFT 플롯으로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="375"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
         <source>Show this dataset as an analog meter</source>
         <translation>이 데이터셋을 아날로그 미터로 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="376"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
         <source>Show timestamps in the console</source>
         <translation>콘솔에 타임스탬프 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="378"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
         <source>Siemens S7</source>
         <translation>Siemens S7</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="379"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
         <source>Silence Alarms</source>
         <translation>알람 무음</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="380"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
         <source>Silence every alarm and event sound</source>
         <translation>모든 알람 및 이벤트 소리 무음 처리</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="381"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
         <source>Slider</source>
         <translation>슬라이더</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="382"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
         <source>Smooth or clean up this dataset's value with a built-in filter</source>
         <translation>이 데이터셋의 값을 기본 제공 필터로 정리하거나 개선합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="383"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="389"/>
         <source>Start Menu</source>
         <translation>시작 메뉴</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="384"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
         <source>Stop Joystick Control</source>
         <translation>조이스틱 제어 중지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="385"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
         <source>Stop the alarm sound; points stay unacknowledged and a new alarm re-sounds</source>
         <translation>알람 소리 중지; 포인트는 미확인 상태로 유지되며 새 알람 시 다시 울림</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="386"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
         <source>Stopwatch</source>
         <translation>스톱워치</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="387"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
         <source>Switch to Console Only mode (no parsing)</source>
         <translation>콘솔 전용 모드로 전환 (파싱 없음)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="388"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
         <source>Switch to Project File mode (parse via a project)</source>
         <translation>프로젝트 파일 모드로 전환 (프로젝트를 통한 파싱)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="390"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
         <source>Table</source>
         <translation>테이블</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="391"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
         <source>Test Alarm Sounds</source>
         <translation>알람 소리 테스트</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="392"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
         <source>Text Field</source>
         <translation>텍스트 필드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="393"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
         <source>Toggle</source>
         <translation>토글</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="394"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
         <source>Toggle hexadecimal console display</source>
         <translation>16진수 콘솔 표시 토글</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="395"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
         <source>Tools</source>
         <translation>도구</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="396"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
         <source>Top Level</source>
         <translation>최상위 레벨</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="397"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
         <source>Turn the running Quick Plot session into a project you can edit</source>
         <translation>실행 중인 Quick Plot 세션을 편집할 수 있는 프로젝트로 변환</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="398"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
         <source>UART</source>
         <translation>UART</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="399"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="400"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
         <source>Undo</source>
         <translation>실행 취소</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="401"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
         <source>Undo the last project edit</source>
         <translation>마지막 프로젝트 편집 실행 취소</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="402"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
         <source>Unlock</source>
         <translation>잠금 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="403"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
         <source>Unmute Sounds</source>
         <translation>소리 음소거 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="404"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
         <source>Variables Help</source>
         <translation>변수 도움말</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="405"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
         <source>View</source>
         <translation>보기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="406"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
         <source>View detailed documentation and ask questions on DeepWiki</source>
         <translation>DeepWiki에서 자세한 문서를 보고 질문하기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="407"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="413"/>
         <source>Visualizations</source>
         <translation>시각화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="408"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="414"/>
         <source>Watch another Serial Studio instance's dashboard over the network</source>
         <translation>네트워크를 통해 다른 Serial Studio 인스턴스의 대시보드 보기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="409"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="415"/>
         <source>Waterfall</source>
         <translation>워터폴</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="410"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="416"/>
         <source>Web View</source>
         <translation>웹 뷰</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="411"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="417"/>
         <source>Window</source>
         <translation>창</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="412"/>
+        <location filename="../../../core/Ui/UI/CommandStrings.cpp" line="418"/>
         <source>Zoom</source>
         <translation>확대/축소</translation>
+    </message>
+</context>
+<context>
+    <name>CompareSessionDialog</name>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="23"/>
+        <source>Compare With</source>
+        <translation>비교 대상 선택</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="47"/>
+        <source>Session</source>
+        <translation>세션</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="82"/>
+        <source>Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
+        <translation>Dataset은 ID로 먼저 짝지어지고, 그 다음 이름과 단위로 짝지어집니다. 각 쌍은 한 가지 색으로 표시되고, 다른 세션은 더 옅게 표시됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="100"/>
+        <source>Compare</source>
+        <translation>비교</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="113"/>
+        <source>This session file holds no other completed session.</source>
+        <translation>이 세션 파일에는 다른 완료된 세션이 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="124"/>
+        <source>Marks</source>
+        <translation>마크</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="146"/>
+        <source>Align Marks</source>
+        <translation>마크 정렬</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
+        <source>Offset (s)</source>
+        <translation>오프셋 (s)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="164"/>
+        <source>Apply</source>
+        <translation>적용</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="176"/>
+        <source>Align Starts</source>
+        <translation>시작점 정렬</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
+        <source>Stop Comparing</source>
+        <translation>비교 중지</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <source>Close</source>
+        <translation>닫기</translation>
     </message>
 </context>
 <context>
@@ -6131,123 +6224,123 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
 <context>
     <name>ConsoleSendLibrary</name>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="116"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="119"/>
         <source>Sent commands and pinned presets will appear here</source>
         <translation>전송된 명령 및 고정된 프리셋이 여기에 표시됩니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="121"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="124"/>
         <source>Recent</source>
         <translation>최근</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="137"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="140"/>
         <source>Fill the send field with this command</source>
         <translation>이 명령으로 전송 필드를 채웁니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="146"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="149"/>
         <source>Pin this command with the current send settings</source>
         <translation>현재 전송 설정으로 이 명령을 고정합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="153"/>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="323"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="156"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="326"/>
         <source>Save as project action</source>
         <translation>프로젝트로 저장 작업</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="160"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="163"/>
         <source>Pinned</source>
         <translation>고정됨</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="179"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="182"/>
         <source>Sending the ticked pins in order…</source>
         <translation>선택된 핀을 순서대로 전송 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="180"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="183"/>
         <source>Tick pins and set a delay in ms to send them as a list.</source>
         <translation>핀을 선택하고 지연 시간(ms)을 설정하여 목록으로 전송합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="184"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="187"/>
         <source>Run List</source>
         <translation>목록 실행</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="187"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="190"/>
         <source>Send every ticked pin once, in order</source>
         <translation>선택된 각 핀을 순서대로 한 번씩 전송합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="192"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="195"/>
         <source>Loop</source>
         <translation>루프</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="195"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="198"/>
         <source>Send the ticked pins in order and start over until stopped</source>
         <translation>선택된 핀을 순서대로 전송하고 중지될 때까지 반복합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="200"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="203"/>
         <source>Stop</source>
         <translation>중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="204"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="207"/>
         <source>Stop sending the list</source>
         <translation>목록 전송 중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="234"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="237"/>
         <source>Include this pin when the list is sent</source>
         <translation>목록을 전송할 때 이 핀을 포함합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="251"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="254"/>
         <source>Fill the send field and restore this pin's send settings</source>
         <translation>전송 필드를 채우고 이 핀의 전송 설정을 복원합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="264"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="267"/>
         <source>Pin name</source>
         <translation>핀 이름</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="288"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="291"/>
         <source>Milliseconds to wait before this pin is sent in a list</source>
         <translation>목록에서 이 핀을 전송하기 전에 대기할 시간(밀리초)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="301"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="304"/>
         <source>Move up</source>
         <translation>위로 이동</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="307"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="310"/>
         <source>Move down</source>
         <translation>아래로 이동</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="315"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="318"/>
         <source>Rename pin</source>
         <translation>핀 이름 바꾸기</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="328"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="331"/>
         <source>Delete pin</source>
         <translation>핀 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="336"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="339"/>
         <source>Project Actions</source>
         <translation>프로젝트 작업</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="350"/>
+        <location filename="../../qml/Widgets/Dashboard/ConsoleSendLibrary.qml" line="353"/>
         <source>Trigger this project action</source>
         <translation>이 프로젝트 작업 실행</translation>
     </message>
@@ -6834,22 +6927,22 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>값</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>일시정지</translation>
     </message>
     <message>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>재개</translation>
     </message>
     <message>
-        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
+        <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
         <source>Awaiting data…</source>
         <translation>데이터 대기 중…</translation>
     </message>
@@ -8203,12 +8296,22 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>값이 범위를 벗어나기 전에 이동해야 하는 거리(데이터셋 단위)로, 그 범위가 다시 알람할 수 있도록 합니다. 한계값에서 맴도는 값이 반복적으로 알람하는 것을 방지합니다. 없음은 0을 사용하세요.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="977"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="974"/>
+        <source>Alarm Delay (s)</source>
+        <translation>알람 지연 (s)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="975"/>
+        <source>How long the value must stay in a band, in seconds, before that band alarms. Stops a short spike from raising an alarm. Use 0 for none.</source>
+        <translation>값이 대역 내에 머물러야 하는 시간(초)으로, 그 대역이 알람을 울리기 전입니다. 짧은 스파이크가 알람을 울리는 것을 방지합니다. 없음은 0을 사용하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="992"/>
         <source>LED Panel</source>
         <translation>LED 패널</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="993"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="1008"/>
         <source>The LED turns on when the value reaches this level. Use alarm bands for more than two states.</source>
         <translation>LED는 값이 이 수준에 도달할 때 켜집니다. 2개 이상의 상태를 위해 알람 범위를 사용하세요.</translation>
     </message>
@@ -8218,8 +8321,8 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>대시보드에서 숨기기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
         <source>Automatic</source>
         <translation>자동</translation>
     </message>
@@ -8442,7 +8545,7 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>레이블 포맷</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="992"/>
+        <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="1007"/>
         <source>LED On Threshold (required)</source>
         <translation>LED 켜짐 임계값 (필수)</translation>
     </message>
@@ -9350,32 +9453,32 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DatabaseCommandBindings</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="79"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="105"/>
         <source>Unlock the session file to delete sessions</source>
         <translation>세션을 삭제하려면 세션 파일 잠금을 해제하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="80"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="106"/>
         <source>Delete the selected session</source>
         <translation>선택한 세션 삭제</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="90"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="116"/>
         <source>Unlock the session file to allow deletions</source>
         <translation>삭제를 허용하려면 세션 파일 잠금을 해제하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="91"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="117"/>
         <source>Set a password to prevent session deletions</source>
         <translation>세션 삭제를 방지하려면 비밀번호를 설정하세요</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="132"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="158"/>
         <source>Comparing the session against the current project…</source>
         <translation>현재 프로젝트와 세션 비교 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseCommandBindings.qml" line="159"/>
         <source>Compare this session against the project currently open in the editor</source>
         <translation>편집기에서 현재 열려 있는 프로젝트와 이 세션 비교</translation>
     </message>
@@ -9388,12 +9491,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>히스토리안</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseExplorer.qml" line="279"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseExplorer.qml" line="289"/>
         <source>Loading session…</source>
         <translation>세션 로딩 중…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DatabaseExplorer.qml" line="280"/>
+        <location filename="../../qml/DatabaseExplorer/DatabaseExplorer.qml" line="290"/>
         <source>Working…</source>
         <translation>작업 중…</translation>
     </message>
@@ -9487,8 +9590,8 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>최근 샘플 중 몇 개를 평균화할지 결정합니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
         <source>Time constant (s)</source>
         <translation>시간 상수 (s)</translation>
     </message>
@@ -10612,81 +10715,82 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>장치 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="377"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="397"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="378"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="398"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="423"/>
         <source>Edit Device</source>
         <translation>장치 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="491"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="514"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="520"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="587"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="501"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="524"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="530"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="597"/>
         <source>Edit Group</source>
         <translation>그룹 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="537"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="547"/>
         <source>Rename Group</source>
         <translation>그룹 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="739"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="749"/>
         <source>Edit Action</source>
         <translation>액션 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="773"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="783"/>
         <source>Rename Project</source>
         <translation>프로젝트 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="820"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="830"/>
         <source>Alias "%1" is already in use</source>
         <translation>별칭 "%1"이(가) 이미 사용 중입니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="821"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="831"/>
         <source>Dataset aliases must be unique across the project. The change was not applied.</source>
         <translation>데이터셋 별칭은 프로젝트 전체에서 고유해야 합니다. 변경 사항이 적용되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="823"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="833"/>
         <source>Duplicate Alias</source>
         <translation>중복된 별칭</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="834"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="844"/>
         <source>Alias "%1" contains only digits</source>
         <translation>별칭 "%1"에 숫자만 포함되어 있습니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="835"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="845"/>
         <source>Scripts must pass it in quotes, for example getDataset("%1"). Without quotes, the number is read as a dataset ID instead of this alias.</source>
         <translation>스크립트는 따옴표로 묶어서 전달해야 합니다. 예: getDataset("%1"). 따옴표 없이 사용하면 숫자가 이 별칭 대신 데이터셋 ID로 읽힙니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="839"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="849"/>
         <source>Numeric Alias</source>
         <translation>숫자 별칭</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1026"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1036"/>
         <source>Edit Alarms</source>
         <translation>알람 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1230"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1240"/>
         <source>Rename Dataset</source>
         <translation>데이터셋 이름 변경</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1244"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1254"/>
         <source>Edit Dataset</source>
         <translation>데이터셋 편집</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1478"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorCommit.cpp" line="1488"/>
         <source>Edit Output Widget</source>
         <translation>출력 위젯 편집</translation>
     </message>
@@ -10730,7 +10834,7 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
     </message>
     <message>
         <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="204"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="742"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="757"/>
         <source>Device %1</source>
         <translation>장치 %1</translation>
     </message>
@@ -10981,140 +11085,140 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>프레임 검증에 사용할 체크섬 알고리즘 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="646"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="661"/>
         <source>Connection Settings</source>
         <translation>연결 설정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="709"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1143"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="724"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1158"/>
         <source>General Information</source>
         <translation>일반 정보</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="719"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="734"/>
         <source>Action Title</source>
         <translation>액션 제목</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="721"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="736"/>
         <source>Untitled Action</source>
         <translation>제목 없는 액션</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="731"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="746"/>
         <source>Action Icon</source>
         <translation>액션 아이콘</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="732"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="747"/>
         <source>Default Icon</source>
         <translation>기본 아이콘</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="760"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="775"/>
         <source>Target Device</source>
         <translation>대상 장치</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="774"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="789"/>
         <source>Data Payload</source>
         <translation>데이터 페이로드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="786"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="801"/>
         <source>Send as Binary</source>
         <translation>바이너리로 전송</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="798"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="810"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="813"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="825"/>
         <source>Command</source>
         <translation>명령</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="799"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="814"/>
         <source>Transmit Data (Hex)</source>
         <translation>데이터 전송 (Hex)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="800"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="815"/>
         <source>Hexadecimal payload to send when the action is triggered</source>
         <translation>액션이 트리거될 때 전송할 16진수 페이로드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="811"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="826"/>
         <source>Transmit Data</source>
         <translation>데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="812"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="827"/>
         <source>Text payload to send when the action is triggered</source>
         <translation>액션이 트리거될 때 전송할 텍스트 페이로드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="823"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1288"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="838"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1303"/>
         <source>Text Encoding</source>
         <translation>텍스트 인코딩</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="824"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="839"/>
         <source>Character encoding used to serialize the text payload</source>
         <translation>텍스트 페이로드 직렬화에 사용되는 문자 인코딩</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="838"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="853"/>
         <source>End-of-Line Sequence</source>
         <translation>줄 끝 시퀀스</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="839"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="854"/>
         <source>EOL characters to append to the message (e.g. \n, \r\n)</source>
         <translation>메시지에 추가할 EOL 문자 (예: </translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="844"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="859"/>
         <source>No Checksum</source>
         <translation>체크섬 없음</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="853"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="868"/>
         <source>Checksum</source>
         <translation>체크섬</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="854"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="869"/>
         <source>Checksum appended to the payload (covers payload and EOL)</source>
         <translation>페이로드에 추가된 체크섬 (페이로드 및 EOL 포함)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="867"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="882"/>
         <source>Execution Behavior</source>
         <translation>실행 동작</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="879"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="894"/>
         <source>Auto-Execute on Connect</source>
         <translation>연결 시 자동 실행</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="886"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="901"/>
         <source>Timer Behavior</source>
         <translation>타이머 동작</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="895"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="910"/>
         <source>Timer Mode</source>
         <translation>타이머 모드</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="905"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="920"/>
         <source>Interval (ms)</source>
         <translation>간격 (ms)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="909"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="924"/>
         <source>Timer Interval (ms)</source>
         <translation>타이머 간격 (ms)</translation>
     </message>
@@ -11149,173 +11253,183 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>이 입력 장치의 하드웨어 인터페이스 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="722"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="603"/>
+        <source>No-Data Alarm (s)</source>
+        <translation>데이터 없음 알람 (s)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="604"/>
+        <source>Raises an alarm when this device sends nothing for this many seconds while the link is open. Use 0 for none.</source>
+        <translation>링크가 열려 있는 동안 이 장치가 이 시간(초) 동안 아무것도 보내지 않을 때 알람을 울립니다. 없음은 0을 사용하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="737"/>
         <source>Name or description of this action</source>
         <translation>이 액션의 이름 또는 설명</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="733"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="748"/>
         <source>Icon displayed for this action in the dashboard</source>
         <translation>대시보드에서 이 액션에 표시되는 아이콘</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="761"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="776"/>
         <source>Select which connected device this action sends data to</source>
         <translation>이 액션이 데이터를 전송할 연결된 장치 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="787"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="802"/>
         <source>Send raw binary data when this action is triggered</source>
         <translation>이 액션이 트리거될 때 원시 바이너리 데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="880"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="895"/>
         <source>Automatically trigger this action when the device connects</source>
         <translation>장치 연결 시 이 액션을 자동으로 트리거</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="898"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="913"/>
         <source>Choose when and how this action should repeat automatically</source>
         <translation>이 액션이 자동으로 반복되는 시기와 방법 선택</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="910"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="925"/>
         <source>Milliseconds between each repeated trigger of this action</source>
         <translation>이 액션의 반복 트리거 간 밀리초 간격</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="917"/>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="921"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="932"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="936"/>
         <source>Repeat Count</source>
         <translation>반복 횟수</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="922"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="937"/>
         <source>Number of times to send the command on each trigger</source>
         <translation>각 트리거마다 명령을 전송할 횟수</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1027"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1042"/>
         <source>On</source>
         <translation>켜짐</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1154"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1169"/>
         <source>Label</source>
         <translation>레이블</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1155"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1170"/>
         <source>Display label</source>
         <translation>레이블 표시</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1165"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1180"/>
         <source>Button Icon</source>
         <translation>버튼 아이콘</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1174"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1189"/>
         <source>Colorize Icon</source>
         <translation>아이콘 색상화</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1175"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1190"/>
         <source>Tint the icon with the button color</source>
         <translation>버튼 색상으로 아이콘 색조 적용</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1184"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1199"/>
         <source>Automatic</source>
         <translation>자동</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1185"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1200"/>
         <source>Button Color</source>
         <translation>버튼 색상</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1186"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1201"/>
         <source>Custom fill color for this button; automatic uses the group accent</source>
         <translation>이 버튼의 사용자 정의 채우기 색상; 자동은 그룹 강조 색상 사용</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1197"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1212"/>
         <source>Button Size</source>
         <translation>버튼 크기</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1198"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1213"/>
         <source>Scales the button, its icon and its caption</source>
         <translation>버튼, 아이콘 및 캡션의 크기 조정</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1208"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1223"/>
         <source>Standard</source>
         <translation>표준</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1208"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1223"/>
         <source>Illuminated Push Button</source>
         <translation>조명식 누름 버튼</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1208"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1223"/>
         <source>Emergency Stop</source>
         <translation>긴급 정지</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1208"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1223"/>
         <source>Selector Switch</source>
         <translation>선택 스위치</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1212"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1227"/>
         <source>Button Style</source>
         <translation>버튼 스타일</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1214"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1229"/>
         <source>What the button is. An emergency stop latches on one press and is released by a second, deliberate action. It is a command sent over the data link and never a substitute for a hardwired emergency stop. Selector Switch turns the control into a rotary selector with labelled positions.</source>
         <translation>버튼의 기능입니다. 긴급 정지는 한 번의 누름으로 잠기며 두 번째의 의도적인 동작으로 해제됩니다. 이는 데이터 링크를 통해 전송되는 명령이며 하드웨어 긴급 정지를 대체할 수 없습니다. 선택 스위치는 컨트롤을 레이블이 지정된 위치가 있는 회전식 선택기로 변환합니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1227"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1242"/>
         <source>Toggle Button</source>
         <translation>토글 버튼</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1228"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1243"/>
         <source>Stay pressed and transmit 1 (on) / 0 (off) instead of a single click</source>
         <translation>눌린 상태를 유지하고 단일 클릭 대신 1(켜짐) / 0(꺼짐) 전송</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1250"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1265"/>
         <source>On Label</source>
         <translation>켜짐 레이블</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1251"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1266"/>
         <source>Caption shown while latched (defaults to the label)</source>
         <translation>래치된 상태에서 표시되는 캡션(기본값은 레이블)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1260"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1275"/>
         <source>Off Label</source>
         <translation>꺼짐 레이블</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1261"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1276"/>
         <source>Caption shown while released (defaults to the label)</source>
         <translation>해제된 상태에서 표시되는 캡션(기본값은 레이블)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1277"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1292"/>
         <source>Initial Value</source>
         <translation>초기값</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1289"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms.cpp" line="1304"/>
         <source>Character encoding used when transmit() returns a string value</source>
         <translation>transmit()가 문자열 값을 반환할 때 사용되는 문자 인코딩</translation>
     </message>
@@ -14200,27 +14314,27 @@ Add controller tags above to poll them.</source>
 <context>
     <name>IO::Drivers::Audio</name>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="395"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="378"/>
         <source>Audio Device Stopped</source>
         <translation>오디오 장치 중지됨</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="396"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="379"/>
         <source>The audio backend stopped the stream. The device may have been unplugged or claimed by another application.</source>
         <translation>오디오 백엔드가 스트림을 중지했습니다. 장치가 분리되었거나 다른 애플리케이션에서 사용 중일 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="828"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="811"/>
         <source>channels</source>
         <translation>채널</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="828"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="811"/>
         <source> channels</source>
         <translation>채널</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="811"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="794"/>
         <source>Unsigned 8-bit</source>
         <translation>Unsigned 8비트</translation>
     </message>
@@ -14235,88 +14349,88 @@ Add controller tags above to poll them.</source>
         <translation>이 세션에 대해 구성된 출력 장치가 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="265"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="253"/>
         <source>Audio channel mismatch</source>
         <translation>오디오 채널 불일치</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="266"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="254"/>
         <source>Expected %1 value(s) per frame, got %2.</source>
         <translation>프레임당 %1개의 값이 예상되었으나 %2개를 받았습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="324"/>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="330"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="307"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="313"/>
         <source>Audio device error</source>
         <translation>오디오 장치 오류</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="325"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="308"/>
         <source>The selected audio device could not be initialized.</source>
         <translation>선택한 오디오 장치를 초기화할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="330"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="313"/>
         <source>The selected audio device could not be started.</source>
         <translation>선택한 오디오 장치를 시작할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="812"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="795"/>
         <source>Signed 16-bit</source>
         <translation>Signed 16비트</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="813"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="796"/>
         <source>Signed 24-bit</source>
         <translation>Signed 24비트</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="814"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="797"/>
         <source>Signed 32-bit</source>
         <translation>Signed 32비트</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="815"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="798"/>
         <source>Float 32-bit</source>
         <translation>Float 32비트</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="818"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="801"/>
         <source>Mono</source>
         <translation>모노</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="819"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="802"/>
         <source>Stereo</source>
         <translation>스테레오</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1345"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1328"/>
         <source>Input Device</source>
         <translation>입력 장치</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1353"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1336"/>
         <source>Sample Rate</source>
         <translation>샘플 레이트</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1361"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1344"/>
         <source>Normalization</source>
         <translation>정규화</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1362"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1345"/>
         <source>Publish samples as floats in the -1.0 to 1.0 range</source>
         <translation>샘플을 -1.0에서 1.0 범위의 부동소수점으로 게시</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1370"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1353"/>
         <source>Sample Format</source>
         <translation>샘플 형식</translation>
     </message>
     <message>
-        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1379"/>
+        <location filename="../../../core/Devices/IO/Drivers/Audio.cpp" line="1362"/>
         <source>Channels</source>
         <translation>채널</translation>
     </message>
@@ -18037,7 +18151,7 @@ Another driver or application may already have it open. On Linux, try unloading 
     <name>Joysticks</name>
     <message>
         <location filename="../../qml/Dialogs/Joysticks.qml" line="24"/>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="217"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="219"/>
         <source>Joysticks</source>
         <translation>조이스틱</translation>
     </message>
@@ -18082,67 +18196,67 @@ Another driver or application may already have it open. On Linux, try unloading 
         <translation>준비가 되면 켜세요. 이미 눌려 있는 스틱은 움직일 때까지 아무 작용도 하지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="238"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="240"/>
         <source>No joystick is connected. Plug one in and it appears here.</source>
         <translation>연결된 조이스틱이 없습니다. 하나를 연결하면 여기에 나타납니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="239"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="241"/>
         <source>Joystick input is not available on this computer.</source>
         <translation>이 컴퓨터에서는 조이스틱 입력을 사용할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="281"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="283"/>
         <source>Turn off to ignore this joystick completely.</source>
         <translation>이 조이스틱을 완전히 무시하려면 끄세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="321"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="323"/>
         <source>Live Input</source>
         <translation>실시간 입력</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="355"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="357"/>
         <source>Controls</source>
         <translation>제어</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="378"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="380"/>
         <source>This project has no sliders, knobs, buttons or switches yet. Add an output panel in the Project Editor first.</source>
         <translation>이 프로젝트에는 아직 슬라이더, 노브, 버튼 또는 스위치가 없습니다. 먼저 Project Editor에서 Output Widget을 추가하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="434"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="436"/>
         <source>Move a stick or press a button…</source>
         <translation>스틱을 움직이거나 버튼을 누르세요…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="468"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="470"/>
         <source>Learn</source>
         <translation>학습</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="471"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="473"/>
         <source>Bind this control to the next stick you move or button you press.</source>
         <translation>다음에 움직이는 스틱이나 누르는 버튼에 이 컨트롤을 바인딩합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="501"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="503"/>
         <source>Remove this control's joystick binding.</source>
         <translation>이 컨트롤의 조이스틱 바인딩을 제거합니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="515"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="517"/>
         <source>Dead zone, invert, rate mode and Hold are set on each control's page in the Project Editor.</source>
         <translation>Dead zone, invert, rate mode 및 Hold는 Project Editor의 각 컨트롤 페이지에서 설정됩니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Joysticks.qml" line="536"/>
+        <location filename="../../qml/Dialogs/Joysticks.qml" line="538"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
@@ -19718,6 +19832,54 @@ Serial Studio를 지원해주셔서 감사합니다!</translation>
     </message>
 </context>
 <context>
+    <name>MarksFromDataDialog</name>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="22"/>
+        <source>Marks from Data</source>
+        <translation>데이터에서 마크</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="78"/>
+        <source>This session cannot be marked right now.</source>
+        <translation>이 세션은 지금 마크할 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="98"/>
+        <source>%1 marks added.</source>
+        <translation>%1개 마크 추가됨.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="117"/>
+        <source>Adds one mark at each time the dataset changes to the value below. Leave the value empty to mark every change.</source>
+        <translation>데이터셋이 아래 값으로 변경될 때마다 마크를 하나씩 추가합니다. 모든 변경을 마크하려면 값을 비워두세요.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="128"/>
+        <source>Dataset</source>
+        <translation>데이터셋</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="140"/>
+        <source>Value</source>
+        <translation>값</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="151"/>
+        <source>Any change</source>
+        <translation>모든 변경</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="180"/>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="187"/>
+        <source>Add Marks</source>
+        <translation>마크 추가</translation>
+    </message>
+</context>
+<context>
     <name>MasterAnnunciator</name>
     <message>
         <location filename="../../qml/MainWindow/Panes/Dashboard/MasterAnnunciator.qml" line="133"/>
@@ -20580,8 +20742,8 @@ Would you like to open the download page?</source>
         <translation>Info.plist를 쓸 수 없음: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Windows 바로가기 생성기는 이 플랫폼에서 사용할 수 없습니다.</translation>
     </message>
@@ -20612,8 +20774,8 @@ Would you like to open the download page?</source>
         <translation>.lnk 파일 저장 실패(HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>macOS 바로가기 생성기는 이 플랫폼에서 사용할 수 없습니다.</translation>
     </message>
@@ -21320,39 +21482,39 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
         <source>Bytes per value</source>
         <translation>값당 바이트 수</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>각 채널 값으로 결합되는 바이트 수입니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>엔디언</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>다중 바이트 값을 결합할 때 사용되는 바이트 순서.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
         <source>Signed values</source>
         <translation>부호 있는 값</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>각 값을 2의 보수 부호 있는 값으로 해석합니다.</translation>
     </message>
@@ -21367,9 +21529,9 @@ Add groups above to poll multiple register types.</source>
         <translation>쉼표로 구분된 태그:인덱스 항목(예: 1:0,2:1,3:2). 태그는 10진수 또는 0x 접두사가 붙은 16진수일 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>체크섬 검증</translation>
     </message>
@@ -21655,8 +21817,8 @@ Add groups above to poll multiple register types.</source>
         <translation>쉼표로 구분된 매개변수 이름. 각 키의 위치가 채널 인덱스를 설정합니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
         <source>Fields (in channel order)</source>
         <translation>필드 (채널 순서)</translation>
     </message>
@@ -22594,6 +22756,19 @@ Add groups above to poll multiple register types.</source>
         <location filename="../../qml/MainWindow/Panes/Dashboard/PaletteModel.qml" line="246"/>
         <source>Widgets</source>
         <translation>위젯</translation>
+    </message>
+</context>
+<context>
+    <name>PlayerDialog</name>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="190"/>
+        <source>Previous mark</source>
+        <translation>이전 마크</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/PlayerDialog.qml" line="226"/>
+        <source>Next mark</source>
+        <translation>다음 마크</translation>
     </message>
 </context>
 <context>
@@ -23704,8 +23879,8 @@ Reload it?</source>
         <translation>출력 위젯 "%1"을(를) 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>이 작업은 취소할 수 없습니다. 계속하시겠습니까?</translation>
     </message>
@@ -24032,17 +24207,17 @@ Reload it?</source>
         <translation>새 작업 공간 프로필</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>이름:</translation>
     </message>
@@ -24253,15 +24428,15 @@ Reload it?</source>
         <translation>스트림 레인 변경</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>작업 공간</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
         <source>New Workspace</source>
         <translation>새 작업 공간</translation>
     </message>
@@ -24377,15 +24552,15 @@ Reload it?</source>
         <translation>테이블 이동</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
         <source>New Variables Table</source>
         <translation>새 변수 테이블</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>변수 테이블</translation>
     </message>
@@ -24981,8 +25156,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
         <source>Frame Parser Disabled</source>
         <translation>프레임 파서 비활성화됨</translation>
     </message>
@@ -25048,8 +25223,8 @@ Serial Studio는 지원되지 않는 연산자를 bit.* 호출로 재작성하�
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
         <source>Missing Parse Function</source>
         <translation>Parse 함수 누락</translation>
     </message>
@@ -25065,8 +25240,8 @@ function parse(frame) ... end</source>
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
         <source>Parse Function Runtime Error</source>
         <translation>Parse 함수 런타임 오류</translation>
     </message>
@@ -26504,169 +26679,380 @@ Add absolute addresses above to poll the controller.</source>
         <translation>세션 세부 정보</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="47"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="72"/>
+        <source>%1 frames dropped by a full link queue</source>
+        <translation>전체 링크 큐로 인해 %1개 프레임 손실</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="75"/>
+        <source>%1 stream blocks lost before publication</source>
+        <translation>발행 전에 손실된 %1개 스트림 블록</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="78"/>
+        <source>%1 blocks discarded by a full recorder queue</source>
+        <translation>%1개 블록이 전체 레코더 큐로 인해 폐기됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="81"/>
+        <source>%1 raw byte chunks discarded</source>
+        <translation>%1개 원본 바이트 청크 폐기됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="84"/>
+        <source>%1 variable snapshots discarded</source>
+        <translation>%1개 변수 스냅샷 폐기됨</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="94"/>
         <source>Identical</source>
         <translation>동일함</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="50"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="97"/>
         <source>Value drift</source>
         <translation>값 드리프트</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="53"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="100"/>
         <source>Coverage drift</source>
         <translation>커버리지 드리프트</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="56"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="103"/>
         <source>Structural drift</source>
         <translation>구조적 드리프트</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="59"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="106"/>
         <source>Not mechanically comparable</source>
         <translation>기계적으로 비교 불가능</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="61"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="108"/>
         <source>Check failed</source>
         <translation>검사 실패</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="90"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="165"/>
         <source>%1 B</source>
         <translation>%1 B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="93"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="168"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="96"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="171"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="98"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="173"/>
         <source>%1 GB</source>
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="122"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="197"/>
         <source>%1 samples over %2 s, %3 datasets</source>
         <translation>%2초 동안 %1개 샘플, %3개 데이터셋</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="283"/>
         <source>Select a session to view details.</source>
         <translation>세부 정보를 보려면 세션을 선택하세요.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="286"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="370"/>
         <source>Project:</source>
         <translation>프로젝트:</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="299"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="383"/>
         <source>Started:</source>
         <translation>시작:</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="312"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="396"/>
         <source>Ended:</source>
         <translation>종료:</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="318"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="402"/>
         <source>(in progress)</source>
         <translation>(진행 중)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="524"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="438"/>
+        <source>Data lost:</source>
+        <translation>데이터 손실:</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="502"/>
+        <source>Marks</source>
+        <translation>마크</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="510"/>
+        <source>Marks from Data…</source>
+        <translation>데이터에서 마크…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="523"/>
+        <source>No marks. Use the Mark command while a session is being recorded.</source>
+        <translation>마크 없음. 세션을 기록하는 동안 마크 명령을 사용하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <source>Name</source>
+        <translation>이름</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="624"/>
+        <source>Note</source>
+        <translation>노트</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <source>Replay from this mark</source>
+        <translation>이 마크에서 재생</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="641"/>
+        <source>Rename or annotate</source>
+        <translation>이름 변경 또는 주석 추가</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="656"/>
+        <source>Delete this mark</source>
+        <translation>이 마크 삭제</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="665"/>
+        <source>Save</source>
+        <translation>저장</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="675"/>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="817"/>
         <source>Shows how the project open in the editor would decode this recording, and where its values differ from the recorded ones. Nothing is saved to the recording.</source>
         <translation>편집기에서 열린 프로젝트가 이 녹화를 어떻게 디코딩하는지, 그리고 그 값이 녹화된 값과 어떻게 다른지 보여줍니다. 녹화에는 아무것도 저장되지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="356"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="458"/>
         <source>Notes</source>
         <translation>메모</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="371"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="473"/>
         <source>Add session notes…</source>
         <translation>세션 메모 추가…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="372"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="474"/>
         <source>Notes are read-only for completed sessions.</source>
         <translation>완료된 세션의 메모는 읽기 전용입니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="459"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="752"/>
         <source>New tag…</source>
         <translation>새 태그…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="546"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="839"/>
         <source>Candidate: %1 (%2)</source>
         <translation>후보: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="547"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="840"/>
         <source>untitled</source>
         <translation>제목 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="558"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="851"/>
         <source>Archived-configuration reproduction status: %1</source>
         <translation>보관된 구성 재현 상태: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="612"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="905"/>
         <source>%1: only in the current project</source>
         <translation>%1: 현재 프로젝트에만 존재</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="615"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="908"/>
         <source>%1: only in the recorded project</source>
         <translation>%1: 기록된 프로젝트에만 존재</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="617"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="910"/>
         <source>%1: %2 of %3 values changed, %4 missing, %5 extra</source>
         <translation>%1: %3개 값 중 %2개 변경됨, %4개 누락, %5개 추가</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="633"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="926"/>
         <source>…and %1 more datasets are affected.</source>
         <translation>…그 외 %1개 데이터셋이 영향을 받았습니다.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="395"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="688"/>
         <source>Tags</source>
         <translation>태그</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="325"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="409"/>
         <source>Size:</source>
         <translation>크기:</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="339"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="423"/>
         <source>Stream data:</source>
         <translation>스트림 데이터:</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="466"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="759"/>
         <source>Add</source>
         <translation>추가</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="484"/>
+        <location filename="../../qml/DatabaseExplorer/SessionDetail.qml" line="777"/>
         <source>Project Comparison</source>
         <translation>프로젝트 비교</translation>
+    </message>
+</context>
+<context>
+    <name>SessionExplorer</name>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="30"/>
+        <source>Session Explorer</source>
+        <translation>세션 탐색기</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="32"/>
+        <source>Session %1 and Session %2</source>
+        <translation>세션 %1 및 세션 %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="33"/>
+        <source>Session %1</source>
+        <translation>세션 %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="216"/>
+        <source>Whole Run</source>
+        <translation>전체 실행</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="225"/>
+        <source>Cursors</source>
+        <translation>커서</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="232"/>
+        <source>Zoom to Cursors</source>
+        <translation>커서로 확대/축소</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="245"/>
+        <source>Compare With…</source>
+        <translation>비교…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="251"/>
+        <source>Difference</source>
+        <translation>차이</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="274"/>
+        <source>Started %1</source>
+        <translation>시작: %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="294"/>
+        <source>Other session shifted by %1 s. Drag here to move it.</source>
+        <translation>다른 세션이 %1초만큼 이동됨. 여기로 드래그하여 이동하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="328"/>
+        <source>Time from start (s)</source>
+        <translation>시작부터의 시간(초)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="479"/>
+        <source>Choose a dataset in the list to draw it.</source>
+        <translation>목록에서 데이터셋을 선택하여 그립니다.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="535"/>
+        <source>Between cursors: %1 s</source>
+        <translation>커서 사이: %1초</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="536"/>
+        <source>Click the plot to place a cursor</source>
+        <translation>플롯을 클릭하여 커서 배치</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="539"/>
+        <source>At A</source>
+        <translation>A에서</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="540"/>
+        <source>At B</source>
+        <translation>B에서</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="541"/>
+        <source>B - A</source>
+        <translation>B - A</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="542"/>
+        <source>Minimum</source>
+        <translation>최소값</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="543"/>
+        <source>Maximum</source>
+        <translation>최대값</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="544"/>
+        <source>Mean</source>
+        <translation>평균</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="545"/>
+        <source>Samples</source>
+        <translation>샘플</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="546"/>
+        <source>Mean - other</source>
+        <translation>평균 - 다른 것</translation>
+    </message>
+</context>
+<context>
+    <name>SessionExplorerTraces</name>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="49"/>
+        <source>%1 of %2 shown (16 at most)</source>
+        <translation>%1/%2 표시됨(최대 16개)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="74"/>
+        <source>Ungrouped</source>
+        <translation>그룹화되지 않음</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="118"/>
+        <source>Own axis</source>
+        <translation>자체 축</translation>
     </message>
 </context>
 <context>
@@ -26730,128 +27116,128 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Sessions::DatabaseManager</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="653"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="664"/>
         <source>Open Session File</source>
         <translation>세션 파일 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="655"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="666"/>
         <source>Session files (*.db)</source>
         <translation>세션 파일 (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1307"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1319"/>
         <source>Cannot open session file</source>
         <translation>세션 파일을 열 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="894"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="905"/>
         <source>Delete session from %1?</source>
         <translation>%1의 세션을 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="897"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
         <source>Delete Session</source>
         <translation>세션 삭제</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1167"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1179"/>
         <source>No project data</source>
         <translation>프로젝트 데이터 없음</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="895"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="906"/>
         <source>All readings and raw data for this session are permanently removed.</source>
         <translation>이 세션의 모든 측정값과 원시 데이터가 영구적으로 제거됩니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="717"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="726"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="728"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="737"/>
         <source>Lock Session File</source>
         <translation>세션 파일 잠금</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="718"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="729"/>
         <source>Choose a password to lock the session file:</source>
         <translation>세션 파일을 잠글 비밀번호를 선택하세요:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="727"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
         <source>Confirm the password:</source>
         <translation>비밀번호 확인:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="735"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="746"/>
         <source>Passwords do not match</source>
         <translation>비밀번호 불일치</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="736"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="747"/>
         <source>The two passwords you entered do not match. The session file was not locked.</source>
         <translation>입력한 두 비밀번호가 일치하지 않습니다. 세션 파일이 잠기지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="772"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="783"/>
         <source>Unlock Session File</source>
         <translation>세션 파일 잠금 해제</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="773"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="784"/>
         <source>Enter the session file password:</source>
         <translation>세션 파일 비밀번호를 입력하세요:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="783"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="794"/>
         <source>Incorrect password</source>
         <translation>잘못된 비밀번호</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="784"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="795"/>
         <source>The password you entered does not match the one stored in the session file.</source>
         <translation>입력한 비밀번호가 세션 파일에 저장된 비밀번호와 일치하지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="884"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="895"/>
         <source>Session file locked</source>
         <translation>세션 파일 잠김</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="885"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="896"/>
         <source>Unlock the session file before deleting recorded sessions.</source>
         <translation>기록된 세션을 삭제하기 전에 세션 파일의 잠금을 해제하세요.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1168"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1180"/>
         <source>This session file does not contain an embedded project.</source>
         <translation>이 세션 파일에는 내장된 프로젝트가 포함되어 있지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1177"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1189"/>
         <source>Invalid project data</source>
         <translation>잘못된 프로젝트 데이터</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1178"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1190"/>
         <source>The embedded project JSON is malformed and cannot be restored.</source>
         <translation>내장된 프로젝트 JSON이 손상되어 복원할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1188"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
         <source>Restore Project</source>
         <translation>프로젝트 복원</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1188"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
         <source>Serial Studio projects (*.ssproj *.json)</source>
         <translation>Serial Studio 프로젝트 (*.ssproj *.json)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1196"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
         <source>Cannot write file</source>
         <translation>파일을 쓸 수 없음</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1196"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
         <source>Check file permissions and try again.</source>
         <translation>파일 권한을 확인하고 다시 시도하십시오.</translation>
     </message>
@@ -26870,278 +27256,411 @@ Add absolute addresses above to poll the controller.</source>
     </message>
     <message>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="212"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="278"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="395"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="466"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="491"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="519"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="559"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="853"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="936"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="280"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="397"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="468"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="493"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="521"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="561"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="855"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="938"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <source>Database not open</source>
         <translation>데이터베이스가 열려 있지 않음</translation>
     </message>
     <message>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="105"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="145"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="204"/>
         <source>This session is being recorded</source>
         <translation>이 세션이 기록 중입니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="315"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="338"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="317"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="340"/>
         <source>Database not open or empty label</source>
         <translation>데이터베이스가 열려 있지 않거나 레이블이 비어 있음</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="440"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="442"/>
         <source>Invalid label</source>
         <translation>잘못된 레이블</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="707"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="806"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="709"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="808"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <source>Cancelled</source>
         <translation>취소됨</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="948"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="950"/>
         <source>Could not load session data</source>
         <translation>세션 데이터를 불러올 수 없음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="100"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="140"/>
+        <source>Mark not found</source>
+        <translation>마크를 찾을 수 없음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="110"/>
+        <source>The mark name or note is not valid</source>
+        <translation>마크 이름 또는 메모가 유효하지 않음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="207"/>
+        <source>Unknown value rule</source>
+        <translation>알 수 없는 값 규칙</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="214"/>
+        <source>This session has no such dataset</source>
+        <translation>이 세션에 해당 데이터셋이 없음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="219"/>
+        <source>The session data could not be read</source>
+        <translation>세션 데이터를 읽을 수 없음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="243"/>
+        <source>The session data is damaged</source>
+        <translation>세션 데이터가 손상됨</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="247"/>
+        <source>%1 marks would be created; the limit is %2 per request</source>
+        <translation>%1개의 마크가 생성되며, 요청당 한도는 %2개입니다</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="253"/>
+        <source>A session holds at most %1 marks</source>
+        <translation>세션은 최대 %1개의 마크를 보유할 수 있습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="256"/>
+        <source>The marks could not be stored</source>
+        <translation>마크를 저장할 수 없습니다</translation>
+    </message>
+</context>
+<context>
+    <name>Sessions::Export</name>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="68"/>
+        <source>Mark %1</source>
+        <translation>마크 %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="94"/>
+        <source>Wait a moment and try again.</source>
+        <translation>잠시 기다린 후 다시 시도하세요.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="96"/>
+        <source>No session is being recorded.</source>
+        <translation>기록 중인 세션이 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="99"/>
+        <source>This session already holds the maximum number of marks.</source>
+        <translation>이 세션은 이미 최대 개수의 마크를 포함하고 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="102"/>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="113"/>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="115"/>
+        <source>Historian</source>
+        <translation>히스토리안</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="102"/>
+        <source>Mark not placed</source>
+        <translation>마크가 배치되지 않음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="113"/>
+        <source>Marked at %1</source>
+        <translation>%1에 마크됨</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/ExportMarks.cpp" line="115"/>
+        <source>Mark not stored</source>
+        <translation>마크가 저장되지 않음</translation>
     </message>
 </context>
 <context>
     <name>Sessions::HtmlReport</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="214"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="215"/>
         <source>No session data or output path was provided.</source>
         <translation>세션 데이터 또는 출력 경로가 제공되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="226"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="227"/>
         <source>Assembling report…</source>
         <translation>보고서 생성 중…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="230"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="231"/>
         <source>Could not load the report template resources.</source>
         <translation>보고서 템플릿 리소스를 로드할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="234"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="235"/>
         <source>Writing output…</source>
         <translation>출력 작성 중…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="253"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="254"/>
         <source>Could not write the report file. Verify that the destination folder is writable.</source>
         <translation>보고서 파일을 작성할 수 없습니다. 대상 폴더에 쓰기 권한이 있는지 확인하십시오.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="302"/>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="349"/>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="711"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="303"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="350"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="782"/>
         <source>Session Report</source>
         <translation>세션 보고서</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="352"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="353"/>
         <source>Untitled project</source>
         <translation>제목 없는 프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="359"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="360"/>
         <source>Prepared by</source>
         <translation>작성자</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="362"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="363"/>
         <source>Generated on %1</source>
         <translation>%1에 생성됨</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="384"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="385"/>
         <source>Test ID</source>
         <translation>테스트 ID</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="386"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="387"/>
         <source>Duration</source>
         <translation>지속 시간</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="388"/>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="500"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="389"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="571"/>
         <source>Samples</source>
         <translation>샘플</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="390"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="391"/>
         <source>Parameters</source>
         <translation>매개변수</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="392"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="393"/>
         <source>Started</source>
         <translation>시작됨</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="394"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="395"/>
         <source>Ended</source>
         <translation>종료됨</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="427"/>
+        <source>%1 frames dropped by a full link queue</source>
+        <translation>전체 링크 큐로 인해 %1개 프레임이 손실됨</translation>
+    </message>
+    <message>
         <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="430"/>
+        <source>%1 stream blocks lost before publication</source>
+        <translation>발행 전에 %1개 스트림 블록이 손실됨</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="433"/>
+        <source>%1 blocks discarded by a full recorder queue</source>
+        <translation>%1개 블록이 레코더 큐 가득 참으로 인해 폐기됨</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="436"/>
+        <source>%1 raw byte chunks discarded</source>
+        <translation>%1개 원본 바이트 청크 폐기됨</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="439"/>
+        <source>%1 variable snapshots discarded</source>
+        <translation>%1개 변수 스냅샷 폐기됨</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="490"/>
         <source>Project</source>
         <translation>프로젝트</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="432"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="492"/>
         <source>Test identifier</source>
         <translation>테스트 식별자</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="433"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="493"/>
         <source>Start time</source>
         <translation>시작 시간</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="434"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="494"/>
         <source>End time</source>
         <translation>종료 시간</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="435"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="495"/>
         <source>Total duration</source>
         <translation>총 지속 시간</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="436"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="496"/>
         <source>Samples acquired</source>
         <translation>획득한 샘플</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="437"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="497"/>
         <source>Parameters logged</source>
         <translation>기록된 매개변수</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="453"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="505"/>
+        <source>Data lost while recording</source>
+        <translation>기록 중 데이터 손실</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="520"/>
         <source>Classification</source>
         <translation>분류</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="460"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="527"/>
         <source>Notes</source>
         <translation>비고</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="468"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="535"/>
         <source>Test Information</source>
         <translation>테스트 정보</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="489"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="539"/>
+        <source>Marks</source>
+        <translation>마크</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="560"/>
         <source>Parameter</source>
         <translation>매개변수</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="492"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="563"/>
         <source>Units</source>
         <translation>단위</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="501"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="572"/>
         <source>Minimum</source>
         <translation>최소값</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="502"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="573"/>
         <source>Maximum</source>
         <translation>최대값</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="503"/>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="661"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="574"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="732"/>
         <source>Mean</source>
         <translation>평균</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="504"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="575"/>
         <source>Std. Deviation</source>
         <translation>표준 편차</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="549"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="620"/>
         <source>Measurement Summary</source>
         <translation>측정 요약</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="550"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="621"/>
         <source>click a column to sort</source>
         <translation>열을 클릭하여 정렬</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="575"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="646"/>
         <source>%1 samples over %2 seconds</source>
         <translation>%2초 동안 %1개 샘플</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="593"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="664"/>
         <source>Combined Parameter View</source>
         <translation>통합 파라미터 보기</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="594"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="665"/>
         <source>click legend items to toggle signals</source>
         <translation>범례 항목을 클릭하여 신호 전환</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="602"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="673"/>
         <source>Parameter Trends</source>
         <translation>파라미터 추세</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="659"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="730"/>
         <source>Min</source>
         <translation>최소값</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="660"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="731"/>
         <source>Max</source>
         <translation>최대값</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="727"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="798"/>
         <source>Page %1 of %2</source>
         <translation>%2 중 %1 페이지</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="839"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="910"/>
         <source>Loading rendering engine…</source>
         <translation>렌더링 엔진 로드 중…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="846"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="917"/>
         <source>Could not write a temporary file for the rendering engine.</source>
         <translation>렌더링 엔진용 임시 파일을 작성할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="867"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="938"/>
         <source>The rendering engine could not load the report page.</source>
         <translation>렌더링 엔진이 보고서 페이지를 로드할 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="871"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="942"/>
         <source>Rendering charts…</source>
         <translation>차트 렌더링 중…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="919"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="990"/>
         <source>Generating PDF…</source>
         <translation>PDF 생성 중…</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="937"/>
+        <location filename="../../../core/Storage/Sessions/HtmlReport.cpp" line="1008"/>
         <source>Could not write the PDF file. Close it in any other application and verify that the destination folder is writable.</source>
         <translation>PDF 파일을 작성할 수 없습니다. 다른 응용 프로그램에서 파일을 닫고 대상 폴더에 쓰기 권한이 있는지 확인하십시오.</translation>
     </message>
@@ -27149,63 +27668,63 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Sessions::Player</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="318"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="319"/>
         <source>Open Session File</source>
         <translation>세션 파일 열기</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="320"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
         <source>Session files (*.db)</source>
         <translation>세션 파일 (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="409"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="410"/>
         <source>Device Connection Active</source>
         <translation>장치 연결 활성화됨</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="410"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="411"/>
         <source>To use this feature, you must disconnect from the device. Do you want to proceed?</source>
         <translation>이 기능을 사용하려면 장치 연결을 해제해야 합니다. 계속하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="452"/>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="479"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="453"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="480"/>
         <source>Cannot open session file</source>
         <translation>세션 파일을 열 수 없음</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="453"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="454"/>
         <source>Unknown error</source>
         <translation>알 수 없는 오류</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="472"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="473"/>
         <source>No project data</source>
         <translation>프로젝트 데이터 없음</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="473"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="474"/>
         <source>This session does not contain an embedded project file — the dashboard falls back to a quick-plot layout.</source>
         <translation>이 세션에는 내장된 프로젝트 파일이 없습니다 — 대시보드가 빠른 플롯 레이아웃으로 대체됩니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="480"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="481"/>
         <source>Check file permissions and try again.</source>
         <translation>파일 권한을 확인하고 다시 시도하십시오.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="630"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="643"/>
         <source>Sessions</source>
         <translation>세션</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="632"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="645"/>
         <source>Recording uses an older copy of the project</source>
         <translation>녹화에서 사용된 프로젝트가 이전 버전입니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="633"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="646"/>
         <source>This dashboard comes from the recording, and the project file has changed since it was recorded. Close the recording to return to the current project.</source>
         <translation>이 대시보드는 녹화에서 가져온 것이며, 프로젝트 파일은 녹화된 이후 변경되었습니다. 현재 프로젝트로 돌아가려면 녹화를 닫으십시오.</translation>
     </message>
@@ -28751,12 +29270,12 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SqlitePlayer</name>
     <message>
-        <location filename="../../qml/Dialogs/SqlitePlayer.qml" line="19"/>
+        <location filename="../../qml/Dialogs/SqlitePlayer.qml" line="20"/>
         <source>Session Player</source>
         <translation>세션 플레이어</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/SqlitePlayer.qml" line="21"/>
+        <location filename="../../qml/Dialogs/SqlitePlayer.qml" line="22"/>
         <source>Loading session…</source>
         <translation>세션 로드 중…</translation>
     </message>
@@ -29233,42 +29752,42 @@ Add absolute addresses above to poll the controller.</source>
         <translation>콘솔 설정</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="670"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="673"/>
         <source>Find in console</source>
         <translation>콘솔에서 찾기</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="707"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="710"/>
         <source>%1 of %2</source>
         <translation>%2 중 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="708"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="711"/>
         <source>No results</source>
         <translation>결과 없음</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="722"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="725"/>
         <source>Match case</source>
         <translation>대소문자 구분</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="736"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="739"/>
         <source>Previous match</source>
         <translation>이전 일치 항목</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="746"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="749"/>
         <source>Next match</source>
         <translation>다음 일치 항목</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="755"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="758"/>
         <source>Close search</source>
         <translation>검색 닫기</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="823"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="826"/>
         <source>Send a file to the connected device</source>
         <translation>연결된 장치로 파일 전송</translation>
     </message>
@@ -29369,7 +29888,7 @@ Add absolute addresses above to poll the controller.</source>
     </message>
     <message>
         <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="442"/>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="998"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1001"/>
         <source>Hex</source>
         <translation>16진수</translation>
     </message>
@@ -29379,57 +29898,57 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Hex 디스플레이 모드</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="541"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="544"/>
         <source>Scrollback Lines</source>
         <translation>스크롤백 라인 수</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="572"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="575"/>
         <source>Cyclic Send Interval (ms)</source>
         <translation>순환 전송 간격(ms)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="863"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="866"/>
         <source>Command library (history, pins and actions)</source>
         <translation>명령 라이브러리(기록, 핀 및 작업)</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="889"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="892"/>
         <source>Send Data to Device</source>
         <translation>장치로 데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1059"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1062"/>
         <source>Stop cyclic send</source>
         <translation>순환 전송 중지</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1060"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1063"/>
         <source>Repeat the current command every %1 ms</source>
         <translation>현재 명령을 매 %1ms마다 반복합니다</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1079"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="1082"/>
         <source>Send data to the device</source>
         <translation>장치로 데이터 전송</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="492"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="495"/>
         <source>Show Timestamp</source>
         <translation>타임스탬프 표시</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="500"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="503"/>
         <source>Echo</source>
         <translation>에코</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="517"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="520"/>
         <source>Emulate VT-100</source>
         <translation>VT-100 에뮬레이션</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="530"/>
+        <location filename="../../qml/Widgets/Dashboard/Terminal.qml" line="533"/>
         <source>ANSI Colors</source>
         <translation>ANSI 색상</translation>
     </message>
@@ -30001,27 +30520,27 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UI::AlarmMonitor</name>
     <message>
-        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="343"/>
+        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="528"/>
         <source>Alarm</source>
         <translation>알람</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="529"/>
         <source>critical</source>
         <translation>심각</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="344"/>
+        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="529"/>
         <source>warning</source>
         <translation>경고</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="348"/>
+        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="533"/>
         <source>Value %1%2 entered the %3 band (%4–%5).</source>
         <translation>값 %1%2이(가) %3 구간(%4–%5)에 진입했습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="354"/>
+        <location filename="../../../core/Ui/UI/AlarmMonitor.cpp" line="539"/>
         <source>Alarms</source>
         <translation>알람</translation>
     </message>
@@ -30029,80 +30548,97 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>UI::Alarms::AlarmAnnunciator</name>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="426"/>
+        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="427"/>
         <source>System default</source>
         <translation>시스템 기본값</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="501"/>
+        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="502"/>
         <source>Path climbs out of the project folder</source>
         <translation>경로가 프로젝트 폴더 밖으로 벗어남</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="569"/>
+        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="570"/>
         <source>Unknown sound slot '%1'</source>
         <translation>알 수 없는 사운드 슬롯 '%1'</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="827"/>
+        <location filename="../../../core/Ui/UI/Alarms/AlarmAnnunciator.cpp" line="828"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorSources.cpp" line="113"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorSources.cpp" line="115"/>
         <source>Alarms</source>
         <translation>알람</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorSources.cpp" line="71"/>
+        <source>Source %1</source>
+        <translation>소스 %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorSources.cpp" line="113"/>
+        <source>No data</source>
+        <translation>데이터 없음</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorSources.cpp" line="117"/>
+        <source>No data received within the source's No-Data Alarm limit.</source>
+        <translation>소스의 데이터 없음 알람 한계 내에서 데이터를 수신하지 못했습니다.</translation>
     </message>
 </context>
 <context>
     <name>UI::Alarms::AnnunciatorChecker</name>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="72"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="77"/>
         <source>Alarm sound file unavailable: %1</source>
         <translation>알람 사운드 파일 사용 불가: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="74"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="79"/>
         <source>Pick a valid PCM WAV file, or clear the override to use the bundled sound.</source>
         <translation>유효한 PCM WAV 파일을 선택하거나 재정의를 지워 번들 사운드를 사용하십시오.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="82"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="87"/>
         <source>Aural alerts are off, but this project defines alarms</source>
         <translation>음성 알림이 꺼져 있지만 이 프로젝트에서 알람을 정의합니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="83"/>
-        <source>The project configures alarm bands or alarm sounds, and none of them will be heard while the master enable is off.</source>
-        <translation>프로젝트에서 알람 대역 또는 알람 소리를 구성했으며, 마스터 활성화가 꺼져 있으면 들을 수 없습니다.</translation>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="88"/>
+        <source>The project configures alarm bands, a no-data alarm or alarm sounds, and none of them will be heard while the master enable is off.</source>
+        <translation>프로젝트가 알람 대역, 데이터 없음 알람 또는 알람 음향을 구성했지만 마스터 활성화가 꺼져 있는 동안에는 들을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="85"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="90"/>
         <source>Enable alarm sounds in Preferences &gt; Sounds, or remove the project's alarm configuration.</source>
         <translation>환경설정 &gt; 소리에서 알람 소리를 활성화하거나 프로젝트의 알람 구성을 제거하세요.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="103"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="108"/>
         <source>No audio output device is available</source>
         <translation>사용 가능한 오디오 출력 장치가 없습니다</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="104"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="109"/>
         <source>Alarm sounds cannot play until an output device is present.</source>
         <translation>출력 장치가 있어야 알람 사운드를 재생할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="105"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="110"/>
         <source>Connect an audio output, or disable sounds in Preferences &gt; Sounds.</source>
         <translation>오디오 출력을 연결하거나 환경설정 &gt; 사운드에서 소리를 비활성화하십시오.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="111"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="116"/>
         <source>Alarm sound device '%1' not found</source>
         <translation>알람 사운드 장치 '%1'을(를) 찾을 수 없음</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="112"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="117"/>
         <source>Alarm sounds are playing on the system default output instead.</source>
         <translation>알람 사운드가 시스템 기본 출력으로 재생됩니다.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="113"/>
+        <location filename="../../../core/Ui/UI/Alarms/AnnunciatorChecker.cpp" line="118"/>
         <source>Reconnect the device, or pick another one in Preferences &gt; Sounds.</source>
         <translation>장치를 다시 연결하거나 환경설정 &gt; 사운드에서 다른 장치를 선택하십시오.</translation>
     </message>
@@ -31322,6 +31858,44 @@ I understand that when it ends, I'll need to buy a license or build the GPLv3 ve
         <location filename="../../../core/Ui/UI/Widgets/Plot3D.cpp" line="1214"/>
         <source>Grid Interval: %1 unit(s)</source>
         <translation>그리드 간격: %1 단위</translation>
+    </message>
+</context>
+<context>
+    <name>Widgets::SessionExplorer</name>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="50"/>
+        <source>This session was recorded in an older format. Open it with Replay instead.</source>
+        <translation>이 세션은 이전 형식으로 기록되었습니다. 대신 재생으로 열어주세요.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="53"/>
+        <source>This session holds no numeric data.</source>
+        <translation>이 세션에는 숫자 데이터가 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="55"/>
+        <source>The data of this session could not be read.</source>
+        <translation>이 세션의 데이터를 읽을 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="58"/>
+        <source>The session file could not be opened.</source>
+        <translation>세션 파일을 열 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="329"/>
+        <source>The other session cannot be compared. %1</source>
+        <translation>다른 세션을 비교할 수 없습니다. %1</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="804"/>
+        <source>%1 (difference)</source>
+        <translation>%1 (차이)</translation>
+    </message>
+    <message>
+        <location filename="../../../core/Ui/UI/Widgets/SessionExplorer.cpp" line="821"/>
+        <source>%1 (second)</source>
+        <translation>%1 (초)</translation>
     </message>
 </context>
 <context>
