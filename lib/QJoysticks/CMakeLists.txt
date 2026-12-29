@@ -73,6 +73,12 @@ if(QJOYSTICKS_SDL AND NOT TARGET SDL3::SDL3)
         set(SDL_DIALOG OFF CACHE BOOL "" FORCE)
         set(SDL_TRAY OFF CACHE BOOL "" FORCE)
 
+        # SDL's optional libusb controller drivers load a libusb shared library at
+        # run time, and SDL stops the configure when a host that prefers static
+        # libraries offers it only libusb-1.0.a. The native HID backends stay on,
+        # and the build no longer depends on which libusb the machine has.
+        set(SDL_HIDAPI_LIBUSB OFF CACHE BOOL "" FORCE)
+
         # SDL refuses to configure on Linux without X11 or Wayland headers unless
         # told that no window will ever be created, which is the case here.
         set(SDL_UNIX_CONSOLE_BUILD ON CACHE BOOL "" FORCE)
@@ -85,6 +91,18 @@ if(QJOYSTICKS_SDL AND NOT TARGET SDL3::SDL3)
             GIT_TAG ${QJOYSTICKS_SDL_TAG}
             GIT_SHALLOW TRUE)
         FetchContent_MakeAvailable(SDL3)
+
+        # SDL bundles its own hidapi and renames its functions to PLATFORM_hid_*,
+        # except the four macOS-only hid_darwin_* ones. A host application that
+        # also links hidapi then fails to link with duplicate symbols, so SDL's
+        # copies are renamed the same way.
+        if(APPLE AND TARGET SDL3-static)
+            target_compile_definitions(SDL3-static PRIVATE
+                hid_darwin_get_location_id=PLATFORM_hid_darwin_get_location_id
+                hid_darwin_set_open_exclusive=PLATFORM_hid_darwin_set_open_exclusive
+                hid_darwin_get_open_exclusive=PLATFORM_hid_darwin_get_open_exclusive
+                hid_darwin_is_device_open_exclusive=PLATFORM_hid_darwin_is_device_open_exclusive)
+        endif()
     else()
         find_package(SDL3 CONFIG REQUIRED)
     endif()

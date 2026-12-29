@@ -22,6 +22,8 @@
 #pragma once
 
 #include <QJsonObject>
+#include <QLatin1StringView>
+#include <QStringView>
 #include <QtGlobal>
 
 namespace DataModel {
@@ -42,6 +44,17 @@ enum class JoystickInput : quint8 {
   Axis   = 1,
   Button = 2,
   Hat    = 3,
+};
+
+/**
+ * @brief What a binding's input number means (spec 0148). Device is the number the device's
+ *        driver gives, good for that device on that operating system and the default, so an
+ *        older binding keeps its meaning. Standard is a gamepad input by what it is (left
+ *        stick X, D-pad up), the same everywhere. A number is never read under the other.
+ */
+enum class JoystickLayout : quint8 {
+  Device   = 0,
+  Standard = 1,
 };
 
 /**
@@ -96,11 +109,20 @@ inline constexpr int kMaxJoystickInputIndex = 255;
 inline constexpr double kMaxJoystickSpeed   = 1.0e9;
 
 /**
+ * @brief How many axes and buttons the Standard layout has, and the first of its two trigger
+ *        axes (4 and 5).
+ */
+inline constexpr int kJoystickStandardAxes         = 6;
+inline constexpr int kJoystickStandardButtons      = 26;
+inline constexpr int kJoystickStandardFirstTrigger = 4;
+
+/**
  * @brief One joystick input bound to one output control (spec 0140 R3). It lives on the control,
  *        so it follows the control through save, undo, duplicate and delete.
  */
 struct JoystickBinding {
   JoystickInput input            = JoystickInput::None;         ///< None means unbound
+  JoystickLayout layout          = JoystickLayout::Device;      ///< What `index` counts
   JoystickAxisMode mode          = JoystickAxisMode::Position;  ///< Axis: position or rate
   JoystickAxisRest rest          = JoystickAxisRest::Centre;    ///< Axis: where it sits untouched
   JoystickHatDirection direction = JoystickHatDirection::Up;    ///< Hat: the direction that presses
@@ -133,6 +155,25 @@ struct JoystickBinding {
  *        model call it: read() for a project file and the API patch handler.
  */
 void normalize(JoystickBinding& b);
+
+/**
+ * @brief The project-file name of input @p index of the Standard layout ("leftx", "dpup"), or
+ *        an empty view when the layout has no such axis or button. A hat has no name: the
+ *        D-pad of a Standard device is four buttons.
+ */
+[[nodiscard]] QLatin1StringView joystickStandardName(JoystickInput input, int index);
+
+/**
+ * @brief The Standard-layout number @p name stands for, or -1 for a name this version does
+ *        not know, which a caller treats as unbound.
+ */
+[[nodiscard]] int joystickStandardIndex(JoystickInput input, QStringView name);
+
+/**
+ * @brief True when the binding is a trigger of the Standard layout, which always rests at one
+ *        end.
+ */
+[[nodiscard]] bool joystickStandardTrigger(const JoystickBinding& b);
 
 /**
  * @brief True when the binding can drive a control of @p type: an axis drives a slider or knob,

@@ -1408,6 +1408,7 @@ void EditorCommit::applyOutputWidgetField(QStandardItem* item, DataModel::Output
       widget.txEncoding = value.toInt();
       break;
     case kOutputWidget_JoystickSlot:
+    case kOutputWidget_JoystickLayout:
     case kOutputWidget_JoystickInput:
     case kOutputWidget_JoystickIndex:
     case kOutputWidget_JoystickMode:

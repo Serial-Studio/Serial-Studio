@@ -312,6 +312,105 @@ int QJoysticks::indexOfGuid(const QString& guid) const
 }
 
 //--------------------------------------------------------------------------------------------------
+// Gamepad layout
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Returns true when the joystick reports in the gamepad layout, false when it reports
+ *        the raw inputs of its driver or does not exist.
+ */
+bool QJoysticks::isGamepad(const int index) const
+{
+  const auto* device = getInputDevice(index);
+  return device && device->gamepad;
+}
+
+/**
+ * @brief Returns the USB vendor id of a joystick, or 0 when it is unknown or does not exist.
+ */
+int QJoysticks::getVendor(const int index) const
+{
+  const auto* device = getInputDevice(index);
+  return device ? device->vendor : 0;
+}
+
+/**
+ * @brief Returns the USB product id of a joystick, or 0 when it is unknown or does not exist.
+ */
+int QJoysticks::getProduct(const int index) const
+{
+  const auto* device = getInputDevice(index);
+  return device ? device->product : 0;
+}
+
+/**
+ * @brief Returns the kind of a gamepad as SDL names it ("xboxone", "ps5", "switchpro",
+ *        "standard"), or an empty string for a device that is not in the gamepad layout.
+ */
+QString QJoysticks::getType(const int index) const
+{
+  const auto* device = getInputDevice(index);
+  return device ? device->type : QString();
+}
+
+/**
+ * @brief Returns true when the joystick has the button. A gamepad always reports the full
+ *        gamepad button list, so this is how to tell which of them the pad really has.
+ */
+bool QJoysticks::hasButton(const int index, const int button) const
+{
+  const auto* device = getInputDevice(index);
+  if (!device || button < 0 || button >= device->buttons.count())
+    return false;
+
+  if (!device->gamepad || button >= device->buttonsPresent.count())
+    return !device->gamepad;
+
+  return device->buttonsPresent.at(button);
+}
+
+/**
+ * @brief Returns what is printed on a gamepad button ("A", "Cross"), or an empty string when
+ *        that is unknown, which it is for every button but the four face buttons.
+ */
+QString QJoysticks::getButtonLabel(const int index, const int button) const
+{
+  const auto* device = getInputDevice(index);
+  if (!device || button < 0 || button >= device->buttonLabels.count())
+    return QString();
+
+  return device->buttonLabels.at(button);
+}
+
+/**
+ * @brief Returns the name of an axis of the gamepad layout ("leftx", "righttrigger"), or an
+ *        empty string for another number or in a build without SDL.
+ */
+QString QJoysticks::gamepadAxisName(const int axis)
+{
+#ifdef QJOYSTICKS_SDL
+  return SDL_Joysticks::gamepadAxisName(axis);
+#else
+  Q_UNUSED(axis);
+  return QString();
+#endif
+}
+
+/**
+ * @brief Returns the name of a button of the gamepad layout ("a", "dpup", "leftshoulder"), or
+ *        an empty string for another number or in a build without SDL.
+ */
+QString QJoysticks::gamepadButtonName(const int button)
+{
+#ifdef QJOYSTICKS_SDL
+  return SDL_Joysticks::gamepadButtonName(button);
+#else
+  Q_UNUSED(button);
+  return QString();
+#endif
+}
+
+//--------------------------------------------------------------------------------------------------
 // Component access
 //--------------------------------------------------------------------------------------------------
 

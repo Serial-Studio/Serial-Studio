@@ -711,6 +711,18 @@ What breaks silently:
   open or arm, and polls only while armed or while the dialog is open.
 - **An emergency stop is only ever engaged.** No release, loss or disarm lets go of one, even
   when the binding carries `hold`.
+- **A binding's number is never read under the other layout (spec 0148).** A device the
+  library opens as a gamepad is `Standard`: six axes and SDL's gamepad buttons, D-pad included,
+  no hats, saved in the project by SDL's name (`control: "dpup"`). Anything else is `Device`:
+  raw numbers, saved as `index`. `Joysticks::syncLayouts` tells the router each slot's layout
+  and `JoystickRouter::drives` refuses a binding whose layout differs, so a raw number cannot
+  fire a gamepad button (the control may be an emergency stop). A code path that feeds the
+  router without calling `setSlotLayout` leaves every slot `Device` and Standard bindings dead.
+  The name table lives in `JoystickBinding.cpp` so GPL builds validate it; the list in
+  `tst_joystick_binding` and the one in QJoysticks' own test pin it to SDL from both sides.
+- **The device view rebuilds tiles only when the device changes.** `Cpp_Joysticks.device` is the
+  static description (`deviceChanged`); the 30 Hz `axes`/`buttons`/`hats` lists carry values
+  only. Putting a reading into `device` recreates every tile on every refresh.
 - **`lib/QJoysticks` is never edited in place.** It is the upstream tag; a fix goes upstream. It
   fetches SDL3 itself and builds it static, inside `BUILD_COMMERCIAL` only.
 

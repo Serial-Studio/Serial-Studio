@@ -21,6 +21,7 @@
 
 #include "Core/DataModel/JoystickBinding.h"
 
+#include <array>
 #include <cmath>
 #include <QString>
 
@@ -44,6 +45,53 @@ static constexpr QLatin1StringView kDirectionUp("up");
 static constexpr QLatin1StringView kDirectionRight("right");
 static constexpr QLatin1StringView kDirectionDown("down");
 static constexpr QLatin1StringView kDirectionLeft("left");
+static constexpr QLatin1StringView kLayoutDevice("device");
+static constexpr QLatin1StringView kLayoutStandard("standard");
+
+/**
+ * @brief The Standard layout's axes and buttons, in the joystick backend's order and under the
+ *        names its mapping strings use, so a project names the same input on every system.
+ *        "a", "b", "x" and "y" are the bottom, right, left and top face buttons whatever is
+ *        printed on them.
+ */
+static constexpr std::array<QLatin1StringView, DataModel::kJoystickStandardAxes> kStandardAxes{
+  QLatin1StringView("leftx"),
+  QLatin1StringView("lefty"),
+  QLatin1StringView("rightx"),
+  QLatin1StringView("righty"),
+  QLatin1StringView("lefttrigger"),
+  QLatin1StringView("righttrigger"),
+};
+
+static constexpr std::array<QLatin1StringView, DataModel::kJoystickStandardButtons>
+  kStandardButtons{
+    QLatin1StringView("a"),
+    QLatin1StringView("b"),
+    QLatin1StringView("x"),
+    QLatin1StringView("y"),
+    QLatin1StringView("back"),
+    QLatin1StringView("guide"),
+    QLatin1StringView("start"),
+    QLatin1StringView("leftstick"),
+    QLatin1StringView("rightstick"),
+    QLatin1StringView("leftshoulder"),
+    QLatin1StringView("rightshoulder"),
+    QLatin1StringView("dpup"),
+    QLatin1StringView("dpdown"),
+    QLatin1StringView("dpleft"),
+    QLatin1StringView("dpright"),
+    QLatin1StringView("misc1"),
+    QLatin1StringView("paddle1"),
+    QLatin1StringView("paddle2"),
+    QLatin1StringView("paddle3"),
+    QLatin1StringView("paddle4"),
+    QLatin1StringView("touchpad"),
+    QLatin1StringView("misc2"),
+    QLatin1StringView("misc3"),
+    QLatin1StringView("misc4"),
+    QLatin1StringView("misc5"),
+    QLatin1StringView("misc6"),
+};
 
 /**
  * @brief The project-file word for an input kind; empty for None, which is never written.
@@ -130,7 +178,59 @@ bool DataModel::joystickBound(const JoystickBinding& b)
 }
 
 /**
- * @brief Clamps every field; see the header for why both doors into the model call it.
+ * @brief The name of a Standard input; empty for a hat and for a number past the layout.
+ */
+QLatin1StringView DataModel::joystickStandardName(const JoystickInput input, const int index)
+{
+  SS_ASSERT_LOG(input <= JoystickInput::Hat);
+  SS_ASSERT_LOG(index >= 0);
+
+  if (input == JoystickInput::Axis && index >= 0 && index < kJoystickStandardAxes)
+    return kStandardAxes[static_cast<size_t>(index)];
+
+  if (input == JoystickInput::Button && index >= 0 && index < kJoystickStandardButtons)
+    return kStandardButtons[static_cast<size_t>(index)];
+
+  return QLatin1StringView();
+}
+
+/**
+ * @brief The number of a Standard input name, or -1. The search is over at most 26 names and
+ *        runs when a project is read, never while a stick moves.
+ */
+int DataModel::joystickStandardIndex(const JoystickInput input, const QStringView name)
+{
+  SS_ASSERT_LOG(input <= JoystickInput::Hat);
+  SS_ASSERT_LOG(kStandardAxes.size() == static_cast<size_t>(kJoystickStandardAxes));
+
+  if (name.isEmpty() || input == JoystickInput::None || input == JoystickInput::Hat)
+    return -1;
+
+  const int count = input == JoystickInput::Axis ? kJoystickStandardAxes : kJoystickStandardButtons;
+  for (int i = 0; i < count; ++i)
+    if (name == joystickStandardName(input, i))
+      return i;
+
+  return -1;
+}
+
+/**
+ * @brief True for the left and right trigger of the Standard layout.
+ */
+bool DataModel::joystickStandardTrigger(const JoystickBinding& b)
+{
+  SS_ASSERT_LOG(b.layout <= JoystickLayout::Standard);
+  SS_ASSERT_LOG(b.input <= JoystickInput::Hat);
+
+  return b.layout == JoystickLayout::Standard && b.input == JoystickInput::Axis
+      && b.index >= kJoystickStandardFirstTrigger;
+}
+
+/**
+ * @brief Clamps every field; see the header for why both doors into the model call it. A
+ *        Standard binding is held to the layout's own inputs: a hat there is no binding at all
+ *        (it is never turned into a Device one, which would hand its number another meaning),
+ *        and where an axis rests follows from which axis it is.
  */
 void DataModel::normalize(JoystickBinding& b)
 {
@@ -143,8 +243,20 @@ void DataModel::normalize(JoystickBinding& b)
   b.direction = static_cast<JoystickHatDirection>(
     qBound(0, static_cast<int>(b.direction), static_cast<int>(JoystickHatDirection::Left)));
 
-  b.slot     = qBound(0, b.slot, kMaxJoystickSlot);
-  b.index    = qBound(0, b.index, kMaxJoystickInputIndex);
+  b.layout = static_cast<JoystickLayout>(
+    qBound(0, static_cast<int>(b.layout), static_cast<int>(JoystickLayout::Standard)));
+  if (b.layout == JoystickLayout::Standard && b.input == JoystickInput::Hat)
+    b.input = JoystickInput::None;
+
+  const bool axis     = b.input == JoystickInput::Axis;
+  const int standard  = (axis ? kJoystickStandardAxes : kJoystickStandardButtons) - 1;
+  const int lastIndex = b.layout == JoystickLayout::Standard ? standard : kMaxJoystickInputIndex;
+
+  b.slot  = qBound(0, b.slot, kMaxJoystickSlot);
+  b.index = qBound(0, b.index, lastIndex);
+  if (b.layout == JoystickLayout::Standard && axis)
+    b.rest = joystickStandardTrigger(b) ? JoystickAxisRest::End : JoystickAxisRest::Centre;
+
   b.deadzone = qBound(0.0, finiteOr(b.deadzone, 0.1), kMaxJoystickDeadzone);
   b.speed    = qBound(0.0, finiteOr(b.speed, 10.0), kMaxJoystickSpeed);
 
@@ -165,9 +277,14 @@ QJsonObject DataModel::serialize(const JoystickBinding& b)
   if (!joystickBound(b))
     return obj;
 
+  const bool standard = b.layout == JoystickLayout::Standard;
   obj.insert(Keys::JoystickSlot, b.slot);
   obj.insert(Keys::JoystickInputKind, QString(inputToken(b.input)));
-  obj.insert(Keys::JoystickIndex, b.index);
+  obj.insert(Keys::JoystickLayout, QString(standard ? kLayoutStandard : kLayoutDevice));
+  if (standard)
+    obj.insert(Keys::JoystickControl, QString(joystickStandardName(b.input, b.index)));
+  else
+    obj.insert(Keys::JoystickIndex, b.index);
 
   if (b.input != JoystickInput::Axis) {
     if (b.input == JoystickInput::Hat)
@@ -194,6 +311,35 @@ QJsonObject DataModel::serialize(const JoystickBinding& b)
 }
 
 /**
+ * @brief Reads which input a binding names into @p b. No layout means Device: that is what a
+ *        binding written before layouts existed holds. Returns false for a layout or a Standard
+ *        name this version does not know, and for a name given without the Standard layout, so
+ *        a binding nobody can place reads back unbound, never bound to input 0.
+ */
+[[nodiscard]] static bool readInputNumber(DataModel::JoystickBinding& b, const QJsonObject& obj)
+{
+  SS_ASSERT_LOG(b.input != DataModel::JoystickInput::None);
+  SS_ASSERT_LOG(b.layout == DataModel::JoystickLayout::Device);
+
+  const auto value = obj.value(Keys::JoystickLayout);
+  if (!value.isUndefined() && !value.isString())
+    return false;
+
+  const auto layout = value.toString();
+  if (layout.isEmpty() || layout == kLayoutDevice) {
+    b.index = obj.value(Keys::JoystickIndex).toInt(0);
+    return !obj.contains(Keys::JoystickControl);
+  }
+
+  if (layout != kLayoutStandard)
+    return false;
+
+  b.layout = DataModel::JoystickLayout::Standard;
+  b.index  = DataModel::joystickStandardIndex(b.input, obj.value(Keys::JoystickControl).toString());
+  return b.index >= 0;
+}
+
+/**
  * @brief Reads a binding and normalizes it. An object that names no known input leaves a
  *        default, unbound binding behind, whatever else it carries.
  */
@@ -204,8 +350,12 @@ bool DataModel::read(JoystickBinding& b, const QJsonObject& obj)
   if (!joystickBound(b))
     return false;
 
+  if (!readInputNumber(b, obj)) {
+    b = JoystickBinding();
+    return false;
+  }
+
   b.slot      = obj.value(Keys::JoystickSlot).toInt(0);
-  b.index     = obj.value(Keys::JoystickIndex).toInt(0);
   b.hold      = obj.value(Keys::JoystickHold).toBool(false);
   b.invert    = obj.value(Keys::JoystickInvert).toBool(false);
   b.deadzone  = SerialStudio::toDouble(obj.value(Keys::JoystickDeadzone), 0.1);
@@ -218,8 +368,7 @@ bool DataModel::read(JoystickBinding& b, const QJsonObject& obj)
     b.rest = JoystickAxisRest::End;
 
   normalize(b);
-  SS_ASSERT_LOG(joystickBound(b));
-  return true;
+  return joystickBound(b);
 }
 
 /**

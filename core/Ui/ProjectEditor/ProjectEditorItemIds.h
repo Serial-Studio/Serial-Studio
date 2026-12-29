@@ -135,6 +135,7 @@ typedef enum {
   kOutputWidget_ShowTitle,
   kOutputWidget_SpringReturn,
   kOutputWidget_JoystickSlot,
+  kOutputWidget_JoystickLayout,
   kOutputWidget_JoystickInput,
   kOutputWidget_JoystickIndex,
   kOutputWidget_JoystickMode,

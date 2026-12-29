@@ -64,7 +64,17 @@ Each widget has:
   `stateConfirmMs`: the control sends a token as `transmit(value, token)`
   and waits for the device to echo it with a result code
 - `joystick`: the joystick input that drives the control, or `{}` when none.
-  `{slot, input, index, ...}` where `slot` 0 is Joystick 1. A slider or knob
+  `{slot, input, layout, ...}` where `slot` 0 is Joystick 1. `layout` says
+  what names the input: `"standard"` with `control`, a gamepad input by name
+  that works on any gamepad and operating system (axes `leftx`, `lefty`,
+  `rightx`, `righty`, `lefttrigger`, `righttrigger`; buttons `a`, `b`, `x`,
+  `y` (bottom, right, left, top), `back`, `guide`, `start`, `leftstick`,
+  `rightstick`, `leftshoulder`, `rightshoulder`, `dpup`, `dpdown`, `dpleft`,
+  `dpright`), or `"device"` with `index`, the number one joystick's driver
+  gives, good for that joystick on that computer only. Prefer `"standard"`
+  unless the user names a flight stick, wheel or other non-gamepad. A binding
+  does nothing when the joystick in its slot has the other layout. A
+  `"standard"` binding has no `rest` to set and takes no `"hat"`. A slider or knob
   takes `input: "axis"` with `mode` (`"position"` follows the stick across
   `minValue`..`maxValue`, `"rate"` moves the value at `speed` units per second
   and holds it), `rest` (`"centre"` for a stick, `"end"` for a trigger),

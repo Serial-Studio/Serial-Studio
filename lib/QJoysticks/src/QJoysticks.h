@@ -29,6 +29,12 @@ class QJoystickBackend;
  * reassigned when a joystick is attached or removed; use the instance ID or the GUID to follow
  * one device across those changes. The virtual joystick is always registered last.
  *
+ * A device SDL knows as a gamepad reports in the gamepad layout (isGamepad()): six axes in a
+ * fixed order and the buttons numbered by what they are, the same on every operating system,
+ * with the D-pad as four buttons and no POV. gamepadAxisName() and gamepadButtonName() give
+ * each number a name fit for a settings file. Any other device reports what its driver
+ * reports, and its numbers mean something for that device on that system only.
+ *
  * getInstance() keeps the 1.x behaviour: one shared object that remembers the blacklist in
  * QSettings. An object you construct yourself keeps the blacklist in memory unless
  * setBlacklistPersistent(true) is called.
@@ -95,6 +101,16 @@ public:
   [[nodiscard]] Q_INVOKABLE int getInstanceId(const int index) const;
   [[nodiscard]] Q_INVOKABLE int indexOfInstance(const int instanceID) const;
   [[nodiscard]] Q_INVOKABLE int indexOfGuid(const QString& guid) const;
+
+  [[nodiscard]] Q_INVOKABLE bool isGamepad(const int index) const;
+  [[nodiscard]] Q_INVOKABLE int getVendor(const int index) const;
+  [[nodiscard]] Q_INVOKABLE int getProduct(const int index) const;
+  [[nodiscard]] Q_INVOKABLE QString getType(const int index) const;
+  [[nodiscard]] Q_INVOKABLE bool hasButton(const int index, const int button) const;
+  [[nodiscard]] Q_INVOKABLE QString getButtonLabel(const int index, const int button) const;
+
+  [[nodiscard]] static QString gamepadAxisName(const int axis);
+  [[nodiscard]] static QString gamepadButtonName(const int button);
 
   [[nodiscard]] QJoystickBackend* backend() const;
   [[nodiscard]] SDL_Joysticks* sdlJoysticks() const;

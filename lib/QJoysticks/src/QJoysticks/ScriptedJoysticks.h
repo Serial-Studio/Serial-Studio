@@ -30,6 +30,7 @@ public:
 
   [[nodiscard]] int attach(
     const QString& name, const QString& guid, const int axes, const int buttons, const int povs);
+  [[nodiscard]] int attachGamepad(const QString& name, const QString& guid, const QString& type);
   [[nodiscard]] bool detach(const int instanceID);
   [[nodiscard]] bool setAxis(const int instanceID, const int axis, const qreal value);
   [[nodiscard]] bool setButton(const int instanceID, const int button, const bool pressed);

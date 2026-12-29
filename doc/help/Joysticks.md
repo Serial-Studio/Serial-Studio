@@ -26,7 +26,7 @@ The window has three parts.
 
 Both choices are remembered on this computer for that joystick. They survive a restart and a different USB port. Two joysticks of the same model are told apart by the order they were plugged in.
 
-**Live Input** shows the selected joystick's axes, buttons and hats as they move. Use it to find out which number a stick or button has.
+**Live Input** shows the selected joystick: its name, the type of device with its USB vendor and product ids, its joystick number and its **Layout**. Below that is one tile per button, lit while the button is pressed, and one per trigger, filling as you squeeze it. Each stick gets a round plot: the circle is the stick's full travel, the small ring in the middle is the default dead zone, and the dot is where the stick stands now. A stick that rests outside the ring needs a larger dead zone. Press a button to find out what it is called.
 
 **Controls** lists every slider, knob, button and toggle in the project, what drives it, and whether it would respond right now:
 
@@ -36,8 +36,22 @@ Both choices are remembered on this computer for that joystick. They survive a r
 | Active | Joystick Control is on and the joystick drives this control. |
 | No joystick in slot N | Nothing plugged in has that number, or the joystick is turned off. |
 | Not on the dashboard | The control is not showing. Connect, and make sure its Output Panel is on the dashboard. |
+| Needs a standard gamepad | The binding names a gamepad input, and the joystick with that number is not a standard gamepad. |
+| Made for another joystick | The binding holds one joystick's own input number, and the joystick with that number is a standard gamepad. Use **Learn** again. |
 
 **Learn** binds the control to the next stick you move or button you press. It turns Joystick Control off first, so teaching a button does not fire it; turn control back on when you are done. The button next to it removes the binding. A text field cannot be bound.
+
+## Standard gamepads and other joysticks
+
+Every joystick has one of two layouts, and Live Input shows which.
+
+A **Standard gamepad** is a controller Serial Studio recognizes: Xbox, PlayStation and Nintendo controllers and most pads shaped like them. Its sticks, triggers and buttons are known by name, and a binding saves the name. In the project file a control bound to the D-pad reads `"layout": "standard", "control": "dpup"`. The same project then drives the same physical button on Windows, macOS and Linux, and with a different gamepad in that joystick number. The D-pad is four buttons, and the four face buttons are named by position: **A (Bottom)**, **B (Right)**, **X (Left)** and **Y (Top)**, whatever is printed on them.
+
+Any other device is **This joystick only**: a flight stick, a throttle, a wheel, or a gamepad Serial Studio does not recognize. It has no standard layout, so its axes, buttons and hats are numbered the way its driver numbers them, and a binding saves the number. Those numbers belong to that joystick on that operating system. The project still opens anywhere, but on another computer, or with another joystick, expect to use **Learn** again.
+
+A binding only acts on a joystick of the layout it was made for. A number saved from a flight stick is never tried on a gamepad that happens to have a button with the same number, because the control might be an emergency stop. The control does nothing and its **Status** says why.
+
+If your gamepad shows up as **This joystick only**, the joystick library does not know its layout. It reads extra layouts from the `SDL_GAMECONTROLLERCONFIG` environment variable, in the SDL mapping format, when Serial Studio starts.
 
 ## Turning joystick control on
 
@@ -57,9 +71,10 @@ A slider or a knob takes an axis. Its options are on the control's page in the P
 | Option | What it does |
 |--------|--------------|
 | Joystick | Which joystick number drives the control, or **None**. |
-| Axis | The axis number, as Live Input shows it. |
+| Layout | **Standard Gamepad** or **This Joystick Only**. Learn sets it from the joystick you used. Changing it by hand starts the binding over at the first input. |
+| Axis | For a standard gamepad, the stick axis or trigger by name, from **Left Stick X** to **Right Trigger**. Otherwise the axis number, as Live Input shows it. |
 | Mode | **Position** or **Rate**, described below. |
-| Rests At | **Center (stick)** for a stick that springs back to the middle, **One End (trigger)** for a trigger that springs back to one end. |
+| Rests At | **Center (stick)** for a stick that springs back to the middle, **One End (trigger)** for a trigger that springs back to one end. Not shown for a standard gamepad, where a trigger is already known to be one. |
 | Invert | Reverses the direction. |
 | Dead Zone (%) | Travel around the rest position that is ignored, 0 to 50. The default is 10. |
 | Speed | Rate mode only: how fast the value moves at full stick, in units per second. |
@@ -77,8 +92,10 @@ A button or a toggle takes a joystick button, or one direction of a hat (the D-p
 | Option | What it does |
 |--------|--------------|
 | Joystick | Which joystick number drives the control, or **None**. |
-| Input | **Button**, or **Hat Up**, **Hat Right**, **Hat Down** or **Hat Left**. |
-| Number | The button or hat number, as Live Input shows it. |
+| Layout | **Standard Gamepad** or **This Joystick Only**, as for an axis. |
+| Button | Standard gamepad only: the button by name, the four D-pad directions included. |
+| Input | This joystick only: **Button**, or **Hat Up**, **Hat Right**, **Hat Down** or **Hat Left**. |
+| Number | This joystick only: the button or hat number, as Live Input shows it. |
 | Hold | On while the button is held, off when it is released. Offered for a toggle and a latching button. |
 
 What a press does depends on the control:
@@ -119,7 +136,9 @@ A joystick works the control exactly as your hand does:
 
 **The value creeps in Rate mode.** Raise **Dead Zone (%)**.
 
-**A trigger sits in the middle of the range.** Set **Rests At** to **One End (trigger)** on the control's page. Learn cannot always tell a gamepad trigger from a stick.
+**A trigger sits in the middle of the range.** This happens with a joystick that is not a standard gamepad, where Learn cannot always tell a trigger from a stick. Set **Rests At** to **One End (trigger)** on the control's page.
+
+**The status says "Needs a standard gamepad" or "Made for another joystick".** The joystick with that number is not the kind the binding was made for. Give the right joystick that number in the **Joysticks** list, or click **Learn** and bind the control again with the joystick you have.
 
 **The same gamepad is also the device I read data from.** A gamepad read through the [HID driver](Drivers-HID.md) is telemetry. This page is about using one to send commands. Both can be open at once.
 

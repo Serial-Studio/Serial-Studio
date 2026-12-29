@@ -63,6 +63,7 @@ private slots:
   void outputWidgetWithoutATitleIsRejected();
   void outputWidgetDefaultsOmitTheWriteLimitKeys();
   void outputWidgetJoystickBindingRoundTrips();
+  void outputWidgetStandardJoystickBindingRoundTrips();
   void outputWidgetUnboundOmitsTheJoystickKey();
   void outputWidgetDropsABindingItsTypeCannotUse();
   void outputWidgetStyleRoundTripsPerType();
@@ -475,6 +476,36 @@ void TstFrameSerialization::outputWidgetJoystickBindingRoundTrips()
   QCOMPARE(restored->joystick.invert, true);
   QCOMPARE(restored->joystick.deadzone, 0.2);
   QCOMPARE(restored->joystick.speed, 30.0);
+}
+
+/**
+ * @brief A Standard binding travels through the project file by input name, in a build with or
+ *        without joystick support (spec 0148 AC2).
+ */
+void TstFrameSerialization::outputWidgetStandardJoystickBindingRoundTrips()
+{
+  OutputWidget w;
+  w.type            = OutputWidgetType::Toggle;
+  w.title           = QStringLiteral("Lights");
+  w.joystick.input  = JoystickInput::Button;
+  w.joystick.layout = JoystickLayout::Standard;
+  w.joystick.slot   = 2;
+  w.joystick.index  = 9;
+  w.joystick.hold   = true;
+
+  const auto json    = toJson(w);
+  const auto binding = json.value(Keys::OutputJoystick).toObject();
+  QCOMPARE(binding.value(Keys::JoystickLayout).toString(), QStringLiteral("standard"));
+  QCOMPARE(binding.value(Keys::JoystickControl).toString(), QStringLiteral("leftshoulder"));
+  QVERIFY(!binding.contains(Keys::JoystickIndex));
+
+  const auto restored = fromJson<OutputWidget>(json);
+  QVERIFY(restored.has_value());
+  QCOMPARE(restored->joystick.layout, JoystickLayout::Standard);
+  QCOMPARE(restored->joystick.input, JoystickInput::Button);
+  QCOMPARE(restored->joystick.slot, 2);
+  QCOMPARE(restored->joystick.index, 9);
+  QCOMPARE(restored->joystick.hold, true);
 }
 
 /**

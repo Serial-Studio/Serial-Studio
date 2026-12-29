@@ -118,6 +118,36 @@ int ScriptedJoysticks::attach(
 }
 
 /**
+ * @brief Attaches a device in the gamepad layout and returns its instance id: the six gamepad
+ *        axes, every gamepad button present, no POV, and A, B, X and Y on the face buttons.
+ */
+int ScriptedJoysticks::attachGamepad(const QString& name, const QString& guid, const QString& type)
+{
+  const int instanceID = m_nextInstance++;
+
+  auto* device           = new QJoystickDevice;
+  device->instanceID     = instanceID;
+  device->name           = name;
+  device->guid           = guid;
+  device->type           = type;
+  device->gamepad        = true;
+  device->axes           = QList<double>(kQJoysticksGamepadAxes, 0.0);
+  device->buttons        = QList<bool>(kQJoysticksGamepadButtons, false);
+  device->buttonsPresent = QList<bool>(kQJoysticksGamepadButtons, true);
+  device->buttonLabels   = QStringList(kQJoysticksGamepadButtons, QString());
+  device->buttonLabels.replace(0, QStringLiteral("A"));
+  device->buttonLabels.replace(1, QStringLiteral("B"));
+  device->buttonLabels.replace(2, QStringLiteral("X"));
+  device->buttonLabels.replace(3, QStringLiteral("Y"));
+
+  m_joysticks.insert(instanceID, device);
+
+  Q_EMIT countChanged();
+  Q_EMIT joystickAdded(guid, name, instanceID);
+  return instanceID;
+}
+
+/**
  * @brief Detaches a joystick. Returns false when the instance id is not attached. The device
  *        object is deleted only after countChanged() has let listeners drop their pointer.
  */

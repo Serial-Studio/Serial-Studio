@@ -21,6 +21,7 @@
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
 #include "IO/ConnectionManager.h"
+#include "ProjectEditor/EditorForms/OutputJoystickRows.h"
 
 //--------------------------------------------------------------------------------------------------
 // Constants & helpers
@@ -33,6 +34,11 @@ static constexpr int kSlotChoices         = 4;
 static constexpr double kMaxTickSeconds   = 0.1;
 static constexpr double kLearnAxisTravel  = 0.5;
 static constexpr double kTriggerRestBelow = -0.5;
+
+static_assert(DataModel::kJoystickStandardAxes == kQJoysticksGamepadAxes,
+              "the Standard layout and the joystick library disagree on the gamepad axes");
+static_assert(DataModel::kJoystickStandardButtons == kQJoysticksGamepadButtons,
+              "the Standard layout and the joystick library disagree on the gamepad buttons");
 
 /**
  * @brief One key per axis of one attached joystick, for the readings Learn compares against.
@@ -52,6 +58,83 @@ static constexpr double kTriggerRestBelow = -0.5;
     return -1;
 
   return (angle / 90) % 4;
+}
+
+/**
+ * @brief What kind of device the Joysticks window says this is, from the joystick library's
+ *        own word for it. A device that is not in the gamepad layout is just a joystick.
+ */
+[[nodiscard]] static QString kindText(const bool gamepad, const QString& type)
+{
+  if (!gamepad)
+    return UI::Joysticks::tr("Joystick");
+
+  if (type.startsWith(QLatin1StringView("xbox")))
+    return UI::Joysticks::tr("Xbox controller");
+
+  if (type.startsWith(QLatin1StringView("ps")))
+    return UI::Joysticks::tr("PlayStation controller");
+
+  if (type.startsWith(QLatin1StringView("switch")) || type.startsWith(QLatin1StringView("joycon"))
+      || type == QLatin1StringView("gamecube"))
+    return UI::Joysticks::tr("Nintendo controller");
+
+  return UI::Joysticks::tr("Gamepad");
+}
+
+/**
+ * @brief A USB id the way device lists print it, four hexadecimal digits; empty when unknown.
+ */
+[[nodiscard]] static QString usbId(const int id)
+{
+  if (id <= 0 || id > 0xFFFF)
+    return QString();
+
+  return QStringLiteral("%1").arg(id, 4, 16, QLatin1Char('0'));
+}
+
+/**
+ * @brief The word for a hat direction, as the bindings list spells it.
+ */
+[[nodiscard]] static QString hatWord(const DataModel::JoystickHatDirection direction)
+{
+  switch (direction) {
+    case DataModel::JoystickHatDirection::Up:
+      return UI::Joysticks::tr("up");
+    case DataModel::JoystickHatDirection::Right:
+      return UI::Joysticks::tr("right");
+    case DataModel::JoystickHatDirection::Down:
+      return UI::Joysticks::tr("down");
+    case DataModel::JoystickHatDirection::Left:
+      return UI::Joysticks::tr("left");
+  }
+
+  return QString();
+}
+
+/**
+ * @brief What a binding is bound to, in words: the joystick's number, then the input by name
+ *        for a Standard binding and by number for a Device one (spec 0148 R10).
+ */
+[[nodiscard]] static QString inputText(const DataModel::JoystickBinding& b)
+{
+  if (!DataModel::joystickBound(b))
+    return UI::Joysticks::tr("Not bound");
+
+  QString what;
+  if (b.layout == DataModel::JoystickLayout::Standard)
+    what = DataModel::joystickStandardTitles(b.input).value(b.index);
+  else if (b.input == DataModel::JoystickInput::Axis)
+    what = UI::Joysticks::tr("axis %1").arg(b.index);
+  else if (b.input == DataModel::JoystickInput::Button)
+    what = UI::Joysticks::tr("button %1").arg(b.index);
+  else
+    what = UI::Joysticks::tr("hat %1 %2").arg(QString::number(b.index), hatWord(b.direction));
+
+  if (b.input == DataModel::JoystickInput::Axis && b.mode == DataModel::JoystickAxisMode::Rate)
+    what = UI::Joysticks::tr("%1 (rate)").arg(what);
+
+  return UI::Joysticks::tr("Joystick %1, %2").arg(QString::number(b.slot + 1), what);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -177,6 +260,67 @@ QVariantList UI::Joysticks::devices() const
 }
 
 /**
+ * @brief What the selected device is and which inputs it has, for the device view (spec 0148
+ *        R8). It changes only when the device does; the readings travel in axes(), buttons()
+ *        and hats(), so the view keeps its tiles and only their values move.
+ */
+QVariantMap UI::Joysticks::device() const
+{
+  QVariantMap map;
+  const int js = m_selectedDevice;
+  if (!m_joysticks || js < 0 || static_cast<size_t>(js) >= m_devices.size())
+    return map;
+
+  const auto& device  = m_devices[static_cast<size_t>(js)];
+  const bool standard = device.layout == DataModel::JoystickLayout::Standard;
+  const int limit     = DataModel::kMaxJoystickInputIndex + 1;
+
+  map[QStringLiteral("name")]     = device.name;
+  map[QStringLiteral("slot")]     = device.slot;
+  map[QStringLiteral("standard")] = standard;
+  map[QStringLiteral("kind")]     = kindText(standard, m_joysticks->getType(js));
+  map[QStringLiteral("vendor")]   = usbId(m_joysticks->getVendor(js));
+  map[QStringLiteral("product")]  = usbId(m_joysticks->getProduct(js));
+  map[QStringLiteral("buttons")]  = deviceButtons(js);
+  map[QStringLiteral("axes")]     = qBound(0, m_joysticks->getNumAxes(js), limit);
+  map[QStringLiteral("hats")]     = qBound(0, m_joysticks->getNumPOVs(js), limit);
+  return map;
+}
+
+/**
+ * @brief The buttons of device @p js as {index, label}. A Standard device lists only the
+ *        buttons the pad has, each under what is printed on it where the library knows that
+ *        (A, Cross) and under its position name otherwise; any other device lists numbers.
+ */
+QVariantList UI::Joysticks::deviceButtons(const int js) const
+{
+  SS_ASSERT(m_joysticks != nullptr, return {});
+  SS_ASSERT(js >= 0 && static_cast<size_t>(js) < m_devices.size(), return {});
+
+  QVariantList list;
+  const bool standard = m_joysticks->isGamepad(js);
+  const auto titles =
+    standard ? DataModel::joystickStandardTitles(DataModel::JoystickInput::Button) : QStringList();
+  const int count = qMin(m_joysticks->getNumButtons(js), DataModel::kMaxJoystickInputIndex + 1);
+  for (int i = 0; i < count; ++i) {
+    if (standard && !m_joysticks->hasButton(js, i))
+      continue;
+
+    const auto printed = standard ? m_joysticks->getButtonLabel(js, i) : QString();
+    QVariantMap map;
+    map[QStringLiteral("index")] = i;
+    if (standard)
+      map[QStringLiteral("label")] = printed.isEmpty() ? titles.value(i) : printed;
+    else
+      map[QStringLiteral("label")] = tr("Button %1").arg(i);
+
+    list.append(map);
+  }
+
+  return list;
+}
+
+/**
  * @brief Axis readings of the selected device, each from -1 to 1.
  */
 QVariantList UI::Joysticks::axes() const
@@ -252,6 +396,7 @@ QVariantList UI::Joysticks::bindings() const
       map[QStringLiteral("index")]     = b.index;
       map[QStringLiteral("direction")] = static_cast<int>(b.direction);
       map[QStringLiteral("rate")]      = b.mode == DataModel::JoystickAxisMode::Rate;
+      map[QStringLiteral("inputText")] = inputText(b);
       map[QStringLiteral("status")]    = bindingStatus(widget);
       list.append(map);
     }
@@ -357,6 +502,7 @@ void UI::Joysticks::setSelectedDevice(const int index)
 
   m_selectedDevice = index;
   Q_EMIT selectedDeviceChanged();
+  Q_EMIT deviceChanged();
   Q_EMIT readingsChanged();
 }
 
@@ -385,7 +531,9 @@ void UI::Joysticks::setDeviceSlot(const int index, const int slot)
 
   m_devices[index].slot = slot;
   m_settings.setValue(QStringLiteral("Joysticks/Slots/") + m_devices[index].key, slot);
+  syncLayouts();
   Q_EMIT devicesChanged();
+  Q_EMIT deviceChanged();
   Q_EMIT bindingsChanged();
 }
 
@@ -407,7 +555,9 @@ void UI::Joysticks::setDeviceEnabled(const int index, const bool enabled)
   if (!enabled)
     (void)m_router.slotLost(device.slot);
 
+  syncLayouts();
   Q_EMIT devicesChanged();
+  Q_EMIT deviceChanged();
   Q_EMIT bindingsChanged();
 }
 
@@ -508,6 +658,7 @@ void UI::Joysticks::finishLearn(const DataModel::JoystickBinding& binding)
 
   auto learned      = widget.joystick;
   learned.input     = binding.input;
+  learned.layout    = binding.layout;
   learned.slot      = binding.slot;
   learned.index     = binding.index;
   learned.direction = binding.direction;
@@ -548,11 +699,12 @@ void UI::Joysticks::onAxis(const int js, const int axis, const qreal value)
     return;
 
   DataModel::JoystickBinding binding;
-  binding.input = DataModel::JoystickInput::Axis;
-  binding.slot  = device->slot;
-  binding.index = axis;
-  binding.rest  = *baseline < kTriggerRestBelow ? DataModel::JoystickAxisRest::End
-                                                : DataModel::JoystickAxisRest::Centre;
+  binding.input  = DataModel::JoystickInput::Axis;
+  binding.layout = device->layout;
+  binding.slot   = device->slot;
+  binding.index  = axis;
+  binding.rest   = *baseline < kTriggerRestBelow ? DataModel::JoystickAxisRest::End
+                                                 : DataModel::JoystickAxisRest::Centre;
   finishLearn(binding);
 }
 
@@ -574,9 +726,10 @@ void UI::Joysticks::onButton(const int js, const int button, const bool pressed)
     return;
 
   DataModel::JoystickBinding binding;
-  binding.input = DataModel::JoystickInput::Button;
-  binding.slot  = device->slot;
-  binding.index = button;
+  binding.input  = DataModel::JoystickInput::Button;
+  binding.layout = device->layout;
+  binding.slot   = device->slot;
+  binding.index  = button;
   finishLearn(binding);
 }
 
@@ -600,6 +753,7 @@ void UI::Joysticks::onPov(const int js, const int pov, const int angle)
 
   DataModel::JoystickBinding binding;
   binding.input     = DataModel::JoystickInput::Hat;
+  binding.layout    = device->layout;
   binding.slot      = device->slot;
   binding.index     = pov;
   binding.direction = static_cast<DataModel::JoystickHatDirection>(direction);
@@ -653,7 +807,9 @@ void UI::Joysticks::refreshDevices()
 
   const auto before = m_devices;
   const int count   = qMin(m_joysticks->count(), DataModel::kMaxJoystickSlot + 1);
-  std::vector<Device> next(static_cast<size_t>(count), Device{QString(), QString(), -1, -1, true});
+  std::vector<Device> next(
+    static_cast<size_t>(count),
+    Device{QString(), QString(), -1, -1, true, DataModel::JoystickLayout::Device});
   for (int js = 0; js < count; ++js) {
     const int id   = m_joysticks->getInstanceId(js);
     const auto old = std::find_if(
@@ -689,9 +845,11 @@ void UI::Joysticks::refreshDevices()
   else if (m_selectedDevice < 0 && !m_devices.empty())
     m_selectedDevice = 0;
 
+  syncLayouts();
   cancelLearn();
   Q_EMIT devicesChanged();
   Q_EMIT selectedDeviceChanged();
+  Q_EMIT deviceChanged();
   Q_EMIT readingsChanged();
   Q_EMIT bindingsChanged();
 }
@@ -710,7 +868,9 @@ void UI::Joysticks::adoptDevice(std::vector<Device>& devices, const int js)
   const auto name = m_joysticks->getName(js);
   const auto base = (guid.isEmpty() ? name : guid) + QLatin1Char('#');
 
-  Device device{QString(), name, m_joysticks->getInstanceId(js), -1, true};
+  const auto layout = m_joysticks->isGamepad(js) ? DataModel::JoystickLayout::Standard
+                                                 : DataModel::JoystickLayout::Device;
+  Device device{QString(), name, m_joysticks->getInstanceId(js), -1, true, layout};
   for (int nth = 0; nth <= DataModel::kMaxJoystickSlot && device.key.isEmpty(); ++nth) {
     const auto key = base + QString::number(nth);
     const bool used =
@@ -730,6 +890,22 @@ void UI::Joysticks::adoptDevice(std::vector<Device>& devices, const int js)
   }
 
   devices[static_cast<size_t>(js)] = device;
+}
+
+/**
+ * @brief Tells the router which layout each enabled joystick's slot reports in, after anything
+ *        that changes who holds a slot. The router acts on a binding only when the two agree
+ *        (spec 0148 R5), so a slot it was never told about must not be left on a stale layout.
+ */
+void UI::Joysticks::syncLayouts()
+{
+  SS_ASSERT_LOG(m_devices.size() <= static_cast<size_t>(DataModel::kMaxJoystickSlot) + 1);
+
+  for (const auto& device : m_devices) {
+    SS_ASSERT_LOG(device.slot <= DataModel::kMaxJoystickSlot);
+    if (device.enabled && device.slot >= 0 && device.slot <= DataModel::kMaxJoystickSlot)
+      m_router.setSlotLayout(device.slot, device.layout);
+  }
 }
 
 /**
@@ -801,8 +977,14 @@ QString UI::Joysticks::bindingStatus(const DataModel::OutputWidget& widget) cons
   if (!DataModel::joystickBound(widget.joystick))
     return QString();
 
-  if (deviceInSlot(widget.joystick.slot) < 0)
+  const int holder = deviceInSlot(widget.joystick.slot);
+  if (holder < 0)
     return tr("No joystick in slot %1").arg(widget.joystick.slot + 1);
+
+  if (m_devices[static_cast<size_t>(holder)].layout != widget.joystick.layout)
+    return widget.joystick.layout == DataModel::JoystickLayout::Standard
+           ? tr("Needs a standard gamepad")
+           : tr("Made for another joystick");
 
   if (!m_controls.find(widget.groupId, widget.widgetId))
     return tr("Not on the dashboard");

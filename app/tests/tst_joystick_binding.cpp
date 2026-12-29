@@ -109,6 +109,12 @@ private slots:
   void jsonWritesOnlyWhatTheKindUses();
   void unknownOrEmptyJsonIsUnbound();
   void normalizeClampsEveryField();
+  void standardBindingIsSavedByName();
+  void deviceBindingIsSavedByNumber();
+  void bindingWithoutALayoutReadsAsDevice();
+  void unknownLayoutOrNameIsUnbound();
+  void normalizeHoldsAStandardBindingToItsLayout();
+  void standardNamesAreTheBackendsNames();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -522,6 +528,212 @@ void JoystickBindingTests::normalizeClampsEveryField()
   QCOMPARE(wild.input, JoystickInput::Hat);
   QCOMPARE(wild.direction, JoystickHatDirection::Left);
   QVERIFY(std::isfinite(wild.deadzone));
+}
+
+//--------------------------------------------------------------------------------------------------
+// Layouts (spec 0148)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief AC2: a Standard binding names its input, so the file says the same thing on every
+ *        operating system, and it reads back to the same input.
+ */
+void JoystickBindingTests::standardBindingIsSavedByName()
+{
+  auto b   = button();
+  b.layout = JoystickLayout::Standard;
+  b.index  = 11;
+
+  const auto json = serialize(b);
+  QCOMPARE(json.value(QLatin1StringView("layout")).toString(), QStringLiteral("standard"));
+  QCOMPARE(json.value(QLatin1StringView("control")).toString(), QStringLiteral("dpup"));
+  QVERIFY(!json.contains(QLatin1StringView("index")));
+
+  JoystickBinding restored;
+  QVERIFY(read(restored, json));
+  QCOMPARE(restored.layout, JoystickLayout::Standard);
+  QCOMPARE(restored.input, JoystickInput::Button);
+  QCOMPARE(restored.index, 11);
+
+  auto trigger   = stick();
+  trigger.layout = JoystickLayout::Standard;
+  trigger.index  = 5;
+  normalize(trigger);
+
+  const auto axisJson = serialize(trigger);
+  QCOMPARE(axisJson.value(QLatin1StringView("control")).toString(), QStringLiteral("righttrigger"));
+  QVERIFY(read(restored, axisJson));
+  QCOMPARE(restored.index, 5);
+  QCOMPARE(restored.rest, JoystickAxisRest::End);
+}
+
+/**
+ * @brief AC2: a Device binding keeps its number and says which layout the number belongs to.
+ */
+void JoystickBindingTests::deviceBindingIsSavedByNumber()
+{
+  auto b  = button();
+  b.index = 37;
+
+  const auto json = serialize(b);
+  QCOMPARE(json.value(QLatin1StringView("layout")).toString(), QStringLiteral("device"));
+  QCOMPARE(json.value(QLatin1StringView("index")).toInt(), 37);
+  QVERIFY(!json.contains(QLatin1StringView("control")));
+
+  JoystickBinding restored;
+  QVERIFY(read(restored, json));
+  QCOMPARE(restored.layout, JoystickLayout::Device);
+  QCOMPARE(restored.index, 37);
+}
+
+/**
+ * @brief R11: a binding written before layouts existed holds a device's own number and keeps
+ *        meaning that. Nothing is guessed about what the number might be on a gamepad.
+ */
+void JoystickBindingTests::bindingWithoutALayoutReadsAsDevice()
+{
+  QJsonObject old;
+  old.insert(QLatin1StringView("input"), QStringLiteral("button"));
+  old.insert(QLatin1StringView("slot"), 1);
+  old.insert(QLatin1StringView("index"), 4);
+
+  JoystickBinding b;
+  QVERIFY(read(b, old));
+  QCOMPARE(b.layout, JoystickLayout::Device);
+  QCOMPARE(b.index, 4);
+  QCOMPARE(b.slot, 1);
+}
+
+/**
+ * @brief A layout or a Standard name this version does not know reads back unbound: a control
+ *        that does nothing is safe, one bound to the wrong button is not.
+ */
+void JoystickBindingTests::unknownLayoutOrNameIsUnbound()
+{
+  QJsonObject json;
+  json.insert(QLatin1StringView("input"), QStringLiteral("button"));
+  json.insert(QLatin1StringView("layout"), QStringLiteral("standard"));
+  json.insert(QLatin1StringView("control"), QStringLiteral("paddle9"));
+  json.insert(QLatin1StringView("index"), 3);
+
+  auto b = button();
+  QVERIFY(!read(b, json));
+  QVERIFY(!joystickBound(b));
+
+  json.remove(QLatin1StringView("control"));
+  QVERIFY(!read(b, json));
+
+  json.insert(QLatin1StringView("control"), QStringLiteral("leftx"));
+  QVERIFY(!read(b, json));
+
+  json.insert(QLatin1StringView("layout"), QStringLiteral("hologram"));
+  json.insert(QLatin1StringView("control"), QStringLiteral("a"));
+  QVERIFY(!read(b, json));
+  QVERIFY(!joystickBound(b));
+
+  json.insert(QLatin1StringView("layout"), QStringLiteral("standard"));
+  json.insert(QLatin1StringView("input"), QStringLiteral("hat"));
+  QVERIFY(!read(b, json));
+
+  json.insert(QLatin1StringView("input"), QStringLiteral("button"));
+  json.remove(QLatin1StringView("layout"));
+  QVERIFY(!read(b, json));
+  QVERIFY(!joystickBound(b));
+
+  json.insert(QLatin1StringView("layout"), 1);
+  QVERIFY(!read(b, json));
+}
+
+/**
+ * @brief A Standard binding stays inside the layout: a number past it is clamped, where an axis
+ *        rests follows from which axis it is, and a hat, which the layout does not have, is no
+ *        binding at all and is never turned into a Device one.
+ */
+void JoystickBindingTests::normalizeHoldsAStandardBindingToItsLayout()
+{
+  auto axis   = stick();
+  axis.layout = JoystickLayout::Standard;
+  axis.index  = 40;
+  axis.rest   = JoystickAxisRest::Centre;
+  normalize(axis);
+  QCOMPARE(axis.index, kJoystickStandardAxes - 1);
+  QCOMPARE(axis.rest, JoystickAxisRest::End);
+  QVERIFY(joystickStandardTrigger(axis));
+
+  axis.index = 1;
+  normalize(axis);
+  QCOMPARE(axis.rest, JoystickAxisRest::Centre);
+  QVERIFY(!joystickStandardTrigger(axis));
+
+  auto pressed   = button();
+  pressed.layout = JoystickLayout::Standard;
+  pressed.index  = 200;
+  normalize(pressed);
+  QCOMPARE(pressed.index, kJoystickStandardButtons - 1);
+
+  JoystickBinding hat;
+  hat.input  = JoystickInput::Hat;
+  hat.layout = JoystickLayout::Standard;
+  normalize(hat);
+  QVERIFY(!joystickBound(hat));
+  QCOMPARE(hat.layout, JoystickLayout::Standard);
+}
+
+/**
+ * @brief AC5: the Standard names are the joystick backend's own, in its order. The joystick
+ *        library's test holds the same list against the backend itself, so the two lists
+ *        change together or one of the two tests fails.
+ */
+void JoystickBindingTests::standardNamesAreTheBackendsNames()
+{
+  const QStringList axes{QStringLiteral("leftx"),
+                         QStringLiteral("lefty"),
+                         QStringLiteral("rightx"),
+                         QStringLiteral("righty"),
+                         QStringLiteral("lefttrigger"),
+                         QStringLiteral("righttrigger")};
+  const QStringList buttons{QStringLiteral("a"),
+                            QStringLiteral("b"),
+                            QStringLiteral("x"),
+                            QStringLiteral("y"),
+                            QStringLiteral("back"),
+                            QStringLiteral("guide"),
+                            QStringLiteral("start"),
+                            QStringLiteral("leftstick"),
+                            QStringLiteral("rightstick"),
+                            QStringLiteral("leftshoulder"),
+                            QStringLiteral("rightshoulder"),
+                            QStringLiteral("dpup"),
+                            QStringLiteral("dpdown"),
+                            QStringLiteral("dpleft"),
+                            QStringLiteral("dpright"),
+                            QStringLiteral("misc1"),
+                            QStringLiteral("paddle1"),
+                            QStringLiteral("paddle2"),
+                            QStringLiteral("paddle3"),
+                            QStringLiteral("paddle4"),
+                            QStringLiteral("touchpad"),
+                            QStringLiteral("misc2"),
+                            QStringLiteral("misc3"),
+                            QStringLiteral("misc4"),
+                            QStringLiteral("misc5"),
+                            QStringLiteral("misc6")};
+
+  QCOMPARE(axes.size(), kJoystickStandardAxes);
+  QCOMPARE(buttons.size(), kJoystickStandardButtons);
+  for (int i = 0; i < axes.size(); ++i) {
+    QCOMPARE(QString(joystickStandardName(JoystickInput::Axis, i)), axes.at(i));
+    QCOMPARE(joystickStandardIndex(JoystickInput::Axis, axes.at(i)), i);
+  }
+
+  for (int i = 0; i < buttons.size(); ++i) {
+    QCOMPARE(QString(joystickStandardName(JoystickInput::Button, i)), buttons.at(i));
+    QCOMPARE(joystickStandardIndex(JoystickInput::Button, buttons.at(i)), i);
+  }
+
+  QVERIFY(joystickStandardName(JoystickInput::Button, kJoystickStandardButtons).isEmpty());
+  QVERIFY(joystickStandardName(JoystickInput::Hat, 0).isEmpty());
+  QCOMPARE(joystickStandardIndex(JoystickInput::Button, QStringLiteral("leftx")), -1);
 }
 
 QTEST_APPLESS_MAIN(JoystickBindingTests)

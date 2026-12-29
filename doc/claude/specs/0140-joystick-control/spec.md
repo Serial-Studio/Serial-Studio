@@ -327,8 +327,8 @@ while building and are listed here for re-confirmation at handoff.
     router kept acting on its last reading while input was withheld); a joystick that stays
     attached keeps its key and slot when an identical one is pulled; the router rescales a
     trigger that reports -1 to 1 so its first half is not dead; arming forgets hat state.
-    Still open: Learn cannot tell a gamepad trigger (0 to 1) from a stick, so such a trigger
-    is learned as Center and needs **Rests At** set by hand.
+    Closed by spec 0148: a Standard gamepad's triggers are known by number and always rest at
+    one end. On any other joystick Learn still tells a trigger by where it rests.
 
 ## Open Questions
 

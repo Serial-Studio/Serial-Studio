@@ -52,7 +52,8 @@ static constexpr double kBipolarBelow = -0.05;
 }
 
 /**
- * @brief True when @p b is an input of @p kind at @p slot and @p index.
+ * @brief True when @p b is an input of @p kind at @p slot and @p index. Whether the number
+ *        means the same thing to the binding and to the device is drives()'s question.
  */
 [[nodiscard]] static bool bindingMatches(const DataModel::JoystickBinding& b,
                                          const DataModel::JoystickInput kind,
@@ -147,6 +148,36 @@ void UI::JoystickRouter::setArmed(const bool armed)
   m_held.clear();
 }
 
+/**
+ * @brief Says which layout the joystick in @p slot reports in (spec 0148). A slot whose layout
+ *        changes holds a different kind of device, so what the old one was holding goes to
+ *        rest and its readings are forgotten, exactly as if it had been pulled.
+ */
+void UI::JoystickRouter::setSlotLayout(const int slot, const DataModel::JoystickLayout layout)
+{
+  SS_ASSERT(slot >= 0 && slot <= DataModel::kMaxJoystickSlot, return);
+  SS_ASSERT_LOG(layout <= DataModel::JoystickLayout::Standard);
+
+  if (m_layouts.value(slot, DataModel::JoystickLayout::Device) == layout)
+    return;
+
+  (void)slotLost(slot);
+  m_layouts.insert(slot, layout);
+}
+
+/**
+ * @brief True when @p b was made for the layout its slot's joystick reports in. Without this a
+ *        number saved for one kind of device would fire whatever input carries that number on
+ *        another, and the control may be an emergency stop.
+ */
+bool UI::JoystickRouter::drives(const DataModel::JoystickBinding& b) const
+{
+  SS_ASSERT_LOG(b.layout <= DataModel::JoystickLayout::Standard);
+  SS_ASSERT_LOG(b.slot >= 0);
+
+  return m_layouts.value(b.slot, DataModel::JoystickLayout::Device) == b.layout;
+}
+
 //--------------------------------------------------------------------------------------------------
 // Input
 //--------------------------------------------------------------------------------------------------
@@ -169,7 +200,7 @@ void UI::JoystickRouter::axisMoved(const int slot, const int axis, const double 
   for (int i = 0; i < count; ++i) {
     const auto& config = m_port.controlConfig(i);
     const auto& b      = config.joystick;
-    if (!bindingMatches(b, DataModel::JoystickInput::Axis, slot, axis)
+    if (!bindingMatches(b, DataModel::JoystickInput::Axis, slot, axis) || !drives(b)
         || b.mode != DataModel::JoystickAxisMode::Position)
       continue;
 
@@ -198,10 +229,11 @@ void UI::JoystickRouter::buttonChanged(const int slot, const int button, const b
     return;
 
   const int count = m_port.controlCount();
-  for (int i = 0; i < count; ++i)
-    if (bindingMatches(
-          m_port.controlConfig(i).joystick, DataModel::JoystickInput::Button, slot, button))
+  for (int i = 0; i < count; ++i) {
+    const auto& b = m_port.controlConfig(i).joystick;
+    if (bindingMatches(b, DataModel::JoystickInput::Button, slot, button) && drives(b))
       applyPress(i, pressed);
+  }
 }
 
 /**
@@ -222,7 +254,7 @@ void UI::JoystickRouter::hatChanged(const int slot, const int hat, const int ang
   const int count = m_port.controlCount();
   for (int i = 0; i < count; ++i) {
     const auto& b = m_port.controlConfig(i).joystick;
-    if (!bindingMatches(b, DataModel::JoystickInput::Hat, slot, hat))
+    if (!bindingMatches(b, DataModel::JoystickInput::Hat, slot, hat) || !drives(b))
       continue;
 
     const bool was = DataModel::joystickHatPressed(b.direction, before);
@@ -248,7 +280,8 @@ void UI::JoystickRouter::tick(const double dtSeconds)
   for (int i = 0; i < count; ++i) {
     const auto& config = m_port.controlConfig(i);
     const auto& b      = config.joystick;
-    if (b.input != DataModel::JoystickInput::Axis || b.mode != DataModel::JoystickAxisMode::Rate)
+    if (b.input != DataModel::JoystickInput::Axis || b.mode != DataModel::JoystickAxisMode::Rate
+        || !drives(b))
       continue;
 
     const auto raw = m_axes.constFind(inputKey(b.slot, b.index));

@@ -11,6 +11,7 @@
 #include <QTimer>
 
 union SDL_Event;
+struct SDL_Gamepad;
 
 /**
  * @brief Reads real joysticks and gamepads through SDL3.
@@ -21,10 +22,10 @@ union SDL_Event;
  * whole SDL event queue: an application that reads SDL events itself must not also use this
  * class.
  *
- * A device SDL knows as a gamepad reports its axes in the standard gamepad order (left X,
- * left Y, right X, right Y, left trigger, right trigger). Any other joystick is given a
- * generic gamepad mapping so that it reports the same way. Buttons and hats are always the
- * raw ones of the device.
+ * A device SDL knows as a gamepad reports in the gamepad layout: axes in the standard order
+ * (left X, left Y, right X, right Y, left trigger, right trigger), buttons numbered as SDL's
+ * gamepad buttons with the D-pad among them, and no POVs. Any other joystick reports the raw
+ * axes, buttons and POVs of its driver; no mapping is made up for it.
  */
 class SDL_Joysticks : public QJoystickBackend {
   Q_OBJECT
@@ -36,6 +37,9 @@ public:
   [[nodiscard]] bool available() const override;
   [[nodiscard]] int pollInterval() const override;
   [[nodiscard]] QMap<int, QJoystickDevice*> joysticks() override;
+
+  [[nodiscard]] static QString gamepadAxisName(const int axis);
+  [[nodiscard]] static QString gamepadButtonName(const int button);
 
 public slots:
   void setPollInterval(const int milliseconds) override;
@@ -49,15 +53,17 @@ private:
   void removeJoystick(const int instanceID);
   void handleEvent(const SDL_Event& event);
   void closeDevice(const int instanceID);
+  void describeGamepad(QJoystickDevice* device, SDL_Gamepad* gamepad) const;
+  [[nodiscard]] bool reportsRaw(const int instanceID) const;
   [[nodiscard]] QJoystickDevice* device(const int instanceID) const;
   [[nodiscard]] QJoystickPOVEvent getPOVEvent(const SDL_Event& event) const;
   [[nodiscard]] QJoystickAxisEvent getAxisEvent(const SDL_Event& event, const bool gamepad) const;
-  [[nodiscard]] QJoystickButtonEvent getButtonEvent(const SDL_Event& event) const;
+  [[nodiscard]] QJoystickButtonEvent getButtonEvent(const SDL_Event& event,
+                                                    const bool gamepad) const;
 
 private:
   bool m_available;
   QTimer m_timer;
-  QString m_genericMapping;
   QMap<int, QJoystickDevice*> m_joysticks;
 };
 

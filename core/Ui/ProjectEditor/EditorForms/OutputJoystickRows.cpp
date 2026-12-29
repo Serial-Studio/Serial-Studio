@@ -134,8 +134,41 @@ static void appendIntRow(QStandardItemModel* model,
 }
 
 /**
+ * @brief Appends the row that says which input drives the control: a list of names for a
+ *        Standard binding, a number for a Device one, where only the device knows what its
+ *        numbers are.
+ */
+static void appendInputRow(QStandardItemModel* model,
+                           const DataModel::JoystickBinding& b,
+                           const QString& name,
+                           const QString& description)
+{
+  SS_ASSERT(model != nullptr, return);
+  SS_ASSERT_LOG(b.input != DataModel::JoystickInput::None);
+
+  if (b.layout == DataModel::JoystickLayout::Standard) {
+    appendComboRow(model,
+                   DataModel::joystickStandardTitles(b.input),
+                   b.index,
+                   kOutputWidget_JoystickIndex,
+                   name,
+                   editorTr("The stick, trigger or button, by what it is on a standard gamepad"));
+    return;
+  }
+
+  appendIntRow(model,
+               b.index,
+               0,
+               DataModel::kMaxJoystickInputIndex,
+               kOutputWidget_JoystickIndex,
+               name,
+               description);
+}
+
+/**
  * @brief Appends the rows of an axis binding: which axis, how it moves the value, and how the
- *        stick is read.
+ *        stick is read. A Standard axis has no Rests At row: a stick rests at its centre and a
+ *        trigger at one end, and the binding already knows which it is.
  */
 static void appendAxisRows(QStandardItemModel* model, const DataModel::JoystickBinding& b)
 {
@@ -143,13 +176,10 @@ static void appendAxisRows(QStandardItemModel* model, const DataModel::JoystickB
   SS_ASSERT_LOG(b.input == DataModel::JoystickInput::Axis);
 
   const bool rate = b.mode == DataModel::JoystickAxisMode::Rate;
-  appendIntRow(model,
-               b.index,
-               0,
-               DataModel::kMaxJoystickInputIndex,
-               kOutputWidget_JoystickIndex,
-               editorTr("Axis"),
-               editorTr("Axis number, as the Joysticks window shows it when you move the stick"));
+  appendInputRow(model,
+                 b,
+                 editorTr("Axis"),
+                 editorTr("Axis number, as the Joysticks window shows it when you move the stick"));
   appendComboRow(model,
                  {editorTr("Position"), editorTr("Rate")},
                  static_cast<int>(b.mode),
@@ -157,12 +187,14 @@ static void appendAxisRows(QStandardItemModel* model, const DataModel::JoystickB
                  editorTr("Mode"),
                  editorTr("Position follows the stick across Min to Max. Rate moves the value "
                           "while the stick is pushed and holds it when the stick is released."));
-  appendComboRow(model,
-                 {editorTr("Center (stick)"), editorTr("One End (trigger)")},
-                 static_cast<int>(b.rest),
-                 kOutputWidget_JoystickRest,
-                 editorTr("Rests At"),
-                 editorTr("Where the axis sits when nobody touches it"));
+  if (b.layout == DataModel::JoystickLayout::Device)
+    appendComboRow(model,
+                   {editorTr("Center (stick)"), editorTr("One End (trigger)")},
+                   static_cast<int>(b.rest),
+                   kOutputWidget_JoystickRest,
+                   editorTr("Rests At"),
+                   editorTr("Where the axis sits when nobody touches it"));
+
   appendJoystickRow(model,
                     CheckBox,
                     b.invert,
@@ -197,26 +229,26 @@ static void appendButtonRows(QStandardItemModel* model, const DataModel::OutputW
   SS_ASSERT_LOG(widget.joystick.input != DataModel::JoystickInput::Axis);
 
   const auto& b      = widget.joystick;
+  const bool device  = b.layout == DataModel::JoystickLayout::Device;
   const bool hat     = b.input == DataModel::JoystickInput::Hat;
   const int inputRow = hat ? 1 + static_cast<int>(b.direction) : 0;
-  appendComboRow(model,
-                 {editorTr("Button"),
-                  editorTr("Hat Up"),
-                  editorTr("Hat Right"),
-                  editorTr("Hat Down"),
-                  editorTr("Hat Left")},
-                 inputRow,
-                 kOutputWidget_JoystickInput,
-                 editorTr("Input"),
-                 editorTr("A button, or one direction of a hat (D-pad)"));
-  appendIntRow(model,
-               b.index,
-               0,
-               DataModel::kMaxJoystickInputIndex,
-               kOutputWidget_JoystickIndex,
-               editorTr("Number"),
-               editorTr("Button or hat number, as the Joysticks window shows it when you "
-                        "press it"));
+  if (device)
+    appendComboRow(model,
+                   {editorTr("Button"),
+                    editorTr("Hat Up"),
+                    editorTr("Hat Right"),
+                    editorTr("Hat Down"),
+                    editorTr("Hat Left")},
+                   inputRow,
+                   kOutputWidget_JoystickInput,
+                   editorTr("Input"),
+                   editorTr("A button, or one direction of a hat (D-pad)"));
+
+  appendInputRow(model,
+                 b,
+                 device ? editorTr("Number") : editorTr("Button"),
+                 editorTr("Button or hat number, as the Joysticks window shows it when you "
+                          "press it"));
   if (takesHold(widget))
     appendJoystickRow(
       model,
@@ -226,6 +258,70 @@ static void appendButtonRows(QStandardItemModel* model, const DataModel::OutputW
       editorTr("Hold"),
       editorTr("On while the button is held and off when it is released, instead of "
                "switching on each press"));
+}
+
+//--------------------------------------------------------------------------------------------------
+// Standard layout titles
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief The Standard layout's buttons, in input order.
+ */
+[[nodiscard]] static QStringList standardButtonTitles()
+{
+  QStringList titles{editorTr("A (Bottom)"),
+                     editorTr("B (Right)"),
+                     editorTr("X (Left)"),
+                     editorTr("Y (Top)"),
+                     editorTr("Back"),
+                     editorTr("Guide"),
+                     editorTr("Start"),
+                     editorTr("Left Stick Click"),
+                     editorTr("Right Stick Click"),
+                     editorTr("Left Shoulder"),
+                     editorTr("Right Shoulder"),
+                     editorTr("D-pad Up"),
+                     editorTr("D-pad Down"),
+                     editorTr("D-pad Left"),
+                     editorTr("D-pad Right"),
+                     editorTr("Extra 1"),
+                     editorTr("Right Paddle 1"),
+                     editorTr("Left Paddle 1"),
+                     editorTr("Right Paddle 2"),
+                     editorTr("Left Paddle 2"),
+                     editorTr("Touchpad"),
+                     editorTr("Extra 2"),
+                     editorTr("Extra 3"),
+                     editorTr("Extra 4"),
+                     editorTr("Extra 5"),
+                     editorTr("Extra 6")};
+
+  SS_ASSERT_LOG(titles.size() == DataModel::kJoystickStandardButtons);
+  SS_ASSERT_LOG(!titles.constFirst().isEmpty());
+  return titles;
+}
+
+/**
+ * @brief The titles of the Standard layout's axes or buttons; empty for a hat, which the
+ *        layout does not have.
+ */
+QStringList DataModel::joystickStandardTitles(const JoystickInput input)
+{
+  SS_ASSERT_LOG(input <= JoystickInput::Hat);
+  SS_ASSERT_LOG(input != JoystickInput::None);
+
+  if (input == JoystickInput::Button)
+    return standardButtonTitles();
+
+  if (input != JoystickInput::Axis)
+    return QStringList();
+
+  return {editorTr("Left Stick X"),
+          editorTr("Left Stick Y"),
+          editorTr("Right Stick X"),
+          editorTr("Right Stick Y"),
+          editorTr("Left Trigger"),
+          editorTr("Right Trigger")};
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -270,6 +366,14 @@ void DataModel::appendOutputJoystickRows(QStandardItemModel* model, const Output
   if (!bound)
     return;
 
+  appendComboRow(model,
+                 {editorTr("This Joystick Only"), editorTr("Standard Gamepad")},
+                 static_cast<int>(b.layout),
+                 kOutputWidget_JoystickLayout,
+                 editorTr("Layout"),
+                 editorTr("Standard Gamepad names the stick or button, so the binding works "
+                          "with any gamepad on any computer. This Joystick Only uses the "
+                          "numbers of one joystick on this operating system."));
   if (takesAxis(widget))
     appendAxisRows(model, b);
   else
@@ -289,12 +393,33 @@ bool DataModel::isOutputJoystickField(const int parameter)
 }
 
 /**
- * @brief Choosing a joystick shows or hides the binding's rows, and the mode shows or hides
- *        Speed.
+ * @brief Choosing a joystick shows or hides the binding's rows, the layout swaps numbers for
+ *        names, and the mode shows or hides Speed.
  */
 bool DataModel::outputJoystickFieldReshapesForm(const int parameter)
 {
-  return parameter == kOutputWidget_JoystickSlot || parameter == kOutputWidget_JoystickMode;
+  return parameter == kOutputWidget_JoystickSlot || parameter == kOutputWidget_JoystickLayout
+      || parameter == kOutputWidget_JoystickMode;
+}
+
+/**
+ * @brief Switches a binding to @p layout. The input number starts over at the first input,
+ *        because a number of one layout says nothing about the other, and so does where that
+ *        axis rested; a hat becomes a button, since the Standard layout has no hat.
+ */
+static void applyLayoutChoice(const DataModel::JoystickLayout layout, DataModel::JoystickBinding& b)
+{
+  SS_ASSERT_LOG(layout <= DataModel::JoystickLayout::Standard);
+  SS_ASSERT_LOG(b.input != DataModel::JoystickInput::None);
+
+  if (b.layout == layout)
+    return;
+
+  b.layout = layout;
+  b.index  = 0;
+  b.rest   = DataModel::JoystickAxisRest::Centre;
+  if (b.input == DataModel::JoystickInput::Hat)
+    b.input = DataModel::JoystickInput::Button;
 }
 
 /**
@@ -320,6 +445,9 @@ void DataModel::applyOutputJoystickField(const int parameter,
         b.input = takesAxis(widget) ? JoystickInput::Axis : JoystickInput::Button;
 
       b.slot = value.toInt() - 1;
+      break;
+    case kOutputWidget_JoystickLayout:
+      applyLayoutChoice(value.toInt() == 1 ? JoystickLayout::Standard : JoystickLayout::Device, b);
       break;
     case kOutputWidget_JoystickInput:
       b.input     = value.toInt() <= 0 ? JoystickInput::Button : JoystickInput::Hat;

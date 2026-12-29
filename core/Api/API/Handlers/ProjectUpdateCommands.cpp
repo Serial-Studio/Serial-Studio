@@ -195,6 +195,21 @@ static void applyOutputStateFields(DataModel::OutputWidget& w,
 }
 
 /**
+ * @brief True when @p params names a joystick input the binding reader refuses (an unknown
+ *        input, layout or control name). An object that names no input clears the binding and
+ *        is not refused; a refused one would clear it too, with the caller told it worked.
+ */
+[[nodiscard]] static bool joystickPatchRefused(const QJsonObject& params)
+{
+  const auto obj = params.value(Keys::OutputJoystick).toObject();
+  if (obj.value(Keys::JoystickInputKind).toString().isEmpty())
+    return false;
+
+  DataModel::JoystickBinding probe;
+  return !DataModel::read(probe, obj);
+}
+
+/**
  * @brief Applies every patchable output-widget field present in @p params, recording each key it
  *        consumed so the caller can warn about the rest. Finishes through DataModel::normalize, so
  *        this door enforces what read() enforces for a project file: an unclamped encoding fell
@@ -427,9 +442,11 @@ void API::Handlers::ProjectUpdateCommands::registerCommands()
       "transmitFunction needs no range clamp. decimals (-1 = automatic) and "
       "units are display only; quantize snaps a typed number field value to "
       "stepSize counted from minValue. joystick binds one joystick input to "
-      "the control and replaces the whole binding: {slot (0 = Joystick 1), "
+      "the control and replaces the whole binding: {slot (0 = Joystick 1), layout ('standard' with control, a gamepad input by name such as "
+      "'leftx', 'righttrigger', 'a' or 'dpup', the same on every gamepad and operating system, "
+      "or 'device' with index, one joystick's own input number), "
       "input ('axis' for a slider or knob, 'button' or 'hat' for a button or "
-      "toggle), index, and for an axis mode ('position' maps the stick onto "
+      "toggle), and for an axis mode ('position' maps the stick onto "
       "minValue to maxValue, 'rate' moves the value at speed units per second "
       "and holds it), rest ('centre' for a stick, 'end' for a trigger), "
       "invert, deadzone (0 to 0.5); for a hat direction ('up', 'right', "
@@ -696,6 +713,13 @@ API::CommandResponse API::Handlers::ProjectUpdateCommands::outputWidgetUpdate(
 
   if (!params.contains(QStringLiteral("widgetId")))
     return CommandResponse::makeMissingParam(id, "widgetId");
+
+  if (joystickPatchRefused(params))
+    return CommandResponse::makeError(
+      id,
+      ErrorCode::InvalidParam,
+      QStringLiteral("joystick names an input, layout or control this version does not know; "
+                     "nothing was changed"));
 
   const int groupId  = params.value(QStringLiteral("groupId")).toInt();
   const int widgetId = params.value(QStringLiteral("widgetId")).toInt();

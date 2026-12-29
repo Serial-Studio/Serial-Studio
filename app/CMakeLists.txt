@@ -565,6 +565,7 @@ if(BUILD_COMMERCIAL)
     qml/Dialogs/LicenseManagement.qml
     qml/Dialogs/OfflineActivation.qml
     qml/Dialogs/Joysticks.qml
+    qml/Dialogs/JoystickDeviceView.qml
     qml/Dialogs/ShortcutGenerator.qml
     qml/Dialogs/SqlitePlayer.qml
     qml/Dialogs/Welcome.qml

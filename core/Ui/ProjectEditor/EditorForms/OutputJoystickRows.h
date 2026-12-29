@@ -31,6 +31,13 @@ inline constexpr int kJoystickSlotChoices = 4;
 void appendOutputJoystickRows(QStandardItemModel* model, const OutputWidget& widget);
 
 /**
+ * @brief What the Standard layout's axes or buttons are called on screen, in input order, for
+ *        the form's list and for the Joysticks window (spec 0148 R7, R10). A, B, X and Y name
+ *        positions here, since the letters printed on a pad differ from maker to maker.
+ */
+[[nodiscard]] QStringList joystickStandardTitles(JoystickInput input);
+
+/**
  * @brief True when @p parameter is one of the Joystick rows.
  */
 [[nodiscard]] bool isOutputJoystickField(int parameter);

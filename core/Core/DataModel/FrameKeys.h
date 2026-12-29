@@ -200,6 +200,8 @@ inline constexpr KeyView OutputJoystick("joystick");
 inline constexpr KeyView JoystickSlot("slot");
 inline constexpr KeyView JoystickInputKind("input");
 inline constexpr KeyView JoystickIndex("index");
+inline constexpr KeyView JoystickLayout("layout");
+inline constexpr KeyView JoystickControl("control");
 inline constexpr KeyView JoystickDirection("direction");
 inline constexpr KeyView JoystickMode("mode");
 inline constexpr KeyView JoystickRest("rest");

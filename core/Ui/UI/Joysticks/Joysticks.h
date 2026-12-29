@@ -55,6 +55,9 @@ class Joysticks : public QObject {
   Q_PROPERTY(QVariantList devices
              READ devices
              NOTIFY devicesChanged)
+  Q_PROPERTY(QVariantMap device
+             READ device
+             NOTIFY deviceChanged)
   Q_PROPERTY(QVariantList axes
              READ axes
              NOTIFY readingsChanged)
@@ -71,6 +74,7 @@ class Joysticks : public QObject {
 
 signals:
   void armedChanged();
+  void deviceChanged();
   void devicesChanged();
   void readingsChanged();
   void bindingsChanged();
@@ -94,6 +98,7 @@ public:
   [[nodiscard]] bool learning() const noexcept;
   [[nodiscard]] int slotCount() const noexcept;
   [[nodiscard]] int selectedDevice() const noexcept;
+  [[nodiscard]] QVariantMap device() const;
   [[nodiscard]] QVariantList devices() const;
   [[nodiscard]] QVariantList axes() const;
   [[nodiscard]] QVariantList buttons() const;
@@ -127,9 +132,11 @@ private:
     int instanceId;
     int slot;
     bool enabled;
+    DataModel::JoystickLayout layout;
   };
 
   void start();
+  void syncLayouts();
   void updateTimers();
   void snapshotAxes();
   void finishLearn(const DataModel::JoystickBinding& binding);
@@ -137,6 +144,7 @@ private:
   [[nodiscard]] int freeSlot(const std::vector<Device>& taken) const;
   [[nodiscard]] const Device* enabledDevice(int js) const;
   [[nodiscard]] int deviceInSlot(int slot) const;
+  [[nodiscard]] QVariantList deviceButtons(int js) const;
   [[nodiscard]] QString bindingStatus(const DataModel::OutputWidget& widget) const;
 
 private:

@@ -154,6 +154,9 @@ private slots:
   void disarmingRestsWhatTheJoystickHeld();
   void outOfRangeInputIsIgnored();
   void tickIsWantedOnlyForRateBindingsWhileArmed();
+  void bindingForAnotherLayoutChangesNothing();
+  void standardBindingDrivesOnAStandardSlot();
+  void slotChangingLayoutRestsWhatItHeld();
 };
 
 /**
@@ -582,6 +585,102 @@ void JoystickRouterTests::tickIsWantedOnlyForRateBindingsWhileArmed()
 
   router.setArmed(false);
   QVERIFY(!router.wantsTick());
+}
+
+//--------------------------------------------------------------------------------------------------
+// Layouts (spec 0148)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief AC3: a number saved for one kind of device is never acted on with the other kind in
+ *        the slot, in either direction, for an axis, a rate tick or a button. An emergency
+ *        stop bound that way is not engaged.
+ */
+void JoystickRouterTests::bindingForAnotherLayoutChangesNothing()
+{
+  FakeControls port;
+  auto standardSlider            = slider(0);
+  standardSlider.joystick.layout = JoystickLayout::Standard;
+  auto standardRate              = slider(1, JoystickAxisMode::Rate);
+  standardRate.joystick.layout   = JoystickLayout::Standard;
+  auto stop                      = pressed(OutputWidgetType::Button, 4);
+  stop.checkable                 = true;
+  stop.style                     = OutputWidgetStyle::EmergencyStop;
+  stop.joystick.layout           = JoystickLayout::Standard;
+  port.add(standardSlider);
+  port.add(standardRate);
+  port.add(stop);
+
+  auto deviceToggle          = pressed(OutputWidgetType::Toggle, 4);
+  deviceToggle.joystick.slot = 1;
+  port.add(deviceToggle);
+
+  UI::JoystickRouter router(port);
+  router.setSlotLayout(0, JoystickLayout::Device);
+  router.setSlotLayout(1, JoystickLayout::Standard);
+  router.setArmed(true);
+
+  router.axisMoved(0, 0, 1.0);
+  router.axisMoved(0, 1, 1.0);
+  router.tick(1.0);
+  router.buttonChanged(0, 4, true);
+  router.buttonChanged(1, 4, true);
+
+  QCOMPARE(port.sends(), 0);
+  QVERIFY(!port.controls[2].latched);
+  QVERIFY(!port.controls[3].latched);
+  QVERIFY(router.slotLost(0).isEmpty());
+}
+
+/**
+ * @brief The same bindings drive once the slot holds a device of their layout.
+ */
+void JoystickRouterTests::standardBindingDrivesOnAStandardSlot()
+{
+  FakeControls port;
+  auto standardSlider            = slider(0);
+  standardSlider.joystick.layout = JoystickLayout::Standard;
+  auto toggle                    = pressed(OutputWidgetType::Toggle, 11);
+  toggle.joystick.layout         = JoystickLayout::Standard;
+  port.add(standardSlider);
+  port.add(toggle);
+
+  UI::JoystickRouter router(port);
+  router.setSlotLayout(0, JoystickLayout::Standard);
+  router.setArmed(true);
+
+  router.axisMoved(0, 0, 1.0);
+  router.buttonChanged(0, 11, true);
+
+  QCOMPARE(port.controls[0].value, 100.0);
+  QVERIFY(port.controls[1].latched);
+}
+
+/**
+ * @brief A slot that changes layout holds a different kind of device: what the old one was
+ *        holding goes to rest, as if it had been pulled, and its readings are forgotten.
+ */
+void JoystickRouterTests::slotChangingLayoutRestsWhatItHeld()
+{
+  FakeControls port;
+  port.add(slider(0));
+  UI::JoystickRouter router(port);
+  router.setArmed(true);
+
+  router.axisMoved(0, 0, 1.0);
+  QCOMPARE(port.controls[0].value, 100.0);
+
+  router.setSlotLayout(0, JoystickLayout::Device);
+  QCOMPARE(port.controls[0].value, 100.0);
+
+  router.setSlotLayout(0, JoystickLayout::Standard);
+  QCOMPARE(port.controls[0].value, 50.0);
+  QCOMPARE(port.controls[0].flushes, 1);
+
+  const int sent = port.sends();
+  router.axisMoved(0, 0, -1.0);
+  router.tick(1.0);
+  QCOMPARE(port.sends(), sent);
 }
 
 QTEST_APPLESS_MAIN(JoystickRouterTests)

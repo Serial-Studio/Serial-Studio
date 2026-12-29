@@ -31,6 +31,7 @@ public:
   [[nodiscard]] QStringList slotLost(int slot);
 
   void setArmed(bool armed);
+  void setSlotLayout(int slot, DataModel::JoystickLayout layout);
   void axisMoved(int slot, int axis, double value);
   void buttonChanged(int slot, int button, bool pressed);
   void hatChanged(int slot, int hat, int angle);
@@ -39,6 +40,7 @@ public:
 
 private:
   [[nodiscard]] bool restControl(int i);
+  [[nodiscard]] bool drives(const DataModel::JoystickBinding& b) const;
   [[nodiscard]] double reading(const DataModel::JoystickBinding& b, double raw) const;
   void applyPress(int i, bool pressed);
 
@@ -47,6 +49,7 @@ private:
   bool m_armed;
   QHash<int, double> m_axes;
   QHash<int, int> m_hats;
+  QHash<int, DataModel::JoystickLayout> m_layouts;
   QSet<int> m_bipolar;
   QHash<quint64, double> m_driven;
   QHash<quint64, double> m_rates;

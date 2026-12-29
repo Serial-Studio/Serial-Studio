@@ -16,28 +16,36 @@ static constexpr int kDefaultPollIntervalMs = 10;
 static constexpr int kMaxEventsPerPoll      = 512;
 static constexpr int kGuidBufferSize        = 33;
 
+static_assert(kQJoysticksGamepadAxes == SDL_GAMEPAD_AXIS_COUNT);
+static_assert(kQJoysticksGamepadButtons == SDL_GAMEPAD_BUTTON_COUNT);
+
 /**
- * @brief The mapping given to a joystick SDL does not know as a gamepad, one per operating
- *        system because the raw button order of a typical pad differs between them.
+ * @brief The text printed on a face button, or an empty string for a button SDL has no label
+ *        for, which is every button that is not one of the four face buttons.
  */
-#if defined(Q_OS_WIN)
-static constexpr const char* kGenericMapping =
-  "a:b0,b:b1,back:b6,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,dpup:h0.1,guide:b8,leftshoulder:b4,"
-  "leftstick:b9,lefttrigger:a2,leftx:a0,lefty:a1,rightshoulder:b5,rightstick:b10,"
-  "righttrigger:a5,rightx:a3,righty:a4,start:b7,x:b2,y:b3,platform:Windows,";
-#elif defined(Q_OS_MACOS)
-static constexpr const char* kGenericMapping =
-  "a:b0,b:b1,back:b9,dpdown:b12,dpleft:b13,dpright:b14,dpup:b11,guide:b10,leftshoulder:b4,"
-  "leftstick:b6,lefttrigger:a2,leftx:a0,lefty:a1,rightshoulder:b5,rightstick:b7,"
-  "righttrigger:a5,rightx:a3,righty:a4,start:b8,x:b2,y:b3,platform:Mac OS X,";
-#elif defined(Q_OS_LINUX) && !defined(Q_OS_ANDROID)
-static constexpr const char* kGenericMapping =
-  "a:b0,b:b1,back:b6,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,dpup:h0.1,guide:b8,leftshoulder:b4,"
-  "leftstick:b9,lefttrigger:a2,leftx:a0,lefty:a1,rightshoulder:b5,rightstick:b10,"
-  "righttrigger:a5,rightx:a3,righty:a4,start:b7,x:b2,y:b3,platform:Linux,";
-#else
-static constexpr const char* kGenericMapping = "";
-#endif
+[[nodiscard]] static QString faceLabel(const SDL_GamepadButtonLabel label)
+{
+  switch (label) {
+    case SDL_GAMEPAD_BUTTON_LABEL_A:
+      return QStringLiteral("A");
+    case SDL_GAMEPAD_BUTTON_LABEL_B:
+      return QStringLiteral("B");
+    case SDL_GAMEPAD_BUTTON_LABEL_X:
+      return QStringLiteral("X");
+    case SDL_GAMEPAD_BUTTON_LABEL_Y:
+      return QStringLiteral("Y");
+    case SDL_GAMEPAD_BUTTON_LABEL_CROSS:
+      return QStringLiteral("Cross");
+    case SDL_GAMEPAD_BUTTON_LABEL_CIRCLE:
+      return QStringLiteral("Circle");
+    case SDL_GAMEPAD_BUTTON_LABEL_SQUARE:
+      return QStringLiteral("Square");
+    case SDL_GAMEPAD_BUTTON_LABEL_TRIANGLE:
+      return QStringLiteral("Triangle");
+    default:
+      return QString();
+  }
+}
 
 //--------------------------------------------------------------------------------------------------
 // Constructor & destructor
@@ -48,10 +56,7 @@ static constexpr const char* kGenericMapping = "";
  *        timer. A failure leaves the backend unavailable and silent instead of ending the
  *        application, so a host with no usable input stack still runs.
  */
-SDL_Joysticks::SDL_Joysticks(QObject* parent)
-  : QJoystickBackend(parent)
-  , m_available(false)
-  , m_genericMapping(QString::fromLatin1(kGenericMapping))
+SDL_Joysticks::SDL_Joysticks(QObject* parent) : QJoystickBackend(parent), m_available(false)
 {
   (void)SDL_SetHint(SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS, "1");
 
@@ -124,6 +129,31 @@ QMap<int, QJoystickDevice*> SDL_Joysticks::joysticks()
 }
 
 /**
+ * @brief Returns SDL's name for a gamepad axis ("leftx", "righttrigger"), the one its mapping
+ *        strings use, or an empty string for a number that is not a gamepad axis.
+ */
+QString SDL_Joysticks::gamepadAxisName(const int axis)
+{
+  if (axis < 0 || axis >= kQJoysticksGamepadAxes)
+    return QString();
+
+  return QString::fromLatin1(SDL_GetGamepadStringForAxis(static_cast<SDL_GamepadAxis>(axis)));
+}
+
+/**
+ * @brief Returns SDL's name for a gamepad button ("a", "dpup", "leftshoulder"), or an empty
+ *        string for a number that is not a gamepad button. "a" is the bottom face button
+ *        whatever is printed on it.
+ */
+QString SDL_Joysticks::gamepadButtonName(const int button)
+{
+  if (button < 0 || button >= kQJoysticksGamepadButtons)
+    return QString();
+
+  return QString::fromLatin1(SDL_GetGamepadStringForButton(static_cast<SDL_GamepadButton>(button)));
+}
+
+/**
  * @brief Changes the time between two polls. Zero or less stops polling, which a host uses to
  *        idle the backend while joystick input is not wanted.
  */
@@ -178,8 +208,9 @@ void SDL_Joysticks::update()
 }
 
 /**
- * @brief Translates one SDL event. An axis is reported from the gamepad event when the device
- *        is open as a gamepad and from the raw joystick event otherwise, never from both.
+ * @brief Translates one SDL event. A device open as a gamepad is reported from the gamepad
+ *        events alone and any other device from the raw joystick events alone, so no input
+ *        ever arrives twice or under two numbers.
  */
 void SDL_Joysticks::handleEvent(const SDL_Event& event)
 {
@@ -191,7 +222,7 @@ void SDL_Joysticks::handleEvent(const SDL_Event& event)
       removeJoystick(static_cast<int>(event.jdevice.which));
       break;
     case SDL_EVENT_JOYSTICK_AXIS_MOTION:
-      if (!SDL_GetGamepadFromID(event.jaxis.which))
+      if (reportsRaw(static_cast<int>(event.jaxis.which)))
         Q_EMIT axisEvent(getAxisEvent(event, false));
 
       break;
@@ -200,10 +231,18 @@ void SDL_Joysticks::handleEvent(const SDL_Event& event)
       break;
     case SDL_EVENT_JOYSTICK_BUTTON_DOWN:
     case SDL_EVENT_JOYSTICK_BUTTON_UP:
-      Q_EMIT buttonEvent(getButtonEvent(event));
+      if (reportsRaw(static_cast<int>(event.jbutton.which)))
+        Q_EMIT buttonEvent(getButtonEvent(event, false));
+
+      break;
+    case SDL_EVENT_GAMEPAD_BUTTON_DOWN:
+    case SDL_EVENT_GAMEPAD_BUTTON_UP:
+      Q_EMIT buttonEvent(getButtonEvent(event, true));
       break;
     case SDL_EVENT_JOYSTICK_HAT_MOTION:
-      Q_EMIT POVEvent(getPOVEvent(event));
+      if (reportsRaw(static_cast<int>(event.jhat.which)))
+        Q_EMIT POVEvent(getPOVEvent(event));
+
       break;
     default:
       break;
@@ -215,8 +254,9 @@ void SDL_Joysticks::handleEvent(const SDL_Event& event)
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Opens a newly attached joystick and registers it. A joystick SDL does not know as a
- *        gamepad gets the generic mapping first, so its axes arrive in the gamepad order too.
+ * @brief Opens a newly attached joystick and registers it. A device SDL knows as a gamepad is
+ *        opened as one and takes the gamepad shape; any other keeps the shape its driver
+ *        reports, with no mapping made up for it.
  */
 void SDL_Joysticks::addJoystick(const int instanceID)
 {
@@ -237,20 +277,19 @@ void SDL_Joysticks::addJoystick(const int instanceID)
   device->instanceID = instanceID;
   device->guid       = QString::fromLatin1(guid);
   device->name       = QString::fromUtf8(SDL_GetJoystickName(joystick));
+  device->vendor     = SDL_GetJoystickVendor(joystick);
+  device->product    = SDL_GetJoystickProduct(joystick);
 
-  if (!SDL_IsGamepad(id) && !m_genericMapping.isEmpty()) {
-    auto name = device->name;
-    name.remove(QLatin1Char(','));
-    const auto mapping = QStringLiteral("%1,%2,%3").arg(device->guid, name, m_genericMapping);
-    (void)SDL_AddGamepadMapping(mapping.toUtf8().constData());
+  int axes      = qMax(0, SDL_GetNumJoystickAxes(joystick));
+  int povs      = qMax(0, SDL_GetNumJoystickHats(joystick));
+  int buttons   = qMax(0, SDL_GetNumJoystickButtons(joystick));
+  auto* gamepad = SDL_IsGamepad(id) ? SDL_OpenGamepad(id) : nullptr;
+  if (gamepad) {
+    describeGamepad(device, gamepad);
+    axes    = kQJoysticksGamepadAxes;
+    buttons = kQJoysticksGamepadButtons;
+    povs    = 0;
   }
-
-  int axes = qMax(0, SDL_GetNumJoystickAxes(joystick));
-  if (SDL_IsGamepad(id) && SDL_OpenGamepad(id))
-    axes = qMax(axes, static_cast<int>(SDL_GAMEPAD_AXIS_COUNT));
-
-  const int povs    = qMax(0, SDL_GetNumJoystickHats(joystick));
-  const int buttons = qMax(0, SDL_GetNumJoystickButtons(joystick));
 
   device->povs    = QList<int>(static_cast<qsizetype>(povs), -1);
   device->axes    = QList<double>(static_cast<qsizetype>(axes), 0.0);
@@ -260,6 +299,22 @@ void SDL_Joysticks::addJoystick(const int instanceID)
 
   Q_EMIT countChanged();
   Q_EMIT joystickAdded(device->guid, device->name, instanceID);
+}
+
+/**
+ * @brief Fills in what only a gamepad has: its kind, which buttons the pad really has, and what
+ *        is printed on its face buttons. It takes the handle the open returned, so the flag and
+ *        the gamepad shape the caller gives the device come from one answer.
+ */
+void SDL_Joysticks::describeGamepad(QJoystickDevice* device, SDL_Gamepad* gamepad) const
+{
+  device->gamepad = true;
+  device->type    = QString::fromLatin1(SDL_GetGamepadStringForType(SDL_GetGamepadType(gamepad)));
+  for (int i = 0; i < kQJoysticksGamepadButtons; ++i) {
+    const auto button = static_cast<SDL_GamepadButton>(i);
+    device->buttonsPresent.append(SDL_GamepadHasButton(gamepad, button));
+    device->buttonLabels.append(faceLabel(SDL_GetGamepadButtonLabel(gamepad, button)));
+  }
 }
 
 /**
@@ -298,6 +353,15 @@ void SDL_Joysticks::closeDevice(const int instanceID)
   auto* joystick = SDL_GetJoystickFromID(id);
   if (joystick)
     SDL_CloseJoystick(joystick);
+}
+
+/**
+ * @brief Returns true when the device is not open as a gamepad, so its raw joystick events
+ *        are the ones to report.
+ */
+bool SDL_Joysticks::reportsRaw(const int instanceID) const
+{
+  return SDL_GetGamepadFromID(static_cast<SDL_JoystickID>(instanceID)) == nullptr;
 }
 
 /**
@@ -346,11 +410,19 @@ QJoystickAxisEvent SDL_Joysticks::getAxisEvent(const SDL_Event& event, const boo
 }
 
 /**
- * @brief Builds a button event from an SDL joystick button event.
+ * @brief Builds a button event from a gamepad button event when @p gamepad is true, where the
+ *        number is SDL's gamepad button, and from a raw joystick button event otherwise.
  */
-QJoystickButtonEvent SDL_Joysticks::getButtonEvent(const SDL_Event& event) const
+QJoystickButtonEvent SDL_Joysticks::getButtonEvent(const SDL_Event& event, const bool gamepad) const
 {
   QJoystickButtonEvent result;
+  if (gamepad) {
+    result.joystick = device(static_cast<int>(event.gbutton.which));
+    result.button   = event.gbutton.button;
+    result.pressed  = event.gbutton.down;
+    return result;
+  }
+
   result.joystick = device(static_cast<int>(event.jbutton.which));
   result.button   = event.jbutton.button;
   result.pressed  = event.jbutton.down;
