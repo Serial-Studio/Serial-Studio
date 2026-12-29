@@ -49,6 +49,7 @@ void API::Handlers::SessionsHandler::registerCommands()
   registerBrowsingCommands();
   registerRegressionCommands();
   registerTagCommands();
+  registerMarkCommands();
 }
 
 /**
@@ -278,6 +279,7 @@ API::CommandResponse API::Handlers::SessionsHandler::getStatus(const QString& id
   result[QStringLiteral("writeFailed")]      = exp.writeFailed();
   result[QStringLiteral("rawOverruns")]      = static_cast<qint64>(exp.rawOverruns());
   result[QStringLiteral("droppedBlocks")]    = static_cast<qint64>(exp.droppedBlocks());
+  result[QStringLiteral("queueOverruns")]    = static_cast<qint64>(exp.queueOverruns());
   result[QStringLiteral("currentSessionId")] = exp.currentSessionId();
   return CommandResponse::makeSuccess(id, result);
 }
@@ -407,8 +409,15 @@ API::CommandResponse API::Handlers::SessionsHandler::get(const QString& id,
 
   QJsonObject result;
   result[QStringLiteral("sessionId")] = sessionId;
-  result[QStringLiteral("metadata")]  = QJsonObject::fromVariantMap(meta);
-  result[QStringLiteral("tags")]      = QJsonArray::fromVariantList(db.tagsForSession(sessionId));
+  const auto losses                   = meta.value(QStringLiteral("losses")).toList();
+  qint64 lossRecords                  = 0;
+  for (const auto& loss : losses)
+    lossRecords += loss.toMap().value(QStringLiteral("records")).toLongLong();
+
+  result[QStringLiteral("metadata")]    = QJsonObject::fromVariantMap(meta);
+  result[QStringLiteral("tags")]        = QJsonArray::fromVariantList(db.tagsForSession(sessionId));
+  result[QStringLiteral("losses")]      = QJsonArray::fromVariantList(losses);
+  result[QStringLiteral("lossRecords")] = lossRecords;
   return CommandResponse::makeSuccess(id, result);
 }
 

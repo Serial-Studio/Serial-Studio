@@ -53,6 +53,26 @@ public:
   void flush() override {}
 };
 
+/**
+ * @brief A consumer with no worker: nothing drains its queue, so a test can fill it and offer
+ *        more. The flush threshold sits above the capacity so no wake-up is ever requested.
+ */
+class UndrainedConsumer : public FrameConsumer<int> {
+public:
+  explicit UndrainedConsumer(size_t capacity)
+    : FrameConsumer<int>(FrameConsumerConfig{capacity, capacity * 64, 1000})
+  {}
+
+  void offer(int value) { enqueueData(value); }
+
+  [[nodiscard]] size_t room() const { return m_pendingQueue.max_capacity(); }
+
+  [[nodiscard]] size_t queued() const { return m_pendingQueue.size_approx(); }
+
+protected:
+  FrameConsumerWorkerBase* createWorker() override { return nullptr; }
+};
+
 }  // namespace
 
 static_assert(!std::is_copy_constructible_v<TimestampedFrame>);
@@ -82,6 +102,9 @@ private slots:
 
   void flushLatchCoalescesEveryPostUntilADrain();
   void flushLatchStartsUnclaimed();
+
+  void fullQueueCountsEveryItemItRefuses();
+  void disabledConsumerDiscardsWithoutCounting();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -280,6 +303,48 @@ void TstFrameConsumer::timestampedFramePtrRoundTripsThroughMakeShared()
   QCOMPARE(ptr->data.sourceId, 7);
   QCOMPARE(ptr->timestamp, explicitTimestamp);
   QCOMPARE(ptr.use_count(), long(1));
+}
+
+//--------------------------------------------------------------------------------------------------
+// Queue overruns (spec 0144)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief A recording sink whose queue is full discards what arrives next and counts exactly
+ *        that: nothing while there is room, one per item offered beyond it.
+ */
+void TstFrameConsumer::fullQueueCountsEveryItemItRefuses()
+{
+  UndrainedConsumer consumer(16);
+  const size_t room = consumer.room();
+  QVERIFY(room >= 16);
+
+  for (size_t i = 0; i < room; ++i)
+    consumer.offer(static_cast<int>(i));
+
+  QCOMPARE(consumer.queued(), room);
+  QCOMPARE(quint64(consumer.queueOverruns()), quint64(0));
+
+  for (int i = 0; i < 7; ++i)
+    consumer.offer(i);
+
+  QCOMPARE(consumer.queued(), room);
+  QCOMPARE(quint64(consumer.queueOverruns()), quint64(7));
+}
+
+/**
+ * @brief An item offered to a disabled consumer was never due to be recorded, so it is not a loss.
+ */
+void TstFrameConsumer::disabledConsumerDiscardsWithoutCounting()
+{
+  UndrainedConsumer consumer(16);
+  consumer.setConsumerEnabled(false);
+
+  for (int i = 0; i < 100; ++i)
+    consumer.offer(i);
+
+  QCOMPARE(consumer.queued(), size_t(0));
+  QCOMPARE(quint64(consumer.queueOverruns()), quint64(0));
 }
 
 //--------------------------------------------------------------------------------------------------

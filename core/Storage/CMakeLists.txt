@@ -100,6 +100,10 @@ if(BUILD_COMMERCIAL)
     Sessions/DatabaseManager/ReproducibilityVerifier.h
     Sessions/DatabaseWorker.h
     Sessions/Export.h
+    Sessions/LossLedger.h
+    Sessions/SessionMarks.h
+    Sessions/SessionOverview.h
+    Sessions/SessionOverviewWorker.h
     Sessions/HtmlReport.h
     Sessions/Player.h
     Sessions/ReportOptionsModel.h
@@ -121,9 +125,14 @@ if(BUILD_COMMERCIAL)
     Sessions/DatabaseManager.cpp
     Sessions/DatabaseManager/DatabaseSchema.cpp
     Sessions/DatabaseManager/SessionExporter.cpp
+    Sessions/DatabaseManager/SessionMarks.cpp
     Sessions/DatabaseManager/ReproducibilityVerifier.cpp
     Sessions/DatabaseWorker.cpp
+    Sessions/DatabaseWorkerMarks.cpp
+    Sessions/SessionOverviewWorker.cpp
     Sessions/Export.cpp
+    Sessions/ExportLosses.cpp
+    Sessions/ExportMarks.cpp
     Sessions/HtmlReport.cpp
     Sessions/Player.cpp
     Sessions/ReportOptionsModel.cpp

@@ -84,6 +84,14 @@ static QString s_dbPathOverride;
   return true;
 }
 
+/**
+ * @brief The live-session refusal for the facade's other translation units.
+ */
+bool Sessions::DatabaseManager::refuseLive(int sessionId) const
+{
+  return refuseLiveSession(m_bus, sessionId);
+}
+
 //--------------------------------------------------------------------------------------------------
 // Constructor & singleton
 //--------------------------------------------------------------------------------------------------
@@ -177,6 +185,7 @@ void Sessions::DatabaseManager::initWorker()
     m_worker, &DatabaseWorker::datasetListReady, this, &DatabaseManager::sessionDatasetsReady);
   connect(
     m_worker, &DatabaseWorker::streamStatsReady, this, &DatabaseManager::sessionStreamStatsReady);
+  connect(m_worker, &DatabaseWorker::marksGenerated, this, &DatabaseManager::marksGenerated);
   connect(m_worker,
           &DatabaseWorker::globalProjectJsonReady,
           this,
@@ -426,6 +435,8 @@ QVariantMap Sessions::DatabaseManager::sessionMetadata(int sessionId) const
     result["notes"]         = m.value("notes");
     result["frame_count"]   = m.value("frame_count");
     result["size_bytes"]    = m.value("size_bytes");
+    result["losses"]        = m.value("losses");
+    result["marks"]         = m.value("marks");
     return result;
   }
 
@@ -912,6 +923,7 @@ bool Sessions::DatabaseManager::replaySelectedSession()
 
   SS_ASSERT(m_player != nullptr, return false);
   m_player->openFile(m_filePath, m_selectedSessionId);
+  m_player->setMarkTimes(markTimesOf(m_selectedSessionId));
   return true;
 }
 

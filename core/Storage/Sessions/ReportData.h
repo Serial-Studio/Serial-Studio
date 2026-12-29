@@ -62,6 +62,24 @@ struct DatasetSeries {
 };
 
 /**
+ * @brief What a session lost at one site, summed over its sources (spec 0144).
+ */
+struct LossSummary {
+  QString site;
+  QString unit;
+  qint64 amount;
+};
+
+/**
+ * @brief One mark of the session, at its time from the session start (spec 0146).
+ */
+struct MarkSummary {
+  qint64 timestampNs;
+  QString label;
+  QString note;
+};
+
+/**
  * @brief Immutable data bundle describing a recorded session.
  */
 struct ReportData {
@@ -75,6 +93,8 @@ struct ReportData {
   QString notes;
   QStringList tags;
   std::vector<DatasetStats> datasets;
+  std::vector<LossSummary> losses;
+  std::vector<MarkSummary> marks;
 
   [[nodiscard]] static ReportData buildFromSession(QSqlDatabase& db,
                                                    int sessionId,

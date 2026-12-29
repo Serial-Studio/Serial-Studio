@@ -245,6 +245,8 @@ void Sessions::DatabaseWorker::deleteSession(int sessionId, quint64 token)
     "DELETE FROM stream_blocks WHERE session_id = ?",
     "DELETE FROM raw_bytes WHERE session_id = ?",
     "DELETE FROM table_snapshots WHERE session_id = ?",
+    "DELETE FROM session_losses WHERE session_id = ?",
+    "DELETE FROM session_marks WHERE session_id = ?",
     "DELETE FROM session_tags WHERE session_id = ?",
     "DELETE FROM columns WHERE session_id = ?",
     "DELETE FROM sessions WHERE session_id = ?",
@@ -1044,6 +1046,26 @@ void Sessions::DatabaseWorker::runStreamStatsLoad(int sessionId)
 //--------------------------------------------------------------------------------------------------
 
 /**
+ * @brief Every session's loss totals (spec 0144) as the list rows carry them, keyed by session
+ *        id: one grouped query for the whole archive instead of one per session.
+ */
+static QMap<int, QVariantList> lossTotalsBySession(const QSqlDatabase& db)
+{
+  QMap<int, QVariantList> bySession;
+  for (const auto& total : Sessions::sessionLossTotals(db)) {
+    QVariantMap entry;
+    entry["site"]     = total.site;
+    entry["sourceId"] = total.sourceId;
+    entry["amount"]   = total.amount;
+    entry["unit"]     = total.unit;
+    entry["records"]  = total.records;
+    bySession[total.sessionId].append(entry);
+  }
+
+  return bySession;
+}
+
+/**
  * @brief Reloads the session list cache from the open database.
  */
 void Sessions::DatabaseWorker::refreshSessionListInternal()
@@ -1051,6 +1073,11 @@ void Sessions::DatabaseWorker::refreshSessionListInternal()
   m_sessionList.clear();
   if (!m_db.isOpen())
     return;
+
+  const auto losses = lossTotalsBySession(m_db);
+  QMap<int, QVariantList> marks;
+  for (const auto& mark : Sessions::sessionMarks(m_db))
+    marks[mark.sessionId].append(markRow(mark));
 
   QSqlQuery q(m_db);
   q.prepare("SELECT s.session_id, s.project_title, s.started_at, s.ended_at, s.notes, "
@@ -1101,6 +1128,8 @@ void Sessions::DatabaseWorker::refreshSessionListInternal()
 
     row["tags"]       = tags;
     row["tag_labels"] = labels.join(", ");
+    row["losses"]     = losses.value(sessionId);
+    row["marks"]      = marks.value(sessionId);
 
     m_sessionList.append(row);
   }

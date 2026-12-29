@@ -29,6 +29,8 @@ namespace Sessions::DatabaseSchema {
 
 void createAll(QSqlQuery& q, int userVersion);
 void createTagTables(QSqlQuery& q);
+void createLossTable(QSqlQuery& q);
+void createMarksTable(QSqlQuery& q);
 void createBlockTable(QSqlQuery& q);
 void createSampleTables(QSqlQuery& q);
 void createStreamTables(QSqlQuery& q);

@@ -18,6 +18,7 @@
 #include <QTest>
 
 #include "Sessions/BlockReader.h"
+#include "Sessions/SessionOverview.h"
 
 // Spec 0055 R8: an archive recorded before the storage was unified must still open and decode.
 // The build under test no longer writes that layout, so this cannot be checked against a fixture
@@ -98,6 +99,9 @@ private slots:
   void legacyArchivesAreNotTreatedAsBlockBacked();
   void legacyReadingsRowsAreIntact();
   void legacyStreamBlocksStillDecode();
+  void legacyArchivesCarryNoLossInformation();
+  void legacyArchivesListNoMarks();
+  void legacyArchivesAreRefusedByTheSessionExplorer();
 };
 
 /**
@@ -211,6 +215,79 @@ void SessionsLegacyArchiveTest::legacyStreamBlocksStillDecode()
 
   QCOMPARE(blocks, 15);
   QCOMPARE(samples, static_cast<qint64>(7200));
+}
+
+/**
+ * @brief Loss records (spec 0144) arrived after both fixtures were captured. A reader that assumed
+ *        the table would fail on them; the probing one reports nothing and changes nothing.
+ */
+void SessionsLegacyArchiveTest::legacyArchivesCarryNoLossInformation()
+{
+  FixtureDb v1(QStringLiteral("legacy_v1_readings.db"), QStringLiteral("ss_legacy_v1_losses"));
+  FixtureDb v2(QStringLiteral("legacy_v2_stream.db"), QStringLiteral("ss_legacy_v2_losses"));
+  QVERIFY2(v1.ready() && v2.ready(), "legacy fixtures could not be opened");
+
+  const int v1Session = v1.scalar(QStringLiteral("SELECT MIN(session_id) FROM sessions"));
+  const int v2Session = v2.scalar(QStringLiteral("SELECT MIN(session_id) FROM sessions"));
+
+  QVERIFY(Sessions::sessionLossTotals(v1.db(), v1Session).empty());
+  QVERIFY(Sessions::sessionLossTotals(v2.db(), v2Session).empty());
+  QVERIFY(Sessions::sessionLossTotals(v1.db()).empty());
+
+  QVERIFY(!Sessions::archiveHasTable(v1.db(), QStringLiteral("session_losses")));
+  QVERIFY(!Sessions::archiveHasTable(v2.db(), QStringLiteral("session_losses")));
+  QCOMPARE(v1.userVersion(), 1);
+  QCOMPARE(v2.userVersion(), 2);
+}
+
+/**
+ * @brief Marks (spec 0146) arrived after both fixtures were captured: the probing reader lists
+ *        none, for one session or for all, and leaves the archive at its recorded version.
+ */
+void SessionsLegacyArchiveTest::legacyArchivesListNoMarks()
+{
+  FixtureDb v1(QStringLiteral("legacy_v1_readings.db"), QStringLiteral("ss_legacy_v1_marks"));
+  FixtureDb v2(QStringLiteral("legacy_v2_stream.db"), QStringLiteral("ss_legacy_v2_marks"));
+  QVERIFY2(v1.ready() && v2.ready(), "legacy fixtures could not be opened");
+
+  const int v1Session = v1.scalar(QStringLiteral("SELECT MIN(session_id) FROM sessions"));
+  const int v2Session = v2.scalar(QStringLiteral("SELECT MIN(session_id) FROM sessions"));
+
+  QVERIFY(Sessions::sessionMarks(v1.db(), v1Session).empty());
+  QVERIFY(Sessions::sessionMarks(v2.db(), v2Session).empty());
+  QVERIFY(Sessions::sessionMarks(v2.db()).empty());
+
+  QVERIFY(!Sessions::archiveHasTable(v1.db(), QStringLiteral("session_marks")));
+  QVERIFY(!Sessions::archiveHasTable(v2.db(), QStringLiteral("session_marks")));
+  QCOMPARE(v1.userVersion(), 1);
+  QCOMPARE(v2.userVersion(), 2);
+}
+
+/**
+ * @brief The session explorer (spec 0147) draws from block summaries the legacy tables never
+ *        stored: both fixtures get the stated refusal for the outline and for a dataset, with no
+ *        columns behind it, instead of an empty plot.
+ */
+void SessionsLegacyArchiveTest::legacyArchivesAreRefusedByTheSessionExplorer()
+{
+  FixtureDb v1(QStringLiteral("legacy_v1_readings.db"), QStringLiteral("ss_legacy_v1_overview"));
+  FixtureDb v2(QStringLiteral("legacy_v2_stream.db"), QStringLiteral("ss_legacy_v2_overview"));
+  QVERIFY2(v1.ready() && v2.ready(), "legacy fixtures could not be opened");
+
+  for (auto* fixture : {&v1, &v2}) {
+    const int session = fixture->scalar(QStringLiteral("SELECT MIN(session_id) FROM sessions"));
+    const auto status = Sessions::sessionOverviewStatus(fixture->db(), session);
+    QCOMPARE(status, Sessions::OverviewStatus::LegacyFormat);
+    QCOMPARE(Sessions::loadSessionOutline(fixture->db(), session).status, status);
+
+    const auto summary = Sessions::loadDatasetSummary(fixture->db(), session, 0);
+    QCOMPARE(summary.status, status);
+    QVERIFY(summary.blocks.empty());
+    QVERIFY(Sessions::reduceSummaryToColumns(summary, 0, 1'000'000'000, 100).front().empty());
+  }
+
+  QCOMPARE(v1.userVersion(), 1);
+  QCOMPARE(v2.userVersion(), 2);
 }
 
 QTEST_MAIN(SessionsLegacyArchiveTest)

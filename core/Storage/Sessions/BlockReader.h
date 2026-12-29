@@ -352,6 +352,99 @@ inline constexpr qint64 kSingleSampleReadMaxFrames = 256;
 }
 
 /**
+ * @brief One loss total of a session (spec 0144): what was lost where, for which source (-1 when
+ *        the site belongs to no source), and how many one-second records make it up.
+ */
+struct LossTotal {
+  int sessionId;
+  QString site;
+  int sourceId;
+  QString unit;
+  qint64 amount;
+  qint64 records;
+};
+
+/**
+ * @brief The loss totals of @p sessionId, or of every session when it is negative, grouped by
+ *        site and source. An archive recorded before the loss table existed has none: the table
+ *        is probed, never assumed, so a read-only legacy file reads as "no loss information".
+ */
+[[nodiscard]] inline std::vector<LossTotal> sessionLossTotals(const QSqlDatabase& db,
+                                                              int sessionId = -1)
+{
+  std::vector<LossTotal> totals;
+  if (!archiveHasTable(db, QStringLiteral("session_losses")))
+    return totals;
+
+  QSqlQuery q(db);
+  q.prepare(QStringLiteral("SELECT session_id, site, source_id, unit, SUM(amount), COUNT(*) "
+                           "FROM session_losses WHERE (? < 0 OR session_id = ?) "
+                           "GROUP BY session_id, site, source_id, unit "
+                           "ORDER BY session_id, site, source_id"));
+  q.addBindValue(sessionId);
+  q.addBindValue(sessionId);
+  if (!q.exec()) {
+    qWarning() << "[Sessions] loss totals query failed:" << q.lastError().text();
+    return totals;
+  }
+
+  while (q.next())
+    totals.push_back(LossTotal{q.value(0).toInt(),
+                               q.value(1).toString(),
+                               q.value(2).isNull() ? -1 : q.value(2).toInt(),
+                               q.value(3).toString(),
+                               q.value(4).toLongLong(),
+                               q.value(5).toLongLong()});
+
+  return totals;
+}
+
+/**
+ * @brief One mark of a session (spec 0146): a named moment on the session's time base.
+ */
+struct SessionMark {
+  int markId;
+  int sessionId;
+  qint64 timestampNs;
+  QString label;
+  QString note;
+  QString origin;
+};
+
+/**
+ * @brief The marks of @p sessionId in time order, or of every session when it is negative. The
+ *        table is probed, never assumed: an archive recorded before marks existed has none.
+ */
+[[nodiscard]] inline std::vector<SessionMark> sessionMarks(const QSqlDatabase& db,
+                                                           int sessionId = -1)
+{
+  std::vector<SessionMark> marks;
+  if (!archiveHasTable(db, QStringLiteral("session_marks")))
+    return marks;
+
+  QSqlQuery q(db);
+  q.prepare(QStringLiteral("SELECT mark_id, session_id, timestamp_ns, label, note, origin "
+                           "FROM session_marks WHERE (? < 0 OR session_id = ?) "
+                           "ORDER BY session_id, timestamp_ns, mark_id"));
+  q.addBindValue(sessionId);
+  q.addBindValue(sessionId);
+  if (!q.exec()) {
+    qWarning() << "[Sessions] marks query failed:" << q.lastError().text();
+    return marks;
+  }
+
+  while (q.next())
+    marks.push_back(SessionMark{q.value(0).toInt(),
+                                q.value(1).toInt(),
+                                q.value(2).toLongLong(),
+                                q.value(3).toString(),
+                                q.value(4).toString(),
+                                q.value(5).toString()});
+
+  return marks;
+}
+
+/**
  * @brief Whether @p sessionId's samples live in `blocks` (spec 0055) rather than the legacy
  *        `readings` table. Probed per session, not from PRAGMA user_version: opening a v1 archive
  *        with a current build migrates its schema, so the version says nothing about where an
@@ -369,6 +462,20 @@ inline constexpr qint64 kSingleSampleReadMaxFrames = 256;
     return false;
 
   return rows.next();
+}
+
+/**
+ * @brief The query for the blocks of one dataset that touch a time window, in time order. Binds:
+ *        session, dataset, window start minus the dataset's longest block, window end, window
+ *        start. The block start is bounded on BOTH sides: with only `t0_ns <= end` the engine
+ *        walks every earlier block of the dataset, which works and is slow (spec 0147).
+ */
+[[nodiscard]] inline QString blockWindowSql(const QString& columns)
+{
+  return QStringLiteral("SELECT %1 FROM blocks WHERE session_id = ? AND unique_id = ? "
+                        "AND t0_ns >= ? AND t0_ns <= ? AND t_end_ns >= ? "
+                        "ORDER BY t0_ns, block_id")
+    .arg(columns);
 }
 
 /**

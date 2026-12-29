@@ -76,6 +76,25 @@ static bool loadSessionHeader(QSqlDatabase& db, int sessionId, Sessions::ReportD
 }
 
 /**
+ * @brief The session's loss totals per site, summed over sources; empty for a clean session and
+ *        for an archive recorded before loss records existed.
+ */
+static std::vector<Sessions::LossSummary> loadLossSummary(const QSqlDatabase& db, int sessionId)
+{
+  std::vector<Sessions::LossSummary> summary;
+  for (const auto& total : Sessions::sessionLossTotals(db, sessionId)) {
+    if (!summary.empty() && summary.back().site == total.site) {
+      summary.back().amount += total.amount;
+      continue;
+    }
+
+    summary.push_back({total.site, total.unit, total.amount});
+  }
+
+  return summary;
+}
+
+/**
  * @brief Reads the dataset column metadata into a default-initialized DatasetStats vector.
  */
 static bool loadDatasetSkeleton(QSqlDatabase& db,
@@ -323,6 +342,9 @@ Sessions::ReportData Sessions::ReportData::buildFromSession(QSqlDatabase& db,
   loadEdgeValues(db, sessionId, datasets, true);
   loadEdgeValues(db, sessionId, datasets, false);
   loadSessionTags(db, sessionId, out);
+  out.losses = loadLossSummary(db, sessionId);
+  for (const auto& mark : sessionMarks(db, sessionId))
+    out.marks.push_back({mark.timestampNs, mark.label, mark.note});
 
   out.datasets = std::move(datasets);
   out.valid    = true;

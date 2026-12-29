@@ -38,7 +38,7 @@
   `writeFailed` flag, a `droppedBlocks` count, a queued `writeErrorChanged` to the GUI, `isOpen()`
   reading false afterwards (it is the recording indicator, so the latch folds into it rather than
   into a new property), and `finalizeSession` storing NULL digests instead of a fingerprint over
-  lost rows. `sessions.getStatus` exposes `writeFailed`, `rawOverruns`, `droppedBlocks` and
+  lost rows. `sessions.getStatus` exposes `writeFailed`, `rawOverruns`, `droppedBlocks`, `queueOverruns` and
   `currentSessionId`; CSV's interval mode closes and reports the same way its sparse path does.
 - **The live session cannot be edited out from under itself.** `sessions.delete` and the
   DatabaseManager's delete / notes / tag-assign verbs refuse
@@ -85,7 +85,7 @@
     arrays (one timestamp vector per group plus one value vector per channel, appended in
     `OnSample` order) and merges them k-way by key, so the memory bound is samples x
     channels-in-group rather than the old dense per-instant map.
-- **Sessions store one unified `blocks` table (spec 0055, introduced at schema `user_version` 3; `kUserVersion` is now 5)**: one row per
+- **Sessions store one unified `blocks` table (spec 0055, introduced at schema `user_version` 3; `kUserVersion` is now 7)**: one row per
   dataset per published block, for both lanes. `values_blob` + `raw_values` are little-endian
   float64, `texts`/`raw_texts` length-prefixed UTF-8 (a recorded value may contain commas, quotes
   or NULs, so delimiting would corrupt exactly the values worth recording), `times` present only
@@ -198,6 +198,54 @@
     `__datasets__` system table) against the last tick and enqueues changed registers to the
     worker, which batches them into `table_snapshots`. Replay does NOT need them (finals are
     replayed); they exist for post-hoc inspection.
+  - **Loss records (spec 0144)**: `session_losses` holds one row per loss site, source and
+    second. Every drop site is a counter and nothing else: `FrameConsumer::enqueueData` counts a
+    refused enqueue (`queueOverruns()`, one relaxed increment on the branch that already failed,
+    for CSV, MDF4 and the session sink alike), the snapshot and raw queues count theirs, and
+    `PipelineHost::sourceActivity()` returns per-source link drops and lost stream blocks. The
+    1 Hz main-thread sample (`Export::sampleSessionHealth`, `ExportLosses.cpp`) feeds those
+    totals to the pure `Sessions::LossLedger`, which turns growth into `LossEntry` values and
+    keeps what the loss queue refuses until the next tick; `closeFile()` samples once more
+    before the worker closes, and `closeResources()` writes the queue before `finalizeSession`.
+    A row's time is when the sample noticed the loss (steady clock against the session
+    baseline), never a sample's time. Loss rows are in NEITHER fingerprint. Readers go through
+    `sessionLossTotals()` in `BlockReader.h`, which probes for the table: a new `SELECT` over
+    `session_losses` that assumes it exists fails on an archive no current writer has opened.
+    The DDL and the one INSERT live in `LossLedger.h` so the worker and `tst_session_losses`
+    run the same SQL. `Export.cpp` sits just under the translation-unit cap: new exporter code
+    goes in a sibling file. Enforced: ctest:tst_session_losses.
+  - **Marks (spec 0146)**: `session_marks` holds named moments. A mark is not a sample:
+    `Export::addMark` (`ExportMarks.cpp`) stamps it once with the steady clock on the thread
+    that handled the command and pushes a `MarkEntry` on its own SPSC queue; the worker's
+    `writeMarks()` converts the stamp against the session baseline in its once-a-second pass
+    and before `finalizeSession`. A session exists only once its first batch is written, so a
+    mark asked for earlier is refused (`MarkRefusal::NoSession`), never held. Stored marks
+    ride in the Historian's session-list rows (`row["marks"]`, like `losses`), which is what
+    makes `sessions.listMarks` a synchronous read; `DatabaseWorkerMarks.cpp` holds update,
+    delete and the marks-from-data scan (`MarkEdgeFinder` over a `ReadingCursor`, one mark per
+    edge, refused above 1,000 per request), all refused for the live session. The limits, the
+    DDL, the one INSERT and the edge finder live in the header-only `SessionMarks.h` so both
+    workers and `tst_session_marks` run the same code. Marks are in NEITHER fingerprint, and
+    readers go through the probing `sessionMarks()` in `BlockReader.h`. Every `sessions.*`
+    mark command is denied in a sealed process with the rest of the namespace; the operator's
+    Mark command reaches `Export::placeMark()` from QML and is not an API call.
+    Enforced: ctest:tst_session_marks.
+  - **Session explorer (spec 0147)**: the whole-run view reads the per-block `min_value`,
+    `max_value`, `sum_value` and `finite_count` the recorder already stores, never the sample
+    blobs, until a view is past block resolution (fewer blocks in view than columns).
+    `SessionOverview.h` is header-only and pure: `loadDatasetSummary` (thinned by exact merges
+    above 500,000 blocks, never across a pause), `reduceSummaryToColumns`, the exact
+    `reduceToColumns` and `rangeStatistics` (whole blocks from summaries, cut blocks decoded),
+    and the polyline builders. A block is counted in the column it starts in, so counts are
+    conserved; one longer than a column draws its range in each column it crosses. A window
+    query bounds `t0_ns` on BOTH sides (`blockWindowSql`): one-sided, the engine walks every
+    earlier block of the dataset. A pause is a hole only against the sample spacing beside it,
+    never a fixed time. `Sessions::OverviewWorker` owns one read-only connection on the thread
+    of `Widgets::SessionExplorer`, the GUI-thread model, which redraws a zoom above block
+    resolution from memory; the API's `sessions.getOverview` opens its own connection through
+    `readOverview`. A pre-block session is refused by status (`OverviewStatus::LegacyFormat`),
+    not drawn empty. The plot widget's own zoom stops at 100x, so the explorer drives the
+    plot's X range itself. Enforced: ctest:tst_session_overview.
   - Per-sample tables use **surrogate rowid PKs** (`reading_id`, `raw_id`, `snapshot_id`
     `INTEGER PRIMARY KEY AUTOINCREMENT`) with covering indexes on
     `(session_id, unique_id, timestamp_ns)` and `(session_id, timestamp_ns)`. Use plain
@@ -227,7 +275,7 @@
   capture whose reader split CAN batches, so the verifier splits on replay only then: spec 0132), and the link-loss counters sampled
   at 1 Hz on the main thread (`Export::sampleSessionHealth`, delta-accumulated,
   decrease = reader reset). All new `sessions` columns are nullable; NULL means legacy
-  capture. The schema `PRAGMA user_version` is `kUserVersion` (5); migration is `migrateSessionsTable` (additive ALTERs,
+  capture. The schema `PRAGMA user_version` is `kUserVersion` (7); migration is `migrateSessionsTable` (additive ALTERs,
   same pattern as `migrateColumnsTable`).
 - **Verification is a child process** (`--verify-session <db> [--verify-session-id N]
   [--verify-keep-regen]`, pair with `--headless`): `CLI::runSessionVerification()` builds

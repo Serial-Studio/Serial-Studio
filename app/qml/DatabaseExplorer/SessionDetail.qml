@@ -40,6 +40,53 @@ Widgets.Pane {
   readonly property real minimumUsableWidth: 360
 
   //
+  // One line for what the session lost while recording, summed per site (spec 0144)
+  //
+  function lossSummary() {
+    const losses = root.metadata.losses || []
+    const amounts = {}
+    const order = []
+    for (let i = 0; i < losses.length; ++i) {
+      const site = losses[i].site
+      if (amounts[site] === undefined) {
+        amounts[site] = 0
+        order.push(site)
+      }
+
+      amounts[site] += losses[i].amount
+    }
+
+    const parts = []
+    for (let j = 0; j < order.length; ++j)
+      parts.push(root.lossPhrase(order[j], amounts[order[j]]))
+
+    return parts.join(", ")
+  }
+
+  //
+  // Maps a loss site to user-facing text; an unknown site keeps its stored name
+  //
+  function lossPhrase(site, amount) {
+    const count = Number(amount).toLocaleString(Qt.locale(), "f", 0)
+    if (site === "link-queue")
+      return qsTr("%1 frames dropped by a full link queue").arg(count)
+
+    if (site === "stream-block")
+      return qsTr("%1 stream blocks lost before publication").arg(count)
+
+    if (site === "recorder-queue")
+      return qsTr("%1 blocks discarded by a full recorder queue").arg(count)
+
+    if (site === "raw-queue")
+      return qsTr("%1 raw byte chunks discarded").arg(count)
+
+    if (site === "snapshot-queue")
+      return qsTr("%1 variable snapshots discarded").arg(count)
+
+    return count + " (" + site + ")"
+  }
+
+  //
   // Maps a regression drift verdict to user-facing text
   //
   function driftLabel(verdict) {
@@ -76,6 +123,34 @@ Widgets.Pane {
     || (Cpp_CommercialBuild
         && root.sessionId >= 0
         && root.sessionId === Cpp_Sessions_Export.currentSessionId)
+
+  //
+  // Session explorer window the detail toolbar's Explore and Compare With commands open
+  //
+  property var explorerWindow: null
+
+  //
+  // Marks of the selected session (spec 0146). A mark is edited only on a completed session
+  // and never in operator mode; the file lock refuses deletion alone, as it does for sessions.
+  //
+  property int editingMarkId: -1
+  readonly property var marks: Cpp_Sessions_Manager.selectedSessionMarks
+  readonly property bool markEditsAllowed:
+    !root.operatorMode
+    && root.sessionId >= 0
+    && root.sessionId !== Cpp_Sessions_Export.currentSessionId
+
+  //
+  // Formats a mark's time from the start of its session as H:MM:SS.t
+  //
+  function markTime(seconds) {
+    const tenths  = Math.max(0, Math.floor((Number(seconds) || 0) * 10))
+    const hours   = Math.floor(tenths / 36000)
+    const minutes = Math.floor((tenths % 36000) / 600)
+    const whole   = Math.floor((tenths % 600) / 10)
+    return hours + ":" + String(minutes).padStart(2, "0") + ":"
+        + String(whole).padStart(2, "0") + "." + (tenths % 10)
+  }
 
   //
   // Formats a session's recorded payload size. Frame count was a misleading metric for stream
@@ -137,6 +212,7 @@ Widgets.Pane {
       if (root.sessionId === root.comparisonSessionId)
         return
 
+      root.editingMarkId = -1
       root.comparisonSessionId = root.sessionId
       root.streamStats = []
       root.regression = {}
@@ -174,6 +250,13 @@ Widgets.Pane {
   //
   DriftReportDialog {
     id: _driftDialog
+  }
+
+  //
+  // Dataset and value picker for marks generated from recorded data (spec 0146)
+  //
+  MarksFromDataDialog {
+    id: _marksFromDataDialog
   }
 
   //
@@ -223,6 +306,7 @@ Widgets.Pane {
         id: _detailBindings
 
         reportDialog: _reportDialog
+        explorerWindow: root.explorerWindow
       }
 
       Commands.CommandModel {
@@ -347,6 +431,24 @@ Widgets.Pane {
             color: Cpp_ThemeManager.colors["text"]
             font: Cpp_Misc_CommonFonts.monoFont
           }
+
+          Label {
+            opacity: 0.6
+            visible: lossLabel.visible
+            text: qsTr("Data lost:")
+            Layout.alignment: Qt.AlignTop
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.boldUiFont
+          }
+          Label {
+            id: lossLabel
+
+            Layout.fillWidth: true
+            wrapMode: Text.WordWrap
+            text: root.lossSummary()
+            visible: text.length > 0
+            color: Cpp_ThemeManager.colors["alarm"]
+          }
         }
 
         //
@@ -386,6 +488,197 @@ Widgets.Pane {
           }
 
           onEditingFinished: commitNotes()
+        }
+
+        //
+        // Marks section
+        //
+        RowLayout {
+          spacing: 8
+          Layout.fillWidth: true
+
+          Label {
+            Layout.fillWidth: true
+            text: qsTr("Marks")
+            color: Cpp_ThemeManager.colors["text"]
+            font: Cpp_Misc_CommonFonts.customUiFont(0.8, true)
+            Component.onCompleted: font.capitalization = Font.AllUppercase
+          }
+
+          Widgets.PushButton {
+            visible: root.markEditsAllowed
+            text: qsTr("Marks from Data…")
+            objectName: "sessions.marksFromData"
+            onClicked: _marksFromDataDialog.openFor(root.sessionId)
+          }
+        }
+
+        Label {
+          opacity: 0.6
+          Layout.fillWidth: true
+          wrapMode: Text.WordWrap
+          visible: root.marks.length === 0
+          font: Cpp_Misc_CommonFonts.uiFont
+          color: Cpp_ThemeManager.colors["text"]
+          text: qsTr("No marks. Use the Mark command while a session is being recorded.")
+        }
+
+        //
+        // Mark list: a view, since a session may hold thousands of marks
+        //
+        ListView {
+          id: _marksView
+
+          clip: true
+          spacing: 2
+          model: root.marks
+          Layout.fillWidth: true
+          visible: root.marks.length > 0
+          boundsBehavior: Flickable.StopAtBounds
+          Layout.preferredHeight: Math.min(contentHeight, 220)
+
+          ScrollBar.vertical: ScrollBar {}
+
+          delegate: Rectangle {
+            id: _markRow
+
+            required property var modelData
+            readonly property bool editing: root.editingMarkId === modelData.markId
+
+            border.width: 1
+            width: ListView.view.width
+            implicitHeight: _markLayout.implicitHeight + 8
+            color: Cpp_ThemeManager.colors["base"]
+            border.color: Cpp_ThemeManager.colors["groupbox_border"]
+
+            function commit() {
+              const label = _markName.text.trim()
+              if (label.length === 0)
+                return
+
+              Cpp_Sessions_Manager.updateMark(modelData.markId, label, _markNote.text)
+              root.editingMarkId = -1
+            }
+
+            TapHandler {
+              enabled: !root.operatorMode && !_markRow.editing
+              onDoubleTapped: Cpp_Sessions_Manager.replayAtMark(_markRow.modelData.markId)
+            }
+
+            RowLayout {
+              id: _markLayout
+
+              spacing: 8
+              anchors {
+                leftMargin: 8
+                rightMargin: 4
+                left: parent.left
+                right: parent.right
+                verticalCenter: parent.verticalCenter
+              }
+
+              Label {
+                font: Cpp_Misc_CommonFonts.monoFont
+                color: Cpp_ThemeManager.colors["text"]
+                text: root.markTime(_markRow.modelData.seconds)
+              }
+
+              Label {
+                elide: Text.ElideRight
+                visible: !_markRow.editing
+                text: _markRow.modelData.label
+                font: Cpp_Misc_CommonFonts.boldUiFont
+                color: Cpp_ThemeManager.colors["text"]
+                Layout.maximumWidth: _markRow.width * 0.4
+              }
+
+              Label {
+                opacity: 0.7
+                Layout.fillWidth: true
+                elide: Text.ElideRight
+                visible: !_markRow.editing
+                font: Cpp_Misc_CommonFonts.uiFont
+                text: _markRow.modelData.note || ""
+                color: Cpp_ThemeManager.colors["text"]
+              }
+
+              Widgets.LineField {
+                id: _markName
+
+                maximumLength: 128
+                visible: _markRow.editing
+                Layout.preferredWidth: 140
+                onAccepted: _markRow.commit()
+                placeholderText: qsTr("Name")
+                objectName: "sessions.mark.name"
+                font: Cpp_Misc_CommonFonts.uiFont
+              }
+
+              Widgets.LineField {
+                id: _markNote
+
+                maximumLength: 4096
+                Layout.fillWidth: true
+                visible: _markRow.editing
+                onAccepted: _markRow.commit()
+                placeholderText: qsTr("Note")
+                objectName: "sessions.mark.note"
+                font: Cpp_Misc_CommonFonts.uiFont
+              }
+
+              Widgets.IconButton {
+                iconSize: 14
+                objectName: "sessions.mark.replay"
+                icon.source: "qrc:/icons/buttons/play.svg"
+                ToolTip.text: qsTr("Replay from this mark")
+                visible: !root.operatorMode && !_markRow.editing
+                onClicked: Cpp_Sessions_Manager.replayAtMark(_markRow.modelData.markId)
+              }
+
+              Widgets.IconButton {
+                iconSize: 14
+                objectName: "sessions.mark.edit"
+                ToolTip.text: qsTr("Rename or annotate")
+                icon.source: "qrc:/icons/buttons/rename.svg"
+                visible: root.markEditsAllowed && !_markRow.editing
+                onClicked: {
+                  _markName.text = _markRow.modelData.label
+                  _markNote.text = _markRow.modelData.note || ""
+                  root.editingMarkId = _markRow.modelData.markId
+                  _markName.forceActiveFocus()
+                }
+              }
+
+              Widgets.IconButton {
+                iconSize: 14
+                objectName: "sessions.mark.delete"
+                enabled: !Cpp_Sessions_Manager.locked
+                ToolTip.text: qsTr("Delete this mark")
+                icon.source: "qrc:/icons/buttons/trash.svg"
+                visible: root.markEditsAllowed && !_markRow.editing
+                onClicked: Cpp_Sessions_Manager.deleteMark(_markRow.modelData.markId)
+              }
+
+              Widgets.IconButton {
+                iconSize: 14
+                visible: _markRow.editing
+                ToolTip.text: qsTr("Save")
+                onClicked: _markRow.commit()
+                objectName: "sessions.mark.save"
+                enabled: _markName.text.trim().length > 0
+                icon.source: "qrc:/icons/buttons/apply.svg"
+              }
+
+              Widgets.IconButton {
+                iconSize: 14
+                visible: _markRow.editing
+                ToolTip.text: qsTr("Cancel")
+                onClicked: root.editingMarkId = -1
+                objectName: "sessions.mark.cancel"
+                icon.source: "qrc:/icons/buttons/cancel.svg"
+              }
+            }
+          }
         }
 
         //

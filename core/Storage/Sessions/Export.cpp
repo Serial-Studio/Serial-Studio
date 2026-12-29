@@ -99,6 +99,8 @@ Sessions::ExportWorker::ExportWorker(
   , m_pinBaselineToInjectionEpoch(pinBaselineToInjectionEpoch)
   , m_writeFailure(writeFailure)
   , m_droppedBlocks(droppedBlocks)
+  , m_lossQueue(nullptr)
+  , m_markQueue(nullptr)
 {
   SS_ASSERT_LOG(rawQueue != nullptr);
   SS_ASSERT_LOG(snapshotQueue != nullptr);
@@ -127,7 +129,10 @@ void Sessions::ExportWorker::closeResources()
   if (!m_dbOpen)
     return;
 
+  writeLosses();
+  writeMarks();
   finalizeSession();
+  discardMarks();
 
   TableSnapshotEntry staleSnapshot;
   while (m_snapshotQueue->try_dequeue(staleSnapshot)) {
@@ -178,6 +183,8 @@ void Sessions::ExportWorker::processData()
 
   writeRawBytes();
   writeTableSnapshots();
+  writeLosses();
+  writeMarks();
 }
 
 /**
@@ -866,6 +873,10 @@ Sessions::Export::Export()
   , m_licenseReplay(false)
   , m_rawBytesQueue(8192)
   , m_tableSnapshotQueue(1024)
+  , m_lossQueue(256)
+  , m_markQueue(64)
+  , m_markSessionId(-1)
+  , m_marksPlaced(0)
   , m_controlScriptSeen(false)
   , m_writeFailure(false)
   , m_rawOverruns(0)
@@ -875,6 +886,7 @@ Sessions::Export::Export()
   , m_linkOverflowBytes(0)
   , m_lastLinkDroppedSample(0)
   , m_lastLinkOverflowSample(0)
+  , m_snapshotOverruns(0)
   , m_appState(&DataModel::pipelineModules().appState)
   , m_projectModel(&DataModel::pipelineModules().projectModel)
   , m_frameBuilder(&DataModel::pipelineModules().frameBuilder)
@@ -984,6 +996,7 @@ int Sessions::Export::currentSessionId() const
  */
 void Sessions::Export::closeFile()
 {
+  flushLossLedger();
   closeWorkerResources();
 
   if (m_isOpen.exchange(false, std::memory_order_relaxed))
@@ -1259,52 +1272,6 @@ void Sessions::Export::setRegressionBaselinePinned(const bool pinned)
 }
 
 /**
- * @brief Re-baselines the link-loss delta accumulators and the control-script sticky flag at
- *        session open, so pre-session drops never count against the new session.
- */
-void Sessions::Export::resetSessionHealthBaseline()
-{
-  SS_ASSERT(m_controlScript != nullptr, return);
-  SS_ASSERT(m_pipelineHost != nullptr, return);
-
-  m_rawOverruns.store(0, std::memory_order_relaxed);
-
-  const auto stats         = m_pipelineHost->linkStats();
-  m_lastLinkDroppedSample  = stats.droppedFrames;
-  m_lastLinkOverflowSample = stats.overflowBytes;
-  m_linkDroppedFrames.store(0, std::memory_order_relaxed);
-  m_linkOverflowBytes.store(0, std::memory_order_relaxed);
-  m_controlScriptSeen.store(m_controlScript->running(), std::memory_order_relaxed);
-}
-
-/**
- * @brief Main-thread 1 Hz sample of the session-health classification inputs: sticky
- *        control-script flag and link-loss counter deltas (a decrease means a reader reset).
- */
-void Sessions::Export::sampleSessionHealth()
-{
-  SS_ASSERT(m_controlScript != nullptr, return);
-  SS_ASSERT(m_pipelineHost != nullptr, return);
-
-  if (m_controlScript->running())
-    m_controlScriptSeen.store(true, std::memory_order_relaxed);
-
-  const auto stats = m_pipelineHost->linkStats();
-
-  const quint64 droppedDelta  = stats.droppedFrames >= m_lastLinkDroppedSample
-                                ? stats.droppedFrames - m_lastLinkDroppedSample
-                                : stats.droppedFrames;
-  const quint64 overflowDelta = stats.overflowBytes >= m_lastLinkOverflowSample
-                                ? stats.overflowBytes - m_lastLinkOverflowSample
-                                : stats.overflowBytes;
-
-  m_lastLinkDroppedSample  = stats.droppedFrames;
-  m_lastLinkOverflowSample = stats.overflowBytes;
-  m_linkDroppedFrames.fetch_add(droppedDelta, std::memory_order_relaxed);
-  m_linkOverflowBytes.fetch_add(overflowDelta, std::memory_order_relaxed);
-}
-
-/**
  * @brief Main-thread 1 Hz poll: diffs the live data-table store against the last captured
  *        state and enqueues changed registers for the table_snapshots table.
  */
@@ -1359,7 +1326,8 @@ void Sessions::Export::captureTableSnapshots()
       entry.tableName    = t.key();
       entry.registerName = r.key();
       entry.value        = r.value();
-      m_tableSnapshotQueue.try_enqueue(std::move(entry));
+      if (!m_tableSnapshotQueue.try_enqueue(std::move(entry))) [[unlikely]]
+        m_snapshotOverruns.fetch_add(1, std::memory_order_relaxed);
     }
   }
 
@@ -1445,6 +1413,9 @@ DataModel::FrameConsumerWorkerBase* Sessions::Export::createWorker()
                              &m_pinBaselineToInjectionEpoch,
                              &m_writeFailure,
                              &m_droppedBlocks);
+  w->bindLossQueue(&m_lossQueue);
+  w->bindMarkQueue(&m_markQueue);
+  connect(w, &ExportWorker::markStored, this, &Export::onWorkerMarkStored, Qt::QueuedConnection);
   connect(w,
           &DataModel::FrameConsumerWorkerBase::resourceOpenChanged,
           this,

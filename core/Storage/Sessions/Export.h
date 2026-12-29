@@ -38,6 +38,8 @@
 #include "IO/PipelineHost.h"
 #include "Sessions/BlockCompactor.h"
 #include "Sessions/BlockFingerprint.h"
+#include "Sessions/LossLedger.h"
+#include "Sessions/SessionMarks.h"
 
 class AppState;
 
@@ -83,6 +85,7 @@ class ExportWorker : public DataModel::FrameConsumerWorker<DataModel::DataBlockP
 signals:
   void sessionIdAssigned(int sessionId);
   void writeFailed();
+  void markStored(const QString& label, qint64 timestampNs, bool ok);
 
 public:
   ExportWorker(moodycamel::ReaderWriterQueue<DataModel::DataBlockPtr>* blockQueue,
@@ -104,6 +107,8 @@ public:
   void closeResources() override;
   [[nodiscard]] bool isResourceOpen() const override;
   void processData() override;
+  void bindLossQueue(moodycamel::ReaderWriterQueue<LossEntry>* queue);
+  void bindMarkQueue(moodycamel::ReaderWriterQueue<MarkEntry>* queue);
 
 public slots:
   void setTemplateFrame(const DataModel::Frame& frame);
@@ -121,6 +126,9 @@ private:
   void prepareHotpathQueries();
   void writeRawBytes();
   void writeTableSnapshots();
+  void writeLosses();
+  void writeMarks();
+  void discardMarks();
   void writeBlocks(const DataModel::DataBlockPtr& block);
   void insertBlockRow(const DataModel::DataBlock& block,
                       const DataModel::BlockColumn& column,
@@ -161,6 +169,8 @@ private:
   const std::atomic<bool>* m_pinBaselineToInjectionEpoch;
   std::atomic<bool>* m_writeFailure;
   std::atomic<quint64>* m_droppedBlocks;
+  moodycamel::ReaderWriterQueue<LossEntry>* m_lossQueue;
+  moodycamel::ReaderWriterQueue<MarkEntry>* m_markQueue;
 };
 
 /**
@@ -212,6 +222,8 @@ public:
   [[nodiscard]] int currentSessionId() const;
   [[nodiscard]] quint64 rawOverruns() const;
   [[nodiscard]] quint64 droppedBlocks() const;
+  [[nodiscard]] quint64 snapshotOverruns() const;
+  [[nodiscard]] MarkRequest addMark(const QString& label, const QString& note, MarkOrigin origin);
 
   [[nodiscard]] static int currentSessionIdOrNone();
 
@@ -224,6 +236,7 @@ public slots:
   void ingestBlock(const DataModel::DataBlockPtr& block) override;
   void hotpathTxRawBytes(int deviceId, const IO::CapturedDataPtr& data);
   void onDeviceBytes(int deviceId, const IO::CapturedDataPtr& data) override;
+  void placeMark();
 
 protected:
   DataModel::FrameConsumerWorkerBase* createWorker() override;
@@ -236,6 +249,7 @@ private slots:
   void onWorkerSessionIdAssigned(int sessionId);
   void refreshViewStateSnapshot(const QString& json);
   void pushViewStateToWorker();
+  void onWorkerMarkStored(const QString& label, qint64 timestampNs, bool ok);
 
 private:
   void wireViewState();
@@ -244,6 +258,9 @@ private:
   void refreshTemplateFrame();
   void resetSessionHealthBaseline();
   void sampleSessionHealth();
+  void flushLossLedger();
+  void offerLosses();
+  [[nodiscard]] std::vector<LossReading> lossReadings() const;
 
 private:
   static constexpr std::size_t kCacheLine = 64;
@@ -258,6 +275,10 @@ private:
 
   moodycamel::ReaderWriterQueue<TimestampedRawBytes> m_rawBytesQueue;
   moodycamel::ReaderWriterQueue<TableSnapshotEntry> m_tableSnapshotQueue;
+  moodycamel::ReaderWriterQueue<LossEntry> m_lossQueue;
+  moodycamel::ReaderWriterQueue<MarkEntry> m_markQueue;
+  int m_markSessionId;
+  int m_marksPlaced;
 
   QMap<QString, QMap<QString, DataModel::RegisterValue>> m_lastTableSnapshot;
 
@@ -275,6 +296,8 @@ private:
   alignas(kCacheLine) std::atomic<quint64> m_linkOverflowBytes;
   quint64 m_lastLinkDroppedSample;
   quint64 m_lastLinkOverflowSample;
+  alignas(kCacheLine) std::atomic<quint64> m_snapshotOverruns;
+  LossLedger m_lossLedger;
 
   AppState* m_appState;
   DataModel::ProjectModel* m_projectModel;

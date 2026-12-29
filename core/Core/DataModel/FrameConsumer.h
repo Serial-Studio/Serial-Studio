@@ -24,6 +24,7 @@
 #include <atomic>
 #include <chrono>
 #include <cstddef>
+#include <cstdint>
 #include <new>
 #include <QCoreApplication>
 #include <QDebug>
@@ -257,6 +258,7 @@ public:
     , m_queueSize(0)
     , m_worker(nullptr)
     , m_timer(nullptr)
+    , m_queueOverruns(0)
   {}
 
   /**
@@ -369,6 +371,15 @@ public:
     m_consumerEnabled.store(enabled, std::memory_order_relaxed);
   }
 
+  /**
+   * @brief Items discarded because the queue was full, since this consumer was built (spec 0144).
+   *        Pulled at 1 Hz by the loss sample and the Problem Center; nothing is emitted for a drop.
+   */
+  [[nodiscard]] std::uint64_t queueOverruns() const noexcept
+  {
+    return m_queueOverruns.load(std::memory_order_relaxed);
+  }
+
 protected:
   /**
    * @brief Factory method to create the worker object.
@@ -376,15 +387,18 @@ protected:
   virtual FrameConsumerWorkerBase* createWorker() = 0;
 
   /**
-   * @brief Enqueues a data item for processing on the worker thread.
+   * @brief Enqueues a data item for processing on the worker thread. A full queue discards the
+   *        item and counts it, on that branch only: the path that enqueues gains nothing.
    */
   void enqueueData(const T& item)
   {
     if (!m_consumerEnabled.load(std::memory_order_relaxed))
       return;
 
-    if (!m_pendingQueue.try_enqueue(item))
+    if (!m_pendingQueue.try_enqueue(item)) [[unlikely]] {
+      m_queueOverruns.fetch_add(1, std::memory_order_relaxed);
       return;
+    }
 
     const auto size = m_queueSize.fetch_add(1, std::memory_order_relaxed) + 1;
     if (size >= m_config.flushThreshold)
@@ -432,6 +446,7 @@ protected:
   QThread m_workerThread;
   FrameConsumerWorkerBase* m_worker;
   QTimer* m_timer;
+  std::atomic<std::uint64_t> m_queueOverruns;
 };
 
 }  // namespace DataModel

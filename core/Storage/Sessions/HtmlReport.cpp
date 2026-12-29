@@ -44,6 +44,7 @@
 #  endif
 
 #  include "Core/DataModel/Frame.h"
+#  include "Sessions/LossLedger.h"
 
 //--------------------------------------------------------------------------------------------------
 // File-local helpers
@@ -416,7 +417,66 @@ QString Sessions::HtmlReport::buildCoverSection() const
 //--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Builds the definition-grid block plus tags and notes.
+ * @brief One loss total as a sentence fragment (spec 0144). A site this build does not know keeps
+ *        its stored name and unit, so a newer archive still reports what it lost.
+ */
+static QString lossPhrase(const Sessions::LossSummary& loss)
+{
+  const QString amount = QString::number(loss.amount);
+  if (loss.site == QLatin1String(Sessions::lossSiteName(Sessions::LossSite::LinkQueue)))
+    return Sessions::HtmlReport::tr("%1 frames dropped by a full link queue").arg(amount);
+
+  if (loss.site == QLatin1String(Sessions::lossSiteName(Sessions::LossSite::StreamBlock)))
+    return Sessions::HtmlReport::tr("%1 stream blocks lost before publication").arg(amount);
+
+  if (loss.site == QLatin1String(Sessions::lossSiteName(Sessions::LossSite::RecorderQueue)))
+    return Sessions::HtmlReport::tr("%1 blocks discarded by a full recorder queue").arg(amount);
+
+  if (loss.site == QLatin1String(Sessions::lossSiteName(Sessions::LossSite::RawQueue)))
+    return Sessions::HtmlReport::tr("%1 raw byte chunks discarded").arg(amount);
+
+  if (loss.site == QLatin1String(Sessions::lossSiteName(Sessions::LossSite::SnapshotQueue)))
+    return Sessions::HtmlReport::tr("%1 variable snapshots discarded").arg(amount);
+
+  return QStringLiteral("%1 %2 (%3)").arg(amount, loss.unit, loss.site);
+}
+
+/**
+ * @brief The session's marks, one line each at its time from the session start (spec 0146). A
+ *        report lists the first 200, since a session may hold thousands, and says how many follow.
+ */
+static QString marksBlock(const std::vector<Sessions::MarkSummary>& marks, const QString& title)
+{
+  constexpr size_t kListed = 200;
+  if (marks.empty())
+    return QString();
+
+  QStringList lines;
+  const size_t listed = std::min(marks.size(), kListed);
+  for (size_t i = 0; i < listed; ++i) {
+    const auto& mark     = marks[i];
+    const qint64 tenths  = std::max<qint64>(0, mark.timestampNs / 100'000'000);
+    auto line            = QString::asprintf("%lld:%02lld:%02lld.%lld  ",
+                                             static_cast<long long>(tenths / 36000),
+                                             static_cast<long long>((tenths / 600) % 60),
+                                             static_cast<long long>((tenths / 10) % 60),
+                                             static_cast<long long>(tenths % 10));
+    line                += mark.label;
+    if (!mark.note.trimmed().isEmpty())
+      line += QStringLiteral(": ") + mark.note.simplified();
+
+    lines.append(escapeHtml(line));
+  }
+
+  if (marks.size() > listed)
+    lines.append(QStringLiteral("+ %1").arg(marks.size() - listed));
+
+  return QStringLiteral("<div class=\"notes-label\">%1</div><div class=\"notes\">%2</div>")
+    .arg(escapeHtml(title), lines.join(QLatin1Char('\n')));
+}
+
+/**
+ * @brief Builds the definition-grid block plus tags, notes and marks.
  */
 QString Sessions::HtmlReport::buildMetadataSection() const
 {
@@ -425,7 +485,7 @@ QString Sessions::HtmlReport::buildMetadataSection() const
     QString value;
   };
 
-  const std::vector<Row> rows = {
+  std::vector<Row> rows = {
     // code-verify off
     {          tr("Project"), m_data.projectTitle.isEmpty() ? QStringLiteral("—") : m_data.projectTitle},
     // code-verify on
@@ -436,6 +496,13 @@ QString Sessions::HtmlReport::buildMetadataSection() const
     { tr("Samples acquired"),                                        QString::number(m_data.frameCount)},
     {tr("Parameters logged"),                                   QString::number(m_data.datasets.size())},
   };
+
+  QStringList lost;
+  for (const auto& loss : m_data.losses)
+    lost.append(lossPhrase(loss));
+
+  if (!lost.isEmpty())
+    rows.push_back({tr("Data lost while recording"), lost.join(QStringLiteral(", "))});
 
   QString defs;
   for (const auto& row : rows) {
@@ -463,9 +530,13 @@ QString Sessions::HtmlReport::buildMetadataSection() const
   return QStringLiteral("<section class=\"section\">"
                         "<h2>%1</h2>"
                         "<dl class=\"defs\">%2%3</dl>"
-                        "%4"
+                        "%4%5"
                         "</section>")
-    .arg(escapeHtml(tr("Test Information")), defs, tagsBlock, notesBlock);
+    .arg(escapeHtml(tr("Test Information")),
+         defs,
+         tagsBlock,
+         notesBlock,
+         marksBlock(m_data.marks, tr("Marks")));
 }
 
 //--------------------------------------------------------------------------------------------------

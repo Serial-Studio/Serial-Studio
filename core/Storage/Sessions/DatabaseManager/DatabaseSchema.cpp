@@ -20,6 +20,9 @@
 #  include <QSqlQuery>
 #  include <QString>
 
+#  include "Sessions/LossLedger.h"
+#  include "Sessions/SessionMarks.h"
+
 /**
  * @brief Reports whether @p table already has a column named @p column.
  */
@@ -53,6 +56,8 @@ void Sessions::DatabaseSchema::createAll(QSqlQuery& q, int userVersion)
   createTagTables(q);
   createProjectMetadata(q);
   createVerifications(q);
+  createLossTable(q);
+  createMarksTable(q);
   q.exec(QStringLiteral("PRAGMA user_version = %1").arg(userVersion));
 }
 
@@ -296,6 +301,26 @@ void Sessions::DatabaseSchema::createVerifications(QSqlQuery& q)
          ")");
   q.exec("CREATE INDEX IF NOT EXISTS idx_verifications_session "
          "ON verifications (session_id, verification_id)");
+}
+
+/**
+ * @brief Creates the loss-record table (spec 0144): additive, so an archive that predates it
+ *        gains an empty one the first time a writer opens it, and readers probe for it.
+ */
+void Sessions::DatabaseSchema::createLossTable(QSqlQuery& q)
+{
+  q.exec(QString::fromLatin1(kLossTableSql));
+  q.exec(QString::fromLatin1(kLossIndexSql));
+}
+
+/**
+ * @brief Creates the session-marks table (spec 0146): additive, like the loss table, so readers
+ *        probe for it and an archive that predates it lists no marks.
+ */
+void Sessions::DatabaseSchema::createMarksTable(QSqlQuery& q)
+{
+  q.exec(QString::fromLatin1(kMarkTableSql));
+  q.exec(QString::fromLatin1(kMarkIndexSql));
 }
 
 #endif

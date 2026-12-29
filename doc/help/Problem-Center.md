@@ -86,6 +86,7 @@ One checker lists at most 50 findings per run; past that, its last row is a noti
 | `checksum-failures` | Warning | At least 20 checksummed frames have been seen and 5% or more failed. |
 | `dropped-frames` | Warning | The frame queue overflowed and frames were discarded. Lower the data rate, simplify the frame parser, or put fewer widgets on the dashboard. |
 | `stream-blocks-lost` | Warning | An audio source, or any source running the stream lane, discarded whole blocks of samples before they reached the dashboard or the recorder. One finding per affected source, counted from the moment the link opened. Move data-table calls out of that source's per-block transforms, simplify the transforms, or lower the block rate. |
+| `recorder-blocks-lost` | Warning | A file recorder (CSV, MDF4 or the session recorder) could not keep up, its queue filled, and it discarded blocks of samples, so the file has a gap. One finding per recorder, counted from the moment its file opened and shown until the file closes. Record to a faster disk, record fewer datasets, or lower the data rate. A session file also stores the loss; see [Loss records](Historian.md#loss-records). |
 | `parse-thinning` | Warning | Data arrives faster than the scripts can process it, so Serial Studio is skipping some incoming data to keep up. Simplify the frame parser or lower the data rate. |
 | `buffer-overflow` | Warning | Bytes were discarded because the receive buffer filled before they were read. Lower the data rate, or confirm the frames end with the configured delimiter. |
 

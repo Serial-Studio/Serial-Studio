@@ -42,13 +42,15 @@ The **Historian** button on the toolbar opens the Historian. Without an active P
 
 In operator mode (see [Operator Deployments](Operator-Deployments.md)) the Historian opens only while Historian Database is on, and it shows only the current project's database.
 
-Select a session, then use the toolbar buttons (**Replay**, **Export CSV**, **Export PDF**, **Restore Project**, **Delete**; **Lock** applies to the whole file) to:
+Select a session, then use the toolbar buttons (**Replay**, **Explore**, **Compare With**, **Export CSV**, **Export PDF**, **Restore Project**, **Delete**; **Lock** applies to the whole file) to:
 
 - Replay it through the dashboard.
+- [Explore](#exploring-a-session) it: see the whole run of the datasets you choose in one plot, zoom down to single samples, and lay a second session over it.
 - Export it to CSV: final (post-transform) values, one column per dataset plus a timestamp column, written to the workspace.
 - Generate an HTML or PDF report with a cover page, metadata, summary statistics and interactive plots. See [Session Reports](Session-Reports.md).
 - Tag it with freeform labels such as `flight-test` or `anomaly`, and add notes. Tags are shared across every session in the project database, so one label can group sessions from different runs. In operator mode only the session being recorded accepts notes; completed sessions are read-only.
-- Delete it, with its blocks, raw bytes, tags and table snapshots, in a single transaction.
+- Review its [marks](#marks): the moments someone flagged while it was recording, or that you generate from the data afterwards.
+- Delete it, with its blocks, raw bytes, tags, marks and table snapshots, in a single transaction.
 
 **Restore Project** extracts the project JSON embedded in the session into a standalone `.ssproj` file and opens it in the editor. **Lock** sets a password on the database, and session deletion is blocked until you unlock it with the same password. There is no password recovery, so store it somewhere safe.
 
@@ -56,11 +58,99 @@ Select a session, then use the toolbar buttons (**Replay**, **Export CSV**, **Ex
 
 To replay a Historian session, select it in the Historian window and press **Replay**. Replay (Pro) plays the session back through the dashboard as if the device were connected, and drives MQTT and the API like a live connection. While any player (CSV, MDF4 or Historian replay) is open, CSV, MDF4 and Historian recording are suppressed, so replaying a session writes no new export files.
 
-The controls are the ones from the [CSV player](CSV-Export-Playback.md): Play/Pause, previous/next frame and a progress slider.
+The controls are the ones from the [CSV player](CSV-Export-Playback.md): Play/Pause, previous/next frame and a progress slider. A session that has [marks](#marks) adds two buttons at the ends of the row that jump to the previous and the next mark.
 
 When replay starts, Serial Studio saves the current operation mode and project path, and the session's embedded project is restored for the run. When replay ends, it restores the saved operation mode and project path. This means you can replay a session while your live project differs.
 
 Replay is read-only and does not modify the recorded session.
+
+## Marks
+
+A mark is a named moment in a session. Place one when something happens that you will want to find again, such as a valve opening, a fault or the start of a test step, and go back to it after the run.
+
+### Placing a mark
+
+While the Historian is recording, choose **Mark** from the dashboard's Start menu, the **File** menu or the [Command Palette](Command-Palette.md), or press **Ctrl+Shift+B**. No dialog opens. The mark takes the time at which you asked for it and the name *Mark 1*, *Mark 2* and so on, counted within the session, and a notification confirms the name and the time. The command is disabled until the session has recorded its first sample, and it stays available in [operator deployments](Operator-Deployments.md).
+
+Scripts and external programs place marks with `sessions.addMark`, which also takes a name and a note. See the [API Reference](API-Reference.md).
+
+### Reviewing marks
+
+The session detail in the Historian window lists the marks in time order: the time from the start of the session, the name and the note. For each mark you can:
+
+- **Replay from it.** Double-click the mark or press its play button. Replay opens positioned at the mark, with the plots already holding the data that led up to it.
+- **Rename or annotate it.** Press the pencil button, edit the name and the note, and press Enter. A name holds 1 to 128 characters and a note up to 4,096.
+- **Delete it.** A locked database refuses the deletion, as it refuses deleting a session.
+
+Marks of the session being recorded can be listed but not edited or deleted, and in operator mode the marks of every session are read-only. A session holds at most 10,000 marks.
+
+### Marks from data
+
+**Marks from Data** adds marks where a recorded dataset changes, so you do not have to look for the moments by eye. Pick the dataset and type the value to look for:
+
+- A number, such as `1`, marks each time the dataset changes to that number.
+- A text, such as `RUN`, marks each time a text dataset changes to that text.
+- An empty value marks every change.
+
+Each mark is named after the dataset and the value it took. The value the session starts with is not a change and gets no mark. A request that would add more than 1,000 marks is refused and tells you how many it found, so narrow it to a value. Marks from data work on completed sessions only.
+
+A [session report](Session-Reports.md) lists the first 200 marks of the session under its notes.
+
+## Exploring a session
+
+Replay shows a session the way it happened, one moment at a time. **Explore** shows all of it at once: select a completed session, press **Explore**, and a window opens with the session's time axis running from its first sample to its last. The session being recorded cannot be explored; stop the recording first.
+
+The list on the left holds the session's numeric datasets under the groups your project gave them. Tick a dataset to draw it. Up to 16 are drawn at once, and the choice is remembered for the session file, so the next session you explore from it starts with the same datasets.
+
+### Moving through time
+
+- Turn the mouse wheel over the plot to zoom the time axis around the pointer.
+- Hold **Shift** while turning the wheel, scroll sideways, or drag the scroll bar under the plot to move along the session.
+- **Whole Run** returns to the full session.
+
+Zooming changes the time axis only. Each dataset keeps the value range of its whole run, so a trace does not rescale under you while you move.
+
+### What the traces show
+
+At every zoom level, each horizontal pixel of a trace covers the range from the smallest to the largest sample that falls in it. A spike one sample long is drawn at full height when the plot shows an hour, as it is when the plot shows a second. Once you zoom in far enough that single samples are apart on screen, the trace becomes a line through each recorded sample at its recorded time.
+
+A stretch with no samples is left empty. The explorer never joins the two sides of a pause with a line.
+
+Datasets with the same unit share one value range, so their traces can be compared by eye. Tick **Own axis** to give a dataset its own range. The scale on the left belongs to one dataset at a time: click a drawn dataset's name in the list to see its scale.
+
+Drawing the whole run reads only the per-block summaries the Historian stores beside the samples, which is why an hour of data appears at once. Samples are read from the file only for the part you zoom into.
+
+### Cursors
+
+Press **Cursors**, then click the plot to place cursor A and click again to place cursor B. Right-click a cursor to remove it. The table under the plot lists, for each drawn dataset:
+
+- the value at each cursor and the difference between the two;
+- the minimum, maximum and mean of the samples between the cursors, and how many there are.
+
+These figures are computed from the recorded samples, not from what is drawn, so they are exact at any zoom level. The header of the table shows the time between the cursors. **Zoom to Cursors** fits the time axis to them.
+
+A cursor placed inside a pause reads no value at that point.
+
+### Marks and loss records
+
+The session's [marks](#marks) are drawn as labeled lines on the time axis, and a cursor placed within a few pixels of a mark snaps to it. [Loss records](#loss-records) are drawn in the alarm color with the site and the amount lost. A session without them, or a database recorded before they existed, shows the plot without them.
+
+### Comparing two sessions
+
+**Compare With** lays a second completed session from the same session file over the one you are exploring. Datasets are paired by identity, and when a dataset's identity changed between the two recordings, by name and unit. Each pair is drawn in one color with the second session's trace fainter. A dataset the second session does not have is drawn alone.
+
+Both sessions start at zero. To line them up on an event instead:
+
+- **Align Marks** shifts the second session so a mark you pick in it falls on a mark you pick in the first.
+- **Offset** takes a shift in seconds. A positive value moves the second session to the right.
+- The strip above the plot shows the shift in force. Drag it sideways to adjust the shift by hand.
+- **Align Starts** returns to zero.
+
+Tick **Difference** to draw each pair as the first session minus the second. With cursors placed, the table also shows the difference between the two means over the cursor range. Zoomed in to single samples, the difference is computed sample group by sample group and is exact when both sessions were sampled at the same instants. Zoomed out, it is the difference of the block means, which is a close reading of a slow signal and a rough one of a fast signal.
+
+### Sessions recorded by older versions
+
+Sessions recorded before block storage hold no summaries, and the explorer says so instead of drawing them. Open those sessions with **Replay**.
 
 ## Performance notes
 
@@ -74,7 +164,23 @@ Sessions are written in Write-Ahead-Logging (WAL) mode with `synchronous=NORMAL`
 | Table-snapshot queue             | 1,024 entries |
 | Table-snapshot rows per transaction | up to 1,000 |
 
-If the disk falls behind and the block queue fills, blocks are dropped, and the dropped ones are counted in `sessions.frames_dropped`.
+If the disk falls behind and the block queue fills, the blocks that arrive next are discarded. The session records that loss, with every other place where recorded data can go missing, in its loss records.
+
+### Loss records
+
+A gap in a recorded channel has two possible causes: the device sent nothing, or Serial Studio lost the samples. The session file tells them apart. Once a second the recorder reads the loss counters, and each one that grew writes a row to the `session_losses` table: where the data was lost, which source it belonged to where that is known, how much, and when the loss was noticed. A gap with no loss record beside it means the device was quiet.
+
+| Site (`site`)    | Unit     | What was lost |
+|------------------|----------|---------------|
+| `link-queue`     | `frames` | Frames a source's frame queue dropped before they were parsed, per source |
+| `stream-block`   | `blocks` | Whole blocks of samples an audio or stream-lane source discarded before publishing them, per source |
+| `recorder-queue` | `blocks` | Published blocks the session recorder discarded because its queue was full |
+| `raw-queue`      | `chunks` | Raw-byte chunks the recorder discarded because that queue was full |
+| `snapshot-queue` | `rows`   | Variable snapshots that did not fit their queue |
+
+The time is the moment the one-second sample noticed the loss, so the samples went missing in the second before it. A stalled application samples late, and then the record is later than the loss by the length of the stall. Consecutive seconds with loss write one row each. A session with any loss record shows a **Data lost** line in the Historian window and in its report, and `sessions.get` returns the totals.
+
+`sessions.frames_dropped` and `sessions.overflow_bytes` are older, coarser figures: the frames dropped by the link queues and the bytes that overflowed the receive buffers, summed over every device for the whole session. They do not include the recorder's own queue. A failed database write cannot record itself: the recording indicator turns off, `sessions.getStatus` reports `writeFailed`, and the session carries no fingerprint. CSV and MDF4 files hold no loss record; a CSV or MDF4 recorder that discards blocks is reported in the [Problem Center](Problem-Center.md).
 
 Databases grow linearly with data rate and session length. As a floor, each stored numeric value takes 8 bytes (float64), twice that with its pre-transform twin, plus the raw bytes. [Compact storage](#compact-storage) lowers that floor for values that repeat and for audio samples. There is no retention policy: delete sessions in the Historian window or with the `sessions.*` API commands.
 
@@ -108,7 +214,7 @@ Session reports are rendered on demand from the database.
 
 ## Database format (for developers)
 
-The Historian file is a standard SQLite 3 database: no custom container, no compression, no encryption. Any SQLite client can open it directly, so you can use recorded sessions from your own software without going through Serial Studio at all. The schema is created with `PRAGMA user_version = 5` and evolves additively (new columns and tables are added, existing ones are never renamed or reordered). Queries that name their columns therefore keep working across application upgrades.
+The Historian file is a standard SQLite 3 database: no custom container, no compression, no encryption. Any SQLite client can open it directly, so you can use recorded sessions from your own software without going through Serial Studio at all. The schema is created with `PRAGMA user_version = 7` and evolves additively (new columns and tables are added, existing ones are never renamed or reordered). Queries that name their columns therefore keep working across application upgrades.
 
 The database runs in WAL mode (see [Performance notes](#performance-notes)), so reading it while Serial Studio is recording is safe. From external tools, open it read-only (`file:...?mode=ro` in SQLite URI syntax), because a second writer makes the recorder's transactions wait on the lock or fail with `SQLITE_BUSY`.
 
@@ -121,6 +227,8 @@ You can also drive the recording and the Historian from code. The [API](API-Refe
 | `blocks`          | Per-dataset final and pre-transform values for every published block |
 | `raw_bytes`       | Every byte that arrived on the driver, as received |
 | `table_snapshots` | Variables, captured on change at a 1 Hz poll; not a per-frame record |
+| `session_losses`  | What the capture lost, one row per site, source and second; see [Loss records](#loss-records) |
+| `session_marks`   | Named moments in a session; see [Marks](#marks) |
 | `sessions`        | Project title, start and end time, embedded project JSON (`project_json`), notes |
 | `columns`         | Dataset title, group, units, widget type, virtual flag |
 
@@ -170,6 +278,8 @@ A blob whose length does not match its layout (`frames` times 8 for a plain valu
 - **`columns`**: the per-session dataset catalog: `unique_id`, `title`, `group_title`, `units`, `widget`, `is_virtual`, plus `source_id` and `source_title` for stream sources.
 - **`raw_bytes`**: `data` is the received byte stream as a BLOB, `device_id` distinguishes devices on multi-device links.
 - **`table_snapshots`**: `table_name` and `register_name` (the column name for a Variables entry) identify the variable; exactly one of `numeric_value` or `string_value` is set.
+- **`session_losses`**: `noticed_ns` is on the session's time base, `site` and `unit` are text, `amount` is a count in that unit, and `source_id` is NULL when the site belongs to no source. The table is absent from a database that no current version has opened for writing, so check that it exists before querying it. Keep a `site` value you do not know. Loss records are not part of the integrity fingerprints.
+- **`session_marks`**: `timestamp_ns` is on the session's time base, `label` is the name, `note` is NULL when the mark has none, and `origin` is `operator` (the Mark command), `api` (`sessions.addMark`) or `data` (Marks from Data). Like `session_losses`, the table is absent from a database that no current version has opened for writing. Marks are not part of the integrity fingerprints.
 - **`tags`** and **`session_tags`**: the tag catalog (labels unique, case-insensitive) and the session-to-tag join table.
 - **`project_metadata`**: key/value store. `created_at` stamps database creation; `lock_password_hash` appears when the database is locked. The lock blocks deletion inside Serial Studio only; the file is not encrypted.
 - **`verifications`**: append-only log of verifier runs with timestamp, application version, verdict, and detail JSON.

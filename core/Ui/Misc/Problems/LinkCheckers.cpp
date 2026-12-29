@@ -29,14 +29,19 @@
 #include "API/HandlerContext.h"
 #include "AppState.h"
 #include "Core/SerialStudio.h"
+#include "CSV/Export.h"
 #include "DataModel/FrameBuilder.h"
 #include "DataModel/PipelineModules.h"
 #include "DataModel/ProjectModel.h"
 #include "IO/ConnectionManager.h"
 #include "IO/PipelineHost.h"
 #include "IO/StreamWorker.h"
+#include "MDF4/Export.h"
 #include "Misc/ProblemCenter.h"
 #include "Replay/PlayerState.h"
+#ifdef BUILD_COMMERCIAL
+#  include "Sessions/Export.h"
+#endif
 
 //--------------------------------------------------------------------------------------------------
 // Constants, local aliases & sampler state
@@ -483,6 +488,66 @@ static void reportStreamBlocksLost(QList<Finding>& out)
 }
 
 /**
+ * @brief What the checker remembers about one recorder between samples: whether its file was open
+ *        and what its overrun counter read when it opened.
+ */
+struct RecorderWatch {
+  bool open;
+  quint64 baseline;
+};
+
+/**
+ * @brief Reports @p recorder when its queue has discarded blocks since its file opened (spec
+ *        0144). The counter runs for the life of the sink, so the first open sample only takes
+ *        the baseline; the finding then stays, banded, until the file closes.
+ */
+template<typename Recorder>
+static void reportRecorderLoss(QList<Finding>& out,
+                               const Recorder& recorder,
+                               RecorderWatch& watch,
+                               const QString& name)
+{
+  const bool open     = recorder.isOpen();
+  const quint64 total = recorder.queueOverruns();
+  if (!open || !watch.open || total < watch.baseline) {
+    watch.open     = open;
+    watch.baseline = total;
+    return;
+  }
+
+  const quint64 lost = total - watch.baseline;
+  if (lost == 0)
+    return;
+
+  out.append(makeLinkFinding(
+    Misc::ProblemCenter::Warning,
+    "recorder-blocks-lost",
+    trLinkProblem("A recording is missing data"),
+    trLinkProblem("The %1 could not keep up and has discarded %2 blocks of samples. The file "
+                  "has a gap where they belonged.")
+      .arg(name, bucketLabel(lost)),
+    trLinkProblem("Record to a faster disk, record fewer datasets, or lower the data rate.")));
+}
+
+/**
+ * @brief Samples the three file recorders for discarded blocks: CSV in every build, MDF4 and the
+ *        session database in commercial ones.
+ */
+static void reportRecordersLosingData(QList<Finding>& out)
+{
+  static RecorderWatch csvWatch{false, 0};
+  auto& context = API::handlerContext();
+  reportRecorderLoss(out, context.csvExport, csvWatch, trLinkProblem("CSV recorder"));
+
+#ifdef BUILD_COMMERCIAL
+  static RecorderWatch mdfWatch{false, 0};
+  static RecorderWatch sessionWatch{false, 0};
+  reportRecorderLoss(out, context.mdf4Export, mdfWatch, trLinkProblem("MDF4 recorder"));
+  reportRecorderLoss(out, context.sessionsExport, sessionWatch, trLinkProblem("session recorder"));
+#endif
+}
+
+/**
  * @brief Reports every source the fair-share parse governor is currently thinning (spec 0051):
  *        one finding per offender, banded so the text stays stable while the condition holds.
  */
@@ -643,11 +708,14 @@ static void reportBufferOverflow(QList<Finding>& out)
 
 /**
  * @brief Samples the link counters once and reports every condition they show; a suppressed link
- *        clears the windows and returns no findings.
+ *        clears the windows and returns no findings. The recorders are still sampled then, so a
+ *        file closed by a disconnect drops its baseline and the next file starts from its own.
  */
 static void checkLinkStatistics(QList<Finding>& out)
 {
   if (linkSuppressed()) {
+    QList<Finding> unreported;
+    reportRecordersLosingData(unreported);
     resetSampler();
     return;
   }
@@ -660,6 +728,7 @@ static void checkLinkStatistics(QList<Finding>& out)
   reportDroppedFrames(out);
   reportBufferOverflow(out);
   reportStreamBlocksLost(out);
+  reportRecordersLosingData(out);
   reportParseThinning(out);
 }
 

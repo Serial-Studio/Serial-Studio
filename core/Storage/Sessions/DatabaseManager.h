@@ -78,6 +78,9 @@ class DatabaseManager : public QObject {
   Q_PROPERTY(QVariantList selectedSessionTags
              READ selectedSessionTags
              NOTIFY selectedSessionChanged)
+  Q_PROPERTY(QVariantList selectedSessionMarks
+             READ selectedSessionMarks
+             NOTIFY selectedSessionChanged)
   Q_PROPERTY(QString selectedSessionNotes
              READ selectedSessionNotes
              WRITE setSelectedSessionNotes
@@ -128,6 +131,7 @@ signals:
   void lockedChanged();
   void sessionDatasetsReady(int sessionId, const QVariantList& datasets);
   void sessionStreamStatsReady(int sessionId, const QVariantList& stats);
+  void marksGenerated(int sessionId, int count, const QString& error);
   void verificationBusyChanged();
   void verificationFinished(int sessionId, bool success, const QVariantMap& verdict);
   void regressionBusyChanged();
@@ -166,6 +170,7 @@ public:
   [[nodiscard]] QVariantList tagList() const;
   [[nodiscard]] QVariantList selectedSessionTags() const;
   [[nodiscard]] QString selectedSessionNotes() const;
+  [[nodiscard]] QVariantList selectedSessionMarks() const;
 
   Q_INVOKABLE [[nodiscard]] QVariantList tagsForSession(int sessionId) const;
   Q_INVOKABLE [[nodiscard]] QVariantMap sessionMetadata(int sessionId) const;
@@ -175,7 +180,7 @@ public:
   Q_INVOKABLE [[nodiscard]] static QString canonicalDbPath(const QString& projectTitle);
   static void setDbPathOverride(const QString& path);
 
-  static constexpr int kUserVersion                 = 5;
+  static constexpr int kUserVersion                 = 7;
   static constexpr int kCaptureFormatVersion        = 2;
   static constexpr int kCompactCaptureFormatVersion = 3;
 
@@ -198,6 +203,10 @@ public slots:
   void deleteSession(int sessionId);
   void confirmDeleteSession(int sessionId);
   bool replaySelectedSession();
+  bool replayAtMark(int markId);
+  bool updateMark(int markId, const QString& label, const QString& note);
+  bool deleteMark(int markId);
+  bool markValueChanges(int sessionId, int uniqueId, int mode, double number, const QString& text);
 
   void addTag(const QString& label);
   void addTagAndAssign(int sessionId, const QString& label);
@@ -244,6 +253,9 @@ private:
   [[nodiscard]] quint64 nextToken();
   void setBusy(bool busy);
   [[nodiscard]] QString sessionProjectTitle(int sessionId) const;
+  [[nodiscard]] bool refuseLive(int sessionId) const;
+  [[nodiscard]] int sessionOfMark(int markId) const;
+  [[nodiscard]] std::vector<qint64> markTimesOf(int sessionId) const;
 
 private:
   QThread* m_thread;
