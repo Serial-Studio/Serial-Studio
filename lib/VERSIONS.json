@@ -94,10 +94,11 @@
       "path": "lib/QSimpleUpdater",
       "upstream": "alex-spataru/QSimpleUpdater",
       "url": "https://github.com/alex-spataru/QSimpleUpdater",
-      "version": "1.0.0",
-      "ref": null,
+      "version": "3.0.0",
+      "ref": "v3.0.0",
       "asserted_in": "lib/QSimpleUpdater/CMakeLists.txt (project VERSION)",
-      "vendored": "full source tree, same author as this repository"
+      "vendored": "CMakeLists.txt, QSimpleUpdaterConfig.cmake.in, LICENSE.md, README.md, include/, src/ and etc/resources/ at the release tag, without the tests and the tutorial; same author as this repository",
+      "note": "Never edited in place: a fix goes upstream and arrives with a new tag."
     },
     {
       "path": "lib/QJoysticks",

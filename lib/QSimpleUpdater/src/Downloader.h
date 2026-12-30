@@ -1,99 +1,102 @@
 /*
- * Copyright (c) 2014-2025 Alex Spataru <https://github.com/alex-spataru>
+ * Copyright (c) 2014-2026 Alex Spataru <alex_spataru@outlook.com>
  *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to deal
- * in the Software without restriction, including without limitation the rights
- * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- * copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
- * THE SOFTWARE.
+ * SPDX-License-Identifier: MIT
  */
 
-#ifndef DOWNLOAD_DIALOG_H
-#define DOWNLOAD_DIALOG_H
+#pragma once
 
-#include <ui_Downloader.h>
-
-#include <QDialog>
+#include <QAuthenticator>
 #include <QDir>
+#include <QNetworkProxy>
+#include <QNetworkReply>
+#include <QString>
+#include <QUrl>
+#include <QWidget>
 
 namespace Ui {
 class Downloader;
 }
 
-class QAuthenticator;
-class QNetworkReply;
 class QNetworkAccessManager;
 
 /**
- * @brief Implements an integrated file downloader with a progress UI.
+ * @brief Downloads one update, shows its progress and offers to open it.
  *
- * The Downloader widget handles downloading a file from a URL, showing
- * progress to the user, and optionally launching the downloaded file
- * as an installer.
+ * The file is written next to its final name with a ".part" suffix while it arrives, and takes
+ * the final name only once it is whole and, when the definitions file carries a SHA-256, proven
+ * to be the file the publisher meant. A download that fails for any reason leaves no file
+ * behind, says why in the dialog and reports it through downloadFailed().
+ *
+ * The name of the file is never trusted: whatever a URL or a Content-Disposition header says is
+ * cut down to its last component, so nothing is written outside the download directory.
  */
 class Downloader : public QWidget {
   Q_OBJECT
 
 signals:
+  void downloadFailed(const QString& url, const QString& reason);
   void downloadFinished(const QString& url, const QString& filepath);
 
 public:
   explicit Downloader(QWidget* parent = nullptr);
-  ~Downloader();
+  ~Downloader() override;
 
-  bool useCustomInstallProcedures() const;
+  Downloader(Downloader&&)                 = delete;
+  Downloader(const Downloader&)            = delete;
+  Downloader& operator=(Downloader&&)      = delete;
+  Downloader& operator=(const Downloader&) = delete;
 
-  QString downloadDir() const;
-  void setDownloadDir(const QString& downloadDir);
+  [[nodiscard]] QString downloadDir() const;
+  [[nodiscard]] bool useCustomInstallProcedures() const;
+
+  [[nodiscard]] static QString formatSize(qint64 bytes);
+  [[nodiscard]] static QString formatTimeRemaining(qreal seconds);
+  [[nodiscard]] static QString fileNameFromDisposition(const QString& header);
 
 public slots:
   void setUrlId(const QString& url);
   void startDownload(const QUrl& url);
   void setFileName(const QString& file);
+  void setChecksum(const QString& sha256);
   void setUserAgentString(const QString& agent);
-  void setUseCustomInstallProcedures(const bool custom);
+  void setDownloadDir(const QString& downloadDir);
   void setMandatoryUpdate(const bool mandatory_update);
+  void setUseCustomInstallProcedures(const bool custom);
+  void setCredentials(const QString& userName, const QString& password);
 
 private slots:
   void finished();
-  void metaDataChanged();
   void openDownload();
   void installUpdate();
   void cancelDownload();
-  void saveFile(qint64 received, qint64 total);
-  void calculateSizes(qint64 received, qint64 total);
+  void metaDataChanged();
   void updateProgress(qint64 received, qint64 total);
-  void calculateTimeRemaining(qint64 received, qint64 total);
   void authenticate(QNetworkReply* reply, QAuthenticator* authenticator);
+  void authenticateProxy(const QNetworkProxy& proxy, QAuthenticator* authenticator);
 
 private:
-  qreal round(const qreal& input);
+  void dropReply();
+  void fail(const QString& reason);
+  void askCredentials(QAuthenticator* authenticator);
+  [[nodiscard]] bool saveFile();
+  [[nodiscard]] bool checksumMatches() const;
+  [[nodiscard]] QString partialPath() const;
 
 private:
   QString m_url;
-  uint m_startTime;
-  QDir m_downloadDir;
   QString m_fileName;
-  Ui::Downloader* m_ui;
-  QNetworkReply* m_reply;
+  QString m_checksum;
+  QString m_userName;
+  QString m_password;
   QString m_userAgentString;
 
-  bool m_useCustomProcedures;
+  QDir m_downloadDir;
+  qint64 m_startTime;
   bool m_mandatoryUpdate;
+  bool m_useCustomProcedures;
 
+  Ui::Downloader* m_ui;
+  QNetworkReply* m_reply;
   QNetworkAccessManager* m_manager;
 };
-
-#endif

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2014-2025 Alex Spataru <https://github.com/alex-spataru>
+ * Copyright (c) 2014-2026 Alex Spataru <https://github.com/alex-spataru>
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy
  * of this software and associated documentation files (the "Software"), to deal
@@ -49,7 +49,7 @@ BEGIN
             VALUE "FileDescription", "QSimpleUpdater - Automatic update library for Qt"
             VALUE "FileVersion", QSU_VERSION_STRING
             VALUE "InternalName", "QSimpleUpdater"
-            VALUE "LegalCopyright", "Copyright (c) 2014-2025 Alex Spataru"
+            VALUE "LegalCopyright", "Copyright (c) 2014-2026 Alex Spataru"
             VALUE "ProductName", "QSimpleUpdater"
             VALUE "ProductVersion", QSU_VERSION_STRING
         END

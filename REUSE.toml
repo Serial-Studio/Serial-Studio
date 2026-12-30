@@ -235,7 +235,7 @@ SPDX-License-Identifier = "MIT"
 
 [[annotations]]
 path = ["lib/QSimpleUpdater/**"]
-SPDX-FileCopyrightText = "2014-2025 Alex Spataru <alex@serial-studio.com>"
+SPDX-FileCopyrightText = "2014-2026 Alex Spataru <alex_spataru@outlook.com>"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]

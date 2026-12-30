@@ -361,6 +361,9 @@ endif()
 #   - Checks for updates from JSON appcast file
 #   - Used for: Automatic update notifications
 #   - Downloads update info from PROJECT_APPCAST URL
+#   - The tree is the v3.0.0 tag, without its tests and tutorial, and is never edited in place:
+#     a fix goes upstream and arrives with a new tag. The options below pin what its own
+#     CMakeLists already chooses for a subproject: a static library and nothing else.
 #
 # mdflib (lib/mdflib/):
 #   - MDF4/MF4 file format parser (ASAM Measurement Data Format)
@@ -377,7 +380,10 @@ endif()
 #
 #---------------------------------------------------------------------------------------------------
 
-set(QSU_QT_VERSION_MAJOR 6)
+set(QSIMPLE_UPDATER_BUILD_SHARED   OFF CACHE BOOL "" FORCE)
+set(QSIMPLE_UPDATER_BUILD_TESTS    OFF CACHE BOOL "" FORCE)
+set(QSIMPLE_UPDATER_BUILD_TUTORIAL OFF CACHE BOOL "" FORCE)
+set(QSIMPLE_UPDATER_INSTALL        OFF CACHE BOOL "" FORCE)
 
 add_subdirectory(luajit)
 add_subdirectory(OpenSSL)

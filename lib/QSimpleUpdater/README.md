@@ -7,210 +7,254 @@
 [![Build Status](https://github.com/alex-spataru/QSimpleUpdater/actions/workflows/main.yml/badge.svg)](https://github.com/alex-spataru/QSimpleUpdater/actions/workflows/main.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 
-QSimpleUpdater is an auto-updating library for Qt applications. It checks for updates by downloading a JSON definitions file, compares versions, and can download and launch the installer for you, or hand everything over to your own code through signals. It also supports checking updates for different "modules" of your application independently. Check the [FAQ](#faq) for more information.
-
-[![Downloading](etc/screenshots/downloading.png)](etc/screenshots/)
-
-**Requirements:** Qt 5.15+ or Qt 6 (Core, Gui, Network, Widgets), C++17.
-
-## Quick Start
+Your Qt application, kept up to date, in three lines.
 
 ```cpp
 #include <QSimpleUpdater.h>
 
 const QString url = "https://example.com/updates.json";
-
-auto* updater = QSimpleUpdater::getInstance();
-updater->setModuleVersion(url, "1.2.0");  // Optional: defaults to qApp version
-updater->checkForUpdates(url);
+QSimpleUpdater::getInstance()->checkForUpdates(url);
 ```
 
-If the remote version is newer, the user is prompted to download and install the update. Everything else (notifications, downloader, install behavior) is configurable per URL; see the [FAQ](#faq).
+That's the whole integration. If a newer version is out, your user is asked, sees this, and a moment later the installer is running:
 
-## Integrating QSimpleUpdater with your projects
+[![Downloading](etc/screenshots/downloading.png)](etc/screenshots/)
 
-### Using CMake (recommended)
+Nothing to host but a small JSON file. No server-side code, no accounts, no daemon.
 
-Add QSimpleUpdater as a subdirectory in your `CMakeLists.txt`:
+## How it works
+
+1. You publish a JSON file that says "the latest version is 2.0.0, and here is where to get it".
+2. Your application asks QSimpleUpdater to look at that file.
+3. If the version there is newer than the one running, the user is asked, the update is downloaded with a progress bar, and the installer is opened.
+
+Every step can be switched off or replaced with your own code, and you will find out how below. But you don't have to.
+
+## Add it to your project
+
+QSimpleUpdater needs Qt 6, CMake 3.22 or later and a C++17 compiler.
 
 ```cmake
-set(QSIMPLE_UPDATER_BUILD_TUTORIAL OFF CACHE BOOL "" FORCE)
-set(QSIMPLE_UPDATER_BUILD_TESTS OFF CACHE BOOL "" FORCE)
-
 add_subdirectory(3rd-party/QSimpleUpdater)
-target_link_libraries(YourApp PRIVATE QSimpleUpdater)
+target_link_libraries(MyApp PRIVATE QSimpleUpdater)
 ```
 
-Available CMake options:
+Built this way it is a static library and brings nothing else along: no tests, no example.
 
-| Option                           | Default | Description                                      |
-|----------------------------------|---------|--------------------------------------------------|
-| `QSIMPLE_UPDATER_BUILD_SHARED`   | `OFF`   | Build as a shared library instead of static.     |
-| `QSIMPLE_UPDATER_INSTALL`        | (auto)  | Generate install rules. `ON` when built top-level, `OFF` when embedded via `add_subdirectory()`. |
-| `QSU_QT_VERSION_MAJOR`           | (auto)  | Set to `5` or `6` to skip Qt auto-detection.     |
+## Tell it about your releases
 
-### Using qmake
-
-1. Copy the QSimpleUpdater folder in your "3rd-party" folder.
-2. Include the QSimpleUpdater project include (*.pri*) file using the `include()` function.
-3. That's all! The [upstream tutorial project](https://github.com/alex-spataru/QSimpleUpdater/tree/master/tutorial) is a reference for your project.
-
-## Building & Running Tests
-
-```bash
-cmake -B build -DQSIMPLE_UPDATER_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Release
-cmake --build build
-ctest --test-dir build --output-on-failure
-```
-
-## Update Definitions File
-
-QSimpleUpdater downloads a JSON file that describes the latest version and download URLs for each platform. Example:
+Put a file like this somewhere your users can reach:
 
 ```json
 {
   "updates": {
     "windows": {
-      "open-url": "",
       "latest-version": "2.0.0",
-      "download-url": "https://example.com/app-setup.exe",
-      "changelog": "<p>Bug fixes and improvements.</p>",
-      "mandatory-update": false
+      "download-url": "https://example.com/MyApp-2.0.0-setup.exe",
+      "changelog": "<p>Twice as fast, half the bugs.</p>"
     },
     "osx": {
-      "open-url": "",
       "latest-version": "2.0.0",
-      "download-url": "https://example.com/app.dmg",
-      "changelog": "<p>Bug fixes and improvements.</p>",
-      "mandatory-update": false
+      "download-url": "https://example.com/MyApp-2.0.0.dmg",
+      "changelog": "<p>Twice as fast, half the bugs.</p>"
     },
     "linux": {
-      "open-url": "",
       "latest-version": "2.0.0",
-      "download-url": "https://example.com/app.AppImage",
-      "changelog": "<p>Bug fixes and improvements.</p>",
-      "mandatory-update": false
+      "download-url": "https://example.com/MyApp-2.0.0.AppImage",
+      "changelog": "<p>Twice as fast, half the bugs.</p>"
     }
   }
 }
 ```
 
-### Fields
+One entry per platform, and each application reads its own. When you ship 2.1.0, edit the file. That is your whole release process.
 
-| Field              | Type    | Description                                                                 |
-|--------------------|---------|-----------------------------------------------------------------------------|
-| `open-url`         | string  | If set, opens this URL in a browser instead of downloading.                 |
-| `latest-version`   | string  | The latest version string (e.g. `"2.0.0"`, `"v1.3.0-beta2"`).               |
-| `download-url`     | string  | Direct download URL for the update file.                                    |
-| `changelog`        | string  | HTML-formatted changelog text shown to the user.                            |
-| `mandatory-update` | boolean | If `true`, the user cannot skip the update; the app quits on cancellation.  |
+## Make it yours
 
-### Platform keys
+Everything is configured per URL, before you call `checkForUpdates()`.
 
-| Platform          | Key         |
-|-------------------|-------------|
-| Microsoft Windows | `windows`   |
-| macOS             | `osx`       |
-| GNU/Linux         | `linux`     |
-| iOS               | `ios`       |
-| Android           | `android`   |
-
-You can also set custom platform keys with `setPlatformKey()`.
-
-## Version Comparison
-
-QSimpleUpdater supports semantic versioning with optional pre-release suffixes:
-
-- `1.2.3` vs `1.2.4`: patch upgrade detected
-- `v1.0.0-alpha1` vs `v1.0.0`: stable is newer than pre-release
-- `v1.0.0-alpha1` vs `v1.0.0-beta1`: beta is newer than alpha
-- `v1.0.0-rc9` vs `v1.0.0-rc10`: suffix numbers compare numerically
-
-The `v` prefix is optional and ignored during comparison. You can also use the comparison logic directly via `QSimpleUpdater::compareVersions(remote, local)`.
-
-## FAQ
-
-### 1. How does the QSimpleUpdater check for updates?
-
-The QSimpleUpdater downloads an update definition file stored in JSON format. This file specifies the latest version, the download links and changelogs for each platform (you can also register your own platform easily if needed).
-
-After downloading this file, the library compares the local version and the remote version. If the remote version is greater than the local version, then the library infers that there is an update available and notifies the user.
-
-An example update definition file can be found [here](https://github.com/alex-spataru/QSimpleUpdater/blob/master/tutorial/definitions/updates.json).
-
-### 2. Can I customize the update notifications shown to the user?
-
-Yes! You can toggle which notifications to show using the library's functions or re-implement the notifications yourself by reacting to the signals emitted by the QSimpleUpdater.
+**Check quietly at startup, and only speak up when there is news.** This is the default. To also say "you are up to date" when the user clicks *Check for updates* in a menu:
 
 ```cpp
-QString url = "https://example.com/updates.json";
-
-QSimpleUpdater::getInstance()->setNotifyOnUpdate(url, true);
-QSimpleUpdater::getInstance()->setNotifyOnFinish(url, false);
-QSimpleUpdater::getInstance()->checkForUpdates(url);
+updater->setNotifyOnFinish(url, true);
 ```
 
-### 3. Is the application able to download the updates directly?
-
-Yes. If there is an update available, the library will prompt the user about downloading the update. You can enable or disable the integrated downloader with the following code:
+**Show your own interface.** Turn the prompts off and ask when the check is done:
 
 ```cpp
-QString url = "https://example.com/updates.json";
-QSimpleUpdater::getInstance()->setDownloaderEnabled(url, true);
-```
+updater->setNotifyOnUpdate(url, false);
 
-### 4. Why do I need to specify a URL for each function of the library?
-
-The QSimpleUpdater allows you to use different updater instances, which can be accessed with the URL of the update definitions. While it is not obligatory to use multiple updater instances, this can be useful for applications that make use of plugins or different modules.
-
-Say that you are developing a game, in this case, you could use the following code:
-
-```cpp
-// Update the game textures
-QString textures_url = "https://example.com/textures.json";
-QSimpleUpdater::getInstance()->setModuleName(textures_url, "textures");
-QSimpleUpdater::getInstance()->setModuleVersion(textures_url, "0.4");
-QSimpleUpdater::getInstance()->checkForUpdates(textures_url);
-
-// Update the game sounds
-QString sounds_url = "https://example.com/sounds.json";
-QSimpleUpdater::getInstance()->setModuleName(sounds_url, "sounds");
-QSimpleUpdater::getInstance()->setModuleVersion(sounds_url, "0.6");
-QSimpleUpdater::getInstance()->checkForUpdates(sounds_url);
-
-// Update the client (name & versions are already stored in qApp)
-QString client_url = "https://example.com/client.json";
-QSimpleUpdater::getInstance()->checkForUpdates(client_url);
-```
-
-### 5. Does QSimpleUpdater support FTP?
-
-No. QSimpleUpdater only supports HTTP and HTTPS protocols for downloading update definitions and update files. If your files are hosted on an FTP server, consider using an HTTP/HTTPS proxy or migrating to an HTTP-based hosting solution.
-
-### 6. Can I use custom install procedures?
-
-Yes. If you want to handle the downloaded file yourself (e.g. for silent installs or custom extraction), disable the built-in install handler and connect to the `downloadFinished` signal:
-
-```cpp
-QString url = "https://example.com/updates.json";
-QSimpleUpdater::getInstance()->setUseCustomInstallProcedures(url, true);
-
-connect(QSimpleUpdater::getInstance(), &QSimpleUpdater::downloadFinished,
-        [](const QString &url, const QString &filepath) {
-    // Handle the downloaded file at 'filepath'
+connect(updater, &QSimpleUpdater::checkingFinished, [=](const QString& url) {
+  if (updater->getUpdateAvailable(url))
+    showMyBanner(updater->getLatestVersion(url), updater->getChangelog(url));
 });
 ```
 
-### 7. Does the server need HTTP basic authentication?
-
-That's supported too. Set the credentials before checking for updates:
+**Install it yourself.** Let the library download, and take over from there:
 
 ```cpp
-QString url = "https://example.com/updates.json";
-QSimpleUpdater::getInstance()->setDownloadUserName(url, "user");
-QSimpleUpdater::getInstance()->setDownloadPassword(url, "secret");
+updater->setUseCustomInstallProcedures(url, true);
+
+connect(updater, &QSimpleUpdater::downloadFinished,
+        [](const QString& url, const QString& file) { runSilentInstaller(file); });
 ```
+
+**Update parts of your application separately.** A URL is the name of an updater, so plugins, data packs and the application itself can each have their own:
+
+```cpp
+updater->setModuleName(texturesUrl, "Textures");
+updater->setModuleVersion(texturesUrl, "0.4");
+updater->checkForUpdates(texturesUrl);
+
+updater->checkForUpdates(applicationUrl);
+```
+
+## Where updates can live
+
+Not every update lives on a public web server. The definitions file and the update can each come from any of these:
+
+| Where | Looks like | Notes |
+|-------|-----------|-------|
+| Web server | `https://example.com/updates.json` | The usual choice. `http://` works too. |
+| FTP server | `ftp://ftp.example.com/pub/updates.json` | Anonymous, or with a user name and password. |
+| File share | `smb://fileserver/updates/updates.json` | A Windows share, read through the operating system. |
+| A folder | `file:///srv/updates/updates.json` or `C:/Updates/updates.json` | A mounted share, a USB stick, a UNC path. |
+
+Mix them freely: definitions on the intranet share, installer on the CDN.
+
+### Staying safe
+
+An updater downloads a program and runs it, so it should be picky about whom it listens to. QSimpleUpdater follows three rules, and you never have to think about them unless you break one:
+
+1. **A page to open must be a web page.** `open-url` is honoured for `http` and `https` only.
+2. **The internet cannot reach into the machine.** Definitions from a network server cannot name a `file:` or `smb:` download. Definitions that are already on the machine or a share can.
+3. **A checksum is a promise.** Give the definitions the file's SHA-256 and the download is verified before anyone can open it. A file that does not match is deleted.
+
+```json
+"download-url": "ftp://mirror.example.com/MyApp-2.0.0-setup.exe",
+"sha256": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+```
+
+The checksum is optional, and it matters most when the download travels in the clear (`http`, `ftp`) while the definitions do not (`https`, a share): it is then the only thing that proves the file is yours. The library downloads without one, and says so in the log.
+
+A download the rules refuse reads as no download at all: `getDownloadUrl()` is empty, a line in the log says why, and a user who says yes to the update is told to get it from your website.
+
+## Going deeper
+
+<details>
+<summary><b>Every field of the definitions file</b></summary>
+
+| Field | Type | Meaning |
+|-------|------|---------|
+| `latest-version` | string | The newest version, for example `"2.0.0"` or `"v1.3.0-beta2"`. |
+| `download-url` | string | Where the update is. |
+| `changelog` | string | Shown to the user. HTML is fine. |
+| `open-url` | string | A web page to open instead of downloading anything. Wins over `download-url`. |
+| `mandatory-update` | boolean | When `true`, saying no closes the application. `mandatory` is read too. |
+| `sha256` | string | The SHA-256 of the download, 64 hexadecimal digits. |
+
+The platform keys are `windows`, `osx`, `linux`, `ios` and `android`. To tell an AppImage from a Flatpak, or arm64 from x86, make up your own and call `setPlatformKey(url, "linux-arm64")`.
+
+</details>
+
+<details>
+<summary><b>How versions are compared</b></summary>
+
+Versions read `1.2.3`, with an optional `v` in front and an optional pre-release suffix.
+
+| Installed | Latest | Update? | Why |
+|-----------|--------|---------|-----|
+| `1.2.3` | `1.2.4` | yes | Numbers compare as numbers: `1.10.0` is newer than `1.9.0`. |
+| `v1.0.0` | `1.0.0` | no | The `v` is ignored. |
+| `1.0.0-rc2` | `1.0.0` | yes | A release beats any pre-release of the same number. |
+| `1.0.0-alpha3` | `1.0.0-beta1` | yes | Suffixes compare alphabetically: alpha, beta, rc. |
+| `1.0.0-rc9` | `1.0.0-rc10` | yes | And their numbers numerically. |
+
+The same logic is yours to call: `QSimpleUpdater::compareVersions(remote, local)`.
+
+</details>
+
+<details>
+<summary><b>Every setting</b></summary>
+
+All of them take the URL first.
+
+| Function | Default | What it does |
+|----------|---------|--------------|
+| `setModuleVersion` | the application's version | The installed version to compare with. |
+| `setModuleName` | the application's name | The name in the prompts. |
+| `setNotifyOnUpdate` | `true` | Ask the user when an update is found. |
+| `setNotifyOnFinish` | `false` | Report every check, "up to date" included. |
+| `setDownloaderEnabled` | `true` | Download in the built-in dialog. Off, the download URL goes to the browser. |
+| `setDownloadDir` | the user's Downloads folder | Where the update is saved. |
+| `setUseCustomInstallProcedures` | `false` | You install the file; the library only downloads it. |
+| `setUseCustomAppcast` | `false` | You read the definitions file; see below. |
+| `setMandatoryUpdate` | `false` | Saying no closes the application. The definitions file can override it. |
+| `setPlatformKey` | by platform | Which entry of the definitions file to read. |
+| `setUserAgentString` | `Name/Version (Qt; QSimpleUpdater)` | Sent to web servers. |
+| `setDownloadUserName`, `setDownloadPassword` | none | Offered to a server that asks for a login. |
+
+Each has a getter, and four signals tell you what happened:
+
+| Signal | When |
+|--------|------|
+| `checkingFinished(url)` | After every check, whatever the outcome. |
+| `downloadFinished(url, file)` | The update is on disk, whole and verified. |
+| `downloadFailed(url, reason)` | The download could not be completed. Nothing is left on disk. |
+| `appcastDownloaded(url, data)` | The definitions file, when you read it yourself. |
+
+</details>
+
+<details>
+<summary><b>Logins, proxies and other office furniture</b></summary>
+
+- **A server that wants a login.** Call `setDownloadUserName()` and `setDownloadPassword()`. Web servers get them only when they ask; an FTP server gets them at login. Without them, the user is asked in a dialog when a download needs one.
+- **A proxy.** The library goes through Qt's proxy settings, which follow the system unless your application says otherwise. A proxy that wants a login gets the same dialog.
+- **A file share.** On Windows, `smb://server/share/file` and `\\server\share\file` are read directly. On macOS and Linux the share has to be mounted, and the library finds it wherever it is mounted. The operating system does the SMB work and the authentication.
+- **FTP.** Passive mode, binary, with a login or anonymously. FTP sends everything in the clear, the password included, which is exactly what the checksum above is for.
+- **Something else entirely.** XML, a signed manifest, your own format: `setUseCustomAppcast(url, true)` hands you the raw bytes in `appcastDownloaded()` and the library interprets nothing.
+
+</details>
+
+<details>
+<summary><b>Building it on its own, and running the tests</b></summary>
+
+```bash
+cmake -S . -B build
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+The tests bring their own web server and FTP server, both on the loopback interface, and a robot that clicks through the dialogs. They need no network, no display and no person, and they never open anything on your machine.
+
+| Option | Standalone | As a subproject | Meaning |
+|--------|-----------|-----------------|---------|
+| `QSIMPLE_UPDATER_BUILD_SHARED` | OFF | OFF | Shared library instead of static |
+| `QSIMPLE_UPDATER_BUILD_TESTS` | ON | OFF | Build the tests |
+| `QSIMPLE_UPDATER_BUILD_TUTORIAL` | OFF | OFF | Build the example in [tutorial](tutorial) |
+| `QSIMPLE_UPDATER_INSTALL` | ON | OFF | Install rules and a CMake package (`find_package(QSimpleUpdater)`) |
+| `QSIMPLE_UPDATER_COVERAGE` | OFF | OFF | Instrument for a coverage report (GCC, Clang) |
+
+</details>
+
+<details>
+<summary><b>Upgrading from 2.x</b></summary>
+
+Your code compiles as it is: no function was renamed or removed. What changed is around it.
+
+- **Qt 6 and CMake only.** The qmake files are gone, and so is Qt 5.
+- **The three safety rules above are new.** Definitions that worked with 2.x keep working, with two exceptions that were never a good idea: an `open-url` that is not a web page, and definitions on a server that point at a file on the user's machine.
+- **`mandatory` now means `mandatory-update`.** 2.x ignored the short spelling. If your definitions say `"mandatory": true`, 3.0 enforces it.
+- **A failed download says so.** The dialog shows the reason and `downloadFailed()` is emitted. Before, it sat on "Downloading updates" forever.
+- **Sizes are honest.** A 1.9 MB file is no longer announced as 1 MB.
+- **The file is named after the path of the URL.** `setup.exe?token=abc` is saved as `setup.exe`.
+- **The user name and password are also offered for the definitions file**, not only for the download.
+- **Embedded in another project, the tests are off** unless you turn them on. `QSU_QT_VERSION_MAJOR` is ignored.
+
+</details>
 
 ## License
 
-QSimpleUpdater is free and open-source software, it is released under the [MIT](LICENSE.md) license.
+QSimpleUpdater is released under the [MIT](LICENSE.md) license.
+
+The repository follows the [REUSE](https://reuse.software) specification: every source file names its copyright holder and license in its header, [REUSE.toml](REUSE.toml) covers the files that cannot, and the license text is in [LICENSES](LICENSES).

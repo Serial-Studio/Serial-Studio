@@ -1,30 +1,14 @@
 /*
- * Copyright (c) 2014-2025 Alex Spataru <https://github.com/alex-spataru>
+ * Copyright (c) 2014-2026 Alex Spataru <alex_spataru@outlook.com>
  *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to deal
- * in the Software without restriction, including without limitation the rights
- * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- * copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
- * THE SOFTWARE.
+ * SPDX-License-Identifier: MIT
  */
 
-#ifndef QSIMPLEUPDATER_MAIN_H
-#define QSIMPLEUPDATER_MAIN_H
+#pragma once
 
-#include <QList>
+#include <QHash>
 #include <QObject>
+#include <QString>
 #include <QUrl>
 
 #if defined(QSU_SHARED)
@@ -38,22 +22,27 @@
 class Updater;
 
 /**
- * @brief Manages the updater instances.
+ * @brief Checks for updates of an application, or of several parts of it, and downloads them.
  *
- * The QSimpleUpdater class manages the updater system and allows for parallel
- * application modules to check for updates and download them.
+ * Every function takes the URL of an update definitions file. That URL is the name of one
+ * updater: the first call that mentions it creates the updater, and every later call with the
+ * same URL configures or queries that one. An application with plugins or data packs gives each
+ * its own URL and checks them independently.
  *
- * The behavior of each updater can be regulated by specifying the update
- * definitions URL (from where we download the individual update definitions)
- * and defining the desired options by calling the individual setter functions
- * (e.g. @c setNotifyOnUpdate()).
+ * The definitions file is JSON and may live on a web server (https, http), an FTP server (ftp),
+ * or a file share (file, smb, a UNC path). checkForUpdates() fetches it, compares the version
+ * it names with the installed one and, unless told otherwise, asks the user and downloads the
+ * update. checkingFinished() always follows, whatever the outcome.
  *
- * QSimpleUpdater also implements an integrated downloader. If you need to use
- * a custom install procedure, create a function that is called when the
- * @c downloadFinished() signal is emitted.
+ * What the definitions file may ask for is limited: a page to open must be http or https, a
+ * definitions file from the network cannot point at a file on the machine or on a share, and a
+ * file fetched over a channel that is weaker than the one the definitions came through is
+ * accepted only with a SHA-256 in the definitions file. A download whose SHA-256 does not match
+ * is deleted and reported through downloadFailed().
  *
- * By default, the downloader will try to open the downloaded file using the
- * operating system's default handler.
+ * To install the update yourself, call setUseCustomInstallProcedures() and listen to
+ * downloadFinished(). To read another appcast format, call setUseCustomAppcast() and listen to
+ * appcastDownloaded().
  */
 class QSU_DECL QSimpleUpdater : public QObject {
   Q_OBJECT
@@ -61,28 +50,34 @@ class QSU_DECL QSimpleUpdater : public QObject {
 signals:
   void checkingFinished(const QString& url);
   void appcastDownloaded(const QString& url, const QByteArray& data);
+  void downloadFailed(const QString& url, const QString& reason);
   void downloadFinished(const QString& url, const QString& filepath);
 
 public:
-  static QSimpleUpdater* getInstance();
-  static bool compareVersions(const QString& remote, const QString& local);
+  QSimpleUpdater(QSimpleUpdater&&)                 = delete;
+  QSimpleUpdater(const QSimpleUpdater&)            = delete;
+  QSimpleUpdater& operator=(QSimpleUpdater&&)      = delete;
+  QSimpleUpdater& operator=(const QSimpleUpdater&) = delete;
 
-  bool usesCustomAppcast(const QString& url) const;
-  bool getNotifyOnUpdate(const QString& url) const;
-  bool getNotifyOnFinish(const QString& url) const;
-  bool getUpdateAvailable(const QString& url) const;
-  bool getDownloaderEnabled(const QString& url) const;
-  bool usesCustomInstallProcedures(const QString& url) const;
+  [[nodiscard]] static QSimpleUpdater* getInstance();
+  [[nodiscard]] static bool compareVersions(const QString& remote, const QString& local);
 
-  QString getOpenUrl(const QString& url) const;
-  QString getChangelog(const QString& url) const;
-  QString getModuleName(const QString& url) const;
-  QString getDownloadUrl(const QString& url) const;
-  QString getPlatformKey(const QString& url) const;
-  QString getLatestVersion(const QString& url) const;
-  QString getModuleVersion(const QString& url) const;
-  QString getUserAgentString(const QString& url) const;
-  bool getMandatoryUpdate(const QString& url) const;
+  [[nodiscard]] bool usesCustomAppcast(const QString& url) const;
+  [[nodiscard]] bool getNotifyOnUpdate(const QString& url) const;
+  [[nodiscard]] bool getNotifyOnFinish(const QString& url) const;
+  [[nodiscard]] bool getUpdateAvailable(const QString& url) const;
+  [[nodiscard]] bool getMandatoryUpdate(const QString& url) const;
+  [[nodiscard]] bool getDownloaderEnabled(const QString& url) const;
+  [[nodiscard]] bool usesCustomInstallProcedures(const QString& url) const;
+
+  [[nodiscard]] QString getOpenUrl(const QString& url) const;
+  [[nodiscard]] QString getChangelog(const QString& url) const;
+  [[nodiscard]] QString getModuleName(const QString& url) const;
+  [[nodiscard]] QString getDownloadUrl(const QString& url) const;
+  [[nodiscard]] QString getPlatformKey(const QString& url) const;
+  [[nodiscard]] QString getLatestVersion(const QString& url) const;
+  [[nodiscard]] QString getModuleVersion(const QString& url) const;
+  [[nodiscard]] QString getUserAgentString(const QString& url) const;
 
 public slots:
   void checkForUpdates(const QString& url);
@@ -94,17 +89,19 @@ public slots:
   void setModuleVersion(const QString& url, const QString& version);
   void setDownloaderEnabled(const QString& url, const bool enabled);
   void setUserAgentString(const QString& url, const QString& agent);
-  void setUseCustomAppcast(const QString& url, const bool customAppcast);
-  void setUseCustomInstallProcedures(const QString& url, const bool custom);
-  void setMandatoryUpdate(const QString& url, const bool mandatory_update);
   void setDownloadUserName(const QString& url, const QString& userName);
   void setDownloadPassword(const QString& url, const QString& password);
+  void setUseCustomAppcast(const QString& url, const bool customAppcast);
+  void setMandatoryUpdate(const QString& url, const bool mandatory_update);
+  void setUseCustomInstallProcedures(const QString& url, const bool custom);
 
 protected:
-  ~QSimpleUpdater();
+  QSimpleUpdater();
+  ~QSimpleUpdater() override;
 
 private:
-  Updater* getUpdater(const QString& url) const;
-};
+  [[nodiscard]] Updater* getUpdater(const QString& url) const;
 
-#endif
+private:
+  QHash<QString, Updater*>* m_updaters;
+};

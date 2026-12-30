@@ -1,79 +1,66 @@
 /*
- * Copyright (c) 2014-2025 Alex Spataru <https://github.com/alex-spataru>
+ * Copyright (c) 2014-2026 Alex Spataru <alex_spataru@outlook.com>
  *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to deal
- * in the Software without restriction, including without limitation the rights
- * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- * copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
- * THE SOFTWARE.
+ * SPDX-License-Identifier: MIT
  */
 
 #include "AuthenticateDialog.h"
 
 #include "ui_AuthenticateDialog.h"
 
+//--------------------------------------------------------------------------------------------------
+// Constructor & destructor
+//--------------------------------------------------------------------------------------------------
+
 /**
- * @brief Constructs the authentication dialog.
- * @param parent Optional parent widget.
+ * @brief Builds the dialog from its form.
  */
 AuthenticateDialog::AuthenticateDialog(QWidget* parent)
-  : QDialog(parent), ui(new Ui::AuthenticateDialog)
+  : QDialog(parent), m_ui(new Ui::AuthenticateDialog)
 {
-  ui->setupUi(this);
+  m_ui->setupUi(this);
 }
 
 /**
- * @brief Destroys the dialog and frees the UI.
+ * @brief Frees the form, which is not a QObject and so has no parent to do it.
  */
 AuthenticateDialog::~AuthenticateDialog()
 {
-  delete ui;
+  delete m_ui;
 }
 
-/**
- * @brief Sets the username field to the given @a userName.
- */
-void AuthenticateDialog::setUserName(const QString& userName)
-{
-  ui->userLE->setText(userName);
-}
+//--------------------------------------------------------------------------------------------------
+// Credentials
+//--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Sets the password field to the given @a password.
- */
-void AuthenticateDialog::setPassword(const QString& password)
-{
-  ui->passwordLE->setText(password);
-}
-
-/**
- * @brief Returns the current username entered by the user.
+ * @brief Returns the user name as typed.
  */
 QString AuthenticateDialog::userName() const
 {
-  return ui->userLE->text();
+  return m_ui->userLE->text();
 }
 
 /**
- * @brief Returns the current password entered by the user.
+ * @brief Returns the password as typed.
  */
 QString AuthenticateDialog::password() const
 {
-  return ui->passwordLE->text();
+  return m_ui->passwordLE->text();
 }
 
-#if QSU_INCLUDE_MOC
-#  include "moc_AuthenticateDialog.cpp"
-#endif
+/**
+ * @brief Fills in the user name, so a name the application already knows is not typed again.
+ */
+void AuthenticateDialog::setUserName(const QString& userName)
+{
+  m_ui->userLE->setText(userName);
+}
+
+/**
+ * @brief Fills in the password.
+ */
+void AuthenticateDialog::setPassword(const QString& password)
+{
+  m_ui->passwordLE->setText(password);
+}

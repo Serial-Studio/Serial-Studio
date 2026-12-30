@@ -1,89 +1,107 @@
 /*
- * Copyright (c) 2014-2025 Alex Spataru <https://github.com/alex-spataru>
+ * Copyright (c) 2014-2026 Alex Spataru <alex_spataru@outlook.com>
  *
- * Permission is hereby granted, free of charge, to any person obtaining a copy
- * of this software and associated documentation files (the "Software"), to deal
- * in the Software without restriction, including without limitation the rights
- * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- * copies of the Software, and to permit persons to whom the Software is
- * furnished to do so, subject to the following conditions:
- *
- * The above copyright notice and this permission notice shall be included in
- * all copies or substantial portions of the Software.
- *
- * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
- * THE SOFTWARE.
+ * SPDX-License-Identifier: MIT
  */
 
 #include "Updater.h"
 
 #include <QApplication>
 #include <QDesktopServices>
+#include <QFileInfo>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QJsonValue>
 #include <QMessageBox>
+#include <QNetworkAccessManager>
+#include <QNetworkReply>
 
 #include "Downloader.h"
+#include "QsuAssert.h"
+#include "Transport.h"
+
+static constexpr qint64 kMaxAppcastBytes = 4 * 1024 * 1024;
+
+//--------------------------------------------------------------------------------------------------
+// Helpers
+//--------------------------------------------------------------------------------------------------
 
 /**
- * @brief Constructs an Updater instance with default settings.
- *
- * The platform key is auto-detected based on the build target. The user-agent
- * string is initialized from the application name and version.
+ * @brief Returns the key of the definitions entry for the platform the library was built for.
+ */
+static QString defaultPlatformKey()
+{
+#if defined Q_OS_WIN
+  return QStringLiteral("windows");
+#elif defined Q_OS_MACOS
+  return QStringLiteral("osx");
+#elif defined Q_OS_LINUX
+  return QStringLiteral("linux");
+#elif defined Q_OS_ANDROID
+  return QStringLiteral("android");
+#elif defined Q_OS_IOS
+  return QStringLiteral("ios");
+#else
+  return QString();
+#endif
+}
+
+/**
+ * @brief Hands a URL to the desktop and says so when the desktop has nothing to open it with.
+ */
+static void openExternally(const QUrl& url)
+{
+  if (!QDesktopServices::openUrl(url))
+    qWarning("QSimpleUpdater: nothing on this system opens %s", qPrintable(url.toDisplayString()));
+}
+
+//--------------------------------------------------------------------------------------------------
+// Constructor & destructor
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Starts with the application's name and version, the platform's key, notifications for
+ *        updates only and the integrated downloader on.
  */
 Updater::Updater()
-  : m_url("")
-  , m_customAppcast(false)
+  : m_customAppcast(false)
   , m_notifyOnUpdate(true)
   , m_notifyOnFinish(false)
   , m_updateAvailable(false)
   , m_downloaderEnabled(true)
   , m_mandatoryUpdate(false)
-  , m_openUrl("")
-  , m_changelog("")
-  , m_moduleName(qApp->applicationName())
-  , m_downloadUrl("")
-  , m_moduleVersion(qApp->applicationVersion())
-  , m_latestVersion("")
+  , m_platform(defaultPlatformKey())
+  , m_moduleName(QCoreApplication::applicationName())
+  , m_moduleVersion(QCoreApplication::applicationVersion())
+  , m_reply(nullptr)
   , m_downloader(new Downloader())
   , m_manager(new QNetworkAccessManager())
 {
-#if defined Q_OS_WIN
-  m_platform = "windows";
-#elif defined Q_OS_MAC
-  m_platform = "osx";
-#elif defined Q_OS_LINUX
-  m_platform = "linux";
-#elif defined Q_OS_ANDROID
-  m_platform = "android";
-#elif defined Q_OS_IOS
-  m_platform = "ios";
-#endif
-
   setUserAgentString(
-    QString("%1/%2 (Qt; QSimpleUpdater)").arg(qApp->applicationName(), qApp->applicationVersion()));
+    QStringLiteral("%1/%2 (Qt; QSimpleUpdater)")
+      .arg(QCoreApplication::applicationName(), QCoreApplication::applicationVersion()));
 
+  connect(m_downloader, &Downloader::downloadFailed, this, &Updater::downloadFailed);
   connect(m_downloader, &Downloader::downloadFinished, this, &Updater::downloadFinished);
-  connect(m_manager, &QNetworkAccessManager::finished, this, &Updater::onReply);
 }
 
 /**
- * @brief Destroys the Updater and its owned Downloader and network manager.
+ * @brief Forgets the reply first, so its last signals find no one, then frees the downloader
+ *        and the manager, which takes its replies with it.
  */
 Updater::~Updater()
 {
+  m_reply = nullptr;
   delete m_downloader;
   delete m_manager;
 }
 
+//--------------------------------------------------------------------------------------------------
+// What the definitions file said
+//--------------------------------------------------------------------------------------------------
+
 /**
- * @brief Returns the URL of the update definitions file.
+ * @brief Returns the URL of the definitions file, which is also the name of this updater.
  */
 QString Updater::url() const
 {
@@ -91,10 +109,8 @@ QString Updater::url() const
 }
 
 /**
- * @brief Returns the URL that the update definitions file wants us to open in
- *        a web browser.
- *
- * @warning You should call @c checkForUpdates() before using this function.
+ * @brief Returns the page the definitions file wants opened instead of a download, or nothing
+ *        when it names none or one that is not http or https. Empty before the first check.
  */
 QString Updater::openUrl() const
 {
@@ -102,9 +118,7 @@ QString Updater::openUrl() const
 }
 
 /**
- * @brief Returns the changelog defined by the update definitions file.
- *
- * @warning You should call @c checkForUpdates() before using this function.
+ * @brief Returns the changelog of the latest version. Empty before the first check.
  */
 QString Updater::changelog() const
 {
@@ -112,32 +126,8 @@ QString Updater::changelog() const
 }
 
 /**
- * @brief Returns the name of the module (if defined).
- */
-QString Updater::moduleName() const
-{
-  return m_moduleName;
-}
-
-/**
- * @brief Returns the platform key (auto-detected or user-set).
- *
- * Default platform keys:
- *   - On iOS: @c "ios"
- *   - On macOS: @c "osx"
- *   - On Android: @c "android"
- *   - On GNU/Linux: @c "linux"
- *   - On Microsoft Windows: @c "windows"
- */
-QString Updater::platformKey() const
-{
-  return m_platform;
-}
-
-/**
- * @brief Returns the download URL defined by the update definitions file.
- *
- * @warning You should call @c checkForUpdates() before using this function.
+ * @brief Returns where the update is downloaded from, or nothing when the definitions file
+ *        names no download or one Transport::downloadAllowed() refuses.
  */
 QString Updater::downloadUrl() const
 {
@@ -145,9 +135,7 @@ QString Updater::downloadUrl() const
 }
 
 /**
- * @brief Returns the latest version defined by the update definitions file.
- *
- * @warning You should call @c checkForUpdates() before using this function.
+ * @brief Returns the version the definitions file calls the latest. Empty before the first check.
  */
 QString Updater::latestVersion() const
 {
@@ -155,69 +143,7 @@ QString Updater::latestVersion() const
 }
 
 /**
- * @brief Returns the user-agent header used by the client when communicating
- *        with the server through HTTP.
- */
-QString Updater::userAgentString() const
-{
-  return m_userAgentString;
-}
-
-/**
- * @brief Returns the local version of the installed module.
- */
-QString Updater::moduleVersion() const
-{
-  return m_moduleVersion;
-}
-
-/**
- * @brief Returns @c true if the updater should NOT interpret the downloaded
- *        appcast.
- *
- * This is useful if you need to store additional variables in the JSON file or
- * use another appcast format (e.g. XML).
- */
-bool Updater::customAppcast() const
-{
-  return m_customAppcast;
-}
-
-/**
- * @brief Returns @c true if the updater should notify the user when an update
- *        is available.
- */
-bool Updater::notifyOnUpdate() const
-{
-  return m_notifyOnUpdate;
-}
-
-/**
- * @brief Returns @c true if the updater should notify the user when it finishes
- *        checking for updates.
- *
- * @note If set to @c true, the Updater will notify the user even when there are
- *       no updates available.
- */
-bool Updater::notifyOnFinish() const
-{
-  return m_notifyOnFinish;
-}
-
-/**
- * @brief Returns @c true if the current update is mandatory.
- *
- * @warning You should call @c checkForUpdates() before using this function.
- */
-bool Updater::mandatoryUpdate() const
-{
-  return m_mandatoryUpdate;
-}
-
-/**
- * @brief Returns @c true if there is an update available.
- *
- * @warning You should call @c checkForUpdates() before using this function.
+ * @brief Returns true when the latest version is newer than the installed one.
  */
 bool Updater::updateAvailable() const
 {
@@ -225,10 +151,76 @@ bool Updater::updateAvailable() const
 }
 
 /**
- * @brief Returns @c true if the integrated downloader is enabled.
- *
- * @note If enabled, the Updater will open the downloader dialog when the user
- *       agrees to download the update.
+ * @brief Returns true when declining the update closes the application. The definitions file
+ *        overrides what setMandatoryUpdate() said when it carries the field.
+ */
+bool Updater::mandatoryUpdate() const
+{
+  return m_mandatoryUpdate;
+}
+
+//--------------------------------------------------------------------------------------------------
+// Settings
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Returns the name shown to the user, the application's unless one was set.
+ */
+QString Updater::moduleName() const
+{
+  return m_moduleName;
+}
+
+/**
+ * @brief Returns the key of the definitions entry this updater reads.
+ */
+QString Updater::platformKey() const
+{
+  return m_platform;
+}
+
+/**
+ * @brief Returns the installed version, the application's unless one was set.
+ */
+QString Updater::moduleVersion() const
+{
+  return m_moduleVersion;
+}
+
+/**
+ * @brief Returns the User-Agent sent to web servers.
+ */
+QString Updater::userAgentString() const
+{
+  return m_userAgentString;
+}
+
+/**
+ * @brief Returns true when the application reads the definitions file itself.
+ */
+bool Updater::customAppcast() const
+{
+  return m_customAppcast;
+}
+
+/**
+ * @brief Returns true when the user is asked about an update that was found.
+ */
+bool Updater::notifyOnUpdate() const
+{
+  return m_notifyOnUpdate;
+}
+
+/**
+ * @brief Returns true when the user is told the outcome of every check, "up to date" included.
+ */
+bool Updater::notifyOnFinish() const
+{
+  return m_notifyOnFinish;
+}
+
+/**
+ * @brief Returns true when an accepted update is fetched by the integrated downloader.
  */
 bool Updater::downloaderEnabled() const
 {
@@ -236,10 +228,7 @@ bool Updater::downloaderEnabled() const
 }
 
 /**
- * @brief Returns @c true if the updater will not intervene when the download
- *        has finished.
- *
- * Use the QSimpleUpdater signals to know when the download is completed.
+ * @brief Returns true when the application installs the downloaded file itself.
  */
 bool Updater::useCustomInstallProcedures() const
 {
@@ -247,23 +236,7 @@ bool Updater::useCustomInstallProcedures() const
 }
 
 /**
- * @brief Downloads and interprets the update definitions file referenced by
- *        the @c url() function.
- */
-void Updater::checkForUpdates()
-{
-  QNetworkRequest request(url());
-  request.setAttribute(QNetworkRequest::RedirectPolicyAttribute,
-                       QNetworkRequest::NoLessSafeRedirectPolicy);
-
-  if (!userAgentString().isEmpty())
-    request.setRawHeader("User-Agent", userAgentString().toUtf8());
-
-  m_manager->get(request);
-}
-
-/**
- * @brief Changes the @a url of the update definitions file.
+ * @brief Names this updater. QSimpleUpdater calls it once, when it creates the updater.
  */
 void Updater::setUrl(const QString& url)
 {
@@ -271,10 +244,15 @@ void Updater::setUrl(const QString& url)
 }
 
 /**
- * @brief Changes the module @a name.
- *
- * @note The module name is used on user prompts. If empty, the application name
- *       will be used.
+ * @brief Sets the directory the downloader saves the update in.
+ */
+void Updater::setDownloadDir(const QString& dir)
+{
+  m_downloader->setDownloadDir(dir);
+}
+
+/**
+ * @brief Sets the name shown to the user.
  */
 void Updater::setModuleName(const QString& name)
 {
@@ -282,7 +260,7 @@ void Updater::setModuleName(const QString& name)
 }
 
 /**
- * @brief Sets whether to notify the user when an update is available.
+ * @brief Sets whether the user is asked about an update that was found.
  */
 void Updater::setNotifyOnUpdate(const bool notify)
 {
@@ -290,7 +268,7 @@ void Updater::setNotifyOnUpdate(const bool notify)
 }
 
 /**
- * @brief Sets whether to notify the user when checking for updates finishes.
+ * @brief Sets whether the user is told the outcome of every check.
  */
 void Updater::setNotifyOnFinish(const bool notify)
 {
@@ -298,8 +276,7 @@ void Updater::setNotifyOnFinish(const bool notify)
 }
 
 /**
- * @brief Changes the user-agent string used to identify the client application
- *        in HTTP sessions.
+ * @brief Sets the User-Agent for the check and for the download.
  */
 void Updater::setUserAgentString(const QString& agent)
 {
@@ -308,10 +285,7 @@ void Updater::setUserAgentString(const QString& agent)
 }
 
 /**
- * @brief Changes the module @a version.
- *
- * @note The module version is used to compare the local and remote versions.
- *       If empty, the application version will be used.
+ * @brief Sets the installed version the latest one is compared with.
  */
 void Updater::setModuleVersion(const QString& version)
 {
@@ -319,10 +293,8 @@ void Updater::setModuleVersion(const QString& version)
 }
 
 /**
- * @brief Enables or disables the integrated downloader.
- *
- * If enabled, the Updater will open the integrated downloader when the user
- * agrees to install the update (if any).
+ * @brief Sets whether an accepted update is fetched by the integrated downloader. Without it,
+ *        the download URL is handed to the desktop.
  */
 void Updater::setDownloaderEnabled(const bool enabled)
 {
@@ -330,22 +302,8 @@ void Updater::setDownloaderEnabled(const bool enabled)
 }
 
 /**
- * @brief Sets the directory where downloaded files will be saved.
- */
-void Updater::setDownloadDir(const QString& dir)
-{
-  m_downloader->setDownloadDir(dir);
-}
-
-/**
- * @brief Changes the platform key.
- *
- * Default platform keys:
- *   - On iOS: @c "ios"
- *   - On macOS: @c "osx"
- *   - On Android: @c "android"
- *   - On GNU/Linux: @c "linux"
- *   - On Microsoft Windows: @c "windows"
+ * @brief Sets the key of the definitions entry to read, for a platform or a packaging the
+ *        default keys do not tell apart.
  */
 void Updater::setPlatformKey(const QString& platformKey)
 {
@@ -353,11 +311,8 @@ void Updater::setPlatformKey(const QString& platformKey)
 }
 
 /**
- * @brief Enables or disables custom appcast interpretation.
- *
- * When enabled, the Updater will not parse the server response. Instead, it
- * emits the @c appcastDownloaded() signal so the application can interpret
- * the data itself.
+ * @brief Sets whether the application reads the definitions file itself. When it does, the
+ *        file is handed over through appcastDownloaded() and nothing here interprets it.
  */
 void Updater::setUseCustomAppcast(const bool customAppcast)
 {
@@ -365,36 +320,8 @@ void Updater::setUseCustomAppcast(const bool customAppcast)
 }
 
 /**
- * @brief Enables or disables custom install procedures.
- *
- * When enabled, the Updater will not try to open the downloaded file. Use the
- * QSimpleUpdater signals to implement your own install logic.
- */
-void Updater::setUseCustomInstallProcedures(const bool custom)
-{
-  m_downloader->setUseCustomInstallProcedures(custom);
-}
-
-/**
- * @brief Sets whether the update is mandatory.
- *
- * When mandatory, the application will quit if the user declines the update.
- */
-void Updater::setMandatoryUpdate(const bool mandatory_update)
-{
-  m_mandatoryUpdate = mandatory_update;
-}
-
-/**
- * @brief Sets the HTTP basic authentication username for downloads.
- */
-void Updater::setDownloadUserName(const QString& user_name)
-{
-  m_downloadUserName = user_name;
-}
-
-/**
- * @brief Sets the HTTP basic authentication password for downloads.
+ * @brief Sets the password offered to a server that asks for one, for the check and the
+ *        download alike.
  */
 void Updater::setDownloadPassword(const QString& password)
 {
@@ -402,144 +329,256 @@ void Updater::setDownloadPassword(const QString& password)
 }
 
 /**
- * @brief Called when the download of the update definitions file is finished.
- *
- * Parses the JSON response, extracts platform-specific update information,
- * and determines whether an update is available.
+ * @brief Sets the user name offered to a server that asks for one.
+ */
+void Updater::setDownloadUserName(const QString& user_name)
+{
+  m_downloadUserName = user_name;
+}
+
+/**
+ * @brief Sets whether declining the update closes the application.
+ */
+void Updater::setMandatoryUpdate(const bool mandatory_update)
+{
+  m_mandatoryUpdate = mandatory_update;
+}
+
+/**
+ * @brief Sets whether the application installs the downloaded file itself.
+ */
+void Updater::setUseCustomInstallProcedures(const bool custom)
+{
+  m_downloader->setUseCustomInstallProcedures(custom);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Checking
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Fetches the definitions file. A check that is still running is dropped first: its
+ *        reply is forgotten before it is aborted, so its answer is never mistaken for the new
+ *        one. Each reply reports through a connection that names it, for the same reason.
+ */
+void Updater::checkForUpdates()
+{
+  if (m_reply) {
+    QNetworkReply* previous = m_reply;
+    m_reply                 = nullptr;
+    previous->abort();
+    previous->deleteLater();
+  }
+
+  QNetworkReply* reply = Transport::get(
+    *m_manager, Transport::toUrl(m_url), m_userAgentString, m_downloadUserName, m_downloadPassword);
+  QSU_ASSERT(reply != nullptr, return);
+
+  m_reply = reply;
+  connect(reply, &QNetworkReply::finished, this, [this, reply] { onReply(reply); });
+}
+
+/**
+ * @brief Reads the answer to a check and always ends with checkingFinished(). A network error,
+ *        a file larger than any definitions file should be, or one that is not JSON all count
+ *        as "no update". Redirects were already followed by the network stack, so the URL this
+ *        updater is known by never changes.
  */
 void Updater::onReply(QNetworkReply* reply)
 {
-  // Ensure the reply is cleaned up when we're done
+  if (reply != m_reply)
+    return;
+
+  m_reply = nullptr;
   reply->deleteLater();
 
-  // Check if we need to redirect
-  QUrl redirect = reply->attribute(QNetworkRequest::RedirectionTargetAttribute).toUrl();
-  if (!redirect.isEmpty()) {
-    setUrl(redirect.toString());
-    checkForUpdates();
+  const bool tooLarge   = reply->bytesAvailable() > kMaxAppcastBytes;
+  const bool failed     = reply->error() != QNetworkReply::NoError || tooLarge;
+  const QByteArray data = failed ? QByteArray() : reply->readAll();
+
+  if (!failed && customAppcast()) {
+    Q_EMIT appcastDownloaded(url(), data);
+    Q_EMIT checkingFinished(url());
     return;
   }
 
-  // There was a network error
-  if (reply->error() != QNetworkReply::NoError) {
+  const QJsonDocument document = QJsonDocument::fromJson(data);
+  if (failed || !document.isObject()) {
     setUpdateAvailable(false);
-    emit checkingFinished(url());
+    Q_EMIT checkingFinished(url());
     return;
   }
 
-  // The application wants to interpret the appcast by itself
-  if (customAppcast()) {
-    emit appcastDownloaded(url(), reply->readAll());
-    emit checkingFinished(url());
-    return;
-  }
-
-  // Try to create a JSON document from downloaded data
-  QJsonDocument document = QJsonDocument::fromJson(reply->readAll());
-
-  // JSON is invalid
-  if (document.isNull()) {
-    setUpdateAvailable(false);
-    emit checkingFinished(url());
-    return;
-  }
-
-  // Get the platform information
-  QJsonObject updates  = document.object().value("updates").toObject();
-  QJsonObject platform = updates.value(platformKey()).toObject();
-
-  // Get update information
-  m_openUrl       = platform.value("open-url").toString();
-  m_changelog     = platform.value("changelog").toString();
-  m_downloadUrl   = platform.value("download-url").toString();
-  m_latestVersion = platform.value("latest-version").toString();
-  if (platform.contains("mandatory-update"))
-    m_mandatoryUpdate = platform.value("mandatory-update").toBool();
-
-  // Compare latest and current version
+  const QJsonObject updates = document.object().value(QStringLiteral("updates")).toObject();
+  readDefinitions(updates.value(platformKey()).toObject());
   setUpdateAvailable(compare(latestVersion(), moduleVersion()));
-  emit checkingFinished(url());
+  Q_EMIT checkingFinished(url());
 }
 
 /**
- * @brief Prompts the user based on the value of the @a available parameter and
- *        the notification settings of this Updater instance.
+ * @brief Stores the entry for this platform, keeping only what is safe to act on later: a
+ *        page to open must be http or https, and a download must pass
+ *        Transport::downloadAllowed(). A SHA-256 that is not 64 hexadecimal digits is kept as
+ *        it is, so that the download it belongs to fails instead of going unchecked; a
+ *        cleartext download without one is allowed and warned about. "mandatory" is read as
+ *        "mandatory-update", because definitions in the wild spell it that way.
  */
-void Updater::setUpdateAvailable(const bool available)
+void Updater::readDefinitions(const QJsonObject& platform)
 {
-  m_updateAvailable = available;
+  const QString open     = platform.value(QStringLiteral("open-url")).toString();
+  const QString download = platform.value(QStringLiteral("download-url")).toString();
 
-  QMessageBox box;
-  box.setTextFormat(Qt::RichText);
-  box.setIcon(QMessageBox::Information);
+  m_checksum      = platform.value(QStringLiteral("sha256")).toString().trimmed().toLower();
+  m_changelog     = platform.value(QStringLiteral("changelog")).toString();
+  m_latestVersion = platform.value(QStringLiteral("latest-version")).toString();
+  if (platform.contains(QStringLiteral("mandatory-update")))
+    m_mandatoryUpdate = platform.value(QStringLiteral("mandatory-update")).toBool();
+  else if (platform.contains(QStringLiteral("mandatory")))
+    m_mandatoryUpdate = platform.value(QStringLiteral("mandatory")).toBool();
 
-  if (updateAvailable() && (notifyOnUpdate() || notifyOnFinish())) {
-    QString text = tr("Would you like to download the update now?");
-    if (m_mandatoryUpdate) {
-      text = tr("Would you like to download the update now?<br />This is a "
-                "mandatory update, exiting now will close the application.");
-    }
+  const QUrl appcast   = Transport::toUrl(m_url);
+  const QUrl target    = Transport::toUrl(download);
+  const bool browsable = Transport::isBrowsable(QUrl(open));
+  const bool allowed   = Transport::downloadAllowed(appcast, target);
 
-    text += "<br/><br/>";
-    if (!m_changelog.isEmpty())
-      text += tr("<strong>Change log:</strong><br/>%1").arg(m_changelog);
+  m_openUrl     = browsable ? open : QString();
+  m_downloadUrl = allowed ? download : QString();
 
-    QString title = "<h3>"
-                  + tr("Version %1 of %2 has been released!").arg(latestVersion(), moduleName())
-                  + "</h3>";
+  if (!open.isEmpty() && !browsable)
+    qWarning("QSimpleUpdater: ignoring open-url %s, only http and https pages are opened",
+             qPrintable(open));
 
-    box.setText(title);
-    box.setInformativeText(text);
-    box.setStandardButtons(QMessageBox::No | QMessageBox::Yes);
-    box.setDefaultButton(QMessageBox::Yes);
+  if (!download.isEmpty() && !allowed)
+    qWarning("QSimpleUpdater: ignoring download-url %s, definitions from %s may not name it",
+             qPrintable(download),
+             qPrintable(m_url));
 
-    if (box.exec() == QMessageBox::Yes) {
-      if (!openUrl().isEmpty())
-        QDesktopServices::openUrl(QUrl(openUrl()));
-
-      else if (downloaderEnabled()) {
-        m_downloader->setUrlId(url());
-        m_downloader->setFileName(downloadUrl().split("/").last());
-        m_downloader->setMandatoryUpdate(m_mandatoryUpdate);
-        auto download_url = QUrl(downloadUrl());
-        download_url.setUserName(m_downloadUserName);
-        download_url.setPassword(m_downloadPassword);
-        m_downloader->startDownload(download_url);
-      }
-
-      else
-        QDesktopServices::openUrl(QUrl(downloadUrl()));
-    } else {
-      if (m_mandatoryUpdate)
-        QApplication::quit();
-    }
-  }
-
-  else if (notifyOnFinish()) {
-    box.setStandardButtons(QMessageBox::Close);
-    box.setInformativeText(tr("No updates are available for the moment"));
-    box.setText("<h3>"
-                + tr("Congratulations! You are running the latest version "
-                     "of %1")
-                    .arg(moduleName())
-                + "</h3>");
-
-    box.exec();
-  }
+  if (allowed && m_checksum.isEmpty() && Transport::isDowngrade(appcast, target))
+    qWarning("QSimpleUpdater: %s is fetched in cleartext and has no sha256, nothing proves it "
+             "is the file its publisher meant",
+             qPrintable(download));
 }
 
 /**
- * @brief Compares two version strings using QSimpleUpdater::compareVersions().
- *
- * @param x The remote version.
- * @param y The local version.
- * @return @c true if @a x is greater than @a y.
+ * @brief Compares two versions the way QSimpleUpdater::compareVersions() does.
  */
 bool Updater::compare(const QString& x, const QString& y)
 {
   return QSimpleUpdater::compareVersions(x, y);
 }
 
-#if QSU_INCLUDE_MOC
-#  include "moc_Updater.cpp"
-#endif
+//--------------------------------------------------------------------------------------------------
+// Telling the user
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Records the outcome of a check and shows the prompt the settings ask for.
+ */
+void Updater::setUpdateAvailable(const bool available)
+{
+  m_updateAvailable = available;
+
+  if (available && (notifyOnUpdate() || notifyOnFinish()))
+    promptUpdate();
+  else if (notifyOnFinish())
+    promptUpToDate();
+}
+
+/**
+ * @brief Asks whether to download the update. Declining a mandatory update closes the
+ *        application.
+ */
+void Updater::promptUpdate()
+{
+  QString text = tr("Would you like to download the update now?");
+  if (m_mandatoryUpdate)
+    text = tr("Would you like to download the update now?<br />This is a "
+              "mandatory update, exiting now will close the application.");
+
+  text += QStringLiteral("<br/><br/>");
+  if (!m_changelog.isEmpty())
+    text += tr("<strong>Change log:</strong><br/>%1").arg(m_changelog);
+
+  const QString title =
+    tr("Version %1 of %2 has been released!").arg(latestVersion(), moduleName());
+
+  QMessageBox box;
+  box.setTextFormat(Qt::RichText);
+  box.setIcon(QMessageBox::Information);
+  box.setText(QStringLiteral("<h3>%1</h3>").arg(title));
+  box.setInformativeText(text);
+  box.setStandardButtons(QMessageBox::No | QMessageBox::Yes);
+  box.setDefaultButton(QMessageBox::Yes);
+
+  if (box.exec() == QMessageBox::Yes)
+    startUpdate();
+  else if (m_mandatoryUpdate)
+    QApplication::quit();
+}
+
+/**
+ * @brief Tells the user there is nothing newer.
+ */
+void Updater::promptUpToDate()
+{
+  const QString title = tr("Congratulations! You are running the latest version of %1");
+
+  QMessageBox box;
+  box.setTextFormat(Qt::RichText);
+  box.setIcon(QMessageBox::Information);
+  box.setStandardButtons(QMessageBox::Close);
+  box.setText(QStringLiteral("<h3>%1</h3>").arg(title.arg(moduleName())));
+  box.setInformativeText(tr("No updates are available for the moment"));
+  box.exec();
+}
+
+/**
+ * @brief Tells the user who agreed to an update that there is nothing the library may fetch:
+ *        the definitions name no download, or one the trust rules refuse. Without this the
+ *        prompt would close and nothing would follow.
+ */
+static void explainMissingDownload(const QString& version, const QString& name)
+{
+  const QString title = QObject::tr("This update cannot be downloaded automatically");
+
+  QMessageBox box;
+  box.setTextFormat(Qt::RichText);
+  box.setIcon(QMessageBox::Warning);
+  box.setStandardButtons(QMessageBox::Close);
+  box.setText(QStringLiteral("<h3>%1</h3>").arg(title));
+  box.setInformativeText(
+    QObject::tr("Please get version %1 of %2 from its website.").arg(version, name));
+  box.exec();
+}
+
+/**
+ * @brief Does what the user agreed to: opens the page the definitions file names, or downloads
+ *        the update, or hands the download to the desktop when the downloader is off. The file
+ *        name comes from the path of the URL alone, so a query string never ends up in it.
+ */
+void Updater::startUpdate()
+{
+  if (!openUrl().isEmpty()) {
+    openExternally(QUrl(openUrl()));
+    return;
+  }
+
+  const QUrl download = Transport::toUrl(downloadUrl());
+  if (downloadUrl().isEmpty()) {
+    qWarning("QSimpleUpdater: the update for %s names nothing to download", qPrintable(m_url));
+    explainMissingDownload(latestVersion(), moduleName());
+    return;
+  }
+
+  if (!downloaderEnabled()) {
+    openExternally(Transport::resolveShare(download));
+    return;
+  }
+
+  m_downloader->setUrlId(url());
+  m_downloader->setChecksum(m_checksum);
+  m_downloader->setMandatoryUpdate(m_mandatoryUpdate);
+  m_downloader->setFileName(QFileInfo(download.path()).fileName());
+  m_downloader->setCredentials(m_downloadUserName, m_downloadPassword);
+  m_downloader->startDownload(download);
+}
