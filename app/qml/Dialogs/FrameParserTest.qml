@@ -22,6 +22,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
+import QtQuick.Controls.impl
 import SerialStudio
 
 import "../Widgets" as Widgets
@@ -541,11 +542,12 @@ Widgets.SmartDialog {
             anchors.centerIn: parent
             visible: resultsTree.count === 0 && errorBanner.message.length === 0
 
-            Image {
+            IconImage {
               opacity: 0.4
               sourceSize: Qt.size(48, 48)
               Layout.alignment: Qt.AlignHCenter
               source: "qrc:/icons/buttons/test.svg"
+              color: Cpp_ThemeManager.colors["button_text"]
             }
 
             Label {
