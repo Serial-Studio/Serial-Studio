@@ -67,116 +67,210 @@ Widgets.SmartDialog {
     }
   }
 
+  component SectionLabel: Label {
+    font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+    color: Cpp_ThemeManager.colors["pane_section_label"]
+    Component.onCompleted: font.capitalization = Font.AllUppercase
+  }
+
+  component Card: Rectangle {
+    radius: 2
+    border.width: 1
+    Layout.fillWidth: true
+    color: Cpp_ThemeManager.colors["groupbox_background"]
+    border.color: Cpp_ThemeManager.colors["groupbox_border"]
+  }
+
+  component Hint: Label {
+    Layout.fillWidth: true
+    wrapMode: Text.WordWrap
+    font: Cpp_Misc_CommonFonts.uiFont
+    color: Cpp_ThemeManager.colors["placeholder_text"]
+  }
+
   dialogContent: ColumnLayout {
     id: layout
 
     spacing: 12
-    implicitWidth: 460
-
-    Label {
-      opacity: 0.7
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
-      font: Cpp_Misc_CommonFonts.uiFont
-      color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("Datasets are paired by identity, then by name and unit. Each pair is drawn "
-               + "in one color, the other session fainter.")
-    }
-
-    RowLayout {
-      spacing: 8
-      Layout.fillWidth: true
-
-      Widgets.Combo {
-        id: _sessionCombo
-
-        Layout.fillWidth: true
-        enabled: root.sessions.length > 0
-        objectName: "sessionExplorer.compare.session"
-        model: root.sessions.map(s => root.sessionLabel(s))
-      }
-
-      Widgets.PushButton {
-        text: qsTr("Compare")
-        enabled: root.sessions.length > 0
-        objectName: "sessionExplorer.compare.start"
-        onClicked: root.model.compareWith(root.sessions[_sessionCombo.currentIndex].session_id)
-      }
-    }
+    implicitWidth: 520
 
     Label {
       Layout.fillWidth: true
       wrapMode: Text.WordWrap
       font: Cpp_Misc_CommonFonts.uiFont
-      visible: root.sessions.length === 0
       color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("This session file holds no other completed session.")
+      text: qsTr("Lay another session of this file over the one you are exploring. Datasets "
+               + "are paired by identity, then by name and unit. Each pair is drawn in one "
+               + "color, the other session fainter.")
     }
 
-    GridLayout {
-      columns: 3
-      rowSpacing: 8
-      columnSpacing: 8
+    //
+    // Section 1: the session laid over this one
+    //
+    ColumnLayout {
+      spacing: 4
       Layout.fillWidth: true
-      enabled: root.comparing
 
-      Label {
-        text: qsTr("Marks")
-        color: Cpp_ThemeManager.colors["text"]
-      } RowLayout {
-        spacing: 4
-        Layout.fillWidth: true
-
-        Widgets.Combo {
-          id: _markCombo
-
-          Layout.fillWidth: true
-          objectName: "sessionExplorer.compare.mark"
-          model: root.marks.map(m => root.markLabel(m))
-        }
-
-        Widgets.Combo {
-          id: _otherMarkCombo
-
-          Layout.fillWidth: true
-          objectName: "sessionExplorer.compare.otherMark"
-          model: root.otherMarks.map(m => root.markLabel(m))
-        }
-      } Widgets.PushButton {
-        text: qsTr("Align Marks")
-        objectName: "sessionExplorer.compare.alignMarks"
-        enabled: root.marks.length > 0 && root.otherMarks.length > 0
-        onClicked: root.model.alignByMarks(root.marks[_markCombo.currentIndex].markId,
-                                           root.otherMarks[_otherMarkCombo.currentIndex].markId)
+      SectionLabel {
+        text: qsTr("Other Session")
       }
 
-      Label {
-        text: qsTr("Offset (s)")
-        color: Cpp_ThemeManager.colors["text"]
-      } Widgets.LineField {
-        id: _offsetField
+      Card {
+        implicitHeight: _sessionLayout.implicitHeight + 16
 
-        Layout.fillWidth: true
-        onAccepted: root.applyOffset()
-        font: Cpp_Misc_CommonFonts.uiFont
-        objectName: "sessionExplorer.compare.offset"
-      } Widgets.PushButton {
-        text: qsTr("Apply")
-        onClicked: root.applyOffset()
-        objectName: "sessionExplorer.compare.applyOffset"
+        ColumnLayout {
+          id: _sessionLayout
+
+          spacing: 8
+          anchors.margins: 8
+          anchors.fill: parent
+
+          RowLayout {
+            spacing: 8
+            Layout.fillWidth: true
+
+            Widgets.Combo {
+              id: _sessionCombo
+
+              Layout.fillWidth: true
+              enabled: root.sessions.length > 0
+              objectName: "sessionExplorer.compare.session"
+              model: root.sessions.map(s => root.sessionLabel(s))
+            }
+
+            Widgets.PushButton {
+              text: qsTr("Compare")
+              Layout.minimumWidth: 112
+              enabled: root.sessions.length > 0
+              objectName: "sessionExplorer.compare.start"
+              onClicked: root.model.compareWith(
+                           root.sessions[_sessionCombo.currentIndex].session_id)
+            }
+          }
+
+          Hint {
+            visible: root.sessions.length === 0
+            text: qsTr("This session file holds no other completed session.")
+          }
+        }
       }
     }
 
+    //
+    // Section 2: how the two sessions line up in time
+    //
+    ColumnLayout {
+      spacing: 4
+      Layout.fillWidth: true
+
+      SectionLabel {
+        text: qsTr("Alignment")
+      }
+
+      Card {
+        implicitHeight: _alignLayout.implicitHeight + 16
+
+        ColumnLayout {
+          id: _alignLayout
+
+          spacing: 8
+          anchors.margins: 8
+          anchors.fill: parent
+
+          Hint {
+            visible: !root.comparing
+            text: qsTr("Choose a session and click Compare to line the two up.")
+          }
+
+          GridLayout {
+            columns: 3
+            rowSpacing: 8
+            columnSpacing: 8
+            Layout.fillWidth: true
+            enabled: root.comparing
+
+            Label {
+              text: qsTr("Starts")
+              font: Cpp_Misc_CommonFonts.uiFont
+              color: Cpp_ThemeManager.colors["text"]
+            } Hint {
+              text: qsTr("Both sessions begin at zero.")
+            } Widgets.PushButton {
+              Layout.minimumWidth: 112
+              text: qsTr("Align Starts")
+              onClicked: root.model.alignByStart()
+              objectName: "sessionExplorer.compare.alignStarts"
+            }
+
+            Label {
+              text: qsTr("Marks")
+              font: Cpp_Misc_CommonFonts.uiFont
+              color: Cpp_ThemeManager.colors["text"]
+            } RowLayout {
+              spacing: 4
+              Layout.fillWidth: true
+
+              Widgets.Combo {
+                id: _markCombo
+
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                objectName: "sessionExplorer.compare.mark"
+                model: root.marks.map(m => root.markLabel(m))
+              }
+
+              Widgets.Combo {
+                id: _otherMarkCombo
+
+                Layout.fillWidth: true
+                Layout.preferredWidth: 1
+                objectName: "sessionExplorer.compare.otherMark"
+                model: root.otherMarks.map(m => root.markLabel(m))
+              }
+            } Widgets.PushButton {
+              Layout.minimumWidth: 112
+              text: qsTr("Align Marks")
+              onClicked: root.model.alignByMarks(
+                           root.marks[_markCombo.currentIndex].markId,
+                           root.otherMarks[_otherMarkCombo.currentIndex].markId)
+              objectName: "sessionExplorer.compare.alignMarks"
+              enabled: root.marks.length > 0 && root.otherMarks.length > 0
+            }
+
+            Label {
+              text: qsTr("Offset (s)")
+              font: Cpp_Misc_CommonFonts.uiFont
+              color: Cpp_ThemeManager.colors["text"]
+            } Widgets.LineField {
+              id: _offsetField
+
+              Layout.fillWidth: true
+              onAccepted: root.applyOffset()
+              font: Cpp_Misc_CommonFonts.monoFont
+              objectName: "sessionExplorer.compare.offset"
+            } Widgets.PushButton {
+              text: qsTr("Apply")
+              Layout.minimumWidth: 112
+              onClicked: root.applyOffset()
+              objectName: "sessionExplorer.compare.applyOffset"
+            }
+          }
+
+          Hint {
+            text: qsTr("Aligning by marks needs at least one mark in each session.")
+            visible: root.comparing && (root.marks.length === 0 || root.otherMarks.length === 0)
+          }
+        }
+      }
+    }
+
+    //
+    // Footer
+    //
     RowLayout {
       spacing: 8
+      Layout.topMargin: 4
       Layout.fillWidth: true
-
-      Widgets.PushButton {
-        enabled: root.comparing
-        text: qsTr("Align Starts")
-        onClicked: root.model.alignByStart()
-        objectName: "sessionExplorer.compare.alignStarts"
-      }
 
       Widgets.PushButton {
         enabled: root.comparing
@@ -191,6 +285,7 @@ Widgets.SmartDialog {
 
       Widgets.PushButton {
         text: qsTr("Close")
+        Layout.minimumWidth: 112
         onClicked: root.close()
         objectName: "sessionExplorer.compare.close"
       }

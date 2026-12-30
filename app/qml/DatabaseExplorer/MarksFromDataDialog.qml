@@ -99,6 +99,27 @@ Widgets.SmartDialog {
     }
   }
 
+  component SectionLabel: Label {
+    font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+    color: Cpp_ThemeManager.colors["pane_section_label"]
+    Component.onCompleted: font.capitalization = Font.AllUppercase
+  }
+
+  component Card: Rectangle {
+    radius: 2
+    border.width: 1
+    Layout.fillWidth: true
+    color: Cpp_ThemeManager.colors["groupbox_background"]
+    border.color: Cpp_ThemeManager.colors["groupbox_border"]
+  }
+
+  component Hint: Label {
+    Layout.fillWidth: true
+    wrapMode: Text.WordWrap
+    font: Cpp_Misc_CommonFonts.uiFont
+    color: Cpp_ThemeManager.colors["placeholder_text"]
+  }
+
   //
   // Body
   //
@@ -106,63 +127,112 @@ Widgets.SmartDialog {
     id: layout
 
     spacing: 12
-    implicitWidth: 420
+    implicitWidth: 460
 
     Label {
-      opacity: 0.7
       Layout.fillWidth: true
       wrapMode: Text.WordWrap
       font: Cpp_Misc_CommonFonts.uiFont
       color: Cpp_ThemeManager.colors["text"]
-      text: qsTr("Adds one mark at each time the dataset changes to the value below. "
-               + "Leave the value empty to mark every change.")
+      text: qsTr("Find the moments a dataset changed and add a mark at each one. Marks made "
+               + "this way can be renamed or deleted like any other.")
     }
 
-    GridLayout {
-      columns: 2
-      rowSpacing: 8
-      columnSpacing: 12
+    //
+    // Section 1: what to look for
+    //
+    ColumnLayout {
+      spacing: 4
       Layout.fillWidth: true
 
-      Label {
-        text: qsTr("Dataset")
-        color: Cpp_ThemeManager.colors["text"]
-      } Widgets.Combo {
-        id: _datasetCombo
-
-        Layout.fillWidth: true
-        objectName: "marksFromData.dataset"
-        enabled: root.datasets.length > 0 && !root.waiting
-        model: root.datasets.map(d => d.group ? d.group + " / " + d.title : d.title)
+      SectionLabel {
+        text: qsTr("Mark When")
       }
 
-      Label {
-        text: qsTr("Value")
-        color: Cpp_ThemeManager.colors["text"]
-      } Widgets.LineField {
-        id: _valueField
+      Card {
+        implicitHeight: _conditionLayout.implicitHeight + 16
 
-        maximumLength: 128
-        Layout.fillWidth: true
-        enabled: !root.waiting
-        onAccepted: root.generate()
-        font: Cpp_Misc_CommonFonts.uiFont
-        objectName: "marksFromData.value"
-        placeholderText: qsTr("Any change")
+        ColumnLayout {
+          id: _conditionLayout
+
+          spacing: 8
+          anchors.margins: 8
+          anchors.fill: parent
+
+          GridLayout {
+            columns: 2
+            rowSpacing: 8
+            columnSpacing: 12
+            Layout.fillWidth: true
+
+            Label {
+              text: qsTr("Dataset")
+              font: Cpp_Misc_CommonFonts.uiFont
+              color: Cpp_ThemeManager.colors["text"]
+            } Widgets.Combo {
+              id: _datasetCombo
+
+              Layout.fillWidth: true
+              objectName: "marksFromData.dataset"
+              enabled: root.datasets.length > 0 && !root.waiting
+              model: root.datasets.map(d => d.group ? d.group + " / " + d.title : d.title)
+            }
+
+            Label {
+              text: qsTr("Changes to")
+              font: Cpp_Misc_CommonFonts.uiFont
+              color: Cpp_ThemeManager.colors["text"]
+            } Widgets.LineField {
+              id: _valueField
+
+              maximumLength: 128
+              Layout.fillWidth: true
+              enabled: !root.waiting
+              onAccepted: root.generate()
+              font: Cpp_Misc_CommonFonts.uiFont
+              objectName: "marksFromData.value"
+              placeholderText: qsTr("Any value")
+            }
+          }
+
+          Hint {
+            text: root.mode === 0
+                  ? qsTr("Every change of the dataset gets a mark.")
+                  : (root.mode === 1
+                     ? qsTr("A mark is added each time the dataset becomes this number.")
+                     : qsTr("A mark is added each time the dataset becomes this text."))
+          }
+        }
       }
     }
 
-    Label {
-      Layout.fillWidth: true
-      wrapMode: Text.WordWrap
+    //
+    // Outcome of the last request
+    //
+    Card {
       visible: root.status.length > 0
-      font: Cpp_Misc_CommonFonts.uiFont
-      text: root.status
-      color: root.failed ? Cpp_ThemeManager.colors["alarm"] : Cpp_ThemeManager.colors["text"]
+      implicitHeight: _statusLabel.implicitHeight + 16
+
+      Label {
+        id: _statusLabel
+
+        text: root.status
+        anchors.margins: 8
+        anchors.left: parent.left
+        wrapMode: Text.WordWrap
+        anchors.right: parent.right
+        font: Cpp_Misc_CommonFonts.uiFont
+        anchors.verticalCenter: parent.verticalCenter
+        color: root.failed ? Cpp_ThemeManager.colors["alarm"] : Cpp_ThemeManager.colors["text"]
+      }
     }
 
+    //
+    // Footer
+    //
     RowLayout {
       spacing: 8
+      Layout.topMargin: 4
       Layout.fillWidth: true
 
       BusyIndicator {
@@ -178,6 +248,7 @@ Widgets.SmartDialog {
 
       Widgets.PushButton {
         text: qsTr("Close")
+        Layout.minimumWidth: 96
         onClicked: root.close()
         objectName: "marksFromData.close"
       }
@@ -185,6 +256,7 @@ Widgets.SmartDialog {
       Widgets.PushButton {
         highlighted: true
         text: qsTr("Add Marks")
+        Layout.minimumWidth: 96
         onClicked: root.generate()
         objectName: "marksFromData.add"
         enabled: root.datasets.length > 0 && !root.waiting

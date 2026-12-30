@@ -88,197 +88,224 @@ Widgets.SmartDialog {
     root.raise()
   }
 
+  component SectionLabel: Label {
+    font: Cpp_Misc_CommonFonts.customUiFont(0.75, true)
+    color: Cpp_ThemeManager.colors["pane_section_label"]
+    Component.onCompleted: font.capitalization = Font.AllUppercase
+  }
+
+  component Card: Rectangle {
+    radius: 2
+    border.width: 1
+    Layout.fillWidth: true
+    color: Cpp_ThemeManager.colors["groupbox_background"]
+    border.color: Cpp_ThemeManager.colors["groupbox_border"]
+  }
+
+  component Hint: Label {
+    Layout.fillWidth: true
+    wrapMode: Text.WordWrap
+    font: Cpp_Misc_CommonFonts.uiFont
+    color: Cpp_ThemeManager.colors["placeholder_text"]
+  }
+
   //
   // Main layout
   //
   ColumnLayout {
-    spacing: 8
+    spacing: 12
     anchors.margins: 16
     anchors.fill: parent
 
     //
-    // Verdict headline + candidate identification
+    // Section 1: verdict, the project compared against and the comparison's notes
     //
-    Label {
+    ColumnLayout {
+      spacing: 4
       Layout.fillWidth: true
-      wrapMode: Text.Wrap
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.customUiFont(1.15, true)
-      text: root.headline(root.report.verdict)
-    }
 
-    Label {
-      opacity: 0.6
-      Layout.fillWidth: true
-      elide: Text.ElideRight
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.uiFont
-      visible: !!(root.report.candidate || {}).title || !!(root.report.candidate || {}).sha256
-      text: qsTr("Compared against: %1").arg(
-              (root.report.candidate || {}).title || qsTr("current project"))
-    }
-
-    //
-    // Plain-language notes from the comparison
-    //
-    Repeater {
-      model: root.report.notes || []
-
-      delegate: Label {
-        opacity: 0.8
-        wrapMode: Text.Wrap
-        Layout.fillWidth: true
-        text: modelData
-        color: Cpp_ThemeManager.colors["text"]
-        font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
-      }
-    }
-
-    //
-    // Divider
-    //
-    Rectangle {
-      height: 1
-      Layout.fillWidth: true
-      Layout.topMargin: 4
-      Layout.bottomMargin: 4
-      color: Cpp_ThemeManager.colors["groupbox_border"]
-    }
-
-    //
-    // Nothing-affected state
-    //
-    Label {
-      opacity: 0.6
-      visible: root.affected.length === 0
-      Layout.alignment: Qt.AlignCenter
-      color: Cpp_ThemeManager.colors["text"]
-      font: Cpp_Misc_CommonFonts.uiFont
-      text: qsTr("No differences to show.")
-    }
-
-    //
-    // Per-dataset side-by-side comparison
-    //
-    ListView {
-      id: datasetList
-
-      clip: true
-      spacing: 12
-      model: root.affected
-      Layout.fillWidth: true
-      Layout.fillHeight: true
-      visible: root.affected.length > 0
-      boundsBehavior: Flickable.StopAtBounds
-
-      ScrollBar.vertical: ScrollBar {
-        policy: ScrollBar.AsNeeded
+      SectionLabel {
+        text: qsTr("Result")
       }
 
-      delegate: ColumnLayout {
-        spacing: 2
-        width: datasetList.width - 16
+      Card {
+        implicitHeight: _resultLayout.implicitHeight + 24
 
-        Label {
-          Layout.fillWidth: true
-          elide: Text.ElideRight
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.boldUiFont
-          text: modelData.title || modelData.uniqueId
-        }
+        ColumnLayout {
+          id: _resultLayout
 
-        Label {
-          opacity: 0.7
-          Layout.fillWidth: true
-          wrapMode: Text.Wrap
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.9, false)
-          text: {
-            if (modelData.structural === "added")
-              return qsTr("Only exists in the current project.")
-
-            if (modelData.structural === "removed")
-              return qsTr("Only exists in the recorded project.")
-
-            return qsTr("%1 of %2 values changed, %3 missing, %4 extra.")
-                .arg(modelData.changed || 0)
-                .arg(modelData.compared || 0)
-                .arg(modelData.onlyBaseline || 0)
-                .arg(modelData.onlyCandidate || 0)
-          }
-        }
-
-        GridLayout {
-          columns: 3
-          rowSpacing: 2
-          columnSpacing: 24
-          Layout.fillWidth: true
-          Layout.leftMargin: 12
-          visible: (modelData.divergences || []).length > 0
+          spacing: 6
+          anchors.margins: 12
+          anchors.fill: parent
 
           Label {
-            opacity: 0.5
-            text: qsTr("Time")
+            wrapMode: Text.Wrap
+            Layout.fillWidth: true
             color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85, true)
+            text: root.headline(root.report.verdict)
+            font: Cpp_Misc_CommonFonts.customUiFont(1.15, true)
           }
 
-          Label {
-            opacity: 0.5
-            text: qsTr("Recorded project")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85, true)
-          }
-
-          Label {
-            opacity: 0.5
-            text: qsTr("Current project")
-            color: Cpp_ThemeManager.colors["text"]
-            font: Cpp_Misc_CommonFonts.customUiFont(0.85, true)
+          Hint {
+            wrapMode: Text.NoWrap
+            elide: Text.ElideRight
+            visible: !!(root.report.candidate || {}).title || !!(root.report.candidate || {}).sha256
+            text: qsTr("Compared against: %1").arg(
+                    (root.report.candidate || {}).title || qsTr("current project"))
           }
 
           Repeater {
-            model: {
-              const rows = []
-              const samples = modelData.divergences || []
-              for (let i = 0; i < samples.length; ++i) {
-                const s      = samples[i]
-                const parse  = s.stage === "parse"
-                rows.push(root.friendlyTime(s.captureTimestampNs))
-                rows.push(parse ? s.baselineRaw : s.baselineFinal)
-                rows.push(parse ? s.candidateRaw : s.candidateFinal)
-              }
-              return rows
-            }
+            model: root.report.notes || []
 
             delegate: Label {
-              elide: Text.ElideRight
-              Layout.maximumWidth: 300
-              text: String(modelData)
+              text: modelData
+              wrapMode: Text.Wrap
+              Layout.fillWidth: true
+              font: Cpp_Misc_CommonFonts.uiFont
               color: Cpp_ThemeManager.colors["text"]
-              font: Cpp_Misc_CommonFonts.monoFont
             }
           }
-        }
-
-        Label {
-          opacity: 0.5
-          Layout.fillWidth: true
-          Layout.leftMargin: 12
-          color: Cpp_ThemeManager.colors["text"]
-          font: Cpp_Misc_CommonFonts.customUiFont(0.85, false)
-          visible: (modelData.changed || 0) > (modelData.divergences || []).length
-                   && (modelData.divergences || []).length > 0
-          text: qsTr("...and %1 more changed values.")
-                  .arg((modelData.changed || 0) - (modelData.divergences || []).length)
         }
       }
     }
 
     //
-    // Close button
+    // Section 2: per-dataset side-by-side comparison
+    //
+    ColumnLayout {
+      spacing: 4
+      Layout.fillWidth: true
+      Layout.fillHeight: true
+
+      SectionLabel {
+        text: root.affected.length > 0
+              ? qsTr("Differences (%1)").arg(root.affected.length)
+              : qsTr("Differences")
+      }
+
+      Card {
+        Layout.fillHeight: true
+
+        Hint {
+          width: parent.width - 32
+          anchors.centerIn: parent
+          visible: root.affected.length === 0
+          text: qsTr("No differences to show.")
+          horizontalAlignment: Text.AlignHCenter
+        }
+
+        ListView {
+          id: datasetList
+
+          clip: true
+          spacing: 12
+          anchors.margins: 12
+          model: root.affected
+          anchors.fill: parent
+          visible: root.affected.length > 0
+          boundsBehavior: Flickable.StopAtBounds
+
+          ScrollBar.vertical: ScrollBar {
+            policy: ScrollBar.AsNeeded
+          }
+
+          delegate: ColumnLayout {
+            spacing: 4
+            width: datasetList.width - 16
+
+            Label {
+              Layout.fillWidth: true
+              elide: Text.ElideRight
+              color: Cpp_ThemeManager.colors["text"]
+              font: Cpp_Misc_CommonFonts.boldUiFont
+              text: modelData.title || modelData.uniqueId
+            }
+
+            Hint {
+              text: {
+                if (modelData.structural === "added")
+                  return qsTr("Only exists in the current project.")
+
+                if (modelData.structural === "removed")
+                  return qsTr("Only exists in the recorded project.")
+
+                return qsTr("%1 of %2 values changed, %3 missing, %4 extra.")
+                    .arg(modelData.changed || 0)
+                    .arg(modelData.compared || 0)
+                    .arg(modelData.onlyBaseline || 0)
+                    .arg(modelData.onlyCandidate || 0)
+              }
+            }
+
+            GridLayout {
+              columns: 3
+              rowSpacing: 2
+              columnSpacing: 24
+              Layout.topMargin: 2
+              Layout.leftMargin: 12
+              Layout.fillWidth: true
+              visible: (modelData.divergences || []).length > 0
+
+              SectionLabel {
+                text: qsTr("Time")
+              }
+
+              SectionLabel {
+                text: qsTr("Recorded project")
+              }
+
+              SectionLabel {
+                text: qsTr("Current project")
+              }
+
+              Repeater {
+                model: {
+                  const rows = []
+                  const samples = modelData.divergences || []
+                  for (let i = 0; i < samples.length; ++i) {
+                    const s      = samples[i]
+                    const parse  = s.stage === "parse"
+                    rows.push(root.friendlyTime(s.captureTimestampNs))
+                    rows.push(parse ? s.baselineRaw : s.baselineFinal)
+                    rows.push(parse ? s.candidateRaw : s.candidateFinal)
+                  }
+                  return rows
+                }
+
+                delegate: Label {
+                  elide: Text.ElideRight
+                  text: String(modelData)
+                  Layout.maximumWidth: 300
+                  font: Cpp_Misc_CommonFonts.monoFont
+                  color: Cpp_ThemeManager.colors["text"]
+                }
+              }
+            }
+
+            Hint {
+              Layout.leftMargin: 12
+              visible: (modelData.changed || 0) > (modelData.divergences || []).length
+                       && (modelData.divergences || []).length > 0
+              text: qsTr("...and %1 more changed values.")
+                      .arg((modelData.changed || 0) - (modelData.divergences || []).length)
+            }
+
+            Rectangle {
+              implicitHeight: 1
+              Layout.topMargin: 8
+              Layout.fillWidth: true
+              color: Cpp_ThemeManager.colors["groupbox_border"]
+            }
+          }
+        }
+      }
+    }
+
+    //
+    // Footer
     //
     RowLayout {
+      spacing: 8
       Layout.fillWidth: true
 
       Item {
@@ -287,6 +314,7 @@ Widgets.SmartDialog {
 
       Widgets.PushButton {
         text: qsTr("Close")
+        Layout.minimumWidth: 96
         onClicked: root.close()
       }
     }
