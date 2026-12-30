@@ -34,6 +34,7 @@
 Sessions::SessionDbReader::SessionDbReader()
   : m_sessionId(-1)
   , m_usesBlocks(false)
+  , m_hasRawBytes(false)
   , m_hasFinalValues(false)
   , m_seekQueryPrepared(false)
   , m_frameQueryPrepared(false)
@@ -94,6 +95,7 @@ bool Sessions::SessionDbReader::open(const QString& filePath, int sessionId)
   pragma.exec("PRAGMA busy_timeout=5000");
 
   detectFinalValueColumns();
+  m_hasRawBytes = archiveHasTable(*m_db, QStringLiteral("raw_bytes"));
   return true;
 }
 
@@ -129,6 +131,7 @@ void Sessions::SessionDbReader::close()
   m_blockEncodingColumn.clear();
   m_sessionId      = -1;
   m_usesBlocks     = false;
+  m_hasRawBytes    = false;
   m_hasFinalValues = false;
 }
 
@@ -429,6 +432,25 @@ bool Sessions::SessionDbReader::fetchStreamSamples(const PlayerStreamBlockIndex&
   }
 
   return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+// Raw byte stream
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief The recorded bytes of the open session stamped in (@p fromNs, @p toNs], newest kept
+ *        under @p maxBytes (spec 0150). Empty when no file is open.
+ */
+std::vector<Sessions::ReplayRawChunk> Sessions::SessionDbReader::readRawWindow(
+  qint64 fromNs, qint64 toNs, qint64 maxBytes) const
+{
+  SS_ASSERT(maxBytes > 0, return {});
+
+  if (!m_db || !m_db->isOpen() || !m_hasRawBytes) [[unlikely]]
+    return {};
+
+  return readReplayRawWindow(*m_db, m_sessionId, fromNs, toNs, maxBytes);
 }
 
 #endif

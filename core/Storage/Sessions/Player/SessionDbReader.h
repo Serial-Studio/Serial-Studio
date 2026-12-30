@@ -25,6 +25,7 @@
 #  include <vector>
 
 #  include "Sessions/Player/ReplayFrameValues.h"
+#  include "Sessions/Player/ReplayRawWindow.h"
 #  include "Sessions/PlayerLoaderWorker.h"
 
 namespace Sessions {
@@ -57,6 +58,9 @@ public:
                       QHash<qint64, QVector<double>>& series);
   [[nodiscard]] bool fetchStreamSamples(const PlayerStreamBlockIndex& entry,
                                         std::vector<double>& out);
+  [[nodiscard]] std::vector<ReplayRawChunk> readRawWindow(qint64 fromNs,
+                                                          qint64 toNs,
+                                                          qint64 maxBytes) const;
 
 private:
   void detectFinalValueColumns();
@@ -72,6 +76,7 @@ private:
 private:
   int m_sessionId;
   bool m_usesBlocks;
+  bool m_hasRawBytes;
   bool m_hasFinalValues;
   bool m_seekQueryPrepared;
   bool m_frameQueryPrepared;

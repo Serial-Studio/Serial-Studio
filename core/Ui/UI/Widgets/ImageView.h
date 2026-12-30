@@ -59,6 +59,7 @@ public:
   ImageFrameReader(QByteArray startSeq, QByteArray endSeq, QObject* parent = nullptr);
 
 public slots:
+  void reset();
   void processData(const IO::CapturedDataPtr& data);
 
 private:
@@ -137,8 +138,12 @@ public slots:
   void setExportEnabled(bool enabled);
 
 private slots:
-  void onFrameReady(const QByteArray& data);
+  void onReplayReset();
+  void flushReplayFrame();
   void reconfigureReader();
+  void onFrameReady(const QByteArray& data);
+  void onReaderFrame(const QByteArray& data);
+  void onReplayBytes(int deviceId, const IO::CapturedDataPtr& data);
 
 private:
   static QString detectFormat(const QByteArray& data);
@@ -153,10 +158,12 @@ private:
   int m_imageWidth;
   int m_imageHeight;
   bool m_exportEnabled;
+  bool m_replayFlushQueued;
   QColor m_primaryColor;
   QString m_imageFormat;
   QString m_providerKey;
   QString m_groupTitle;
+  QByteArray m_replayFrame;
   ImageFrameReader* m_reader;
 };
 

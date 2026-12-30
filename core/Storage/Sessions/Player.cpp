@@ -25,6 +25,7 @@
 #  include <QGuiApplication>
 #  include <QJsonDocument>
 #  include <QJsonParseError>
+#  include <QMetaMethod>
 #  include <QThread>
 #  include <QTimer>
 #  include <QtMath>
@@ -63,6 +64,7 @@ Sessions::Player::Player()
   , m_timestamp("--.--")
   , m_startTimestampSeconds(0.0)
   , m_pendingSeekNs(-1)
+  , m_rawCursorNs(-1)
   , m_layout()
   , m_restorePending(false)
   , m_bus(nullptr)
@@ -545,8 +547,10 @@ void Sessions::Player::clearLocalState()
   m_timestampsNs          = {};
   m_markTimesNs           = {};
   m_pendingSeekNs         = -1;
+  m_rawCursorNs           = -1;
   m_layout                = ReplayLayout();
 
+  Q_EMIT rawReplayReset();
   if (hadMarks)
     Q_EMIT marksChanged();
 }
@@ -896,6 +900,7 @@ void Sessions::Player::performSeekTick()
 
   anchorSteadyBase(target);
   synthesis().replayFrameAt(m_timestampsNs[static_cast<size_t>(target)]);
+  reseedRaw(m_timestampsNs[static_cast<size_t>(target)], RawSeed::Scrubbing);
 }
 
 /**
@@ -927,6 +932,7 @@ void Sessions::Player::performSeekSettle()
     dashboard.bulkLoadPlotWindow(times, series);
   }
 
+  reseedRaw(m_timestampsNs[static_cast<size_t>(m_framePos)]);
   updateData();
 }
 
@@ -985,6 +991,7 @@ void Sessions::Player::nextFrame()
     const int toLoad   = dashboard.points();
     const int startIdx = std::max(0, m_framePos - toLoad);
     processFrameBatch(startIdx, m_framePos);
+    reseedRaw(m_timestampsNs[static_cast<size_t>(m_framePos)]);
     updateData();
   }
 }
@@ -1001,8 +1008,80 @@ void Sessions::Player::previousFrame()
     const int toLoad   = dashboard.points();
     const int startIdx = std::max(0, m_framePos - toLoad);
     processFrameBatch(startIdx, m_framePos);
+    reseedRaw(m_timestampsNs[static_cast<size_t>(m_framePos)]);
     updateData();
   }
+}
+
+//--------------------------------------------------------------------------------------------------
+// Raw byte stream (spec 0150)
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Whether anything listens for the recorded bytes. A replay with no Image View on the
+ *        dashboard reads none of them.
+ */
+bool Sessions::Player::rawTapWanted() const
+{
+  static const QMetaMethod signal = QMetaMethod::fromSignal(&Sessions::Player::rawBytesReplayed);
+  return isOpen() && isSignalConnected(signal);
+}
+
+/**
+ * @brief Hands listeners the recorded bytes between the last frame played and @p timestampNs.
+ *        A cursor that is unset or ahead of the frame means the stream is not continuous from
+ *        where the listeners stand, so they are re-seeded instead.
+ */
+void Sessions::Player::replayRawUpTo(qint64 timestampNs)
+{
+  SS_ASSERT(timestampNs >= 0, return);
+
+  if (!rawTapWanted()) {
+    m_rawCursorNs = -1;
+    return;
+  }
+
+  if (m_rawCursorNs < 0 || timestampNs < m_rawCursorNs) {
+    reseedRaw(timestampNs);
+    return;
+  }
+
+  constexpr qint64 kMaxStepBytes = 32LL * 1024 * 1024;
+  const auto chunks = m_reader.readRawWindow(m_rawCursorNs, timestampNs, kMaxStepBytes);
+  for (const auto& chunk : chunks)
+    Q_EMIT rawBytesReplayed(chunk.deviceId, IO::makeCapturedData(chunk.data));
+
+  m_rawCursorNs = timestampNs;
+}
+
+/**
+ * @brief Makes listeners drop their partial state and hands them the bytes recorded just before
+ *        @p timestampNs, so a picture scanner finds the last complete picture of that moment:
+ *        four seconds of them at rest, one second on a scrub tick, which runs at up to 30 Hz.
+ */
+void Sessions::Player::reseedRaw(qint64 timestampNs, RawSeed seed)
+{
+  SS_ASSERT(timestampNs >= 0, return);
+
+  if (!rawTapWanted()) {
+    m_rawCursorNs = -1;
+    return;
+  }
+
+  constexpr qint64 kRestWindowNs  = 4'000'000'000LL;
+  constexpr qint64 kScrubWindowNs = 1'000'000'000LL;
+  constexpr qint64 kMaxRestBytes  = 8LL * 1024 * 1024;
+  constexpr qint64 kMaxScrubBytes = 2LL * 1024 * 1024;
+  const bool scrubbing            = seed == RawSeed::Scrubbing;
+  const qint64 windowNs           = scrubbing ? kScrubWindowNs : kRestWindowNs;
+  const qint64 maxBytes           = scrubbing ? kMaxScrubBytes : kMaxRestBytes;
+
+  Q_EMIT rawReplayReset();
+  const auto chunks = m_reader.readRawWindow(timestampNs - windowNs, timestampNs, maxBytes);
+  for (const auto& chunk : chunks)
+    Q_EMIT rawBytesReplayed(chunk.deviceId, IO::makeCapturedData(chunk.data));
+
+  m_rawCursorNs = timestampNs;
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -1023,6 +1102,7 @@ void Sessions::Player::updateData()
     return;
 
   synthesis().replayFrameAt(m_timestampsNs[static_cast<size_t>(m_framePos)]);
+  replayRawUpTo(m_timestampsNs[static_cast<size_t>(m_framePos)]);
 
   if (m_framePos >= frameCount() - 1) {
     pause();
@@ -1054,11 +1134,13 @@ void Sessions::Player::updateData()
       }
 
       else {
+        replayRawUpTo(m_timestampsNs[static_cast<size_t>(m_framePos)]);
         pause();
         return;
       }
     }
 
+    replayRawUpTo(m_timestampsNs[static_cast<size_t>(m_framePos)]);
     updateTimestampDisplay();
 
     if (m_framePos < frameCount() - 1) {

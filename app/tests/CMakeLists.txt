@@ -1008,6 +1008,15 @@ ss_add_unit_test(tst_session_overview
   LIBS    Qt6::Core Qt6::Gui Qt6::Sql SerialStudio::Core
 )
 
+#
+# Raw window read behind replayed pictures (spec 0150): its two ends, its order, the byte cap and
+# an archive without the table. ReplayRawWindow.h is header-only like the three above.
+#
+ss_add_unit_test(tst_session_raw_replay
+  SOURCES tst_session_raw_replay.cpp
+  LIBS    Qt6::Core Qt6::Gui Qt6::Sql SerialStudio::Core
+)
+
 if(TARGET tst_sessions_legacy_archive)
   target_compile_definitions(tst_sessions_legacy_archive
     PRIVATE SS_FIXTURE_DIR="${CMAKE_CURRENT_SOURCE_DIR}/../../tests/fixtures/sessions")

@@ -25,6 +25,7 @@
 #  include <QVector>
 #  include <vector>
 
+#  include "Core/IO/HAL_Driver.h"
 #  include "Core/SerialStudio.h"
 #  include "Core/SSAssert.h"
 #  include "DataModel/ReplayPlaybackEngine.h"
@@ -89,6 +90,8 @@ signals:
   void timestampChanged();
   void playerStateChanged();
   void marksChanged();
+  void rawReplayReset();
+  void rawBytesReplayed(int deviceId, const IO::CapturedDataPtr& data);
 
 private:
   explicit Player();
@@ -184,6 +187,15 @@ private:
 
   void updateTimestampDisplay();
 
+  enum class RawSeed {
+    AtRest,
+    Scrubbing,
+  };
+
+  void reseedRaw(qint64 timestampNs, RawSeed seed = RawSeed::AtRest);
+  void replayRawUpTo(qint64 timestampNs);
+  [[nodiscard]] bool rawTapWanted() const;
+
 private:
   QThread* m_workerThread;
   PlayerLoaderWorker* m_worker;
@@ -203,6 +215,7 @@ private:
   std::vector<qint64> m_timestampsNs;
   std::vector<qint64> m_markTimesNs;
   qint64 m_pendingSeekNs;
+  qint64 m_rawCursorNs;
 
   ReplayLayout m_layout;
   SessionDbReader m_reader;

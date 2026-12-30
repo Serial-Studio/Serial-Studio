@@ -951,6 +951,17 @@ keeps being written so older readers still resolve the tile. `TaskbarWorkspaces:
 keeps the ordinal fast path and falls back to `TaskbarWindowMap::findWindowIdByIdentity` when the
 ordinal's owner is not the ref's group. Pinned by `tst_workspace_rebind`.
 
+## Image View — Two Byte Sources (spec 0150)
+
+`Widgets::ImageView` scans a byte stream for pictures with its own `ImageFrameReader`, built from
+the group's framing settings whether or not a driver exists. Live, the driver's `dataReceived`
+feeds it. During a Historian replay `Sessions::Player::rawBytesReplayed(deviceId, data)` feeds it
+the recorded `raw_bytes` of the widget's source, and `rawReplayReset()` clears the scanner when
+replay jumps (the bytes after a jump do not continue the bytes before). A jump re-seeds the
+scanner from the bytes before it: four seconds at rest, one second on each scrub tick. The player reads nothing
+when no Image View is connected. During a replay the widget decodes only the newest picture per
+event-loop pass and never exports; live, every picture is decoded and exported as before.
+
 ## Waterfall / Spectrogram (Pro)
 
 `UI/Widgets/Waterfall.h/.cpp`: per-dataset Pro widget

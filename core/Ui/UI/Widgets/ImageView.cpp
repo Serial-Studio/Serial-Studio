@@ -24,11 +24,13 @@
 
 #include <QColor>
 #include <QImage>
+#include <utility>
 
 #include "API/HandlerContext.h"
 #include "Core/SerialStudio.h"
 #include "Core/SSAssert.h"
 #include "IO/ConnectionManager.h"
+#include "Sessions/Player.h"
 #include "UI/Dashboard.h"
 #include "UI/ImageProvider.h"
 #include "UI/Widgets/ImageExport.h"
@@ -66,6 +68,16 @@ Widgets::ImageFrameReader::ImageFrameReader(QByteArray startSeq, QByteArray endS
   , m_endSeq(std::move(endSeq))
   , m_inFrame(false)
 {}
+
+/**
+ * @brief Forgets the bytes held so far. Replay calls this when it jumps, because the bytes that
+ *        follow are not the continuation of the ones before (spec 0150).
+ */
+void Widgets::ImageFrameReader::reset()
+{
+  m_accumulator.clear();
+  m_inFrame = false;
+}
 
 /**
  * @brief Appends incoming bytes to the accumulator and dispatches to the active detection mode.
@@ -328,6 +340,7 @@ Widgets::ImageView::ImageView(int index, QQuickItem* parent)
   , m_imageWidth(0)
   , m_imageHeight(0)
   , m_exportEnabled(ImageExport::instance().exportEnabled())
+  , m_replayFlushQueued(false)
   , m_primaryColor(Qt::black)
   , m_imageFormat(QStringLiteral("Unknown"))
   , m_reader(nullptr)
@@ -345,6 +358,10 @@ Widgets::ImageView::ImageView(int index, QQuickItem* parent)
           &IO::ConnectionManager::driverChanged,
           this,
           &ImageView::reconfigureReader);
+
+  auto& player = API::handlerContext().sessionsPlayer;
+  connect(&player, &Sessions::Player::rawReplayReset, this, &ImageView::onReplayReset);
+  connect(&player, &Sessions::Player::rawBytesReplayed, this, &ImageView::onReplayBytes);
 
   reconfigureReader();
 }
@@ -453,7 +470,8 @@ void Widgets::ImageView::onFrameReady(const QByteArray& data)
   if (data.isEmpty())
     return;
 
-  if (m_connectionManager.paused())
+  const bool replaying = API::handlerContext().sessionsPlayer.isOpen();
+  if (!replaying && m_connectionManager.paused())
     return;
 
   m_imageFormat = detectFormat(data);
@@ -488,7 +506,7 @@ void Widgets::ImageView::onFrameReady(const QByteArray& data)
   if (auto* prov = UI::ImageProvider::global())
     prov->setImage(m_providerKey, img);
 
-  if (m_exportEnabled) {
+  if (m_exportEnabled && !replaying) {
     static auto& imageExport = ImageExport::instance();
     imageExport.enqueueImage(data, m_imageFormat, m_groupId, m_groupTitle, m_dashboard.title());
   }
@@ -498,8 +516,61 @@ void Widgets::ImageView::onFrameReady(const QByteArray& data)
 }
 
 /**
+ * @brief Routes a scanned picture. Live, every picture is decoded. During a replay a seek or a
+ *        catch-up delivers many at once and only the last is ever seen, so the newest one per
+ *        event-loop pass is decoded (spec 0150).
+ */
+void Widgets::ImageView::onReaderFrame(const QByteArray& data)
+{
+  if (!API::handlerContext().sessionsPlayer.isOpen()) {
+    onFrameReady(data);
+    return;
+  }
+
+  m_replayFrame = data;
+  if (m_replayFlushQueued)
+    return;
+
+  m_replayFlushQueued = true;
+  QMetaObject::invokeMethod(this, &ImageView::flushReplayFrame, Qt::QueuedConnection);
+}
+
+/**
+ * @brief Decodes the newest picture a replay delivered since the last pass.
+ */
+void Widgets::ImageView::flushReplayFrame()
+{
+  m_replayFlushQueued    = false;
+  const QByteArray frame = std::exchange(m_replayFrame, QByteArray());
+  if (m_reader && !frame.isEmpty())
+    onFrameReady(frame);
+}
+
+/**
+ * @brief Replay jumped: the scanner's partial picture belongs to another moment.
+ */
+void Widgets::ImageView::onReplayReset()
+{
+  m_replayFrame.clear();
+  if (m_reader)
+    m_reader->reset();
+}
+
+/**
+ * @brief Feeds the scanner the recorded bytes of this widget's source during a replay.
+ */
+void Widgets::ImageView::onReplayBytes(int deviceId, const IO::CapturedDataPtr& data)
+{
+  if (deviceId != m_sourceId || !m_reader)
+    return;
+
+  m_reader->processData(data);
+}
+
+/**
  * @brief Destroys the current @c ImageFrameReader and creates a new one with the latest delimiter
- * configuration from the project model.
+ *        configuration from the project model. The scanner exists with no driver too: a replay
+ *        feeds it the recorded bytes instead.
  */
 void Widgets::ImageView::reconfigureReader()
 {
@@ -510,10 +581,6 @@ void Widgets::ImageView::reconfigureReader()
     m_reader->deleteLater();
     m_reader = nullptr;
   }
-
-  auto* driver = m_connectionManager.driver(m_sourceId);
-  if (!driver)
-    return;
 
   QString mode;
   QString startHex;
@@ -533,10 +600,12 @@ void Widgets::ImageView::reconfigureReader()
     m_reader = new ImageFrameReader(this);
   }
 
-  connect(driver, &IO::HAL_Driver::dataReceived, m_reader, &ImageFrameReader::processData);
-
   connect(
-    m_reader, &ImageFrameReader::frameReady, this, &ImageView::onFrameReady, Qt::QueuedConnection);
+    m_reader, &ImageFrameReader::frameReady, this, &ImageView::onReaderFrame, Qt::QueuedConnection);
+
+  auto* driver = m_connectionManager.driver(m_sourceId);
+  if (driver)
+    connect(driver, &IO::HAL_Driver::dataReceived, m_reader, &ImageFrameReader::processData);
 }
 
 /**

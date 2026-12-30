@@ -34,7 +34,7 @@ A line like `25.3,1013` from `Serial.println` becomes two datasets, Temperature 
 
 Each session also stores every raw byte that arrived on the driver exactly as received, and your [Variables](Variables.md), polled once a second with only the changed ones written. On top of that it keeps a snapshot of the project JSON as it was when recording started, which is how a session recorded with one version of the project replays faithfully later, even if the live project has changed.
 
-Replay re-renders widgets from the stored final values. The raw byte stream is archived for inspection, CSV, or external analysis, but it is not re-parsed during replay.
+Replay re-renders widgets from the stored final values. The raw byte stream is archived for inspection, CSV, or external analysis, and it is not parsed into datasets again during replay. The one thing replay reads from it is pictures: an [Image View](Widget-Reference.md#image-view-pro) shows the pictures its device sent, in step with the rest of the dashboard.
 
 ## The Historian window
 
@@ -58,7 +58,7 @@ Select a session, then use the toolbar buttons (**Replay**, **Explore**, **Compa
 
 To replay a Historian session, select it in the Historian window and press **Replay**. Replay (Pro) plays the session back through the dashboard as if the device were connected, and drives MQTT and the API like a live connection. While any player (CSV, MDF4 or Historian replay) is open, CSV, MDF4 and Historian recording are suppressed, so replaying a session writes no new export files.
 
-The controls are the ones from the [CSV player](CSV-Export-Playback.md): Play/Pause, previous/next frame and a progress slider. A session that has [marks](#marks) adds two buttons at the ends of the row that jump to the previous and the next mark.
+The controls are the ones from the [CSV player](CSV-Export-Playback.md): Play/Pause, previous/next frame and a progress slider. On a dashboard with an Image View, the picture follows playback and follows the slider while you drag it. When the slider rests, or after you step a frame, it shows the last picture recorded in the four seconds before that moment; during the drag it looks back one second. Replay never writes picture files, even with image export switched on. A session that has [marks](#marks) adds two buttons at the ends of the row that jump to the previous and the next mark.
 
 When replay starts, Serial Studio saves the current operation mode and project path, and the session's embedded project is restored for the run. When replay ends, it restores the saved operation mode and project path. This means you can replay a session while your live project differs.
 
