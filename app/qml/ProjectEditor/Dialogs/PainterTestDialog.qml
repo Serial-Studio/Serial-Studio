@@ -25,6 +25,7 @@ Widgets.SmartDialog {
   width: 960
   height: 640
   fixedSize: false
+  staysOnTop: true
   contentPadding: 0
   preferredWidth: 720
   preferredHeight: 480
