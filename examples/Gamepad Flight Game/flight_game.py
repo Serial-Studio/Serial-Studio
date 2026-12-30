@@ -67,6 +67,10 @@ FRAME_START = bytes.fromhex("A55AC33C")
 FRAME_END = bytes.fromhex("3CC35AA5")
 CHUNK_SIZE = 8192
 
+# The first pass of the loop times no frame at all, so the frame rate is sent
+# empty until this many frames have been timed, and starts from their average.
+FPS_SETTLE_FRAMES = 15
+
 # 64 symbols for the sound field. No "B", "M" or "R": the Image View would take
 # "BM" or "RIFF" in the stream for the start of a bitmap or a WebP picture.
 SOUND_ALPHABET = "0123456789abcdefghijklmnopqrstuvwxyzACDEFGHIJKLNOPQSTUVWXYZ!#$%&"
@@ -1616,7 +1620,7 @@ class Game:
             "%.0f" % (gate["z"] - self.alt),
             "%.0f" % self.x,
             "%.0f" % self.y,
-            "%.1f" % fps,
+            "" if fps is None else "%.1f" % fps,
             self.contacts(),
             STATE_NAMES[self.state],
             "%d" % self.best,
@@ -1957,14 +1961,21 @@ def main():
     period = 1.0 / args.fps
     last = time.perf_counter()
     deadline = last
-    fps = args.fps
+    fps = None
+    timed = 0
+    settle_start = last
     try:
         while True:
             now = time.perf_counter()
             dt = min(now - last, 0.1)
             last = now
-            if dt > 0.0:
-                fps += (1.0 / dt - fps) * 0.1
+            timed += 1
+            if timed == 1:
+                settle_start = now
+            elif timed == FPS_SETTLE_FRAMES:
+                fps = (timed - 1) / max(now - settle_start, 1e-3)
+            elif timed > FPS_SETTLE_FRAMES:
+                fps += (1.0 / max(dt, 1e-3) - fps) * 0.1
 
             for key, value in link.commands():
                 game.command(key, value)
