@@ -553,7 +553,8 @@ void DataModel::ProjectPresentation::promptRenameWidget(int widgetType,
                           ProjectModel::tr("Display title (empty restores the original):"),
                           QLineEdit::Normal,
                           currentTitle,
-                          &ok);
+                          &ok,
+                          Qt::WindowStaysOnTopHint);
 
   if (!ok || name.trimmed() == currentTitle)
     return;

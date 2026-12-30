@@ -1153,6 +1153,7 @@ bool CLI::verifyShortcutProject() const
     m_parser.isSet(m_opts.shortcutPathOpt) ? m_parser.value(m_opts.shortcutPathOpt) : QString();
 
   QMessageBox box;
+  box.setWindowFlag(Qt::WindowStaysOnTopHint, true);
   box.setIcon(QMessageBox::Warning);
   box.setWindowTitle(QObject::tr("Project file not found"));
   box.setText(QObject::tr("The project file referenced by this shortcut "

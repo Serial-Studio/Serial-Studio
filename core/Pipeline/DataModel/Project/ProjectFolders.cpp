@@ -84,8 +84,13 @@ static void sanitizeFolderTree(std::vector<Folder>& folders, std::vector<Entity>
 [[nodiscard]] static QString promptName(const QString& heading, const QString& initial)
 {
   bool ok            = false;
-  const QString name = QInputDialog::getText(
-    nullptr, heading, ProjectModel::tr("Name:"), QLineEdit::Normal, initial, &ok);
+  const QString name = QInputDialog::getText(nullptr,
+                                             heading,
+                                             ProjectModel::tr("Name:"),
+                                             QLineEdit::Normal,
+                                             initial,
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
 
   return ok ? name.trimmed() : QString();
 }

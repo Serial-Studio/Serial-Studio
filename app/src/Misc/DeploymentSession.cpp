@@ -346,6 +346,7 @@ void Misc::DeploymentSession::configureQmlCache()
 void Misc::DeploymentSession::showRefusal(const QString& message)
 {
   QMessageBox box;
+  box.setWindowFlag(Qt::WindowStaysOnTopHint, true);
   box.setTextFormat(Qt::PlainText);
   box.setIcon(QMessageBox::Critical);
   box.setWindowTitle(

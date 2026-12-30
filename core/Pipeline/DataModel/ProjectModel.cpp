@@ -288,12 +288,18 @@ void DataModel::ProjectModel::lockProject()
                                            tr("Choose a password to lock the project:"),
                                            QLineEdit::Password,
                                            QString(),
-                                           &ok);
+                                           &ok,
+                                           Qt::WindowStaysOnTopHint);
   if (!ok || first.isEmpty())
     return;
 
-  const auto second = QInputDialog::getText(
-    nullptr, tr("Lock Project"), tr("Confirm the password:"), QLineEdit::Password, QString(), &ok);
+  const auto second = QInputDialog::getText(nullptr,
+                                            tr("Lock Project"),
+                                            tr("Confirm the password:"),
+                                            QLineEdit::Password,
+                                            QString(),
+                                            &ok,
+                                            Qt::WindowStaysOnTopHint);
 
   if (first != second || !ok) {
     QTimer::singleShot(0, this, [] {
@@ -340,7 +346,8 @@ void DataModel::ProjectModel::unlockProject()
                                          tr("Enter the project password:"),
                                          QLineEdit::Password,
                                          QString(),
-                                         &ok);
+                                         &ok,
+                                         Qt::WindowStaysOnTopHint);
   if (!ok)
     return;
 

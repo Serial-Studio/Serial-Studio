@@ -299,7 +299,8 @@ void DataModel::PainterCodeEditor::selectTemplate()
                                           m_templates.names(),
                                           0,
                                           false,
-                                          &ok);
+                                          &ok,
+                                          Qt::WindowStaysOnTopHint);
 
   if (!ok)
     return;
@@ -333,19 +334,18 @@ void DataModel::PainterCodeEditor::selectTemplate()
   if (missing == 0)
     return;
 
-  const auto choice =
-    QMessageBox::question(nullptr,
-                          tr("Add datasets for this template?"),
-                          tr("\"%1\" expects %2 dataset(s); the current group has %3.\n\n"
-                             "Add %4 dataset(s) using the template's defaults?")
-                            .arg(name)
-                            .arg(specs.size())
-                            .arg(existing)
-                            .arg(missing),
-                          QMessageBox::Yes | QMessageBox::No,
-                          QMessageBox::Yes);
-
-  if (choice == QMessageBox::Yes)
+  QMessageBox box(QMessageBox::Question,
+                  tr("Add datasets for this template?"),
+                  tr("\"%1\" expects %2 dataset(s); the current group has %3.\n\n"
+                     "Add %4 dataset(s) using the template's defaults?")
+                    .arg(name)
+                    .arg(specs.size())
+                    .arg(existing)
+                    .arg(missing),
+                  QMessageBox::Yes | QMessageBox::No);
+  box.setDefaultButton(QMessageBox::Yes);
+  box.setWindowFlag(Qt::WindowStaysOnTopHint, true);
+  if (box.exec() == QMessageBox::Yes)
     m_projectModel.ensurePainterDatasets(gid, specs);
 }
 

@@ -337,7 +337,8 @@ void DataModel::FrameParserModel::selectTemplate()
                                           m_templateNames,
                                           templateIndex(),
                                           false,
-                                          &ok);
+                                          &ok,
+                                          Qt::WindowStaysOnTopHint);
   if (!ok)
     return;
 

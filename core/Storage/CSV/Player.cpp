@@ -1179,7 +1179,8 @@ double CSV::Player::promptTimestampUnitScale()
                                                options,
                                                0,
                                                false,
-                                               &ok);
+                                               &ok,
+                                               Qt::WindowStaysOnTopHint);
   if (!ok)
     return 1.0;
 
@@ -1220,7 +1221,8 @@ bool CSV::Player::promptUserForDateTimeOrInterval(QByteArrayView firstDataRow)
                                          options,
                                          0,
                                          false,
-                                         &ok);
+                                         &ok,
+                                         Qt::WindowStaysOnTopHint);
 
   if (!ok)
     return false;
@@ -1234,7 +1236,8 @@ bool CSV::Player::promptUserForDateTimeOrInterval(QByteArrayView firstDataRow)
                            1,
                            1000000,
                            1,
-                           &ok);
+                           &ok,
+                           Qt::WindowStaysOnTopHint);
 
     if (ok) {
       m_rows.setTimestampMode(PlayerTimestampMode::Interval, 0);
@@ -1251,7 +1254,8 @@ bool CSV::Player::promptUserForDateTimeOrInterval(QByteArrayView firstDataRow)
                             m_headerCells,
                             0,
                             false,
-                            &ok);
+                            &ok,
+                            Qt::WindowStaysOnTopHint);
 
     if (ok) {
       const int columnIndex = m_headerCells.indexOf(column);

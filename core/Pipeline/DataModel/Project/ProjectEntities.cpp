@@ -92,10 +92,15 @@ template<typename T>
  */
 [[nodiscard]] static QString promptNewTitle(const QString& heading, const QString& old)
 {
-  bool ok = false;
-  const auto fresh =
-    QInputDialog::getText(nullptr, heading, ProjectModel::tr("Name:"), QLineEdit::Normal, old, &ok)
-      .trimmed();
+  bool ok          = false;
+  const auto fresh = QInputDialog::getText(nullptr,
+                                           heading,
+                                           ProjectModel::tr("Name:"),
+                                           QLineEdit::Normal,
+                                           old,
+                                           &ok,
+                                           Qt::WindowStaysOnTopHint)
+                       .trimmed();
 
   return (!ok || fresh == old) ? QString() : fresh;
 }

@@ -729,7 +729,8 @@ void Sessions::DatabaseManager::lockDatabase()
                                            tr("Choose a password to lock the session file:"),
                                            QLineEdit::Password,
                                            QString(),
-                                           &ok);
+                                           &ok,
+                                           Qt::WindowStaysOnTopHint);
   if (!ok || first.isEmpty())
     return;
 
@@ -738,7 +739,8 @@ void Sessions::DatabaseManager::lockDatabase()
                                             tr("Confirm the password:"),
                                             QLineEdit::Password,
                                             QString(),
-                                            &ok);
+                                            &ok,
+                                            Qt::WindowStaysOnTopHint);
 
   if (first != second || !ok) {
     QTimer::singleShot(0, this, [] {
@@ -784,7 +786,8 @@ void Sessions::DatabaseManager::unlockDatabase()
                                          tr("Enter the session file password:"),
                                          QLineEdit::Password,
                                          QString(),
-                                         &ok);
+                                         &ok,
+                                         Qt::WindowStaysOnTopHint);
   if (!ok)
     return;
 

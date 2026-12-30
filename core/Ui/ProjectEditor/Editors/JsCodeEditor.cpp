@@ -363,7 +363,8 @@ void DataModel::JsCodeEditor::selectTemplate()
                                           m_frameParser.templateNames(),
                                           0,
                                           false,
-                                          &ok);
+                                          &ok,
+                                          Qt::WindowStaysOnTopHint);
 
   if (!ok)
     return;

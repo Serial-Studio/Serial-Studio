@@ -799,7 +799,8 @@ void DataModel::ProjectWorkspaces::promptAddWorkspace()
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              ProjectModel::tr("Workspace"),
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
 
   if (!ok || name.trimmed().isEmpty())
     return;
@@ -825,7 +826,8 @@ void DataModel::ProjectWorkspaces::promptRenameWorkspace(int workspaceId)
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              current,
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
 
   if (!ok || name.trimmed().isEmpty() || name.trimmed() == current)
     return;

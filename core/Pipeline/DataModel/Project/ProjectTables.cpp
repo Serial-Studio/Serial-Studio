@@ -393,7 +393,8 @@ void DataModel::ProjectTables::promptAddTable()
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              ProjectModel::tr("Variables Table"),
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
 
   if (!ok || name.trimmed().isEmpty())
     return;
@@ -421,7 +422,8 @@ void DataModel::ProjectTables::promptRenameTable(const QString& oldName)
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              currentLeaf,
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
 
   if (!ok || name.trimmed().isEmpty() || name.trimmed() == currentLeaf)
     return;
@@ -449,7 +451,8 @@ void DataModel::ProjectTables::promptAddRegister(const QString& table)
                                                 ProjectModel::tr("Name:"),
                                                 QLineEdit::Normal,
                                                 QStringLiteral("variable"),
-                                                &okName);
+                                                &okName,
+                                                Qt::WindowStaysOnTopHint);
 
   if (!okName || regName.trimmed().isEmpty())
     return;
@@ -472,7 +475,8 @@ void DataModel::ProjectTables::promptRenameRegister(const QString& table,
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              registerName,
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
 
   if (!ok || name.trimmed().isEmpty() || name.trimmed() == registerName)
     return;

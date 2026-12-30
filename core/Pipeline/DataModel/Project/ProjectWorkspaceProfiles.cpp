@@ -373,7 +373,8 @@ void DataModel::ProjectWorkspaceProfiles::promptAddProfile()
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              ProjectModel::tr("Profile"),
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
   if (!ok || name.trimmed().isEmpty())
     return;
 
@@ -395,7 +396,8 @@ void DataModel::ProjectWorkspaceProfiles::promptRenameProfile(int profileId)
                                              ProjectModel::tr("Name:"),
                                              QLineEdit::Normal,
                                              p->title,
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
   if (!ok || name.trimmed().isEmpty())
     return;
 
@@ -517,7 +519,8 @@ void DataModel::ProjectWorkspaceProfiles::promptAtLoad()
                                              items,
                                              0,
                                              false,
-                                             &ok);
+                                             &ok,
+                                             Qt::WindowStaysOnTopHint);
   if (!ok)
     return;
 

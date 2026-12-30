@@ -295,7 +295,8 @@ void DataModel::ProjectSources::promptRenameSource(int sourceId)
                                            ProjectModel::tr("Name:"),
                                            QLineEdit::Normal,
                                            old,
-                                           &ok)
+                                           &ok,
+                                           Qt::WindowStaysOnTopHint)
                        .trimmed();
   if (!ok || fresh.isEmpty() || fresh == old)
     return;
