@@ -110,6 +110,7 @@ if(BUILD_COMMERCIAL)
     Sessions/Player/ReplayAlignment.h
     Sessions/Player/ReplayClock.h
     Sessions/Player/ReplayFrameValues.h
+    Sessions/Player/ReplayRawWindow.h
     Sessions/Player/ReplaySynthesis.h
     Sessions/Player/SessionDbReader.h
     Sessions/Player/PreSessionState.h
