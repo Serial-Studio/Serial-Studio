@@ -11,17 +11,12 @@ import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
 
-import "../Widgets" as Widgets
-
 //
 // Dataset list of the session explorer (spec 0147): show a dataset, give it its own value
 // axis, or click its name to put its scale on the plot.
 //
-Widgets.Pane {
+Item {
   id: root
-
-  title: qsTr("Datasets")
-  icon: Cpp_Misc_IconRegistry.icon("panes", "details", 16)
 
   property var model: null
   property int axisUniqueId: -1
@@ -39,12 +34,38 @@ Widgets.Pane {
     return false
   }
 
+  //
+  // Copies the dataset list into the rows in place: a list replaced on every toggle would
+  // rebuild the view and send it back to the top
+  //
+  function syncRows() {
+    const all = root.datasets
+    if (_rows.count > all.length)
+      _rows.remove(all.length, _rows.count - all.length)
+
+    for (let i = 0; i < all.length; ++i) {
+      const item = all[i]
+      _rows.set(i, {
+        "uniqueId": item.uniqueId,
+        "title": item.title,
+        "group": item.group,
+        "units": item.units,
+        "shown": item.shown,
+        "swatch": String(item.color)
+      })
+    }
+  }
+
+  onDatasetsChanged: root.syncRows()
+  Component.onCompleted: root.syncRows()
+
+  ListModel {
+    id: _rows
+  }
+
   ColumnLayout {
     spacing: 6
-    anchors {
-      fill: parent
-      topMargin: -8
-    }
+    anchors.fill: parent
 
     Label {
       Layout.fillWidth: true
@@ -68,7 +89,7 @@ Widgets.Pane {
 
         clip: true
         spacing: 0
-        model: root.datasets
+        model: _rows
         anchors.margins: 8
         anchors.fill: parent
         section.property: "group"
@@ -92,50 +113,57 @@ Widgets.Pane {
         delegate: RowLayout {
           id: _row
 
-          required property var modelData
+          required property bool shown
+          required property string title
+          required property string units
+          required property int uniqueId
+          required property string swatch
 
           spacing: 4
           width: ListView.view.width
 
           CheckBox {
-            checked: _row.modelData.shown
-            enabled: _row.modelData.shown || root.shownCount < 16
-            objectName: "sessionExplorer.show." + _row.modelData.uniqueId
-            onToggled: root.model.setShown(_row.modelData.uniqueId, checked)
+            checked: _row.shown
+            enabled: _row.shown || root.shownCount < 16
+            objectName: "sessionExplorer.show." + _row.uniqueId
+            onToggled: {
+              root.model.setShown(_row.uniqueId, checked)
+              checked = Qt.binding(() => _row.shown)
+            }
           }
 
           Rectangle {
             radius: 2
             implicitWidth: 10
+            color: _row.swatch
             implicitHeight: 10
-            color: _row.modelData.color
-            opacity: _row.modelData.shown ? 1 : 0.25
+            opacity: _row.shown ? 1 : 0.25
           }
 
           Label {
             Layout.fillWidth: true
             elide: Text.ElideRight
             color: Cpp_ThemeManager.colors["text"]
-            font: _row.modelData.shown && _row.modelData.uniqueId === root.axisUniqueId
+            font: _row.shown && _row.uniqueId === root.axisUniqueId
                   ? Cpp_Misc_CommonFonts.boldUiFont
                   : Cpp_Misc_CommonFonts.uiFont
-            text: _row.modelData.units.length > 0
-                  ? _row.modelData.title + " (" + _row.modelData.units + ")"
-                  : _row.modelData.title
+            text: _row.units.length > 0
+                  ? _row.title + " (" + _row.units + ")"
+                  : _row.title
 
             TapHandler {
-              enabled: _row.modelData.shown
-              onTapped: root.axisRequested(_row.modelData.uniqueId)
+              enabled: _row.shown
+              onTapped: root.axisRequested(_row.uniqueId)
             }
           }
 
           CheckBox {
+            visible: _row.shown
             text: qsTr("Own axis")
-            visible: _row.modelData.shown
             font: Cpp_Misc_CommonFonts.uiFont
-            checked: root.ownAxisOf(_row.modelData.uniqueId)
-            objectName: "sessionExplorer.ownAxis." + _row.modelData.uniqueId
-            onToggled: root.model.setOwnAxis(_row.modelData.uniqueId, checked)
+            checked: root.ownAxisOf(_row.uniqueId)
+            objectName: "sessionExplorer.ownAxis." + _row.uniqueId
+            onToggled: root.model.setOwnAxis(_row.uniqueId, checked)
           }
         }
       }
