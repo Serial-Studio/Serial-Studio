@@ -172,17 +172,42 @@ Item {
   }
 
   //
-  // QtGraphs normalizes the tick anchor with an unbounded add/subtract loop, so a non-finite
-  // or far-out-of-range anchor freezes the app inside updatePolish: clamp into [min, max]
+  // QtGraphs walks from the tick anchor to the visible edge one tick at a time with no bound:
+  // keep the period above the precision of the window and the anchor next to the visible edge
   //
-  function safeTickAnchor(desired, min, max) {
+  readonly property int maxAxisTicks: 200
+  readonly property real minRelativeTick: 1e-13
+  function safeTickInterval(interval, visibleMin, visibleMax) {
+    const lo = Math.min(visibleMin, visibleMax)
+    const hi = Math.max(visibleMin, visibleMax)
+    const range = hi - lo
+    const period = isFinite(interval) && interval > 0 ? interval : 1.0
+    const magnitude = Math.max(Math.abs(lo), Math.abs(hi))
+    if (!isFinite(magnitude))
+      return period
+
+    const floor = magnitude * root.minRelativeTick
+    if (!isFinite(range) || !(range > 0))
+      return Math.max(period, floor)
+
+    return Math.max(period, range / root.maxAxisTicks, floor)
+  }
+
+  function safeTickAnchor(desired, min, max, visibleMin, interval) {
     const lo = Math.min(min, max)
     const hi = Math.max(min, max)
-    const anchor = isFinite(desired) ? desired : (isFinite(lo) ? lo : 0)
-    if (!isFinite(lo) || !isFinite(hi))
-      return isFinite(anchor) ? anchor : 0
+    let anchor = isFinite(desired) ? desired : (isFinite(lo) ? lo : 0)
+    if (isFinite(lo) && isFinite(hi))
+      anchor = Math.max(lo, Math.min(hi, anchor))
 
-    return Math.max(lo, Math.min(hi, anchor))
+    if (!isFinite(anchor))
+      anchor = 0
+
+    if (!isFinite(visibleMin) || !isFinite(interval) || !(interval > 0))
+      return anchor
+
+    const snapped = anchor + Math.round((visibleMin - anchor) / interval) * interval
+    return isFinite(snapped) ? snapped : visibleMin
   }
 
   //

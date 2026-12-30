@@ -93,6 +93,8 @@ private slots:
   void binarySourceRefusals_data();
   void binarySourceRefusals();
   void sanitizerBoundsValues();
+  void tickCountIsBounded_data();
+  void tickCountIsBounded();
   void indexPastNextPositionIsRefused();
   void sameLineRebuildsOnce();
   void changedLineWithinASecondIsHeld();
@@ -501,6 +503,40 @@ void DeviceDeclarationTest::sanitizerBoundsValues()
   QCOMPARE(dataset.formatFractionBits, 0);
   QCOMPARE(dataset.fftBallisticsRelease, 50);
   QVERIFY(dataset.color.isEmpty());
+}
+
+/**
+ * @brief Declared tick counts and the count each must become (GHSA-m9wm-gpx8-3rfj).
+ */
+void DeviceDeclarationTest::tickCountIsBounded_data()
+{
+  QTest::addColumn<QByteArray>("declared");
+  QTest::addColumn<int>("expected");
+
+  QTest::newRow("ordinary") << QByteArray("7") << 7;
+  QTest::newRow("auto") << QByteArray("0") << 0;
+  QTest::newRow("at the cap") << QByteArray("100") << 100;
+  QTest::newRow("past the cap") << QByteArray("101") << 100;
+  QTest::newRow("advisory") << QByteArray("2000000000") << 100;
+  QTest::newRow("int max") << QByteArray("2147483647") << 100;
+  QTest::newRow("negative") << QByteArray("-3") << 0;
+}
+
+/**
+ * @brief A declared tick count never leaves the sanitizer above what an instrument draws: the
+ *        gauge, the meter and the bar build one item per tick.
+ */
+void DeviceDeclarationTest::tickCountIsBounded()
+{
+  QFETCH(QByteArray, declared);
+  QFETCH(int, expected);
+
+  const auto d = DataModel::parseDeclaration(
+    oneGroup("{\"title\":\"d\",\"widget\":\"gauge\",\"widgetMin\":0,\"widgetMax\":100,"
+             "\"displayTickCount\":"
+             + declared + "}"));
+  QVERIFY2(d.valid, qPrintable(d.reason));
+  QCOMPARE(d.groups.front().datasets.front().displayTickCount, expected);
 }
 
 /**

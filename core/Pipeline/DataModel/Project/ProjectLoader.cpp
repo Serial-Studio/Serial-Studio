@@ -53,6 +53,7 @@
 #include "DataModel/ProjectModel.h"
 #include "DataModel/Scripting/ControlScript.h"
 #include "DataModel/Scripting/FrameParser.h"
+#include "DSP.h"
 
 namespace DataModel {
 
@@ -1427,20 +1428,21 @@ void DataModel::ProjectLoader::loadSinkConfigs(const QJsonObject& json)
 
 /**
  * @brief Resolves the project point-count from JSON or legacy widgetSettings; a document without
- *        one keeps the count already in the model. The dashboard applies it on pointCountChanged.
+ *        one keeps the count already in the model. The dashboard sizes its rings from it on
+ *        pointCountChanged, so a count from a file stops at the ring ceiling.
  */
 void DataModel::ProjectLoader::loadPointCount(const QJsonObject& json)
 {
   if (json.contains(Keys::PointCount)) {
     const int pts = json.value(Keys::PointCount).toInt();
     if (pts > 0)
-      m_model.m_pointCount = pts;
+      m_model.m_pointCount = qMin(pts, DSP::RingCapacity::kMaxSamples);
   } else if (m_model.m_presentation.widgetSettingsBlob().contains(
                QStringLiteral("__pointCount__"))) {
     auto& widgetSettings = m_model.m_presentation.mutableWidgetSettings();
     const int pts        = widgetSettings.value(QStringLiteral("__pointCount__")).toInt();
     if (pts > 0)
-      m_model.m_pointCount = pts;
+      m_model.m_pointCount = qMin(pts, DSP::RingCapacity::kMaxSamples);
 
     widgetSettings.remove(QStringLiteral("__pointCount__"));
   }

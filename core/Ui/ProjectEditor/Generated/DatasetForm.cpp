@@ -1112,7 +1112,7 @@ static bool applyDatasetNumberEdit(int formId, const QVariant& value, DataModel:
       d.fftMax = SerialStudio::toDouble(value);
       return true;
     case kDatasetView_DisplayTickCount:
-      d.displayTickCount = qMax(0, value.toInt());
+      d.displayTickCount = qBound(0, value.toInt(), 100);
       return true;
     case kDatasetView_DecimalPoints:
       d.decimalPoints = qMax(-1, value.toInt());

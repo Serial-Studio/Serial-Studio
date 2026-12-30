@@ -377,7 +377,7 @@ Every dataset in a project file supports these visualization-related fields:
 | `plotMax`          | double | 0       | Plot Y-axis maximum (0 = auto-scale). |
 | `widgetMin`        | double | 0       | Widget (bar/gauge/meter) minimum. |
 | `widgetMax`        | double | 0       | Widget (bar/gauge/meter) maximum. |
-| `displayTickCount` | int    | 5       | Major-tick count on the dial scale (0 = auto-fit to widget size). Editor label "Tick Count". |
+| `displayTickCount` | int    | 5       | Major-tick count on the dial scale, 0 to 100 (0 = auto-fit to widget size). Editor label "Tick Count". |
 | `displayFormat`    | string | `"0d"`  | Decimal places on analog widget ticks and captions; Hexadecimal and Binary apply wherever the value is shown as text. Editor label "Label Format". |
 | `decimalPoints`    | int    | -1      | Fixed decimal places for the value display; overrides `displayFormat` (-1 = auto). Editor label "Decimal Points". |
 | `extremeHold`      | bool   | false   | Shows tick marks at the lowest and highest values observed since the last data reset. Editor label "Hold Min/Max Markers". |

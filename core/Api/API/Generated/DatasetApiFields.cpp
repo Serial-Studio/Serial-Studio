@@ -236,7 +236,7 @@ static QString applyDatasetNumberFields2(DataModel::Dataset& d,
 
   const auto key_display_tick_count = takeDatasetField(params, consumed, {Keys::DisplayTickCount});
   if (!key_display_tick_count.isEmpty())
-    d.displayTickCount = qMax(0, params.value(key_display_tick_count).toInt());
+    d.displayTickCount = qBound(0, params.value(key_display_tick_count).toInt(), 100);
 
   return QString();
 }

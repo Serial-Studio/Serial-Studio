@@ -286,10 +286,7 @@ std::vector<double> Widgets::WaterfallOverlay::collectFreqTicks(const double wMi
     const AxisTicks ticks = WaterfallTicks::computeFreqTicks(wMax - wMin, kAxisTickCount);
     const double step     = ticks.step;
     const double first    = std::ceil(wMin / step - 1e-9) * step;
-    for (double v = first; v <= wMax + 1e-6; v += step)
-      out.push_back(v);
-
-    return out;
+    return WaterfallTicks::steppedTicks(first, wMax, step);
   }
 
   constexpr double mants[] = {1.0, 2.0, 5.0};
@@ -322,8 +319,7 @@ std::vector<double> Widgets::WaterfallOverlay::collectFreqTicks(const double wMi
     const double fHi      = freqFromWorld(wMax);
     const AxisTicks ticks = WaterfallTicks::computeFreqTicks(fHi - fLo, kAxisTickCount);
     const double first    = std::ceil(fLo / ticks.step - 1e-9) * ticks.step;
-    for (double v = first; v <= fHi + 1e-6; v += ticks.step)
-      out.push_back(v);
+    out                   = WaterfallTicks::steppedTicks(first, fHi, ticks.step);
   }
 
   return out;
@@ -488,7 +484,7 @@ void Widgets::WaterfallOverlay::drawYAxis(QPainter* painter)
   const double yRange    = yMax - yMin;
   const double invYRange = yRange > 0.0 ? 1.0 / yRange : 0.0;
 
-  for (double v = first; v <= yMax + 1e-6; v += step) {
+  for (const double v : WaterfallTicks::steppedTicks(first, yMax, step)) {
     const double t = (v - yMin) * invYRange;
     if (t < 0.0 || t > 1.0)
       continue;

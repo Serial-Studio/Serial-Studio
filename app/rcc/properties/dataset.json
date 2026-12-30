@@ -1637,10 +1637,12 @@
       "persist": "whenPositive",
       "clamp": {
         "editor": {
-          "min": 0
+          "min": 0,
+          "max": 100
         },
         "api": {
-          "min": 0
+          "min": 0,
+          "max": 100
         }
       },
       "section": "widget",

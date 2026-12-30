@@ -36,6 +36,12 @@ struct AxisTicks {
   double displayMax;
 };
 
+/**
+ * @brief Most ticks one axis ever holds; a project sets the Campbell range the ticks come from.
+ */
+inline constexpr int kMaxAxisTicks = 64;
+
+[[nodiscard]] std::vector<double> steppedTicks(double first, double last, double step);
 [[nodiscard]] AxisTicks computeFreqTicks(double maxFreq, int targetCount);
 [[nodiscard]] AxisTicks computeTimeTicks(double maxSeconds, int targetCount);
 [[nodiscard]] QString formatFreqTick(double hz);

@@ -19,6 +19,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial
  */
 
+#include <algorithm>
 #include <limits>
 #include <QString>
 #include <QTest>
@@ -40,6 +41,9 @@ private slots:
 
   void freqTicksRejectDegenerateRanges_data();
   void freqTicksRejectDegenerateRanges();
+
+  void ticksStayBounded_data();
+  void ticksStayBounded();
 
   void timeTicksMatchFreqTicks();
 
@@ -88,6 +92,50 @@ void TstWaterfallTicks::freqTicksLadder()
   QCOMPARE(static_cast<int>(ticks.values.size()), count);
   QVERIFY(qFuzzyIsNull(ticks.values.front()));
   QVERIFY(qFuzzyCompare(ticks.values.back(), displayMax));
+}
+
+void TstWaterfallTicks::ticksStayBounded_data()
+{
+  QTest::addColumn<double>("first");
+  QTest::addColumn<double>("last");
+  QTest::addColumn<double>("step");
+
+  const double inf = std::numeric_limits<double>::infinity();
+  const double nan = std::numeric_limits<double>::quiet_NaN();
+
+  QTest::newRow("step below the precision of the values") << 1e17 << 1e17 + 16.0 << 5.0;
+  QTest::newRow("range far wider than the step") << 0.0 << 1e12 << 1e-6;
+  QTest::newRow("denormal step") << 0.0 << 1.0 << 5e-324;
+  QTest::newRow("infinite end") << 0.0 << inf << 1.0;
+  QTest::newRow("infinite start") << -inf << 0.0 << 1.0;
+  QTest::newRow("zero step") << 0.0 << 10.0 << 0.0;
+  QTest::newRow("negative step") << 0.0 << 10.0 << -1.0;
+  QTest::newRow("step is not a number") << 0.0 << 10.0 << nan;
+  QTest::newRow("end before start") << 10.0 << 0.0 << 1.0;
+}
+
+/**
+ * @brief Found with GHSA-m9wm-gpx8-3rfj: a Campbell range from a project file must never make
+ *        the axis loop spin or fill memory, whatever the range and the step are.
+ */
+void TstWaterfallTicks::ticksStayBounded()
+{
+  QFETCH(double, first);
+  QFETCH(double, last);
+  QFETCH(double, step);
+
+  const auto values = Widgets::WaterfallTicks::steppedTicks(first, last, step);
+  QVERIFY(static_cast<int>(values.size()) <= Widgets::WaterfallTicks::kMaxAxisTicks);
+  QVERIFY(std::is_sorted(values.begin(), values.end()));
+
+  const auto ticks = Widgets::WaterfallTicks::computeFreqTicks(last - first, 6);
+  QVERIFY(static_cast<int>(ticks.values.size()) <= Widgets::WaterfallTicks::kMaxAxisTicks);
+
+  const double extremes[] = {1e-300, 5e-324, 1.7e308, 1e-12};
+  for (const double range : extremes) {
+    const auto extreme = Widgets::WaterfallTicks::computeFreqTicks(range, 6);
+    QVERIFY(static_cast<int>(extreme.values.size()) <= Widgets::WaterfallTicks::kMaxAxisTicks);
+  }
 }
 
 void TstWaterfallTicks::freqTicksRejectDegenerateRanges_data()

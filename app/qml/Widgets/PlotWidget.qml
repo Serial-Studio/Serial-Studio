@@ -257,8 +257,12 @@ Item {
   //
   // Dynamic tick intervals based on visible range and available space
   //
-  readonly property real xTickInterval: _format.smartIntervalX(xVisibleMin, xVisibleMax)
-  readonly property real yTickInterval: _format.smartIntervalY(yVisibleMin, yVisibleMax)
+  readonly property real xTickInterval: _format.safeTickInterval(
+                                          _format.smartIntervalX(xVisibleMin, xVisibleMax),
+                                          xVisibleMin, xVisibleMax)
+  readonly property real yTickInterval: _format.safeTickInterval(
+                                          _format.smartIntervalY(yVisibleMin, yVisibleMax),
+                                          yVisibleMin, yVisibleMax)
 
   //
   // Custom properties
@@ -540,7 +544,8 @@ Item {
       tickInterval: root.yTickInterval
       labelDecimals: _format.tickDecimals(root.yTickInterval)
       tickAnchor: _format.safeTickAnchor(root.logY ? Math.ceil(root.yMin) : root.yMin,
-                                         root.yMin, root.yMax)
+                                         root.yMin, root.yMax, root.yVisibleMin,
+                                         root.yTickInterval)
       subTickCount: _format.subTicksFor(root.yTickInterval, root.logY)
 
       labelDelegate: Item {
@@ -579,7 +584,8 @@ Item {
       subTickCount: _format.subTicksFor(root.xTickInterval, root.logX)
       tickAnchor: _format.safeTickAnchor(root.logX ? Math.ceil(root.xMin)
                                                    : (root.xZeroSet ? root.xZero : root.xMin),
-                                         root.xMin, root.xMax)
+                                         root.xMin, root.xMax, root.xVisibleMin,
+                                         root.xTickInterval)
 
       labelDelegate: Item {
         id: _xLabelItem

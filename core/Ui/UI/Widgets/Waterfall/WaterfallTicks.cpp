@@ -34,6 +34,32 @@ using namespace UI::Widgets::WaterfallDetail;
 //--------------------------------------------------------------------------------------------------
 
 /**
+ * @brief Values from @p first to @p last every @p step, counted instead of summed: a step the
+ *        values absorb would never move a running sum, and a range far wider than its step
+ *        would fill memory, so the list stops at kMaxAxisTicks and is empty for a bad step.
+ */
+std::vector<double> Widgets::WaterfallTicks::steppedTicks(const double first,
+                                                          const double last,
+                                                          const double step)
+{
+  std::vector<double> out;
+  const double spans = (last - first) / step;
+  if (!std::isfinite(first) || !std::isfinite(step) || step <= 0.0 || !(spans >= -1e-6))
+    return out;
+
+  const double capped = std::min(spans + 1e-6, static_cast<double>(kMaxAxisTicks - 1));
+  const int count     = static_cast<int>(capped) + 1;
+  out.reserve(static_cast<std::size_t>(count));
+  for (int i = 0; i < count; ++i) {
+    const double value = first + i * step;
+    if (out.empty() || value > out.back())
+      out.push_back(value);
+  }
+
+  return out;
+}
+
+/**
  * @brief Picks a {1,2,5}*10^n step for a given range and target tick count.
  */
 Widgets::WaterfallTicks::AxisTicks Widgets::WaterfallTicks::computeFreqTicks(double maxFreq,
@@ -43,8 +69,11 @@ Widgets::WaterfallTicks::AxisTicks Widgets::WaterfallTicks::computeFreqTicks(dou
   if (!std::isfinite(maxFreq) || maxFreq <= 0.0)
     return out;
 
-  const double target  = std::max(2, targetCount);
-  const double raw     = maxFreq / target;
+  const double target = std::max(2, targetCount);
+  const double raw    = maxFreq / target;
+  if (!std::isfinite(raw) || raw <= 0.0)
+    return out;
+
   const double base    = waterfallFastPow10(std::floor(std::log10(raw)));
   const double cands[] = {1.0, 2.0, 5.0, 10.0};
 
@@ -56,11 +85,16 @@ Widgets::WaterfallTicks::AxisTicks Widgets::WaterfallTicks::computeFreqTicks(dou
     }
   }
 
-  out.step       = step;
-  out.displayMax = std::ceil(maxFreq / step) * step;
-  for (double v = 0.0; v <= out.displayMax + 1e-6; v += step)
-    out.values.push_back(v);
+  if (!std::isfinite(step) || step <= 0.0)
+    return out;
 
+  const double display_max = std::ceil(maxFreq / step) * step;
+  if (!std::isfinite(display_max))
+    return out;
+
+  out.step       = step;
+  out.displayMax = display_max;
+  out.values     = steppedTicks(0.0, display_max, step);
   return out;
 }
 

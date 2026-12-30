@@ -2707,7 +2707,7 @@ Patch any subset of dataset fields by group id and dataset id. Changing `transfo
   severe band (0 = none)
 - `alarmDelay` (number, optional, `0` to `3600`): Seconds the value must stay in a Warning or
   Critical band before that band alarms; a step out of a band is never delayed (0 = none)
-- `displayTickCount` (int, optional, clamped to `>= 0`)
+- `displayTickCount` (int, optional, clamped to `0..100`)
 - `displayFormat` (string, optional): `""` (auto), `"0d"` to `"3d"`, `"sci"`, `"hex"` or
   `"bin"`. Hexadecimal and binary render the rounded value with a `0x` / `0b` prefix, two's
   complement at `formatWidth` when a fixed-point or bit-field format declares one

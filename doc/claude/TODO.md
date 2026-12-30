@@ -34,6 +34,12 @@ Icon ids are `category/name`, drawn once per pack under `app/rcc/iconpacks/<pack
 
 ## Code follow-ups
 
+- [ ] Found with GHSA-m9wm-gpx8-3rfj, not fixed there because it sits on the pipeline path and
+  needs the hotpath review: a project's `fftSamples` reaches `StreamWorker`'s
+  `state.fftRing.resize()` through `StreamConfigBuilder::appendProjectChannels` with only a `> 0`
+  check, so a stream-lane (Audio) project with `"fftSamples": 2147483647` allocates about 16 GB
+  per dataset. The widgets already cap it with `Widgets::normalizedFftSize`; the builder needs the
+  same ceiling from a layer it may include.
 - [ ] [Spec 0149](specs/0149-joystick-control-on-connect/spec.md) (Joystick Control on connect,
   rumble) is in the tree, compiled by nobody yet. What settles it: a build, then `ctest -R
   "tst_joystick_on_connect|tst_joystick_rumble|tst_joystick_router"` and the three command-table

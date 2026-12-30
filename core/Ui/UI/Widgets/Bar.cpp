@@ -29,6 +29,15 @@
 #include "UI/WidgetBands.h"
 
 //--------------------------------------------------------------------------------------------------
+// Constants
+//--------------------------------------------------------------------------------------------------
+
+/**
+ * @brief Most major ticks an instrument draws; matches the DisplayTickCount clamp in dataset.json.
+ */
+static constexpr int kMaxDisplayTicks = 100;
+
+//--------------------------------------------------------------------------------------------------
 // Constructor & initialization
 //--------------------------------------------------------------------------------------------------
 
@@ -248,11 +257,13 @@ const QString& Widgets::Bar::units() const noexcept
 }
 
 /**
- * @brief Returns the preferred major-tick count (0 = use widget's adaptive heuristic).
+ * @brief Returns the preferred major-tick count (0 = use widget's adaptive heuristic), bounded
+ *        here because a project file reaches the instruments without the registry clamp and they
+ *        build one item per tick.
  */
 int Widgets::Bar::displayTickCount() const noexcept
 {
-  return m_displayTickCount;
+  return qBound(0, m_displayTickCount, kMaxDisplayTicks);
 }
 
 /**

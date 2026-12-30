@@ -227,7 +227,7 @@ inline void sanitizeDatasetWire(Dataset& d)
 
   d.fftMin = std::isfinite(d.fftMin) ? d.fftMin : 0;
   d.fftMax = std::isfinite(d.fftMax) ? d.fftMax : 0;
-  d.displayTickCount = qMax(0, d.displayTickCount);
+  d.displayTickCount = qBound(0, d.displayTickCount, 100);
   if (!inWireDomain(d.displayFormat, kDisplayFormatDomain))
     d.displayFormat = QStringLiteral("0d");
 
