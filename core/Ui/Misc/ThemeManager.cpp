@@ -102,7 +102,8 @@ static QVector<QPair<QColor, QColor>> extractDeviceColors(const QJsonObject& col
 /**
  * @brief Constructs the ThemeManager object and initializes theme loading. A saved theme the
  *        catalog cannot find opens the default for this run without replacing the saved name, so
- *        the choice returns with the drive its extension lives on (spec 0137).
+ *        the choice returns with the drive its extension lives on (spec 0137). Both keys earlier
+ *        releases wrote are dropped unread, so an upgraded install follows the system once.
  */
 Misc::ThemeManager::ThemeManager()
   : m_theme(0)
@@ -114,11 +115,10 @@ Misc::ThemeManager::ThemeManager()
   m_catalog.loadBuiltInThemes();
   loadUserThemes();
 
-  const auto savedName = m_settings.value("ApplicationThemeName").toString();
-  const auto selection =
-    m_catalog.startupSelection(savedName, m_settings.value("ApplicationTheme", -1).toInt());
-  if (savedName.isEmpty())
-    m_settings.remove("ApplicationTheme");
+  m_settings.remove("ApplicationTheme");
+  m_settings.remove("ApplicationThemeName");
+  const auto savedName = m_settings.value("SelectedTheme").toString();
+  const auto selection = m_catalog.startupSelection(savedName);
 
   m_persistSettings = selection.persist;
   setTheme(selection.index);
@@ -373,7 +373,7 @@ void Misc::ThemeManager::setTheme(const int index)
   m_theme     = filteredIndex;
   m_themeName = m_catalog.titleAt(filteredIndex);
   if (m_persistSettings)
-    m_settings.setValue("ApplicationThemeName", m_themeName);
+    m_settings.setValue("SelectedTheme", m_themeName);
 
   if (m_themeName == ThemeCatalog::systemTitle()) {
     loadSystemTheme();

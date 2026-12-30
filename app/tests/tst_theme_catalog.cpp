@@ -46,7 +46,7 @@ private slots:
   void codeEditorThemeResolvesToAnAbsolutePath();
   void localizedNamesFollowTheLanguage();
   void aMissingSavedThemeIsNotOverwritten();
-  void aLegacyIndexStillOpensTheSameTheme();
+  void withoutASavedNameTheSystemThemeOpens();
 };
 
 //--------------------------------------------------------------------------------------------------
@@ -269,55 +269,34 @@ void TstThemeCatalog::aMissingSavedThemeIsNotOverwritten()
   Misc::ThemeCatalog catalog;
   catalog.reloadUserThemes(root.path());
 
-  const auto missing = catalog.startupSelection(QStringLiteral("Neon"), 0);
+  const auto missing = catalog.startupSelection(QStringLiteral("Neon"));
   QCOMPARE(missing.index, 0);
   QVERIFY(!missing.persist);
 
   QVERIFY(writeTheme(root.path(), QStringLiteral("neon"), minimalTheme(QStringLiteral("Neon"))));
   catalog.reloadUserThemes(root.path());
 
-  const auto found = catalog.startupSelection(QStringLiteral("Neon"), 0);
+  const auto found = catalog.startupSelection(QStringLiteral("Neon"));
   QCOMPARE(found.index, catalog.indexOf(QStringLiteral("Neon")));
   QVERIFY(found.index >= 0);
   QVERIFY(found.persist);
 }
 
 /**
- * @brief With no saved name the stored list index decides: one inside the three themes bundled
- *        back then is kept, one past them moves up by the themes bundled since, and one past
- *        the list opens the first theme. A negative index means nothing was stored, so a first
- *        run follows the operating system. Each of these is persisted.
+ * @brief With no saved name nothing was ever chosen, so the launch follows the operating system
+ *        and that is persisted. "Default", the Breeze theme's old name, still selects it.
  */
-void TstThemeCatalog::aLegacyIndexStillOpensTheSameTheme()
+void TstThemeCatalog::withoutASavedNameTheSystemThemeOpens()
 {
   QTemporaryDir root;
   QVERIFY(root.isValid());
-
-  const int bundled = Misc::ThemeCatalog::builtInCount();
-  QVERIFY(bundled >= 3);
-  for (int i = 0; i < bundled; ++i) {
-    const auto name = QStringLiteral("theme-%1").arg(i);
-    QVERIFY(writeTheme(root.path(), name, minimalTheme(name)));
-  }
+  QVERIFY(writeTheme(root.path(), QStringLiteral("plain"), minimalTheme(QStringLiteral("Plain"))));
 
   Misc::ThemeCatalog catalog;
   catalog.reloadUserThemes(root.path());
-  QCOMPARE(catalog.count(), bundled + 1);
 
-  const auto kept = catalog.startupSelection(QString(), 1);
-  QCOMPARE(kept.index, 1);
-  QVERIFY(kept.persist);
-
-  const auto moved = catalog.startupSelection(QString(), 3);
-  QCOMPARE(moved.index, bundled);
-  QCOMPARE(catalog.titleAt(moved.index), Misc::ThemeCatalog::systemTitle());
-  QVERIFY(moved.persist);
-
-  const auto tooFar = catalog.startupSelection(QString(), 999);
-  QCOMPARE(tooFar.index, 0);
-  QVERIFY(tooFar.persist);
-
-  const auto firstRun = catalog.startupSelection(QString(), -1);
+  const auto firstRun = catalog.startupSelection(QString());
+  QVERIFY(firstRun.index > 0);
   QCOMPARE(catalog.titleAt(firstRun.index), Misc::ThemeCatalog::systemTitle());
   QVERIFY(firstRun.persist);
 
@@ -326,7 +305,10 @@ void TstThemeCatalog::aLegacyIndexStillOpensTheSameTheme()
   QVERIFY(writeTheme(root.path(), QStringLiteral("breeze"), minimalTheme(breeze)));
   catalog.reloadUserThemes(root.path());
   QCOMPARE(catalog.indexOf(QStringLiteral("Default")), catalog.indexOf(breeze));
-  QVERIFY(catalog.startupSelection(QStringLiteral("Default"), -1).persist);
+
+  const auto renamed = catalog.startupSelection(QStringLiteral("Default"));
+  QCOMPARE(renamed.index, catalog.indexOf(breeze));
+  QVERIFY(renamed.persist);
 }
 
 QTEST_APPLESS_MAIN(TstThemeCatalog)

@@ -57,15 +57,13 @@ public:
   [[nodiscard]] QString titleAt(int index) const;
   [[nodiscard]] QJsonObject theme(const QString& title) const;
   [[nodiscard]] bool contains(const QString& title) const;
-  [[nodiscard]] ThemeStartupSelection startupSelection(const QString& savedName,
-                                                       int legacyIndex) const;
+  [[nodiscard]] ThemeStartupSelection startupSelection(const QString& savedName) const;
 
   [[nodiscard]] const QStringList& titles() const noexcept;
   [[nodiscard]] const QStringList& userThemes() const noexcept;
   [[nodiscard]] const QStringList& localizedNames() const noexcept;
 
   [[nodiscard]] static QString systemTitle();
-  [[nodiscard]] static int builtInCount();
 
 private:
   void scanUserThemes(const QString& themesDir);

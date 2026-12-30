@@ -39,14 +39,6 @@ static const QString kBreezeTheme   = QStringLiteral("Breeze");
 static const QString kLegacyDefault = QStringLiteral("Default");
 
 /**
- * @brief How many themes were bundled while the selection was still stored as a list index. Every
- *        theme bundled since sits after them, so a stored index at or past this count moves up by
- *        that many: without it, a legacy "System" or extension choice would open as a new theme,
- *        which spec 0113 R11 forbids.
- */
-static constexpr int kLegacyBuiltInThemes = 3;
-
-/**
  * @brief The themes compiled into the binary, in the order the selector lists them.
  */
 static QStringList builtInThemeFiles()
@@ -64,14 +56,6 @@ static QStringList builtInThemeFiles()
 //--------------------------------------------------------------------------------------------------
 // Loading
 //--------------------------------------------------------------------------------------------------
-
-/**
- * @brief How many themes the binary bundles, for the stored-index migration in startupSelection().
- */
-int Misc::ThemeCatalog::builtInCount()
-{
-  return static_cast<int>(builtInThemeFiles().size());
-}
 
 /**
  * @brief Reads the bundled themes out of the resource tree. A theme that fails to open, parse, or
@@ -298,11 +282,9 @@ bool Misc::ThemeCatalog::contains(const QString& title) const
 /**
  * @brief Picks the theme a launch opens with. A saved name wins when the catalog has it; when it
  *        does not (its extension's drive is absent), the first theme opens, not persisted.
- *        Without a saved name the legacy list index is migrated, and one past the list falls back
- *        to the first theme. A negative index means nothing was ever stored: follow the system.
+ *        Without a saved name nothing was ever chosen: follow the system.
  */
-Misc::ThemeStartupSelection Misc::ThemeCatalog::startupSelection(const QString& savedName,
-                                                                 const int legacyIndex) const
+Misc::ThemeStartupSelection Misc::ThemeCatalog::startupSelection(const QString& savedName) const
 {
   ThemeStartupSelection selection;
   if (!savedName.isEmpty()) {
@@ -312,15 +294,9 @@ Misc::ThemeStartupSelection Misc::ThemeCatalog::startupSelection(const QString& 
     return selection;
   }
 
-  int index = legacyIndex;
-  if (index < 0)
-    index = indexOf(kSystemTheme);
-
-  if (index >= kLegacyBuiltInThemes && legacyIndex >= 0)
-    index += builtInCount() - kLegacyBuiltInThemes;
-
-  if (index >= 0 && index < count())
-    selection.index = index;
+  const int system = indexOf(kSystemTheme);
+  if (system >= 0)
+    selection.index = system;
 
   SS_ASSERT_LOG(selection.index >= 0);
   SS_ASSERT_LOG(selection.index == 0 || selection.index < count());
