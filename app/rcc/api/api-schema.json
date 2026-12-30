@@ -6791,7 +6791,10 @@
             },
             "value": {
                 "description": "Value to enter: a number, or text for a text dataset. Omit to mark every change.",
-                "type": "string"
+                "type": [
+                    "number",
+                    "string"
+                ]
             }
         },
         "required": [

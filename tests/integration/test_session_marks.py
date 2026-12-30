@@ -110,23 +110,37 @@ def _stop_recording(api_client) -> None:
     time.sleep(0.5)
 
 
+def _lists_session(api_client, path: str, session_id: int) -> bool:
+    try:
+        listing = api_client.command("sessions.list")
+    except APIError:
+        return False
+
+    opened = listing.get("filePath")
+    ids = [s.get("session_id") for s in listing.get("sessions", [])]
+    return (
+        bool(opened)
+        and Path(opened).resolve() == Path(path).resolve()
+        and session_id in ids
+    )
+
+
 def _open_database(api_client, title: str, session_id: int) -> str:
-    """Opens the project's archive in the explorer and waits until it lists @p session_id."""
+    """Opens the project's archive in the explorer and waits until it lists @p session_id.
+
+    A file the explorer already lists the session from is left open: opening it again closes it
+    first, and a command sent in that gap is refused with "No database open".
+    """
     path = api_client.command("sessions.getDbPath", {"projectTitle": title}).get("path")
     assert path, "the archive path is not available"
 
+    if _lists_session(api_client, path, session_id):
+        return path
+
     api_client.command("sessions.openDatabase", {"filePath": path})
-    wanted = Path(path).resolve()
     deadline = time.monotonic() + 10.0
     while time.monotonic() < deadline:
-        try:
-            listing = api_client.command("sessions.list")
-        except APIError:
-            listing = {}
-
-        opened = listing.get("filePath")
-        ids = [s.get("session_id") for s in listing.get("sessions", [])]
-        if opened and Path(opened).resolve() == wanted and session_id in ids:
+        if _lists_session(api_client, path, session_id):
             return path
 
         time.sleep(0.2)

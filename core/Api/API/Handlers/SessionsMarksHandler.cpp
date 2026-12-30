@@ -150,7 +150,7 @@ void API::Handlers::SessionsHandler::registerMarkCommands()
           QStringLiteral("Dataset unique id within the session")}
   },
       {{QStringLiteral("value"),
-        QStringLiteral("string"),
+        QStringLiteral("number|string"),
         QStringLiteral("Value to enter: a number, or text for a text dataset. "
                        "Omit to mark every change.")}}),
     &markValueChanges);

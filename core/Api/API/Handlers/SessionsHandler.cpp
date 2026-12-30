@@ -422,7 +422,8 @@ API::CommandResponse API::Handlers::SessionsHandler::get(const QString& id,
 }
 
 /**
- * @brief Delete a stored session by id.
+ * @brief Delete a stored session by id. The command tier is the confirmation: a message box here
+ *        would park the API client behind a modal, and answers Ok (not Yes) offscreen.
  */
 API::CommandResponse API::Handlers::SessionsHandler::deleteSession(const QString& id,
                                                                    const QJsonObject& params)
@@ -444,7 +445,17 @@ API::CommandResponse API::Handlers::SessionsHandler::deleteSession(const QString
       ErrorCode::SessionLive,
       QStringLiteral("This session is being recorded; stop the recording first."));
 
-  db.confirmDeleteSession(sessionId);
+  if (db.sessionMetadata(sessionId).isEmpty())
+    return CommandResponse::makeError(
+      id, ErrorCode::InvalidParam, QStringLiteral("Session not found: %1").arg(sessionId));
+
+  if (db.locked())
+    return CommandResponse::makeError(
+      id,
+      ErrorCode::ExecutionError,
+      QStringLiteral("The session file is locked; unlock it to delete sessions."));
+
+  db.deleteSession(sessionId);
 
   QJsonObject result;
   result[QStringLiteral("sessionId")] = sessionId;

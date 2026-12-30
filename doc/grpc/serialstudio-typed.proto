@@ -2437,7 +2437,7 @@ message SessionsMarkValueChangesRequest {
   string id = 1;
   int64 sessionId = 2;
   int64 uniqueId = 3;
-  string value = 4;
+  google.protobuf.Struct value = 4;
 }
 
 message SessionsOpenDatabaseRequest {
