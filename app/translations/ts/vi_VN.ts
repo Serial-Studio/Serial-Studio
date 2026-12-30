@@ -10494,152 +10494,191 @@ Chỉ bật nó cho các script mà bạn tin tưởng và đã kiểm tra trong
 <context>
     <name>Downloader</name>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="143"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="274"/>
         <source>Stop</source>
         <translation>Dừng</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="144"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="385"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="275"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="350"/>
         <source>Downloading updates</source>
         <translation>Đang Tải Xuống Bản Cập Nhật</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="145"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="483"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="356"/>
         <source>Time remaining</source>
         <translation>Thời gian còn lại</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="145"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
         <source>unknown</source>
         <translation>không xác định</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="251"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="368"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="430"/>
+        <source>Cannot write the update to %1</source>
+        <translation>Không thể ghi bản cập nhật vào %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="432"/>
+        <source>The server sent an empty file</source>
+        <translation>Server đã gửi một tệp trống</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="434"/>
+        <source>The downloaded file does not match its checksum and was deleted</source>
+        <translation>Tệp đã tải xuống không khớp với checksum của nó và đã bị xóa</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="436"/>
+        <source>Cannot replace the existing file %1</source>
+        <translation>Không thể thay thế tệp hiện có %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="438"/>
+        <source>Cannot save the update as %1</source>
+        <translation>Không thể lưu bản cập nhật dưới dạng %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="458"/>
+        <source>The update could not be downloaded</source>
+        <translation>Không thể tải xuống bản cập nhật</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="477"/>
         <source>Error</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="251"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="477"/>
         <source>Cannot find downloaded update!</source>
         <translation>Không tìm thấy bản cập nhật đã tải xuống!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="267"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="457"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="495"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="268"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="496"/>
         <source>Download complete!</source>
         <translation>Tải xuống hoàn tất!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="269"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="497"/>
         <source>The installer opens separately</source>
         <translation>Trình cài đặt mở riêng biệt</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="508"/>
         <source>Click "OK" to begin installing the update</source>
         <translation>Nhấn "OK" để bắt đầu cài đặt bản cập nhật</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="278"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="499"/>
         <source>In order to install the update, you may need to quit the application.</source>
         <translation>Để cài đặt bản cập nhật, bạn có thể cần thoát ứng dụng.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="282"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="501"/>
         <source>In order to install the update, you may need to quit the application. This is a mandatory update, exiting now will close the application.</source>
         <translation>Để cài đặt bản cập nhật, bạn có thể cần thoát ứng dụng. Đây là bản cập nhật bắt buộc, thoát ngay bây giờ sẽ đóng ứng dụng.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="298"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="522"/>
         <source>Click the "Open" button to apply the update</source>
         <translation>Nhấp vào nút "Mở" để áp dụng bản cập nhật</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="311"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="539"/>
         <source>Updater</source>
         <translation>Trình Cập Nhật</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="315"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="533"/>
         <source>Are you sure you want to cancel the download?</source>
         <translation>Bạn có chắc chắn muốn hủy tải xuống không?</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="317"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="535"/>
         <source>Are you sure you want to cancel the download? This is a mandatory update, exiting now will close the application</source>
         <translation>Bạn có chắc chắn muốn hủy tải xuống không? Đây là bản cập nhật bắt buộc, thoát ngay bây giờ sẽ đóng ứng dụng</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="372"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="379"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="197"/>
         <source>%1 bytes</source>
         <translation>%1 byte</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="374"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="381"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="200"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="376"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="383"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="203"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="385"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="205"/>
+        <source>%1 GB</source>
+        <translation>%1 GB</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="280"/>
+        <source>Cannot create the folder %1</source>
+        <translation>Không thể tạo thư mục %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="351"/>
         <source>of</source>
         <translation>trên</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="430"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="363"/>
         <source>Downloading Updates</source>
         <translation>Đang Tải Bản Cập Nhật</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="431"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="364"/>
         <source>Time Remaining</source>
         <translation>Thời Gian Còn Lại</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="431"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="364"/>
         <source>Unknown</source>
         <translation>Không Xác Định</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="459"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="216"/>
         <source>about %1 hours</source>
         <translation>khoảng %1 giờ</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="461"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="216"/>
         <source>about one hour</source>
         <translation>khoảng một giờ</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="469"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="221"/>
         <source>%1 minutes</source>
         <translation>%1 phút</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="471"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="221"/>
         <source>1 minute</source>
         <translation>1 phút</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="478"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="225"/>
         <source>%1 seconds</source>
         <translation>%1 giây</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="480"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="225"/>
         <source>1 second</source>
         <translation>1 giây</translation>
     </message>
@@ -13561,6 +13600,59 @@ Thêm thẻ bộ điều khiển ở trên để thăm dò chúng.</translation>
         <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
         <source>Apply changes to the dataset.</source>
         <translation>Áp dụng các thay đổi vào tập dữ liệu.</translation>
+    </message>
+</context>
+<context>
+    <name>FtpReply</name>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="86"/>
+        <source>The transfer was canceled</source>
+        <translation>Quá trình truyền đã bị hủy</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="180"/>
+        <source>The FTP address is not valid</source>
+        <translation>Địa chỉ FTP không hợp lệ</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="227"/>
+        <source>The FTP server sent a reply that is too long</source>
+        <translation>Server FTP đã gửi một phản hồi quá dài</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="254"/>
+        <source>The FTP server refused the user name or password</source>
+        <translation>Máy chủ FTP từ chối tên người dùng hoặc mật khẩu</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="256"/>
+        <source>The FTP server refused the connection (%1)</source>
+        <translation>Máy chủ FTP từ chối kết nối (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="288"/>
+        <source>The FTP server cannot send the file (%1)</source>
+        <translation>Máy chủ FTP không thể gửi tệp (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="290"/>
+        <source>The FTP server does not offer passive mode</source>
+        <translation>Máy chủ FTP không hỗ trợ chế độ thụ động</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="300"/>
+        <source>The FTP server named no usable data port</source>
+        <translation>Máy chủ FTP không chỉ định cổng dữ liệu có thể sử dụng</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="352"/>
+        <source>The FTP transfer ended before the whole file arrived</source>
+        <translation>Truyền FTP kết thúc trước khi toàn bộ tệp được nhận</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="394"/>
+        <source>The FTP server stopped responding</source>
+        <translation>Máy chủ FTP ngừng phản hồi</translation>
     </message>
 </context>
 <context>
@@ -26052,6 +26144,26 @@ Không còn cần tham số phân tách nữa.</translation>
         <source>Quick Plot Project</source>
         <translation>Dự Án Biểu Đồ Nhanh</translation>
     </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="542"/>
+        <source>This update cannot be downloaded automatically</source>
+        <translation>Không thể tải xuống bản cập nhật này tự động</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="550"/>
+        <source>Please get version %1 of %2 from its website.</source>
+        <translation>Lấy phiên bản %1 của %2 từ trang web của nó.</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Transport.cpp" line="255"/>
+        <source>Updates cannot be fetched from "%1"</source>
+        <translation>Không thể tìm nạp bản cập nhật từ "%1"</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Transport.cpp" line="262"/>
+        <source>The share %1 is not mounted</source>
+        <translation>Chia sẻ %1 không được gắn kết</translation>
+    </message>
 </context>
 <context>
     <name>RemoteAttach</name>
@@ -31122,32 +31234,32 @@ Thêm địa chỉ tuyệt đối ở trên để truy vấn bộ điều khiể
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="477"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="493"/>
         <source>Would you like to download the update now?</source>
         <translation>Bạn có muốn tải xuống bản cập nhật ngay bây giờ không?</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="479"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="495"/>
         <source>Would you like to download the update now?&lt;br /&gt;This is a mandatory update, exiting now will close the application.</source>
         <translation>Bạn có muốn tải xuống bản cập nhật ngay bây giờ không?&lt;br /&gt;Đây là bản cập nhật bắt buộc, thoát ngay bây giờ sẽ đóng ứng dụng.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="485"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="500"/>
         <source>&lt;strong&gt;Change log:&lt;/strong&gt;&lt;br/&gt;%1</source>
         <translation>&lt;strong&gt;Nhật ký thay đổi:&lt;/strong&gt;&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="488"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="503"/>
         <source>Version %1 of %2 has been released!</source>
         <translation>Phiên bản %1 của %2 đã được phát hành!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="520"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="531"/>
         <source>No updates are available for the moment</source>
         <translation>Hiện tại không có bản cập nhật nào</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="522"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="524"/>
         <source>Congratulations! You are running the latest version of %1</source>
         <translation>Chúc mừng! Bạn đang chạy phiên bản mới nhất của %1</translation>
     </message>

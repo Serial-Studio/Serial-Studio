@@ -10494,152 +10494,191 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>Downloader</name>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="143"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="274"/>
         <source>Stop</source>
         <translation>중지</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="144"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="385"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="275"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="350"/>
         <source>Downloading updates</source>
         <translation>업데이트 다운로드 중</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="145"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="483"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="356"/>
         <source>Time remaining</source>
         <translation>남은 시간</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="145"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
         <source>unknown</source>
         <translation>알 수 없음</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="251"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="368"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="430"/>
+        <source>Cannot write the update to %1</source>
+        <translation>%1에 업데이트를 쓸 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="432"/>
+        <source>The server sent an empty file</source>
+        <translation>서버가 빈 파일을 보냈습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="434"/>
+        <source>The downloaded file does not match its checksum and was deleted</source>
+        <translation>다운로드한 파일이 체크섬과 일치하지 않아 삭제되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="436"/>
+        <source>Cannot replace the existing file %1</source>
+        <translation>기존 파일 %1을(를) 바꿀 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="438"/>
+        <source>Cannot save the update as %1</source>
+        <translation>%1로 업데이트를 저장할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="458"/>
+        <source>The update could not be downloaded</source>
+        <translation>업데이트를 다운로드할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="477"/>
         <source>Error</source>
         <translation>오류</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="251"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="477"/>
         <source>Cannot find downloaded update!</source>
         <translation>다운로드한 업데이트를 찾을 수 없습니다!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="267"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="457"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="495"/>
         <source>Close</source>
         <translation>닫기</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="268"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="496"/>
         <source>Download complete!</source>
         <translation>다운로드 완료!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="508"/>
         <source>Click "OK" to begin installing the update</source>
         <translation>"확인"을 클릭하여 업데이트 설치 시작</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="278"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="499"/>
         <source>In order to install the update, you may need to quit the application.</source>
         <translation>업데이트를 설치하려면 애플리케이션을 종료해야 할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="269"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="497"/>
         <source>The installer opens separately</source>
         <translation>설치 프로그램이 별도로 열림</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="282"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="501"/>
         <source>In order to install the update, you may need to quit the application. This is a mandatory update, exiting now will close the application.</source>
         <translation>업데이트를 설치하려면 애플리케이션을 종료해야 할 수 있습니다. 필수 업데이트이므로 지금 종료하면 애플리케이션이 닫힙니다.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="298"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="522"/>
         <source>Click the "Open" button to apply the update</source>
         <translation>"열기" 버튼을 클릭하여 업데이트 적용</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="311"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="539"/>
         <source>Updater</source>
         <translation>업데이트 관리자</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="315"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="533"/>
         <source>Are you sure you want to cancel the download?</source>
         <translation>다운로드를 취소하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="317"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="535"/>
         <source>Are you sure you want to cancel the download? This is a mandatory update, exiting now will close the application</source>
         <translation>다운로드를 취소하시겠습니까? 필수 업데이트이므로 지금 종료하면 애플리케이션이 닫힙니다.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="372"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="379"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="197"/>
         <source>%1 bytes</source>
         <translation>%1바이트</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="374"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="381"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="200"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="376"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="383"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="203"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="385"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="205"/>
+        <source>%1 GB</source>
+        <translation>%1 GB</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="280"/>
+        <source>Cannot create the folder %1</source>
+        <translation>폴더 %1을(를) 생성할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="351"/>
         <source>of</source>
         <translation>/</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="430"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="363"/>
         <source>Downloading Updates</source>
         <translation>업데이트 다운로드 중</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="431"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="364"/>
         <source>Time Remaining</source>
         <translation>남은 시간</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="431"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="364"/>
         <source>Unknown</source>
         <translation>알 수 없음</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="459"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="216"/>
         <source>about %1 hours</source>
         <translation>약 %1시간</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="461"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="216"/>
         <source>about one hour</source>
         <translation>약 1시간</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="469"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="221"/>
         <source>%1 minutes</source>
         <translation>%1분</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="471"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="221"/>
         <source>1 minute</source>
         <translation>1분</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="478"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="225"/>
         <source>%1 seconds</source>
         <translation>%1초</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="480"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="225"/>
         <source>1 second</source>
         <translation>1초</translation>
     </message>
@@ -13561,6 +13600,59 @@ Add controller tags above to poll them.</source>
         <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
         <source>Apply changes to the dataset.</source>
         <translation>데이터셋 변경 사항을 적용합니다.</translation>
+    </message>
+</context>
+<context>
+    <name>FtpReply</name>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="86"/>
+        <source>The transfer was canceled</source>
+        <translation>전송이 취소되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="180"/>
+        <source>The FTP address is not valid</source>
+        <translation>FTP 주소가 유효하지 않습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="227"/>
+        <source>The FTP server sent a reply that is too long</source>
+        <translation>FTP 서버가 너무 긴 응답을 보냈습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="254"/>
+        <source>The FTP server refused the user name or password</source>
+        <translation>FTP 서버가 사용자 이름 또는 암호를 거부했습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="256"/>
+        <source>The FTP server refused the connection (%1)</source>
+        <translation>FTP 서버가 연결을 거부했습니다 (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="288"/>
+        <source>The FTP server cannot send the file (%1)</source>
+        <translation>FTP 서버가 파일을 전송할 수 없습니다 (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="290"/>
+        <source>The FTP server does not offer passive mode</source>
+        <translation>FTP 서버가 수동 모드를 지원하지 않습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="300"/>
+        <source>The FTP server named no usable data port</source>
+        <translation>FTP 서버가 사용 가능한 데이터 포트를 지정하지 않았습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="352"/>
+        <source>The FTP transfer ended before the whole file arrived</source>
+        <translation>FTP 전송이 전체 파일이 도착하기 전에 종료되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="394"/>
+        <source>The FTP server stopped responding</source>
+        <translation>FTP 서버가 응답을 중단했습니다</translation>
     </message>
 </context>
 <context>
@@ -26052,6 +26144,26 @@ function parse(%1) { ... }
         <source>Quick Plot Project</source>
         <translation>Quick Plot 프로젝트</translation>
     </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="542"/>
+        <source>This update cannot be downloaded automatically</source>
+        <translation>이 업데이트를 자동으로 다운로드할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="550"/>
+        <source>Please get version %1 of %2 from its website.</source>
+        <translation>%2의 버전 %1을(를) 해당 웹사이트에서 받으세요.</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Transport.cpp" line="255"/>
+        <source>Updates cannot be fetched from "%1"</source>
+        <translation>"%1"에서 업데이트를 가져올 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Transport.cpp" line="262"/>
+        <source>The share %1 is not mounted</source>
+        <translation>공유 %1이(가) 마운트되지 않았습니다</translation>
+    </message>
 </context>
 <context>
     <name>RemoteAttach</name>
@@ -31122,32 +31234,32 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="477"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="493"/>
         <source>Would you like to download the update now?</source>
         <translation>지금 업데이트를 다운로드하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="479"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="495"/>
         <source>Would you like to download the update now?&lt;br /&gt;This is a mandatory update, exiting now will close the application.</source>
         <translation>지금 업데이트를 다운로드하시겠습니까?&lt;br /&gt;필수 업데이트이므로 지금 종료하면 애플리케이션이 닫힙니다.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="485"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="500"/>
         <source>&lt;strong&gt;Change log:&lt;/strong&gt;&lt;br/&gt;%1</source>
         <translation>&lt;strong&gt;변경 로그:&lt;/strong&gt;&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="488"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="503"/>
         <source>Version %1 of %2 has been released!</source>
         <translation>%2 버전 %1이 출시되었습니다!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="520"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="531"/>
         <source>No updates are available for the moment</source>
         <translation>현재 사용 가능한 업데이트가 없습니다</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="522"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="524"/>
         <source>Congratulations! You are running the latest version of %1</source>
         <translation>축하합니다! %1의 최신 버전을 실행 중입니다</translation>
     </message>

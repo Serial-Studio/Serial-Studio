@@ -10494,152 +10494,191 @@ Abilitala solo per script di cui ti fidi e che hai testato prima in modalità si
 <context>
     <name>Downloader</name>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="143"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="274"/>
         <source>Stop</source>
         <translation>Interrompi</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="144"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="385"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="275"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="350"/>
         <source>Downloading updates</source>
         <translation>Download aggiornamenti in corso</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="145"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="483"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="356"/>
         <source>Time remaining</source>
         <translation>Tempo rimanente</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="145"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
         <source>unknown</source>
         <translation>sconosciuto</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="251"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="368"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="430"/>
+        <source>Cannot write the update to %1</source>
+        <translation>Impossibile scrivere l'aggiornamento in %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="432"/>
+        <source>The server sent an empty file</source>
+        <translation>Il server ha inviato un file vuoto</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="434"/>
+        <source>The downloaded file does not match its checksum and was deleted</source>
+        <translation>Il file scaricato non corrisponde al suo checksum ed è stato eliminato</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="436"/>
+        <source>Cannot replace the existing file %1</source>
+        <translation>Impossibile sostituire il file esistente %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="438"/>
+        <source>Cannot save the update as %1</source>
+        <translation>Impossibile salvare l'aggiornamento come %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="458"/>
+        <source>The update could not be downloaded</source>
+        <translation>L'aggiornamento non può essere scaricato</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="477"/>
         <source>Error</source>
         <translation>Errore</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="251"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="477"/>
         <source>Cannot find downloaded update!</source>
         <translation>Impossibile trovare l'aggiornamento scaricato!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="267"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="457"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="495"/>
         <source>Close</source>
         <translation>Chiudi</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="268"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="496"/>
         <source>Download complete!</source>
         <translation>Download completato!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="276"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="508"/>
         <source>Click "OK" to begin installing the update</source>
         <translation>Fare clic su "OK" per iniziare l'installazione dell'aggiornamento</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="278"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="499"/>
         <source>In order to install the update, you may need to quit the application.</source>
         <translation>Per installare l'aggiornamento, potrebbe essere necessario chiudere l'applicazione.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="269"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="497"/>
         <source>The installer opens separately</source>
         <translation>Il programma di installazione si apre separatamente</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="282"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="501"/>
         <source>In order to install the update, you may need to quit the application. This is a mandatory update, exiting now will close the application.</source>
         <translation>Per installare l'aggiornamento, potrebbe essere necessario chiudere l'applicazione. Questo è un aggiornamento obbligatorio; uscire ora chiuderà l'applicazione.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="298"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="522"/>
         <source>Click the "Open" button to apply the update</source>
         <translation>Fare clic sul pulsante "Apri" per applicare l'aggiornamento</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="311"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="539"/>
         <source>Updater</source>
         <translation>Aggiornamento</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="315"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="533"/>
         <source>Are you sure you want to cancel the download?</source>
         <translation>Annullare il download?</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="317"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="535"/>
         <source>Are you sure you want to cancel the download? This is a mandatory update, exiting now will close the application</source>
         <translation>Annullare il download? Questo è un aggiornamento obbligatorio; uscire ora chiuderà l'applicazione</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="372"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="379"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="197"/>
         <source>%1 bytes</source>
         <translation>%1 byte</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="374"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="381"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="200"/>
         <source>%1 KB</source>
         <translation>%1 KB</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="376"/>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="383"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="203"/>
         <source>%1 MB</source>
         <translation>%1 MB</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="385"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="205"/>
+        <source>%1 GB</source>
+        <translation>%1 GB</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="280"/>
+        <source>Cannot create the folder %1</source>
+        <translation>Impossibile creare la cartella %1</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="351"/>
         <source>of</source>
         <translation>di</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="430"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="363"/>
         <source>Downloading Updates</source>
         <translation>Download Aggiornamenti in Corso</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="431"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="364"/>
         <source>Time Remaining</source>
         <translation>Tempo Rimanente</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="431"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="364"/>
         <source>Unknown</source>
         <translation>Sconosciuto</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="459"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="216"/>
         <source>about %1 hours</source>
         <translation>circa %1 ore</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="461"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="216"/>
         <source>about one hour</source>
         <translation>circa un'ora</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="469"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="221"/>
         <source>%1 minutes</source>
         <translation>%1 minuti</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="471"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="221"/>
         <source>1 minute</source>
         <translation>1 minuto</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="478"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="225"/>
         <source>%1 seconds</source>
         <translation>%1 secondi</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="480"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Downloader.cpp" line="225"/>
         <source>1 second</source>
         <translation>1 secondo</translation>
     </message>
@@ -13562,6 +13601,59 @@ Aggiungi i tag del controller sopra per interrogarli.</translation>
         <location filename="../../qml/ProjectEditor/Dialogs/FrequencyMarkersEditor.qml" line="801"/>
         <source>Apply changes to the dataset.</source>
         <translation>Applica le modifiche al dataset.</translation>
+    </message>
+</context>
+<context>
+    <name>FtpReply</name>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="86"/>
+        <source>The transfer was canceled</source>
+        <translation>Il trasferimento è stato annullato</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="180"/>
+        <source>The FTP address is not valid</source>
+        <translation>L'indirizzo FTP non è valido</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="227"/>
+        <source>The FTP server sent a reply that is too long</source>
+        <translation>Il server FTP ha inviato una risposta troppo lunga</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="254"/>
+        <source>The FTP server refused the user name or password</source>
+        <translation>Il server FTP ha rifiutato il nome utente o la password</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="256"/>
+        <source>The FTP server refused the connection (%1)</source>
+        <translation>Il server FTP ha rifiutato la connessione (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="288"/>
+        <source>The FTP server cannot send the file (%1)</source>
+        <translation>Il server FTP non può inviare il file (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="290"/>
+        <source>The FTP server does not offer passive mode</source>
+        <translation>Il server FTP non offre la modalità passiva</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="300"/>
+        <source>The FTP server named no usable data port</source>
+        <translation>Il server FTP non ha indicato alcuna porta dati utilizzabile</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="352"/>
+        <source>The FTP transfer ended before the whole file arrived</source>
+        <translation>Il trasferimento FTP è terminato prima dell'arrivo dell'intero file</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/FtpReply.cpp" line="394"/>
+        <source>The FTP server stopped responding</source>
+        <translation>Il server FTP ha smesso di rispondere</translation>
     </message>
 </context>
 <context>
@@ -26057,6 +26149,26 @@ Il parametro separatore non è più necessario.</translation>
         <source>Quick Plot Project</source>
         <translation>Progetto Grafico Rapido</translation>
     </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="542"/>
+        <source>This update cannot be downloaded automatically</source>
+        <translation>Impossibile scaricare automaticamente questo aggiornamento</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="550"/>
+        <source>Please get version %1 of %2 from its website.</source>
+        <translation>Ottenere la versione %1 di %2 dal relativo sito web.</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Transport.cpp" line="255"/>
+        <source>Updates cannot be fetched from "%1"</source>
+        <translation>Impossibile recuperare gli aggiornamenti da "%1"</translation>
+    </message>
+    <message>
+        <location filename="../../../lib/QSimpleUpdater/src/Transport.cpp" line="262"/>
+        <source>The share %1 is not mounted</source>
+        <translation>La condivisione %1 non è montata</translation>
+    </message>
 </context>
 <context>
     <name>RemoteAttach</name>
@@ -31127,32 +31239,32 @@ Aggiungi indirizzi assoluti sopra per interrogare il controller.</translation>
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="477"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="493"/>
         <source>Would you like to download the update now?</source>
         <translation>Scaricare l'aggiornamento ora?</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="479"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="495"/>
         <source>Would you like to download the update now?&lt;br /&gt;This is a mandatory update, exiting now will close the application.</source>
         <translation>Scaricare l'aggiornamento ora?&lt;br /&gt;Questo è un aggiornamento obbligatorio; uscire ora chiuderà l'applicazione.</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="485"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="500"/>
         <source>&lt;strong&gt;Change log:&lt;/strong&gt;&lt;br/&gt;%1</source>
         <translation>&lt;strong&gt;Registro modifiche:&lt;/strong&gt;&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="488"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="503"/>
         <source>Version %1 of %2 has been released!</source>
         <translation>La versione %1 di %2 è stata rilasciata!</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="520"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="531"/>
         <source>No updates are available for the moment</source>
         <translation>Nessun aggiornamento disponibile al momento</translation>
     </message>
     <message>
-        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="522"/>
+        <location filename="../../../lib/QSimpleUpdater/src/Updater.cpp" line="524"/>
         <source>Congratulations! You are running the latest version of %1</source>
         <translation>Congratulazioni! Stai utilizzando l'ultima versione di %1</translation>
     </message>
