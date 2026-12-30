@@ -25,7 +25,6 @@ Widgets.SmartDialog {
   //
   // Window options
   //
-  staysOnTop: true
   preferredWidth: 860
   preferredHeight: 580
   title: qsTr("Comparison Report")

@@ -49,7 +49,6 @@ Widgets.SmartDialog {
   //
   // Window options
   //
-  staysOnTop: true
   title: editMode ? qsTr("Edit Workspace")
                   : qsTr("New Workspace")
 

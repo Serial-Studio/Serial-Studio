@@ -22,7 +22,6 @@ Widgets.SmartDialog {
 
   objectName: "runtimeReconfigure"
 
-  staysOnTop: true
 
   //
   // Direct CSD size hints (bypasses Page implicit-size propagation)

@@ -25,7 +25,6 @@ Widgets.SmartDialog {
   //
   // Window options
   //
-  staysOnTop: true
   title: Cpp_HasWebEngine ? qsTr("Generate PDF Report") : qsTr("Generate Report")
 
   //

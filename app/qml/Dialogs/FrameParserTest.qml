@@ -36,7 +36,6 @@ Widgets.SmartDialog {
   // Window setup: resizable, always on top (it accompanies the project editor)
   //
   fixedSize: false
-  staysOnTop: true
   preferredWidth: 700
   preferredHeight: 600
   title: qsTr("Test Frame Parser")

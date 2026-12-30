@@ -33,7 +33,6 @@ Widgets.SmartDialog {
   //
   // Window properties
   //
-  staysOnTop: true
   preferredWidth: layout.implicitWidth
   preferredHeight: layout.implicitHeight
   title: qsTr("Allow Widget Extension?")

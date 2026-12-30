@@ -33,7 +33,6 @@ Widgets.SmartDialog {
   //
   // Window properties
   //
-  staysOnTop: true
   preferredWidth: 460
   preferredHeight: layout.implicitHeight
   title: qsTr("Attach to Remote Dashboard")

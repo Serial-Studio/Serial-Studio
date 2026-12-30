@@ -18,7 +18,6 @@ Widgets.SmartDialog {
 
   objectName: "marksFromDataDialog"
 
-  staysOnTop: true
   title: qsTr("Marks from Data")
 
   //

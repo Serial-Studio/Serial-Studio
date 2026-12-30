@@ -34,7 +34,6 @@ Widgets.SmartDialog {
   //
   // Window options
   //
-  staysOnTop: true
   title: qsTr("Support Serial Studio")
 
   //

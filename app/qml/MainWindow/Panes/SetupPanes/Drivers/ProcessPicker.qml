@@ -57,7 +57,6 @@ DriverTagPickerDialog {
         | Qt.CustomizeWindowHint
         | Qt.WindowTitleHint
         | Qt.WindowCloseButtonHint
-        | Qt.WindowStaysOnTopHint
   }
 
   //

@@ -38,7 +38,6 @@ Widgets.SmartDialog {
   property string reason: ""
   property var certificate: ({})
 
-  staysOnTop: true
   preferredWidth: layout.implicitWidth
   preferredHeight: layout.implicitHeight
   title: qsTr("Untrusted OPC UA Server")
