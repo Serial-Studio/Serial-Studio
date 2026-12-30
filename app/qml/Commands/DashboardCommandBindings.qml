@@ -98,10 +98,15 @@ QtObject {
     }
   }
 
+  //
+  // Full screen belongs to the dashboard; a window already in full screen keeps the entry live
+  // so it can always leave (--fullscreen at launch, the macOS green button).
+  //
   readonly property QtObject cmdAppFullScreen: QtObject {
     readonly property bool visible: root.allowFullScreen
     readonly property bool checked: root.hostWindow
         ? root.hostWindow.visibility === Window.FullScreen : false
+    readonly property bool enabled: root.dashboardActive || checked
     function run() { root.fullScreenRequested() }
   }
 
