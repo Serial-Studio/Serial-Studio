@@ -38,42 +38,48 @@ Platform.MenuBar {
   required property var router
 
   //
-  // Top-level menus of the current build; everything below them is parented to them.
-  //
-  property var builtMenus: []
-
-  //
   // Drops the previous build and materializes the surface again (startup, language switch).
+  // clear() deletes the top-level menus itself, and everything below is parented to them.
   //
   function rebuild() {
     root.clear()
-    for (let i = 0; i < root.builtMenus.length; ++i)
-      root.builtMenus[i].destroy()
 
-    const built = []
     const tree = Cpp_UI_CommandRegistry.layout("menubar")
     const nodes = tree.items !== undefined ? tree.items : []
     for (let i = 0; i < nodes.length; ++i) {
-      if (nodes[i].type !== "submenu")
-        continue
-
-      const menu = root.buildMenu(nodes[i], root)
-      if (menu === null)
-        continue
-
-      root.addMenu(menu)
-      built.push(menu)
+      if (nodes[i].type === "submenu")
+        root.buildMenu(nodes[i], root)
     }
-
-    root.builtMenus = built
   }
 
   //
-  // Builds one menu and its cascades. Entries carrying a role are moved to the application menu
-  // by macOS, so they neither count as content nor anchor a separator here.
+  // Whether a node leaves an entry in its own menu: a command macOS does not relocate, or a
+  // cascade holding one. Asked up front, because a menu is attached before it is filled.
+  //
+  function hasContent(node) {
+    if (node.type === "command")
+      return node.role === undefined || node.role.length === 0
+
+    if (node.type !== "submenu")
+      return false
+
+    const items = node.items !== undefined ? node.items : []
+    for (let i = 0; i < items.length; ++i) {
+      if (root.hasContent(items[i]))
+        return true
+    }
+
+    return false
+  }
+
+  //
+  // Builds one menu and its cascades; role entries move to the application menu, so they do not
+  // count. Attached empty: attaching recreates the native menu, which drops entries it held.
   //
   function buildMenu(node, owner) {
     const menu = _menuComponent.createObject(owner, { "title": node.title })
+    owner.addMenu(menu)
+
     const items = node.items !== undefined ? node.items : []
     let placed = 0
     let pendingSeparator = false
@@ -84,32 +90,23 @@ Platform.MenuBar {
         continue
       }
 
-      const moved = child.type === "command" && child.role !== undefined && child.role.length > 0
-      const entry = child.type === "submenu" ? root.buildMenu(child, menu)
-                                             : root.buildItem(child, menu)
-      if (entry === null)
+      const counts = root.hasContent(child)
+      if (!counts && child.type !== "command")
         continue
 
-      if (pendingSeparator && !moved) {
+      if (pendingSeparator && counts) {
         menu.addItem(_separatorComponent.createObject(menu))
         pendingSeparator = false
       }
 
       if (child.type === "submenu")
-        menu.addMenu(entry)
+        root.buildMenu(child, menu)
       else
-        menu.addItem(entry)
+        menu.addItem(root.buildItem(child, menu))
 
-      if (!moved)
+      if (counts)
         placed += 1
     }
-
-    if (placed === 0 && owner !== root) {
-      menu.destroy()
-      return null
-    }
-
-    return menu
   }
 
   //
