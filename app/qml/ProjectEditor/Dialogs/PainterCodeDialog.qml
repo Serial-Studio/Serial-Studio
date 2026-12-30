@@ -17,21 +17,22 @@ import "."
 import "../Views" as Views
 import "../../Widgets" as Widgets
 
-Window {
+Widgets.SmartDialog {
   id: root
 
   objectName: "painterCodeDialog"
 
-  Widgets.WindowMirror {}
-
+  //
+  // Preferred sizes are content sizes: SmartDialog adds the title bar and the frame inset
+  //
   width: 1024
   height: 720
-  minimumWidth: 720
-  minimumHeight: 480
-  flags: Qt.Dialog
+  fixedSize: false
+  contentPadding: 0
+  preferredWidth: 720
+  preferredHeight: 480
   modality: Qt.ApplicationModal
   title: qsTr("Canvas Widget Code Editor")
-  color: Cpp_ThemeManager.colors["window"]
 
   function showDialog() {
     show()
@@ -51,10 +52,8 @@ Window {
       editor.commit()
   }
 
-  ColumnLayout {
+  dialogContent: ColumnLayout {
     spacing: -1
-    anchors.margins: 0
-    anchors.fill: parent
 
     Rectangle {
       Layout.fillWidth: true

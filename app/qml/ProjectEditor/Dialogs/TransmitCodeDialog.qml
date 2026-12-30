@@ -18,7 +18,7 @@ import "../Views" as Views
 import "../../Widgets" as Widgets
 import "../../Widgets/Dashboard/Output" as OutputControls
 
-Window {
+Widgets.SmartDialog {
   id: root
 
   objectName: "transmitCodeDialog"
@@ -32,16 +32,17 @@ Window {
                                        ? root.widgetColor
                                        : SerialStudioHelpers.getDatasetAccentColor()
 
-  Widgets.WindowMirror {}
-
+  //
+  // Preferred sizes are content sizes: SmartDialog adds the title bar and the frame inset
+  //
   width: 1280
   height: 760
-  minimumWidth: 900
-  minimumHeight: 520
-  flags: Qt.Dialog
+  fixedSize: false
+  contentPadding: 0
+  preferredWidth: 900
+  preferredHeight: 520
   modality: Qt.ApplicationModal
   title: qsTr("Transmit Function Editor")
-  color: Cpp_ThemeManager.colors["window"]
 
   //
   // Set while a template is being loaded, so the text change it causes is not mistaken for the
@@ -79,9 +80,8 @@ Window {
     onActivated: editor.formatDocument()
   }
 
-  ColumnLayout {
+  dialogContent: ColumnLayout {
     spacing: 0
-    anchors.fill: parent
 
     RowLayout {
       spacing: 0
