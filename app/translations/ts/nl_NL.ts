@@ -4939,52 +4939,82 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Sessie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="82"/>
-        <source>Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
-        <translation>Datasets worden gekoppeld op identiteit, vervolgens op naam en eenheid. Elk paar wordt in één kleur weergegeven, de andere sessie zwakker.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="100"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
         <source>Compare</source>
         <translation>Vergelijken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
         <source>This session file holds no other completed session.</source>
         <translation>Dit sessiebestand bevat geen andere voltooide sessie.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="124"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <source>Alignment</source>
+        <translation>Uitlijning</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <source>Choose a session and click Compare to line the two up.</source>
+        <translation>Kies een sessie en klik Vergelijken om de twee uit te lijnen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <source>Starts</source>
+        <translation>Starts</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <source>Both sessions begin at zero.</source>
+        <translation>Beide sessies beginnen op nul.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
         <source>Marks</source>
         <translation>Markeringen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="146"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
         <source>Align Marks</source>
         <translation>Markeringen Uitlijnen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
         <source>Offset (s)</source>
         <translation>Offset (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="164"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
         <source>Apply</source>
         <translation>Toepassen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="176"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
         <source>Align Starts</source>
         <translation>Starts Uitlijnen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
+        <translation>Leg een andere sessie van dit bestand over degene die u verkent. Datasets worden gekoppeld op identiteit, vervolgens op naam en eenheid. Elk paar wordt in één kleur getekend, de andere sessie zwakker.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <source>Other Session</source>
+        <translation>Andere Sessie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <source>Aligning by marks needs at least one mark in each session.</source>
+        <translation>Uitlijning op markeringen vereist minstens één markering in elke sessie.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
         <source>Stop Comparing</source>
         <translation>Stop met Vergelijken</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -6927,22 +6957,22 @@ Schakel dit alleen in op vertrouwde netwerken. Niet-vertrouwde clients kunnen li
         <translation>Waarde</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Pauzeren</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Hervatten</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Wachten op gegevens…</translation>
     </message>
@@ -8321,8 +8351,8 @@ Voeg %4 dataset(s) toe met de standaardwaarden van de sjabloon?</translation>
         <translation>Verbergen op Dashboard</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Automatisch</translation>
     </message>
@@ -9590,8 +9620,8 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>Hoeveel van de meest recente samples worden gemiddeld.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Tijdconstante (s)</translation>
     </message>
@@ -10652,57 +10682,72 @@ Schakel dit alleen in voor scripts die u vertrouwt en eerst in Safe mode hebt ge
         <translation>De vergelijking kon niet worden voltooid.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <source>Result</source>
+        <translation>Resultaat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>Compared against: %1</source>
         <translation>Vergeleken met: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
         <source>current project</source>
         <translation>huidig project</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="157"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <source>Differences (%1)</source>
+        <translation>Verschillen (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <source>Differences</source>
+        <translation>Verschillen</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
         <source>No differences to show.</source>
         <translation>Geen verschillen om te tonen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="198"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
         <source>Only exists in the current project.</source>
         <translation>Bestaat alleen in het huidige project.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
         <source>Only exists in the recorded project.</source>
         <translation>Bestaat alleen in het opgenomen project.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%1 van %2 waarden gewijzigd, %3 ontbrekend, %4 extra.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
         <source>Time</source>
         <translation>Tijd</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="228"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
         <source>Recorded project</source>
         <translation>Opgenomen project</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="235"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
         <source>Current project</source>
         <translation>Huidig project</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="272"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
         <source>...and %1 more changed values.</source>
         <translation>...en %1 meer gewijzigde waarden.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -19850,32 +19895,52 @@ Bedankt dat u Serial Studio ondersteunt!</translation>
         <translation>%1 markeringen toegevoegd.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="117"/>
-        <source>Adds one mark at each time the dataset changes to the value below. Leave the value empty to mark every change.</source>
-        <translation>Voegt op elk moment dat de dataset naar de onderstaande waarde verandert één markering toe. Laat de waarde leeg om elke wijziging te markeren.</translation>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
+        <translation>Zoek de momenten waarop een dataset veranderde en voeg op elk moment een markering toe. Op deze manier gemaakte markeringen kunnen worden hernoemd of verwijderd zoals elke ander.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <source>Mark When</source>
+        <translation>Markering Wanneer</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <source>Changes to</source>
+        <translation>Wijzigingen in</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <source>Any value</source>
+        <translation>Elke waarde</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <source>Every change of the dataset gets a mark.</source>
+        <translation>Elke wijziging van de dataset krijgt een markering.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <source>A mark is added each time the dataset becomes this number.</source>
+        <translation>Een markering wordt toegevoegd telkens wanneer de dataset deze waarde wordt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <source>A mark is added each time the dataset becomes this text.</source>
+        <translation>Een markering wordt toegevoegd telkens wanneer de dataset deze tekst wordt.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
         <source>Dataset</source>
         <translation>Dataset</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="140"/>
-        <source>Value</source>
-        <translation>Waarde</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="151"/>
-        <source>Any change</source>
-        <translation>Alle wijzigingen</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="180"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="187"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
         <source>Add Marks</source>
         <translation>Markeringen Toevoegen</translation>
     </message>
@@ -20743,8 +20808,8 @@ Wilt u de downloadpagina openen?</translation>
         <translation>Kon Info.plist niet schrijven: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Windows-snelkoppelingsschrijver is niet beschikbaar op dit platform.</translation>
     </message>
@@ -20775,8 +20840,8 @@ Wilt u de downloadpagina openen?</translation>
         <translation>Opslaan van .lnk-bestand mislukt (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>MacOS-snelkoppelingsschrijver is niet beschikbaar op dit platform.</translation>
     </message>
@@ -21483,39 +21548,39 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Bytes per waarde</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Aantal bytes dat wordt gecombineerd tot elke kanaalwaarde.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Endianness</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Bytevolgorde die wordt gebruikt bij het combineren van multi-bytewaarden.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Getekende waarden</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Interpreteert elke waarde als two's-complement getekend.</translation>
     </message>
@@ -21530,9 +21595,9 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Door komma's gescheiden tag:index-vermeldingen, bijv. 1:0,2:1,3:2. Tags kunnen decimaal zijn of met 0x-prefix hexadecimaal.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Checksum valideren</translation>
     </message>
@@ -21818,8 +21883,8 @@ Voeg hierboven groepen toe om meerdere registertypes te pollen.</translation>
         <translation>Komma-gescheiden parameternamen. De positie van elke sleutel bepaalt zijn kanaalindex.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Velden (in kanaalvolgorde)</translation>
     </message>
@@ -23880,8 +23945,8 @@ Opnieuw laden?</translation>
         <translation>Wilt u outputwidget "%1" verwijderen?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Deze actie kan niet ongedaan worden gemaakt. Doorgaan?</translation>
     </message>
@@ -24208,17 +24273,17 @@ Opnieuw laden?</translation>
         <translation>Nieuw Werkruimteprofiel</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Naam:</translation>
     </message>
@@ -24429,15 +24494,15 @@ Opnieuw laden?</translation>
         <translation>Streamlane Wijzigen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Werkruimte</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Nieuwe Werkruimte</translation>
     </message>
@@ -24553,15 +24618,15 @@ Opnieuw laden?</translation>
         <translation>Tabel Verplaatsen</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Nieuwe Variabelentabel</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Variabelentabel</translation>
     </message>
@@ -25158,8 +25223,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Frame-parser Uitgeschakeld</translation>
     </message>
@@ -25225,8 +25290,8 @@ Serial Studio kan de niet-ondersteunde operatoren herschrijven als bit.*-aanroep
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Ontbrekende Parse-functie</translation>
     </message>
@@ -25242,8 +25307,8 @@ Zorg ervoor dat uw code het volgende bevat:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Runtime-fout in Parse-functie</translation>
     </message>
@@ -26378,12 +26443,17 @@ De scheidingsteken-parameter is niet langer nodig.</translation>
         <translation>Rapport Genereren</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="71"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="86"/>
         <source>Working…</source>
         <translation>Bezig…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="92"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="110"/>
         <source>This can take a few seconds for sessions with many parameters. The window closes automatically when the report is ready.</source>
         <translation>Dit kan enkele seconden duren voor sessies met veel parameters. Het venster sluit automatisch wanneer het rapport gereed is.</translation>
     </message>
@@ -26947,97 +27017,107 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Sessie %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="216"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <source>Run Started %1</source>
+        <translation>Uitvoering Gestart %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
+        <source>Run</source>
+        <translation>Uitvoeren</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
         <source>Whole Run</source>
         <translation>Volledige Uitvoering</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="225"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
         <source>Cursors</source>
         <translation>Cursors</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
         <source>Zoom to Cursors</source>
         <translation>Inzoomen op Cursors</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
         <source>Compare With…</source>
         <translation>Vergelijken Met…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
         <source>Difference</source>
         <translation>Verschil</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="274"/>
-        <source>Started %1</source>
-        <translation>Gestart %1</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <source>Scroll to zoom, Shift+scroll to pan</source>
+        <translation>Scroll om in/uit te zoomen, Shift+scroll om te pannen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="294"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Andere sessie verschoven met %1 s. Sleep hier om deze te verplaatsen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
         <source>Time from start (s)</source>
         <translation>Tijd vanaf start (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="479"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Kies een dataset in de lijst om deze te tekenen.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="535"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
         <source>Between cursors: %1 s</source>
         <translation>Tussen cursors: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="536"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
         <source>Click the plot to place a cursor</source>
         <translation>Klik op de plot om een cursor te plaatsen</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="539"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
         <source>At A</source>
         <translation>Bij A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="540"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
         <source>At B</source>
         <translation>Bij B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="541"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="544"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
         <source>Mean</source>
         <translation>Gemiddelde</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="545"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Samples</source>
         <translation>Samples</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="546"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
         <source>Mean - other</source>
         <translation>Gemiddelde - overige</translation>
     </message>
@@ -27045,19 +27125,29 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="49"/>
-        <source>%1 of %2 shown (16 at most)</source>
-        <translation>%1 van %2 weergegeven (maximaal 16)</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
+        <source>Datasets</source>
+        <translation>Datasets</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="74"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
+        <translation>Vink een dataset aan om deze te tekenen, maximaal 16 tegelijk. Klik op de naam van een getekende dataset om de schaal ervan op de waardeassen te plaatsen.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
         <source>Ungrouped</source>
         <translation>Niet Gegroepeerd</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
         <source>Own axis</source>
         <translation>Eigen as</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <source>%1 of %2 shown</source>
+        <translation>%1 van %2 weergegeven</translation>
     </message>
 </context>
 <context>
@@ -27260,6 +27350,9 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Dit bestand is geen Serial Studio Historian-database.</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="212"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="280"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="397"/>
@@ -27269,17 +27362,14 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="561"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="855"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="938"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <source>Database not open</source>
         <translation>Database niet geopend</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="105"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="145"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="204"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <source>This session is being recorded</source>
         <translation>Deze sessie wordt opgenomen</translation>
     </message>
@@ -27295,9 +27385,9 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
         <translation>Ongeldig label</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="709"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="808"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <source>Cancelled</source>
         <translation>Geannuleerd</translation>
     </message>
@@ -27673,63 +27763,63 @@ Voeg hierboven absolute adressen toe om de controller te pollen.</translation>
 <context>
     <name>Sessions::Player</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="319"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
         <source>Open Session File</source>
         <translation>Open Sessiebestand</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="323"/>
         <source>Session files (*.db)</source>
         <translation>Sessiebestanden (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="410"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="412"/>
         <source>Device Connection Active</source>
         <translation>Apparaatverbinding Actief</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="411"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="413"/>
         <source>To use this feature, you must disconnect from the device. Do you want to proceed?</source>
         <translation>Om deze functie te gebruiken moet de verbinding met het apparaat worden verbroken. Doorgaan?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="453"/>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="480"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="455"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="482"/>
         <source>Cannot open session file</source>
         <translation>Kan sessiebestand niet openen</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="454"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="456"/>
         <source>Unknown error</source>
         <translation>Onbekende fout</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="473"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="475"/>
         <source>No project data</source>
         <translation>Geen projectgegevens</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="474"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="476"/>
         <source>This session does not contain an embedded project file — the dashboard falls back to a quick-plot layout.</source>
         <translation>Deze sessie bevat geen ingesloten projectbestand — het dashboard valt terug op een snelle-plot-indeling.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="481"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="483"/>
         <source>Check file permissions and try again.</source>
         <translation>Controleer bestandsrechten en probeer opnieuw.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="643"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="647"/>
         <source>Sessions</source>
         <translation>Sessies</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="645"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="649"/>
         <source>Recording uses an older copy of the project</source>
         <translation>Opname gebruikt een oudere kopie van het project</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="646"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="650"/>
         <source>This dashboard comes from the recording, and the project file has changed since it was recorded. Close the recording to return to the current project.</source>
         <translation>Dit dashboard komt uit de opname, en het projectbestand is sindsdien gewijzigd. Sluit de opname om terug te keren naar het huidige project.</translation>
     </message>

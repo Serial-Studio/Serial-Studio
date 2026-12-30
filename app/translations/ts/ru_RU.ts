@@ -4939,52 +4939,82 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>Сеанс</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="82"/>
-        <source>Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
-        <translation>Наборы данных сопоставляются по идентификатору, затем по имени и единице измерения. Каждая пара отображается одним цветом, другой сеанс светлее.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="100"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
         <source>Compare</source>
         <translation>Сравнить</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
         <source>This session file holds no other completed session.</source>
         <translation>Этот файл сеанса не содержит других завершённых сеансов.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="124"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <source>Alignment</source>
+        <translation>Выравнивание</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <source>Choose a session and click Compare to line the two up.</source>
+        <translation>Выберите сеанс и нажмите «Сравнить», чтобы выровнять их.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <source>Starts</source>
+        <translation>Начало</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <source>Both sessions begin at zero.</source>
+        <translation>Оба сеанса начинаются с нуля.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
         <source>Marks</source>
         <translation>Метки</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="146"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
         <source>Align Marks</source>
         <translation>Выровнять Метки</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
         <source>Offset (s)</source>
         <translation>Смещение (с)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="164"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
         <source>Apply</source>
         <translation>Применить</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="176"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
         <source>Align Starts</source>
         <translation>Выровнять Начало</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
+        <translation>Наложите другой сеанс этого файла на исследуемый. Наборы данных сопоставляются по идентификатору, затем по имени и единице измерения. Каждая пара отображается одним цветом, другой сеанс светлее.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <source>Other Session</source>
+        <translation>Другой Сеанс</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <source>Aligning by marks needs at least one mark in each session.</source>
+        <translation>Выравнивание по меткам требует хотя бы одну метку в каждом сеансе.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
         <source>Stop Comparing</source>
         <translation>Остановить Сравнение</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
@@ -6927,22 +6957,22 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>Значение</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Пауза</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Возобновить</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Ожидание данных…</translation>
     </message>
@@ -8321,8 +8351,8 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>Скрыть на Панели</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Автоматически</translation>
     </message>
@@ -9590,8 +9620,8 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Количество последних отсчётов, которые усредняются.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Постоянная времени (с)</translation>
     </message>
@@ -10652,57 +10682,72 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Сравнение не удалось завершить.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <source>Result</source>
+        <translation>Результат</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>Compared against: %1</source>
         <translation>Сравнение с: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
         <source>current project</source>
         <translation>текущий проект</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="157"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <source>Differences (%1)</source>
+        <translation>Различия (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <source>Differences</source>
+        <translation>Различия</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
         <source>No differences to show.</source>
         <translation>Нет различий для отображения.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="198"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
         <source>Only exists in the current project.</source>
         <translation>Существует только в текущем проекте.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
         <source>Only exists in the recorded project.</source>
         <translation>Существует только в записанном проекте.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%1 из %2 значений изменено, %3 отсутствует, %4 добавлено.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
         <source>Time</source>
         <translation>Время</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="228"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
         <source>Recorded project</source>
         <translation>Записанный проект</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="235"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
         <source>Current project</source>
         <translation>Текущий проект</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="272"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
         <source>...and %1 more changed values.</source>
         <translation>...и ещё %1 изменённых значений.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
@@ -19851,32 +19896,52 @@ Thank you again for supporting Serial Studio!</source>
         <translation>Добавлено %1 маркеров.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="117"/>
-        <source>Adds one mark at each time the dataset changes to the value below. Leave the value empty to mark every change.</source>
-        <translation>Добавляет один маркер каждый раз, когда набор данных изменяется на значение ниже. Оставьте значение пустым, чтобы отметить каждое изменение.</translation>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
+        <translation>Найдите моменты, когда набор данных изменился, и добавьте метку в каждый из них. Метки, созданные таким образом, можно переименовать или удалить как любые другие.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <source>Mark When</source>
+        <translation>Маркер При</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <source>Changes to</source>
+        <translation>Изменения</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <source>Any value</source>
+        <translation>Любое значение</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <source>Every change of the dataset gets a mark.</source>
+        <translation>Маркер добавляется при каждом изменении набора данных.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <source>A mark is added each time the dataset becomes this number.</source>
+        <translation>Маркер добавляется каждый раз, когда набор данных принимает это значение.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <source>A mark is added each time the dataset becomes this text.</source>
+        <translation>Маркер добавляется каждый раз, когда набор данных принимает этот текст.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
         <source>Dataset</source>
         <translation>Набор Данных</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="140"/>
-        <source>Value</source>
-        <translation>Значение</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="151"/>
-        <source>Any change</source>
-        <translation>Любое изменение</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="180"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Закрыть</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="187"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
         <source>Add Marks</source>
         <translation>Добавить Маркеры</translation>
     </message>
@@ -20744,8 +20809,8 @@ Would you like to open the download page?</source>
         <translation>Не удалось записать Info.plist: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Средство создания ярлыков Windows недоступно на этой платформе.</translation>
     </message>
@@ -20776,8 +20841,8 @@ Would you like to open the download page?</source>
         <translation>Сбой сохранения файла .lnk (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Средство создания ярлыков macOS недоступно на этой платформе.</translation>
     </message>
@@ -21484,39 +21549,39 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Байт на значение</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Количество байт, объединяемых в каждое значение канала.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Порядок Байтов</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Порядок байтов, используемый при объединении многобайтовых значений.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Знаковые значения</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Интерпретирует каждое значение как знаковое в дополнительном коде.</translation>
     </message>
@@ -21531,9 +21596,9 @@ Add groups above to poll multiple register types.</source>
         <translation>Записи тег:индекс через запятую, например 1:0,2:1,3:2. Теги могут быть десятичными или шестнадцатеричными с префиксом 0x.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Проверить контрольную сумму</translation>
     </message>
@@ -21819,8 +21884,8 @@ Add groups above to poll multiple register types.</source>
         <translation>Имена параметров, разделённые запятыми. Позиция каждого ключа задаёт его индекс канала.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Поля (в порядке каналов)</translation>
     </message>
@@ -23881,8 +23946,8 @@ Reload it?</source>
         <translation>Удалить виджет вывода "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Это действие невозможно отменить. Продолжить?</translation>
     </message>
@@ -24209,17 +24274,17 @@ Reload it?</source>
         <translation>Новый Профиль Рабочего Пространства</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Название:</translation>
     </message>
@@ -24430,15 +24495,15 @@ Reload it?</source>
         <translation>Изменить Полосу Потока</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Рабочее Пространство</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Новое Рабочее Пространство</translation>
     </message>
@@ -24554,15 +24619,15 @@ Reload it?</source>
         <translation>Переместить Таблицу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Новая Таблица Переменных</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Таблица Переменных</translation>
     </message>
@@ -25160,8 +25225,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Парсер Кадров Отключён</translation>
     </message>
@@ -25227,8 +25292,8 @@ Serial Studio может переписать неподдерживаемые �
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Отсутствует Функция Parse</translation>
     </message>
@@ -25244,8 +25309,8 @@ function parse(frame) ... end</source>
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Ошибка Выполнения Функции Parse</translation>
     </message>
@@ -26383,12 +26448,17 @@ function parse(%1) { ... }
         <translation>Создание Отчёта</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="71"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="86"/>
         <source>Working…</source>
         <translation>Обработка…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="92"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="110"/>
         <source>This can take a few seconds for sessions with many parameters. The window closes automatically when the report is ready.</source>
         <translation>Это может занять несколько секунд для сессий с большим количеством параметров. Окно закроется автоматически, когда отчёт будет готов.</translation>
     </message>
@@ -26952,97 +27022,107 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Сеанс %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="216"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <source>Run Started %1</source>
+        <translation>Сеанс Начался %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
+        <source>Run</source>
+        <translation>Запустить</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
         <source>Whole Run</source>
         <translation>Весь Запуск</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="225"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
         <source>Cursors</source>
         <translation>Курсоры</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
         <source>Zoom to Cursors</source>
         <translation>Масштабировать к Курсорам</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
         <source>Compare With…</source>
         <translation>Сравнить С…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
         <source>Difference</source>
         <translation>Разница</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="274"/>
-        <source>Started %1</source>
-        <translation>Начало: %1</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <source>Scroll to zoom, Shift+scroll to pan</source>
+        <translation>Прокрутка для масштабирования, Shift+прокрутка для панорамирования</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="294"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Другой сеанс смещён на %1 с. Перетащите сюда, чтобы переместить его.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
         <source>Time from start (s)</source>
         <translation>Время от начала (с)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="479"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Выберите набор данных в списке для его отображения</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="535"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
         <source>Between cursors: %1 s</source>
         <translation>Между курсорами: %1 с</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="536"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
         <source>Click the plot to place a cursor</source>
         <translation>Нажмите на график для размещения курсора</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="539"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
         <source>At A</source>
         <translation>В Точке A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="540"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
         <source>At B</source>
         <translation>В Точке B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="541"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
         <source>Minimum</source>
         <translation>Минимум</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
         <source>Maximum</source>
         <translation>Максимум</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="544"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
         <source>Mean</source>
         <translation>Среднее</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="545"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Samples</source>
         <translation>Образцы</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="546"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
         <source>Mean - other</source>
         <translation>Среднее - другое</translation>
     </message>
@@ -27050,19 +27130,29 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="49"/>
-        <source>%1 of %2 shown (16 at most)</source>
-        <translation>Показано %1 из %2 (максимум 16)</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
+        <source>Datasets</source>
+        <translation>Наборы Данных</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="74"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
+        <translation>Отметьте набор данных для его отображения (до 16 одновременно). Нажмите на имя отображаемого набора данных, чтобы поместить его шкалу на ось значений.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
         <source>Ungrouped</source>
         <translation>Без Группировки</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
         <source>Own axis</source>
         <translation>Собственная ось</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <source>%1 of %2 shown</source>
+        <translation>Показано %1 из %2</translation>
     </message>
 </context>
 <context>
@@ -27265,6 +27355,9 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Этот файл не является базой данных Serial Studio Historian.</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="212"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="280"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="397"/>
@@ -27274,17 +27367,14 @@ Add absolute addresses above to poll the controller.</source>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="561"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="855"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="938"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <source>Database not open</source>
         <translation>База данных не открыта</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="105"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="145"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="204"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <source>This session is being recorded</source>
         <translation>Эта сессия записывается</translation>
     </message>
@@ -27300,9 +27390,9 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Недопустимая метка</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="709"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="808"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <source>Cancelled</source>
         <translation>Отменено</translation>
     </message>
@@ -27678,63 +27768,63 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Sessions::Player</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="319"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
         <source>Open Session File</source>
         <translation>Открыть Файл Сеанса</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="323"/>
         <source>Session files (*.db)</source>
         <translation>Файлы сеансов (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="410"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="412"/>
         <source>Device Connection Active</source>
         <translation>Активно Подключение к Устройству</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="411"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="413"/>
         <source>To use this feature, you must disconnect from the device. Do you want to proceed?</source>
         <translation>Для использования этой функции необходимо отключиться от устройства. Продолжить?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="453"/>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="480"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="455"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="482"/>
         <source>Cannot open session file</source>
         <translation>Не удалось открыть файл сеанса</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="454"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="456"/>
         <source>Unknown error</source>
         <translation>Неизвестная ошибка</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="473"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="475"/>
         <source>No project data</source>
         <translation>Нет данных проекта</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="474"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="476"/>
         <source>This session does not contain an embedded project file — the dashboard falls back to a quick-plot layout.</source>
         <translation>Эта сессия не содержит встроенного файла проекта — панель использует быстрый макет графиков.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="481"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="483"/>
         <source>Check file permissions and try again.</source>
         <translation>Проверьте права доступа и повторите попытку.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="643"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="647"/>
         <source>Sessions</source>
         <translation>Сеансы</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="645"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="649"/>
         <source>Recording uses an older copy of the project</source>
         <translation>Запись использует старую копию проекта</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="646"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="650"/>
         <source>This dashboard comes from the recording, and the project file has changed since it was recorded. Close the recording to return to the current project.</source>
         <translation>Эта панель инструментов поступает из записи, и файл проекта изменился с момента её записи. Закройте запись, чтобы вернуться к текущему проекту.</translation>
     </message>

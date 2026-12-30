@@ -4939,52 +4939,82 @@ Povolte pouze v důvěryhodných sítích. Nedůvěryhodní klienti mohou číst
         <translation>Relace</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="82"/>
-        <source>Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
-        <translation>Soubory dat jsou spárovány podle identity, poté podle názvu a jednotky. Každá dvojice je vykreslena jednou barvou, druhá relace slabší.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="100"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
         <source>Compare</source>
         <translation>Porovnat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
         <source>This session file holds no other completed session.</source>
         <translation>Tento soubor relace neobsahuje žádnou další dokončenou relaci.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="124"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <source>Alignment</source>
+        <translation>Zarovnání</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <source>Choose a session and click Compare to line the two up.</source>
+        <translation>Vyberte relaci a klikněte na Porovnat, aby se obě zarovnaly.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <source>Starts</source>
+        <translation>Začátky</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <source>Both sessions begin at zero.</source>
+        <translation>Obě relace začínají na nule.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
         <source>Marks</source>
         <translation>Značky</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="146"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
         <source>Align Marks</source>
         <translation>Zarovnat Značky</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
         <source>Offset (s)</source>
         <translation>Offset (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="164"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
         <source>Apply</source>
         <translation>Použít</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="176"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
         <source>Align Starts</source>
         <translation>Zarovnat Začátky</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
+        <translation>Položte další relaci tohoto souboru přes relaci, kterou zkoumáte. Datové sady jsou spárovány podle identity, poté podle názvu a jednotky. Každá dvojice je vykreslena jednou barvou, druhá relace slabší.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <source>Other Session</source>
+        <translation>Ostatní Relace</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <source>Aligning by marks needs at least one mark in each session.</source>
+        <translation>Zarovnání podle značek vyžaduje alespoň jednu značku v každé relaci.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
         <source>Stop Comparing</source>
         <translation>Zastavit Porovnávání</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
         <source>Close</source>
         <translation>Zavřít</translation>
     </message>
@@ -6927,22 +6957,22 @@ Povolte pouze v důvěryhodných sítích. Nedůvěryhodní klienti mohou číst
         <translation>Hodnota</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Pozastavit</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Obnovit</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Čekání na data…</translation>
     </message>
@@ -8321,8 +8351,8 @@ Přidat %4 dataset(ů) s výchozími hodnotami šablony?</translation>
         <translation>Skrýt na Dashboardu</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Automaticky</translation>
     </message>
@@ -9590,8 +9620,8 @@ Povolte jej pouze pro skripty, kterým důvěřujete a které jste nejdříve ot
         <translation>Kolik nejnovějších vzorků je zprůměrováno.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Časová konstanta (s)</translation>
     </message>
@@ -10652,57 +10682,72 @@ Povolte jej pouze pro skripty, kterým důvěřujete a které jste nejdříve ot
         <translation>Porovnání nebylo možné dokončit.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <source>Result</source>
+        <translation>Výsledek</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>Compared against: %1</source>
         <translation>Porovnáno s: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
         <source>current project</source>
         <translation>aktuální projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="157"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <source>Differences (%1)</source>
+        <translation>Rozdíly (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <source>Differences</source>
+        <translation>Rozdíly</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
         <source>No differences to show.</source>
         <translation>Žádné rozdíly k zobrazení.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="198"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
         <source>Only exists in the current project.</source>
         <translation>Existuje pouze v aktuálním projektu.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
         <source>Only exists in the recorded project.</source>
         <translation>Existuje pouze v zaznamenaném projektu.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%1 z %2 hodnot změněno, %3 chybí, %4 navíc.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
         <source>Time</source>
         <translation>Čas</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="228"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
         <source>Recorded project</source>
         <translation>Zaznamenaný projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="235"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
         <source>Current project</source>
         <translation>Aktuální projekt</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="272"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
         <source>...and %1 more changed values.</source>
         <translation>...a dalších %1 změněných hodnot.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Zavřít</translation>
     </message>
@@ -19851,32 +19896,52 @@ Děkujeme vám za podporu Serial Studio!</translation>
         <translation>Přidáno %1 značek.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="117"/>
-        <source>Adds one mark at each time the dataset changes to the value below. Leave the value empty to mark every change.</source>
-        <translation>Přidá jednu značku pokaždé, když se datová sada změní na hodnotu níže. Ponechte hodnotu prázdnou, chcete-li označit každou změnu.</translation>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
+        <translation>Najděte okamžiky, kdy se datová sada změnila, a přidejte značku na každé místo. Značky vytvořené tímto způsobem lze přejmenovat nebo odstranit jako kterékoli jiné.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <source>Mark When</source>
+        <translation>Značka Když</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <source>Changes to</source>
+        <translation>Změny v</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <source>Any value</source>
+        <translation>Jakákoli Hodnota</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <source>Every change of the dataset gets a mark.</source>
+        <translation>Pokaždé, když se změní hodnota datové sady, přidá se značka.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <source>A mark is added each time the dataset becomes this number.</source>
+        <translation>Značka se přidá pokaždé, když se datová sada rovná tomuto číslu.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <source>A mark is added each time the dataset becomes this text.</source>
+        <translation>Značka se přidá pokaždé, když se datová sada rovná tomuto textu.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
         <source>Dataset</source>
         <translation>Datová Sada</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="140"/>
-        <source>Value</source>
-        <translation>Hodnota</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="151"/>
-        <source>Any change</source>
-        <translation>Jakákoli změna</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="180"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Zavřít</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="187"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
         <source>Add Marks</source>
         <translation>Přidat Značky</translation>
     </message>
@@ -20744,8 +20809,8 @@ Chcete otevřít stránku pro stažení?</translation>
         <translation>Nelze zapsat Info.plist: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Zapisovač zástupců Windows není na této platformě dostupný.</translation>
     </message>
@@ -20776,8 +20841,8 @@ Chcete otevřít stránku pro stažení?</translation>
         <translation>Uložení souboru .lnk selhalo (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Zapisovač zástupců macOS není na této platformě dostupný.</translation>
     </message>
@@ -21484,39 +21549,39 @@ Přidejte skupiny výše pro dotazování více typů registrů.</translation>
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Bajtů na hodnotu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Počet bajtů sloučených do každé hodnoty kanálu.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Endianita</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Pořadí bajtů použité při kombinování vícebajtových hodnot.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Znaménkové hodnoty</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Interpretuje každou hodnotu jako znaménkovou ve dvojkovém doplňku.</translation>
     </message>
@@ -21531,9 +21596,9 @@ Přidejte skupiny výše pro dotazování více typů registrů.</translation>
         <translation>Položky značka:index oddělené čárkami, např. 1:0,2:1,3:2. Značky mohou být desítkové nebo hexadecimální s prefixem 0x.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Ověřit kontrolní součet</translation>
     </message>
@@ -21819,8 +21884,8 @@ Přidejte skupiny výše pro dotazování více typů registrů.</translation>
         <translation>Čárkami oddělené názvy parametrů. Pozice každého klíče určuje jeho index kanálu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Pole (v pořadí kanálů)</translation>
     </message>
@@ -23881,8 +23946,8 @@ Načíst jej znovu?</translation>
         <translation>Chcete smazat výstupní widget „%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Tuto akci nelze vrátit zpět. Chcete pokračovat?</translation>
     </message>
@@ -24209,17 +24274,17 @@ Načíst jej znovu?</translation>
         <translation>Nový Profil Pracovního Prostoru</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Název:</translation>
     </message>
@@ -24430,15 +24495,15 @@ Načíst jej znovu?</translation>
         <translation>Změnit Proud Linky</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Pracovní Prostor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Nový Pracovní Prostor</translation>
     </message>
@@ -24554,15 +24619,15 @@ Načíst jej znovu?</translation>
         <translation>Přesunout Tabulku</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Nová Tabulka Proměnných</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Tabulka Proměnných</translation>
     </message>
@@ -25160,8 +25225,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Analyzátor Rámců Zakázán</translation>
     </message>
@@ -25227,8 +25292,8 @@ Serial Studio může přepsat nepodporované operátory jako volání bit.* a zn
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Chybějící Funkce Parse</translation>
     </message>
@@ -25244,8 +25309,8 @@ Ujistěte se, že váš kód obsahuje:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Chyba Běhu Funkce Parse</translation>
     </message>
@@ -26383,12 +26448,17 @@ Parametr oddělovače již není potřeba.</translation>
         <translation>Generování Sestavy</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="71"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="86"/>
         <source>Working…</source>
         <translation>Zpracovává Se…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="92"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="110"/>
         <source>This can take a few seconds for sessions with many parameters. The window closes automatically when the report is ready.</source>
         <translation>Může to trvat několik sekund u relací s mnoha parametry. Okno se automaticky zavře, jakmile bude sestava připravena.</translation>
     </message>
@@ -26952,97 +27022,107 @@ Přidejte absolutní adresy výše pro dotazování řadiče.</translation>
         <translation>Relace %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="216"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <source>Run Started %1</source>
+        <translation>Spuštění Zahájeno %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
+        <source>Run</source>
+        <translation>Spustit</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
         <source>Whole Run</source>
         <translation>Celý Běh</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="225"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
         <source>Cursors</source>
         <translation>Kurzory</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
         <source>Zoom to Cursors</source>
         <translation>Přiblížit na Kurzory</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
         <source>Compare With…</source>
         <translation>Porovnat S…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
         <source>Difference</source>
         <translation>Rozdíl</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="274"/>
-        <source>Started %1</source>
-        <translation>Zahájeno %1</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <source>Scroll to zoom, Shift+scroll to pan</source>
+        <translation>Posunutím zvětšíte, Shift+posun pro posunutí</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="294"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Ostatní relace posunutá o %1 s. Přetažením sem ji přesunout.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
         <source>Time from start (s)</source>
         <translation>Čas od zahájení (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="479"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Vyberte datovou sadu ze seznamu, aby se vykreslila.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="535"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
         <source>Between cursors: %1 s</source>
         <translation>Mezi kurzory: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="536"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
         <source>Click the plot to place a cursor</source>
         <translation>Kliknutím na graf umístit kurzor</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="539"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
         <source>At A</source>
         <translation>V Bodě A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="540"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
         <source>At B</source>
         <translation>V Bodě B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="541"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="544"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
         <source>Mean</source>
         <translation>Průměr</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="545"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Samples</source>
         <translation>Vzorky</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="546"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
         <source>Mean - other</source>
         <translation>Průměr - ostatní</translation>
     </message>
@@ -27050,19 +27130,29 @@ Přidejte absolutní adresy výše pro dotazování řadiče.</translation>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="49"/>
-        <source>%1 of %2 shown (16 at most)</source>
-        <translation>Zobrazeno %1 z %2 (maximálně 16)</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
+        <source>Datasets</source>
+        <translation>Datové Sady</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="74"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
+        <translation>Zaškrtněte datovou sadu, aby se vykreslila, až 16 najednou. Kliknutím na název vykreslené datové sady umístíte její měřítko na osu hodnot.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
         <source>Ungrouped</source>
         <translation>Neseskupené</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
         <source>Own axis</source>
         <translation>Vlastní osa</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <source>%1 of %2 shown</source>
+        <translation>%1 z %2 zobrazeno</translation>
     </message>
 </context>
 <context>
@@ -27265,6 +27355,9 @@ Přidejte absolutní adresy výše pro dotazování řadiče.</translation>
         <translation>Tento soubor není databáze Serial Studio Historian.</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="212"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="280"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="397"/>
@@ -27274,17 +27367,14 @@ Přidejte absolutní adresy výše pro dotazování řadiče.</translation>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="561"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="855"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="938"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <source>Database not open</source>
         <translation>Databáze není otevřena</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="105"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="145"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="204"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <source>This session is being recorded</source>
         <translation>Tato relace se právě zaznamenává</translation>
     </message>
@@ -27300,9 +27390,9 @@ Přidejte absolutní adresy výše pro dotazování řadiče.</translation>
         <translation>Neplatný popisek</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="709"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="808"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <source>Cancelled</source>
         <translation>Zrušeno</translation>
     </message>
@@ -27678,63 +27768,63 @@ Přidejte absolutní adresy výše pro dotazování řadiče.</translation>
 <context>
     <name>Sessions::Player</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="319"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
         <source>Open Session File</source>
         <translation>Otevřít Soubor Relace</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="323"/>
         <source>Session files (*.db)</source>
         <translation>Soubory relací (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="410"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="412"/>
         <source>Device Connection Active</source>
         <translation>Aktivní Připojení k Zařízení</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="411"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="413"/>
         <source>To use this feature, you must disconnect from the device. Do you want to proceed?</source>
         <translation>Pro použití této funkce je nutné odpojit zařízení. Chcete pokračovat?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="453"/>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="480"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="455"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="482"/>
         <source>Cannot open session file</source>
         <translation>Nelze Otevřít Soubor Relace</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="454"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="456"/>
         <source>Unknown error</source>
         <translation>Neznámá chyba</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="473"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="475"/>
         <source>No project data</source>
         <translation>Žádná data projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="474"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="476"/>
         <source>This session does not contain an embedded project file — the dashboard falls back to a quick-plot layout.</source>
         <translation>Tato relace neobsahuje vložený soubor projektu — dashboard se vrací k rychlému rozložení grafů.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="481"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="483"/>
         <source>Check file permissions and try again.</source>
         <translation>Zkontrolujte oprávnění souboru a zkuste to znovu.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="643"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="647"/>
         <source>Sessions</source>
         <translation>Relace</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="645"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="649"/>
         <source>Recording uses an older copy of the project</source>
         <translation>Záznam používá starší kopii projektu</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="646"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="650"/>
         <source>This dashboard comes from the recording, and the project file has changed since it was recorded. Close the recording to return to the current project.</source>
         <translation>Tento řídicí panel pochází ze záznamu a soubor projektu se od jeho nahrání změnil. Zavřete záznam a vraťte se k aktuálnímu projektu.</translation>
     </message>

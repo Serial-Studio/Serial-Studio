@@ -4939,52 +4939,82 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Sesiune</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="82"/>
-        <source>Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
-        <translation>Seturile de date sunt asociate după identitate, apoi după nume și unitate. Fiecare pereche este desenată într-o culoare, cealaltă sesiune mai estompată.</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="100"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="142"/>
         <source>Compare</source>
         <translation>Compară</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="153"/>
         <source>This session file holds no other completed session.</source>
         <translation>Acest fișier de sesiune nu conține alte sesiuni finalizate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="124"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="167"/>
+        <source>Alignment</source>
+        <translation>Aliniere</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="182"/>
+        <source>Choose a session and click Compare to line the two up.</source>
+        <translation>Alege o sesiune și fă clic pe Compară pentru a le alinia.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <source>Starts</source>
+        <translation>Începuturi</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="197"/>
+        <source>Both sessions begin at zero.</source>
+        <translation>Ambele sesiuni încep de la zero.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="206"/>
         <source>Marks</source>
         <translation>Marcaje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="146"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="232"/>
         <source>Align Marks</source>
         <translation>Aliniază Marcaje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="241"/>
         <source>Offset (s)</source>
         <translation>Decalaj (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="164"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="252"/>
         <source>Apply</source>
         <translation>Aplică</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="176"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="200"/>
         <source>Align Starts</source>
         <translation>Aliniază Începuturi</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="102"/>
+        <source>Lay another session of this file over the one you are exploring. Datasets are paired by identity, then by name and unit. Each pair is drawn in one color, the other session fainter.</source>
+        <translation>Suprapune o altă sesiune din acest fișier peste cea pe care o explorezi. Seturile de date sunt asociate după identitate, apoi după nume și unitate. Fiecare pereche este desenată într-o culoare, cealaltă sesiune mai estompată.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="115"/>
+        <source>Other Session</source>
+        <translation>Altă Sesiune</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="260"/>
+        <source>Aligning by marks needs at least one mark in each session.</source>
+        <translation>Alinierea după marcaje necesită cel puțin un marcaj în fiecare sesiune.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="277"/>
         <source>Stop Comparing</source>
         <translation>Oprește Comparația</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/CompareSessionDialog.qml" line="287"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -6927,22 +6957,22 @@ Activați doar în rețele de încredere. Clienții nesiguri pot citi date live 
         <translation>Valoare</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Pause</source>
         <translation>Pauză</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="111"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="118"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="107"/>
         <source>Resume</source>
         <translation>Reia</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <location filename="../../rcc/extensions/widget/datagrid/DataGrid.qml" line="335"/>
+        <location filename="../../qml/Widgets/Dashboard/DataGrid.qml" line="322"/>
         <source>Awaiting data…</source>
         <translation>Se așteaptă date…</translation>
     </message>
@@ -8321,8 +8351,8 @@ Adaugă %4 set(uri) de date folosind valorile implicite ale șablonului?</transl
         <translation>Ascunde în Tablou de Bord</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <location filename="../../../core/Ui/ProjectEditor/Generated/DatasetForm.cpp" line="346"/>
+        <location filename="../../../core/Ui/ProjectEditor/EditorForms/OutputValueRows.cpp" line="309"/>
         <source>Automatic</source>
         <translation>Automat</translation>
     </message>
@@ -9590,8 +9620,8 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Câte dintre cele mai recente eșantioane sunt mediate.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <location filename="../../../core/Pipeline/DataModel/Filters/SmoothingFilters.cpp" line="320"/>
+        <location filename="../../../core/Pipeline/DataModel/Filters/ControlFilters.cpp" line="301"/>
         <source>Time constant (s)</source>
         <translation>Constanta de timp (s)</translation>
     </message>
@@ -10652,57 +10682,72 @@ Activați-l doar pentru scripturi în care aveți încredere și pe care le-ați
         <translation>Comparația nu a putut fi finalizată.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <source>Result</source>
+        <translation>Rezultat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>Compared against: %1</source>
         <translation>Comparat cu: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
         <source>current project</source>
         <translation>proiectul curent</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="157"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <source>Differences (%1)</source>
+        <translation>Diferențe (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <source>Differences</source>
+        <translation>Diferențe</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
         <source>No differences to show.</source>
         <translation>Nicio diferență de afișat.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="198"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
         <source>Only exists in the current project.</source>
         <translation>Există doar în proiectul curent.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="201"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
         <source>Only exists in the recorded project.</source>
         <translation>Există doar în proiectul înregistrat.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%1 din %2 valori modificate, %3 lipsă, %4 suplimentare.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
         <source>Time</source>
         <translation>Timp</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="228"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
         <source>Recorded project</source>
         <translation>Proiect înregistrat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="235"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
         <source>Current project</source>
         <translation>Proiect curent</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="272"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
         <source>...and %1 more changed values.</source>
         <translation>...și încă %1 valori modificate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
@@ -19851,32 +19896,52 @@ Multumim din nou pentru sprijinul acordat Serial Studio!</translation>
         <translation>%1 marcaje adăugate.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="117"/>
-        <source>Adds one mark at each time the dataset changes to the value below. Leave the value empty to mark every change.</source>
-        <translation>Adaugă un marcaj de fiecare dată când setul de date se schimbă la valoarea de mai jos. Lăsați valoarea goală pentru a marca orice schimbare.</translation>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
+        <translation>Găsește momentele în care un set de date s-a schimbat și adaugă un marcaj la fiecare. Marcajele făcute în acest fel pot fi redenumite sau șterse ca oricare altul.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <source>Mark When</source>
+        <translation>Marcaj Când</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <source>Changes to</source>
+        <translation>Modificări la</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <source>Any value</source>
+        <translation>Orice valoare</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <source>Every change of the dataset gets a mark.</source>
+        <translation>Fiecare modificare a setului de date primește un marcaj.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <source>A mark is added each time the dataset becomes this number.</source>
+        <translation>Un marcaj se adaugă de fiecare dată când setul de date devine acest număr.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <source>A mark is added each time the dataset becomes this text.</source>
+        <translation>Un marcaj se adaugă de fiecare dată când setul de date devine acest text.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
         <source>Dataset</source>
         <translation>Set de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="140"/>
-        <source>Value</source>
-        <translation>Valoare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="151"/>
-        <source>Any change</source>
-        <translation>Orice schimbare</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="180"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Închide</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="187"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
         <source>Add Marks</source>
         <translation>Adaugă Marcaje</translation>
     </message>
@@ -20744,8 +20809,8 @@ Doriți să deschideți pagina de descărcare?</translation>
         <translation>Nu s-a putut scrie Info.plist: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_macOS.cpp" line="271"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="140"/>
         <source>Windows shortcut writer is not available on this platform.</source>
         <translation>Scrierea de comenzi rapide Windows nu este disponibilă pe această platformă.</translation>
     </message>
@@ -20776,8 +20841,8 @@ Doriți să deschideți pagina de descărcare?</translation>
         <translation>Salvarea fișierului .lnk a eșuat (HRESULT 0x%1).</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <location filename="../../../core/Ui/Misc/ShortcutGenerator_Windows.cpp" line="185"/>
+        <location filename="../../../core/Ui/Misc/ShortcutGenerator_Linux.cpp" line="154"/>
         <source>macOS shortcut writer is not available on this platform.</source>
         <translation>Scrierea de comenzi rapide macOS nu este disponibilă pe această platformă.</translation>
     </message>
@@ -21484,39 +21549,39 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
 <context>
     <name>NativeTemplates</name>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="116"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="127"/>
         <source>Bytes per value</source>
         <translation>Octeți per valoare</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="117"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="128"/>
         <source>Number of bytes combined into each channel value.</source>
         <translation>Numărul de octeți combinați în fiecare valoare de canal.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="136"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryPackedStruct.cpp" line="312"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="125"/>
         <source>Endianness</source>
         <translation>Endianness</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="126"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="137"/>
         <source>Byte order used when combining multi-byte values.</source>
         <translation>Ordinea octeților utilizată la combinarea valorilor multi-octet.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="134"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="145"/>
         <source>Signed values</source>
         <translation>Valori semnate</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryRaw.cpp" line="135"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryHex.cpp" line="146"/>
         <source>Interprets each value as two's-complement signed.</source>
         <translation>Interpretează fiecare valoare ca semnat în complement față de doi.</translation>
     </message>
@@ -21531,9 +21596,9 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Intrări tag:index separate prin virgulă, ex. 1:0,2:1,3:2. Tag-urile pot fi zecimale sau hexazecimale cu prefix 0x.</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinarySirf.cpp" line="216"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/BinaryUbx.cpp" line="226"/>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextNmea0183.cpp" line="219"/>
         <source>Validate checksum</source>
         <translation>Validează checksum</translation>
     </message>
@@ -21819,8 +21884,8 @@ Adaugă grupuri mai sus pentru a interoga mai multe tipuri de registre.</transla
         <translation>Nume parametri separați prin virgulă. Poziția fiecărei chei stabilește indexul canalului său.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextLineValues.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/NativeTemplates/TextJsonData.cpp" line="150"/>
         <source>Fields (in channel order)</source>
         <translation>Câmpuri (în ordinea canalelor)</translation>
     </message>
@@ -23881,8 +23946,8 @@ Reload it?</source>
         <translation>Doriți să ștergeți widget-ul de ieșire "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Această acțiune nu poate fi anulată. Doriți să continuați?</translation>
     </message>
@@ -24209,17 +24274,17 @@ Reload it?</source>
         <translation>Profil Spațiu de Lucru Nou</translation>
     </message>
     <message>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
         <source>Name:</source>
         <translation>Nume:</translation>
     </message>
@@ -24430,15 +24495,15 @@ Reload it?</source>
         <translation>Schimbă Linia de Flux</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>Workspace</source>
         <translation>Spațiu de Lucru</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
         <source>New Workspace</source>
         <translation>Spațiu de Lucru Nou</translation>
     </message>
@@ -24554,15 +24619,15 @@ Reload it?</source>
         <translation>Mută Tabel</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>New Variables Table</source>
         <translation>Tabel de Variabile Nou</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
         <source>Variables Table</source>
         <translation>Tabel de Variabile</translation>
     </message>
@@ -25160,8 +25225,8 @@ This script may use Lua 5.3 bitwise syntax, which this runtime does not support.
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="554"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="267"/>
         <source>Frame Parser Disabled</source>
         <translation>Analizor de Trame Dezactivat</translation>
     </message>
@@ -25227,8 +25292,8 @@ Serial Studio poate rescrie operatorii nesuportați ca apeluri bit.* și reînc�
 %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="752"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="600"/>
         <source>Missing Parse Function</source>
         <translation>Funcție Parse Lipsă</translation>
     </message>
@@ -25244,8 +25309,8 @@ Asigurați-vă că codul include:
 function parse(frame) ... end</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <location filename="../../../core/Pipeline/DataModel/Scripting/LuaScriptEngine.cpp" line="815"/>
+        <location filename="../../../core/Pipeline/DataModel/Scripting/JsScriptEngine.cpp" line="652"/>
         <source>Parse Function Runtime Error</source>
         <translation>Eroare de Execuție A Funcției Parse</translation>
     </message>
@@ -26383,12 +26448,17 @@ Parametrul separator nu mai este necesar.</translation>
         <translation>Generare Raport</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="71"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="86"/>
         <source>Working…</source>
         <translation>Se Lucrează…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="92"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/ReportProgressDialog.qml" line="110"/>
         <source>This can take a few seconds for sessions with many parameters. The window closes automatically when the report is ready.</source>
         <translation>Acest proces poate dura câteva secunde pentru sesiuni cu mulți parametri. Fereastra se închide automat când raportul este gata.</translation>
     </message>
@@ -26952,97 +27022,107 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Sesiunea %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="216"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <source>Run Started %1</source>
+        <translation>Rulare Începută %1</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
+        <source>Run</source>
+        <translation>Rulează</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
         <source>Whole Run</source>
         <translation>Întreaga Rulare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="225"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
         <source>Cursors</source>
         <translation>Cursoare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
         <source>Zoom to Cursors</source>
         <translation>Mărește la Cursoare</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
         <source>Compare With…</source>
         <translation>Compară Cu…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
         <source>Difference</source>
         <translation>Diferență</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="274"/>
-        <source>Started %1</source>
-        <translation>Început %1</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <source>Scroll to zoom, Shift+scroll to pan</source>
+        <translation>Derulați pentru a mări, Shift+derulare pentru a panorama</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="294"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Altă sesiune deplasată cu %1 s. Trage aici pentru a o muta.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="328"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
         <source>Time from start (s)</source>
         <translation>Timp de la început (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="479"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Alege un set de date din listă pentru a-l desena.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="535"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
         <source>Between cursors: %1 s</source>
         <translation>Între cursoare: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="536"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
         <source>Click the plot to place a cursor</source>
         <translation>Clic pe grafic pentru a plasa un cursor</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="539"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
         <source>At A</source>
         <translation>La A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="540"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
         <source>At B</source>
         <translation>La B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="541"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="542"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
         <source>Minimum</source>
         <translation>Minim</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
         <source>Maximum</source>
         <translation>Maxim</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="544"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
         <source>Mean</source>
         <translation>Medie</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="545"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
         <source>Samples</source>
         <translation>Eșantioane</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="546"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
         <source>Mean - other</source>
         <translation>Medie - altă sesiune</translation>
     </message>
@@ -27050,19 +27130,29 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="49"/>
-        <source>%1 of %2 shown (16 at most)</source>
-        <translation>%1 din %2 afișate (maxim 16)</translation>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
+        <source>Datasets</source>
+        <translation>Seturi de Date</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="74"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
+        <translation>Bifați un set de date pentru a-l desena, până la 16 simultan. Faceți clic pe numele unui set de date desenat pentru a plasa scala acestuia pe axa valorilor.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
         <source>Ungrouped</source>
         <translation>Negrupat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
         <source>Own axis</source>
         <translation>Axa proprie</translation>
+    </message>
+    <message>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <source>%1 of %2 shown</source>
+        <translation>%1 din %2 afișate</translation>
     </message>
 </context>
 <context>
@@ -27265,6 +27355,9 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Acest fișier nu este o bază de date Serial Studio Historian.</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="212"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="280"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="397"/>
@@ -27274,17 +27367,14 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="561"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="855"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="938"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="94"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="134"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="201"/>
         <source>Database not open</source>
         <translation>Baza de date nu este deschisă</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="105"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="145"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="204"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="221"/>
         <source>This session is being recorded</source>
         <translation>Această sesiune este în curs de înregistrare</translation>
     </message>
@@ -27300,9 +27390,9 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
         <translation>Etichetă invalidă</translation>
     </message>
     <message>
+        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="709"/>
         <location filename="../../../core/Storage/Sessions/DatabaseWorker.cpp" line="808"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseWorkerMarks.cpp" line="240"/>
         <source>Cancelled</source>
         <translation>Anulat</translation>
     </message>
@@ -27678,63 +27768,63 @@ Adaugă adrese absolute mai sus pentru a interoga controlerul.</translation>
 <context>
     <name>Sessions::Player</name>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="319"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
         <source>Open Session File</source>
         <translation>Deschide Fișier de Sesiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="321"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="323"/>
         <source>Session files (*.db)</source>
         <translation>Fișiere de sesiune (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="410"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="412"/>
         <source>Device Connection Active</source>
         <translation>Conexiune Dispozitiv Activă</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="411"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="413"/>
         <source>To use this feature, you must disconnect from the device. Do you want to proceed?</source>
         <translation>Pentru a utiliza această funcție, trebuie să vă deconectați de la dispozitiv. Doriți să continuați?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="453"/>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="480"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="455"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="482"/>
         <source>Cannot open session file</source>
         <translation>Nu se poate deschide fișierul de sesiune</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="454"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="456"/>
         <source>Unknown error</source>
         <translation>Eroare necunoscută</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="473"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="475"/>
         <source>No project data</source>
         <translation>Nicio dată de proiect</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="474"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="476"/>
         <source>This session does not contain an embedded project file — the dashboard falls back to a quick-plot layout.</source>
         <translation>Această sesiune nu conține un fișier de proiect încorporat — tabloul de bord revine la o dispunere de grafic rapid.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="481"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="483"/>
         <source>Check file permissions and try again.</source>
         <translation>Verifică permisiunile fișierului și încearcă din nou.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="643"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="647"/>
         <source>Sessions</source>
         <translation>Sesiuni</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="645"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="649"/>
         <source>Recording uses an older copy of the project</source>
         <translation>Înregistrarea folosește o copie mai veche a proiectului</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/Player.cpp" line="646"/>
+        <location filename="../../../core/Storage/Sessions/Player.cpp" line="650"/>
         <source>This dashboard comes from the recording, and the project file has changed since it was recorded. Close the recording to return to the current project.</source>
         <translation>Tabloul de bord provine din înregistrare, iar fișierul proiectului s-a modificat de când a fost înregistrat. Închideți înregistrarea pentru a reveni la proiectul curent.</translation>
     </message>
