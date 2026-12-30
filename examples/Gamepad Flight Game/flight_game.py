@@ -1740,7 +1740,7 @@ def draw_menu(img, renderer, game):
     img = Image.blend(img, Image.new("RGB", img.size, (6, 10, 20)), 0.42)
     renderer.label(img, (cx, h * 0.17), "GATE RUNNER", AMBER, size=34, anchor="mm")
     renderer.label(
-        img, (cx, h * 0.28), "a Serial Studio flight game", WHITE, size=12, anchor="mm"
+        img, (cx, h * 0.28), "A Serial Studio Flight Game", WHITE, size=12, anchor="mm"
     )
     if int(game.clock * 2.5) % 2 == 0:
         renderer.label(
@@ -1752,7 +1752,7 @@ def draw_menu(img, renderer, game):
     renderer.label(
         img, (cx, h * 0.76), "Best  %d" % game.best, WHITE, size=12, anchor="mm"
     )
-    keys = "Fire: start      Menu: back here"
+    keys = "Fire: Start      Menu: Back Here"
     renderer.label(img, (cx, h * 0.92), keys, GREEN, size=11, anchor="mm")
     return img
 
@@ -1806,7 +1806,7 @@ def draw_hud(img, renderer, game, roll):
     sub = ""
     if game.state == GAME_OVER:
         banner = "GAME OVER"
-        sub = "Score %d   Best %d   Fire: again   Menu: title" % (game.score, game.best)
+        sub = "Score %d   Best %d   Fire: Again   Menu: Title" % (game.score, game.best)
     elif game.message_clock > 0.0:
         sub = game.message
 
