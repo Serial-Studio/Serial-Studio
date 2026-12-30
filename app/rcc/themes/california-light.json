@@ -36,20 +36,20 @@
 
     "pane_background": "#FCFCFC",
     "pane_section_label": "#1D1D1F",
-    "pane_caption_bg_top": "#E5E5E5",
-    "pane_caption_border": "#CBCBCB",
-    "pane_caption_bg_bottom": "#F6F6F6",
+    "pane_caption_bg_top": "#ECECEC",
+    "pane_caption_border": "#D9D9D9",
+    "pane_caption_bg_bottom": "#ECECEC",
     "pane_caption_foreground": "#1D1D1F",
 
     "setup_border": "#CBCBCB",
-    "toolbar_top": "#FCFCFC",
+    "toolbar_top": "#F4F4F4",
     "titlebar_text": "#1D1D1F",
     "toolbar_text": "#1D1D1F",
-    "toolbar_bottom": "#E5E5E5",
-    "toolbar_border": "#CBCBCB",
-    "toolbar_separator": "#D3D3D3",
+    "toolbar_bottom": "#F4F4F4",
+    "toolbar_border": "#D9D9D9",
+    "toolbar_separator": "#D9D9D9",
     "toolbar_checked_button_opacity": 0.7,
-    "toolbar_checked_button_border": "#C7C7C7",
+    "toolbar_checked_button_border": "#B4B4B4",
     "toolbar_checked_button_background": "#D8D8D8",
 
     "error": "#B91C1C",
@@ -111,16 +111,16 @@
     "window_caption_active_bottom": "#F4F4F4",
     "window_caption_inactive_bottom": "#F4F4F4",
 
-    "taskbar_top": "#FCFCFC",
+    "taskbar_top": "#F4F4F4",
     "taskbar_text": "#1D1D1F",
-    "taskbar_bottom": "#E5E5E5",
-    "taskbar_border": "#D3D3D3",
-    "taskbar_separator": "#D3D3D3",
+    "taskbar_bottom": "#F4F4F4",
+    "taskbar_border": "#D9D9D9",
+    "taskbar_separator": "#D9D9D9",
     "taskbar_highlight": "#0071E3",
     "taskbar_indicator_active": "#1D1D1F",
     "taskbar_indicator_inactive": "#C0C0C0",
-    "taskbar_checked_button_top": "#D3D3D3",
-    "taskbar_checked_button_border": "#C7C7C7",
+    "taskbar_checked_button_top": "#DCDCDC",
+    "taskbar_checked_button_border": "#DCDCDC",
     "taskbar_checked_button_bottom": "#DCDCDC",
 
     "start_menu_text": "#1D1D1F",
@@ -129,7 +129,7 @@
     "start_menu_background": "#FCFCFC",
     "start_menu_gradient_top": "#F2F2F2",
     "start_menu_version_text": "#636366",
-    "start_menu_gradient_bottom": "#E5E5E5",
+    "start_menu_gradient_bottom": "#F2F2F2",
     "start_menu_highlighted_text": "#FFFFFF",
     "start_menu_button_gradient_enabled": false,
 
@@ -142,8 +142,8 @@
     "table_fg_header": "#1D1D1F",
     "table_separator": "#DBDBDB",
     "table_border_header": "#C4C4C4",
-    "table_bg_header_top": "#FFFFFF",
-    "table_bg_header_bottom": "#EDEDED",
+    "table_bg_header_top": "#F4F4F4",
+    "table_bg_header_bottom": "#F4F4F4",
     "table_separator_header": "#C4C4C4",
 
     "polar_indicator": "#E9152D",
@@ -213,8 +213,8 @@
     },
     "strip": {
       "recipe": "gradient",
-      "top": "#FCFCFC",
-      "bottom": "#E5E5E5"
+      "top": "#F4F4F4",
+      "bottom": "#F4F4F4"
     },
     "well": {
       "recipe": "glass",
@@ -249,6 +249,7 @@
   },
   "widgets": {
     "led": "lamp",
-    "output": "hardware"
+    "output": "hardware",
+    "toolbutton": "flat"
   }
 }

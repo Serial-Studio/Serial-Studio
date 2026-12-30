@@ -270,6 +270,8 @@ QtObject {
     function run() {
       if (root.mwPalette)
         root.mwPalette.toggle()
+      else if (root.dashboard)
+        root.dashboard.openWorkspaceSwitcher()
     }
   }
 

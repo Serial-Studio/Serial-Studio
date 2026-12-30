@@ -39,6 +39,36 @@ ToolButton {
   icon.source: root.glyph !== "" ? Cpp_Misc_IconRegistry.monoIconById(root.glyph, 18) : ""
   onClicked: Cpp_UI_Alarms.playEvent("button")
 
+  //
+  // Theme look: "flat" swaps the style's pressed well for the toolbar's checked fill
+  //
+  readonly property bool flatLook: Cpp_ThemeManager.widgetLooks["toolbutton"] === "flat"
+
+  Binding {
+    value: false
+    when: root.flatLook
+    property: "visible"
+    target: root.background
+  }
+
+  Rectangle {
+    z: -1
+    radius: 3
+    border.width: 1
+    anchors.fill: parent
+    visible: root.flatLook
+    opacity: {
+      const full = Cpp_ThemeManager.colors["toolbar_checked_button_opacity"]
+      if (root.checked || root.down)
+        return full
+
+      return _mouseArea.containsMouse && root.enabled ? full * 0.4 : 0
+    }
+    color: Cpp_ThemeManager.colors["toolbar_checked_button_background"]
+    border.color: Cpp_ThemeManager.colors["toolbar_checked_button_border"]
+    Behavior on opacity { NumberAnimation { duration: 120; easing.type: Easing.OutCubic } }
+  }
+
   ToolTip {
     delay: 700
     parent: root

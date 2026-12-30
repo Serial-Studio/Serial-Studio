@@ -70,8 +70,11 @@ static const QStringList& knownParameters()
 
 static const QStringList& knownLooks()
 {
-  static const QStringList kNames = {
-    QStringLiteral("lamp"), QStringLiteral("hardware"), QStringLiteral("plain")};
+  static const QStringList kNames = {QStringLiteral("lamp"),
+                                     QStringLiteral("hardware"),
+                                     QStringLiteral("plain"),
+                                     QStringLiteral("flat"),
+                                     QStringLiteral("frameless")};
   return kNames;
 }
 

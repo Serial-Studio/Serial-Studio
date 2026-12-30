@@ -24,7 +24,12 @@ GENERATOR = REPO / "scripts" / "generate-material-tiles.py"
 
 NEW_SECTIONS = ("fonts", "materials", "surfaces", "styles", "widgets")
 RECIPES = {"flat", "gradient", "brushed-metal", "glass"}
-LOOKS = {"led": {"lamp"}, "output": {"hardware", "plain"}}
+LOOKS = {
+    "led": {"lamp"},
+    "output": {"hardware", "plain"},
+    "toolbutton": {"flat"},
+    "plot": {"frameless"},
+}
 OLDER_THEMES = ("fluent-light", "fluent-dark")
 BUNDLED_THEMES = (
     "millennium",

@@ -839,11 +839,12 @@ Item {
   }
 
   //
-  // Ensure a border is always visible for the plot area
+  // Plot area frame; a theme whose plot area is recessed enough opts out with "frameless"
   //
   Rectangle {
     border.width: 1
     color: "transparent"
+    visible: Cpp_ThemeManager.widgetLooks["plot"] !== "frameless"
     width: _graph.plotArea.width
     height: _graph.plotArea.height
     x: _graph.x + _graph.plotArea.x

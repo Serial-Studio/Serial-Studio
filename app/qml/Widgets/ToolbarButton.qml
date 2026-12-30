@@ -57,6 +57,11 @@ Item {
   property bool checkable: false
 
   //
+  // Theme look: "flat" draws a checked non-toolbar button with the toolbar's fill
+  //
+  readonly property bool flatLook: Cpp_ThemeManager.widgetLooks["toolbutton"] === "flat"
+
+  //
   // Layout properties
   //
   implicitWidth: Math.min(
@@ -89,13 +94,13 @@ Item {
     radius: 3
     border.width: 1
     anchors.fill: parent
-    visible: root.toolbarButton
+    visible: root.toolbarButton || (root.flatLook && root.checkBgVisible)
     opacity: {
       const full = Cpp_ThemeManager.colors["toolbar_checked_button_opacity"]
       if (root.checked || _mouseArea.pressed)
         return full
 
-      return _mouseArea.containsMouse && root.enabled ? full * 0.4 : 0
+      return root.toolbarButton && _mouseArea.containsMouse && root.enabled ? full * 0.4 : 0
     }
     color: Cpp_ThemeManager.colors["toolbar_checked_button_background"]
     border.color: Cpp_ThemeManager.colors["toolbar_checked_button_border"]
@@ -108,8 +113,8 @@ Item {
   ToolButton {
     checked: true
     anchors.fill: parent
-    visible: !root.toolbarButton && root.checkBgVisible
     opacity: (root.checked || _mouseArea.pressed) ? 1 : 0
+    visible: !root.toolbarButton && root.checkBgVisible && !root.flatLook
     Behavior on opacity { NumberAnimation { duration: 120; easing.type: Easing.OutCubic } }
   }
 
