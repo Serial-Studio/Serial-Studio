@@ -80,7 +80,6 @@ KEPT = (
     "icons/buttons/mqtt-on.svg",
     "icons/buttons/mqtt-off.svg",
     "images/buy-qr.svg",
-    "images/dialog-banner.svg",
     "images/materials/brushed-rows.png",
     "images/materials/brushed-rows@2x.png",
     "images/materials/brushed-streaks.png",

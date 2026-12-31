@@ -504,7 +504,7 @@ Yes. The first time you open the official binary, a welcome dialog offers a 14-d
 
 After 14 days:
 
-- The welcome dialog offers **Upgrade Now** and **Activate** at every launch. Enter a license key to keep using Serial Studio Pro.
+- The welcome dialog offers **See Plans** and **Enter License Key** at every launch. Enter a license key to keep using Serial Studio Pro.
 - Without a license, the official binary opens in limited mode and does not connect to a device. The GPL build compiled from source keeps the free features with no time limit.
 
 ### I'm a student or educator. Is there a discount?

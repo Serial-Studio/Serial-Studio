@@ -77,7 +77,7 @@ Two entries in that list carry their own reason to sit where they do:
   [../specs/0042-license-token-hardening/consumers.md](../specs/0042-license-token-hardening/consumers.md).
   Spec 0128 restored the launch wall that spec 0092 removed: in a commercial, non-runtime,
   non-activated launch `main.qml` `continueBoot()` shows `Dialogs/Welcome.qml` instead of the main
-  window (first run: Start Trial / Activate / quit; trial running: days remaining, silenced by
+  window (first run: Start Free Trial / Enter License Key / quit; trial running: days remaining, silenced by
   `App/hideWelcomeDialog` until the last day; expired: every launch). The dialog picks its page
   only after `Trial.busy` settles, so a version bump never flashes "expired" before the
   per-version renewal. Without an entitlement the official build refuses every connect

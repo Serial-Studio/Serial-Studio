@@ -2596,63 +2596,63 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>Стовпець часової мітки не містить одиниць виміру. Як його слід інтерпретувати?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1202"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
         <source>Invalid CSV</source>
         <translation>Недійсний CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1204"/>
         <source>The CSV file does not contain any data or headers.</source>
         <translation>CSV-файл не містить жодних даних або заголовків.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
         <source>Select a date/time column</source>
         <translation>Виберіть стовпець дати/часу</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1228"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1230"/>
         <source>Set interval manually</source>
         <translation>Встановити інтервал вручну</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1218"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
         <source>CSV Date/Time Selection</source>
         <translation>Вибір Дати/часу CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1220"/>
         <source>Choose how to handle the date/time data:</source>
         <translation>Виберіть спосіб обробки даних дати/часу:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1231"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1233"/>
         <source>Set Interval</source>
         <translation>Встановити Інтервал</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1232"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1234"/>
         <source>Please enter the interval between rows in milliseconds:</source>
         <translation>Введіть інтервал між рядками в мілісекундах:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1249"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1252"/>
         <source>Select Date/Time Column</source>
         <translation>Виберіть Колонку Дати/часу</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1250"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1253"/>
         <source>Please select the column that contains the date/time data:</source>
         <translation>Будь ласка, виберіть колонку, що містить дані дати/часу:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>Invalid Selection</source>
         <translation>Недійсний Вибір</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>The selected column is not valid.</source>
         <translation>Вибрана колонка недійсна.</translation>
     </message>
@@ -7652,32 +7652,32 @@ v
         <translation>Оберіть шаблон для завантаження:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="653"/>
         <source>Invalid hexadecimal input.</source>
         <translation>Невірний шістнадцятковий ввід.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="692"/>
         <source>No template selected.</source>
         <translation>Шаблон не вибрано.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="723"/>
         <source>Dataset %1</source>
         <translation>Набір Даних %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="759"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>Видобуто кадрів: %1 | Спожито байтів: %2 | Буферизовано байтів: %3 | Відкинуто: %4</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="830"/>
         <source>Invalid JSON: %1</source>
         <translation>Невірний JSON: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="924"/>
         <source>Parameters</source>
         <translation>Параметри</translation>
     </message>
@@ -8892,7 +8892,7 @@ Add %4 dataset(s) using the template's defaults?</source>
     <name>DataModel::ProjectModel</name>
     <message>
         <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="297"/>
         <source>Lock Project</source>
         <translation>Заблокувати Проєкт</translation>
     </message>
@@ -8902,62 +8902,62 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>Виберіть пароль для блокування проєкту:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
         <source>Confirm the password:</source>
         <translation>Підтвердіть пароль:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="307"/>
         <source>Passwords do not match</source>
         <translation>Паролі не збігаються</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="308"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Введені паролі не збігаються. Проєкт не заблоковано.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="345"/>
         <source>Unlock Project</source>
         <translation>Розблокувати Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="346"/>
         <source>Enter the project password:</source>
         <translation>Введіть пароль проєкту:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="357"/>
         <source>Incorrect password</source>
         <translation>Неправильний пароль</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="358"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>Введений пароль не збігається з паролем, збереженим у файлі проєкту.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="470"/>
         <source>Save Quick Plot as Project</source>
         <translation>Зберегти Швидкий Графік як Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="471"/>
         <source>Quick Plot Project</source>
         <translation>Проект Швидкого Графіка</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="528"/>
         <source>New Project</source>
         <translation>Новий Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
         <source>Edit Control Loop</source>
         <translation>Редагувати Цикл Керування</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8966,112 +8966,112 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Вмикайте його лише для скриптів, яким ви довіряєте та попередньо протестували в режимі Safe mode.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="670"/>
         <source>Change MQTT Publisher</source>
         <translation>Змінити Видавця MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="686"/>
         <source>Change InfluxDB Sink</source>
         <translation>Змінити Приймач Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="702"/>
         <source>Change Alarm Sounds</source>
         <translation>Змінити Звуки Тривог</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
         <source>Change Project Title</source>
         <translation>Змінити Назву Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
         <source>Edit Shared Library</source>
         <translation>Редагувати Спільну Бібліотеку</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
         <source>Edit JavaScript Library</source>
         <translation>Редагувати Бібліотеку Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
         <source>Change Point Count</source>
         <translation>Змінити Кількість Точок</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
         <source>Change Plot Time Range</source>
         <translation>Змінити Діапазон Часу Графіка</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
         <source>Toggle Freeze</source>
         <translation>Перемкнути Заморожування</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Перемкнути Перетворення За Зміною</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Перемкнути Швидке Виконання Lua</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>Увімкнути Керування Джойстиком при Підключенні</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Перемикання Компактного Зберігання Сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Перемикання 32-Бітних Зразків Сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Увімкнути швидке виконання Lua?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
         <source>Fast Lua Execution</source>
         <translation>Швидке Виконання Lua</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
         <source>Change Frame Start Sequence</source>
         <translation>Змінити Послідовність Початку Кадру</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
         <source>Change Frame End Sequence</source>
         <translation>Змінити Послідовність Кінця Кадру</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
         <source>Change Checksum</source>
         <translation>Змінити Контрольну Суму</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
         <source>Change Frame Detection</source>
         <translation>Змінити Виявлення Кадрів</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
         <source>Change Decoder</source>
         <translation>Змінити Декодер</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Перемкнути Hex Роздільники</translation>
     </message>
@@ -9128,17 +9128,17 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Набори даних — це значення, які відображаються на панелі приладів. Виберіть групу в дереві та використайте кнопку «Набір даних» на панелі інструментів, щоб додати його.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="472"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Файли Проєктів Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
         <source>Untitled Project</source>
         <translation>Проєкт Без Назви</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
         <source>Device A</source>
         <translation>Пристрій A</translation>
     </message>
@@ -9148,12 +9148,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>Перейменувати Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="994"/>
         <source>Cannot add to the current project</source>
         <translation>Неможливо додати до поточного проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="997"/>
         <source>Import</source>
         <translation>Імпортувати</translation>
     </message>
@@ -10264,27 +10264,27 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="352"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="353"/>
         <source>Cannot open deployment package</source>
         <translation>Не вдається відкрити пакет розгортання</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="364"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="365"/>
         <source>This deployment package is larger than 64 MiB.</source>
         <translation>Цей пакет розгортання більший за 64 МіБ.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="367"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="368"/>
         <source>This file is not a Serial Studio deployment package.</source>
         <translation>Цей файл не є пакетом розгортання Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="370"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="371"/>
         <source>This deployment package needs Serial Studio %1 or later.</source>
         <translation>Цей пакет розгортання потребує Serial Studio %1 або новішої версії.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="378"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="379"/>
         <source>This deployment package is damaged or was changed after it was exported.</source>
         <translation>Цей пакет розгортання пошкоджений або був змінений після експорту.</translation>
     </message>
@@ -10456,37 +10456,37 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
         <source>Support Serial Studio</source>
         <translation>Підтримати Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="93"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
         <source>Support the development of %1!</source>
         <translation>Підтримайте розробку %1!</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="104"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
         <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
         <translation>Serial Studio — вільне програмне забезпечення з відкритим кодом, підтримуване волонтерами. Розгляньте можливість пожертвування або придбання ліцензії Pro для підтримки його розвитку.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="117"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
         <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
         <translation>Ви також можете підтримати цей проєкт, поширюючи його, повідомляючи про помилки та пропонуючи нові функції!</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="131"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="142"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
         <source>Donate</source>
         <translation>Підтримати Проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="157"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
         <source>Get Serial Studio Pro</source>
         <translation>Отримати Serial Studio Pro</translation>
     </message>
@@ -10686,107 +10686,107 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DriftReportDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="31"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="30"/>
         <source>Comparison Report</source>
         <translation>Звіт Порівняння</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="50"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="49"/>
         <source>The current project decodes this session exactly like the recorded one.</source>
         <translation>Поточний проєкт декодує цей сеанс точно так само, як і записаний.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="53"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="52"/>
         <source>The current project produces different values from the same recording.</source>
         <translation>Поточний проєкт видає інші значення з того самого запису.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="56"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="55"/>
         <source>The current project finds a different number of readings in the recording.</source>
         <translation>Поточний проєкт знаходить іншу кількість зчитувань у записі.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="59"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="58"/>
         <source>The current project has a different set of datasets than the recording.</source>
         <translation>Поточний проєкт має інший набір наборів даних, ніж запис.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="62"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="61"/>
         <source>This session cannot be compared mechanically.</source>
         <translation>Цей сеанс неможливо порівняти механічно.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="64"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="63"/>
         <source>The comparison could not be completed.</source>
         <translation>Порівняння не вдалося завершити.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="127"/>
         <source>Result</source>
         <translation>Результат</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="152"/>
         <source>Compared against: %1</source>
         <translation>Порівняно з: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>current project</source>
         <translation>поточний проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="181"/>
         <source>Differences (%1)</source>
         <translation>Відмінності (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
         <source>Differences</source>
         <translation>Відмінності</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="192"/>
         <source>No differences to show.</source>
         <translation>Немає відмінностей для відображення.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="226"/>
         <source>Only exists in the current project.</source>
         <translation>Існує лише в поточному проєкті.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="229"/>
         <source>Only exists in the recorded project.</source>
         <translation>Існує лише в записаному проєкті.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="231"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%1 з %2 значень змінено, %3 відсутніх, %4 додаткових.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="249"/>
         <source>Time</source>
         <translation>Час</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="253"/>
         <source>Recorded project</source>
         <translation>Записаний проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="257"/>
         <source>Current project</source>
         <translation>Поточний проєкт</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="288"/>
         <source>...and %1 more changed values.</source>
         <translation>...і ще %1 змінених значень.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
@@ -12664,52 +12664,52 @@ Add controller tags above to poll them.</source>
 <context>
     <name>ExtensionConsent</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="39"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="38"/>
         <source>Allow Widget Extension?</source>
         <translation>Дозволити Розширення Віджета?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
         <source>Identifier</source>
         <translation>Ідентифікатор</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
         <source>Author</source>
         <translation>Автор</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
         <source>Version</source>
         <translation>Версія</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
         <source>License</source>
         <translation>Ліцензія</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="170"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
         <source>Installed in</source>
         <translation>Встановлено в</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Цей віджет виконується всередині Serial Studio з тими самими привілеями, що й сам додаток. Він може читати та змінювати файли на цьому комп'ютері, використовувати мережу та робити все, що може Serial Studio. Serial Studio не обмежує його дії та не може скасувати те, що він робить.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="226"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>Дозволяйте лише якщо ви довіряєте його автору. Ваша відповідь запам'ятовується для цієї версії пакета; наступне оновлення запитає знову.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
         <source>Don't Allow</source>
         <translation>Не Дозволяти</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="252"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
         <source>Allow</source>
         <translation>Дозволити</translation>
     </message>
@@ -13327,27 +13327,27 @@ Add controller tags above to poll them.</source>
         <translation>Значення</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>Витягування не створило повний фрейм. Перевірте початкові/кінцеві роздільники та режим виявлення.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>Введіть зразкові дані вище та натисніть Обчислити для попереднього перегляду розібраного виводу</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="644"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
         <source>Clear</source>
         <translation>Очистити</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="655"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
         <source>Evaluate</source>
         <translation>Обчислити</translation>
     </message>
@@ -19973,67 +19973,67 @@ Thank you again for supporting Serial Studio!</source>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="22"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
         <source>Marks from Data</source>
         <translation>Позначки з Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="78"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
         <source>This session cannot be marked right now.</source>
         <translation>Цю сесію неможливо позначити прямо зараз.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="98"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
         <source>%1 marks added.</source>
         <translation>Додано %1 міток.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>Знайдіть моменти, коли набір даних змінився, і додайте позначку в кожному з них. Позначки, зроблені таким чином, можна перейменувати або видалити як будь-які інші.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
         <source>Mark When</source>
         <translation>Мітка Коли</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
         <source>Changes to</source>
         <translation>Зміни до</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
         <source>Any value</source>
         <translation>Будь-яке значення</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>Кожна зміна набору даних отримує мітку.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>Мітка додається щоразу, коли набір даних набуває цього числа.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>Мітка додається щоразу, коли набір даних набуває цього тексту.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
         <source>Dataset</source>
         <translation>Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
         <source>Add Marks</source>
         <translation>Додати Мітки</translation>
     </message>
@@ -20970,7 +20970,7 @@ Would you like to open the download page?</source>
 <context>
     <name>Misc::ThemeManager</name>
     <message>
-        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="212"/>
+        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="196"/>
         <source>System</source>
         <translation>Системна</translation>
     </message>
@@ -22575,52 +22575,52 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OpcUaTrustDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="44"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="43"/>
         <source>Untrusted OPC UA Server</source>
         <translation>Недовірений Сервер OPC UA</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="86"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>Перевірте відбиток із тим, який надав оператор сервера, перед прийняттям. Прийняття записує рішення для цієї інсталяції; воно не перепідключає, тому натисніть Підключити знову після цього.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="110"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
         <source>Subject:</source>
         <translation>Суб'єкт:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="121"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
         <source>Issuer:</source>
         <translation>Емітент:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="132"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
         <source>Application URI:</source>
         <translation>URI Застосунку:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="143"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
         <source>Fingerprint:</source>
         <translation>Відбиток:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="154"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
         <source>Valid From:</source>
         <translation>Дійсний Від:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
         <source>Valid Until:</source>
         <translation>Дійсний До:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
         <source>Reject</source>
         <translation>Відхилити</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
         <source>Trust This Server</source>
         <translation>Довіряти Цьому Серверу</translation>
     </message>
@@ -22729,62 +22729,62 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
         <source>Import</source>
         <translation>Імпортувати</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
         <source>Template</source>
         <translation>Шаблон</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="111"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
         <source>Format</source>
         <translation>Форматувати</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
         <source>Canvas Widget Code Editor</source>
         <translation>Редактор Коду Віджета Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
         <source>Import canvas code from a .js file</source>
         <translation>Імпортувати код canvas з файлу .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
         <source>Select a built-in canvas template</source>
         <translation>Виберіть вбудований шаблон canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
         <source>Reformat the canvas code</source>
         <translation>Переформатувати код canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="122"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
         <source>Test</source>
         <translation>Тест</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>Відкрити попередній перегляд із симульованими значеннями набору даних</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
         <source>Preview</source>
         <translation>Попередній Перегляд</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
@@ -22792,43 +22792,43 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="30"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
         <source>Canvas Live Preview</source>
         <translation>Попередній Перегляд Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="34"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="39"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
         <source>Preview</source>
         <translation>Попередній Перегляд</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
         <source>Simulated datasets</source>
         <translation>Симульовані набори даних</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
         <source>Runtime OK</source>
         <translation>Виконання OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
         <source>Awaiting first frame...</source>
         <translation>Очікування першого кадру...</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
         <source>Console</source>
         <translation>Консоль</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="238"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
         <source>Clear console</source>
         <translation>Очистити консоль</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
@@ -23095,23 +23095,23 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlotFormatter</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="409"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="434"/>
         <source>Drag to move, right-click to clear</source>
         <translation>Перетягніть для переміщення, клацніть правою кнопкою для очищення</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="410"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="435"/>
         <source>ΔX: %1  ΔY: %2</source>
         <translation>ΔX: %1  ΔY: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="412"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="419"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="437"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="444"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="441"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX: %2</translation>
     </message>
@@ -23194,22 +23194,22 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlotWidget</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="802"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="808"/>
         <source>Time</source>
         <translation>Час</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="803"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="809"/>
         <source>%1 from zero</source>
         <translation>%1 від нуля</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="829"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="835"/>
         <source>Click to place cursor</source>
         <translation>Клацніть для розміщення курсора</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="831"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="837"/>
         <source>Click to place second cursor — Drag to move</source>
         <translation>Клацніть для розміщення другого курсора — Перетягніть для переміщення</translation>
     </message>
@@ -23413,64 +23413,64 @@ Add groups above to poll multiple register types.</source>
         <translation>Вибрати Процес, Що Виконується</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="132"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>Виберіть процес, що виконується, щоб отримати пропозицію шляху іменованого каналу.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="138"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Filter Processes</source>
         <translation>Фільтрувати Процеси</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
         <source>Type to filter by name…</source>
         <translation>Введіть для фільтрації за назвою…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="160"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
         <source>Refresh</source>
         <translation>Оновити</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
         <source>Running Processes</source>
         <translation>Процеси, Що Виконуються</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
         <source>Process</source>
         <translation>Процес</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="213"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
         <source>No processes match the filter.</source>
         <translation>Жоден процес не відповідає фільтру.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>Запущені процеси не знайдено.
 Натисніть «Оновити», щоб оновити список.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
         <source>%1 process(es)</source>
         <translation>%1 процес(ів)</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
         <source>Select</source>
         <translation>Вибрати</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
@@ -23758,9 +23758,9 @@ Click Refresh to update the list.</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="509"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="536"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
         <source>This action cannot be undone.</source>
         <translation>Цю дію не можна скасувати.</translation>
     </message>
@@ -23780,130 +23780,130 @@ Click Refresh to update the list.</source>
         <translation>Перемкнути Виділене</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="488"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
         <source>Legacy frame parser function updated</source>
         <translation>Застарілу функцію парсера кадрів оновлено</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="490"/>
         <source>Your project used a legacy frame parser function with a 'separator' argument. It has been automatically migrated to the new format.</source>
         <translation>Ваш проєкт використовував застарілу функцію парсера фреймів з аргументом 'separator'. Її автоматично перенесено до нового формату.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="562"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="563"/>
         <source>Select Project File</source>
         <translation>Вибрати Файл Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="558"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="559"/>
         <source>Project Files (*.json *.ssproj)</source>
         <translation>Файли Проєктів (*.json *.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="556"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="557"/>
         <source>Project Files (*.json *.ssproj *.ssdeploy)</source>
         <translation>Файли Проєктів (*.json *.ssproj *.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="602"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
         <source>Could not open the deployment package</source>
         <translation>Не вдалося відкрити пакет розгортання</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="604"/>
         <source>Serial Studio could not start a new window for "%1".</source>
         <translation>Serial Studio не змогла запустити нове вікно для "%1".</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="647"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="648"/>
         <source>JSON validation error</source>
         <translation>Помилка валідації JSON</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="754"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
         <source>LED panels are now groups</source>
         <translation>LED-Панелі тепер є групами</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="756"/>
         <source>Each group that showed LEDs gained an LED Panel group next to it. Save the project to keep the new layout.</source>
         <translation>Кожна група, яка показувала СВІТЛОДІОДИ, отримала групу LED-Панелі поруч. Збережіть проект, щоб зберегти новий макет.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="772"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="773"/>
         <source>Project upgraded from an earlier file format</source>
         <translation>Проєкт оновлено з попереднього формату файлу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="774"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="775"/>
         <source>This project was saved by an older version of Serial Studio (file format %1, now %2). New settings use their defaults. Save the project to keep the update.</source>
         <translation>Цей проєкт збережено старішою версією Serial Studio (формат файлу %1, зараз %2). Нові параметри використовують значення за замовчуванням. Збережіть проєкт, щоб зберегти оновлення.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="911"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1110"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>Проєкт Без Назви</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
         <source>Save Imported Project</source>
         <translation>Зберегти Імпортований Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="920"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Файли Проєктів Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="954"/>
         <source>File open error</source>
         <translation>Помилка відкриття файлу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1014"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>Спочатку відкрийте проєкт з принаймні однією групою або виберіть Створити Проєкт.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1023"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>Додавання джерела до відкритого проєкту робить його багатоджерельним проєктом, що не підтримується цією збіркою.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1044"/>
         <source>The import produced no groups.</source>
         <translation>Імпорт не створив жодної групи.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1057"/>
         <source>Add Import to Project</source>
         <translation>Додати Імпорт до Проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1198"/>
         <source>Device A</source>
         <translation>Пристрій A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>Багатоджерельні проєкти потребують ліцензії Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1242"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>Цей проєкт містить кілька пристроїв. Завантажено лише перший пристрій. Для використання багатоджерельних проєктів потрібна ліцензія Serial Studio Pro.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>Workspace IDs remapped on load</source>
         <translation>Ідентифікатори робочих просторів переназначено під час завантаження</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1362"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1 власних ідентифікаторів робочих просторів перекрили новий зарезервований автоматичний діапазон і були переміщені в користувацький діапазон. Збережіть проєкт, щоб зробити переназначення постійним.</translation>
     </message>
@@ -24039,7 +24039,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Цю дію неможливо скасувати. Продовжити?</translation>
     </message>
@@ -24070,194 +24070,194 @@ Reload it?</source>
         <translation>Назва для відображення (порожнє відновлює оригінальну):</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="632"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="657"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="658"/>
         <source>Time</source>
         <translation>Час</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="634"/>
         <source>Samples</source>
         <translation>Зразки</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="160"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
         <source>Edit Group</source>
         <translation>Редагувати Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
         <source>Remove Transform</source>
         <translation>Видалити Перетворення</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="223"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
         <source>Edit Dataset</source>
         <translation>Редагувати Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="266"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
         <source>Edit Action</source>
         <translation>Редагувати Дію</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
         <source>Seed Dataset Aliases</source>
         <translation>Заповнити Псевдоніми Набору Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="324"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
         <source>Toggle Group</source>
         <translation>Перемкнути Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
         <source>Toggle Dataset</source>
         <translation>Перемкнути Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="376"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>Видалити групу "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="383"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
         <source>Delete Group</source>
         <translation>Видалити Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="410"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>Видалити дію "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="418"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
         <source>Delete Action</source>
         <translation>Видалити Дію</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="437"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>Видалити набір даних "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
         <source>Delete Dataset</source>
         <translation>Видалити Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="508"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
         <source>Duplicate Group</source>
         <translation>Дублювати Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="546"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1325"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
         <source>Duplicate Action</source>
         <translation>Дублювати Дію</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="575"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1268"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
         <source>Duplicate Dataset</source>
         <translation>Дублювати Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="628"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="874"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
         <source>Add Group</source>
         <translation>Додати Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="653"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
         <source>Group</source>
         <translation>Група</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
         <source>Add Dataset</source>
         <translation>Додати Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
         <source>New Dataset</source>
         <translation>Новий Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="677"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
         <source>New Plot</source>
         <translation>Новий Графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="681"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
         <source>New FFT Plot</source>
         <translation>Новий FFT Графік</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="685"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
         <source>New Bar</source>
         <translation>Новий Стовпчик</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="689"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
         <source>New Gauge</source>
         <translation>Новий Датчик</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="693"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
         <source>New Compass</source>
         <translation>Новий Компас</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
         <source>New Meter</source>
         <translation>Новий Лічильник</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="703"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
         <source>New Waterfall</source>
         <translation>Новий Водоспад</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="729"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
         <source>Edit Canvas Datasets</source>
         <translation>Редагувати Набори Даних Полотна</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="750"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
         <source>Channel %1</source>
         <translation>Канал %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="773"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
         <source>Change Dataset Option</source>
         <translation>Змінити Параметр Набору Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="823"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
         <source>Add Action</source>
         <translation>Додати Дію</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="827"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
         <source>New Action</source>
         <translation>Нова Дія</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="907"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
         <source>Change Group Widget</source>
         <translation>Змінити Віджет Групи</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="956"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Ви впевнені, що хочете змінити віджет рівня групи?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="957"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Наявні набори даних для цієї групи буде видалено</translation>
     </message>
@@ -24309,23 +24309,23 @@ Reload it?</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1033"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="691"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>Перемістити Групу</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1090"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
         <source>Move Dataset</source>
         <translation>Перемістити Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1132"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
         <source>Move Action</source>
         <translation>Перемістити Дію</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
         <source>Rename Group</source>
         <translation>Перейменувати Групу</translation>
     </message>
@@ -24342,13 +24342,13 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="225"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="394"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <source>Rename Workspace Profile</source>
         <translation>Перейменувати Профіль Робочої Області</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="242"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="419"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="421"/>
         <source>Delete Workspace Profile</source>
         <translation>Видалити Профіль Робочої Області</translation>
     </message>
@@ -24367,51 +24367,51 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="396"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="98"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>Назва:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="417"/>
         <source>Delete workspace profile "%1"?</source>
         <translation>Видалити профіль робочої області "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="416"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="418"/>
         <source>The workspaces and folders it lists are kept; only the selection is removed.</source>
         <translation>Робочі області та теки, які він містить, зберігаються; видаляється лише вибір.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="509"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="511"/>
         <source>All workspaces</source>
         <translation>Всі робочі області</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="515"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="517"/>
         <source>Workspace Profile</source>
         <translation>Профіль Робочої Області</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="516"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="518"/>
         <source>Show the workspaces of:</source>
         <translation>Показати робочі області:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1374"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
         <source>Rename Dataset</source>
         <translation>Перейменувати Набір Даних</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
         <source>Rename Action</source>
         <translation>Перейменувати Дію</translation>
     </message>
@@ -24422,13 +24422,13 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="153"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="517"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="521"/>
         <source>Delete Table</source>
         <translation>Видалити Таблицю</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="168"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="420"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <source>Rename Table</source>
         <translation>Перейменувати Таблицю</translation>
     </message>
@@ -24444,7 +24444,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="538"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="542"/>
         <source>Delete Variable</source>
         <translation>Видалити Змінну</translation>
     </message>
@@ -24454,45 +24454,45 @@ Reload it?</source>
         <translation>Редагувати Змінну</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="448"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="450"/>
         <source>New Variable</source>
         <translation>Нова Змінна</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="471"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="474"/>
         <source>Rename Variable</source>
         <translation>Перейменувати Змінну</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="510"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
         <source>This removes %1 variable(s) along with the table. This action cannot be undone.</source>
         <translation>Це видалить %1 змінн(их) разом із таблицею. Цю дію не можна скасувати.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="535"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="845"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
         <source>Delete "%1"?</source>
         <translation>Видалити "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="566"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="570"/>
         <source>Export Table</source>
         <translation>Експортувати Таблицю</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="568"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="616"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="572"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="620"/>
         <source>CSV files (*.csv)</source>
         <translation>Файли CSV (*.CSV)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="614"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="618"/>
         <source>Import Table</source>
         <translation>Імпортувати Таблицю</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="625"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="629"/>
         <source>Import Table CSV</source>
         <translation>Імпортувати CSV Таблиці</translation>
     </message>
@@ -24538,8 +24538,8 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="336"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
         <source>Edit Device</source>
         <translation>Редагувати Пристрій</translation>
     </message>
@@ -24551,175 +24551,175 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="385"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
         <source>Change Bus Type</source>
         <translation>Змінити Тип Шини</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="481"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="619"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
         <source>Edit Frame Parser</source>
         <translation>Редагувати Парсер Кадрів</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="433"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="495"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
         <source>Change Parser Language</source>
         <translation>Змінити Мову Парсера</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="522"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="574"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
         <source>Change Parser Template</source>
         <translation>Змінити Шаблон Парсера</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="461"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="546"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
         <source>Change Parser Parameters</source>
         <translation>Змінити Параметри Парсера</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
         <source>Change Stream Lane</source>
         <translation>Змінити Смугу Потоку</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>Робоча Область</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>Нова Робоча Область</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="824"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
         <source>Rename Workspace</source>
         <translation>Перейменувати Робочу Область</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
         <source>Delete Workspace</source>
         <translation>Видалити Робочу Область</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
         <source>Overview</source>
         <translation>Огляд</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
         <source>All Data</source>
         <translation>Усі Дані</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1193"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
         <source>Discard workspace customisations?</source>
         <translation>Відкинути налаштування робочого простору?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1194"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>Вимкнення режиму налаштування відкине ваші зміни та перебудує список робочих просторів із груп проєкту.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
         <source>Customize Workspaces</source>
         <translation>Налаштувати Робочі Простори</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="342"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="631"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="830"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="636"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="835"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>Folder</source>
         <translation>Папка</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>New Folder</source>
         <translation>Нова Тека</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="572"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="644"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="770"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="843"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="998"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="577"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="649"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="775"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1003"/>
         <source>Rename Folder</source>
         <translation>Перейменувати Теку</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="589"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="787"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1015"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="594"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="792"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1020"/>
         <source>Delete folder "%1"?</source>
         <translation>Видалити теку "%1"?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="595"/>
         <source>The folder is deleted, and its workspaces and sub-folders move up one level.</source>
         <translation>Теку буде видалено, а її робочі простори та підтеки переміщуються на один рівень вище.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="788"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="793"/>
         <source>The folder is deleted, and its groups and sub-folders move up one level.</source>
         <translation>Папка видалена, її групи та підпапки переміщені на один рівень вище.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1016"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1021"/>
         <source>The folder is deleted, and its Variables tables and sub-folders move up one level. Scripts that read those tables by path need the new path.</source>
         <translation>Папка видалена, її таблиці змінних та підпапки переміщені на один рівень вище. Скрипти, які читають ці таблиці за шляхом, потребують нового шляху.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="593"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="664"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="790"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="864"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1019"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="598"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="669"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="795"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="869"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1024"/>
         <source>Delete Folder</source>
         <translation>Видалити Теку</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="622"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="819"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="627"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="824"/>
         <source>Add Folder</source>
         <translation>Додати Теку</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="712"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="738"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="919"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="945"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="717"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="743"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="924"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="950"/>
         <source>Move Folder</source>
         <translation>Перемістити Теку</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="891"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="896"/>
         <source>Move Table</source>
         <translation>Перемістити Таблицю</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>New Variables Table</source>
         <translation>Таблиця Змінних</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>Variables Table</source>
         <translation>Таблиця Змінних</translation>
     </message>
@@ -25558,12 +25558,12 @@ function parse(%1) { ... }
         <translation>Попередження</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1157"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
         <source>Project file not found</source>
         <translation>Файл проєкту не знайдено</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1159"/>
         <source>The project file referenced by this shortcut could not be found:
 
 %1</source>
@@ -25572,37 +25572,37 @@ function parse(%1) { ... }
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1161"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1162"/>
         <source>Would you like to delete this shortcut?</source>
         <translation>Видалити цей ярлик?</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1165"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1166"/>
         <source>Delete Shortcut</source>
         <translation>Видалити Ярлик</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1167"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1168"/>
         <source>Quit</source>
         <translation>Вийти</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="517"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="513"/>
         <source>Time (s)</source>
         <translation>Час (с)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="601"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="597"/>
         <source>%1  %2 dB</source>
         <translation>%1  %2 дБ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="712"/>
         <source>Freq: %1</source>
         <translation>Частота: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="720"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
         <source>Time: −%1</source>
         <translation>Час: −%1</translation>
     </message>
@@ -26178,87 +26178,87 @@ function parse(%1) { ... }
 <context>
     <name>RemoteAttach</name>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="39"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="38"/>
         <source>Attach to Remote Dashboard</source>
         <translation>Підключитися до Віддаленої Панелі Приладів</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="69"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="68"/>
         <source>Disconnect the local device or close the open recording first.</source>
         <translation>Спочатку відключіть локальний пристрій або закрийте відкритий запис.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="82"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="81"/>
         <source>Not attached.</source>
         <translation>Не підключено.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="85"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="84"/>
         <source>Attached to %1 - no response, the link may be down.</source>
         <translation>Підключено до %1 — немає відповіді, з'єднання може бути розірване.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="89"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="88"/>
         <source>Attached to %1 - connected, the remote is not producing data.</source>
         <translation>Підключено до %1 — з'єднання встановлено, віддалений пристрій не передає дані.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="92"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="91"/>
         <source>Attached to %1 - live, %2 datasets at %3 Hz.</source>
         <translation>Підключено до %1 — активно, %2 наборів даних на %3 Гц.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="135"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>Спостереження за панеллю приладів іншого екземпляра Serial Studio через мережу. Перегляд лише для читання: жодна дія тут не досягає віддаленого пристрою.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="149"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
         <source>Recent</source>
         <translation>Нещодавні</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="172"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
         <source>Host</source>
         <translation>Хост</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="182"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
         <source>Host name or IP address</source>
         <translation>Ім'я хоста або IP-адреса</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="186"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
         <source>Port</source>
         <translation>Порт</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="202"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Token</source>
         <translation>Токен</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="213"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
         <source>Required only for connections from another machine</source>
         <translation>Потрібно лише для підключень з іншого комп'ютера</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="265"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>З'єднання не зашифроване. Токен авторизує підключення, але не захищає дані, що передаються, тому використовуйте це лише в довіреній мережі або через тунель.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="283"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="292"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
         <source>Detach</source>
         <translation>Від'єднати</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="302"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
         <source>Attach</source>
         <translation>Приєднати</translation>
     </message>
@@ -26266,288 +26266,288 @@ function parse(%1) { ... }
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate PDF Report</source>
         <translation>Створити PDF-Звіт</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate Report</source>
         <translation>Створити Звіт</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
         <source>Solid</source>
         <translation>Суцільна</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
         <source>Dashed</source>
         <translation>Штрихова</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Dotted</source>
         <translation>Пунктирна</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 мм)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8,5 × 11 дюймів)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8,5 × 14 дюймів)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7,25 × 10,5 дюймів)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 дюймів)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 дюймів)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="134"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
         <source>%1 — Session Report</source>
         <translation>%1 — Звіт Сесії</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="136"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="325"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
         <source>Session Report</source>
         <translation>Звіт Сесії</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="233"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
         <source>Branding</source>
         <translation>Брендинг</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="239"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
         <source>Page</source>
         <translation>Сторінка</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
         <source>Sections</source>
         <translation>Розділи</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
         <source>Datasets</source>
         <translation>Набори Даних</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="293"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
         <source>Identity</source>
         <translation>Ідентифікація</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="307"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
         <source>Company</source>
         <translation>Компанія</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="314"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
         <source>e.g. Acme Test Systems</source>
         <translation>напр. Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="318"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
         <source>Document title</source>
         <translation>Назва Документа</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="329"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
         <source>Author</source>
         <translation>Автор</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="336"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
         <source>Prepared by (optional)</source>
         <translation>Підготував (необов'язково)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="345"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
         <source>Logo</source>
         <translation>Логотип</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="358"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="369"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG або SVG (необов'язково)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="371"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>Browse…</source>
         <translation>Огляд…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="374"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
         <source>Clear</source>
         <translation>Очистити</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="409"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
         <source>Paper</source>
         <translation>Папір</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="421"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
         <source>Page size</source>
         <translation>Розмір сторінки</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="553"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>Анотувати мінімальні, максимальні та середні значення на графіках</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="584"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
         <source>Include datasets</source>
         <translation>Включити набори даних</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="598"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
         <source>Expand All</source>
         <translation>Розгорнути Все</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="607"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
         <source>Collapse All</source>
         <translation>Згорнути Все</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="619"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
         <source>Search datasets</source>
         <translation>Пошук наборів даних</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
         <source>Loading datasets...</source>
         <translation>Завантаження наборів даних...</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
         <source>No datasets match your search.</source>
         <translation>Жоден набір даних не відповідає вашому пошуку.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="768"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
         <source>Select at least one dataset to include.</source>
         <translation>Виберіть принаймні один набір даних для включення.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export HTML</source>
         <translation>Експортувати HTML</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="533"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>Титульна сторінка (логотип, назва документа, підзаголовок тесту)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="538"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>Інформація про тест (проєкт, часові мітки, класифікація та примітки)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>Зведення вимірювань (мін., макс., середнє, стандартне відхилення для кожного параметра)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="548"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>Тренди параметрів (часовий графік для кожного числового параметра)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="437"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
         <source>Plot appearance</source>
         <translation>Вигляд графіка</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="451"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
         <source>Line width</source>
         <translation>Товщина лінії</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="483"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
         <source>Line style</source>
         <translation>Стиль лінії</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="518"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
         <source>Include</source>
         <translation>Включити</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export PDF</source>
         <translation>Експортувати PDF</translation>
     </message>
@@ -26611,68 +26611,68 @@ function parse(%1) { ... }
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Connection Lost</source>
         <translation>Втрачено Підключення</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="43"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
         <source>Device Unavailable</source>
         <translation>Пристрій Недоступний</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="96"/>
         <source>The connection to your device was lost.</source>
         <translation>Підключення до пристрою втрачено.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="98"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
         <source>Serial Studio couldn't reach your device.</source>
         <translation>Serial Studio не вдалося зв'язатися з пристроєм.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="107"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>Перевірте кабель, живлення та чи не захопив пристрій інший додаток. Можна спробувати перепідключитися, перейти на інший пристрій або вийти.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="110"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>Переконайтеся, що він підключений, увімкнений і не використовується іншою програмою. Можна спробувати ще раз, вибрати інший пристрій або вийти.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="122"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="191"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
         <source>Quit</source>
         <translation>Вийти</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="132"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
         <source>Pick Different Device</source>
         <translation>Обрати Інший Пристрій</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="168"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
         <source>Connection: %1</source>
         <translation>Підключення: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Try Again</source>
         <translation>Спробувати Знову</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Reconnect</source>
         <translation>Перепідключитися</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="159"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>Оберіть правильний пристрій, потім натисніть Підключитися.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
         <source>Connect</source>
         <translation>Підключитися</translation>
     </message>
@@ -27119,122 +27119,117 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="30"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
         <source>Session Explorer</source>
         <translation>Провідник Сесій</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="32"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
         <source>Session %1 and Session %2</source>
         <translation>Сесія %1 та Сесія %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="33"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session %1</source>
         <translation>Сесія %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
         <source>Run Started %1</source>
         <translation>Запуск Розпочато %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
-        <source>Run</source>
-        <translation>Запустити</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
         <source>Whole Run</source>
         <translation>Весь Запуск</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
         <source>Cursors</source>
         <translation>Курсори</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
         <source>Zoom to Cursors</source>
         <translation>Масштаб до Курсорів</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Compare With…</source>
         <translation>Порівняти З…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
         <source>Difference</source>
         <translation>Різниця</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>Прокрутіть для масштабування, Shift+прокрутка для панорамування</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Інша сесія зміщена на %1 с. Перетягніть сюди, щоб перемістити її.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
         <source>Time from start (s)</source>
         <translation>Час від Початку (с)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Виберіть набір даних зі списку, щоб його відобразити</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
         <source>Between cursors: %1 s</source>
         <translation>Між курсорами: %1 с</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
         <source>Click the plot to place a cursor</source>
         <translation>Клацніть на графік, щоб розмістити курсор</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>At A</source>
         <translation>У Точці A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
         <source>At B</source>
         <translation>У Точці B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
         <source>Minimum</source>
         <translation>Мінімум</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
         <source>Maximum</source>
         <translation>Максимум</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
         <source>Mean</source>
         <translation>Середнє</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
         <source>Samples</source>
         <translation>Зразки</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Mean - other</source>
         <translation>Середнє - інше</translation>
     </message>
@@ -27242,27 +27237,22 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
-        <source>Datasets</source>
-        <translation>Набори Даних</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
         <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
         <translation>Позначте набір даних для його відображення, до 16 одночасно. Клацніть на назву відображеного набору даних, щоб помістити його шкалу на вісь значень.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
         <source>Ungrouped</source>
         <translation>Без Групування</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
         <source>Own axis</source>
         <translation>Власна вісь</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
         <source>%1 of %2 shown</source>
         <translation>Показано %1 з %2</translation>
     </message>
@@ -27338,33 +27328,33 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Файли сесій (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1319"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1322"/>
         <source>Cannot open session file</source>
         <translation>Не вдається відкрити файл сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="905"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
         <source>Delete session from %1?</source>
         <translation>Видалити сесію з %1?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="911"/>
         <source>Delete Session</source>
         <translation>Видалити Сесію</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1179"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1182"/>
         <source>No project data</source>
         <translation>Немає даних проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="906"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="909"/>
         <source>All readings and raw data for this session are permanently removed.</source>
         <translation>Усі показники та необроблені дані цієї сесії буде остаточно видалено.</translation>
     </message>
     <message>
         <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="728"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="737"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
         <source>Lock Session File</source>
         <translation>Заблокувати Файл Сесії</translation>
     </message>
@@ -27374,82 +27364,82 @@ Add absolute addresses above to poll the controller.</source>
         <translation>Виберіть пароль для блокування файлу сесії:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="739"/>
         <source>Confirm the password:</source>
         <translation>Підтвердіть пароль:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="746"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="748"/>
         <source>Passwords do not match</source>
         <translation>Паролі не збігаються</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="747"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="749"/>
         <source>The two passwords you entered do not match. The session file was not locked.</source>
         <translation>Введені паролі не збігаються. Файл сесії не заблоковано.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="783"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="785"/>
         <source>Unlock Session File</source>
         <translation>Розблокувати Файл Сесії</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="784"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="786"/>
         <source>Enter the session file password:</source>
         <translation>Введіть пароль файла сесії:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="794"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="797"/>
         <source>Incorrect password</source>
         <translation>Неправильний пароль</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="795"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="798"/>
         <source>The password you entered does not match the one stored in the session file.</source>
         <translation>Введений пароль не збігається з паролем, збереженим у файлі сесії.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="895"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="898"/>
         <source>Session file locked</source>
         <translation>Файл сесії заблоковано</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="896"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="899"/>
         <source>Unlock the session file before deleting recorded sessions.</source>
         <translation>Розблокуйте файл сесії перед видаленням записаних сесій.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1180"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1183"/>
         <source>This session file does not contain an embedded project.</source>
         <translation>Цей файл сесії не містить вбудованого проєкту.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1189"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1192"/>
         <source>Invalid project data</source>
         <translation>Недійсні дані проєкту</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1190"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1193"/>
         <source>The embedded project JSON is malformed and cannot be restored.</source>
         <translation>Вбудований JSON проєкту пошкоджений і не може бути відновлений.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Restore Project</source>
         <translation>Відновити Проєкт</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Serial Studio projects (*.ssproj *.json)</source>
         <translation>Проєкти Serial Studio (*.ssproj *.json)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Cannot write file</source>
         <translation>Не вдається записати файл</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Check file permissions and try again.</source>
         <translation>Перевірте дозволи файлу та спробуйте ще раз.</translation>
     </message>
@@ -30407,7 +30397,7 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
         <source>Transmit Function Editor</source>
         <translation>Редактор Функції Передачі</translation>
     </message>
@@ -31742,114 +31732,195 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="190"/>
-        <source>Welcome to %1!</source>
-        <translation>Ласкаво просимо до %1!</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Demo data</source>
+        <translation>Демо дані</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="201"/>
-        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
-        <translation>Serial Studio — потужний інструмент візуалізації в реальному часі, розроблений для інженерів, студентів та творців.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Not connected</source>
+        <translation>Не підключено</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="212"/>
-        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
-        <translation>Ви можете розпочати повнофункціональний 14-денний пробний період, активувати його за допомогою ключа ліцензії або завантажити та скомпілювати вихідний код GPLv3 самостійно.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
+        <source>Motor Speed (rpm)</source>
+        <translation>Швидкість двигуна (об/хв)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="222"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="409"/>
-        <source>Buying Pro supports the author directly and helps fund future development.</source>
-        <translation>Придбання Pro безпосередньо підтримує автора та допомагає фінансувати подальший розвиток.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <source>Setpoint</source>
+        <translation>Задана Точка</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="230"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="417"/>
-        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
-        <translation>Самостійна компіляція версії GPLv3 допомагає розвивати спільноту та заохочує технічні внески.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <source>Measured</source>
+        <translation>Виміряне</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="252"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="462"/>
-        <source>Please wait…</source>
-        <translation>Будь ласка, зачекайте…</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
+        <source>rpm</source>
+        <translation>об/хв</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="288"/>
-        <source>%1 days remaining in your trial.</source>
-        <translation>%1 днів залишилося у вашому пробному періоді.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <source>Speed</source>
+        <translation>Швидкість</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="298"/>
-        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
-        <translation>Ви наразі використовуєте повнофункціональний пробний період %1 Pro. Він дійсний протягом 14 днів особистого, некомерційного використання.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <source>A</source>
+        <translation>А</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="309"/>
-        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
-        <translation>Перейдіть на платний план, щоб продовжити використання Serial Studio Pro.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <source>Phase Current</source>
+        <translation>Струм Фази</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="317"/>
-        <source>Or, compile the GPLv3 source code to use it for free.</source>
-        <translation>Або скомпілюйте вихідний код GPLv3, щоб використовувати його безплатно.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <source>Checking your trial…</source>
+        <translation>Перевірка вашого пробного періоду…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="325"/>
-        <source>To see available subscription plans, click "Upgrade Now" below.</source>
-        <translation>Щоб переглянути доступні плани підписки, натисніть «Оновити зараз» нижче.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <source>Your trial has ended</source>
+        <translation>Ваш пробний період закінчився</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="348"/>
-        <source>Don't nag me about the trial.
-I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
-        <translation>Не нагадуйте мені про пробний період.
-Я розумію, що коли він закінчиться, мені потрібно буде придбати ліцензію або зібрати версію GPLv3.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <source>Welcome to %1</source>
+        <translation>Ласкаво просимо до %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="379"/>
-        <source>Your %1 trial has expired.</source>
-        <translation>Ваш пробний період %1 закінчився.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <source>Last day of your trial</source>
+        <translation>Останній день пробного періоду</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="389"/>
-        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
-        <translation>Ваш пробний період закінчився. Щоб продовжити використання %1 з усіма функціями Pro, будь ласка, перейдіть на платний план.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <source>%1 days left in your trial</source>
+        <translation>%1 днів залишилось у пробному періоді</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="400"/>
-        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
-        <translation>Якщо ви надаєте перевагу, ви також можете скомпілювати версію з відкритим кодом під ліцензією GPLv3.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <source>One moment while %1 confirms this version's trial.</source>
+        <translation>Зачекайте, поки %1 перевіряє пробний період цієї версії.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="428"/>
-        <source>Thank you for trying %1!</source>
-        <translation>Дякуємо за те, що ви спробували %1!</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <source>%1 still opens, but it no longer connects to a device.</source>
+        <translation>%1 все ще запускається, але більше не підключається до пристрою.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="507"/>
-        <source>Upgrade Now</source>
-        <translation>Оновити Зараз</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
+        <translation>Усі функції залишаються розблокованими до закінчення пробного періоду. Ліцензія зберігає це.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="517"/>
-        <source>Activate</source>
-        <translation>Активувати</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <source>See what your device is sending, live. Try every feature free for %1 days.</source>
+        <translation>Дивіться, що надсилає ваш пристрій, у реальному часі. Спробуйте всі функції безплатно протягом %1 днів.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <source>Everything is unlocked</source>
+        <translation>Все розблоковано</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <source>Every driver, widget and export, with nothing held back.</source>
+        <translation>Усі драйвери, віджети та експорт без обмежень.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <source>No account, no card</source>
+        <translation>Без облікового запису, без карти</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <source>The trial starts on this computer with one click.</source>
+        <translation>Пробна версія починається на цьому комп'ютері з одним клацанням.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <source>Open source at the core</source>
+        <translation>Відкритий код в основі</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <source>The GPLv3 edition is always free to build from source.</source>
+        <translation>Видання GPLv3 завжди можна безплатно зібрати з вихідного коду.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <source>Day %1 of %2</source>
+        <translation>День %1 з %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <source>Personal, non-commercial use</source>
+        <translation>Особисте, некомерційне використання</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <source>When the trial ends</source>
+        <translation>Коли пробна версія закінчується</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <source>Play back recorded files</source>
+        <translation>Відтворити записані файли</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <source>Open and edit projects</source>
+        <translation>Відкрити та редагувати проекти</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <source>Connect to a device</source>
+        <translation>Підключитися до пристрою</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <source>Needs a license, or the GPLv3 edition built from source.</source>
+        <translation>Потребує ліцензії або видання GPLv3, зібраного з вихідного коду.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="844"/>
+        <source>Skip this window at startup</source>
+        <translation>Пропустити це вікно при запуску</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Starting your trial…</source>
+        <translation>Розпочинаємо пробний період…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Start Free Trial</source>
+        <translation>Розпочати Безплатний Пробний Період</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="879"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="903"/>
+        <source>See Plans</source>
+        <translation>Переглянути Плани</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="895"/>
+        <source>Enter License Key</source>
+        <translation>Введіть Ліцензійний Ключ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="917"/>
         <source>Open in Limited Mode</source>
         <translation>Відкрити в Обмеженому Режимі</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="858"/>
         <source>Continue</source>
         <translation>Продовжити</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
-        <source>Start Trial</source>
-        <translation>Розпочати Пробний Період</translation>
     </message>
 </context>
 <context>
@@ -32204,42 +32275,42 @@ I understand that when it ends, I'll need to buy a license or build the GPLv3 ve
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
         <source>Edit Workspace</source>
         <translation>Редагувати Робочу Область</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
         <source>New Workspace</source>
         <translation>Нова Робоча Область</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="178"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
         <source>Name:</source>
         <translation>Назва:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="187"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
         <source>My Workspace</source>
         <translation>Моя Робоча Область</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="202"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
         <source>Select widgets to include:</source>
         <translation>Виберіть віджети для включення:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="210"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
         <source>Filter widgets…</source>
         <translation>Фільтрувати віджети…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="320"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>

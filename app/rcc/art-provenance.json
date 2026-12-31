@@ -10270,11 +10270,6 @@
    "source": "tabler",
    "license": "MIT"
   },
-  "images/dialog-banner.svg": {
-   "sha256": "1a414fe3a74216821b280fbc39e3b64335e1871b1501e4b67478aea7ea207672",
-   "source": "first-party",
-   "license": "GPL-3.0-or-later OR LicenseRef-SerialStudio-Commercial"
-  },
   "images/materials/brushed-rows.png": {
    "sha256": "e796259e005f6176a15b8a3dad457ad0d4f3f9f5dead5574b48e04b537ee2b80",
    "source": "first-party",

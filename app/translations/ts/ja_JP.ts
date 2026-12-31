@@ -2596,63 +2596,63 @@ Only enable this on trusted networks. Untrusted clients may read live data or se
         <translation>タイムスタンプ列に単位が宣言されていません。どのように解釈しますか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1202"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
         <source>Invalid CSV</source>
         <translation>無効なCSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1204"/>
         <source>The CSV file does not contain any data or headers.</source>
         <translation>CSVファイルにデータまたはヘッダーが含まれていません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
         <source>Select a date/time column</source>
         <translation>日時列を選択</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1228"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1230"/>
         <source>Set interval manually</source>
         <translation>間隔を手動で設定</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1218"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
         <source>CSV Date/Time Selection</source>
         <translation>CSV日時選択</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1220"/>
         <source>Choose how to handle the date/time data:</source>
         <translation>日時データの処理方法を選択:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1231"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1233"/>
         <source>Set Interval</source>
         <translation>間隔を設定</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1232"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1234"/>
         <source>Please enter the interval between rows in milliseconds:</source>
         <translation>行間の間隔をミリ秒単位で入力してください:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1249"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1252"/>
         <source>Select Date/Time Column</source>
         <translation>日付/時刻列を選択</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1250"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1253"/>
         <source>Please select the column that contains the date/time data:</source>
         <translation>日付/時刻データを含む列を選択してください:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>Invalid Selection</source>
         <translation>無効な選択</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>The selected column is not valid.</source>
         <translation>選択された列は無効です。</translation>
     </message>
@@ -7652,32 +7652,32 @@ v
         <translation>読み込むテンプレートを選択:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="653"/>
         <source>Invalid hexadecimal input.</source>
         <translation>16進数入力が無効です。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="692"/>
         <source>No template selected.</source>
         <translation>テンプレートが選択されていません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="723"/>
         <source>Dataset %1</source>
         <translation>データセット %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="759"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>%1 フレーム抽出 | %2 バイト消費 | %3 バイトバッファ | %4 ドロップ</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="830"/>
         <source>Invalid JSON: %1</source>
         <translation>無効なJSON: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="924"/>
         <source>Parameters</source>
         <translation>パラメータ</translation>
     </message>
@@ -8892,7 +8892,7 @@ Add %4 dataset(s) using the template's defaults?</source>
     <name>DataModel::ProjectModel</name>
     <message>
         <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="297"/>
         <source>Lock Project</source>
         <translation>プロジェクトをロック</translation>
     </message>
@@ -8902,62 +8902,62 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>プロジェクトをロックするパスワードを選択:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
         <source>Confirm the password:</source>
         <translation>パスワードを確認:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="307"/>
         <source>Passwords do not match</source>
         <translation>パスワードが一致しません</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="308"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>入力された2つのパスワードが一致しません。プロジェクトはロックされませんでした。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="345"/>
         <source>Unlock Project</source>
         <translation>プロジェクトをアンロック</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="346"/>
         <source>Enter the project password:</source>
         <translation>プロジェクトのパスワードを入力:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="357"/>
         <source>Incorrect password</source>
         <translation>パスワードが正しくありません</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="358"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>入力されたパスワードがプロジェクトファイルに保存されているものと一致しません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="470"/>
         <source>Save Quick Plot as Project</source>
         <translation>クイックプロットをプロジェクトとして保存</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="471"/>
         <source>Quick Plot Project</source>
         <translation>クイックプロットプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="528"/>
         <source>New Project</source>
         <translation>新規プロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
         <source>Edit Control Loop</source>
         <translation>制御ループを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8966,112 +8966,112 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 </translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="670"/>
         <source>Change MQTT Publisher</source>
         <translation>MQTT パブリッシャーを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="686"/>
         <source>Change InfluxDB Sink</source>
         <translation>InfluxDB シンクを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="702"/>
         <source>Change Alarm Sounds</source>
         <translation>アラームサウンドを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
         <source>Change Project Title</source>
         <translation>プロジェクトタイトルを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
         <source>Edit Shared Library</source>
         <translation>共有ライブラリを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
         <source>Edit JavaScript Library</source>
         <translation>JavaScriptライブラリを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
         <source>Change Point Count</source>
         <translation>ポイント数を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
         <source>Change Plot Time Range</source>
         <translation>プロット時間範囲を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
         <source>Toggle Freeze</source>
         <translation>フリーズを切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>変更駆動型変換を切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>高速Lua実行の切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>接続時にジョイスティックコントロールをオンにする</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
         <source>Toggle Compact Session Storage</source>
         <translation>コンパクトセッションストレージを切り替える</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>32ビットセッションサンプルを切り替える</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>高速Lua実行を有効にしますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
         <source>Fast Lua Execution</source>
         <translation>高速Lua実行</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
         <source>Change Frame Start Sequence</source>
         <translation>フレーム開始シーケンスを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
         <source>Change Frame End Sequence</source>
         <translation>フレーム終了シーケンスを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
         <source>Change Checksum</source>
         <translation>チェックサムを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
         <source>Change Frame Detection</source>
         <translation>フレーム検出を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
         <source>Change Decoder</source>
         <translation>デコーダを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
         <source>Toggle Hex Delimiters</source>
         <translation>16進デリミタを切り替え</translation>
     </message>
@@ -9128,17 +9128,17 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>データセットはダッシュボードに表示される値です。ツリーでグループを選択し、ツールバーのデータセットボタンを使用して追加してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="472"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studioプロジェクトファイル (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
         <source>Untitled Project</source>
         <translation>無題のプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
         <source>Device A</source>
         <translation>デバイス A</translation>
     </message>
@@ -9148,12 +9148,12 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
         <translation>グループ名を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="994"/>
         <source>Cannot add to the current project</source>
         <translation>現在のプロジェクトに追加できません</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="997"/>
         <source>Import</source>
         <translation>インポート</translation>
     </message>
@@ -10264,27 +10264,27 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="352"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="353"/>
         <source>Cannot open deployment package</source>
         <translation>デプロイメント パッケージを開けません</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="364"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="365"/>
         <source>This deployment package is larger than 64 MiB.</source>
         <translation>このデプロイメント パッケージは 64 MiB を超えています。</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="367"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="368"/>
         <source>This file is not a Serial Studio deployment package.</source>
         <translation>このファイルは Serial Studio デプロイメント パッケージではありません。</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="370"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="371"/>
         <source>This deployment package needs Serial Studio %1 or later.</source>
         <translation>このデプロイメント パッケージには Serial Studio %1 以降が必要です。</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="378"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="379"/>
         <source>This deployment package is damaged or was changed after it was exported.</source>
         <translation>このデプロイメント パッケージが破損しているか、エクスポート後に変更されました。</translation>
     </message>
@@ -10456,37 +10456,37 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
         <source>Support Serial Studio</source>
         <translation>Serial Studioをサポート</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="93"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
         <source>Support the development of %1!</source>
         <translation>%1の開発をサポート！</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="104"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
         <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
         <translation>Serial Studioはボランティアによってサポートされている無料のオープンソースソフトウェアです。開発をサポートするために寄付またはProライセンスの取得をご検討ください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="117"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
         <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
         <translation>このプロジェクトは共有、バグ報告、新機能の提案によってもサポートできます！</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="131"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="142"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
         <source>Donate</source>
         <translation>寄付</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="157"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
         <source>Get Serial Studio Pro</source>
         <translation>Serial Studio Pro を入手</translation>
     </message>
@@ -10686,107 +10686,107 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 <context>
     <name>DriftReportDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="31"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="30"/>
         <source>Comparison Report</source>
         <translation>比較レポート</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="50"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="49"/>
         <source>The current project decodes this session exactly like the recorded one.</source>
         <translation>現在のプロジェクトは、このセッションを記録時と完全に同じ方法でデコードします。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="53"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="52"/>
         <source>The current project produces different values from the same recording.</source>
         <translation>現在のプロジェクトは、同じ記録から異なる値を生成します。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="56"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="55"/>
         <source>The current project finds a different number of readings in the recording.</source>
         <translation>現在のプロジェクトは、記録内で異なる数の読み取り値を検出します。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="59"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="58"/>
         <source>The current project has a different set of datasets than the recording.</source>
         <translation>現在のプロジェクトは、記録とは異なるデータセットのセットを持っています。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="62"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="61"/>
         <source>This session cannot be compared mechanically.</source>
         <translation>このセッションは機械的に比較できません。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="64"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="63"/>
         <source>The comparison could not be completed.</source>
         <translation>比較を完了できませんでした。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="127"/>
         <source>Result</source>
         <translation>結果</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="152"/>
         <source>Compared against: %1</source>
         <translation>比較対象: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>current project</source>
         <translation>現在のプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="181"/>
         <source>Differences (%1)</source>
         <translation>差異 (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
         <source>Differences</source>
         <translation>差異</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="192"/>
         <source>No differences to show.</source>
         <translation>表示する差異はありません。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="226"/>
         <source>Only exists in the current project.</source>
         <translation>現在のプロジェクトにのみ存在します。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="229"/>
         <source>Only exists in the recorded project.</source>
         <translation>記録されたプロジェクトにのみ存在します。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="231"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%2 個中 %1 個の値が変更、%3 個が欠落、%4 個が追加。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="249"/>
         <source>Time</source>
         <translation>時間</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="253"/>
         <source>Recorded project</source>
         <translation>記録されたプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="257"/>
         <source>Current project</source>
         <translation>現在のプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="288"/>
         <source>...and %1 more changed values.</source>
         <translation>...他 %1 個の変更された値があります。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
@@ -12664,52 +12664,52 @@ Add controller tags above to poll them.</source>
 <context>
     <name>ExtensionConsent</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="39"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="38"/>
         <source>Allow Widget Extension?</source>
         <translation>ウィジェット拡張を許可しますか?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
         <source>Identifier</source>
         <translation>識別子</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
         <source>Author</source>
         <translation>作成者</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
         <source>Version</source>
         <translation>バージョン</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
         <source>License</source>
         <translation>ライセンス</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="170"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
         <source>Installed in</source>
         <translation>インストール先</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>このウィジェットはSerial Studioと同じ権限でアプリケーション内部で実行されます。このコンピュータ上のファイルの読み取りと変更、ネットワークの使用、Serial Studioが実行できるあらゆる操作が可能です。Serial Studioはその動作を制限せず、実行された操作を元に戻すこともできません。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="226"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>作成者を信頼できる場合のみ許可してください。この回答はこのパッケージのこのバージョンに対して記憶されます。後続の更新では再度確認されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
         <source>Don't Allow</source>
         <translation>許可しない</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="252"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
         <source>Allow</source>
         <translation>許可</translation>
     </message>
@@ -13325,27 +13325,27 @@ Add controller tags above to poll them.</source>
         <translation>値</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>抽出が完全なフレームを生成しませんでした。開始/終了デリミタと検出モードを確認してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>上にサンプルデータを入力し、評価を押すと解析出力のプレビューが表示されます</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="644"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
         <source>Clear</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="655"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
         <source>Evaluate</source>
         <translation>評価</translation>
     </message>
@@ -19971,67 +19971,67 @@ Serial Studio をサポートいただきありがとうございました。</t
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="22"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
         <source>Marks from Data</source>
         <translation>データからマークを作成</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="78"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
         <source>This session cannot be marked right now.</source>
         <translation>このセッションは現在マークできません。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="98"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
         <source>%1 marks added.</source>
         <translation>%1 個のマークが追加されました。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>データセットが変更された瞬間を見つけ、各瞬間にマークを追加します。この方法で作成されたマークは、他のマークと同じように名前変更または削除できます。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
         <source>Mark When</source>
         <translation>マークを付ける条件</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
         <source>Changes to</source>
         <translation>変更対象</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
         <source>Any value</source>
         <translation>任意の値</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>データセットが変更されるたびにマークが追加されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>データセットがこの数値になるたびにマークが追加されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>データセットがこのテキストになるたびにマークが追加されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
         <source>Dataset</source>
         <translation>データセット</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
         <source>Add Marks</source>
         <translation>マークを追加</translation>
     </message>
@@ -20968,7 +20968,7 @@ Would you like to open the download page?</source>
 <context>
     <name>Misc::ThemeManager</name>
     <message>
-        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="212"/>
+        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="196"/>
         <source>System</source>
         <translation>システム</translation>
     </message>
@@ -22573,52 +22573,52 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>OpcUaTrustDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="44"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="43"/>
         <source>Untrusted OPC UA Server</source>
         <translation>信頼されていないOPC UAサーバー</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="86"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>受け入れる前に、サーバー管理者から提供されたフィンガープリントと照合してください。受け入れるとこのインストールに対する決定が記録されますが、再接続は行われないため、その後再度接続を押してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="110"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
         <source>Subject:</source>
         <translation>サブジェクト：</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="121"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
         <source>Issuer:</source>
         <translation>発行者：</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="132"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
         <source>Application URI:</source>
         <translation>アプリケーションURI：</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="143"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
         <source>Fingerprint:</source>
         <translation>フィンガープリント：</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="154"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
         <source>Valid From:</source>
         <translation>有効期限（開始）:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
         <source>Valid Until:</source>
         <translation>有効期限（終了）:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
         <source>Reject</source>
         <translation>拒否</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
         <source>Trust This Server</source>
         <translation>このサーバーを信頼</translation>
     </message>
@@ -22727,62 +22727,62 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
         <source>Import</source>
         <translation>インポート</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
         <source>Template</source>
         <translation>テンプレート</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="111"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
         <source>Format</source>
         <translation>フォーマット</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
         <source>Canvas Widget Code Editor</source>
         <translation>キャンバスウィジェットコードエディタ</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
         <source>Import canvas code from a .js file</source>
         <translation>.jsファイルからキャンバスコードをインポート</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
         <source>Select a built-in canvas template</source>
         <translation>組み込みキャンバステンプレートを選択</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
         <source>Reformat the canvas code</source>
         <translation>キャンバスコードを再フォーマット</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="122"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
         <source>Test</source>
         <translation>テスト</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>シミュレートされたデータセット値でライブプレビューを開く</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
         <source>Preview</source>
         <translation>プレビュー</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
@@ -22790,43 +22790,43 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="30"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
         <source>Canvas Live Preview</source>
         <translation>キャンバスライブプレビュー</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="34"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="39"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
         <source>Preview</source>
         <translation>プレビュー</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
         <source>Simulated datasets</source>
         <translation>シミュレートされたデータセット</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
         <source>Runtime OK</source>
         <translation>ランタイムOK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
         <source>Awaiting first frame...</source>
         <translation>最初のフレームを待機中...</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
         <source>Console</source>
         <translation>コンソール</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="238"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
         <source>Clear console</source>
         <translation>コンソールをクリア</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
@@ -23093,23 +23093,23 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlotFormatter</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="409"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="434"/>
         <source>Drag to move, right-click to clear</source>
         <translation>ドラッグで移動、右クリックでクリア</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="410"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="435"/>
         <source>ΔX: %1  ΔY: %2</source>
         <translation>ΔX: %1  ΔY: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="412"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="419"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="437"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="444"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="441"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX: %2</translation>
     </message>
@@ -23192,22 +23192,22 @@ Add groups above to poll multiple register types.</source>
 <context>
     <name>PlotWidget</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="802"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="808"/>
         <source>Time</source>
         <translation>時間</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="803"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="809"/>
         <source>%1 from zero</source>
         <translation>ゼロから%1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="829"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="835"/>
         <source>Click to place cursor</source>
         <translation>クリックしてカーソルを配置</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="831"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="837"/>
         <source>Click to place second cursor — Drag to move</source>
         <translation>クリックして2つ目のカーソルを配置 — ドラッグで移動</translation>
     </message>
@@ -23411,64 +23411,64 @@ Add groups above to poll multiple register types.</source>
         <translation>実行中のプロセスを選択</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="132"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>実行中のプロセスを選択して、名前付きパイプのパス候補を取得します。</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="138"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Filter Processes</source>
         <translation>プロセスをフィルタ</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
         <source>Type to filter by name…</source>
         <translation>名前でフィルタするには入力してください…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="160"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
         <source>Refresh</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
         <source>Running Processes</source>
         <translation>実行中のプロセス</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
         <source>Process</source>
         <translation>プロセス</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="213"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
         <source>No processes match the filter.</source>
         <translation>フィルタに一致するプロセスがありません。</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>実行中のプロセスが見つかりません。
 更新をクリックしてリストを更新してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
         <source>%1 process(es)</source>
         <translation>%1 プロセス</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
         <source>Select</source>
         <translation>選択</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
@@ -23756,9 +23756,9 @@ Click Refresh to update the list.</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="509"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="536"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
         <source>This action cannot be undone.</source>
         <translation>この操作は元に戻せません。</translation>
     </message>
@@ -23778,130 +23778,130 @@ Click Refresh to update the list.</source>
         <translation>選択を切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="488"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
         <source>Legacy frame parser function updated</source>
         <translation>レガシーフレームパーサー関数が更新されました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="490"/>
         <source>Your project used a legacy frame parser function with a 'separator' argument. It has been automatically migrated to the new format.</source>
         <translation>プロジェクトで使用されていた旧形式のフレームパーサー関数（'separator'引数付き）は、新しい形式に自動的に移行されました。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="562"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="563"/>
         <source>Select Project File</source>
         <translation>プロジェクトファイルを選択</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="558"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="559"/>
         <source>Project Files (*.json *.ssproj)</source>
         <translation>プロジェクトファイル (*.json *.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="556"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="557"/>
         <source>Project Files (*.json *.ssproj *.ssdeploy)</source>
         <translation>プロジェクトファイル (*.json *.ssproj *.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="602"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
         <source>Could not open the deployment package</source>
         <translation>デプロイメントパッケージを開けませんでした</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="604"/>
         <source>Serial Studio could not start a new window for "%1".</source>
         <translation>Serial Studio は "%1" の新しいウィンドウを起動できませんでした。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="647"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="648"/>
         <source>JSON validation error</source>
         <translation>JSON検証エラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="754"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
         <source>LED panels are now groups</source>
         <translation>LEDパネルはグループになりました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="756"/>
         <source>Each group that showed LEDs gained an LED Panel group next to it. Save the project to keep the new layout.</source>
         <translation>LEDを表示していた各グループの隣に、LED Panelグループが追加されました。プロジェクトを保存して新しいレイアウトを保持してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="772"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="773"/>
         <source>Project upgraded from an earlier file format</source>
         <translation>プロジェクトが以前のファイル形式からアップグレードされました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="774"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="775"/>
         <source>This project was saved by an older version of Serial Studio (file format %1, now %2). New settings use their defaults. Save the project to keep the update.</source>
         <translation>このプロジェクトは Serial Studio の古いバージョンで保存されました（ファイル形式 %1、現在 %2）。新しい設定はデフォルト値を使用します。プロジェクトを保存して更新を保持してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="911"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1110"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>無題のプロジェクト</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
         <source>Save Imported Project</source>
         <translation>インポートしたプロジェクトを保存</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="920"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studioプロジェクトファイル (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="954"/>
         <source>File open error</source>
         <translation>ファイルを開くエラー</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1014"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>最初に少なくとも1つのグループを含むプロジェクトを開くか、代わりに「プロジェクトを作成」を選択してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1023"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>開いているプロジェクトにソースを追加するとマルチソースプロジェクトになりますが、このビルドではサポートされていません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1044"/>
         <source>The import produced no groups.</source>
         <translation>インポートでグループが生成されませんでした。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1057"/>
         <source>Add Import to Project</source>
         <translation>インポートをプロジェクトに追加</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1198"/>
         <source>Device A</source>
         <translation>デバイス A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>マルチソースプロジェクトにはProライセンスが必要です</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1242"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>このプロジェクトには複数のデバイスが含まれています。最初のデバイスのみが読み込まれました。マルチソースプロジェクトを使用するには、Serial Studio Proライセンスが必要です。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>Workspace IDs remapped on load</source>
         <translation>ワークスペースIDが読み込み時に再割り当てされました</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1362"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1個のカスタムワークスペースIDが新しい予約済み自動範囲と重複したため、ユーザー範囲に移動されました。プロジェクトを保存して再マッピングを確定してください。</translation>
     </message>
@@ -24037,7 +24037,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>この操作は元に戻せません。続行しますか?</translation>
     </message>
@@ -24068,194 +24068,194 @@ Reload it?</source>
         <translation>表示タイトル（空欄で元に戻す）：</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="632"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="657"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="658"/>
         <source>Time</source>
         <translation>時間</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="634"/>
         <source>Samples</source>
         <translation>サンプル</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="160"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
         <source>Edit Group</source>
         <translation>グループを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
         <source>Remove Transform</source>
         <translation>変換を削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="223"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
         <source>Edit Dataset</source>
         <translation>データセットを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="266"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
         <source>Edit Action</source>
         <translation>アクションを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
         <source>Seed Dataset Aliases</source>
         <translation>データセット別名の初期化</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="324"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
         <source>Toggle Group</source>
         <translation>グループ切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
         <source>Toggle Dataset</source>
         <translation>データセット切り替え</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="376"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>グループ"%1"を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="383"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
         <source>Delete Group</source>
         <translation>グループ削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="410"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>アクション"%1"を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="418"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
         <source>Delete Action</source>
         <translation>アクション削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="437"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>データセット"%1"を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
         <source>Delete Dataset</source>
         <translation>データセット削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="508"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
         <source>Duplicate Group</source>
         <translation>グループ複製</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="546"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1325"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
         <source>Duplicate Action</source>
         <translation>アクション複製</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="575"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1268"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
         <source>Duplicate Dataset</source>
         <translation>データセットを複製</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="628"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="874"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
         <source>Add Group</source>
         <translation>グループを追加</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="653"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
         <source>Group</source>
         <translation>グループ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
         <source>Add Dataset</source>
         <translation>データセットを追加</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
         <source>New Dataset</source>
         <translation>新規データセット</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="677"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
         <source>New Plot</source>
         <translation>新規プロット</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="681"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
         <source>New FFT Plot</source>
         <translation>新規FFTプロット</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="685"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
         <source>New Bar</source>
         <translation>新規バー</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="689"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
         <source>New Gauge</source>
         <translation>新規ゲージ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="693"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
         <source>New Compass</source>
         <translation>新規コンパス</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
         <source>New Meter</source>
         <translation>新規メーター</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="703"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
         <source>New Waterfall</source>
         <translation>新規ウォーターフォール</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="729"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
         <source>Edit Canvas Datasets</source>
         <translation>キャンバスデータセットを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="750"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
         <source>Channel %1</source>
         <translation>チャンネル %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="773"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
         <source>Change Dataset Option</source>
         <translation>データセットオプションを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="823"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
         <source>Add Action</source>
         <translation>アクションを追加</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="827"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
         <source>New Action</source>
         <translation>新規アクション</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="907"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
         <source>Change Group Widget</source>
         <translation>グループウィジェットを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="956"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>グループレベルのウィジェットを変更してもよろしいですか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="957"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>このグループの既存のデータセットは削除されます</translation>
     </message>
@@ -24307,23 +24307,23 @@ Reload it?</source>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1033"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="691"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>グループを移動</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1090"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
         <source>Move Dataset</source>
         <translation>データセットを移動</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1132"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
         <source>Move Action</source>
         <translation>アクションを移動</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
         <source>Rename Group</source>
         <translation>グループ名を変更</translation>
     </message>
@@ -24340,13 +24340,13 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="225"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="394"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <source>Rename Workspace Profile</source>
         <translation>ワークスペースプロファイル名を変更</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="242"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="419"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="421"/>
         <source>Delete Workspace Profile</source>
         <translation>ワークスペースプロファイルを削除</translation>
     </message>
@@ -24365,51 +24365,51 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="396"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="98"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>名前:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="417"/>
         <source>Delete workspace profile "%1"?</source>
         <translation>ワークスペースプロファイル「%1」を削除しますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="416"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="418"/>
         <source>The workspaces and folders it lists are kept; only the selection is removed.</source>
         <translation>リストされているワークスペースとフォルダは保持されます。選択のみが削除されます。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="509"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="511"/>
         <source>All workspaces</source>
         <translation>すべてのワークスペース</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="515"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="517"/>
         <source>Workspace Profile</source>
         <translation>ワークスペースプロファイル</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="516"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="518"/>
         <source>Show the workspaces of:</source>
         <translation>表示するワークスペース：</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1374"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
         <source>Rename Dataset</source>
         <translation>データセット名を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
         <source>Rename Action</source>
         <translation>アクション名を変更</translation>
     </message>
@@ -24420,13 +24420,13 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="153"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="517"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="521"/>
         <source>Delete Table</source>
         <translation>テーブルを削除</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="168"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="420"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <source>Rename Table</source>
         <translation>テーブル名を変更</translation>
     </message>
@@ -24442,7 +24442,7 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="538"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="542"/>
         <source>Delete Variable</source>
         <translation>変数を削除</translation>
     </message>
@@ -24452,45 +24452,45 @@ Reload it?</source>
         <translation>変数を編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="448"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="450"/>
         <source>New Variable</source>
         <translation>新しい変数</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="471"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="474"/>
         <source>Rename Variable</source>
         <translation>変数の名前を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="510"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
         <source>This removes %1 variable(s) along with the table. This action cannot be undone.</source>
         <translation>これにより、テーブルと共に %1 個の変数が削除されます。この操作は元に戻せません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="535"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="845"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
         <source>Delete "%1"?</source>
         <translation>"%1" を削除しますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="566"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="570"/>
         <source>Export Table</source>
         <translation>テーブルをエクスポート</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="568"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="616"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="572"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="620"/>
         <source>CSV files (*.csv)</source>
         <translation>CSVファイル (*.CSV)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="614"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="618"/>
         <source>Import Table</source>
         <translation>テーブルをインポート</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="625"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="629"/>
         <source>Import Table CSV</source>
         <translation>テーブルCSVをインポート</translation>
     </message>
@@ -24536,8 +24536,8 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="336"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
         <source>Edit Device</source>
         <translation>デバイスを編集</translation>
     </message>
@@ -24549,175 +24549,175 @@ Reload it?</source>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="385"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
         <source>Change Bus Type</source>
         <translation>バスタイプを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="481"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="619"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
         <source>Edit Frame Parser</source>
         <translation>フレームパーサーを編集</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="433"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="495"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
         <source>Change Parser Language</source>
         <translation>パーサー言語を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="522"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="574"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
         <source>Change Parser Template</source>
         <translation>パーサーテンプレートを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="461"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="546"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
         <source>Change Parser Parameters</source>
         <translation>パーサーパラメータを変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
         <source>Change Stream Lane</source>
         <translation>ストリームレーンを変更</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>ワークスペース</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>新規ワークスペース</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="824"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
         <source>Rename Workspace</source>
         <translation>ワークスペース名を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
         <source>Delete Workspace</source>
         <translation>ワークスペースを削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
         <source>Overview</source>
         <translation>概要</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
         <source>All Data</source>
         <translation>すべてのデータ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1193"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
         <source>Discard workspace customisations?</source>
         <translation>ワークスペースのカスタマイズを破棄しますか?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1194"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>カスタマイズをオフにすると、編集内容が破棄され、プロジェクトのグループからワークスペースリストが再構築されます。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
         <source>Customize Workspaces</source>
         <translation>ワークスペースをカスタマイズ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="342"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="631"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="830"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="636"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="835"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>Folder</source>
         <translation>フォルダ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>New Folder</source>
         <translation>新規フォルダ</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="572"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="644"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="770"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="843"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="998"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="577"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="649"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="775"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1003"/>
         <source>Rename Folder</source>
         <translation>フォルダ名を変更</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="589"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="787"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1015"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="594"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="792"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1020"/>
         <source>Delete folder "%1"?</source>
         <translation>フォルダ "%1" を削除しますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="595"/>
         <source>The folder is deleted, and its workspaces and sub-folders move up one level.</source>
         <translation>フォルダは削除され、その中のワークスペースとサブフォルダは 1 レベル上に移動します。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="788"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="793"/>
         <source>The folder is deleted, and its groups and sub-folders move up one level.</source>
         <translation>フォルダは削除され、その中のグループとサブフォルダは 1 レベル上に移動します。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1016"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1021"/>
         <source>The folder is deleted, and its Variables tables and sub-folders move up one level. Scripts that read those tables by path need the new path.</source>
         <translation>フォルダは削除され、その中の変数テーブルとサブフォルダは 1 レベル上に移動します。パスでこれらのテーブルを読み込むスクリプトは新しいパスが必要です。</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="593"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="664"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="790"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="864"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1019"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="598"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="669"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="795"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="869"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1024"/>
         <source>Delete Folder</source>
         <translation>フォルダを削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="622"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="819"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="627"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="824"/>
         <source>Add Folder</source>
         <translation>フォルダを追加</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="712"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="738"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="919"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="945"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="717"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="743"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="924"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="950"/>
         <source>Move Folder</source>
         <translation>フォルダーを移動</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="891"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="896"/>
         <source>Move Table</source>
         <translation>テーブルを移動</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>New Variables Table</source>
         <translation>新規変数テーブル</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>Variables Table</source>
         <translation>変数テーブル</translation>
     </message>
@@ -25554,12 +25554,12 @@ function parse(%1) { ... }
         <translation>警告</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1157"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
         <source>Project file not found</source>
         <translation>プロジェクトファイルが見つかりません</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1159"/>
         <source>The project file referenced by this shortcut could not be found:
 
 %1</source>
@@ -25568,37 +25568,37 @@ function parse(%1) { ... }
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1161"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1162"/>
         <source>Would you like to delete this shortcut?</source>
         <translation>このショートカットを削除しますか？</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1165"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1166"/>
         <source>Delete Shortcut</source>
         <translation>ショートカットを削除</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1167"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1168"/>
         <source>Quit</source>
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="517"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="513"/>
         <source>Time (s)</source>
         <translation>時間 (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="601"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="597"/>
         <source>%1  %2 dB</source>
         <translation>%1  %2 dB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="712"/>
         <source>Freq: %1</source>
         <translation>周波数: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="720"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
         <source>Time: −%1</source>
         <translation>時間: −%1</translation>
     </message>
@@ -26168,87 +26168,87 @@ function parse(%1) { ... }
 <context>
     <name>RemoteAttach</name>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="39"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="38"/>
         <source>Attach to Remote Dashboard</source>
         <translation>リモートダッシュボードにアタッチ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="69"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="68"/>
         <source>Disconnect the local device or close the open recording first.</source>
         <translation>ローカルデバイスを切断するか、開いている記録を閉じてください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="82"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="81"/>
         <source>Not attached.</source>
         <translation>未接続。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="85"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="84"/>
         <source>Attached to %1 - no response, the link may be down.</source>
         <translation>%1 に接続 - 応答なし、リンクが切断されている可能性があります。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="89"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="88"/>
         <source>Attached to %1 - connected, the remote is not producing data.</source>
         <translation>%1 に接続 - 接続済み、リモートはデータを生成していません。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="92"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="91"/>
         <source>Attached to %1 - live, %2 datasets at %3 Hz.</source>
         <translation>%1 に接続 - 稼働中、%2 データセット、%3 Hz。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="135"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>ネットワーク経由で別の Serial Studio インスタンスのダッシュボードを監視します。表示は読み取り専用です：ここでの操作はリモートデバイスに送信されません。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="149"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
         <source>Recent</source>
         <translation>最近</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="172"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
         <source>Host</source>
         <translation>ホスト</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="182"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
         <source>Host name or IP address</source>
         <translation>ホスト名または IP アドレス</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="186"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
         <source>Port</source>
         <translation>ポート</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="202"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Token</source>
         <translation>トークン</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="213"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
         <source>Required only for connections from another machine</source>
         <translation>他のマシンからの接続にのみ必要</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="265"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>リンクは暗号化されていません。トークンは接続を認証しますが、通信内容を保護しないため、信頼できるネットワークまたはトンネル経由で使用してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="283"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="292"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
         <source>Detach</source>
         <translation>デタッチ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="302"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
         <source>Attach</source>
         <translation>アタッチ</translation>
     </message>
@@ -26256,288 +26256,288 @@ function parse(%1) { ... }
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate PDF Report</source>
         <translation>PDFレポートを生成</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate Report</source>
         <translation>レポートを生成</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
         <source>Solid</source>
         <translation>実線</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
         <source>Dashed</source>
         <translation>破線</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Dotted</source>
         <translation>点線</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>レター (8.5 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>リーガル (8.5 × 14 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>エグゼクティブ (7.25 × 10.5 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>タブロイド (11 × 17 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="134"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
         <source>%1 — Session Report</source>
         <translation>%1 — セッションレポート</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="136"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="325"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
         <source>Session Report</source>
         <translation>セッションレポート</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="233"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
         <source>Branding</source>
         <translation>ブランディング</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="239"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
         <source>Page</source>
         <translation>ページ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
         <source>Sections</source>
         <translation>セクション</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
         <source>Datasets</source>
         <translation>データセット</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="293"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
         <source>Identity</source>
         <translation>識別情報</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="307"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
         <source>Company</source>
         <translation>会社</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="314"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
         <source>e.g. Acme Test Systems</source>
         <translation>例: Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="318"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
         <source>Document title</source>
         <translation>ドキュメントタイトル</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="329"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
         <source>Author</source>
         <translation>作成者</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="336"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
         <source>Prepared by (optional)</source>
         <translation>作成者 (任意)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="345"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
         <source>Logo</source>
         <translation>ロゴ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="358"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
         <source>File</source>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="369"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG、JPGまたはSVG (任意)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="371"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>Browse…</source>
         <translation>参照…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="374"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
         <source>Clear</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="409"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
         <source>Paper</source>
         <translation>用紙</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="421"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
         <source>Page size</source>
         <translation>ページサイズ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="553"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>プロット上に最小値、最大値、平均値を注釈表示</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="584"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
         <source>Include datasets</source>
         <translation>データセットを含める</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="598"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
         <source>Expand All</source>
         <translation>すべて展開</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="607"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
         <source>Collapse All</source>
         <translation>すべて折りたたむ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="619"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
         <source>Search datasets</source>
         <translation>データセットを検索</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
         <source>Loading datasets...</source>
         <translation>データセットを読み込み中...</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
         <source>No datasets match your search.</source>
         <translation>検索条件に一致するデータセットがありません。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="768"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
         <source>Select at least one dataset to include.</source>
         <translation>含めるデータセットを少なくとも1つ選択してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export HTML</source>
         <translation>HTMLをエクスポート</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="533"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>表紙 (ロゴ、文書タイトル、テストサブタイトル)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="538"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>テスト情報（プロジェクト、タイムスタンプ、分類、メモ）</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>測定サマリー（パラメータごとの最小値、最大値、平均値、標準偏差）</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="548"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>パラメータトレンド（数値パラメータごとの時系列チャート）</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="437"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
         <source>Plot appearance</source>
         <translation>プロット外観</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="451"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
         <source>Line width</source>
         <translation>線の太さ</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="483"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
         <source>Line style</source>
         <translation>線のスタイル</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="518"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
         <source>Include</source>
         <translation>含める項目</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export PDF</source>
         <translation>PDFをエクスポート</translation>
     </message>
@@ -26601,68 +26601,68 @@ function parse(%1) { ... }
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Connection Lost</source>
         <translation>接続が切断されました</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="43"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
         <source>Device Unavailable</source>
         <translation>デバイスが利用できません</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="96"/>
         <source>The connection to your device was lost.</source>
         <translation>デバイスへの接続が切断されました。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="98"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
         <source>Serial Studio couldn't reach your device.</source>
         <translation>Serial Studio はデバイスに接続できませんでした。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="107"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>ケーブル、電源、および他のアプリケーションがデバイスを占有していないか確認してください。再接続を試すか、別のデバイスに切り替えるか、終了できます。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="110"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>デバイスが接続され、電源が入っており、他のアプリで使用されていないことを確認してください。再試行するか、別のデバイスを選択するか、終了できます。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="122"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="191"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
         <source>Quit</source>
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="132"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
         <source>Pick Different Device</source>
         <translation>別のデバイスを選択</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="168"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
         <source>Connection: %1</source>
         <translation>接続: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Try Again</source>
         <translation>再試行</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Reconnect</source>
         <translation>再接続</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="159"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>正しいデバイスを選択し、接続を押してください。</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
         <source>Connect</source>
         <translation>接続</translation>
     </message>
@@ -27109,122 +27109,117 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="30"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
         <source>Session Explorer</source>
         <translation>セッションエクスプローラー</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="32"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
         <source>Session %1 and Session %2</source>
         <translation>セッション %1 とセッション %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="33"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session %1</source>
         <translation>セッション %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
         <source>Run Started %1</source>
         <translation>実行開始 %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
-        <source>Run</source>
-        <translation>実行</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
         <source>Whole Run</source>
         <translation>全体実行</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
         <source>Cursors</source>
         <translation>カーソル</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
         <source>Zoom to Cursors</source>
         <translation>カーソルにズーム</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Compare With…</source>
         <translation>比較対象を選択…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
         <source>Difference</source>
         <translation>差分</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>スクロールでズーム、Shift+スクロールでパン</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>他のセッションが %1 秒シフトされています。ここにドラッグして移動します。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
         <source>Time from start (s)</source>
         <translation>開始からの経過時間 (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>リストからデータセットを選択して描画します</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
         <source>Between cursors: %1 s</source>
         <translation>カーソル間: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
         <source>Click the plot to place a cursor</source>
         <translation>プロットをクリックしてカーソルを配置</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>At A</source>
         <translation>A での値</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
         <source>At B</source>
         <translation>B での値</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
         <source>Minimum</source>
         <translation>最小値</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
         <source>Maximum</source>
         <translation>最大値</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
         <source>Mean</source>
         <translation>平均値</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
         <source>Samples</source>
         <translation>サンプル</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Mean - other</source>
         <translation>平均値 - その他</translation>
     </message>
@@ -27232,27 +27227,22 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
-        <source>Datasets</source>
-        <translation>データセット</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
         <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
         <translation>データセットをチェックして描画します（最大16個まで）。描画されたデータセット名をクリックすると、そのスケールが値軸に表示されます。</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
         <source>Ungrouped</source>
         <translation>グループ化なし</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
         <source>Own axis</source>
         <translation>独立した軸</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
         <source>%1 of %2 shown</source>
         <translation>%1 / %2 を表示</translation>
     </message>
@@ -27328,33 +27318,33 @@ Add absolute addresses above to poll the controller.</source>
         <translation>セッションファイル (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1319"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1322"/>
         <source>Cannot open session file</source>
         <translation>セッションファイルを開けません</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="905"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
         <source>Delete session from %1?</source>
         <translation>%1 からセッションを削除しますか？</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="911"/>
         <source>Delete Session</source>
         <translation>セッションを削除</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1179"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1182"/>
         <source>No project data</source>
         <translation>プロジェクトデータがありません</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="906"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="909"/>
         <source>All readings and raw data for this session are permanently removed.</source>
         <translation>このセッションのすべての読み取り値と生データが完全に削除されます。</translation>
     </message>
     <message>
         <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="728"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="737"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
         <source>Lock Session File</source>
         <translation>セッションファイルをロック</translation>
     </message>
@@ -27364,82 +27354,82 @@ Add absolute addresses above to poll the controller.</source>
         <translation>セッションファイルをロックするパスワードを選択:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="739"/>
         <source>Confirm the password:</source>
         <translation>パスワードを確認:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="746"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="748"/>
         <source>Passwords do not match</source>
         <translation>パスワードが一致しません</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="747"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="749"/>
         <source>The two passwords you entered do not match. The session file was not locked.</source>
         <translation>入力された2つのパスワードが一致しません。セッションファイルはロックされませんでした。</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="783"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="785"/>
         <source>Unlock Session File</source>
         <translation>セッションファイルのロック解除</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="784"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="786"/>
         <source>Enter the session file password:</source>
         <translation>セッションファイルのパスワードを入力:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="794"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="797"/>
         <source>Incorrect password</source>
         <translation>パスワードが正しくありません</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="795"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="798"/>
         <source>The password you entered does not match the one stored in the session file.</source>
         <translation>入力されたパスワードがセッションファイルに保存されているものと一致しません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="895"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="898"/>
         <source>Session file locked</source>
         <translation>セッションファイルがロックされています</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="896"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="899"/>
         <source>Unlock the session file before deleting recorded sessions.</source>
         <translation>記録されたセッションを削除する前にセッションファイルのロックを解除してください。</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1180"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1183"/>
         <source>This session file does not contain an embedded project.</source>
         <translation>このセッションファイルには埋め込みプロジェクトが含まれていません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1189"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1192"/>
         <source>Invalid project data</source>
         <translation>無効なプロジェクトデータ</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1190"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1193"/>
         <source>The embedded project JSON is malformed and cannot be restored.</source>
         <translation>埋め込みプロジェクトのJSONが不正な形式のため、復元できません。</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Restore Project</source>
         <translation>プロジェクトを復元</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Serial Studio projects (*.ssproj *.json)</source>
         <translation>Serial Studioプロジェクト (*.ssproj *.json)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Cannot write file</source>
         <translation>ファイルを書き込めません</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Check file permissions and try again.</source>
         <translation>ファイルのアクセス許可を確認して再試行してください。</translation>
     </message>
@@ -30397,7 +30387,7 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
         <source>Transmit Function Editor</source>
         <translation>送信関数エディタ</translation>
     </message>
@@ -31732,114 +31722,195 @@ Add absolute addresses above to poll the controller.</source>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="190"/>
-        <source>Welcome to %1!</source>
-        <translation>%1 へようこそ!</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Demo data</source>
+        <translation>デモデータ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="201"/>
-        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
-        <translation>Serial Studio は、エンジニア、学生、メーカー向けに構築された強力なリアルタイム可視化ツールです。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Not connected</source>
+        <translation>未接続</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="212"/>
-        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
-        <translation>完全に機能する 14 日間のトライアルを開始するか、ライセンスキーでアクティベートするか、GPLv3 ソースコードをダウンロードしてコンパイルできます。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
+        <source>Motor Speed (rpm)</source>
+        <translation>モーター速度 (rpm)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="222"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="409"/>
-        <source>Buying Pro supports the author directly and helps fund future development.</source>
-        <translation>Pro を購入すると、著者を直接サポートでき、将来の開発資金に役立ちます。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <source>Setpoint</source>
+        <translation>設定値</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="230"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="417"/>
-        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
-        <translation>GPLv3 バージョンを自分でビルドすることで、コミュニティの成長を促進し、技術的な貢献を奨励できます。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <source>Measured</source>
+        <translation>測定値</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="252"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="462"/>
-        <source>Please wait…</source>
-        <translation>お待ちください…</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
+        <source>rpm</source>
+        <translation>rpm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="288"/>
-        <source>%1 days remaining in your trial.</source>
-        <translation>トライアルの残り日数は %1 日です。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <source>Speed</source>
+        <translation>速度</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="298"/>
-        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
-        <translation>現在、%1 Pro の全機能トライアルを使用しています。個人的な非商用利用で 14 日間有効です。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <source>A</source>
+        <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="309"/>
-        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
-        <translation>Serial Studio Pro を引き続き使用するには、有料プランにアップグレードしてください。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <source>Phase Current</source>
+        <translation>相電流</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="317"/>
-        <source>Or, compile the GPLv3 source code to use it for free.</source>
-        <translation>または、GPLv3 ソースコードをコンパイルして無料で使用できます。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <source>Checking your trial…</source>
+        <translation>トライアルを確認中…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="325"/>
-        <source>To see available subscription plans, click "Upgrade Now" below.</source>
-        <translation>利用可能なサブスクリプションプランを確認するには、下の「今すぐアップグレード」をクリックしてください。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <source>Your trial has ended</source>
+        <translation>トライアルの期限が切れました</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="348"/>
-        <source>Don't nag me about the trial.
-I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
-        <translation>トライアルについて通知しないでください。
-トライアルが終了したときにライセンスを購入するか、GPLv3 バージョンをビルドする必要があることを理解しています。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <source>Welcome to %1</source>
+        <translation>%1 へようこそ</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="379"/>
-        <source>Your %1 trial has expired.</source>
-        <translation>%1 トライアルの期限が切れました。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <source>Last day of your trial</source>
+        <translation>トライアルの最終日</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="389"/>
-        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
-        <translation>トライアル期間が終了しました。%1 のすべての Pro 機能を引き続き使用するには、有料プランにアップグレードしてください。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <source>%1 days left in your trial</source>
+        <translation>トライアルの残り %1 日</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="400"/>
-        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
-        <translation>ご希望であれば、GPLv3 ライセンスの下でオープンソース版をコンパイルすることもできます。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <source>One moment while %1 confirms this version's trial.</source>
+        <translation>%1 がこのバージョンのトライアルを確認中です</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="428"/>
-        <source>Thank you for trying %1!</source>
-        <translation>%1 をお試しいただきありがとうございます。</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <source>%1 still opens, but it no longer connects to a device.</source>
+        <translation>%1 は起動しますが、デバイスに接続できなくなります</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="507"/>
-        <source>Upgrade Now</source>
-        <translation>今すぐアップグレード</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
+        <translation>すべての機能はトライアル終了までロック解除されたままです。ライセンスはそれを保証します</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="517"/>
-        <source>Activate</source>
-        <translation>アクティベート</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <source>See what your device is sending, live. Try every feature free for %1 days.</source>
+        <translation>デバイスから送信されるデータをリアルタイムで確認します。%1 日間すべての機能を無料で試してください</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <source>Everything is unlocked</source>
+        <translation>すべてロック解除済み</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <source>Every driver, widget and export, with nothing held back.</source>
+        <translation>すべてのドライバ、ウィジェット、エクスポート機能が利用可能です</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <source>No account, no card</source>
+        <translation>アカウント不要、カード不要</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <source>The trial starts on this computer with one click.</source>
+        <translation>トライアルはこのコンピュータで1クリックで開始されます</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <source>Open source at the core</source>
+        <translation>コアはオープンソース</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <source>The GPLv3 edition is always free to build from source.</source>
+        <translation>GPLv3エディションは常にソースからビルドして無料で使用できます</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <source>Day %1 of %2</source>
+        <translation>%1日目（全%2日）</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <source>Personal, non-commercial use</source>
+        <translation>個人用、非商用利用</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <source>When the trial ends</source>
+        <translation>トライアル終了時</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <source>Play back recorded files</source>
+        <translation>記録されたファイルを再生</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <source>Open and edit projects</source>
+        <translation>プロジェクトを開いて編集</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <source>Connect to a device</source>
+        <translation>デバイスに接続</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <source>Needs a license, or the GPLv3 edition built from source.</source>
+        <translation>ライセンスが必要です。またはソースからビルドしたGPLv3エディションを使用してください</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="844"/>
+        <source>Skip this window at startup</source>
+        <translation>スタートアップ時にこのウィンドウをスキップ</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Starting your trial…</source>
+        <translation>トライアルを開始中…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Start Free Trial</source>
+        <translation>無料トライアルを開始</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="879"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="903"/>
+        <source>See Plans</source>
+        <translation>プランを表示</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="895"/>
+        <source>Enter License Key</source>
+        <translation>ライセンスキーを入力</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="917"/>
         <source>Open in Limited Mode</source>
         <translation>制限モードで開く</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="858"/>
         <source>Continue</source>
         <translation>続行</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
-        <source>Start Trial</source>
-        <translation>トライアルを開始</translation>
     </message>
 </context>
 <context>
@@ -32194,42 +32265,42 @@ I understand that when it ends, I'll need to buy a license or build the GPLv3 ve
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
         <source>Edit Workspace</source>
         <translation>ワークスペースを編集</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
         <source>New Workspace</source>
         <translation>新規ワークスペース</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="178"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
         <source>Name:</source>
         <translation>名前:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="187"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
         <source>My Workspace</source>
         <translation>マイワークスペース</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="202"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
         <source>Select widgets to include:</source>
         <translation>含めるウィジェットを選択:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="210"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
         <source>Filter widgets…</source>
         <translation>ウィジェットを絞り込み…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="320"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>

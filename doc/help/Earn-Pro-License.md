@@ -2,7 +2,7 @@
 
 The free edition already plots `Serial.println` values over USB serial. Serial Studio Pro adds MQTT, Modbus, CAN Bus and the 3D plot (see [Pro vs Free](Pro-vs-Free.md)). If you need those and can't buy a license, you can earn one: translate a page, write a tutorial or get a fix merged, and the maintainer issues a Serial Studio Pro license key for a fixed period. One developer maintains Serial Studio, so contributions pay for a license.
 
-To try Pro first, install the official build and click **Start Trial** in the welcome dialog. The trial lasts 14 days, and registering it needs an internet connection. After it expires, the dialog offers **Upgrade Now** and **Activate** instead.
+To try Pro first, install the official build and click **Start Free Trial** in the welcome dialog. The trial lasts 14 days, and registering it needs an internet connection. After it expires, the dialog offers **See Plans** and **Enter License Key** instead.
 
 ## What you get
 

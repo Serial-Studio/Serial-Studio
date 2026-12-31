@@ -2596,63 +2596,63 @@ Activez cette option uniquement sur des réseaux de confiance. Des clients non f
         <translation>La colonne d'horodatage ne déclare pas d'unité. Comment doit-elle être interprétée ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1202"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
         <source>Invalid CSV</source>
         <translation>CSV Invalide</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1204"/>
         <source>The CSV file does not contain any data or headers.</source>
         <translation>Le fichier CSV ne contient aucune donnée ni en-tête.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
         <source>Select a date/time column</source>
         <translation>Sélectionner une Colonne de Date/Heure</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1228"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1230"/>
         <source>Set interval manually</source>
         <translation>Définir l'Intervalle Manuellement</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1218"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
         <source>CSV Date/Time Selection</source>
         <translation>Sélection de Date/heure CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1220"/>
         <source>Choose how to handle the date/time data:</source>
         <translation>Choisir comment traiter les données de date/heure :</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1231"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1233"/>
         <source>Set Interval</source>
         <translation>Définir L'intervalle</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1232"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1234"/>
         <source>Please enter the interval between rows in milliseconds:</source>
         <translation>Entrer l'intervalle entre les lignes en millisecondes :</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1249"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1252"/>
         <source>Select Date/Time Column</source>
         <translation>Sélectionner la Colonne Date/heure</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1250"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1253"/>
         <source>Please select the column that contains the date/time data:</source>
         <translation>Veuillez sélectionner la colonne qui contient les données de date/heure :</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>Invalid Selection</source>
         <translation>Sélection Invalide</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>The selected column is not valid.</source>
         <translation>La colonne sélectionnée n'est pas valide.</translation>
     </message>
@@ -7652,32 +7652,32 @@ v
         <translation>Choisir un modèle à charger :</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="653"/>
         <source>Invalid hexadecimal input.</source>
         <translation>Entrée hexadécimale invalide.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="692"/>
         <source>No template selected.</source>
         <translation>Aucun modèle sélectionné.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="723"/>
         <source>Dataset %1</source>
         <translation>Jeu de Données %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="759"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>%1 trame(s) extraite(s) | %2 octet(s) consommé(s) | %3 octet(s) en mémoire tampon | %4 abandonné(s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="830"/>
         <source>Invalid JSON: %1</source>
         <translation>JSON Invalide : %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="924"/>
         <source>Parameters</source>
         <translation>Paramètres</translation>
     </message>
@@ -8892,7 +8892,7 @@ Ajouter %4 jeu(x) de données en utilisant les valeurs par défaut du modèle ?<
     <name>DataModel::ProjectModel</name>
     <message>
         <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="297"/>
         <source>Lock Project</source>
         <translation>Verrouiller le Projet</translation>
     </message>
@@ -8902,62 +8902,62 @@ Ajouter %4 jeu(x) de données en utilisant les valeurs par défaut du modèle ?<
         <translation>Choisissez un mot de passe pour verrouiller le projet :</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
         <source>Confirm the password:</source>
         <translation>Confirmez le mot de passe :</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="307"/>
         <source>Passwords do not match</source>
         <translation>Les mots de passe ne correspondent pas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="308"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Les deux mots de passe saisis ne correspondent pas. Le projet n'a pas été verrouillé.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="345"/>
         <source>Unlock Project</source>
         <translation>Déverrouiller le Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="346"/>
         <source>Enter the project password:</source>
         <translation>Saisissez le mot de passe du projet :</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="357"/>
         <source>Incorrect password</source>
         <translation>Mot de passe incorrect</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="358"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>Le mot de passe saisi ne correspond pas à celui enregistré dans le fichier projet.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="470"/>
         <source>Save Quick Plot as Project</source>
         <translation>Enregistrer le Tracé Rapide en tant que Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="471"/>
         <source>Quick Plot Project</source>
         <translation>Projet Quick Plot</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="528"/>
         <source>New Project</source>
         <translation>Nouveau Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
         <source>Edit Control Loop</source>
         <translation>Modifier la Boucle de Contrôle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8966,112 +8966,112 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Activez-le uniquement pour les scripts de confiance que vous avez d'abord testés en mode sécurisé.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="670"/>
         <source>Change MQTT Publisher</source>
         <translation>Modifier L'éditeur MQTT</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="686"/>
         <source>Change InfluxDB Sink</source>
         <translation>Modifier le Récepteur Influxdb</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="702"/>
         <source>Change Alarm Sounds</source>
         <translation>Modifier les Sons D'alarme</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
         <source>Change Project Title</source>
         <translation>Modifier le Titre du Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
         <source>Edit Shared Library</source>
         <translation>Modifier la Bibliothèque Partagée</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
         <source>Edit JavaScript Library</source>
         <translation>Modifier la Bibliothèque Javascript</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
         <source>Change Point Count</source>
         <translation>Modifier le Nombre de Points</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
         <source>Change Plot Time Range</source>
         <translation>Modifier la Plage Temporelle du Graphique</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
         <source>Toggle Freeze</source>
         <translation>Basculer le Gel</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Basculer les Transformations Pilotées par Changement</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Basculer L'exécution Lua Rapide</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>Activer la Commande Joystick à la Connexion</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Basculer le Stockage Compact des Sessions</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>Basculer les Échantillons de Session 32 Bits</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Activer l'Exécution Lua Rapide ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
         <source>Fast Lua Execution</source>
         <translation>Exécution Lua Rapide</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
         <source>Change Frame Start Sequence</source>
         <translation>Modifier la Séquence de Début de Trame</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
         <source>Change Frame End Sequence</source>
         <translation>Modifier la Séquence de Fin de Trame</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
         <source>Change Checksum</source>
         <translation>Modifier la Somme de Contrôle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
         <source>Change Frame Detection</source>
         <translation>Modifier la Détection de Trame</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
         <source>Change Decoder</source>
         <translation>Modifier le Décodeur</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Basculer les Délimiteurs Hexadécimaux</translation>
     </message>
@@ -9128,17 +9128,17 @@ Activez-le uniquement pour les scripts de confiance que vous avez d'abord testé
         <translation>Les jeux de données sont les valeurs qui apparaissent sur le tableau de bord. Sélectionnez un groupe dans l'arborescence et utilisez le bouton Jeu de données dans la barre d'outils pour en ajouter un.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="472"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Fichiers de Projet Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
         <source>Untitled Project</source>
         <translation>Projet sans Titre</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
         <source>Device A</source>
         <translation>Appareil A</translation>
     </message>
@@ -9148,12 +9148,12 @@ Activez-le uniquement pour les scripts de confiance que vous avez d'abord testé
         <translation>Renommer le Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="994"/>
         <source>Cannot add to the current project</source>
         <translation>Impossible d'ajouter au projet actuel</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="997"/>
         <source>Import</source>
         <translation>Importer</translation>
     </message>
@@ -10264,27 +10264,27 @@ Activez-le uniquement pour les scripts de confiance que vous avez d'abord testé
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="352"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="353"/>
         <source>Cannot open deployment package</source>
         <translation>Impossible d'ouvrir le package de déploiement</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="364"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="365"/>
         <source>This deployment package is larger than 64 MiB.</source>
         <translation>Ce package de déploiement est plus volumineux que 64 Mio.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="367"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="368"/>
         <source>This file is not a Serial Studio deployment package.</source>
         <translation>Ce fichier n'est pas un package de déploiement Serial Studio.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="370"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="371"/>
         <source>This deployment package needs Serial Studio %1 or later.</source>
         <translation>Ce package de déploiement nécessite Serial Studio %1 ou une version ultérieure.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="378"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="379"/>
         <source>This deployment package is damaged or was changed after it was exported.</source>
         <translation>Ce package de déploiement est endommagé ou a été modifié après son export.</translation>
     </message>
@@ -10456,37 +10456,37 @@ Activez-le uniquement pour les scripts de confiance que vous avez d'abord testé
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
         <source>Support Serial Studio</source>
         <translation>Soutenir Serial Studio</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="93"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
         <source>Support the development of %1!</source>
         <translation>Soutenez le développement de %1 !</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="104"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
         <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
         <translation>Serial Studio est un logiciel libre et open-source soutenu par des bénévoles. Envisagez de faire un don ou d'obtenir une licence Pro pour soutenir son développement.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="117"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
         <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
         <translation>Vous pouvez également soutenir ce projet en le partageant, en signalant des bugs et en proposant de nouvelles fonctionnalités !</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="131"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="142"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
         <source>Donate</source>
         <translation>Faire un Don</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="157"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
         <source>Get Serial Studio Pro</source>
         <translation>Obtenir Serial Studio Pro</translation>
     </message>
@@ -10686,107 +10686,107 @@ Activez-le uniquement pour les scripts de confiance que vous avez d'abord testé
 <context>
     <name>DriftReportDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="31"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="30"/>
         <source>Comparison Report</source>
         <translation>Rapport de Comparaison</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="50"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="49"/>
         <source>The current project decodes this session exactly like the recorded one.</source>
         <translation>Le projet actuel décode cette session exactement comme celle enregistrée.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="53"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="52"/>
         <source>The current project produces different values from the same recording.</source>
         <translation>Le projet actuel produit des valeurs différentes à partir du même enregistrement.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="56"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="55"/>
         <source>The current project finds a different number of readings in the recording.</source>
         <translation>Le projet actuel trouve un nombre différent de lectures dans l'enregistrement.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="59"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="58"/>
         <source>The current project has a different set of datasets than the recording.</source>
         <translation>Le projet actuel possède un ensemble de jeux de données différent de l'enregistrement.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="62"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="61"/>
         <source>This session cannot be compared mechanically.</source>
         <translation>Cette session ne peut pas être comparée mécaniquement.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="64"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="63"/>
         <source>The comparison could not be completed.</source>
         <translation>La comparaison n'a pas pu être effectuée.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="127"/>
         <source>Result</source>
         <translation>Résultat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="152"/>
         <source>Compared against: %1</source>
         <translation>Comparé à : %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>current project</source>
         <translation>projet actuel</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="181"/>
         <source>Differences (%1)</source>
         <translation>Différences (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
         <source>Differences</source>
         <translation>Différences</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="192"/>
         <source>No differences to show.</source>
         <translation>Aucune différence à afficher.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="226"/>
         <source>Only exists in the current project.</source>
         <translation>Existe uniquement dans le projet actuel.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="229"/>
         <source>Only exists in the recorded project.</source>
         <translation>Existe uniquement dans le projet enregistré.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="231"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%1 valeurs sur %2 modifiées, %3 manquantes, %4 supplémentaires.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="249"/>
         <source>Time</source>
         <translation>Temps</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="253"/>
         <source>Recorded project</source>
         <translation>Projet enregistré</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="257"/>
         <source>Current project</source>
         <translation>Projet actuel</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="288"/>
         <source>...and %1 more changed values.</source>
         <translation>...et %1 valeurs modifiées supplémentaires.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
@@ -12664,52 +12664,52 @@ Ajoutez des balises de contrôleur ci-dessus pour les interroger.</translation>
 <context>
     <name>ExtensionConsent</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="39"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="38"/>
         <source>Allow Widget Extension?</source>
         <translation>Autoriser L'extension de Widget ?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
         <source>Identifier</source>
         <translation>Identifiant</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
         <source>Author</source>
         <translation>Auteur</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
         <source>Version</source>
         <translation>Version</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
         <source>License</source>
         <translation>Licence</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="170"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
         <source>Installed in</source>
         <translation>Installé dans</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Ce widget s'exécute dans Serial Studio avec les mêmes privilèges que l'application elle-même. Il peut lire et modifier des fichiers sur cet ordinateur, utiliser le réseau et faire tout ce que Serial Studio peut faire. Serial Studio ne restreint pas ses actions et ne peut pas annuler ce qu'il fait.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="226"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>Autorisez-le uniquement si vous faites confiance à son auteur. Votre réponse est mémorisée pour cette version du paquet ; une mise à jour ultérieure redemandera.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
         <source>Don't Allow</source>
         <translation>Refuser</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="252"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
         <source>Allow</source>
         <translation>Autoriser</translation>
     </message>
@@ -13326,27 +13326,27 @@ Ajoutez des balises de contrôleur ci-dessus pour les interroger.</translation>
         <translation>Valeur</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>L'extraction n'a pas produit une trame complète. Vérifiez les délimiteurs de début/fin et le mode de détection.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>Saisissez des données d'exemple ci-dessus et appuyez sur Évaluer pour prévisualiser la sortie analysée</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="644"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
         <source>Clear</source>
         <translation>Effacer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="655"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
         <source>Evaluate</source>
         <translation>Évaluer</translation>
     </message>
@@ -19972,67 +19972,67 @@ Merci encore de soutenir Serial Studio !</translation>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="22"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
         <source>Marks from Data</source>
         <translation>Marques à partir des Données</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="78"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
         <source>This session cannot be marked right now.</source>
         <translation>Cette session ne peut pas être marquée en ce moment.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="98"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
         <source>%1 marks added.</source>
         <translation>%1 marques ajoutées.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>Trouvez les moments où un jeu de données a changé et ajoutez une marque à chacun. Les marques créées de cette façon peuvent être renommées ou supprimées comme toute autre.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
         <source>Mark When</source>
         <translation>Marque Quand</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
         <source>Changes to</source>
         <translation>Modifications de</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
         <source>Any value</source>
         <translation>Toute valeur</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>Chaque modification du jeu de données reçoit une marque.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>Une marque est ajoutée chaque fois que le jeu de données devient ce nombre.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>Une marque est ajoutée chaque fois que le jeu de données devient ce texte.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
         <source>Dataset</source>
         <translation>Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
         <source>Add Marks</source>
         <translation>Ajouter des Marques</translation>
     </message>
@@ -20969,7 +20969,7 @@ Souhaitez-vous ouvrir la page de téléchargement ?</translation>
 <context>
     <name>Misc::ThemeManager</name>
     <message>
-        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="212"/>
+        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="196"/>
         <source>System</source>
         <translation>Système</translation>
     </message>
@@ -22574,52 +22574,52 @@ Ajoutez des groupes ci-dessus pour interroger plusieurs types de registres.</tra
 <context>
     <name>OpcUaTrustDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="44"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="43"/>
         <source>Untrusted OPC UA Server</source>
         <translation>Serveur OPC UA Non Fiable</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="86"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>Vérifiez l'empreinte avec celle fournie par l'opérateur du serveur avant d'accepter. L'acceptation enregistre la décision pour cette installation ; elle ne reconnecte pas, donc appuyez à nouveau sur Connecter ensuite.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="110"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
         <source>Subject:</source>
         <translation>Sujet :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="121"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
         <source>Issuer:</source>
         <translation>Émetteur :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="132"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
         <source>Application URI:</source>
         <translation>URI de L'application :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="143"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
         <source>Fingerprint:</source>
         <translation>Empreinte :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="154"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
         <source>Valid From:</source>
         <translation>Valide Depuis :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
         <source>Valid Until:</source>
         <translation>Valide Jusqu'au :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
         <source>Reject</source>
         <translation>Rejeter</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
         <source>Trust This Server</source>
         <translation>Faire Confiance à ce Serveur</translation>
     </message>
@@ -22728,62 +22728,62 @@ Ajoutez des groupes ci-dessus pour interroger plusieurs types de registres.</tra
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
         <source>Import</source>
         <translation>Importer</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
         <source>Template</source>
         <translation>Modèle</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="111"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
         <source>Format</source>
         <translation>Formater</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
         <source>Canvas Widget Code Editor</source>
         <translation>Éditeur de Code du Widget Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
         <source>Import canvas code from a .js file</source>
         <translation>Importer le code canvas depuis un fichier .js</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
         <source>Select a built-in canvas template</source>
         <translation>Sélectionner un modèle canvas intégré</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
         <source>Reformat the canvas code</source>
         <translation>Reformater le code canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="122"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
         <source>Test</source>
         <translation>Tester</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>Ouvrir un aperçu en direct avec des valeurs de jeu de données simulées</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
         <source>Preview</source>
         <translation>Aperçu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
@@ -22791,43 +22791,43 @@ Ajoutez des groupes ci-dessus pour interroger plusieurs types de registres.</tra
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="30"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
         <source>Canvas Live Preview</source>
         <translation>Aperçu en Direct du Canvas</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="34"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="39"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
         <source>Preview</source>
         <translation>Aperçu</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
         <source>Simulated datasets</source>
         <translation>Jeux de données simulés</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
         <source>Runtime OK</source>
         <translation>Runtime OK</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
         <source>Awaiting first frame...</source>
         <translation>En attente de la première trame...</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
         <source>Console</source>
         <translation>Console</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="238"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
         <source>Clear console</source>
         <translation>Effacer la console</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
@@ -23094,23 +23094,23 @@ Ajoutez des groupes ci-dessus pour interroger plusieurs types de registres.</tra
 <context>
     <name>PlotFormatter</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="409"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="434"/>
         <source>Drag to move, right-click to clear</source>
         <translation>Glisser pour déplacer, clic droit pour effacer</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="410"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="435"/>
         <source>ΔX: %1  ΔY: %2</source>
         <translation>ΔX : %1  ΔY : %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="412"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="419"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="437"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="444"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="441"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX : %2</translation>
     </message>
@@ -23193,22 +23193,22 @@ Ajoutez des groupes ci-dessus pour interroger plusieurs types de registres.</tra
 <context>
     <name>PlotWidget</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="802"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="808"/>
         <source>Time</source>
         <translation>Temps</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="803"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="809"/>
         <source>%1 from zero</source>
         <translation>%1 depuis zéro</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="829"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="835"/>
         <source>Click to place cursor</source>
         <translation>Cliquer pour placer le curseur</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="831"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="837"/>
         <source>Click to place second cursor — Drag to move</source>
         <translation>Cliquer pour placer le second curseur — Glisser pour déplacer</translation>
     </message>
@@ -23412,64 +23412,64 @@ Ajoutez des groupes ci-dessus pour interroger plusieurs types de registres.</tra
         <translation>Sélectionner un Processus en Cours</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="132"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>Sélectionner un processus en cours d'exécution pour dériver une suggestion de chemin de tube nommé.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="138"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Filter Processes</source>
         <translation>Filtrer les Processus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
         <source>Type to filter by name…</source>
         <translation>Saisir pour filtrer par nom…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="160"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
         <source>Refresh</source>
         <translation>Actualiser</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
         <source>Running Processes</source>
         <translation>Processus en Cours D'exécution</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
         <source>Process</source>
         <translation>Processus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="213"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
         <source>No processes match the filter.</source>
         <translation>Aucun processus ne correspond au filtre.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>Aucun processus en cours d'exécution trouvé.
 Cliquez sur Actualiser pour mettre à jour la liste.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
         <source>%1 process(es)</source>
         <translation>%1 processus</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
         <source>Select</source>
         <translation>Sélectionner</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
@@ -23757,9 +23757,9 @@ Cliquez sur Actualiser pour mettre à jour la liste.</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="509"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="536"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
         <source>This action cannot be undone.</source>
         <translation>Cette action ne peut pas être annulée.</translation>
     </message>
@@ -23779,130 +23779,130 @@ Cliquez sur Actualiser pour mettre à jour la liste.</translation>
         <translation>Basculer la Sélection</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="488"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
         <source>Legacy frame parser function updated</source>
         <translation>Fonction d'analyse de trame héritée mise à jour</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="490"/>
         <source>Your project used a legacy frame parser function with a 'separator' argument. It has been automatically migrated to the new format.</source>
         <translation>Votre projet utilisait une fonction d'analyse de trame héritée avec un argument 'separator'. Elle a été automatiquement migrée vers le nouveau format.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="562"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="563"/>
         <source>Select Project File</source>
         <translation>Sélectionner le Fichier de Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="558"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="559"/>
         <source>Project Files (*.json *.ssproj)</source>
         <translation>Fichiers de Projet (*.json *.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="556"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="557"/>
         <source>Project Files (*.json *.ssproj *.ssdeploy)</source>
         <translation>Fichiers de Projet (*.json *.ssproj *.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="602"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
         <source>Could not open the deployment package</source>
         <translation>Impossible d'ouvrir le package de déploiement</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="604"/>
         <source>Serial Studio could not start a new window for "%1".</source>
         <translation>Serial Studio n'a pas pu ouvrir une nouvelle fenêtre pour « %1 ».</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="647"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="648"/>
         <source>JSON validation error</source>
         <translation>Erreur de validation JSON</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="754"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
         <source>LED panels are now groups</source>
         <translation>Les panneaux LED sont maintenant des groupes</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="756"/>
         <source>Each group that showed LEDs gained an LED Panel group next to it. Save the project to keep the new layout.</source>
         <translation>Chaque groupe qui affichait des LED a gagné un groupe Panneau LED à côté. Enregistrez le projet pour conserver la nouvelle disposition.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="772"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="773"/>
         <source>Project upgraded from an earlier file format</source>
         <translation>Projet mis à niveau depuis un ancien format de fichier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="774"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="775"/>
         <source>This project was saved by an older version of Serial Studio (file format %1, now %2). New settings use their defaults. Save the project to keep the update.</source>
         <translation>Ce projet a été enregistré par une version antérieure de Serial Studio (format de fichier %1, maintenant %2). Les nouveaux paramètres utilisent leurs valeurs par défaut. Enregistrer le projet pour conserver la mise à jour.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="911"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1110"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>Projet sans Titre</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
         <source>Save Imported Project</source>
         <translation>Enregistrer le Projet Importé</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="920"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Fichiers de Projet Serial Studio (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="954"/>
         <source>File open error</source>
         <translation>Erreur d'ouverture de fichier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1014"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>Ouvrez d'abord un projet avec au moins un groupe, ou choisissez Créer un Projet à la place.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1023"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>L'ajout d'une source à un projet ouvert en fait un projet multi-source, ce que cette version ne prend pas en charge.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1044"/>
         <source>The import produced no groups.</source>
         <translation>L'importation n'a produit aucun groupe.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1057"/>
         <source>Add Import to Project</source>
         <translation>Ajouter l'Importation au Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1198"/>
         <source>Device A</source>
         <translation>Appareil A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>Les projets multi-sources nécessitent une licence Pro</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1242"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>Ce projet contient plusieurs appareils. Seul le premier appareil a été chargé. Une licence Serial Studio Pro est requise pour utiliser les projets multi-appareils.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>Workspace IDs remapped on load</source>
         <translation>ID d'espaces de travail remappés au chargement</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1362"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1 ID d'espace(s) de travail personnalisé(s) chevauchaient la nouvelle plage réservée automatique et ont été déplacés dans la plage utilisateur. Enregistrez le projet pour rendre le remappage permanent.</translation>
     </message>
@@ -24038,7 +24038,7 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Cette action ne peut pas être annulée. Souhaitez-vous continuer ?</translation>
     </message>
@@ -24069,194 +24069,194 @@ Le recharger ?</translation>
         <translation>Titre affiché (vide restaure l'original) :</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="632"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="657"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="658"/>
         <source>Time</source>
         <translation>Temps</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="634"/>
         <source>Samples</source>
         <translation>Échantillons</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="160"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
         <source>Edit Group</source>
         <translation>Modifier le Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
         <source>Remove Transform</source>
         <translation>Supprimer la Transformation</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="223"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
         <source>Edit Dataset</source>
         <translation>Modifier le Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="266"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
         <source>Edit Action</source>
         <translation>Modifier L'action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
         <source>Seed Dataset Aliases</source>
         <translation>Initialiser les Alias de Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="324"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
         <source>Toggle Group</source>
         <translation>Basculer le Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
         <source>Toggle Dataset</source>
         <translation>Basculer le Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="376"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>Voulez-vous supprimer le groupe "%1" ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="383"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
         <source>Delete Group</source>
         <translation>Supprimer le Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="410"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>Voulez-vous supprimer l'action "%1" ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="418"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
         <source>Delete Action</source>
         <translation>Supprimer L'action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="437"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>Voulez-vous supprimer le jeu de données "%1" ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
         <source>Delete Dataset</source>
         <translation>Supprimer le Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="508"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
         <source>Duplicate Group</source>
         <translation>Dupliquer le Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="546"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1325"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
         <source>Duplicate Action</source>
         <translation>Dupliquer L'action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="575"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1268"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
         <source>Duplicate Dataset</source>
         <translation>Dupliquer le Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="628"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="874"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
         <source>Add Group</source>
         <translation>Ajouter un Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="653"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
         <source>Group</source>
         <translation>Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
         <source>Add Dataset</source>
         <translation>Ajouter un Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
         <source>New Dataset</source>
         <translation>Nouveau Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="677"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
         <source>New Plot</source>
         <translation>Nouveau Graphique</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="681"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
         <source>New FFT Plot</source>
         <translation>Nouveau Graphique FFT</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="685"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
         <source>New Bar</source>
         <translation>Nouveau Graphique en Barres</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="689"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
         <source>New Gauge</source>
         <translation>Nouvelle Jauge</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="693"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
         <source>New Compass</source>
         <translation>Nouveau Compas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
         <source>New Meter</source>
         <translation>Nouveau Compteur</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="703"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
         <source>New Waterfall</source>
         <translation>Nouvelle Cascade</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="729"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
         <source>Edit Canvas Datasets</source>
         <translation>Modifier les Jeux de Données Canvas</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="750"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
         <source>Channel %1</source>
         <translation>Canal %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="773"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
         <source>Change Dataset Option</source>
         <translation>Modifier L'option du Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="823"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
         <source>Add Action</source>
         <translation>Ajouter une Action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="827"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
         <source>New Action</source>
         <translation>Nouvelle Action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="907"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
         <source>Change Group Widget</source>
         <translation>Changer le Widget du Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="956"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Voulez-vous vraiment changer le widget de niveau groupe ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="957"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Les jeux de données existants pour ce groupe sont supprimés</translation>
     </message>
@@ -24308,23 +24308,23 @@ Le recharger ?</translation>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1033"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="691"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>Déplacer le Groupe</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1090"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
         <source>Move Dataset</source>
         <translation>Déplacer le Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1132"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
         <source>Move Action</source>
         <translation>Déplacer L'action</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
         <source>Rename Group</source>
         <translation>Renommer le Groupe</translation>
     </message>
@@ -24341,13 +24341,13 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="225"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="394"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <source>Rename Workspace Profile</source>
         <translation>Renommer le Profil D'espace de Travail</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="242"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="419"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="421"/>
         <source>Delete Workspace Profile</source>
         <translation>Supprimer le Profil D'espace de Travail</translation>
     </message>
@@ -24366,51 +24366,51 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="396"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="98"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>Nom :</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="417"/>
         <source>Delete workspace profile "%1"?</source>
         <translation>Supprimer le profil d'espace de travail « %1 » ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="416"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="418"/>
         <source>The workspaces and folders it lists are kept; only the selection is removed.</source>
         <translation>Les espaces de travail et dossiers qu'il liste sont conservés ; seule la sélection est supprimée.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="509"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="511"/>
         <source>All workspaces</source>
         <translation>Tous les espaces de travail</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="515"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="517"/>
         <source>Workspace Profile</source>
         <translation>Profil D'espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="516"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="518"/>
         <source>Show the workspaces of:</source>
         <translation>Afficher les espaces de travail de :</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1374"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
         <source>Rename Dataset</source>
         <translation>Renommer le Jeu de Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
         <source>Rename Action</source>
         <translation>Renommer L'action</translation>
     </message>
@@ -24421,13 +24421,13 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="153"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="517"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="521"/>
         <source>Delete Table</source>
         <translation>Supprimer la Table</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="168"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="420"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <source>Rename Table</source>
         <translation>Renommer la Table</translation>
     </message>
@@ -24443,7 +24443,7 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="538"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="542"/>
         <source>Delete Variable</source>
         <translation>Supprimer la Variable</translation>
     </message>
@@ -24453,45 +24453,45 @@ Le recharger ?</translation>
         <translation>Modifier la Variable</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="448"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="450"/>
         <source>New Variable</source>
         <translation>Nouvelle Variable</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="471"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="474"/>
         <source>Rename Variable</source>
         <translation>Renommer la Variable</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="510"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
         <source>This removes %1 variable(s) along with the table. This action cannot be undone.</source>
         <translation>Cela supprime %1 variable(s) ainsi que la table. Cette action ne peut pas être annulée.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="535"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="845"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
         <source>Delete "%1"?</source>
         <translation>Supprimer « %1 » ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="566"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="570"/>
         <source>Export Table</source>
         <translation>Exporter la Table</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="568"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="616"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="572"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="620"/>
         <source>CSV files (*.csv)</source>
         <translation>Fichiers CSV (*.CSV)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="614"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="618"/>
         <source>Import Table</source>
         <translation>Importer la Table</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="625"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="629"/>
         <source>Import Table CSV</source>
         <translation>Importer un CSV de Tableau</translation>
     </message>
@@ -24537,8 +24537,8 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="336"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
         <source>Edit Device</source>
         <translation>Modifier le Dispositif</translation>
     </message>
@@ -24550,175 +24550,175 @@ Le recharger ?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="385"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
         <source>Change Bus Type</source>
         <translation>Changer le Type de Bus</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="481"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="619"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
         <source>Edit Frame Parser</source>
         <translation>Modifier L'analyseur de Trames</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="433"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="495"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
         <source>Change Parser Language</source>
         <translation>Changer le Langage de L'analyseur</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="522"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="574"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
         <source>Change Parser Template</source>
         <translation>Changer le Modèle de L'analyseur</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="461"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="546"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
         <source>Change Parser Parameters</source>
         <translation>Changer les Paramètres de L'analyseur</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
         <source>Change Stream Lane</source>
         <translation>Modifier la Voie de Flux</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>Espace de Travail</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>Nouvel Espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="824"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
         <source>Rename Workspace</source>
         <translation>Renommer L'espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
         <source>Delete Workspace</source>
         <translation>Supprimer L'espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
         <source>Overview</source>
         <translation>Aperçu</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
         <source>All Data</source>
         <translation>Toutes les Données</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1193"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
         <source>Discard workspace customisations?</source>
         <translation>Abandonner les personnalisations d'espace de travail ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1194"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>Désactiver Personnaliser abandonne vos modifications et reconstruit la liste des espaces de travail à partir des groupes du projet.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
         <source>Customize Workspaces</source>
         <translation>Personnaliser les Espaces de Travail</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="342"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="631"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="830"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="636"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="835"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>Folder</source>
         <translation>Dossier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>New Folder</source>
         <translation>Nouveau Dossier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="572"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="644"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="770"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="843"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="998"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="577"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="649"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="775"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1003"/>
         <source>Rename Folder</source>
         <translation>Renommer le Dossier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="589"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="787"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1015"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="594"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="792"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1020"/>
         <source>Delete folder "%1"?</source>
         <translation>Supprimer le dossier « %1 » ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="595"/>
         <source>The folder is deleted, and its workspaces and sub-folders move up one level.</source>
         <translation>Le dossier est supprimé, et ses espaces de travail et sous-dossiers remontent d'un niveau.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="788"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="793"/>
         <source>The folder is deleted, and its groups and sub-folders move up one level.</source>
         <translation>Le dossier est supprimé, et ses groupes et sous-dossiers remontent d'un niveau.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1016"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1021"/>
         <source>The folder is deleted, and its Variables tables and sub-folders move up one level. Scripts that read those tables by path need the new path.</source>
         <translation>Le dossier est supprimé, et ses tables de variables et sous-dossiers remontent d'un niveau. Les scripts qui lisent ces tables par chemin ont besoin du nouveau chemin.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="593"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="664"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="790"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="864"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1019"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="598"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="669"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="795"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="869"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1024"/>
         <source>Delete Folder</source>
         <translation>Supprimer le Dossier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="622"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="819"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="627"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="824"/>
         <source>Add Folder</source>
         <translation>Ajouter un Dossier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="712"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="738"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="919"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="945"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="717"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="743"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="924"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="950"/>
         <source>Move Folder</source>
         <translation>Déplacer le Dossier</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="891"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="896"/>
         <source>Move Table</source>
         <translation>Déplacer le Tableau</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>New Variables Table</source>
         <translation>Nouvelle Table de Variables</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>Variables Table</source>
         <translation>Table de Variables</translation>
     </message>
@@ -25556,12 +25556,12 @@ Le paramètre de séparateur n'est plus nécessaire.</translation>
         <translation>Avertissement</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1157"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
         <source>Project file not found</source>
         <translation>Fichier de projet introuvable</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1159"/>
         <source>The project file referenced by this shortcut could not be found:
 
 %1</source>
@@ -25570,37 +25570,37 @@ Le paramètre de séparateur n'est plus nécessaire.</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1161"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1162"/>
         <source>Would you like to delete this shortcut?</source>
         <translation>Voulez-vous supprimer ce raccourci ?</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1165"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1166"/>
         <source>Delete Shortcut</source>
         <translation>Supprimer le Raccourci</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1167"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1168"/>
         <source>Quit</source>
         <translation>Quitter</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="517"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="513"/>
         <source>Time (s)</source>
         <translation>Temps (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="601"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="597"/>
         <source>%1  %2 dB</source>
         <translation>%1  %2 dB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="712"/>
         <source>Freq: %1</source>
         <translation>Fréq : %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="720"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
         <source>Time: −%1</source>
         <translation>Temps : −%1</translation>
     </message>
@@ -26173,87 +26173,87 @@ Le paramètre de séparateur n'est plus nécessaire.</translation>
 <context>
     <name>RemoteAttach</name>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="39"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="38"/>
         <source>Attach to Remote Dashboard</source>
         <translation>Attacher au Tableau de Bord Distant</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="69"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="68"/>
         <source>Disconnect the local device or close the open recording first.</source>
         <translation>Déconnecter le périphérique local ou fermer l'enregistrement ouvert d'abord.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="82"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="81"/>
         <source>Not attached.</source>
         <translation>Non attaché.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="85"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="84"/>
         <source>Attached to %1 - no response, the link may be down.</source>
         <translation>Attaché à %1 - aucune réponse, la liaison peut être interrompue.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="89"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="88"/>
         <source>Attached to %1 - connected, the remote is not producing data.</source>
         <translation>Attaché à %1 - connecté, le distant ne produit pas de données.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="92"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="91"/>
         <source>Attached to %1 - live, %2 datasets at %3 Hz.</source>
         <translation>Attaché à %1 - actif, %2 jeux de données à %3 Hz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="135"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>Observer le tableau de bord d'une autre instance Serial Studio sur le réseau. La vue est en lecture seule : aucune action ici n'atteint le périphérique distant.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="149"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
         <source>Recent</source>
         <translation>Récent</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="172"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
         <source>Host</source>
         <translation>Hôte</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="182"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
         <source>Host name or IP address</source>
         <translation>Nom d'hôte ou adresse IP</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="186"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="202"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Token</source>
         <translation>Jeton</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="213"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
         <source>Required only for connections from another machine</source>
         <translation>Requis uniquement pour les connexions depuis une autre machine</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="265"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>La liaison n'est pas chiffrée. Le jeton autorise la connexion mais ne protège pas ce qui y transite, utilisez donc ceci sur un réseau de confiance ou via un tunnel.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="283"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="292"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
         <source>Detach</source>
         <translation>Détacher</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="302"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
         <source>Attach</source>
         <translation>Attacher</translation>
     </message>
@@ -26261,288 +26261,288 @@ Le paramètre de séparateur n'est plus nécessaire.</translation>
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate PDF Report</source>
         <translation>Générer un Rapport PDF</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate Report</source>
         <translation>Générer un Rapport</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
         <source>Solid</source>
         <translation>Plein</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
         <source>Dashed</source>
         <translation>Tirets</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Dotted</source>
         <translation>Pointillés</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Lettre (8,5 × 11 po)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Légal (8,5 × 14 po)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Exécutif (7,25 × 10,5 po)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloïd (11 × 17 po)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 in)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="134"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
         <source>%1 — Session Report</source>
         <translation>%1 — Rapport de Session</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="136"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="325"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
         <source>Session Report</source>
         <translation>Rapport de Session</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="233"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
         <source>Branding</source>
         <translation>Image de Marque</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="239"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
         <source>Page</source>
         <translation>Page</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
         <source>Sections</source>
         <translation>Sections</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
         <source>Datasets</source>
         <translation>Jeux de Données</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="293"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
         <source>Identity</source>
         <translation>Identité</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="307"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
         <source>Company</source>
         <translation>Entreprise</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="314"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
         <source>e.g. Acme Test Systems</source>
         <translation>ex. Acme Test Systems</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="318"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
         <source>Document title</source>
         <translation>Titre du Document</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="329"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
         <source>Author</source>
         <translation>Auteur</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="336"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
         <source>Prepared by (optional)</source>
         <translation>Préparé par (facultatif)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="345"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
         <source>Logo</source>
         <translation>Logo</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="358"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
         <source>File</source>
         <translation>Fichier</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="369"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG ou SVG (facultatif)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="371"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>Browse…</source>
         <translation>Parcourir…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="374"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
         <source>Clear</source>
         <translation>Effacer</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="409"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
         <source>Paper</source>
         <translation>Papier</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="421"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
         <source>Page size</source>
         <translation>Taille de Page</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="553"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>Annoter les valeurs min, max et moyenne sur les graphiques</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="584"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
         <source>Include datasets</source>
         <translation>Inclure les jeux de données</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="598"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
         <source>Expand All</source>
         <translation>Tout Développer</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="607"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
         <source>Collapse All</source>
         <translation>Tout Réduire</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="619"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
         <source>Search datasets</source>
         <translation>Rechercher des jeux de données</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
         <source>Loading datasets...</source>
         <translation>Chargement des jeux de données...</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
         <source>No datasets match your search.</source>
         <translation>Aucun jeu de données ne correspond à votre recherche.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="768"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
         <source>Select at least one dataset to include.</source>
         <translation>Sélectionner au moins un jeu de données à inclure.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export HTML</source>
         <translation>Exporter HTML</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="533"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>Page de Couverture (logo, titre du document, sous-titre du test)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="538"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>Informations de test (projet, horodatages, classification et notes)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>Résumé des mesures (min, max, moyenne, écart-type par paramètre)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="548"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>Tendances des paramètres (graphique temporel par paramètre numérique)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="437"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
         <source>Plot appearance</source>
         <translation>Apparence du Graphique</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="451"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
         <source>Line width</source>
         <translation>Épaisseur de Ligne</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="483"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
         <source>Line style</source>
         <translation>Style de Ligne</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="518"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
         <source>Include</source>
         <translation>Inclure</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export PDF</source>
         <translation>Exporter PDF</translation>
     </message>
@@ -26606,68 +26606,68 @@ Le paramètre de séparateur n'est plus nécessaire.</translation>
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Connection Lost</source>
         <translation>Connexion Perdue</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="43"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
         <source>Device Unavailable</source>
         <translation>Périphérique Indisponible</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="96"/>
         <source>The connection to your device was lost.</source>
         <translation>La connexion à votre périphérique a été perdue.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="98"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
         <source>Serial Studio couldn't reach your device.</source>
         <translation>Serial Studio n'a pas pu atteindre votre périphérique.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="107"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>Vérifiez le câble, l'alimentation et qu'aucune autre application n'a pris le contrôle du périphérique. Vous pouvez tenter de vous reconnecter, choisir un autre périphérique ou quitter.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="110"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>Assurez-vous qu'il est branché, allumé et qu'il n'est pas déjà utilisé par une autre application. Vous pouvez réessayer, choisir un autre périphérique ou quitter.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="122"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="191"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
         <source>Quit</source>
         <translation>Quitter</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="132"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
         <source>Pick Different Device</source>
         <translation>Choisir un Autre Périphérique</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="168"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
         <source>Connection: %1</source>
         <translation>Connexion : %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Try Again</source>
         <translation>Réessayer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Reconnect</source>
         <translation>Reconnecter</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="159"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>Choisissez le bon périphérique, puis appuyez sur Connecter.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
         <source>Connect</source>
         <translation>Connecter</translation>
     </message>
@@ -27114,122 +27114,117 @@ Ajoutez des adresses absolues ci-dessus pour interroger le contrôleur.</transla
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="30"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
         <source>Session Explorer</source>
         <translation>Explorateur de Session</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="32"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
         <source>Session %1 and Session %2</source>
         <translation>Session %1 et Session %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="33"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session %1</source>
         <translation>Session %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
         <source>Run Started %1</source>
         <translation>Exécution Démarrée %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
-        <source>Run</source>
-        <translation>Exécuter</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
         <source>Whole Run</source>
         <translation>Exécution Complète</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
         <source>Cursors</source>
         <translation>Curseurs</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
         <source>Zoom to Cursors</source>
         <translation>Zoom sur les Curseurs</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Compare With…</source>
         <translation>Comparer Avec…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
         <source>Difference</source>
         <translation>Différence</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>Faites défiler pour zoomer, Maj+défilement pour panoramique</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Autre session décalée de %1 s. Glisser ici pour la déplacer.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
         <source>Time from start (s)</source>
         <translation>Temps depuis le début (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Choisir un jeu de données dans la liste pour le tracer.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
         <source>Between cursors: %1 s</source>
         <translation>Entre les curseurs : %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
         <source>Click the plot to place a cursor</source>
         <translation>Cliquer sur le graphique pour placer un curseur</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>At A</source>
         <translation>Au A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
         <source>At B</source>
         <translation>Au B</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
         <source>Mean</source>
         <translation>Moyenne</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
         <source>Samples</source>
         <translation>Échantillons</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Mean - other</source>
         <translation>Moyenne - autre</translation>
     </message>
@@ -27237,27 +27232,22 @@ Ajoutez des adresses absolues ci-dessus pour interroger le contrôleur.</transla
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
-        <source>Datasets</source>
-        <translation>Jeux de Données</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
         <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
         <translation>Cochez un jeu de données pour le tracer, jusqu'à 16 à la fois. Cliquez sur le nom d'un jeu de données tracé pour placer son échelle sur l'axe des valeurs.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
         <source>Ungrouped</source>
         <translation>Non Groupé</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
         <source>Own axis</source>
         <translation>Axe propre</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
         <source>%1 of %2 shown</source>
         <translation>%1 sur %2 affiché(s)</translation>
     </message>
@@ -27333,33 +27323,33 @@ Ajoutez des adresses absolues ci-dessus pour interroger le contrôleur.</transla
         <translation>Fichiers de session (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1319"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1322"/>
         <source>Cannot open session file</source>
         <translation>Impossible d'ouvrir le fichier de session</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="905"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
         <source>Delete session from %1?</source>
         <translation>Supprimer la session du %1 ?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="911"/>
         <source>Delete Session</source>
         <translation>Supprimer la Session</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1179"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1182"/>
         <source>No project data</source>
         <translation>Aucune donnée de projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="906"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="909"/>
         <source>All readings and raw data for this session are permanently removed.</source>
         <translation>Toutes les lectures et données brutes de cette session seront définitivement supprimées.</translation>
     </message>
     <message>
         <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="728"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="737"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
         <source>Lock Session File</source>
         <translation>Verrouiller le Fichier de Session</translation>
     </message>
@@ -27369,82 +27359,82 @@ Ajoutez des adresses absolues ci-dessus pour interroger le contrôleur.</transla
         <translation>Choisissez un mot de passe pour verrouiller le fichier de session :</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="739"/>
         <source>Confirm the password:</source>
         <translation>Confirmez le mot de passe :</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="746"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="748"/>
         <source>Passwords do not match</source>
         <translation>Les mots de passe ne correspondent pas</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="747"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="749"/>
         <source>The two passwords you entered do not match. The session file was not locked.</source>
         <translation>Les deux mots de passe saisis ne correspondent pas. Le fichier de session n'a pas été verrouillé.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="783"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="785"/>
         <source>Unlock Session File</source>
         <translation>Déverrouiller le Fichier de Session</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="784"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="786"/>
         <source>Enter the session file password:</source>
         <translation>Saisissez le mot de passe du fichier de session :</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="794"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="797"/>
         <source>Incorrect password</source>
         <translation>Mot de passe incorrect</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="795"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="798"/>
         <source>The password you entered does not match the one stored in the session file.</source>
         <translation>Le mot de passe saisi ne correspond pas à celui enregistré dans le fichier de session.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="895"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="898"/>
         <source>Session file locked</source>
         <translation>Fichier de session verrouillé</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="896"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="899"/>
         <source>Unlock the session file before deleting recorded sessions.</source>
         <translation>Déverrouillez le fichier de session avant de supprimer les sessions enregistrées.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1180"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1183"/>
         <source>This session file does not contain an embedded project.</source>
         <translation>Ce fichier de session ne contient pas de projet intégré.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1189"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1192"/>
         <source>Invalid project data</source>
         <translation>Données de projet invalides</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1190"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1193"/>
         <source>The embedded project JSON is malformed and cannot be restored.</source>
         <translation>Le JSON du projet intégré est mal formé et ne peut pas être restauré.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Restore Project</source>
         <translation>Restaurer le Projet</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Serial Studio projects (*.ssproj *.json)</source>
         <translation>Projets Serial Studio (*.ssproj *.json)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Cannot write file</source>
         <translation>Impossible d'écrire le fichier</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Check file permissions and try again.</source>
         <translation>Vérifier les permissions du fichier et réessayer.</translation>
     </message>
@@ -30402,7 +30392,7 @@ Ajoutez des adresses absolues ci-dessus pour interroger le contrôleur.</transla
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
         <source>Transmit Function Editor</source>
         <translation>Éditeur de Fonction de Transmission</translation>
     </message>
@@ -31737,114 +31727,195 @@ Ajoutez des adresses absolues ci-dessus pour interroger le contrôleur.</transla
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="190"/>
-        <source>Welcome to %1!</source>
-        <translation>Bienvenue dans %1 !</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Demo data</source>
+        <translation>Données de démonstration</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="201"/>
-        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
-        <translation>Serial Studio est un outil puissant de visualisation en temps réel, conçu pour les ingénieurs, les étudiants et les créateurs.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Not connected</source>
+        <translation>Non connecté</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="212"/>
-        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
-        <translation>Vous pouvez démarrer un essai gratuit de 14 jours, l'activer avec votre clé de licence, ou télécharger et compiler le code source GPLv3 vous-même.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
+        <source>Motor Speed (rpm)</source>
+        <translation>Vitesse Moteur (tr/min)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="222"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="409"/>
-        <source>Buying Pro supports the author directly and helps fund future development.</source>
-        <translation>L'achat de Pro soutient directement l'auteur et aide à financer le développement futur.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <source>Setpoint</source>
+        <translation>Consigne</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="230"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="417"/>
-        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
-        <translation>Compiler vous-même la version GPLv3 aide à développer la communauté et encourage les contributions techniques.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <source>Measured</source>
+        <translation>Mesuré</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="252"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="462"/>
-        <source>Please wait…</source>
-        <translation>Veuillez patienter…</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
+        <source>rpm</source>
+        <translation>tr/min</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="288"/>
-        <source>%1 days remaining in your trial.</source>
-        <translation>%1 jours restants dans votre essai.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <source>Speed</source>
+        <translation>Vitesse</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="298"/>
-        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
-        <translation>Vous utilisez actuellement l'essai complet de %1 Pro. Il est valide pendant 14 jours d'utilisation personnelle et non commerciale.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <source>A</source>
+        <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="309"/>
-        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
-        <translation>Passez à un plan payant pour continuer à utiliser Serial Studio Pro.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <source>Phase Current</source>
+        <translation>Courant de Phase</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="317"/>
-        <source>Or, compile the GPLv3 source code to use it for free.</source>
-        <translation>Ou compilez le code source GPLv3 pour l'utiliser gratuitement.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <source>Checking your trial…</source>
+        <translation>Vérification de votre période d'essai…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="325"/>
-        <source>To see available subscription plans, click "Upgrade Now" below.</source>
-        <translation>Pour voir les plans d'abonnement disponibles, cliquez sur « Mettre à niveau maintenant » ci-dessous.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <source>Your trial has ended</source>
+        <translation>Votre période d'essai a expiré</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="348"/>
-        <source>Don't nag me about the trial.
-I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
-        <translation>Ne me relancez pas au sujet de l'essai.
-Je comprends que lorsqu'il prendra fin, je devrai acheter une licence ou compiler la version GPLv3.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <source>Welcome to %1</source>
+        <translation>Bienvenue dans %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="379"/>
-        <source>Your %1 trial has expired.</source>
-        <translation>Votre essai %1 a expiré.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <source>Last day of your trial</source>
+        <translation>Dernier jour de votre essai</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="389"/>
-        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
-        <translation>Votre période d'essai a pris fin. Pour continuer à utiliser %1 avec toutes les fonctionnalités Pro, veuillez passer à un plan payant.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <source>%1 days left in your trial</source>
+        <translation>%1 jours restants dans votre essai</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="400"/>
-        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
-        <translation>Si vous préférez, vous pouvez également compiler la version open-source sous la licence GPLv3.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <source>One moment while %1 confirms this version's trial.</source>
+        <translation>Un instant pendant que %1 confirme la version d'essai.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="428"/>
-        <source>Thank you for trying %1!</source>
-        <translation>Merci d'avoir essayé %1 !</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <source>%1 still opens, but it no longer connects to a device.</source>
+        <translation>%1 s'ouvre toujours, mais ne se connecte plus à un appareil.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="507"/>
-        <source>Upgrade Now</source>
-        <translation>Mettre à Niveau Maintenant</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
+        <translation>Toutes les fonctionnalités restent déverrouillées jusqu'à la fin de l'essai. Une licence le maintient ainsi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="517"/>
-        <source>Activate</source>
-        <translation>Activer</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <source>See what your device is sending, live. Try every feature free for %1 days.</source>
+        <translation>Voyez ce que votre appareil envoie, en direct. Essayez toutes les fonctionnalités gratuitement pendant %1 jours.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <source>Everything is unlocked</source>
+        <translation>Tout est déverrouillé</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <source>Every driver, widget and export, with nothing held back.</source>
+        <translation>Tous les pilotes, widgets et exports, sans rien retenu.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <source>No account, no card</source>
+        <translation>Pas de compte, pas de carte</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <source>The trial starts on this computer with one click.</source>
+        <translation>L'essai commence sur cet ordinateur en un clic.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <source>Open source at the core</source>
+        <translation>Open source au cœur</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <source>The GPLv3 edition is always free to build from source.</source>
+        <translation>L'édition GPLv3 est toujours gratuite à compiler à partir des sources.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <source>Day %1 of %2</source>
+        <translation>Jour %1 sur %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <source>Personal, non-commercial use</source>
+        <translation>Usage personnel, non commercial</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <source>When the trial ends</source>
+        <translation>À la fin de l'essai</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <source>Play back recorded files</source>
+        <translation>Relire les fichiers enregistrés</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <source>Open and edit projects</source>
+        <translation>Ouvrir et modifier les projets</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <source>Connect to a device</source>
+        <translation>Connecter à un Périphérique</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <source>Needs a license, or the GPLv3 edition built from source.</source>
+        <translation>Nécessite une Licence, ou l'édition GPLv3 compilée à partir des sources.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="844"/>
+        <source>Skip this window at startup</source>
+        <translation>Ignorer cette fenêtre au démarrage</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Starting your trial…</source>
+        <translation>Démarrage de votre essai…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Start Free Trial</source>
+        <translation>Démarrer L'essai Gratuit</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="879"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="903"/>
+        <source>See Plans</source>
+        <translation>Voir les Forfaits</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="895"/>
+        <source>Enter License Key</source>
+        <translation>Entrer la Clé de Licence</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="917"/>
         <source>Open in Limited Mode</source>
         <translation>Ouvrir en Mode Limité</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="858"/>
         <source>Continue</source>
         <translation>Continuer</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
-        <source>Start Trial</source>
-        <translation>Démarrer L'essai</translation>
     </message>
 </context>
 <context>
@@ -32199,42 +32270,42 @@ Je comprends que lorsqu'il prendra fin, je devrai acheter une licence ou compile
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
         <source>Edit Workspace</source>
         <translation>Modifier L'espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
         <source>New Workspace</source>
         <translation>Nouvel Espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="178"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
         <source>Name:</source>
         <translation>Nom :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="187"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
         <source>My Workspace</source>
         <translation>Mon Espace de Travail</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="202"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
         <source>Select widgets to include:</source>
         <translation>Sélectionner les widgets à inclure :</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="210"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
         <source>Filter widgets…</source>
         <translation>Filtrer les widgets…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="320"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
         <source>Cancel</source>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>

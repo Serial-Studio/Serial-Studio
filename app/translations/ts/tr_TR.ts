@@ -2596,63 +2596,63 @@ Bunu yalnızca güvenilir ağlarda etkinleştirin. Güvenilmeyen istemciler canl
         <translation>Zaman damgası sütunu bir birim bildirmiyor. Nasıl yorumlanmalı?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1202"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
         <source>Invalid CSV</source>
         <translation>Geçersiz CSV</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1203"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1204"/>
         <source>The CSV file does not contain any data or headers.</source>
         <translation>CSV dosyası herhangi bir veri veya başlık içermiyor.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
         <source>Select a date/time column</source>
         <translation>Tarih/saat sütunu seçin</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1216"/>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1228"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1217"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1230"/>
         <source>Set interval manually</source>
         <translation>Aralığı manuel olarak ayarla</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1218"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
         <source>CSV Date/Time Selection</source>
         <translation>CSV Tarih/saat Seçimi</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1219"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1220"/>
         <source>Choose how to handle the date/time data:</source>
         <translation>Tarih/saat verisinin nasıl işleneceğini seçin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1231"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1233"/>
         <source>Set Interval</source>
         <translation>Aralığı Ayarla</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1232"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1234"/>
         <source>Please enter the interval between rows in milliseconds:</source>
         <translation>Lütfen satırlar arasındaki aralığı milisaniye cinsinden girin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1249"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1252"/>
         <source>Select Date/Time Column</source>
         <translation>Tarih/saat Sütunu Seç</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1250"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1253"/>
         <source>Please select the column that contains the date/time data:</source>
         <translation>Lütfen tarih/saat verilerini içeren sütunu seçin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>Invalid Selection</source>
         <translation>Geçersiz Seçim</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/CSV/Player.cpp" line="1260"/>
+        <location filename="../../../core/Storage/CSV/Player.cpp" line="1264"/>
         <source>The selected column is not valid.</source>
         <translation>Seçilen sütun geçerli değil.</translation>
     </message>
@@ -7652,32 +7652,32 @@ v
         <translation>Yüklenecek bir şablon seçin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="652"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="653"/>
         <source>Invalid hexadecimal input.</source>
         <translation>Geçersiz onaltılık giriş.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="691"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="692"/>
         <source>No template selected.</source>
         <translation>Şablon seçilmedi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="722"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="723"/>
         <source>Dataset %1</source>
         <translation>Veri Kümesi %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="758"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="759"/>
         <source>%1 frame(s) extracted | %2 byte(s) consumed | %3 byte(s) buffered | %4 dropped</source>
         <translation>%1 çerçeve çıkarıldı | %2 bayt tüketildi | %3 bayt arabelleğe alındı | %4 düşürüldü</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="829"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="830"/>
         <source>Invalid JSON: %1</source>
         <translation>Geçersiz JSON: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="923"/>
+        <location filename="../../../core/Ui/ProjectEditor/Editors/FrameParserModel.cpp" line="924"/>
         <source>Parameters</source>
         <translation>Parametreler</translation>
     </message>
@@ -8892,7 +8892,7 @@ Add %4 dataset(s) using the template's defaults?</source>
     <name>DataModel::ProjectModel</name>
     <message>
         <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="287"/>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="297"/>
         <source>Lock Project</source>
         <translation>Projeyi Kilitle</translation>
     </message>
@@ -8902,62 +8902,62 @@ Add %4 dataset(s) using the template's defaults?</source>
         <translation>Projeyi kilitlemek için bir parola seçin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="296"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="298"/>
         <source>Confirm the password:</source>
         <translation>Parolayı onaylayın:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="301"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="307"/>
         <source>Passwords do not match</source>
         <translation>Parolalar Eşleşmiyor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="302"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="308"/>
         <source>The two passwords you entered do not match. The project was not locked.</source>
         <translation>Girdiğiniz iki parola eşleşmiyor. Proje kilitlenmedi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="339"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="345"/>
         <source>Unlock Project</source>
         <translation>Projenin Kilidini Aç</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="340"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="346"/>
         <source>Enter the project password:</source>
         <translation>Proje parolasını girin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="350"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="357"/>
         <source>Incorrect password</source>
         <translation>Yanlış Parola</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="351"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="358"/>
         <source>The password you entered does not match the one stored in the project file.</source>
         <translation>Girdiğiniz parola proje dosyasında saklanan parola ile eşleşmiyor.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="463"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="470"/>
         <source>Save Quick Plot as Project</source>
         <translation>Hızlı Grafiği Proje Olarak Kaydet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="464"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="471"/>
         <source>Quick Plot Project</source>
         <translation>Hızlı Grafik Projesi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="521"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="528"/>
         <source>New Project</source>
         <translation>Yeni Proje</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1075"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1082"/>
         <source>Edit Control Loop</source>
         <translation>Kontrol Döngüsünü Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1281"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1288"/>
         <source>Fast mode runs Lua parsers and transforms through the JIT compiler (up to ~40x faster), but the runaway-script watchdog and the Safe-mode memory budget cannot operate: a script stuck in an infinite loop will stall its device until you disconnect, and one that keeps allocating will grow without limit.
 
 Enable it only for scripts you trust and have tested in Safe mode first.</source>
@@ -8966,112 +8966,112 @@ Enable it only for scripts you trust and have tested in Safe mode first.</source
 Bunu yalnızca güvendiğiniz ve önce Güvenli modda test ettiğiniz betikler için etkinleştirin.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="663"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="670"/>
         <source>Change MQTT Publisher</source>
         <translation>MQTT Yayıncıyı Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="679"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="686"/>
         <source>Change InfluxDB Sink</source>
         <translation>Influxdb Havuzunu Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="695"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="702"/>
         <source>Change Alarm Sounds</source>
         <translation>Alarm Seslerini Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1059"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1066"/>
         <source>Change Project Title</source>
         <translation>Proje Başlığını Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1094"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1101"/>
         <source>Edit Shared Library</source>
         <translation>Paylaşılan Kütüphaneyi Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1111"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1118"/>
         <source>Edit JavaScript Library</source>
         <translation>Javascript Kütüphanesini Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1127"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1134"/>
         <source>Change Point Count</source>
         <translation>Nokta Sayısını Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1145"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1152"/>
         <source>Change Plot Time Range</source>
         <translation>Grafik Zaman Aralığını Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1167"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1174"/>
         <source>Toggle Freeze</source>
         <translation>Dondurma Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1182"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1189"/>
         <source>Toggle Change-Driven Transforms</source>
         <translation>Değişim Odaklı Dönüşümleri Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1199"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1206"/>
         <source>Toggle Fast Lua Execution</source>
         <translation>Hızlı Lua Yürütmeyi Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1216"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1223"/>
         <source>Toggle Joystick Control on Connect</source>
         <translation>Bağlantıda Joystick Kontrolünü Aç/Kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1232"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1239"/>
         <source>Toggle Compact Session Storage</source>
         <translation>Kompakt Oturum Depolamasını Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1248"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1255"/>
         <source>Toggle 32-Bit Session Samples</source>
         <translation>32-Bit Oturum Örneklerini Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1280"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
         <source>Enable Fast Lua Execution?</source>
         <translation>Hızlı Lua Yürütme Etkinleştirilsin mi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1287"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1294"/>
         <source>Fast Lua Execution</source>
         <translation>Hızlı Lua Yürütme</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1316"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1323"/>
         <source>Change Frame Start Sequence</source>
         <translation>Frame Başlangıç Dizisini Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1335"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1342"/>
         <source>Change Frame End Sequence</source>
         <translation>Frame Bitiş Dizisini Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1354"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1361"/>
         <source>Change Checksum</source>
         <translation>Checksum'u Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1373"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1380"/>
         <source>Change Frame Detection</source>
         <translation>Frame Algılamayı Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1399"/>
         <source>Change Decoder</source>
         <translation>Decoder'ı Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1411"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="1418"/>
         <source>Toggle Hex Delimiters</source>
         <translation>Hex Sınırlayıcıları Aç/kapat</translation>
     </message>
@@ -9128,17 +9128,17 @@ Bunu yalnızca güvendiğiniz ve önce Güvenli modda test ettiğiniz betikler i
         <translation>Veri kümeleri, panoda görünen değerlerdir. Ağaçta bir grup seçin ve bir tane eklemek için araç çubuğundaki Veri Kümesi düğmesini kullanın.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="465"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="472"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studio Proje Dosyaları (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="881"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="888"/>
         <source>Untitled Project</source>
         <translation>Adsız Proje</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="902"/>
+        <location filename="../../../core/Pipeline/DataModel/ProjectModel.cpp" line="909"/>
         <source>Device A</source>
         <translation>Cihaz A</translation>
     </message>
@@ -9148,12 +9148,12 @@ Bunu yalnızca güvendiğiniz ve önce Güvenli modda test ettiğiniz betikler i
         <translation>Grubu Yeniden Adlandır</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="993"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="994"/>
         <source>Cannot add to the current project</source>
         <translation>Mevcut projeye eklenemiyor</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="996"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="997"/>
         <source>Import</source>
         <translation>İçe Aktar</translation>
     </message>
@@ -10264,27 +10264,27 @@ Bunu yalnızca güvendiğiniz ve önce Güvenli modda test ettiğiniz betikler i
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="352"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="353"/>
         <source>Cannot open deployment package</source>
         <translation>Dağıtım paketi açılamıyor</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="364"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="365"/>
         <source>This deployment package is larger than 64 MiB.</source>
         <translation>Bu dağıtım paketi 64 MiB'den büyük.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="367"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="368"/>
         <source>This file is not a Serial Studio deployment package.</source>
         <translation>Bu dosya bir Serial Studio dağıtım paketi değil.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="370"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="371"/>
         <source>This deployment package needs Serial Studio %1 or later.</source>
         <translation>Bu dağıtım paketi Serial Studio %1 veya daha yeni bir sürüm gerektirir.</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/DeploymentSession.cpp" line="378"/>
+        <location filename="../../src/Misc/DeploymentSession.cpp" line="379"/>
         <source>This deployment package is damaged or was changed after it was exported.</source>
         <translation>Bu dağıtım paketi hasarlı veya dışa aktarıldıktan sonra değiştirilmiş.</translation>
     </message>
@@ -10456,37 +10456,37 @@ Bunu yalnızca güvendiğiniz ve önce Güvenli modda test ettiğiniz betikler i
 <context>
     <name>Donate</name>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="38"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="37"/>
         <source>Support Serial Studio</source>
         <translation>Serial Studio'yu Destekle</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="93"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="92"/>
         <source>Support the development of %1!</source>
         <translation>%1 geliştirmesini destekle!</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="104"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="103"/>
         <source>Serial Studio is free and open-source software supported by volunteers. Consider donating or getting a Pro license to support its development.</source>
         <translation>Serial Studio, gönüllüler tarafından desteklenen ücretsiz ve açık kaynaklı bir yazılımdır. Geliştirmesini desteklemek için bağış yapmayı veya Pro lisansı almayı düşünün.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="117"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="116"/>
         <source>You can also support this project by sharing it, reporting bugs and proposing new features!</source>
         <translation>Bu projeyi paylaşarak, hata bildirerek ve yeni özellikler önererek de destekleyebilirsiniz!</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="131"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="130"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="142"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="141"/>
         <source>Donate</source>
         <translation>Bağış Yap</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Donate.qml" line="157"/>
+        <location filename="../../qml/Dialogs/Donate.qml" line="156"/>
         <source>Get Serial Studio Pro</source>
         <translation>Serial Studio Pro Edinin</translation>
     </message>
@@ -10686,107 +10686,107 @@ Bunu yalnızca güvendiğiniz ve önce Güvenli modda test ettiğiniz betikler i
 <context>
     <name>DriftReportDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="31"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="30"/>
         <source>Comparison Report</source>
         <translation>Karşılaştırma Raporu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="50"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="49"/>
         <source>The current project decodes this session exactly like the recorded one.</source>
         <translation>Mevcut proje bu oturumu kaydedildiği gibi tam olarak çözümler.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="53"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="52"/>
         <source>The current project produces different values from the same recording.</source>
         <translation>Mevcut proje aynı kayıttan farklı değerler üretir.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="56"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="55"/>
         <source>The current project finds a different number of readings in the recording.</source>
         <translation>Mevcut proje kayıtta farklı sayıda okuma bulur.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="59"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="58"/>
         <source>The current project has a different set of datasets than the recording.</source>
         <translation>Mevcut proje kayıttan farklı bir veri seti grubuna sahip.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="62"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="61"/>
         <source>This session cannot be compared mechanically.</source>
         <translation>Bu oturum mekanik olarak karşılaştırılamaz.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="64"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="63"/>
         <source>The comparison could not be completed.</source>
         <translation>Karşılaştırma tamamlanamadı.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="128"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="127"/>
         <source>Result</source>
         <translation>Sonuç</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="152"/>
         <source>Compared against: %1</source>
         <translation>Karşılaştırılan: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="154"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="153"/>
         <source>current project</source>
         <translation>mevcut proje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="181"/>
         <source>Differences (%1)</source>
         <translation>Farklar (%1)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="183"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="182"/>
         <source>Differences</source>
         <translation>Farklar</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="193"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="192"/>
         <source>No differences to show.</source>
         <translation>Gösterilecek fark yok.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="227"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="226"/>
         <source>Only exists in the current project.</source>
         <translation>Yalnızca mevcut projede bulunuyor.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="230"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="229"/>
         <source>Only exists in the recorded project.</source>
         <translation>Yalnızca kaydedilmiş projede bulunuyor.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="232"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="231"/>
         <source>%1 of %2 values changed, %3 missing, %4 extra.</source>
         <translation>%2 değerden %1'i değişti, %3 eksik, %4 fazla.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="249"/>
         <source>Time</source>
         <translation>Zaman</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="254"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="253"/>
         <source>Recorded project</source>
         <translation>Kaydedilmiş proje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="257"/>
         <source>Current project</source>
         <translation>Mevcut proje</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="289"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="288"/>
         <source>...and %1 more changed values.</source>
         <translation>...ve %1 değişmiş değer daha.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="316"/>
+        <location filename="../../qml/DatabaseExplorer/DriftReportDialog.qml" line="315"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
@@ -12664,52 +12664,52 @@ Yoklamak için yukarıdan kontrolcü etiketleri ekleyin.</translation>
 <context>
     <name>ExtensionConsent</name>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="39"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="38"/>
         <source>Allow Widget Extension?</source>
         <translation>Widget Uzantısına İzin Verilsin Mi?</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="165"/>
         <source>Identifier</source>
         <translation>Tanımlayıcı</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="166"/>
         <source>Author</source>
         <translation>Yazar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="167"/>
         <source>Version</source>
         <translation>Sürüm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="168"/>
         <source>License</source>
         <translation>Lisans</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="170"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="169"/>
         <source>Installed in</source>
         <translation>Yükleme Konumu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="214"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="213"/>
         <source>This widget runs inside Serial Studio with the same privileges as the application itself. It can read and change files on this computer, use the network, and do anything Serial Studio can do. Serial Studio does not restrict what it does, and cannot undo what it does.</source>
         <translation>Bu widget Serial Studio içinde uygulamanın kendisiyle aynı ayrıcalıklarla çalışır. Bu bilgisayardaki dosyaları okuyabilir ve değiştirebilir, ağı kullanabilir ve Serial Studio'nun yapabildiği her şeyi yapabilir. Serial Studio ne yaptığını kısıtlamaz ve yaptıklarını geri alamaz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="226"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="225"/>
         <source>Allow it only if you trust its author. Your answer is remembered for this version of the package; a later update asks again.</source>
         <translation>Yalnızca yazarına güveniyorsanız izin verin. Yanıtınız bu paket sürümü için hatırlanır; sonraki bir güncelleme tekrar sorar.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="244"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="243"/>
         <source>Don't Allow</source>
         <translation>İzin Verme</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="252"/>
+        <location filename="../../qml/Dialogs/ExtensionConsent.qml" line="251"/>
         <source>Allow</source>
         <translation>İzin Ver</translation>
     </message>
@@ -13325,27 +13325,27 @@ Yoklamak için yukarıdan kontrolcü etiketleri ekleyin.</translation>
         <translation>Değer</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="560"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="561"/>
         <source>Extraction did not produce a complete frame. Check the start / end delimiters and the detection mode.</source>
         <translation>Çıkarma işlemi tam bir çerçeve üretmedi. Başlangıç / bitiş sınırlayıcılarını ve algılama modunu kontrol edin.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="562"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="563"/>
         <source>Enter sample data above and press Evaluate to preview the parsed output</source>
         <translation>Yukarıya örnek veri girin ve ayrıştırılmış çıktıyı önizlemek için Değerlendir'e basın</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="644"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="645"/>
         <source>Clear</source>
         <translation>Temizle</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="655"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="656"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="662"/>
+        <location filename="../../qml/Dialogs/FrameParserTest.qml" line="663"/>
         <source>Evaluate</source>
         <translation>Değerlendir</translation>
     </message>
@@ -19971,67 +19971,67 @@ Serial Studio'yu desteklediğiniz için teşekkür ederiz!</translation>
 <context>
     <name>MarksFromDataDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="22"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="21"/>
         <source>Marks from Data</source>
         <translation>Veriden İşaretler</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="78"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="77"/>
         <source>This session cannot be marked right now.</source>
         <translation>Bu oturum şu anda işaretlenemez.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="98"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="97"/>
         <source>%1 marks added.</source>
         <translation>%1 mark eklendi.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="137"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="136"/>
         <source>Find the moments a dataset changed and add a mark at each one. Marks made this way can be renamed or deleted like any other.</source>
         <translation>Bir veri kümesinin değiştiği anları bulun ve her birinde bir işaret ekleyin. Bu şekilde yapılan işaretler diğer herhangi bir işaret gibi yeniden adlandırılabilir veya silinebilir.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="148"/>
         <source>Mark When</source>
         <translation>Mark Şartı</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="182"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="181"/>
         <source>Changes to</source>
         <translation>Değişiklikler</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="194"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="193"/>
         <source>Any value</source>
         <translation>Herhangi bir Değer</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="200"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="199"/>
         <source>Every change of the dataset gets a mark.</source>
         <translation>Veri seti her değiştiğinde bir mark eklenir.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="201"/>
         <source>A mark is added each time the dataset becomes this number.</source>
         <translation>Veri seti bu sayıya her ulaştığında bir mark eklenir.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="203"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="202"/>
         <source>A mark is added each time the dataset becomes this text.</source>
         <translation>Veri seti bu metne her ulaştığında bir mark eklenir.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="169"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="168"/>
         <source>Dataset</source>
         <translation>Veri Kümesi</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="250"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="249"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="258"/>
+        <location filename="../../qml/DatabaseExplorer/MarksFromDataDialog.qml" line="257"/>
         <source>Add Marks</source>
         <translation>Mark Ekle</translation>
     </message>
@@ -20968,7 +20968,7 @@ Would you like to open the download page?</source>
 <context>
     <name>Misc::ThemeManager</name>
     <message>
-        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="212"/>
+        <location filename="../../../core/Ui/Misc/ThemeCatalog.cpp" line="196"/>
         <source>System</source>
         <translation>Sistem</translation>
     </message>
@@ -22573,52 +22573,52 @@ Birden fazla kayıt türünü sorgulamak için yukarıdan grup ekleyin.</transla
 <context>
     <name>OpcUaTrustDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="44"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="43"/>
         <source>Untrusted OPC UA Server</source>
         <translation>Güvenilmeyen OPC UA Sunucusu</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="86"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="85"/>
         <source>Check the fingerprint against the one the server operator gave you before accepting. Accepting records the decision for this installation; it does not reconnect, so press Connect again afterwards.</source>
         <translation>Kabul etmeden önce parmak izini sunucu operatörünün size verdiği ile karşılaştırın. Kabul etmek bu kurulum için kararı kaydeder; yeniden bağlanmaz, bu nedenle daha sonra tekrar Bağlan'a basın.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="110"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="109"/>
         <source>Subject:</source>
         <translation>Konu:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="121"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="120"/>
         <source>Issuer:</source>
         <translation>Yayıncı:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="132"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="131"/>
         <source>Application URI:</source>
         <translation>Uygulama URI:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="143"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="142"/>
         <source>Fingerprint:</source>
         <translation>Parmak İzi:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="154"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="153"/>
         <source>Valid From:</source>
         <translation>Geçerlilik Başlangıcı:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="164"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="163"/>
         <source>Valid Until:</source>
         <translation>Geçerlilik Bitişi:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="190"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="189"/>
         <source>Reject</source>
         <translation>Reddet</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="195"/>
+        <location filename="../../qml/Dialogs/OpcUaTrustDialog.qml" line="194"/>
         <source>Trust This Server</source>
         <translation>Bu Sunucuya Güven</translation>
     </message>
@@ -22727,62 +22727,62 @@ Birden fazla kayıt türünü sorgulamak için yukarıdan grup ekleyin.</transla
 <context>
     <name>PainterCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="79"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="78"/>
         <source>paint(ctx, w, h)</source>
         <translation>paint(ctx, w, h)</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="89"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="88"/>
         <source>Import</source>
         <translation>İçe Aktar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="102"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="101"/>
         <source>Template</source>
         <translation>Şablon</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="111"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="110"/>
         <source>Format</source>
         <translation>Biçimlendir</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="33"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="35"/>
         <source>Canvas Widget Code Editor</source>
         <translation>Canvas Widget Kod Düzenleyici</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="94"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="93"/>
         <source>Import canvas code from a .js file</source>
         <translation>Bir .js dosyasından canvas kodunu içe aktar</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="105"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="104"/>
         <source>Select a built-in canvas template</source>
         <translation>Yerleşik bir canvas şablonu seç</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="116"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="115"/>
         <source>Reformat the canvas code</source>
         <translation>Canvas kodunu yeniden biçimlendir</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="122"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="121"/>
         <source>Test</source>
         <translation>Test</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="127"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="126"/>
         <source>Open a live preview with simulated dataset values</source>
         <translation>Simüle edilmiş veri kümesi değerleriyle canlı önizleme aç</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="130"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="129"/>
         <source>Preview</source>
         <translation>Önizleme</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="185"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterCodeDialog.qml" line="184"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
@@ -22790,43 +22790,43 @@ Birden fazla kayıt türünü sorgulamak için yukarıdan grup ekleyin.</transla
 <context>
     <name>PainterTestDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="30"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="33"/>
         <source>Canvas Live Preview</source>
         <translation>Canvas Canlı Önizleme</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="34"/>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="39"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="36"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="41"/>
         <source>Preview</source>
         <translation>Önizleme</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="115"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="118"/>
         <source>Simulated datasets</source>
         <translation>Simüle edilmiş veri kümeleri</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="182"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="185"/>
         <source>Runtime OK</source>
         <translation>Çalışma Zamanı Tamam</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="183"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="186"/>
         <source>Awaiting first frame...</source>
         <translation>İlk çerçeve bekleniyor...</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="196"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="199"/>
         <source>Console</source>
         <translation>Konsol</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="238"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="241"/>
         <source>Clear console</source>
         <translation>Konsolu temizle</translation>
     </message>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="247"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/PainterTestDialog.qml" line="250"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
@@ -23093,23 +23093,23 @@ Birden fazla kayıt türünü sorgulamak için yukarıdan grup ekleyin.</transla
 <context>
     <name>PlotFormatter</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="409"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="434"/>
         <source>Drag to move, right-click to clear</source>
         <translation>Taşımak için sürükleyin, temizlemek için sağ tıklayın</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="410"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="435"/>
         <source>ΔX: %1  ΔY: %2</source>
         <translation>ΔX: %1  ΔY: %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="412"/>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="419"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="437"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="444"/>
         <source>%1 — %2</source>
         <translation>%1 — %2</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="416"/>
+        <location filename="../../qml/Widgets/PlotWidget/PlotFormatter.qml" line="441"/>
         <source>%1  1/ΔX: %2</source>
         <translation>%1  1/ΔX: %2</translation>
     </message>
@@ -23192,22 +23192,22 @@ Birden fazla kayıt türünü sorgulamak için yukarıdan grup ekleyin.</transla
 <context>
     <name>PlotWidget</name>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="802"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="808"/>
         <source>Time</source>
         <translation>Zaman</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="803"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="809"/>
         <source>%1 from zero</source>
         <translation>Sıfırdan %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="829"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="835"/>
         <source>Click to place cursor</source>
         <translation>İmleç yerleştirmek için tıklayın</translation>
     </message>
     <message>
-        <location filename="../../qml/Widgets/PlotWidget.qml" line="831"/>
+        <location filename="../../qml/Widgets/PlotWidget.qml" line="837"/>
         <source>Click to place second cursor — Drag to move</source>
         <translation>İkinci imleci yerleştirmek için tıklayın — Taşımak için sürükleyin</translation>
     </message>
@@ -23411,64 +23411,64 @@ Birden fazla kayıt türünü sorgulamak için yukarıdan grup ekleyin.</transla
         <translation>Çalışan İşlemi Seç</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="132"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="131"/>
         <source>Select a running process to derive a named-pipe path suggestion.</source>
         <translation>Adlandırılmış kanal yolu önerisi türetmek için çalışan bir işlem seçin.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="138"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="137"/>
         <source>Filter Processes</source>
         <translation>İşlemleri Filtrele</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="154"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="153"/>
         <source>Type to filter by name…</source>
         <translation>Ada göre filtrelemek için yazın…</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="160"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="159"/>
         <source>Refresh</source>
         <translation>Yenile</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="168"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="167"/>
         <source>Running Processes</source>
         <translation>Çalışan İşlemler</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="206"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="205"/>
         <source>Process</source>
         <translation>İşlem</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="213"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="212"/>
         <source>PID</source>
         <translation>PID</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="307"/>
         <source>No processes match the filter.</source>
         <translation>Filtreyle eşleşen işlem yok.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="309"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="308"/>
         <source>No running processes found.
 Click Refresh to update the list.</source>
         <translation>Çalışan işlem bulunamadı.
 Listeyi güncellemek için Yenile'ye tıklayın.</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="325"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="324"/>
         <source>%1 process(es)</source>
         <translation>%1 işlem</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="331"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="330"/>
         <source>Select</source>
         <translation>Seç</translation>
     </message>
     <message>
-        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="339"/>
+        <location filename="../../qml/MainWindow/Panes/SetupPanes/Drivers/ProcessPicker.qml" line="338"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
@@ -23756,9 +23756,9 @@ Listeyi güncellemek için Yenile'ye tıklayın.</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectBulkOps.cpp" line="313"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="509"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="536"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="540"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
         <source>This action cannot be undone.</source>
         <translation>Bu işlem geri alınamaz.</translation>
     </message>
@@ -23778,130 +23778,130 @@ Listeyi güncellemek için Yenile'ye tıklayın.</translation>
         <translation>Seçimi Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="488"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
         <source>Legacy frame parser function updated</source>
         <translation>Eski çerçeve ayrıştırıcı fonksiyonu güncellendi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="489"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="490"/>
         <source>Your project used a legacy frame parser function with a 'separator' argument. It has been automatically migrated to the new format.</source>
         <translation>Projeniz 'separator' argümanlı eski bir çerçeve ayrıştırıcı işlevi kullanıyordu. Yeni biçime otomatik olarak taşındı.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="562"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="563"/>
         <source>Select Project File</source>
         <translation>Proje Dosyası Seç</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="558"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="559"/>
         <source>Project Files (*.json *.ssproj)</source>
         <translation>Proje Dosyaları (*.json *.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="556"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="557"/>
         <source>Project Files (*.json *.ssproj *.ssdeploy)</source>
         <translation>Proje Dosyaları (*.json *.ssproj *.ssdeploy)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="602"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
         <source>Could not open the deployment package</source>
         <translation>Dağıtım paketi açılamadı</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="603"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="604"/>
         <source>Serial Studio could not start a new window for "%1".</source>
         <translation>Serial Studio "%1" için yeni bir pencere başlatamadı.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="647"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="648"/>
         <source>JSON validation error</source>
         <translation>JSON doğrulama hatası</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="754"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
         <source>LED panels are now groups</source>
         <translation>LED panelleri artık gruplar</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="755"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="756"/>
         <source>Each group that showed LEDs gained an LED Panel group next to it. Save the project to keep the new layout.</source>
         <translation>LED gösteren her grup yanına bir LED Paneli grubu eklendi. Yeni düzeni korumak için projeyi kaydedin.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="772"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="773"/>
         <source>Project upgraded from an earlier file format</source>
         <translation>Proje önceki bir dosya formatından yükseltildi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="774"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="775"/>
         <source>This project was saved by an older version of Serial Studio (file format %1, now %2). New settings use their defaults. Save the project to keep the update.</source>
         <translation>Bu proje Serial Studio'nun eski bir sürümü tarafından kaydedildi (dosya biçimi %1, şimdi %2). Yeni ayarlar varsayılanlarını kullanır. Güncellemeyi tutmak için projeyi kaydet.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="910"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1109"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="911"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1110"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="357"/>
         <source>Untitled Project</source>
         <translation>Adsız Proje</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="917"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="918"/>
         <source>Save Imported Project</source>
         <translation>İçe Aktarılan Projeyi Kaydet</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="920"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectPersistence.cpp" line="336"/>
         <source>Serial Studio Project Files (*.ssproj)</source>
         <translation>Serial Studio Proje Dosyaları (*.ssproj)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="953"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="954"/>
         <source>File open error</source>
         <translation>Dosya açma hatası</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1013"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1014"/>
         <source>Open a project with at least one group first, or choose Create Project instead.</source>
         <translation>Önce en az bir grubu olan bir proje aç veya bunun yerine Proje Oluştur'u seç.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1022"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1023"/>
         <source>Adding a source to an open project makes it a multi-source project, which this build does not support.</source>
         <translation>Açık bir projeye kaynak eklemek onu çoklu kaynaklı bir proje yapar; bu yapı bunu desteklemiyor.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1043"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1044"/>
         <source>The import produced no groups.</source>
         <translation>İçe aktarma hiçbir grup üretmedi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1056"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1057"/>
         <source>Add Import to Project</source>
         <translation>İçe Aktarmayı Projeye Ekle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1198"/>
         <source>Device A</source>
         <translation>Cihaz A</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1240"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
         <source>Multi-source projects require a Pro license</source>
         <translation>Çoklu kaynak projeleri Pro lisansı gerektirir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1241"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1242"/>
         <source>This project contains multiple devices. Only the first device has been loaded. A Serial Studio Pro license is required to use multi-source projects.</source>
         <translation>Bu proje birden fazla cihaz içeriyor. Yalnızca ilk cihaz yüklendi. Çoklu kaynak projelerini kullanmak için Serial Studio Pro lisansı gereklidir.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1360"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
         <source>Workspace IDs remapped on load</source>
         <translation>Çalışma Alanı Kimlikleri yüklemede yeniden eşlendi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1361"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectLoader.cpp" line="1362"/>
         <source>%1 custom workspace ID(s) overlapped the new reserved auto range and were moved into the user range. Save the project to make the remap permanent.</source>
         <translation>%1 özel çalışma alanı kimliği yeni ayrılmış otomatik aralıkla çakıştı ve kullanıcı aralığına taşındı. Yeniden eşlemeyi kalıcı hale getirmek için projeyi kaydedin.</translation>
     </message>
@@ -24037,7 +24037,7 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectOutputWidgets.cpp" line="239"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="113"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="118"/>
         <source>This action cannot be undone. Do you wish to proceed?</source>
         <translation>Bu eylem geri alınamaz. Devam etmek istiyor musunuz?</translation>
     </message>
@@ -24068,194 +24068,194 @@ Yeniden yüklensin mi?</translation>
         <translation>Görüntüleme başlığı (boş bırakılırsa orijinal geri yüklenir):</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="632"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="657"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="658"/>
         <source>Time</source>
         <translation>Zaman</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectPresentation.cpp" line="634"/>
         <source>Samples</source>
         <translation>Örnekler</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="160"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="165"/>
         <source>Edit Group</source>
         <translation>Grubu Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="212"/>
         <source>Remove Transform</source>
         <translation>Dönüşümü Kaldır</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="223"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="228"/>
         <source>Edit Dataset</source>
         <translation>Veri Kümesini Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="266"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="271"/>
         <source>Edit Action</source>
         <translation>Eylemi Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="287"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="292"/>
         <source>Seed Dataset Aliases</source>
         <translation>Veri Kümesi Takma Adlarını Oluştur</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="324"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="329"/>
         <source>Toggle Group</source>
         <translation>Grubu Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="352"/>
         <source>Toggle Dataset</source>
         <translation>Veri Kümesini Aç/kapat</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="376"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="381"/>
         <source>Do you want to delete group "%1"?</source>
         <translation>"%1" grubunu silmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="383"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="388"/>
         <source>Delete Group</source>
         <translation>Grubu Sil</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="410"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="415"/>
         <source>Do you want to delete action "%1"?</source>
         <translation>"%1" eylemini silmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="418"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="423"/>
         <source>Delete Action</source>
         <translation>Eylemi Sil</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="437"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="442"/>
         <source>Do you want to delete dataset "%1"?</source>
         <translation>"%1" veri kümesini silmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="456"/>
         <source>Delete Dataset</source>
         <translation>Veri Kümesini Sil</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="508"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1207"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="513"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1212"/>
         <source>Duplicate Group</source>
         <translation>Grubu Çoğalt</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="546"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1325"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="551"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1330"/>
         <source>Duplicate Action</source>
         <translation>Eylemi Çoğalt</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="575"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1268"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="580"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1273"/>
         <source>Duplicate Dataset</source>
         <translation>Veri Kümesini Çoğalt</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="628"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="874"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="633"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="879"/>
         <source>Add Group</source>
         <translation>Grup Ekle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="653"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="658"/>
         <source>Group</source>
         <translation>Grup</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="662"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="667"/>
         <source>Add Dataset</source>
         <translation>Veri Kümesi Ekle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="674"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="679"/>
         <source>New Dataset</source>
         <translation>Yeni Veri Kümesi</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="677"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="682"/>
         <source>New Plot</source>
         <translation>Yeni Grafik</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="681"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="686"/>
         <source>New FFT Plot</source>
         <translation>Yeni FFT Grafiği</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="685"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="690"/>
         <source>New Bar</source>
         <translation>Yeni Çubuk</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="689"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="694"/>
         <source>New Gauge</source>
         <translation>Yeni Gösterge</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="693"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="698"/>
         <source>New Compass</source>
         <translation>Yeni Pusula</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="699"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="704"/>
         <source>New Meter</source>
         <translation>Yeni Ölçer</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="703"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="708"/>
         <source>New Waterfall</source>
         <translation>Yeni Waterfall</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="729"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="734"/>
         <source>Edit Canvas Datasets</source>
         <translation>Tuval Veri Kümelerini Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="750"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="755"/>
         <source>Channel %1</source>
         <translation>Kanal %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="773"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="778"/>
         <source>Change Dataset Option</source>
         <translation>Veri Kümesi Seçeneğini Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="823"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="846"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="828"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="851"/>
         <source>Add Action</source>
         <translation>Eylem Ekle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="827"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="852"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="832"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="857"/>
         <source>New Action</source>
         <translation>Yeni Eylem</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="907"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="912"/>
         <source>Change Group Widget</source>
         <translation>Grup Widget'ını Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="956"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="961"/>
         <source>Are you sure you want to change the group-level widget?</source>
         <translation>Grup düzeyindeki widget'ı değiştirmek istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="957"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="962"/>
         <source>Existing datasets for this group are deleted</source>
         <translation>Bu gruba ait mevcut veri kümeleri silinir</translation>
     </message>
@@ -24307,23 +24307,23 @@ Yeniden yüklensin mi?</translation>
         <translation>Z</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1033"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="691"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1038"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="696"/>
         <source>Move Group</source>
         <translation>Grubu Taşı</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1090"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1095"/>
         <source>Move Dataset</source>
         <translation>Veri Kümesini Taşı</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1132"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1137"/>
         <source>Move Action</source>
         <translation>Eylemi Taşı</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1352"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1357"/>
         <source>Rename Group</source>
         <translation>Grubu Yeniden Adlandır</translation>
     </message>
@@ -24340,13 +24340,13 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="225"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="394"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
         <source>Rename Workspace Profile</source>
         <translation>Çalışma Alanı Profilini Yeniden Adlandır</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="242"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="419"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="421"/>
         <source>Delete Workspace Profile</source>
         <translation>Çalışma Alanı Profilini Sil</translation>
     </message>
@@ -24365,51 +24365,51 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="373"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="97"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="396"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="98"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="393"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="472"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="451"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="475"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="295"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="799"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="88"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="826"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="89"/>
         <source>Name:</source>
         <translation>Ad:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="415"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="417"/>
         <source>Delete workspace profile "%1"?</source>
         <translation>"%1" çalışma alanı profili silinsin mi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="416"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="418"/>
         <source>The workspaces and folders it lists are kept; only the selection is removed.</source>
         <translation>Listelediği çalışma alanları ve klasörler korunur; yalnızca seçim kaldırılır.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="509"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="511"/>
         <source>All workspaces</source>
         <translation>Tüm çalışma alanları</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="515"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="517"/>
         <source>Workspace Profile</source>
         <translation>Çalışma Alanı Profili</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="516"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaceProfiles.cpp" line="518"/>
         <source>Show the workspaces of:</source>
         <translation>Şunun çalışma alanlarını göster:</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1374"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1379"/>
         <source>Rename Dataset</source>
         <translation>Veri Kümesini Yeniden Adlandır</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1392"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectEntities.cpp" line="1397"/>
         <source>Rename Action</source>
         <translation>Eylemi Yeniden Adlandır</translation>
     </message>
@@ -24420,13 +24420,13 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="153"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="517"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="521"/>
         <source>Delete Table</source>
         <translation>Tabloyu Sil</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="168"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="420"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="421"/>
         <source>Rename Table</source>
         <translation>Tabloyu Yeniden Adlandır</translation>
     </message>
@@ -24442,7 +24442,7 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="286"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="538"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="542"/>
         <source>Delete Variable</source>
         <translation>Değişkeni Sil</translation>
     </message>
@@ -24452,45 +24452,45 @@ Yeniden yüklensin mi?</translation>
         <translation>Değişkeni Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="448"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="450"/>
         <source>New Variable</source>
         <translation>Yeni Değişken</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="471"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="474"/>
         <source>Rename Variable</source>
         <translation>Değişkeni Yeniden Adlandır</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="510"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
         <source>This removes %1 variable(s) along with the table. This action cannot be undone.</source>
         <translation>Bu işlem %1 değişken(ler)i tabloyla birlikte kaldırır. Bu işlem geri alınamaz.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="514"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="535"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="845"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="518"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="539"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="847"/>
         <source>Delete "%1"?</source>
         <translation>"%1" Silinsin Mi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="566"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="570"/>
         <source>Export Table</source>
         <translation>Tabloyu Dışa Aktar</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="568"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="616"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="572"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="620"/>
         <source>CSV files (*.csv)</source>
         <translation>CSV dosyaları (*.CSV)</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="614"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="618"/>
         <source>Import Table</source>
         <translation>Tabloyu İçe Aktar</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="625"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="629"/>
         <source>Import Table CSV</source>
         <translation>Tablo CSV İçe Aktar</translation>
     </message>
@@ -24536,8 +24536,8 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="218"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="336"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="369"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="337"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="370"/>
         <source>Edit Device</source>
         <translation>Cihazı Düzenle</translation>
     </message>
@@ -24549,175 +24549,175 @@ Yeniden yüklensin mi?</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="266"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="385"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="386"/>
         <source>Change Bus Type</source>
         <translation>Veri Yolu Türünü Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="421"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="481"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="619"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="422"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="482"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="620"/>
         <source>Edit Frame Parser</source>
         <translation>Çerçeve Ayrıştırıcısını Düzenle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="433"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="495"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="434"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="496"/>
         <source>Change Parser Language</source>
         <translation>Ayrıştırıcı Dilini Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="449"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="522"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="574"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="450"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="523"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="575"/>
         <source>Change Parser Template</source>
         <translation>Ayrıştırıcı Şablonunu Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="461"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="546"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="462"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="547"/>
         <source>Change Parser Parameters</source>
         <translation>Ayrıştırıcı Parametrelerini Değiştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectSources.cpp" line="591"/>
         <source>Change Stream Lane</source>
         <translation>Akış Şeridini Değiştir</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="385"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="801"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>Workspace</source>
         <translation>Çalışma Alanı</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="798"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="552"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="557"/>
         <source>New Workspace</source>
         <translation>Yeni Çalışma Alanı</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="824"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="825"/>
         <source>Rename Workspace</source>
         <translation>Çalışma Alanını Yeniden Adlandır</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="850"/>
         <source>Delete Workspace</source>
         <translation>Çalışma Alanını Sil</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="910"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="912"/>
         <source>Overview</source>
         <translation>Genel Bakış</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="919"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="921"/>
         <source>All Data</source>
         <translation>Tüm Veriler</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1193"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1195"/>
         <source>Discard workspace customisations?</source>
         <translation>Çalışma alanı özelleştirmeleri iptal edilsin mi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1194"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1196"/>
         <source>Switching off Customize discards your edits and rebuilds the workspace list from the project's groups.</source>
         <translation>Özelleştirmeyi kapatmak düzenlemelerinizi iptal eder ve çalışma alanı listesini projenin gruplarından yeniden oluşturur.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1197"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectWorkspaces.cpp" line="1199"/>
         <source>Customize Workspaces</source>
         <translation>Çalışma Alanlarını Özelleştir</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="342"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="631"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="830"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="347"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="636"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="835"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>Folder</source>
         <translation>Klasör</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="532"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="751"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="958"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="537"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="756"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="963"/>
         <source>New Folder</source>
         <translation>Yeni Klasör</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="572"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="644"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="770"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="843"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="998"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="577"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="649"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="775"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="848"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1003"/>
         <source>Rename Folder</source>
         <translation>Klasörü Yeniden Adlandır</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="589"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="787"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1015"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="594"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="792"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1020"/>
         <source>Delete folder "%1"?</source>
         <translation>"%1" klasörü silinsin mi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="590"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="595"/>
         <source>The folder is deleted, and its workspaces and sub-folders move up one level.</source>
         <translation>Klasör silinir; içindeki çalışma alanları ve alt klasörler bir seviye yukarı taşınır.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="788"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="793"/>
         <source>The folder is deleted, and its groups and sub-folders move up one level.</source>
         <translation>Klasör silinir; içindeki gruplar ve alt klasörler bir seviye yukarı taşınır.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1016"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1021"/>
         <source>The folder is deleted, and its Variables tables and sub-folders move up one level. Scripts that read those tables by path need the new path.</source>
         <translation>Klasör silinir ve Değişkenler tabloları ile alt klasörler bir seviye yukarı taşınır. Bu tabloları yol ile okuyan Scriptler yeni yolu gerektirir.</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="593"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="664"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="790"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="864"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1019"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="598"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="669"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="795"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="869"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="1024"/>
         <source>Delete Folder</source>
         <translation>Klasörü Sil</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="622"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="819"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="627"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="824"/>
         <source>Add Folder</source>
         <translation>Klasör Ekle</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="712"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="738"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="919"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="945"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="717"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="743"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="924"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="950"/>
         <source>Move Folder</source>
         <translation>Klasörü Taşı</translation>
     </message>
     <message>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="891"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="896"/>
         <source>Move Table</source>
         <translation>Tabloyu Taşı</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="392"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>New Variables Table</source>
         <translation>Yeni Değişkenler Tablosu</translation>
     </message>
     <message>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="124"/>
         <location filename="../../../core/Pipeline/DataModel/Project/ProjectTables.cpp" line="395"/>
-        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="979"/>
+        <location filename="../../../core/Pipeline/DataModel/Project/ProjectFolders.cpp" line="984"/>
         <source>Variables Table</source>
         <translation>Değişkenler Tablosu</translation>
     </message>
@@ -25554,12 +25554,12 @@ Ayırıcı parametresine artık gerek yok.</translation>
         <translation>Uyarı</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1157"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
         <source>Project file not found</source>
         <translation>Proje dosyası bulunamadı</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1158"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1159"/>
         <source>The project file referenced by this shortcut could not be found:
 
 %1</source>
@@ -25568,37 +25568,37 @@ Ayırıcı parametresine artık gerek yok.</translation>
 %1</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1161"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1162"/>
         <source>Would you like to delete this shortcut?</source>
         <translation>Bu kısayolu silmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1165"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1166"/>
         <source>Delete Shortcut</source>
         <translation>Kısayolu Sil</translation>
     </message>
     <message>
-        <location filename="../../src/Misc/CLI.cpp" line="1167"/>
+        <location filename="../../src/Misc/CLI.cpp" line="1168"/>
         <source>Quit</source>
         <translation>Çık</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="517"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="513"/>
         <source>Time (s)</source>
         <translation>Zaman (s)</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="601"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="597"/>
         <source>%1  %2 dB</source>
         <translation>%1  %2 dB</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="712"/>
         <source>Freq: %1</source>
         <translation>Frekans: %1</translation>
     </message>
     <message>
-        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="720"/>
+        <location filename="../../../core/Ui/UI/Widgets/Waterfall/WaterfallOverlay.cpp" line="716"/>
         <source>Time: −%1</source>
         <translation>Zaman: −%1</translation>
     </message>
@@ -26168,87 +26168,87 @@ Ayırıcı parametresine artık gerek yok.</translation>
 <context>
     <name>RemoteAttach</name>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="39"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="38"/>
         <source>Attach to Remote Dashboard</source>
         <translation>Uzak Gösterge Paneline Bağlan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="69"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="68"/>
         <source>Disconnect the local device or close the open recording first.</source>
         <translation>Önce yerel cihazın bağlantısını kesin veya açık kaydı kapatın.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="82"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="81"/>
         <source>Not attached.</source>
         <translation>Bağlı değil.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="85"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="84"/>
         <source>Attached to %1 - no response, the link may be down.</source>
         <translation>%1 adresine bağlı - yanıt yok, bağlantı kopuk olabilir.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="89"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="88"/>
         <source>Attached to %1 - connected, the remote is not producing data.</source>
         <translation>%1 adresine bağlı - bağlantı var, uzak taraf veri üretmiyor.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="92"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="91"/>
         <source>Attached to %1 - live, %2 datasets at %3 Hz.</source>
         <translation>%1 adresine bağlı - canlı, %3 Hz'de %2 veri kümesi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="135"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="134"/>
         <source>Watch another Serial Studio instance's dashboard over the network. The view is read-only: nothing you do here reaches the remote device.</source>
         <translation>Ağ üzerinden başka bir Serial Studio örneğinin gösterge panelini izleyin. Görünüm salt okunurdur: burada yaptığınız hiçbir şey uzak cihaza ulaşmaz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="149"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="148"/>
         <source>Recent</source>
         <translation>Son Kullanılanlar</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="172"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="171"/>
         <source>Host</source>
         <translation>Host</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="182"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="181"/>
         <source>Host name or IP address</source>
         <translation>Host adı veya IP adresi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="186"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="185"/>
         <source>Port</source>
         <translation>Port</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="202"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="201"/>
         <source>Token</source>
         <translation>Token</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="213"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="212"/>
         <source>Required only for connections from another machine</source>
         <translation>Yalnızca başka bir makineden gelen bağlantılar için gereklidir</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="265"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="264"/>
         <source>The link is not encrypted. The token authorizes the connection but does not protect what travels over it, so use this on a trusted network or through a tunnel.</source>
         <translation>Bağlantı şifrelenmemiştir. Token bağlantıyı yetkilendirir ancak üzerinden geçen verileri korumaz, bu nedenle güvenilir bir ağda veya tünel üzerinden kullanın.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="283"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="282"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="292"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="291"/>
         <source>Detach</source>
         <translation>Ayır</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="302"/>
+        <location filename="../../qml/Dialogs/RemoteAttach.qml" line="301"/>
         <source>Attach</source>
         <translation>Ekle</translation>
     </message>
@@ -26256,288 +26256,288 @@ Ayırıcı parametresine artık gerek yok.</translation>
 <context>
     <name>ReportOptionsDialog</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate PDF Report</source>
         <translation>PDF Raporu Oluştur</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="29"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="28"/>
         <source>Generate Report</source>
         <translation>Rapor Oluştur</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="82"/>
         <source>Solid</source>
         <translation>Düz</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="83"/>
         <source>Dashed</source>
         <translation>Kesikli</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="85"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="84"/>
         <source>Dotted</source>
         <translation>Noktalı</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="106"/>
         <source>A4 (210 × 297 mm)</source>
         <translation>A4 (210 × 297 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="107"/>
         <source>A3 (297 × 420 mm)</source>
         <translation>A3 (297 × 420 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="108"/>
         <source>A2 (420 × 594 mm)</source>
         <translation>A2 (420 × 594 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="109"/>
         <source>A1 (594 × 841 mm)</source>
         <translation>A1 (594 × 841 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="110"/>
         <source>A0 (841 × 1189 mm)</source>
         <translation>A0 (841 × 1189 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="111"/>
         <source>A5 (148 × 210 mm)</source>
         <translation>A5 (148 × 210 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="112"/>
         <source>A6 (105 × 148 mm)</source>
         <translation>A6 (105 × 148 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="113"/>
         <source>B4 (250 × 353 mm)</source>
         <translation>B4 (250 × 353 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="114"/>
         <source>B5 (176 × 250 mm)</source>
         <translation>B5 (176 × 250 mm)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="115"/>
         <source>Letter (8.5 × 11 in)</source>
         <translation>Letter (8,5 × 11 inç)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="116"/>
         <source>Legal (8.5 × 14 in)</source>
         <translation>Legal (8,5 × 14 inç)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="117"/>
         <source>Executive (7.25 × 10.5 in)</source>
         <translation>Executive (7,25 × 10,5 inç)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="118"/>
         <source>Tabloid (11 × 17 in)</source>
         <translation>Tabloid (11 × 17 inç)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="120"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="119"/>
         <source>Ledger (17 × 11 in)</source>
         <translation>Ledger (17 × 11 inç)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="134"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="133"/>
         <source>%1 — Session Report</source>
         <translation>%1 — Oturum Raporu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="136"/>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="325"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="135"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="324"/>
         <source>Session Report</source>
         <translation>Oturum Raporu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="233"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="232"/>
         <source>Branding</source>
         <translation>Markalaşma</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="239"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="238"/>
         <source>Page</source>
         <translation>Sayfa</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="245"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="244"/>
         <source>Sections</source>
         <translation>Bölümler</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="251"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="250"/>
         <source>Datasets</source>
         <translation>Veri Kümeleri</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="293"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="292"/>
         <source>Identity</source>
         <translation>Kimlik</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="307"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="306"/>
         <source>Company</source>
         <translation>Şirket</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="314"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="313"/>
         <source>e.g. Acme Test Systems</source>
         <translation>örn. Acme Test Sistemleri</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="318"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="317"/>
         <source>Document title</source>
         <translation>Belge başlığı</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="329"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="328"/>
         <source>Author</source>
         <translation>Yazar</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="336"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="335"/>
         <source>Prepared by (optional)</source>
         <translation>Hazırlayan (isteğe bağlı)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="345"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="344"/>
         <source>Logo</source>
         <translation>Logo</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="358"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="357"/>
         <source>File</source>
         <translation>Dosya</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="369"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="368"/>
         <source>PNG, JPG or SVG (optional)</source>
         <translation>PNG, JPG veya SVG (isteğe bağlı)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="371"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="370"/>
         <source>Browse…</source>
         <translation>Gözat…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="374"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="373"/>
         <source>Clear</source>
         <translation>Temizle</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="409"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="408"/>
         <source>Paper</source>
         <translation>Kağıt</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="421"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="420"/>
         <source>Page size</source>
         <translation>Sayfa boyutu</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="553"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="552"/>
         <source>Annotate min, max, and mean values on plots</source>
         <translation>Grafiklerde minimum, maksimum ve ortalama değerleri açıkla</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="584"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="583"/>
         <source>Include datasets</source>
         <translation>Veri kümelerini dahil et</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="598"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="597"/>
         <source>Expand All</source>
         <translation>Tümünü Genişlet</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="607"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="606"/>
         <source>Collapse All</source>
         <translation>Tümünü Daralt</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="619"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="618"/>
         <source>Search datasets</source>
         <translation>Veri kümelerinde ara</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="746"/>
         <source>Loading datasets...</source>
         <translation>Veri kümeleri yükleniyor...</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="748"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="747"/>
         <source>No datasets match your search.</source>
         <translation>Aramanızla eşleşen veri kümesi yok.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="768"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="767"/>
         <source>Select at least one dataset to include.</source>
         <translation>Dahil edilecek en az bir veri kümesi seçin.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export HTML</source>
         <translation>HTML Dışa Aktar</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="533"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="532"/>
         <source>Cover page (logo, document title, test subtitle)</source>
         <translation>Kapak sayfası (logo, belge başlığı, test alt başlığı)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="538"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="537"/>
         <source>Test information (project, timestamps, classification and notes)</source>
         <translation>Test bilgileri (proje, zaman damgaları, sınıflandırma ve notlar)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="543"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="542"/>
         <source>Measurement summary (min, max, mean, std. deviation per parameter)</source>
         <translation>Ölçüm özeti (parametre başına min, maks, ortalama, std. sapma)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="548"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="547"/>
         <source>Parameter trends (time-series chart per numeric parameter)</source>
         <translation>Parametre eğilimleri (sayısal parametre başına zaman serisi grafiği)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="437"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="436"/>
         <source>Plot appearance</source>
         <translation>Grafik görünümü</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="451"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="450"/>
         <source>Line width</source>
         <translation>Çizgi kalınlığı</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="483"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="482"/>
         <source>Line style</source>
         <translation>Çizgi stili</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="518"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="517"/>
         <source>Include</source>
         <translation>Dahil Et</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="777"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="776"/>
         <source>Cancel</source>
         <translation>İptal</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="785"/>
+        <location filename="../../qml/DatabaseExplorer/ReportOptionsDialog.qml" line="784"/>
         <source>Export PDF</source>
         <translation>PDF Aktar</translation>
     </message>
@@ -26601,68 +26601,68 @@ Ayırıcı parametresine artık gerek yok.</translation>
 <context>
     <name>RuntimeReconfigure</name>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="41"/>
         <source>Connection Lost</source>
         <translation>Bağlantı Kesildi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="43"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="42"/>
         <source>Device Unavailable</source>
         <translation>Cihaz Kullanılamıyor</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="96"/>
         <source>The connection to your device was lost.</source>
         <translation>Cihazınıza olan bağlantı kesildi.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="98"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="97"/>
         <source>Serial Studio couldn't reach your device.</source>
         <translation>Serial Studio cihazınıza ulaşamadı.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="107"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="106"/>
         <source>Check the cable, power, and that no other application has taken over the device. You can try reconnecting, switch to a different device, or quit.</source>
         <translation>Kabloyu, gücü ve başka bir uygulamanın cihazı ele geçirmediğini kontrol edin. Yeniden bağlanmayı deneyebilir, farklı bir cihaza geçebilir veya çıkabilirsiniz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="110"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="109"/>
         <source>Make sure it's plugged in, powered on, and not already in use by another app. You can try again, pick a different device, or quit.</source>
         <translation>Cihazın takılı, açık ve başka bir uygulama tarafından kullanılmadığından emin olun. Yeniden deneyebilir, farklı bir cihaz seçebilir veya çıkabilirsiniz.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="122"/>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="191"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="121"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="190"/>
         <source>Quit</source>
         <translation>Çık</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="132"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="131"/>
         <source>Pick Different Device</source>
         <translation>Farklı Cihaz Seç</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="168"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="167"/>
         <source>Connection: %1</source>
         <translation>Bağlantı: %1</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Try Again</source>
         <translation>Tekrar Dene</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="143"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="142"/>
         <source>Reconnect</source>
         <translation>Yeniden Bağlan</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="159"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="158"/>
         <source>Pick the correct device, then press Connect.</source>
         <translation>Doğru cihazı seçin, ardından Bağlan'a basın.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="201"/>
+        <location filename="../../qml/Dialogs/RuntimeReconfigure.qml" line="200"/>
         <source>Connect</source>
         <translation>Bağlan</translation>
     </message>
@@ -27109,122 +27109,117 @@ Denetleyiciyi sorgulamak için yukarıya mutlak adresler ekleyin.</translation>
 <context>
     <name>SessionExplorer</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="30"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="39"/>
         <source>Session Explorer</source>
         <translation>Oturum Gezgini</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="32"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="41"/>
         <source>Session %1 and Session %2</source>
         <translation>Oturum %1 ve Oturum %2</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="33"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="42"/>
         <source>Session %1</source>
         <translation>Oturum %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="221"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="243"/>
         <source>Run Started %1</source>
         <translation>Çalıştırma Başladı %1</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="222"/>
-        <source>Run</source>
-        <translation>Çalıştır</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="246"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="261"/>
         <source>Whole Run</source>
         <translation>Tüm Çalıştırma</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="255"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="270"/>
         <source>Cursors</source>
         <translation>İmleçler</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="262"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="277"/>
         <source>Zoom to Cursors</source>
         <translation>İmleklere Yakınlaştır</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="275"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="290"/>
         <source>Compare With…</source>
         <translation>Şununla Karşılaştır…</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="281"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="296"/>
         <source>Difference</source>
         <translation>Fark</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="302"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="317"/>
         <source>Scroll to zoom, Shift+scroll to pan</source>
         <translation>Yakınlaştırmak için kaydır, Kaydırmak için Shift+kaydır</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="319"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="334"/>
         <source>Other session shifted by %1 s. Drag here to move it.</source>
         <translation>Diğer oturum %1 s kaydırıldı. Taşımak için buraya sürükleyin.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="353"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="368"/>
         <source>Time from start (s)</source>
         <translation>Başlangıçtan Geçen Zaman (s)</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="504"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="519"/>
         <source>Choose a dataset in the list to draw it.</source>
         <translation>Çizmek için listeden bir veri seti seçin</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="566"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="581"/>
         <source>Between cursors: %1 s</source>
         <translation>İmleçler Arasında: %1 s</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="568"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="583"/>
         <source>Click the plot to place a cursor</source>
         <translation>İmleç yerleştirmek için grafiğe tıklayın</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="571"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="586"/>
         <source>At A</source>
         <translation>A'da</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="572"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="587"/>
         <source>At B</source>
         <translation>B'de</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="573"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="588"/>
         <source>B - A</source>
         <translation>B - A</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="574"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="589"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="575"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="590"/>
         <source>Maximum</source>
         <translation>Maksimum</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="576"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="591"/>
         <source>Mean</source>
         <translation>Ortalama</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="577"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="592"/>
         <source>Samples</source>
         <translation>Örnekler</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="578"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorer.qml" line="593"/>
         <source>Mean - other</source>
         <translation>Ortalama - Diğer</translation>
     </message>
@@ -27232,27 +27227,22 @@ Denetleyiciyi sorgulamak için yukarıya mutlak adresler ekleyin.</translation>
 <context>
     <name>SessionExplorerTraces</name>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="23"/>
-        <source>Datasets</source>
-        <translation>Veri Kümeleri</translation>
-    </message>
-    <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="54"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="75"/>
         <source>Check a dataset to draw it, up to 16 at once. Click a drawn dataset's name to put its scale on the value axis.</source>
         <translation>Çizmek için bir veri seti işaretleyin, aynı anda en fazla 16 tane. Ölçeğini değer eksenine koymak için çizilen bir veri setinin adını tıklayın.</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="88"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="109"/>
         <source>Ungrouped</source>
         <translation>Gruplandırılmamış</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="133"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="162"/>
         <source>Own axis</source>
         <translation>Kendi Ekseni</translation>
     </message>
     <message>
-        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="149"/>
+        <location filename="../../qml/DatabaseExplorer/SessionExplorerTraces.qml" line="177"/>
         <source>%1 of %2 shown</source>
         <translation>%1 / %2 gösterilen</translation>
     </message>
@@ -27328,33 +27318,33 @@ Denetleyiciyi sorgulamak için yukarıya mutlak adresler ekleyin.</translation>
         <translation>Oturum dosyaları (*.db)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1319"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1322"/>
         <source>Cannot open session file</source>
         <translation>Oturum dosyası açılamıyor</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="905"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
         <source>Delete session from %1?</source>
         <translation>%1 tarihli oturum silinsin mi?</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="908"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="911"/>
         <source>Delete Session</source>
         <translation>Oturumu Sil</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1179"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1182"/>
         <source>No project data</source>
         <translation>Proje verisi yok</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="906"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="909"/>
         <source>All readings and raw data for this session are permanently removed.</source>
         <translation>Bu oturuma ait tüm okumalar ve ham veriler kalıcı olarak kaldırılır.</translation>
     </message>
     <message>
         <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="728"/>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="737"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
         <source>Lock Session File</source>
         <translation>Oturum Dosyasını Kilitle</translation>
     </message>
@@ -27364,82 +27354,82 @@ Denetleyiciyi sorgulamak için yukarıya mutlak adresler ekleyin.</translation>
         <translation>Oturum dosyasını kilitlemek için bir parola seçin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="738"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="739"/>
         <source>Confirm the password:</source>
         <translation>Parolayı onaylayın:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="746"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="748"/>
         <source>Passwords do not match</source>
         <translation>Parolalar Eşleşmiyor</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="747"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="749"/>
         <source>The two passwords you entered do not match. The session file was not locked.</source>
         <translation>Girdiğiniz iki parola eşleşmiyor. Oturum dosyası kilitlenmedi.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="783"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="785"/>
         <source>Unlock Session File</source>
         <translation>Oturum Dosyasının Kilidini Aç</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="784"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="786"/>
         <source>Enter the session file password:</source>
         <translation>Oturum dosyası parolasını girin:</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="794"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="797"/>
         <source>Incorrect password</source>
         <translation>Yanlış Parola</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="795"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="798"/>
         <source>The password you entered does not match the one stored in the session file.</source>
         <translation>Girdiğiniz parola oturum dosyasında saklanan parola ile eşleşmiyor.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="895"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="898"/>
         <source>Session file locked</source>
         <translation>Oturum dosyası kilitli</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="896"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="899"/>
         <source>Unlock the session file before deleting recorded sessions.</source>
         <translation>Kayıtlı oturumları silmeden önce oturum dosyasının kilidini açın.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1180"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1183"/>
         <source>This session file does not contain an embedded project.</source>
         <translation>Bu oturum dosyası gömülü bir proje içermiyor.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1189"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1192"/>
         <source>Invalid project data</source>
         <translation>Geçersiz proje verisi</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1190"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1193"/>
         <source>The embedded project JSON is malformed and cannot be restored.</source>
         <translation>Gömülü proje JSON'u hatalı biçimlendirilmiş ve geri yüklenemiyor.</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Restore Project</source>
         <translation>Projeyi Geri Yükle</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1200"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1203"/>
         <source>Serial Studio projects (*.ssproj *.json)</source>
         <translation>Serial Studio projeleri (*.ssproj *.json)</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Cannot write file</source>
         <translation>Dosya yazılamıyor</translation>
     </message>
     <message>
-        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1208"/>
+        <location filename="../../../core/Storage/Sessions/DatabaseManager.cpp" line="1211"/>
         <source>Check file permissions and try again.</source>
         <translation>Dosya izinlerini kontrol edin ve yeniden deneyin.</translation>
     </message>
@@ -30397,7 +30387,7 @@ Denetleyiciyi sorgulamak için yukarıya mutlak adresler ekleyin.</translation>
 <context>
     <name>TransmitCodeDialog</name>
     <message>
-        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="43"/>
+        <location filename="../../qml/ProjectEditor/Dialogs/TransmitCodeDialog.qml" line="45"/>
         <source>Transmit Function Editor</source>
         <translation>İletim Fonksiyonu Düzenleyici</translation>
     </message>
@@ -31732,114 +31722,195 @@ Denetleyiciyi sorgulamak için yukarıya mutlak adresler ekleyin.</translation>
 <context>
     <name>Welcome</name>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="190"/>
-        <source>Welcome to %1!</source>
-        <translation>%1 Uygulamasına Hoş Geldiniz!</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Demo data</source>
+        <translation>Demo Verisi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="201"/>
-        <source>Serial Studio is a powerful real-time visualization tool, built for engineers, students, and makers.</source>
-        <translation>Serial Studio, mühendisler, öğrenciler ve yapımcılar için tasarlanmış güçlü bir gerçek zamanlı görselleştirme aracıdır.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="457"/>
+        <source>Not connected</source>
+        <translation>Bağlı değil</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="212"/>
-        <source>You can start a fully-functional 14-day trial, activate it with your license key, or download and compile the GPLv3 source code yourself.</source>
-        <translation>Tam işlevli 14 günlük bir deneme sürümünü başlatabilir, lisans anahtarınızla etkinleştirebilir veya GPLv3 kaynak kodunu kendiniz indirip derleyebilirsiniz.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="474"/>
+        <source>Motor Speed (rpm)</source>
+        <translation>Motor Hızı (rpm)</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="222"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="409"/>
-        <source>Buying Pro supports the author directly and helps fund future development.</source>
-        <translation>Pro sürümü satın almak yazarı doğrudan destekler ve gelecekteki geliştirmelerin finansmanına yardımcı olur.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="493"/>
+        <source>Setpoint</source>
+        <translation>Ayar Değeri</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="230"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="417"/>
-        <source>Building the GPLv3 version yourself helps grow the community and encourages technical contributions.</source>
-        <translation>GPLv3 sürümünü kendiniz derlemek topluluğun büyümesine yardımcı olur ve teknik katkıları teşvik eder.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="505"/>
+        <source>Measured</source>
+        <translation>Ölçülen</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="252"/>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="462"/>
-        <source>Please wait…</source>
-        <translation>Lütfen bekleyin…</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="626"/>
+        <source>rpm</source>
+        <translation>rpm</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="288"/>
-        <source>%1 days remaining in your trial.</source>
-        <translation>Deneme sürümünüzde %1 gün kaldı.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="628"/>
+        <source>Speed</source>
+        <translation>Hız</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="298"/>
-        <source>You're currently using the fully-featured trial of %1 Pro. It's valid for 14 days of personal, non-commercial use.</source>
-        <translation>Şu anda %1 Pro'nun tam özellikli deneme sürümünü kullanıyorsunuz. 14 gün kişisel, ticari olmayan kullanım için geçerlidir.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="633"/>
+        <source>A</source>
+        <translation>A</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="309"/>
-        <source>Upgrade to a paid plan to keep using Serial Studio Pro.</source>
-        <translation>Serial Studio Pro'yu kullanmaya devam etmek için ücretli bir plana yükseltin.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="634"/>
+        <source>Phase Current</source>
+        <translation>Faz Akımı</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="317"/>
-        <source>Or, compile the GPLv3 source code to use it for free.</source>
-        <translation>Veya GPLv3 kaynak kodunu derleyerek ücretsiz olarak kullanın.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="686"/>
+        <source>Checking your trial…</source>
+        <translation>Deneme sürümünüz kontrol ediliyor…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="325"/>
-        <source>To see available subscription plans, click "Upgrade Now" below.</source>
-        <translation>Mevcut abonelik planlarını görmek için aşağıdaki "Şimdi Yükseltin" düğmesine tıklayın.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="689"/>
+        <source>Your trial has ended</source>
+        <translation>Deneme sürümünüz sona erdi</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="348"/>
-        <source>Don't nag me about the trial.
-I understand that when it ends, I'll need to buy a license or build the GPLv3 version.</source>
-        <translation>Deneme sürümü hakkında beni uyarmayın.
-Sonlandığında bir lisans satın almam veya GPLv3 sürümünü derlemem gerektiğini anlıyorum.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="692"/>
+        <source>Welcome to %1</source>
+        <translation>%1'e Hoş Geldiniz</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="379"/>
-        <source>Your %1 trial has expired.</source>
-        <translation>%1 deneme sürümünüz sona erdi.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="694"/>
+        <source>Last day of your trial</source>
+        <translation>Deneme Sürümünüzün Son Günü</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="389"/>
-        <source>Your trial period has ended. To continue using %1 with all Pro features, please upgrade to a paid plan.</source>
-        <translation>Deneme süreniz sona erdi. %1'i tüm Pro özellikleriyle kullanmaya devam etmek için lütfen ücretli bir plana yükseltin.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="695"/>
+        <source>%1 days left in your trial</source>
+        <translation>Deneme Sürümünüzde %1 Gün Kaldı</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="400"/>
-        <source>If you prefer, you can also compile the open-source version under the GPLv3 license.</source>
-        <translation>İsterseniz, GPLv3 lisansı altında açık kaynak sürümünü de derleyebilirsiniz.</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="708"/>
+        <source>One moment while %1 confirms this version's trial.</source>
+        <translation>%1 bu sürümün deneme durumunu doğrulamaya çalışıyor</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="428"/>
-        <source>Thank you for trying %1!</source>
-        <translation>%1'i denediğiniz için teşekkür ederiz!</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="711"/>
+        <source>%1 still opens, but it no longer connects to a device.</source>
+        <translation>%1 açılmaya devam ediyor, ancak artık bir cihaza bağlanmıyor</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="507"/>
-        <source>Upgrade Now</source>
-        <translation>Şimdi Yükselt</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="714"/>
+        <source>Every feature stays unlocked until the trial ends. A license keeps it that way.</source>
+        <translation>Tüm özellikler deneme sürümü bitene kadar kilidinin açık kalır. Bir lisans bunu böyle tutar.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="517"/>
-        <source>Activate</source>
-        <translation>Etkinleştir</translation>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="717"/>
+        <source>See what your device is sending, live. Try every feature free for %1 days.</source>
+        <translation>Cihazınızın gönderdiğini canlı olarak görün. %1 gün boyunca tüm özellikleri ücretsiz deneyin.</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="731"/>
+        <source>Everything is unlocked</source>
+        <translation>Her Şey Kilidinin Açık</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="732"/>
+        <source>Every driver, widget and export, with nothing held back.</source>
+        <translation>Her Sürücü, Widget ve Dışa Aktarma, Hiçbir Şey Gizlenmeden</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="736"/>
+        <source>No account, no card</source>
+        <translation>Hesap Yok, Kart Yok</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="737"/>
+        <source>The trial starts on this computer with one click.</source>
+        <translation>Deneme bu bilgisayarda tek tıkla başlar.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="741"/>
+        <source>Open source at the core</source>
+        <translation>Çekirdeğinde açık kaynak</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="742"/>
+        <source>The GPLv3 edition is always free to build from source.</source>
+        <translation>GPLv3 sürümü her zaman kaynaktan derlemek için ücretsizdir.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="783"/>
+        <source>Day %1 of %2</source>
+        <translation>Gün %1 / %2</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="792"/>
+        <source>Personal, non-commercial use</source>
+        <translation>Kişisel, ticari olmayan kullanım</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="803"/>
+        <source>When the trial ends</source>
+        <translation>Deneme süresi sona erdiğinde</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="813"/>
+        <source>Play back recorded files</source>
+        <translation>Kaydedilen dosyaları oynat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="817"/>
+        <source>Open and edit projects</source>
+        <translation>Projeleri aç ve düzenle</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="822"/>
+        <source>Connect to a device</source>
+        <translation>Bir cihaza bağlan</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="823"/>
+        <source>Needs a license, or the GPLv3 edition built from source.</source>
+        <translation>Bir lisans gerekir veya kaynaktan derlenmiş GPLv3 sürümü.</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="844"/>
+        <source>Skip this window at startup</source>
+        <translation>Bu pencereyi başlangıçta atla</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Starting your trial…</source>
+        <translation>Deneme sürümü başlatılıyor…</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="860"/>
+        <source>Start Free Trial</source>
+        <translation>Ücretsiz Deneme Sürümünü Başlat</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="879"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="903"/>
+        <source>See Plans</source>
+        <translation>Planları Gör</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="895"/>
+        <source>Enter License Key</source>
+        <translation>Lisans Anahtarını Gir</translation>
+    </message>
+    <message>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="917"/>
         <source>Open in Limited Mode</source>
         <translation>Sınırlı Modda Aç</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
+        <location filename="../../qml/Dialogs/Welcome.qml" line="858"/>
         <source>Continue</source>
         <translation>Devam Et</translation>
-    </message>
-    <message>
-        <location filename="../../qml/Dialogs/Welcome.qml" line="535"/>
-        <source>Start Trial</source>
-        <translation>Deneme Sürümünü Başlat</translation>
     </message>
 </context>
 <context>
@@ -32194,42 +32265,42 @@ Sonlandığında bir lisans satın almam veya GPLv3 sürümünü derlemem gerekt
 <context>
     <name>WorkspaceDialog</name>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="52"/>
         <source>Edit Workspace</source>
         <translation>Çalışma Alanını Düzenle</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="54"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="53"/>
         <source>New Workspace</source>
         <translation>Yeni Çalışma Alanı</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="178"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="177"/>
         <source>Name:</source>
         <translation>Ad:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="187"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="186"/>
         <source>My Workspace</source>
         <translation>Çalışma Alanım</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="202"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="201"/>
         <source>Select widgets to include:</source>
         <translation>Dahil edilecek widget'ları seçin:</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="210"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="209"/>
         <source>Filter widgets…</source>
         <translation>Widget'ları filtrele…</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="320"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="319"/>
         <source>Cancel</source>
         <translation>İptal</translation>
     </message>
     <message>
-        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="327"/>
+        <location filename="../../qml/Dialogs/WorkspaceDialog.qml" line="326"/>
         <source>OK</source>
         <translation>TAMAM</translation>
     </message>

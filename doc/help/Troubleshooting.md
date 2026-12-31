@@ -310,7 +310,7 @@ CAN Bus is a Pro feature. Check the bitrate against the bus, termination resisto
 
 ### A Pro feature shows a trial or activation prompt
 
-This applies to Serial Studio Pro in the official binary. The 14-day trial starts from the welcome dialog at first launch: click **Start Trial**. Registering the trial needs an internet connection.
+This applies to Serial Studio Pro in the official binary. The 14-day trial starts from the welcome dialog at first launch: click **Start Free Trial**. Registering the trial needs an internet connection.
 
 **Trial ended:** every launch shows the expired dialog, the toolbar shows **Activate** in place of **Connect**, and a Pro feature offers **Activate License** or **Get Serial Studio Pro**. The trial is not offered a second time for the same release on the same machine, and no device connects until a license is active.
 

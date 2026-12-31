@@ -288,12 +288,12 @@ Larger deployments or a purchase order: contact alex@serial-studio.com for a quo
 ### Free trial
 
 - The trial exists only in the official binary, not in a GPL build.
-- The official binary shows a welcome dialog at first launch with **Start Trial**, **Activate** and **Upgrade Now**. Closing it without choosing quits Serial Studio.
+- The official binary shows a welcome dialog at first launch with **Start Free Trial**, **Enter License Key** and **See Plans**. Closing it without choosing quits Serial Studio.
 - All features are unlocked during the trial. No credit card is required.
 - While the trial runs, each launch shows the days remaining; a switch on that dialog silences it until the last day.
 - Starting the trial needs an internet connection, to register it on the machine.
 - One trial per version, per hardware; reinstalling does not reset it. A new Serial Studio release allows a new trial.
-- After expiry, every launch shows the expired dialog with **Upgrade Now**, **Activate** and **Open in Limited Mode**. In limited mode the toolbar shows **Activate** in place of **Connect**, no device connects, and the console welcome text carries the line `Pro trial expired. Activate a license to connect to a device.` Playback of recorded files and the Project Editor stay available.
+- After expiry, every launch shows the expired dialog with **See Plans**, **Enter License Key** and **Open in Limited Mode**. In limited mode the toolbar shows **Activate** in place of **Connect**, no device connects, and the console welcome text carries the line `Pro trial expired. Activate a license to connect to a device.` Playback of recorded files and the Project Editor stay available.
 - Opening any Historian `.db` file, or replaying a session from one, needs a license or an active trial. After expiry the files stay standard SQLite and remain readable with any SQLite tool.
 
 ## Upgrading from Free to Pro
@@ -352,7 +352,7 @@ Yes. All software updates are free for Pro license holders.
 
 ### Can I try Pro before buying?
 
-Yes. Download the official binary and click **Start Trial** in the welcome dialog. Starting it needs an internet connection. No account and no credit card are required.
+Yes. Download the official binary and click **Start Free Trial** in the welcome dialog. Starting it needs an internet connection. No account and no credit card are required.
 
 ### What if I need more licenses for my team?
 
